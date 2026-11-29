@@ -54,7 +54,7 @@ La partie qui fait la jonction ici est un axe L2. On peut toutefois utiliser un 
 
 Une petite vidéo pour finir :
 
-[Vidéo de la publication d’origine](https://www.freelug.org/IMG/avi/Roue_libre_resize.avi)
+[Voir la vidéo (MP4)](/media/video/Roue_libre_resize.mp4)
 
 **Vidéo roue libre en action**
 

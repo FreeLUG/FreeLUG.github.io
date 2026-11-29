@@ -61,8 +61,8 @@ Encore plus :
 
 **–** Deux vidéos pour voir les mouvements motorisés
 
-[Vidéo de la publication d’origine](https://www.freelug.org/IMG/mov/Complet.mov)
+[Voir la vidéo (MP4)](/media/video/Complet.mp4)
 
-[Vidéo de la publication d’origine](https://www.freelug.org/IMG/mov/Nacelle_tourne.mov)
+[Voir la vidéo (MP4)](/media/video/Nacelle_tourne.mp4)
 
 **–** [Revue très complète sur SeTechnic](http://www.setechnic.com/review-lego-technic-8292.html)

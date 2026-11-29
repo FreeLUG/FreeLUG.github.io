@@ -40,21 +40,21 @@ On retrouve des grands classiques parmi les fonctionnalités mécaniques :
 
 direction par pivotement d’un bras (sans crémaillère),
 
-[Vidéo de la publication d’origine](https://www.freelug.org/IMG/mov/P1130029.mov)
+[Voir la vidéo (MP4)](/media/video/P1130029.mp4)
 
 suspension sur le train avant (indépendant droite-gauche),
 
-[Vidéo de la publication d’origine](https://www.freelug.org/IMG/mov/P1130028.mov)
+[Voir la vidéo (MP4)](/media/video/P1130028.mp4)
 
 train arrière légèrement orientable pour évoluer sur des surfaces inégales.
 
-[Vidéo de la publication d’origine](https://www.freelug.org/IMG/mov/P1130030.mov)
+[Voir la vidéo (MP4)](/media/video/P1130030.mp4)
 
 Mais on retiendra surtout la nouvelle chenille qui circule autour de trois axes. Sur le parquet ou le carrelage aucun espoir d’entrainer la chenille qui glisse sur ces surfaces mais aucun souci sur les moquettes que l’on retrouve dans les chambres d’enfants.
 
-[Vidéo de la publication d’origine](https://www.freelug.org/IMG/mov/P1130031.mov)
+[Voir la vidéo (MP4)](/media/video/P1130031.mp4)
 
-[Vidéo de la publication d’origine](https://www.freelug.org/IMG/mov/P1130032.mov)
+[Voir la vidéo (MP4)](/media/video/P1130032.mp4)
 
 **Le "look" :**
 
@@ -88,6 +88,6 @@ Pour moi cette motoneige reste un beau modèle de taille intermédiaire qui réj
 
 ## Documents joints
 
--   **[P1130033.mov](https://www.freelug.org/IMG/mov/P1130033.mov "Télécharger QuickTime - 701.5 kio")**
+-   **[P1130033.mp4](/media/video/P1130033.mp4 "Télécharger la vidéo au format MP4")**
     
     13 janvier 2007 \- QuickTime - 701.5 kio
