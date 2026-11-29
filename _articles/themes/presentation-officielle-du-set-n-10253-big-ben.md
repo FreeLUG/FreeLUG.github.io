@@ -13,7 +13,7 @@ Présentation officielle du set n°10253 Big Ben
 
 ## LEGO présente aujourd’hui officiellement le set n°10253 Big Ben
 
-[![](/media/archive/2016/ba287d1c09493465f6cf90ab.webp)](https://www.freelug.org/IMG/jpg/10253_Box1_in.jpg)
+[![](/media/archive/2016/ba287d1c09493465f6cf90ab.webp)](/media/archive/2016/original-8c5a3c1fba852fa2f7567154.webp)
 
 > **INFO :**  
 > **–** Ages **16+**  
@@ -51,13 +51,13 @@ Présentation officielle du set n°10253 Big Ben
 
 ## Quelques images :
 
-[![](/media/archive/2016/078cade86e796bff21200f45.webp)](https://www.freelug.org/IMG/jpg/10253mod2.jpg)
+[![](/media/archive/2016/078cade86e796bff21200f45.webp)](/media/archive/2016/original-865475e0da80ab76da75cd9a.webp)
 
-[![](/media/archive/2016/4f9ad9f1ad1bb883a771ba26.webp)](https://www.freelug.org/IMG/jpg/10253_1to1.jpg)
+[![](/media/archive/2016/4f9ad9f1ad1bb883a771ba26.webp)](/media/archive/2016/original-8df374096fe203339e5628c6.webp)
 
-[![](/media/archive/2016/0b426f9993f08125413e09ca.webp)](https://www.freelug.org/IMG/jpg/10253_Front_04.jpg)
+[![](/media/archive/2016/0b426f9993f08125413e09ca.webp)](/media/archive/2016/original-759396e8c0ad2240fa5aa1ff.webp)
 
-[![](/media/archive/2016/9fb926f4d2b5c15e4df92989.webp)](https://www.freelug.org/IMG/jpg/10253_Front_03.jpg)
+[![](/media/archive/2016/9fb926f4d2b5c15e4df92989.webp)](/media/archive/2016/original-000f02322a4b6ad3cfe4c20c.webp)
 
 lien vers la galerie contenant toutes les images :  
 [http://photos.freelug.org/main.php/v/Pierre\_13/10253/](http://photos.freelug.org/main.php/v/Pierre_13/10253/)

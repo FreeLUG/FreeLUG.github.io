@@ -26,7 +26,7 @@ Dans ce premier article je vais vous présenter les six boîtes City Impulse qui
 
 Quatre sont sorties dès le début de l’année :
 
-[![](/media/archive/2008/8ee3fae62f12a383421da4c7.webp)](https://www.freelug.org/IMG/jpg/M1.jpg)
+[![](/media/archive/2008/8ee3fae62f12a383421da4c7.webp)](/media/archive/2008/original-4f7be8c67d7faa948e1e6032.webp)
 
 **Impulse City de Janvier 2008**
 
@@ -38,17 +38,17 @@ et deux sont venues compléter la gamme cet été :
 
 Ces sets sont très faciles à monter ce qui en fait un beau petit cadeau pour un enfant très jeune.
 
-[![](/media/archive/2008/285d756282541e224f8f3a56.webp)](https://www.freelug.org/IMG/jpg/M3.jpg)
+[![](/media/archive/2008/285d756282541e224f8f3a56.webp)](/media/archive/2008/original-aa32d6c33fceed3d1ecf94d4.webp)
 
 **Seulement 5 étapes de montage pour des heures de jeu !**
 
 On peut constater que cette année la part belle est faite aux constructeurs avec trois sets "chantier", complétés classiquement par un pompier, prêt à intervenir pour éteindre les incendies, et un policier qui surveille la circulation et garde à l’œil les chauffards.
 
-[![](/media/archive/2008/beec6edb41e23c85c6c07008.webp)](https://www.freelug.org/IMG/jpg/M4.jpg)
+[![](/media/archive/2008/beec6edb41e23c85c6c07008.webp)](/media/archive/2008/original-92010f9cc19c0d3eca319005.webp)
 
 **Avec les hommes en orange Legoville sera toujours propre**
 
-[![](/media/archive/2008/20261b68c362fae6cf6438ea.webp)](https://www.freelug.org/IMG/jpg/M5.jpg)
+[![](/media/archive/2008/20261b68c362fae6cf6438ea.webp)](/media/archive/2008/original-f6c2117bffaf7e17aa1a9a6f.webp)
 
 **Legoville est sous haute surveillance...**
 

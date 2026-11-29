@@ -83,7 +83,7 @@ Pour ma part je fus séduit par la qualité des présentations et la bonne ambia
 
 Le patron a manifestement beaucoup apprécié un certain stand... jdcjdr
 
-[![](/media/archive/2016/f480c0857183c328f457cbb7.webp)](https://www.freelug.org/IMG/jpg/20160207_105444.jpg)
+[![](/media/archive/2016/f480c0857183c328f457cbb7.webp)](/media/archive/2016/original-1f6a70af66de321b0b92d3d1.webp)
 
 Jérôme (jivé69)
 

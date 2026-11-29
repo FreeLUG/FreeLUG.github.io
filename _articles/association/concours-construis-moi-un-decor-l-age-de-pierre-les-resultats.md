@@ -21,7 +21,7 @@ Six participants en catégorie réel, aucun en catégorie virtuel, il est temps 
 
 Bonjour à toutes et à tous,
 
-Vous pouvez retrouver le [règlement de ce concours ici](https://www.freelug.org/spip.php?article3102)
+Vous pouvez retrouver le [règlement de ce concours ici](/articles/construis-moi-un-decor-l-age-de-pierre/)
 
 Tout d’abord, nous tenons à remercier les 6 participants qui nous ont accompagner à l’âge de pierre. Que du réel, pas de virtuel pour ce concours. Le lot prévu sera donc remis en jeu.
 
@@ -34,19 +34,19 @@ Les participations sont présentées dans l’ordre de réception sauf pour les 
 **01 - Nathan B (10 ans) - La cité perdue**  
 Ils sont arrivés sur une île perdue ou un homme préhistorique les attendait sur un mammouth apprivoisé. Il faut faire attention aux ours qui sont méchants et volent le poisson.
 
-[![](/media/archive/2021/dbaf4145ccd6727a2c465a85.webp)](https://www.freelug.org/IMG/jpg/nb-01_grand_.jpg)
+[![](/media/archive/2021/dbaf4145ccd6727a2c465a85.webp)](/media/archive/2021/original-963626a9c2e60fe4d3e59544.webp)
 
-[![](/media/archive/2021/09367e26d400c62026690939.webp)](https://www.freelug.org/IMG/jpg/nb-02_grand_.jpg)
+[![](/media/archive/2021/09367e26d400c62026690939.webp)](/media/archive/2021/original-7b8f2bc0fe92ecfabe9c5909.webp)
 
-[![](/media/archive/2021/2f377596d3725168c94cad8b.webp)](https://www.freelug.org/IMG/jpg/nb-03_grand_.jpg)
+[![](/media/archive/2021/2f377596d3725168c94cad8b.webp)](/media/archive/2021/original-d4eb830426aa2734e065966d.webp)
 
-[![](/media/archive/2021/bdf28e2363e69c5f14d32b79.webp)](https://www.freelug.org/IMG/jpg/nb-04_grand_.jpg)
+[![](/media/archive/2021/bdf28e2363e69c5f14d32b79.webp)](/media/archive/2021/original-cfe056b4f4a8a78505a3e35f.webp)
 
-[![](/media/archive/2021/137477530ed84f100cd5f7c2.webp)](https://www.freelug.org/IMG/jpg/nb-05_grand_.jpg)
+[![](/media/archive/2021/137477530ed84f100cd5f7c2.webp)](/media/archive/2021/original-1cc09aace79ad589d08f4e7c.webp)
 
-[![](/media/archive/2021/fc0660c08dfde2875d442238.webp)](https://www.freelug.org/IMG/jpg/nb-06_grand_.jpg)
+[![](/media/archive/2021/fc0660c08dfde2875d442238.webp)](/media/archive/2021/original-60839f5189493dd2dff46bd0.webp)
 
-[![](/media/archive/2021/e5b9b6ff8b7ab661de6ce9ac.webp)](https://www.freelug.org/IMG/jpg/nb-07_grand_.jpg)
+[![](/media/archive/2021/e5b9b6ff8b7ab661de6ce9ac.webp)](/media/archive/2021/original-486b18cdf9a66bf9a781ffae.webp)
 
 * * *
 
@@ -59,21 +59,21 @@ Le GFC s’est échoué au milieu de nul part et en plus à l’âge de Pierre. 
 
 Et toi comment serais-tu ?
 
-[![](/media/archive/2021/99e1fb4043f57cc4d20ede8f.webp)](https://www.freelug.org/IMG/jpg/xd-01_grand_-4.jpg)
+[![](/media/archive/2021/99e1fb4043f57cc4d20ede8f.webp)](/media/archive/2021/original-19807b82ba166960b5c4d7de.webp)
 
-[![](/media/archive/2021/3e604420892303b316a678f1.webp)](https://www.freelug.org/IMG/jpg/xd-02_grand_-3.jpg)
+[![](/media/archive/2021/3e604420892303b316a678f1.webp)](/media/archive/2021/original-6fe78e1418fbca88d7fd7cc0.webp)
 
-[![](/media/archive/2021/866d8033b36933d512523b31.webp)](https://www.freelug.org/IMG/jpg/xd-03_grand_-3.jpg)
+[![](/media/archive/2021/866d8033b36933d512523b31.webp)](/media/archive/2021/original-60009d8389b7faf3ca863f51.webp)
 
-[![](/media/archive/2021/c5bfbe51556590bf8edda3ca.webp)](https://www.freelug.org/IMG/jpg/xd-04_grand_-2.jpg)
+[![](/media/archive/2021/c5bfbe51556590bf8edda3ca.webp)](/media/archive/2021/original-bd9915d562360397e319e4fc.webp)
 
-[![](/media/archive/2021/ea78810acbe38c16c1083494.webp)](https://www.freelug.org/IMG/jpg/xd-05_grand_-2.jpg)
+[![](/media/archive/2021/ea78810acbe38c16c1083494.webp)](/media/archive/2021/original-e76f8f152ca4ef05815ab96b.webp)
 
-[![](/media/archive/2021/2f89717c4bc208dbb9418958.webp)](https://www.freelug.org/IMG/jpg/xd-06_grand_.jpg)
+[![](/media/archive/2021/2f89717c4bc208dbb9418958.webp)](/media/archive/2021/original-6a577bbaa9af2cf7d43357bf.webp)
 
-[![](/media/archive/2021/f8b16cedb14b9fb011d6f5a3.webp)](https://www.freelug.org/IMG/jpg/xd-07_grand_.jpg)
+[![](/media/archive/2021/f8b16cedb14b9fb011d6f5a3.webp)](/media/archive/2021/original-e494f46f9dc4ff3415ef7346.webp)
 
-[![](/media/archive/2021/5e74040826fad64a85c3dd2d.webp)](https://www.freelug.org/IMG/jpg/xd-08_grand_.jpg)
+[![](/media/archive/2021/5e74040826fad64a85c3dd2d.webp)](/media/archive/2021/original-8560471f9db37afcf5eeba80.webp)
 
 * * *
 
@@ -81,19 +81,19 @@ Et toi comment serais-tu ?
 
 Les membres du GFC ont aménagé cette terre hostile pour attendre le prochain Afol day, le seul jour autorisant le voyage à travers les briques temporelles. Bloqués à cet âge de pierre, ils ont agrémenté leur camp avec un jacuzzi volcanique tout confort, un jardin potager expérimental, des batteries solaires, des lanternes, une girouette, etc. Perché en hauteur, un message de paix appelle le voisinage éventuel à suivre la voie de Billund. Mais il faut encore cohabiter avec la faune locale et ses habitudes : les coassements des grenouilles de la mare de cristal rose, les déjections du bébé Ankylosaurus sur l’allée du camp, les déambulations des singes à la recherche de briques perdues.
 
-[![](/media/archive/2021/8358eb743f9256a897396d24.webp)](https://www.freelug.org/IMG/jpg/wr-01-2.jpg)
+[![](/media/archive/2021/8358eb743f9256a897396d24.webp)](/media/archive/2021/original-2291875af197fdd453257670.webp)
 
-[![](/media/archive/2021/28ed6e5f7e3d5b158762f75d.webp)](https://www.freelug.org/IMG/jpg/wr-02-2.jpg)
+[![](/media/archive/2021/28ed6e5f7e3d5b158762f75d.webp)](/media/archive/2021/original-7b29a41c3ccd8899e0fee620.webp)
 
-[![](/media/archive/2021/080abd955b1d9302f9b00877.webp)](https://www.freelug.org/IMG/jpg/wr-03-2.jpg)
+[![](/media/archive/2021/080abd955b1d9302f9b00877.webp)](/media/archive/2021/original-f7e4d9fbc0145a83ca1faf9a.webp)
 
-[![](/media/archive/2021/73db82f67948194dbf2abfa8.webp)](https://www.freelug.org/IMG/jpg/wr-04-2.jpg)
+[![](/media/archive/2021/73db82f67948194dbf2abfa8.webp)](/media/archive/2021/original-5ac10f68729566c892c54362.webp)
 
-[![](/media/archive/2021/183995b9de02a359c38d45e8.webp)](https://www.freelug.org/IMG/jpg/wr-05-2.jpg)
+[![](/media/archive/2021/183995b9de02a359c38d45e8.webp)](/media/archive/2021/original-b6de02854ed68b3c930a5c2a.webp)
 
-[![](/media/archive/2021/32f35872b1535f6339b1c591.webp)](https://www.freelug.org/IMG/jpg/wr-06.jpg)
+[![](/media/archive/2021/32f35872b1535f6339b1c591.webp)](/media/archive/2021/original-935313e1ecc4b459b76743b5.webp)
 
-[![](/media/archive/2021/a4521b4e367781c5f8121cdf.webp)](https://www.freelug.org/IMG/jpg/wr-07.jpg)
+[![](/media/archive/2021/a4521b4e367781c5f8121cdf.webp)](/media/archive/2021/original-7ea0bdeb117ef0e7423710fb.webp)
 
 * * *
 
@@ -123,42 +123,42 @@ Luke Ego, membre de l’ADU : Afol’s Designs from the Universe (ex GFC) n’e
 _Point de règlement non respecté : La création dépasse sur 3 coté donc ne peut pas rentrer dans un format de 64 x 32_  
 John ne pensais pas retrouver des dinosaures en arrivant sur cette île déserte. Malheureusement ce dernier a eu raison de lui et continu sa recherche de proies pour se nourrir et rester en vie. Ce que John n’a pas su faire visiblement.
 
-[![](/media/archive/2021/ee305cf3d3e1090408f6776e.webp)](https://www.freelug.org/IMG/jpg/cm-01_grand_-2.jpg)
+[![](/media/archive/2021/ee305cf3d3e1090408f6776e.webp)](/media/archive/2021/original-a548d960819aed4a4cb570c2.webp)
 
-[![](/media/archive/2021/a954f0597f9b2b051be800a3.webp)](https://www.freelug.org/IMG/jpg/cm-02_grand_-2.jpg)
+[![](/media/archive/2021/a954f0597f9b2b051be800a3.webp)](/media/archive/2021/original-cc6e3ce56d53a5e8304778fc.webp)
 
-[![](/media/archive/2021/489cd8f74149b5e02b030f42.webp)](https://www.freelug.org/IMG/jpg/cm-03_grand_.jpg)
+[![](/media/archive/2021/489cd8f74149b5e02b030f42.webp)](/media/archive/2021/original-1f580f8418a9472bc3a8935d.webp)
 
-[![](/media/archive/2021/f68f280b2276ce6e443f187f.webp)](https://www.freelug.org/IMG/jpg/cm-04_grand_.jpg)
+[![](/media/archive/2021/f68f280b2276ce6e443f187f.webp)](/media/archive/2021/original-5826626ce863deda6976b92b.webp)
 
-[![](/media/archive/2021/c7f05346c8e2378c7bd9eed7.webp)](https://www.freelug.org/IMG/jpg/cm-05_grand_.jpg)
+[![](/media/archive/2021/c7f05346c8e2378c7bd9eed7.webp)](/media/archive/2021/original-76f49a5dbe4df7296a577398.webp)
 
-[![](/media/archive/2021/6a62f5247656cd6810f86da1.webp)](https://www.freelug.org/IMG/jpg/cm-06_grand_.jpg)
+[![](/media/archive/2021/6a62f5247656cd6810f86da1.webp)](/media/archive/2021/original-2b691f787d0b6b53dd6576d1.webp)
 
-[![](/media/archive/2021/b832fe6d781716733afa5b25.webp)](https://www.freelug.org/IMG/jpg/cm-07_grand_.jpg)
+[![](/media/archive/2021/b832fe6d781716733afa5b25.webp)](/media/archive/2021/original-2aee7331c94830f6d1f95059.webp)
 
-[![](/media/archive/2021/6910ddeb31cc716e1186c36b.webp)](https://www.freelug.org/IMG/jpg/cm-08_grand_.jpg)
+[![](/media/archive/2021/6910ddeb31cc716e1186c36b.webp)](/media/archive/2021/original-205c7e73fc1fc15f850f5053.webp)
 
 * * *
 
 **06 - Laurent C. - sans titre**  
 _Point de règlement non respecté : Pas de titre, pas de description, plus de 8 photos envoyées et très limite sur le timing de réception des dernières photos_
 
-[![](/media/archive/2021/3cab18dd5ac05de149a9999d.webp)](https://www.freelug.org/IMG/jpg/lc-01_grand_-2.jpg)
+[![](/media/archive/2021/3cab18dd5ac05de149a9999d.webp)](/media/archive/2021/original-5f2264d2b4d43ec5ff5c9faf.webp)
 
-[![](/media/archive/2021/c30eca9424cdd66ed4f67a7a.webp)](https://www.freelug.org/IMG/jpg/lc-02_grand_-2.jpg)
+[![](/media/archive/2021/c30eca9424cdd66ed4f67a7a.webp)](/media/archive/2021/original-f5ebbc11825f86f7353a0d06.webp)
 
-[![](/media/archive/2021/6f611e9241c0bb71d7f6b904.webp)](https://www.freelug.org/IMG/jpg/lc-03_grand_.jpg)
+[![](/media/archive/2021/6f611e9241c0bb71d7f6b904.webp)](/media/archive/2021/original-a85f0ef9429f80118f8f61bd.webp)
 
-[![](/media/archive/2021/78105fd4f7d3a8aa77b20aaf.webp)](https://www.freelug.org/IMG/jpg/lc-04_grand_.jpg)
+[![](/media/archive/2021/78105fd4f7d3a8aa77b20aaf.webp)](/media/archive/2021/original-70e6026d6619812e705e3d35.webp)
 
-[![](/media/archive/2021/62076a8ba69b36f9dd7a382c.webp)](https://www.freelug.org/IMG/jpg/lc-05_grand_.jpg)
+[![](/media/archive/2021/62076a8ba69b36f9dd7a382c.webp)](/media/archive/2021/original-50f4b6d7c6e2b8e7bf283999.webp)
 
-[![](/media/archive/2021/1375b3fda7b8b21c062d9445.webp)](https://www.freelug.org/IMG/jpg/lc-06_grand_.jpg)
+[![](/media/archive/2021/1375b3fda7b8b21c062d9445.webp)](/media/archive/2021/original-12a5da09182f78eb75e4e39d.webp)
 
-[![](/media/archive/2021/4bec10d5f3c2c1225f0527ca.webp)](https://www.freelug.org/IMG/jpg/lc-07_grand_.jpg)
+[![](/media/archive/2021/4bec10d5f3c2c1225f0527ca.webp)](/media/archive/2021/original-48b285607d95bec464c07fd8.webp)
 
-[![](/media/archive/2021/7d0121f059155b866a4cf2fe.webp)](https://www.freelug.org/IMG/jpg/lc-08_grand_.jpg)
+[![](/media/archive/2021/7d0121f059155b866a4cf2fe.webp)](/media/archive/2021/original-cd8f05b47c045cd381a3e8b2.webp)
 
 * * *
 

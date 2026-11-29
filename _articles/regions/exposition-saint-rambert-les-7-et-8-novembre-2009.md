@@ -31,7 +31,7 @@ Nous disposons d’un grand espace permettant beaucoup de possibilités (environ
 **–** Bourse d’échange le dimanche matin à partir de 10h  
 **–** Entrée : 4 euros, gratuit pour les -12 ans accompagnés
 
-[![](/media/archive/2009/e69c1ca9269e1f5e2a81bf76.webp)](https://www.freelug.org/IMG/jpg/StRambert2009_Aff.jpg)
+[![](/media/archive/2009/e69c1ca9269e1f5e2a81bf76.webp)](/media/archive/2009/original-1f1859b2667f3197460ba686.webp)
 
 Pour les membres souhaitant exposer, [une page Wiki est à votre disposition](http://wiki.freelug.org/tiki-index.php?page=Saint+Rambert+2009).
 

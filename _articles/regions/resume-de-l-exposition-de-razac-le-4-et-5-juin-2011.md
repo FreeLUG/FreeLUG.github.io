@@ -18,19 +18,19 @@ Le thème était de " la terre à la lune ".
 
 La mise en place avec Erik en haut à gauche , Pascal au milieu en bas et lesgoss en haut à droite
 
-[![](/media/archive/2011/6452ede416518e99bc53b89e.webp)](https://www.freelug.org/IMG/jpg/IMGP0438.jpg)
+[![](/media/archive/2011/6452ede416518e99bc53b89e.webp)](/media/archive/2011/original-d1f3db48f8121907795802ac.webp)
 
 Et bien entendu , Julien en train de téléphoner à sa douce et tendre Julie...
 
-[![](/media/archive/2011/8b018b6be31ced7fc6c5d017.webp)](https://www.freelug.org/IMG/jpg/IMGP0435.jpg)
+[![](/media/archive/2011/8b018b6be31ced7fc6c5d017.webp)](/media/archive/2011/original-0cf61d5be92ae540b925e984.webp)
 
 Notre Lydie spécialiste Star Wars...
 
-[![](/media/archive/2011/186c87b62f591995d4f24baf.webp)](https://www.freelug.org/IMG/jpg/IMGP0723.jpg)
+[![](/media/archive/2011/186c87b62f591995d4f24baf.webp)](/media/archive/2011/original-b58f0d5cdeb6cfc51994e2ef.webp)
 
 Notre "attachée commerciale", Julie qui a distribué des catalogues tout le week end pour le plus grand plaisir des enfants...
 
-[![](/media/archive/2011/8328e9f4c04cdd2c2eb993e8.webp)](https://www.freelug.org/IMG/jpg/IMGP0730.jpg)
+[![](/media/archive/2011/8328e9f4c04cdd2c2eb993e8.webp)](/media/archive/2011/original-00e29c0c8d730d127a7108b5.webp)
 
 Notre équipe au complet, lesgoss, Julien, Julie, Pascal, Erik et Lydie...
 

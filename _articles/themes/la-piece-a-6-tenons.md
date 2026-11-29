@@ -20,7 +20,7 @@ La Pièce 6 tenons est apparue en 1955 :
 
 **brick 1 x 6 sans tubes**
 
-A ne pas confondre avec le [Sixstuds](https://www.freelug.org/spip.php?auteur24) né lui en 1972 :
+A ne pas confondre avec le [Sixstuds](/auteurs/24/) né lui en 1972 :
 
 ![](/media/archive/2011/d058b2e2d1802b5660b2567c.webp)
 

@@ -54,7 +54,7 @@ Prenons une célèbre locomotive, une belle américaine, la **141R** pour ne pas
 
 Nous obtenons une reproduction LEGO® qui pourrait avoir une largeur de 9 **T**enons, la vapeur avec ses pistons étant un peu plus large 3m 05 que les locomotives modernes 2m80 (8 **T**enons).
 
-[![](/media/archive/2006/6948dd74b23d394e2c7993fe.webp)](https://www.freelug.org/IMG/jpg/141R_grille2.jpg)
+[![](/media/archive/2006/6948dd74b23d394e2c7993fe.webp)](/media/archive/2006/original-444961860dce85c4d9ec2921.webp)
 
 Et une longueur de 68 **T**enons = Locomotive + Tender
 

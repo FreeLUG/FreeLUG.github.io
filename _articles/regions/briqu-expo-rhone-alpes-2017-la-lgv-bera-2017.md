@@ -81,7 +81,7 @@ C’était ma première participation à une Briqu’Expo et ce ne sera certaine
 
 Étonnamment c’est sans stress que j’ai choisi d’occuper la boucle droite de la LGV. C’est pourtant celle où il y a le plus de crash de train. Mais j’avais un robot protecteur comme barrière de défense de mon astrocochon et d’une version compacte de ma base spatiale "Classic Space". Alors même pas peur !
 
-[![](/media/archive/2017/a788f0b9f6c5ab69f009fee9.webp)](https://www.freelug.org/IMG/jpg/20170901_182043.jpg)
+[![](/media/archive/2017/a788f0b9f6c5ab69f009fee9.webp)](/media/archive/2017/original-0f850748cb997a5f4909633c.webp)
 
 Je ne garde que de bons souvenirs de cette exposition, appelée à se développer et s’améliorer lors des prochaines éditions. Que ce soit au niveau de la qualité des créations présentées, de l’implication et de l’efficacité de l’équipe organisatrice et des fabuleux bénévoles, ainsi que de la possibilité de rencontrer d’autres AFOL, certains venant de loin, ce fut une belle réussite. J’ai passé un excellent week-end.
 

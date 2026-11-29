@@ -49,7 +49,7 @@ De plus, à partir de 125 euros d’achat (en produit SW), le set de l’attaque
 
 **Le set exclusif offert**
 
-[![](/media/archive/2016/8368d23afe6915511f376e6e.webp)](https://www.freelug.org/IMG/jpg/SetSpaceWormWeb.jpg)
+[![](/media/archive/2016/8368d23afe6915511f376e6e.webp)](/media/archive/2016/original-e0b873c9ab42e53933db438d.webp)
 
 Le set est en édition très limité (3500 sets), LEGO a prévu un contrôle très étroit pour qu’il ne soit pas distribué plus de sets que de participants (un seul passage en caisse). Allons-nous assister à des reventes à des tarifs cosmiques de ce set très exclusif ? [^1]
 
@@ -59,7 +59,7 @@ Nous avons par ailleurs reçu un poster original (non plié en quatre - dédicac
 
 **Le poster offert**
 
-[![](/media/archive/2016/c9410dc6544d5666c00a8be7.webp)](https://www.freelug.org/IMG/jpg/PosterWeb.jpg)
+[![](/media/archive/2016/c9410dc6544d5666c00a8be7.webp)](/media/archive/2016/original-a4527e0c92c1d756724e317f.webp)
 
 Je rajouterai qu’au delà des "goodies", cette heure passée en compagnie de fans fut très agréable et qu’elle m’a permis de retrouver des têtes connues mais aussi de faire connaissance, avec un très grand plaisir, des "petits nouveaux".
 

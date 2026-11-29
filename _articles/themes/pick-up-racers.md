@@ -24,12 +24,12 @@ Pour le deuxième point, je me suis arrêté juste à temps car j’avais bien d
 
 C’est donc après plusieurs reconstructions et quelques modifications que j’en suis arrivé à ça :
 
-[![](/media/archive/2015/b436f108acb2a5c671c0a86d.webp)](https://www.freelug.org/IMG/jpg/Photo_13_.jpg)
+[![](/media/archive/2015/b436f108acb2a5c671c0a86d.webp)](/media/archive/2015/original-cbaa0e391ed418b4ea1a5ade.webp)
 
 J’ai bien l’aspect Pick Up comme je le voulais même s’il n’y a pas de capot. J’ai réussi à placer un bon V10 dans la benne, ne m’en demandez pas trop sur ses caractéristiques... La cabine est à l’avant avec une vitre bien profilée. J’ai voulu faire en sorte que l’arrière s’ouvre, mais ça devenait compliqué en pièces et un peu dénudé. Alors tant pis, on est en course. Il manquait plus qu’à présenter le bolide en course, lors de l’exposition.
 
 Il a fait très bonne figure au milieu des autres constructions et je remercie le jury pour leur choix. Il a fini deuxième derrière un très beau rod. Ce qui est fou c’est qu’ils ne sont pas en tête sur la photo !
 
-[![](/media/archive/2015/c8ee5d0c80b8aaa9b475e141.webp)](https://www.freelug.org/IMG/jpg/Photo_101_.jpg)
+[![](/media/archive/2015/c8ee5d0c80b8aaa9b475e141.webp)](/media/archive/2015/original-9eec4703a82297028d22ce72.webp)
 
 [Sa galerie pour plus de photos](http://photos.freelug.org/main.php/v/JAC/Concour/Diemoz2015/)

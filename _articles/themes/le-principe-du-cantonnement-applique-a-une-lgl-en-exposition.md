@@ -74,7 +74,7 @@ La solution consiste en (1) modifier la rame en remplaçant les boggies moteurs 
 
 L’exposition Festi’briques 2010 bis nous a donné l’occasion de mettre cette belle théorie en pratique puisqu’une surface de 3m80 par 10m y était réservée pour y exposer du "train". C’est donc une ébauche de Ligne de Grande Longueur développant 24 mètres qui a été installée en forme de cacahouète avec des virages d’un diamètre de 3m70 construits à l’aide de rails droits légèrement désorientés (cf article dans Railbricks 1 et un [précédent article sur FreeLUG](/articles/une-ligne-moyenne-vitesse-pour-la-mise-au-point-des-trains-pour-la-lgv2/)). Elle consiste en 9 cantons de 21 rails droits chacun ayant chacun son alimentation.
 
-[![](/media/archive/2010/553cf3a2a00f64ce62ff753d.webp)](https://www.freelug.org/IMG/jpg/schema_electrique_lgl_large.jpg)
+[![](/media/archive/2010/553cf3a2a00f64ce62ff753d.webp)](/media/archive/2010/original-4e1109077e0d124f5656ffcc.webp)
 
 **Schéma électrique de la LGL**
 

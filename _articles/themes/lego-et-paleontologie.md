@@ -190,7 +190,7 @@ Pour être complet rappelons aussi ces produits confidentiels :
 
 Rien de parfait dans toutes ces gammes. Ma préférence va à la plus réaliste et qui offre le plus de possibilité, je veux parler de la gamme "Dinosaurs" qui malheureusement n’a pas rencontré de succès. La solution consiste très certainement à mélanger les éléments disponibles comme dans cette [re-création de l’univers de Jurassic Park](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=264180) par Eccohawk.
 
-[![](/media/archive/2007/a57acf2aaa34dc636184231c.webp)](https://www.freelug.org/IMG/jpg/bwjurassicpark1426.jpg)
+[![](/media/archive/2007/a57acf2aaa34dc636184231c.webp)](/media/archive/2007/original-be3b875e2ce2f007e8e9e789.webp)
 
 ## Crédits photographiques
 

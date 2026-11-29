@@ -39,7 +39,7 @@ L’astuce consiste juste à relier les deux inverseurs de polarité avec le bon
 
 Voici le montage que je vous propose :
 
-[![](/media/archive/2006/931e7483b600c8f995c3fa80.webp)](https://www.freelug.org/IMG/jpg/feux_train_switch1.jpg)
+[![](/media/archive/2006/931e7483b600c8f995c3fa80.webp)](/media/archive/2006/original-4ba5c95a5591635690df6e52.webp)
 
 **Attention** à l’étape 6, il faut emboiter les engrenages dans une certaines position : Basculez l’inverseur du haut sur le rouge, et celui du bas sur la zone morte, puis emboitez l’inverseur du haut sur son support. Ensuite vérifiez qu’en basculant l’inverseur du haut sur le vert celui du bas fait contact, et qu’en ramenant celui du haut sur le rouge, celui du bas retourne en zone morte.
 

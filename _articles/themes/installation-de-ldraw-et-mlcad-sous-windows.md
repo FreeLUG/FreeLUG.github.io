@@ -2,17 +2,20 @@
 title: "Installation de Ldraw et MLCAD sous Windows"
 permalink: "/articles/installation-de-ldraw-et-mlcad-sous-windows/"
 section: "/themes/cad/"
-published_at: "2004-08-20T21:29:18Z"
-authors: [ "Marc" ]
+published_at: "2026-11-29T12:41:06Z"
+authors: [ "Marc", "Laurent Ellerbach" ]
 description: "Installation de MLCAD sous Windows (instructions tirées du site www.ldraw.org"
 source_id: 132
 source_url: "https://www.freelug.org/spip.php?article132"
+archive_notice: false
 ---
+
+> **Archive historique**, publiée à l’origine le 20 août 2004. Cette méthode et ses installateurs sont obsolètes : ne suivez pas les étapes ci-dessous. Consultez le [guide actuel d’installation de LDraw](/articles/installer-ldraw-et-un-editeur/) à la place.
 
 Installation de MLCAD sous Windows (instructions tirées du site [www.ldraw.org](http://www.ldraw.org/)
 
 **Etape 1 :**  
-Télécharger [ldraw027.exe](http://www.ldraw.org/download/start/win/step1.shtml) et [complete.exe](http://www.ldraw.org/library/updates/)
+Télécharger `ldraw027.exe` et `complete.exe`.
 
 **Etape 2 :**  
 Pour les installations et pour une question de commodité, je crée un répertoire ...\\lego où je retrouve tous les programmes qui concernent les briques Lego®.

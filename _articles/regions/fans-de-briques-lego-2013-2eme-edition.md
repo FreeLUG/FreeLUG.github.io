@@ -20,7 +20,7 @@ source_id: 1757
 source_url: "https://www.freelug.org/spip.php?article1757"
 ---
 
-[![](/media/archive/2014/cd5e5900fb7c36bfb75a1116.webp)](https://www.freelug.org/IMG/jpg/banniere.jpg)
+[![](/media/archive/2014/cd5e5900fb7c36bfb75a1116.webp)](/media/archive/2014/original-c8ae707dde2d7e8b583d5fe2.webp)
 
 Toute l’équipe de Fans de Briques LEGO s’est donc mis en tête de signer pour une deuxième édition.  
 Tout de suite une évidence s’impose : Quel site va pouvoir nous accueillir et nous permettre de recevoir nos 5000 visiteurs ?
@@ -56,11 +56,11 @@ Seront présents également Sophie’s store (épicerie fine anglo-saxone) ainsi
 Nous ont également rejoints comme sponsors la mutuelle MCD, et le cinéma Gaumont Talence qui nous a offert 100 tickets que nous avons fait gagner à notre public.  
 Même Warner a joué le jeu, en effet l’expo se déroulant quelques mois avant la sortie au cinéma du film "LEGO, la grande aventure" nous avons la joie et la surprise d’avoir avant tout le monde, le photo-box du film qui a rencontré un vif succès auprès du public.
 
-[![](/media/archive/2014/35bb6355b9bad8b4765c09a8.webp)](https://www.freelug.org/IMG/jpg/EDE_2022.jpg)
+[![](/media/archive/2014/35bb6355b9bad8b4765c09a8.webp)](/media/archive/2014/original-ff10b997f74512005fdf0755.webp)
 
 A propos de photos, une autre animation qui a eu beaucoup de succès était notre mascotte Briky, qui a passé son week-end à prendre la pose avec les enfants et parfois même les adultes.
 
-[![](/media/archive/2014/a6089698db421ff0c52449bc.webp)](https://www.freelug.org/IMG/jpg/EDE_2750.jpg)
+[![](/media/archive/2014/a6089698db421ff0c52449bc.webp)](/media/archive/2014/original-641bbf9b80e85ab9930b365e.webp)
 
 Nous ouvrons donc dès le vendredi soir pour une nocturne et ce sont 400 personnes qui profitent de la soirée pour visiter les stands mis en place par notre joyeuse bande d’Afols (ou en cours de montage, pas vrai Mick !).  
 Après une première nuit de repos, nous repartons d’attaque le samedi matin et comme l’année précédente nous sommes rapidement assaillis par les visiteurs.  
@@ -71,39 +71,39 @@ Nous fermons le dimanche fatigués mais heureux avec au compteur plus de 10.000 
 
 Tout au long du week-end c’est une foule ininterrompue de fans de LEGO qui se sont succédé pour venir voir de superbes créations mais aussi et surtout s’amuser et jouer ! Nous avons offerts de nombreux lots sous forme de différents jeux, dont notamment le jeu de "cherche la brique".
 
-[![](/media/archive/2014/fe5f6a6ae1ba49dda6d18612.webp)](https://www.freelug.org/IMG/jpg/EDE_3263.jpg)
+[![](/media/archive/2014/fe5f6a6ae1ba49dda6d18612.webp)](/media/archive/2014/original-675687934d854a9683029592.webp)
 
 _Au "pays" des LEGO, il n’y a pas que les enfants qui jouent !_
 
 Quelques photos de vue d’ensemble (photos de Gwelego), suivies des créations liées au thème des monuments girondins (photos par Gontran Ducelier MHB) :
 
-[![](/media/archive/2014/de3ecef299e2576b0a660ae6.webp)](https://www.freelug.org/IMG/jpg/DSC00163_FILEminimizer_.jpg)
+[![](/media/archive/2014/de3ecef299e2576b0a660ae6.webp)](/media/archive/2014/original-6cb2727933316d02e08ff378.webp)
 
-[![](/media/archive/2014/a020b86a4f0167c24f7e857e.webp)](https://www.freelug.org/IMG/jpg/DSC00164_FILEminimizer_.jpg)
+[![](/media/archive/2014/a020b86a4f0167c24f7e857e.webp)](/media/archive/2014/original-2a670009a9829e2d8aa73fe1.webp)
 
-[![](/media/archive/2014/1a97f743e1635c3257fa212d.webp)](https://www.freelug.org/IMG/jpg/DSC00165_FILEminimizer_.jpg)
+[![](/media/archive/2014/1a97f743e1635c3257fa212d.webp)](/media/archive/2014/original-c3442e2624f63c20b268a643.webp)
 
-[![](/media/archive/2014/f244c1ebf07c0aa3bc3ae8f1.webp)](https://www.freelug.org/IMG/jpg/DSC00166_FILEminimizer_.jpg)
+[![](/media/archive/2014/f244c1ebf07c0aa3bc3ae8f1.webp)](/media/archive/2014/original-e090718d30e92cae13b1924e.webp)
 
-[![](/media/archive/2014/e556afe33831b9698c70efb4.webp)](https://www.freelug.org/IMG/jpg/DSC00167_FILEminimizer_.jpg)
+[![](/media/archive/2014/e556afe33831b9698c70efb4.webp)](/media/archive/2014/original-f1a0998d4197c5178d93a6e3.webp)
 
-[![](/media/archive/2014/7cff2803aab3bc589801345b.webp)](https://www.freelug.org/IMG/jpg/DSC00103_FILEminimizer_.jpg)
+[![](/media/archive/2014/7cff2803aab3bc589801345b.webp)](/media/archive/2014/original-5f2dcc61ecd57f0c07f236f1.webp)
 
 _Notre "voiture de fonction" que Gwenaël a adoré_
 
-[![](/media/archive/2014/f924154817b66e6811a40b26.webp)](https://www.freelug.org/IMG/jpg/MHB_0072.jpg)
+[![](/media/archive/2014/f924154817b66e6811a40b26.webp)](/media/archive/2014/original-2eccca0b7e9a96f14889289e.webp)
 
 _Un vignoble en plein vendange_
 
-[![](/media/archive/2014/a9432d8a94b4ac5b5a83ef05.webp)](https://www.freelug.org/IMG/jpg/MHB_0152.jpg)
+[![](/media/archive/2014/a9432d8a94b4ac5b5a83ef05.webp)](/media/archive/2014/original-bde839ffda567b7b5c4bb8e3.webp)
 
 _Le Grand Théâtre de Bordeaux_
 
-[![](/media/archive/2014/b6aa843872676f6af1aea391.webp)](https://www.freelug.org/IMG/jpg/MHB_0223.jpg)
+[![](/media/archive/2014/b6aa843872676f6af1aea391.webp)](/media/archive/2014/original-faff3b9eb38808ac304eaccd.webp)
 
 _Les cabanes tchanquées_
 
-[![](/media/archive/2014/b608cc6d9ea614776e82637d.webp)](https://www.freelug.org/IMG/jpg/tram_bordeaux.jpg)
+[![](/media/archive/2014/b608cc6d9ea614776e82637d.webp)](/media/archive/2014/original-b3063c21817d27529a2c893c.webp)
 
 _Le tramway de Bordeaux_
 
@@ -112,18 +112,18 @@ Je remercie aussi notre public encore plus nombreux et toujours aussi mordu de l
 
 _Et enfin, merci à toi Victor pour avoir créé avec moi cette expo, j’espère que nous allons en faire un véritable rendez-vous du LEGO qui fera référence !_
 
-[![](/media/archive/2014/d8af6112593edd803b2cf0b2.webp)](https://www.freelug.org/IMG/jpg/bonnets_rouges.jpg)
+[![](/media/archive/2014/d8af6112593edd803b2cf0b2.webp)](/media/archive/2014/original-0887080b0828fc03ac945cba.webp)
 
 * * *
 
-[![](/media/archive/2014/7d34ea0b8b18f314a69d6766.webp)](https://www.freelug.org/IMG/jpg/EDE_3286.jpg)
+[![](/media/archive/2014/7d34ea0b8b18f314a69d6766.webp)](/media/archive/2014/original-b8dd6486a14f2120e7e2acd2.webp)
 
 **Erik Amzallag "Brickerik"**  
 "Si, si c’est bien lui caché derrière la mosaïque !"
 
 * * *
 
-[![](/media/archive/2014/cc21e8019714e52e7406e6db.webp)](https://www.freelug.org/IMG/jpg/20131123_090842-1.jpg)
+[![](/media/archive/2014/cc21e8019714e52e7406e6db.webp)](/media/archive/2014/original-d103929f45a70fa59ec85904.webp)
 
 _Daniela Drost et Maryline Cassutti (en tablier)_
 
@@ -136,13 +136,13 @@ Ce fut avec un grand plaisir que j’ai répondu à l’invitation de Christophe
 Pour l’occasion nous avions le "building event" consistant à faire construire au public une fusée géante (reproduction à l’échelle x6 d’un petit modèle représentant Ariane).  
 Nous avions aussi emprunté le matériel de Simon Pinta pour réaliser une mosaïque géante représentant la place de la bourse de Bordeaux.
 
-[![](/media/archive/2014/c5b29f0d45562cca3bb6078c.webp)](https://www.freelug.org/IMG/jpg/2013-11-24-1066-2.jpg)
+[![](/media/archive/2014/c5b29f0d45562cca3bb6078c.webp)](/media/archive/2014/original-510bc131b694145f63bb006b.webp)
 
 **La mosaïque de la Place de la Bourse de Bordeaux**
 
 J’en ai profité pour amener mon immeuble, qui commence à avoir pas mal fait le tour de la France !
 
-[![](/media/archive/2014/212d6da129cb197c4c2a1983.webp)](https://www.freelug.org/IMG/jpg/100_7954.jpg)
+[![](/media/archive/2014/212d6da129cb197c4c2a1983.webp)](/media/archive/2014/original-9e147b55c662e7c10f3c3568.webp)
 
 **Photo de ma tour faite par Nicolas "JyL" Rigolini**
 
@@ -174,25 +174,25 @@ Pour notre part ce fut une première ; …et quelle première !
 On regrette presque de n’avoir voir pas sauté le pas plus tôt, tellement on s’est éclaté. (dans tout les sens du terme lol !)  
 Voilà tout est prêt … y a plus qu’à charger ………. Allez c’est parti.
 
-[![](/media/archive/2014/cf02e0e6176e1c6aa5625fe5.webp)](https://www.freelug.org/IMG/jpg/20131121_190001.jpg)
+[![](/media/archive/2014/cf02e0e6176e1c6aa5625fe5.webp)](/media/archive/2014/original-46688aee02317ce23c4bdb40.webp)
 
 _Vendredi 6h30 on charge dans les 2 voitures_
 
 Montage de 9h30 à 19h et oui ….c’est long pour arriver à ceci.. 13 m2 de diorama ….. MERCI aussi à Pierre "Tribolego" qui dès le samedi nous a prêté sa super tour qui a fait sensation !!
 
-[![](/media/archive/2014/f5701d95ed4ff871a0042c23.webp)](https://www.freelug.org/IMG/jpg/DSCN3194.jpg)
+[![](/media/archive/2014/f5701d95ed4ff871a0042c23.webp)](/media/archive/2014/original-89ba5c6a7d134e0e0f2fb8b1.webp)
 
 Mais à l’ouverture de la nocturne 19H, ils nous manquaient tout de même les arbres et les fleurs… merci sylvain pour ton aide.
 
-[![](/media/archive/2014/fc061c7b01f5d60715200d33.jpg)](https://www.freelug.org/IMG/jpg/1453479_10201673091523145_792430062_n.jpg)
+[![](/media/archive/2014/fc061c7b01f5d60715200d33.jpg)](/media/archive/2014/original-ce3bce1eb74d924dab0b155a.webp)
 
 _Petite reproduction de la tribune présidentielle du Stade Chaban Delmas_
 
-[![](/media/archive/2014/81bb029976d83c9a64629d7e.webp)](https://www.freelug.org/IMG/jpg/DSCN3207.jpg)
+[![](/media/archive/2014/81bb029976d83c9a64629d7e.webp)](/media/archive/2014/original-17a64bb11aaf60c07054783e.webp)
 
 _Un récapitulatif du centre d’entrainement des Girondins de Bordeaux_
 
-[![](/media/archive/2014/a8b4f18458ed50d3084bb362.webp)](https://www.freelug.org/IMG/jpg/DSCN3200.jpg)
+[![](/media/archive/2014/a8b4f18458ed50d3084bb362.webp)](/media/archive/2014/original-ade8d2153730e57a89a54c88.webp)
 
 _Une partie du convoi terrien de l’A380 (Langon-Toulouse)_
 
@@ -200,7 +200,7 @@ Nous sommes ravis d’avoir pu donner du plaisir aux visiteurs, d’avoir pu par
 De voir tous ses yeux qui brillent sur tous les dioramas… Quel bonheur !!  
 3 jours de pur bonheur avec une ambiance merveilleuse. On a bien rigolé.
 
-[![](/media/archive/2014/eaeb11bfe4e38b6a0c481d8e.webp)](https://www.freelug.org/IMG/jpg/20131123_162225.jpg)
+[![](/media/archive/2014/eaeb11bfe4e38b6a0c481d8e.webp)](/media/archive/2014/original-6f79b0afc11f5855d9a746fd.webp)
 
 _n’est-ce pas Loïc... merci pour ton attaque_
 
@@ -237,15 +237,15 @@ Pour imager cette constatation voici deux exemples :
 \-Pour les adultes, devant la dernière FERRARI au budget inaccessible, là aussi seul le regard est satisfait.  
 Donc, opération remues méninges, pour créer un stand interactif, enfin une idée : réaliser un stand de conduite tout terrain avec des zones de franchissements pour faire évoluer un véhicule LEGO 4 X 4 ( MOC camion-citerne feu de forêt sur une base de crawler modifié) .
 
-[![](/media/archive/2014/4dd961cec19d0305607526b9.webp)](https://www.freelug.org/IMG/jpg/EDE_2002.jpg)
+[![](/media/archive/2014/4dd961cec19d0305607526b9.webp)](/media/archive/2014/original-97ffdda3a44acae76ffc6830.webp)
 
 Au travail réalisation du circuit démontable et transportable, des obstacles et des franchissements, essais, modifications et validation par mon chef Christophe « qui est mon fils » .
 
-[![](/media/archive/2014/2c0ebcc1cb083bd821bc6942.webp)](https://www.freelug.org/IMG/jpg/20131015_154810.jpg)
+[![](/media/archive/2014/2c0ebcc1cb083bd821bc6942.webp)](/media/archive/2014/original-31295f9925612095c6669275.webp)
 
 Le jour de vérité arrive enfin le 22 Novembre pour une mise en bouche sur la nocturne, petite période de rodage de l’engin et du bonhomme, pendant que les copains continuent à monter les stands en présence du public.
 
-[![](/media/archive/2014/7cd9b52fd79c123010773f69.webp)](https://www.freelug.org/IMG/jpg/DSC00044_FILEminimizer_.jpg)
+[![](/media/archive/2014/7cd9b52fd79c123010773f69.webp)](/media/archive/2014/original-a8cbba36c39af3fbc8535801.webp)
 
 Les premiers stagiaires en conduite tout terrain prennent possession du stand, celui ci a l’air de plaire, 22h30 fin de la journée vite au lit.  
 Le lendemain samedi 23, ouverture du salon à 10h00, dehors déjà la file d’attente du public se constitue, ce qui laisse présager d’un certain succès de la manifestation.  
@@ -253,14 +253,14 @@ En route pour la journée que je suppose animée mais cool, erreur le stand est 
 Les enfants s’accaparent de la bête, du circuit ainsi que de l’animateur. Vers 15h00, je décide de suspendre momentanément l’activité pour me restaurer, un sandwich pris sur le pouce, en prenant mon café j’espère que les enfants seront partis voir d’autres stands, cela me permettrai de visiter l’expo.  
 Mais non, ils sont patients les bougres, donc changement rapide des piles, remises en état du parcours suite à quelques sorties de routes provoquées par des petits nerveux, l’activité reprend sans arrêt jusqu’à la fermeture.
 
-[![](/media/archive/2014/66e1bc684d5df0931309a44e.webp)](https://www.freelug.org/IMG/jpg/EDE_2014.jpg)
+[![](/media/archive/2014/66e1bc684d5df0931309a44e.webp)](/media/archive/2014/original-18d572023b3d6cf5ff901459.webp)
 
 De retour le dimanche matin 24 pour l’ouverture du salon, un petit déjeuner copieux est nécessaire, la journée risque d’être longue.
 
 Vers 10h00 démarrage en douceur, c’est bon signe, je me dis que la journée devrait être plus calme, car le dimanche = grasse matinée, petit tour au marché et repas de famille, suivi d’une sieste.  
 La suite est plus compliquée, il est 11h00 et déjà les bambins prennent la file d’attente pour un seul tour de circuit, je dois faire la police car certains sont déjà passé le samedi, mais vu le nombre d’enfants impossible de les reconnaître tous, enfin cela fait partie du jeu.
 
-[![](/media/archive/2014/eefb1e123479acf9bf4734f2.webp)](https://www.freelug.org/IMG/jpg/EDE_2170.jpg)
+[![](/media/archive/2014/eefb1e123479acf9bf4734f2.webp)](/media/archive/2014/original-115bab880f13ee920a208f9e.webp)
 
 Devant la maladresse de certains enfants quelques parents un peu trop moqueur se retrouvent aux commandes du véhicule et la c’est le drame ! incapacité pour diriger l’engin, aussi ils repartent la tête basse après avoir était la risée du public.  
 La journée continue et la salle déborde de public, pour ma part j’ai la tête dans le guidon, des courbatures à force d’avoir le dos courbé et les genoux pliés.  
@@ -278,7 +278,7 @@ Signé Étienne le vieux soldat.
 
 * * *
 
-[![](/media/archive/2014/cd416ef8c7e1a6b75328bd2a.webp)](https://www.freelug.org/IMG/jpg/EDE_3143.jpg)
+[![](/media/archive/2014/cd416ef8c7e1a6b75328bd2a.webp)](/media/archive/2014/original-e087a60461391faca769ce32.webp)
 
 **Nicolas Rigolini "JyL"**
 
@@ -296,7 +296,7 @@ et [http://photos.freelug.org/main.php/v/RIGO/Expo+Fans+de+Briques+LEGO+Talence+
 
 * * *
 
-[![](/media/archive/2014/49ed85167947236d3271593b.webp)](https://www.freelug.org/IMG/jpg/EDE_3150.jpg)
+[![](/media/archive/2014/49ed85167947236d3271593b.webp)](/media/archive/2014/original-8d81b80d0fcab11eddf52930.webp)
 
 _David Berland "DGB" / Etienne Makowski "BigLegowski"_
 
@@ -304,19 +304,19 @@ loren ipsum
 
 * * *
 
-[![](/media/archive/2014/925a5664761b7f0fdcfe8997.webp)](https://www.freelug.org/IMG/jpg/EDE_2042.jpg)
+[![](/media/archive/2014/925a5664761b7f0fdcfe8997.webp)](/media/archive/2014/original-92ad06c2c523b66dbd4a97aa.webp)
 
 _Mickael Eymann "Mickbatto"_
 
 * * *
 
-[![](/media/archive/2014/fbe8c2f759f2e76a92e2cdda.webp)](https://www.freelug.org/IMG/jpg/EDE_3147.jpg)
+[![](/media/archive/2014/fbe8c2f759f2e76a92e2cdda.webp)](/media/archive/2014/original-f7d0d6fcb94492a6cea21c03.webp)
 
 _Gwenael Quris "Gwelego"_
 
 * * *
 
-[![](/media/archive/2014/3308c36dd24b44aa934681ac.webp)](https://www.freelug.org/IMG/jpg/EDE_2034.jpg)
+[![](/media/archive/2014/3308c36dd24b44aa934681ac.webp)](/media/archive/2014/original-457926ad42bb29b0558c1e95.webp)
 
 _A gauche : Mr Cazabonne Alain (Maire de Talence) / A droite : Lebian Loïc "Darkheart 3111"_
 
@@ -351,6 +351,6 @@ Et enfin, celui de Bionifigs :
 
 ![](/media/archive/2014/839fc4479fb11fcaf0b137c2.png)
 
-[![](/media/archive/2014/b165715b4559c7d727be3aab.webp)](https://www.freelug.org/IMG/jpg/EDE_3156.jpg)
+[![](/media/archive/2014/b165715b4559c7d727be3aab.webp)](/media/archive/2014/original-b36b04881b51781b8cf3178f.webp)
 
 _La team Bionifgs_

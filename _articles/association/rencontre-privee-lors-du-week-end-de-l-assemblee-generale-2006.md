@@ -15,7 +15,7 @@ En paralèlle de l’assemblée générale qui s’est déroulée le samedi, le 
 
 ## Activités du week-end
 
-[![](/media/archive/2006/309f1b4fa12dbddb7b900483.webp)](https://www.freelug.org/IMG/jpg/dsc_2886.jpg)
+[![](/media/archive/2006/309f1b4fa12dbddb7b900483.webp)](/media/archive/2006/original-ea257333fcfdecb4f31d4b46.webp)
 
 **Photo de groupe !**
 
@@ -31,7 +31,7 @@ Jan Beyer, responsable LEGO de la communauté AFOLs, nous a rendu visite sur les
 
 Il s’est prêté samedi en fin de journée à la traditionnelle session de questions/réponses, à laquelle n’échappent pas les représentants LEGO lors de rencontres AFOLs.
 
-[![](/media/archive/2006/f93012bf089be3be052ed238.webp)](https://www.freelug.org/IMG/jpg/JLB-dscn6223.jpg)
+[![](/media/archive/2006/f93012bf089be3be052ed238.webp)](/media/archive/2006/original-4f33407c88a8dd2a19f53f26.webp)
 
 **Didier, en traducteur, et Jan Beyer**
 
@@ -54,7 +54,7 @@ Le classement final est le suivant :
 | Manu | X | 17,1" | **6,4"** |
 | [Catherine](http://gallery2.freelug.org/main.php/v/JLB/AG2006/JLB-dscn6238.jpg.html) | X | **17,5"** | X |
 
-[![](/media/archive/2006/5049008a27281c5d13a99c84.webp)](https://www.freelug.org/IMG/jpg/JLB-dscn6268.jpg)
+[![](/media/archive/2006/5049008a27281c5d13a99c84.webp)](/media/archive/2006/original-fa583079b282ab3c37fa4e7e.webp)
 
 **Quelques uns des robots**
 

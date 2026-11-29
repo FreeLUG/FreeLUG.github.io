@@ -17,27 +17,27 @@ R3-M2 est un droïde astromech de l’alliance rebelle. Il apparaît dans le fil
 
 Ce polybag est atypique à plus d’un titre, puisqu’il propose le droïde sur un socle, avec une petite carte en plastique en fond, et un pin technic sur le côté, laissant suggérer une déclinaison avec d’autres personnages.
 
-[![](/media/archive/2017/59c991aa82c57248567fb4f0.webp)](https://www.freelug.org/IMG/jpg/DSC00040_Snapseed.jpg)
+[![](/media/archive/2017/59c991aa82c57248567fb4f0.webp)](/media/archive/2017/original-4a3b288975d476624db94879.webp)
 
 Livrée Rogue One pour ce polybag en plastique différent des polybags traditionnels.
 
-[![](/media/archive/2017/23e09924636db6909799c6a7.webp)](https://www.freelug.org/IMG/jpg/DSC00041_Snapseed.jpg)
+[![](/media/archive/2017/23e09924636db6909799c6a7.webp)](/media/archive/2017/original-6f0978c6b7a2b65f711c5a05.webp)
 
 Les pièces qui composent le droïde et son socle sont présentées dans un sachet, à part de la notice de construction, de la plaque de fond et d’un sticker.
 
-[![](/media/archive/2017/b52104539f5b599619a394a6.webp)](https://www.freelug.org/IMG/jpg/DSC00042_Snapseed.jpg)
+[![](/media/archive/2017/b52104539f5b599619a394a6.webp)](/media/archive/2017/original-3992b0f5c2b6ed2fa45e905f.webp)
 
 4 pièces pour le droïde, dont un très beau dôme en trans-black sérigraphié. Le corps du droïde bénéficie lui aussi d’une impression fine et détaillée.
 
-[![](/media/archive/2017/ca0cfd47be0252a2396a9ffb.webp)](https://www.freelug.org/IMG/jpg/DSC00043_Snapseed.jpg)
+[![](/media/archive/2017/ca0cfd47be0252a2396a9ffb.webp)](/media/archive/2017/original-ff5a99fd0139b26095d11591.webp)
 
 La plaque de fond, un décor de base rebelle, avec les logos LEGO® et Star Wars.
 
-[![](/media/archive/2017/78c4d269a9551ff1ad219bbf.webp)](https://www.freelug.org/IMG/jpg/DSC00044_Snapseed.jpg)
+[![](/media/archive/2017/78c4d269a9551ff1ad219bbf.webp)](/media/archive/2017/original-f48e0aa1517f9b0fdbcf1c65.webp)
 
 C’est vite construit, la plaque tient grâce à deux petits axes technic rouge 2L, et est suffisamment rigide pour tenir bien droit.
 
-[![](/media/archive/2017/6d04c86e3802449c82f106ee.webp)](https://www.freelug.org/IMG/jpg/DSC00045_Snapseed.jpg)
+[![](/media/archive/2017/6d04c86e3802449c82f106ee.webp)](/media/archive/2017/original-bbcdc4b5c8b2895b982843f7.webp)
 
 **Conclusion.** L’ensemble est plutôt anecdotique et ne vaut que par la promesse d’une série future que l’on pourra assembler. Qui seront les personnages des futurs polybags ? Tout le monde y va de ses souhaits et espoirs sur la toile.
 

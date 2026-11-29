@@ -19,11 +19,11 @@ Avec la sortie du Blockbuster "Avengers", LEGO s’en est donné à coeur joie, 
 
 Tout d’abord, le contenu de cette boite : 72 pièces dont 3 minifigs.
 
-[![](/media/archive/2012/30db7be4e45f2f63a961791d.webp)](https://www.freelug.org/IMG/jpg/IMG_1885.jpg)
+[![](/media/archive/2012/30db7be4e45f2f63a961791d.webp)](/media/archive/2012/original-d871bafcf4e880094f66af85.webp)
 
 Les deux soldats à la solde de Loki, le grand méchant du film. Ces personnages sont tirés directement du film et n’ont aucun lien avec les comics.
 
-[![](/media/archive/2012/30416be986fdcaed6d1e9aef.webp)](https://www.freelug.org/IMG/jpg/IMG_1886.jpg)
+[![](/media/archive/2012/30416be986fdcaed6d1e9aef.webp)](/media/archive/2012/original-524c44d198cb1d2d291bef5d.webp)
 
 Attardons nous un instant sur LA minifig du Set : Captain America. Pour cela, je vous propose un petit comparatif avec la version du film et une des nombreuses versions du comics :
 

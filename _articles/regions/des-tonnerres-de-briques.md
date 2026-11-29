@@ -22,7 +22,7 @@ Pour ma première exposition en tant qu’organisateur, j’ai fait fort. Deux s
 
 Après acceptation du projet par l’association des commerçants, il a fallu trouver les personnes à exposer avec moi. Je profitais de ma présence à Cholet pour "engager" les derniers récalcitrants.
 
-[![](/media/archive/2012/b3ddf58d3522a7c05c1d0ba3.webp)](https://www.freelug.org/IMG/jpg/TdB1.jpg)
+[![](/media/archive/2012/b3ddf58d3522a7c05c1d0ba3.webp)](/media/archive/2012/original-46cc9e7ae9651e88b1e75d92.webp)
 
 A l’arrivée pas moins de 5 zones la première semaine et 6 la seconde !  
 **–** une zone portuaire avec JM, fidèle à lui même,  
@@ -57,11 +57,11 @@ Un de ses enfants fit le tirage surprise de cette fin d’exposition : quelques
 
 Perdu pour les autres, il faudra revenir !
 
-[![](/media/archive/2012/32b47d5e4b841c05e90c7237.webp)](https://www.freelug.org/IMG/jpg/TdB4.jpg)
+[![](/media/archive/2012/32b47d5e4b841c05e90c7237.webp)](/media/archive/2012/original-e2a4d6bddaeeb89ee390e4da.webp)
 
 L’exposition s’est passée sans réels problèmes - à part le vol du crâne - et le public, très nombreux a été ravi ! Les responsables du magasins nous ont largement félicités et nous offrent la possibilité de réitérer l’expo dès 2014 !
 
-[![](/media/archive/2012/384afb2af69523defe87a7be.webp)](https://www.freelug.org/IMG/jpg/TdB2.jpg)
+[![](/media/archive/2012/384afb2af69523defe87a7be.webp)](/media/archive/2012/original-ff1171d1008fdfdc66e94385.webp)
 
 Donc je tiens à remercier mes exposants : JM, Dom, Ronan, Jac, Damien, Vincent, JF, Séb, Gaëlle, Brigitte, Alain, Christophe, Bruno, Cyril, Roger, et ceux qui m’ont prêté du matériel, Gilles pour les BURP, Pierre pour la tour, et FreeLUG en général pour le prêt de plaques & nappes... Merci au président aussi de s’être déplacé pour le montage !
 
@@ -73,7 +73,7 @@ Bonjour
 
 Suite à l’invitation de Mickaël, j’ai amené, à sa demande, mon célébrissime diorama trains et ferries (bientôt 6 ans d’existence et pas démodé du tout).
 
-[![](/media/archive/2012/408da43450ce89f5fe69a56f.webp)](https://www.freelug.org/IMG/jpg/TdB3.jpg)
+[![](/media/archive/2012/408da43450ce89f5fe69a56f.webp)](/media/archive/2012/original-f9d6639a5c01602d124e9817.webp)
 
 Le montage (dimanche) s’est passé dans de bonnes conditions, je remercie Damien pour son aide précieuse.
 

@@ -92,9 +92,9 @@ Des boulons peuvent êtres utilisés pour assembler les pieds en utilisant les p
 
 **Les plans**
 
-[![](/media/archive/2007/bd67a05a4a6f5e3a77b983ca.webp)](https://www.freelug.org/IMG/jpg/long.jpg)
+[![](/media/archive/2007/bd67a05a4a6f5e3a77b983ca.webp)](/media/archive/2007/original-3d0762735ae8b49bfdf39a63.webp)
 
-[![](/media/archive/2007/ba00cbae43de4f692129e233.webp)](https://www.freelug.org/IMG/jpg/pied.jpg)
+[![](/media/archive/2007/ba00cbae43de4f692129e233.webp)](/media/archive/2007/original-ffc56e5b1acdb116611b5d90.webp)
 
 **pied**
 

@@ -31,7 +31,7 @@ Le [22 mai, se tient la première assemblée générale](/articles/cr-de-l-assem
 
 Les 19 et 20 juillet, Gaël organise à Rennes la première rencontre de ce qui deviendra la Rencontre Estivale, [la Breizhou LEGO© Fête](http://photos.freelug.org/main.php/v/brickerik/expositions/2003/Breizhou/).
 
-[![](/media/archive/2013/6a61fe49e41a4787253afd6f.webp)](https://www.freelug.org/IMG/jpg/rennes2003_01.jpg)
+[![](/media/archive/2013/6a61fe49e41a4787253afd6f.webp)](/media/archive/2013/original-befe33b0a6f12e4c0b4d06af.webp)
 
 Les premiers projets collaboratifs apparaissent, comme le [Brickciel](/articles/projet-brickciel/) ou les [concours comme le sumo](/articles/competition-sumo/).
 
@@ -45,7 +45,7 @@ Au cours de l’année, nous avons été présents sur 8 salons différents, de 
 
 Côté Internet, une nouvelle version du site s’ouvre à tous les membres, chacun peut y contribuer en articles concernant nos petites briques : résumé des rencontres ou expositions, revue de modèles, présentation de créations, page de trocs, foire aux questions...
 
-[![](/media/archive/2013/f87964375b4055d667ed564a.webp)](https://www.freelug.org/IMG/jpg/freelug_org_2003.jpg)
+[![](/media/archive/2013/f87964375b4055d667ed564a.webp)](/media/archive/2013/original-20d2cbf14b0dbc28f27a0cfb.webp)
 
 Les discussions ont lieu sur la liste [freelug-generale, ouverte à tous](http://lists.freelug.org/cgi-bin/mailman/listinfo/freelug-general), qui prend alors le relais de la liste lego-construction.
 

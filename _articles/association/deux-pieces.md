@@ -31,7 +31,7 @@ Un design unique peut évoquer des objets complètement différents rien qu’en
 
 Ce n’est plus une fleur dans le monde du Miniland, mais un oeuf de poule brisé, comme vous pouvez l’observer sur cette photo prise au LEGOLAND de Billund au Danemark. Cela pourrait aussi fort bien représenter un oeuf sur le plat pour votre dîner.
 
-[![](/media/archive/2009/62862abd244116e265573706.webp)](https://www.freelug.org/IMG/jpg/FriedEgg.jpg)
+[![](/media/archive/2009/62862abd244116e265573706.webp)](/media/archive/2009/original-e54e4ac590e409b51fc7053b.webp)
 
 ## _Ce qui est petit est mignon._
 

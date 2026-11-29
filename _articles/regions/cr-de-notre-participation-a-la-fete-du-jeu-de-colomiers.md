@@ -14,34 +14,34 @@ FreeLUG a animé un atelier de construction au Festival du Jeu de Colomiers (31)
 
 Notre emplacement était spacieux, bien situé à coté des jeux de société pour les plus jeunes.
 
-[![](/media/archive/2019/c12e2448df5b636ad2e02490.webp)](https://www.freelug.org/IMG/jpg/img_4462.jpg)
+[![](/media/archive/2019/c12e2448df5b636ad2e02490.webp)](/media/archive/2019/original-1df75aeb672ad7cbdc140a91.webp)
 
 Plus de 5000 visiteurs, dont de nombreux ont "briqueté", donnant un panel de créations toutes plus différentes les unes que les autres.
 
-[![](/media/archive/2019/f41f3ec0bac1fbb2b9914274.webp)](https://www.freelug.org/IMG/jpg/img_4475.jpg)
+[![](/media/archive/2019/f41f3ec0bac1fbb2b9914274.webp)](/media/archive/2019/original-a1d04f83349e7cae34be62a1.webp)
 
 De grandes réalisations avec toujours autant de briques transclear.
 
-[![](/media/archive/2019/78f9cb1fe055af21a702cba3.webp)](https://www.freelug.org/IMG/jpg/img_4242.jpg)
+[![](/media/archive/2019/78f9cb1fe055af21a702cba3.webp)](/media/archive/2019/original-b44f4969264573432a11aadc.webp)
 
 De petites réalisations comme cette foret miniature.
 
-[![](/media/archive/2019/5b497ad1d7c2cf0f8af5210d.webp)](https://www.freelug.org/IMG/jpg/img_4480.jpg)
+[![](/media/archive/2019/5b497ad1d7c2cf0f8af5210d.webp)](/media/archive/2019/original-c5305697ea232ec0e8fef71c.webp)
 
 Des véhicules futuristes comme ce vaisseau spatial.
 
-[![](/media/archive/2019/c3af4b1e9fdc394cc90c615c.webp)](https://www.freelug.org/IMG/jpg/img_4243.jpg)
+[![](/media/archive/2019/c3af4b1e9fdc394cc90c615c.webp)](/media/archive/2019/original-8e386ff5dcfa010affc57447.webp)
 
 Et ce vaisseau à voiles.
 
-[![](/media/archive/2019/d9ec8451cde158ca7378c83c.webp)](https://www.freelug.org/IMG/jpg/img_4249.jpg)
+[![](/media/archive/2019/d9ec8451cde158ca7378c83c.webp)](/media/archive/2019/original-7a10291f3a46c42dc7580dbe.webp)
 
 Mais aussi d’étranges et sympathiques créatures.
 
-[![](/media/archive/2019/c3e0c82466e8208f6f72c76b.webp)](https://www.freelug.org/IMG/jpg/img_4237.jpg)
+[![](/media/archive/2019/c3e0c82466e8208f6f72c76b.webp)](/media/archive/2019/original-d0183a8c933c93060e08af4a.webp)
 
 Ainsi que d’amusantes maisons comme ce champignon à toit orange.
 
-[![](/media/archive/2019/541792bcad517ac8e6229162.webp)](https://www.freelug.org/IMG/jpg/img_4466.jpg)
+[![](/media/archive/2019/541792bcad517ac8e6229162.webp)](/media/archive/2019/original-0ca1199870c5d0a4a4541bd8.webp)
 
 Rendez-vous a d’ores et déjà été pris pour l’édition 2020.

@@ -36,7 +36,7 @@ Un autre critère pour les distinguer est de savoir s’ils recouvrent plusieurs
 
 Exemple d’autocollants très dégradés par le temps : c’est un des pires cas que l’on puisse rencontrer (la planche de la boîte 8461 est grande comme une feuille A4) puisque des autocollants presque entièrement bleus de grande taille recouvrent des pièces de couleur bleue et la partie blanche s’écaille.
 
-[![](/media/archive/2009/0549771328017bc89eeca21a.webp)](https://www.freelug.org/IMG/jpg/sticker_williams.jpg)
+[![](/media/archive/2009/0549771328017bc89eeca21a.webp)](/media/archive/2009/original-f47ccb7b6369a04ba22614a4.webp)
 
 **Stickers de la référence 8461 très dégradés.**
 

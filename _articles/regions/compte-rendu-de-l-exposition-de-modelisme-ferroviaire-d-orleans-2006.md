@@ -75,7 +75,7 @@ Gilles pour sa part avait « Mindstormisé » un métro (le métro automatique
 
 ![](/media/archive/2006/e47f72b628dd64d27ab87dbc.webp)
 
-[![](/media/archive/2006/9ff7c60dd40cca5e049d177d.webp)](https://www.freelug.org/IMG/jpg/Mon_module_3.jpg)
+[![](/media/archive/2006/9ff7c60dd40cca5e049d177d.webp)](/media/archive/2006/original-a8cda4a70d604d18e9630d7a.webp)
 
 Un peu plus loin, débutait l’impressionnant (par la taille mais pas uniquement) module de Nicolas. Montagnes enneigées, chalets et pont ferroviaire en bois superbement réalisés. D’ailleurs la magnifique rame VB2N apportée par Erik a pu apprécier le point de vue sur le pont depuis le haut, comme depuis le bas (voir plus loin SSSTOOOPPP !!!)
 
@@ -97,7 +97,7 @@ Didier (l’autre), notre ambassadeur est passé nous soutenir et pas que morale
 
 **–** La voiture du train touristique : [Notice](http://photos.freelug.org/main.php/v/6studs/orleans2006/touristique/)
 
-[![](/media/archive/2006/196ad87767983c5c233da843.webp)](https://www.freelug.org/IMG/jpg/wt800.jpg)
+[![](/media/archive/2006/196ad87767983c5c233da843.webp)](/media/archive/2006/original-36101b7e50fd798d80ea7280.webp)
 
 De nombreux FreeLUGiens de passage sont venus nous dire un petit bonjour et nous avons été heureux de recevoir tout le monde, même si nous n’avons pas eu la chance de pouvoir serrer la main à chacun(e) (surtout à Simone ;-) [^2]).
 

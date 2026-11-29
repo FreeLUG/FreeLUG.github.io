@@ -29,7 +29,7 @@ Cela fut vite passé en milieu d’après-midi. Des stands de toutes sortes éta
 
 Merci à tous pour la réussite de cette nouvelle édition.
 
-[![](/media/archive/2016/c54f523e8e0e3fcb4745aff3.webp)](https://www.freelug.org/IMG/jpg/Art-001.jpg)
+[![](/media/archive/2016/c54f523e8e0e3fcb4745aff3.webp)](/media/archive/2016/original-0b0649acaa975a6e5da4c6aa.webp)
 
 _JAC63, [ma galerie photo](http://photos.freelug.org/main.php/v/JAC/Exposition/2016/Generation+SW/)_
 
@@ -37,7 +37,7 @@ _JAC63, [ma galerie photo](http://photos.freelug.org/main.php/v/JAC/Exposition/2
 
 Les hôtesses du stand 1001 bricks ont passé un très agréable week-end. Elles remercient toute l’organisation.
 
-[![](/media/archive/2016/b79d13b60f62591561a6fc64.webp)](https://www.freelug.org/IMG/jpg/Art-002.jpg)
+[![](/media/archive/2016/b79d13b60f62591561a6fc64.webp)](/media/archive/2016/original-a96d91e0df0af1a781c192a7.webp)
 
 _Sabine et Mia_
 
@@ -45,15 +45,15 @@ _Sabine et Mia_
 
 Grand amateur de maquettes en général et de celles de Star Wars en particulier, c’est toujours un régal pour moi de venir traîner mes bottes à Cusset le premier week-end de mai !
 
-[![](/media/archive/2016/e5c4ca21714c316362ee8d98.webp)](https://www.freelug.org/IMG/jpg/20160430_121558.jpg)
+[![](/media/archive/2016/e5c4ca21714c316362ee8d98.webp)](/media/archive/2016/original-6f3d301be162dd3929085eb2.webp)
 
 Et comme, en plus, il y a des LEGO, c’est vraiment trop dur de résister. Du coup j’ai amené des trucs...
 
-[![](/media/archive/2016/da30c1a33ebf6020d546b8c6.webp)](https://www.freelug.org/IMG/jpg/20160430_123103.jpg)
+[![](/media/archive/2016/da30c1a33ebf6020d546b8c6.webp)](/media/archive/2016/original-0df58190cb4b586ca72d8fb2.webp)
 
 Si je rajoute qu’il y avait les copains, qu’on a bien ri et bien mangé, je crois que c’est clair : ce fut un excellent week-end ! D’autant plus que les lieux étaient pour nous plus agréables que l’année dernière, étant cette fois-ci délocalisés dans une salle hors de l’espace Chambon transformé en sauna permanent. Bon, ça sentait parfois un peu la croquette chez nous aussi mais ça c’est Étienne... ;-)
 
-[![](/media/archive/2016/06673791b84269e970047a03.webp)](https://www.freelug.org/IMG/jpg/20160501_123014.jpg)
+[![](/media/archive/2016/06673791b84269e970047a03.webp)](/media/archive/2016/original-5de308f0bd34482ac1e9fa58.webp)
 
 _Jérôme (jivé69)  
 [https://jive69mocs.blogspot.fr](https://jive69mocs.blogspot.fr/)_
@@ -65,7 +65,7 @@ De nouveau présent cette année pour cette convention, c’est une nouvelle ét
 Après avoir profité des offres du 4th May au Store de Clermont, je suis arrivé en fin de matinée.  
 C’est avec mon frère qu’on a présenté deux dioramas cette année.
 
-[![](/media/archive/2016/496489a0d2d8e8801824ea8f.webp)](https://www.freelug.org/IMG/jpg/20160501_105327_1_.jpg)
+[![](/media/archive/2016/496489a0d2d8e8801824ea8f.webp)](/media/archive/2016/original-a0d616cb8b409bea21d70008.webp)
 
 Encore un beau succès pour cette convention, merci aux organisateurs.  
 Merci à Séverine et Sélène pour leur accueil et à l’année prochaine !

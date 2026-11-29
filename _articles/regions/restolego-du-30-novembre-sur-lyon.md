@@ -27,11 +27,11 @@ Le 30 novembre dernier, nous nous sommes retrouvés à la Brasserie Debourg dans
 
 Et pourtant la soirée n’avait pas très bien commencée pour moi : retard, grosses difficultés pour me garer à proximité de la brasserie. Bref, je suis arrivé bon dernier, alors que tout le monde avait déjà commandé !
 
-Je n’ai pas non plus choisi ma place à table, et je dois dire que ce fut une bonne chose, et l’occasion pour moi de me retrouver finalement à côté de personnes que je ne connaissais pas et ainsi faire connaissance, discuter de plein de choses, et notamment pour ma part de l’organisation de la [Briqu’Expo de Diémoz](https://www.freelug.org/spip.php?article1564) et partager sur les problématiques d’organisation avec les autres personnes.
+Je n’ai pas non plus choisi ma place à table, et je dois dire que ce fut une bonne chose, et l’occasion pour moi de me retrouver finalement à côté de personnes que je ne connaissais pas et ainsi faire connaissance, discuter de plein de choses, et notamment pour ma part de l’organisation de la [Briqu’Expo de Diémoz](/articles/14-15-septembre-2013-briqu-expo-diemoz-est-lyonnais/) et partager sur les problématiques d’organisation avec les autres personnes.
 
 ![](/media/archive/2012/0721dd652f320ad5e89f320b.webp)
 
-Le reste de la soirée s’est très bien passé, avec [l’élection de la scenette la plus sympathique suite au petit concours organisé pour l’occasion](https://www.freelug.org/spip.php?article1568).
+Le reste de la soirée s’est très bien passé, avec [l’élection de la scenette la plus sympathique suite au petit concours organisé pour l’occasion](/articles/30-novembre-restolego-a-lyon/).
 
 Et c’est le MOC de Laurent "Superman vs Grand Ma" qui a été élu vainqueur !
 
@@ -69,7 +69,7 @@ Effectivement une très belle soirée entre AFOLs. Comme il se doit pour un rest
 
 Voici les trois autres scénettes qui ont participé au concours et quelques photos de l’ambiance générale.
 
-[![](/media/archive/2012/bd4a51df117c73162a98fbf0.webp)](https://www.freelug.org/IMG/jpg/DSC_0208.jpg)
+[![](/media/archive/2012/bd4a51df117c73162a98fbf0.webp)](/media/archive/2012/original-b5eae9c235669b474a7bdada.webp)
 
 ![](/media/archive/2012/db04fd8b02e53827932b26b0.webp)
 
@@ -87,8 +87,8 @@ Super soirée et encore merci aux organisateurs.
 
 _Xavier livreur de LEGO... la nuit_
 
-[![](/media/archive/2012/2b4838b2d05c65ee151c9702.webp)](https://www.freelug.org/IMG/jpg/DSC_0226.jpg)
+[![](/media/archive/2012/2b4838b2d05c65ee151c9702.webp)](/media/archive/2012/original-18a656f2f201c7e40d005dc8.webp)
 
-[![](/media/archive/2012/68de8d4768e155795b48a699.webp)](https://www.freelug.org/IMG/jpg/DSC_0227.jpg)
+[![](/media/archive/2012/68de8d4768e155795b48a699.webp)](/media/archive/2012/original-2875e3be81b9c994751720d1.webp)
 
-[![](/media/archive/2012/6aed5881c702b220cb31ca8a.webp)](https://www.freelug.org/IMG/jpg/DSC_0224.jpg)
+[![](/media/archive/2012/6aed5881c702b220cb31ca8a.webp)](/media/archive/2012/original-2f0956511aea729b4f822273.webp)

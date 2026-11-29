@@ -10,7 +10,7 @@ source_id: 2671
 source_url: "https://www.freelug.org/spip.php?article2671"
 ---
 
-[![](/media/archive/2017/c70185161c805e8e3a08f228.webp)](https://www.freelug.org/IMG/jpg/Custom_Magnum_Minifig_001.jpg)
+[![](/media/archive/2017/c70185161c805e8e3a08f228.webp)](/media/archive/2017/original-edd78d58813703c228200116.webp)
 
 La fig, placée sur un cartel, est présentée dans un blister en plastique moulé, qui lui donne tout de suite un air exclusif.
 
@@ -20,16 +20,16 @@ Des palmiers, un fond de soleil couchant, et le logo Magnum P.I. (Private Invest
 
 La mention Limited Edition figure sur le côté gauche de l’image.
 
-[![](/media/archive/2017/68df5d535ba747848f71ccb6.webp)](https://www.freelug.org/IMG/jpg/Custom_Magnum_Minifig_003.jpg)
+[![](/media/archive/2017/68df5d535ba747848f71ccb6.webp)](/media/archive/2017/original-9b2b6cab6d0fa94904e8ea4a.webp)
 
 Pas de soucis, le détective à la Ferrari est bien reconnaissable avec sa chemise à fleur, son jean, sa moustache et sa casquette.  
 La tête et le torse sont les deux pièces spécialement imprimées pour cette fig.
 
-[![](/media/archive/2017/d1e4ff2b5d4ba458898aed93.webp)](https://www.freelug.org/IMG/jpg/Custom_Magnum_Minifig_004.jpg)
+[![](/media/archive/2017/d1e4ff2b5d4ba458898aed93.webp)](/media/archive/2017/original-61573ab28cf6f7c26234186c.webp)
 
 Les bras bénéficient également d’une impression, complétant la finition et le détail de cette minifig.
 
-[![](/media/archive/2017/ae9f087c89cb07536f11c69b.webp)](https://www.freelug.org/IMG/jpg/Custom_Magnum_Minifig_005.jpg)
+[![](/media/archive/2017/ae9f087c89cb07536f11c69b.webp)](/media/archive/2017/original-57528fce91aa18381e191b82.webp)
 
 Le dos reprend le visuel à fleur de la chemise sur lequel vient se superposer l’inscription _Briqu’Expo Lomme 2016_, rattachant définitivement cette minifig exclusive à cette manifestation.
 

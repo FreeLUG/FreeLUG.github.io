@@ -123,7 +123,7 @@ Le compte rendu de BriqueFan
 
 Excellente formule ! Très bonne idée et plein de bonnes choses comme le regroupement dans une même travée, au rez-de-chaussée, avec des salles pas trop grandes. Je pense qu’exposants et visiteurs ont apprécié.
 
-[![](/media/archive/2016/a499082a64f7d61a1cc83ffb.webp)](https://www.freelug.org/IMG/jpg/20150404_094829b.jpg)
+[![](/media/archive/2016/a499082a64f7d61a1cc83ffb.webp)](/media/archive/2016/original-bd68b4a2a04ea95d7170f54e.webp)
 
 Cette année Grodédeu est revenu avec le badge officiel ! La classe... Et oui, ne pas oublier qu’il a fait ses débuts en public lors de l’édition 2014 de cette même Briqu’Convention. Mais il n’était alors qu’un invité de dernière minute, obligé de partager la pièce avec un photographe à chapeau ! C’est dire si les conditions n’étaient pas les mêmes... ;-)
 
@@ -145,7 +145,7 @@ L’association [Ludodiem](https://www.facebook.com/pages/Ludodiem/1970883437064
 
 Pour cette journée, j’ai proposé aux enfants de construire un module de GBB (Grand Bidule à Balles). C’est une activité à laquelle ils se sont déjà essayé et qui rencontre en général un franc succès.
 
-[![](/media/archive/2016/4dd450a58f4d40a54b654757.webp)](https://www.freelug.org/IMG/jpg/IMG_6657.jpg)
+[![](/media/archive/2016/4dd450a58f4d40a54b654757.webp)](/media/archive/2016/original-c86b83ac01fd8e35ef2bd946.webp)
 
 **Les GBB construits par les enfants**
 

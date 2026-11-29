@@ -42,7 +42,7 @@ Nous sommes arrivés de bonne heure, à 9h35, Jan nous rejoint vers 10h00. Il no
 
 Tout est bien prévu, pas de mauvaise surprise pour les tables et la surface demandée.
 
-[![](/media/archive/2006/1a263260d57eb1eef23d35de.webp)](https://www.freelug.org/IMG/jpg/sk2j.jpg)
+[![](/media/archive/2006/1a263260d57eb1eef23d35de.webp)](/media/archive/2006/original-4cc6631bd72c7506b23bc18e.webp)
 
 **La salle**
 

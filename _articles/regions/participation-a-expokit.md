@@ -16,7 +16,7 @@ Organisé par [le Kit Club Bisontin](http://kitclubbisontin.free.fr/) , créé e
 
 Répondant à la proposition du C.A. je me suis inscrit avec un collègue de travail qui possède quelques modèles Technic.
 
-[![](/media/archive/2013/fec9310f41241dcda86aea4f.webp)](https://www.freelug.org/IMG/jpg/stand_freelug_2_.jpg)
+[![](/media/archive/2013/fec9310f41241dcda86aea4f.webp)](/media/archive/2013/original-9642830bc316b046ae965f0e.webp)
 
 **emplacement FreeLUG**
 
@@ -26,7 +26,7 @@ Répondant à la proposition du C.A. je me suis inscrit avec un collègue de tra
 > 
 > Anthony
 
-[![](/media/archive/2013/c5504de5e25cadd2437dfebe.webp)](https://www.freelug.org/IMG/jpg/les_lego_de_tony_1.jpg)
+[![](/media/archive/2013/c5504de5e25cadd2437dfebe.webp)](/media/archive/2013/original-bf436c2e8c1b50f4a69b4d8c.webp)
 
 **les lego de Tony**
 
@@ -41,7 +41,7 @@ merci au Kit Club pour son invitation.
 
 Cédric
 
-[![](/media/archive/2013/e672a273e5a29004247015f3.webp)](https://www.freelug.org/IMG/jpg/1_ma_ville.jpg)
+[![](/media/archive/2013/e672a273e5a29004247015f3.webp)](/media/archive/2013/original-a4cb03cde2391025ba7a8d28.webp)
 
 **ma ville**
 

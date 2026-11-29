@@ -70,6 +70,6 @@ Des articles historiques renvoient à la [galerie photos FreeLUG](http://photos.
 
 Les publications anciennes témoignent de l’histoire de l’association. Leurs dates et leurs références d’origine aident à les replacer dans leur contexte : les outils, les tarifs ou les coordonnées qu’elles mentionnent ne sont pas nécessairement actuels.
 
-Les guides devenus obsolètes sont recensés dans le [registre des contenus retirés](/archives/contenus-retires/), accessible depuis le pied de page. Les aides à la navigation et les limites connues sont décrites dans la [politique d’accessibilité](/articles/politique-d-accessibilite-du-site-freelug/).
+Les aides à la navigation et les limites connues sont décrites dans la [politique d’accessibilité](/articles/politique-d-accessibilite-du-site-freelug/).
 
 D’une façon générale, n’hésitez pas à parcourir les rubriques pour découvrir des articles intéressants. Pour partager à votre tour une création ou un compte rendu, consultez le guide [Publier un article avec Pages CMS](/articles/publier-un-article-avec-pages-cms/).

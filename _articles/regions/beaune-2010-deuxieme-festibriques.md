@@ -55,7 +55,7 @@ Nous avions improvisé un village fortifié avec trois "Médieval Market" de dif
 Nous avons aussi installé une plage pour permettre aux redoutables orcs de débarquer grâce à leur drakkar !  
 Heureusement, entre l’armée des Black Falcon de Fenix et mes soldats Fantasy Era, l’invasion de squelettes démoniaques a été évitée !
 
-[![](/media/archive/2010/1bfef1e50a5559a1b74942e5.webp)](https://www.freelug.org/IMG/jpg/P1310017.jpg)
+[![](/media/archive/2010/1bfef1e50a5559a1b74942e5.webp)](/media/archive/2010/original-89912c44567a5a755d222bf9.webp)
 
 Quéribus de le diorama Castle de Tribolego et Fenix
 
@@ -69,7 +69,7 @@ _Pierre/TriboLego_
 
 Pour ma première participation à Festibriques, j’ai amené mes deux modules City dans le style corner café. Ils n’en ont maintenant plus que le nom, puisque le bâtiment "Corner Café" a fait place à une nouvelle construction :
 
-[![](/media/archive/2010/6db4c49a0a2d7ff228bf7195.webp)](https://www.freelug.org/IMG/jpg/CC1.jpg)
+[![](/media/archive/2010/6db4c49a0a2d7ff228bf7195.webp)](/media/archive/2010/original-de00fe9cc059ff3cb3fe841a.webp)
 
 **ModulesCC**
 

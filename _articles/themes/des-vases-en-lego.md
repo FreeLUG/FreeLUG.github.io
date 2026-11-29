@@ -26,7 +26,7 @@ Il s’agit plus précisément de trois vases, commercialisés sous le nom de ga
 
 Le prix varie de 19.50 à 19.90 euros pour plus de 300 pièces (pièces basiques - briques, plaques, plaques lisses). Le coût est donc raisonnable si l’on tient compte de l’ensemble : boitier-coffret plus solide et soigné que les boîtes habituelles, un récipient-vase translucide.
 
-[![](/media/archive/2011/f76b3e855140f87f305d0a7c.webp)](https://www.freelug.org/IMG/jpg/Photo_024.jpg)
+[![](/media/archive/2011/f76b3e855140f87f305d0a7c.webp)](/media/archive/2011/original-b70eafee28a20cabcf541e93.webp)
 
 ![](/media/archive/2011/888fc35ec7a904fe8cf229fe.webp)
 

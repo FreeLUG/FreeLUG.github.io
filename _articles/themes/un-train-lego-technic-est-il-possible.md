@@ -39,7 +39,7 @@ La motorisation Technic des trains n’est pas facile à mettre en oeuvre, et pe
 
 Le [Train Nuit d’Emeraude 10194](http://www.brickset.com/detail/?set=10194-1) est à ce jour le seul exemple d’un tel train Technic-ement motorisé par la société LEGO.
 
-[![](/media/archive/2011/464fc8181be6e350d12257c0.webp)](https://www.freelug.org/IMG/jpg/buchi2.jpg)
+[![](/media/archive/2011/464fc8181be6e350d12257c0.webp)](/media/archive/2011/original-a77a7e708666044c5cad5c1f.webp)
 
 Donc, il est possible de motoriser un train avec des pièces Technic. Mais cela n’en fait pas un modèle Technic. Parce que le Technic est aussi une question de fonctionnalités.
 

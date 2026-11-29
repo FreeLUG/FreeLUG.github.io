@@ -110,7 +110,7 @@ On pourra aussi y trouver un petit parc, des fontaines, un skatepark, des vendeu
 
 **Le bar Loys**
 
-[![](/media/archive/2012/9cb504f1b20fb5bd5e7a50ef.webp)](https://www.freelug.org/IMG/jpg/L_arche-de-jac.jpg)
+[![](/media/archive/2012/9cb504f1b20fb5bd5e7a50ef.webp)](/media/archive/2012/original-659aca32e41bb71e10196d97.webp)
 
 **L’arche de Jac**
 

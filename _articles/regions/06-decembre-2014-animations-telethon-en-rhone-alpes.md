@@ -15,10 +15,10 @@ A l’occasion du Téléthon, tout le Sou des Ecoles de Diemoz s’est mobilisé
 
 **–** Construction d’une mosaïque représentant le logo du Téléthon, et un atelier Duplo chez notre [partenaire MAX Aventure (de Oytier)](http://www.maxaventure.fr/parc/oytier-st-oblas)
 
-[![](/media/archive/2015/6b2ffea0b72bd1cf282444c6.webp)](https://www.freelug.org/IMG/jpg/Dauphine_07_Decembre_2014_-_2.jpg)
+[![](/media/archive/2015/6b2ffea0b72bd1cf282444c6.webp)](/media/archive/2015/original-23840b4f019e7b8e9f43a98c.webp)
 
 **–** Un atelier LEGO lors de la soirée Téléthon organisée par la mairie de Diemoz
 
-[![](/media/archive/2015/b41aae19f3398cec86a8db63.webp)](https://www.freelug.org/IMG/jpg/Dauphine_07_Decembre_2014_-_1.jpg)
+[![](/media/archive/2015/b41aae19f3398cec86a8db63.webp)](/media/archive/2015/original-1092c8c2fbc222e983ec10f9.webp)
 
 Ces animations ont rencontré un franc succès, et permis aux petits et grands de se retrouver pour défendre une bonne cause et s’amuser autour de nos chères petites briques.

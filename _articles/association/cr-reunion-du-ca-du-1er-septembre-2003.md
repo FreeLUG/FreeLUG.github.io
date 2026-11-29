@@ -95,7 +95,7 @@ Tous les membres du CA doivent relire le RI et en discuter sur la liste du CA po
 
 ## Point sur l’organisation du legoworld 2003
 
-Nous sommes à peu près une dizaine à faire le déplacement et visiblement il sera possible de tenir les 5 jours (au moins 3 présents le lundi/mardi) (si vous voulez voir les participants [Participation de FreeLUG au LEGOWorld 2004](https://www.freelug.org/spip.php?article145))
+Nous sommes à peu près une dizaine à faire le déplacement et visiblement il sera possible de tenir les 5 jours (au moins 3 présents le lundi/mardi) (si vous voulez voir les participants [Participation de FreeLUG au LEGOWorld 2004](/articles/participation-de-freelug-au-legoworld-2004/))
 
 Didier Malon attend des nouvelles des Hollandais pour l’ouverture officielle des inscriptions.
 

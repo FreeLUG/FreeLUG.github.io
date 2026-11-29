@@ -42,7 +42,7 @@ Pour cette exposition je décidais de refaire [ma caserne présentée en Novembr
 Comme JAC m’avait aussi demandé de mettre une gare, j’ai donc décidé de faire un quartier avec une gare voyageur et un dépôt ferroviaire.  
 La construction de la caserne me prenant assez de temps, j’ai essayé de composer le reste de mon module avec des sets officiels.
 
-[![](/media/archive/2008/2f928625a60f1a26dc2d2ec9.webp)](https://www.freelug.org/IMG/jpg/Photo-022.jpg)
+[![](/media/archive/2008/2f928625a60f1a26dc2d2ec9.webp)](/media/archive/2008/original-5a57754309596f73af4cc2e5.webp)
 
 **Caserne des Pompiers**
 
@@ -58,7 +58,7 @@ Après l’installation du réseau, il ne nous restait plus qu’à animer notre
 
 J’ai de drôles d’impression sur ce quai de gare !!!!
 
-[![](/media/archive/2008/a8069de61e0164f4bed6cf97.webp)](https://www.freelug.org/IMG/jpg/Photo-016.jpg)
+[![](/media/archive/2008/a8069de61e0164f4bed6cf97.webp)](/media/archive/2008/original-ba5a221ce96db281b2f4c394.webp)
 
 **Ma "boite-à-minifigs"**
 

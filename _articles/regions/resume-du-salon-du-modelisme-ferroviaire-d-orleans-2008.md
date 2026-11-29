@@ -39,7 +39,7 @@ Le salon du modélisme ferroviaire d’Orléans a lieu tous les deux ans sur les
 
 Cette grosse exposition nationale d’environ 5000 mètres carrés, dont 130 pour notre stand, se prépare longtemps à l’avance. C’est en janvier 2007 que notre association a été sollicitée par l’AMFC pour déposer un dossier de candidature. FreeLUG a répondu présent et délégué la coordination du stand à Philippe "frogleap", régional de l’étape. Chaque participant était membre de FreeLUG en 2008, condition _sine qua non_ pour permettre sa présence. Outre cette adhésion, deux associations régionales d’adultes fans de LEGO ont été représentées, BàB et Festi’briques. Pour la préparation en commun, les outils du site web ont été mis à contribution : la liste de diffusion freelug-amfc, [le site de photos photos.freelug.org](http://photos.freelug.org/) et bien sûr le bavardage sur irc (canal #freelug) pour les passages d’informations en temps réel.
 
-[![](/media/archive/2008/db22c834735faa4ab763c1a8.webp)](https://www.freelug.org/IMG/jpg/A-3.jpg)
+[![](/media/archive/2008/db22c834735faa4ab763c1a8.webp)](/media/archive/2008/original-efdd5491efb89cec8d9f73fe.webp)
 
 **L’ensemble du stand FreeLUG**
 
@@ -74,13 +74,13 @@ Comme à chaque exposition, on me reproche d’avoir terminé de m’installer a
 J’ai donc décidé de préparer mes modules sur leur tables, et de les faire voyager "complets"... Deux tables doubles sont donc arrivées, supportant leur partie de montagne, et il ne restait plus qu’à placer les maisons sur leur emplacement, et les quelques détails (poteaux, minifigs, véhicules, barrières...), assez rapidement au final.  
 Du coup, mon module était complètement terminé le samedi à 14H. Un exploit pour ceux qui me connaissent...
 
-[![](/media/archive/2008/b3991103d4b31c028fd86361.webp)](https://www.freelug.org/IMG/jpg/DSC_2071.jpg)
+[![](/media/archive/2008/b3991103d4b31c028fd86361.webp)](/media/archive/2008/original-5e6c84309fccf413faa1d444.webp)
 
 **Module de la Mine d’Indy**
 
 Dommage, mes wagonnets qui tournaient à merveille chez moi durant le montage, refusaient de prendre les virages sous la montagne. Les rails ont bougé au transport, et je n’ai pas réussi à les replacer _(note de Didier : c’est bien ce qu’on dit, ton module n’était en fait pas fini d’être monté...)_.
 
-[![](/media/archive/2008/d3d77db694302f742317c97d.webp)](https://www.freelug.org/IMG/jpg/0.jpg)
+[![](/media/archive/2008/d3d77db694302f742317c97d.webp)](/media/archive/2008/original-d0816792c8e3301012f2f217.webp)
 
 **Les wagonnets**
 
@@ -230,7 +230,7 @@ _Xavier/Brikolego_
 
 Pour moi ce fut un _week-end_ de folie avec un nombre impressionnant de visiteurs (FreeLUGien(ne)s ou non), il y avait par moment 3 à 4 rangée de personnes devant notre stand.
 
-[![](/media/archive/2008/404eccac2f76291553b026a5.webp)](https://www.freelug.org/IMG/jpg/DSCF0062_SH1.jpg)
+[![](/media/archive/2008/404eccac2f76291553b026a5.webp)](/media/archive/2008/original-136ad9fada2f66f676e17007.webp)
 
 Le temps est passé très vite et le moment du démontage est vite arrivé, ça sentait la fin et un peu de tristesse se lisait sur tous les visages des participants.
 
@@ -267,7 +267,7 @@ Le jour J et... les 80 tables xBaB à charger très très très tôt le matin po
 
 (Après Fanabrique 2008 où nous avions 50 tables pour la LGV, Orléans et ses 80 tables nous ont permis de bien valider ce concept mais avec encore quelques améliorations à venir...)
 
-[![](/media/archive/2008/731376491c8bef322a949dc2.webp)](https://www.freelug.org/IMG/jpg/80tables.jpg)
+[![](/media/archive/2008/731376491c8bef322a949dc2.webp)](/media/archive/2008/original-d551624bc58e83e187cf3d3e.webp)
 
 Le reste de l’histoire ?  
 Et bien un _week-end_ formidable et un MegaModule que nous avons réussi à monter dans les temps, n’est-ce pas Philippe ? : le métro aérien de Loys était le premier à circuler à 10h pile le samedi.

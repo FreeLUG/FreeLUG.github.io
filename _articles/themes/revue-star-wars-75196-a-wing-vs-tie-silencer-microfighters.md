@@ -24,7 +24,7 @@ Dans la lignée du set 75195, cette boite nous présente les deux vaisseaux dans
 
 Car OUI !!! Après quelques années de stud shooters, le flick missile fait son come-back dans ce set.
 
-[![](/media/archive/2018/20c7f79d06f6a07cca5ab2f7.webp)](https://www.freelug.org/IMG/jpg/75196_a-wing_vs_tie_silencer_microfighters_001.jpg)
+[![](/media/archive/2018/20c7f79d06f6a07cca5ab2f7.webp)](/media/archive/2018/original-3baf27a94b584a89da4c1dfd.webp)
 
 Là encore, les vaisseaux semblent vraiment de belle taille, et les deux minifigs contenues dans le set sont également présentées sur la face avant.
 
@@ -33,13 +33,13 @@ En partie basse, les 4 sets de cette série 5 sont présentés, avec une incitat
 
 A l’intérieur, toujours deux notices et deux sachets.
 
-[![](/media/archive/2018/2b3916b16233b697391dcf64.webp)](https://www.freelug.org/IMG/jpg/75196_a-wing_vs_tie_silencer_microfighters_002.jpg)
+[![](/media/archive/2018/2b3916b16233b697391dcf64.webp)](/media/archive/2018/original-cd0bd2c8f38b761ea3a11260.webp)
 
 La construction est rapide et on obtient sans difficultés les vaisseaux promis.
 
-[![](/media/archive/2018/3e6819a613fa7fc47784e5e1.webp)](https://www.freelug.org/IMG/jpg/75196_a-wing_vs_tie_silencer_microfighters_003.jpg)
+[![](/media/archive/2018/3e6819a613fa7fc47784e5e1.webp)](/media/archive/2018/original-058740fbbd2cea3b05fe567f.webp)
 
-[![](/media/archive/2018/c4c6564803dbef4e93e813a3.webp)](https://www.freelug.org/IMG/jpg/75196_a-wing_vs_tie_silencer_microfighters_004.jpg)
+[![](/media/archive/2018/c4c6564803dbef4e93e813a3.webp)](/media/archive/2018/original-15893868854a4b12add751f1.webp)
 
 Le A-Wing, à l’instar du Snowspeeder, est un vaisseau que j’aime particulièrement dans l’univers Star Wars, et pourtant, je le trouve ici particulièrement raté, ce microfighter peinant, à mon avis, à retranscrire ces lignes. Il est accompagné d’une micro échelle et d’un rack à flick-missile.
 
@@ -47,13 +47,13 @@ Le A-Wing, à l’instar du Snowspeeder, est un vaisseau que j’aime particuli�
 
 Rien de spécial pour le TIE Silencer. C’est un TIE, reconnaissable à ses ailes particulières.
 
-[![](/media/archive/2018/4c5086a254ba603251610f05.webp)](https://www.freelug.org/IMG/jpg/75196_a-wing_vs_tie_silencer_microfighters_007.jpg)
+[![](/media/archive/2018/4c5086a254ba603251610f05.webp)](/media/archive/2018/original-39bf8f7186b0d6ee2edc75e0.webp)
 
 Attention, si je t’attrape je te vaporise avec mes flick missiles…
 
 _La pilote de la Résistance_
 
-[![](/media/archive/2018/91e5c7694f003f7a4002c3aa.webp)](https://www.freelug.org/IMG/jpg/75196_a-wing_vs_tie_silencer_microfighters_008.jpg)
+[![](/media/archive/2018/91e5c7694f003f7a4002c3aa.webp)](/media/archive/2018/original-f63c3a02998760ed554d128c.webp)
 
 C’est un pilote féminin qui est aux commande ce A-Wing. Il faut reconnaître que les pays nordiques ont toujours été en avance sur la parité homme/femme ;)  
 Les designers auraient pu recycler la combinaison de pilote du set 75195, l’imprimer dans une couleur différente, et l’affaire serait passée comme une lettre à la poste. Et pourtant non, malgré une base commune, autant le torse que le dos ou les jambes bénéficient d’un traitement graphique inédit, avec luxe de détails (pochettes, sangles, mousquetons, etc.) Et pour ne pas changer, je suis vraiment emballé par le casque et sa superbe tampographie, là encore très détaillée.  
@@ -61,7 +61,7 @@ Avec un double visage, nous avons droit encore une fois à une très jolie figur
 
 _Kylo Ren_
 
-[![](/media/archive/2018/002bcb995d5adea7eae68d4e.webp)](https://www.freelug.org/IMG/jpg/75196_a-wing_vs_tie_silencer_microfighters_009.jpg)
+[![](/media/archive/2018/002bcb995d5adea7eae68d4e.webp)](/media/archive/2018/original-8b67343221fb87f816251406.webp)
 
 Jolie sérigraphie également, moins détaillée, mais non moins jolie avec un effet damassé sur la tunique du petit-fils de Darth Vader, qui se raccorde avec les hanches et les jambes. La tête n’est pas en reste avec deux expressions colériques, reprenant la cicatrice qui lui a été infligée dans l’épisode VII.
 

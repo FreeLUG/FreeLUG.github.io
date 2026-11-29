@@ -28,9 +28,9 @@ Record actuel : 27,47 Km/h - nouveau record établi lors de Fanabriques 2015
 
 **L’AGV Italo - nouveau record à 27,47 Km/h**
 
-[![](/media/archive/2015/adb49924b80fa2afdfcf76ca.webp)](https://www.freelug.org/IMG/jpg/Image.jpg)
+[![](/media/archive/2015/adb49924b80fa2afdfcf76ca.webp)](/media/archive/2015/original-0a15374d4632c34b55036a3a.webp)
 
-[![](/media/archive/2015/411a44c769c7c5601cce0c40.webp)](https://www.freelug.org/IMG/jpg/Resultats_Offic_Diemoz2015.jpg)
+[![](/media/archive/2015/411a44c769c7c5601cce0c40.webp)](/media/archive/2015/original-a53fd4681b358c4829116deb.webp)
 
 **Récapitulatif catégorie "proto"**
 
@@ -40,7 +40,7 @@ Record actuel : 29,99 Km/h - nouveau record établi lors de Briqu’Expo Diemoz
 
 ![](/media/archive/2015/60bd253105fed4e02e013fc8.webp)
 
-[![](/media/archive/2015/0a5c9e423cfbe5a772aaea18.webp)](https://www.freelug.org/IMG/jpg/Resultats_Proto_Diemoz2015.jpg)
+[![](/media/archive/2015/0a5c9e423cfbe5a772aaea18.webp)](/media/archive/2015/original-f03428d7cc9f37736c9533fe.webp)
 
 \*-\*-\*-  
 cdhd.

@@ -15,7 +15,7 @@ source_url: "https://www.freelug.org/spip.php?article2860"
 Bonjour à tous, aujourd’hui je vous propose la review du polybag 40268 dans la gamme _Star Wars_ : **DJ**.  
 Ce polybag, sorti en 2018, est composé de 22 pièces. Il sera offert début 2018 dans les _LEGO Store_ physique et le _S@H_ pour tout achat dans la gamme _LEGO Star Wars_.
 
-[![](/media/archive/2018/2af02d0fb64fb66c5d8e58c1.png)](https://www.freelug.org/IMG/png/dj.png)
+[![](/media/archive/2018/2af02d0fb64fb66c5d8e58c1.png)](/media/archive/2018/original-84d69a784993a26b4ebfcdec.png)
 
 * * *
 
@@ -32,33 +32,33 @@ Ce polybag, sorti en 2018, est composé de 22 pièces. Il sera offert début 201
 Sur le polybag, _DJ_ est mis en situation sur son socle et un fond rouge, on a connu mieux comme décor.  
 Les logos _LEGO_ et _Star Wars_ sont présents sur le bandeau en haut du polybag, ainsi que les les trois héros de la nouvelle trilogie.
 
-[![](/media/archive/2018/01da61f19bfe4da007f78b96.webp)](https://www.freelug.org/IMG/jpg/polydj_01.jpg)
+[![](/media/archive/2018/01da61f19bfe4da007f78b96.webp)](/media/archive/2018/original-ce784c147d24a9bf96886551.webp)
 
 A l’intérieur, on trouve un sachet de pièces, un sticker avec le nom de la figurine, un décor de fond et une notice de montage.
 
-[![](/media/archive/2018/61eeb31b458246dc030fa12d.webp)](https://www.freelug.org/IMG/jpg/polydj_2.jpg)
+[![](/media/archive/2018/61eeb31b458246dc030fa12d.webp)](/media/archive/2018/original-b6c1719e39c0de821daa0133.webp)
 
-[![](/media/archive/2018/1d3e237b41781739b97c0769.webp)](https://www.freelug.org/IMG/jpg/polydj_03.jpg)
+[![](/media/archive/2018/1d3e237b41781739b97c0769.webp)](/media/archive/2018/original-80b5c5dbed74b335b44352b8.webp)
 
 * * *
 
 La minifig de _[DJ Code Breaker](https://brickset.com/minifigs/sw903/dj-code-breaker-\(40298\))_ est joliment réalisée, les sérigraphies sont nettes et précises. Par contre le visage n’a rien de ressemblant avec _Benicio Del Toro_.
 
-[![](/media/archive/2018/2b4b8728e9d854ec076968f8.webp)](https://www.freelug.org/IMG/jpg/polydj_04.jpg)
+[![](/media/archive/2018/2b4b8728e9d854ec076968f8.webp)](/media/archive/2018/original-65ee5969c6465d163bd98198.webp)
 
 De dos, peu de détails même si on retrouve le motif du col de la veste.
 
-[![](/media/archive/2018/4220d25d5e9dbf69c7424c1d.webp)](https://www.freelug.org/IMG/jpg/polydj_05.jpg)
+[![](/media/archive/2018/4220d25d5e9dbf69c7424c1d.webp)](/media/archive/2018/original-689962c5696bb33eef77ec7c.webp)
 
 * * *
 
 _DJ_ sur son stand de présentation.
 
-[![](/media/archive/2018/921b0d1849d71d4a6c2d94d5.webp)](https://www.freelug.org/IMG/jpg/polydj_06.jpg)
+[![](/media/archive/2018/921b0d1849d71d4a6c2d94d5.webp)](/media/archive/2018/original-98c24a2a4726815dc225687d.webp)
 
-[![](/media/archive/2018/376596065fad4b33cce9c6b9.webp)](https://www.freelug.org/IMG/jpg/polydj_07.jpg)
+[![](/media/archive/2018/376596065fad4b33cce9c6b9.webp)](/media/archive/2018/original-13df9b53a1ffaeafb7030fa3.webp)
 
-[![](/media/archive/2018/3fd311c4c011b515651eb60b.webp)](https://www.freelug.org/IMG/jpg/polydj_08.jpg)
+[![](/media/archive/2018/3fd311c4c011b515651eb60b.webp)](/media/archive/2018/original-64040d57242c289952c60109.webp)
 
 * * *
 

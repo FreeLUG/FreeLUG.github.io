@@ -18,7 +18,7 @@ Bien que j’ai acquis ce modèle avant de le voir à la télévision, c’est u
 
 Ce n’est évidement pas le premier requin réalisé par LEGO. Si il existe plusieurs versions que ce soit en DUPLO ou en LEGO, il y a moins de modèles réalisés par montage.
 
-[![](/media/archive/2010/c768e232991c5f1dbde1d0df.webp)](https://www.freelug.org/IMG/jpg/6135-1.jpg)
+[![](/media/archive/2010/c768e232991c5f1dbde1d0df.webp)](/media/archive/2010/original-8f9111d2ae8e346d784eb5f1.webp)
 
 **photos requins**
 

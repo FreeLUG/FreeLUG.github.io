@@ -17,37 +17,37 @@ Pour la troisième édition de son salon, l’Amicale des Commerçants et Artisa
 
 Cette exposition rentrait, à l’origine, dans le cadre de la promotion de l’exposition Lomme Brique 2017 qui devait avoir lieu le week-end suivant, les samedi 11 et dimanche 12 novembre. Malgré l’annulation de l’exposition Lomme Brique, nous étions engagés et annoncés sur le salon de Wavrin, nous avons donc été y exposer nos créations et sets.
 
-[![](/media/archive/2017/148b90b32d4cec8cbc03a1b7.webp)](https://www.freelug.org/IMG/jpg/Expo_Wavrin_2017_001.jpg)
+[![](/media/archive/2017/148b90b32d4cec8cbc03a1b7.webp)](/media/archive/2017/original-493a153afb5e69a82167b43f.webp)
 
 Après la mise en place du samedi après-midi, nous étions donc 4 à représenter FreeLUG le dimanche. Nous avions à notre disposition une quinzaine de mètres en façade, sur des praticables montés à 40cm de hauteur, sur lesquels nous avons installés plusieurs dioramas et MOCs (Indiana Jones, Battlestar Galactica, notre île des pirates, un saloon western, un dio Battle sur Hoth, et un dio city de 14 x 6 baseplates composé de modulars - dont deux MOCs - d’une gare, entouré d’une double boucle de rails sur lesquelles nous avons fait circuler quelques trains pendant la journée. Trains que plusieurs enfants ont eu le plaisir de conduire pendant quelques minutes. Juste derrière, sur des tables, une collection d’UCS Star Wars et une série de vignettes "Mythologie" exposées au store de Lille l’été dernier complétaient la partie exposition.
 
-[![](/media/archive/2017/db3c5e546c75306911ba1027.webp)](https://www.freelug.org/IMG/jpg/Expo_Wavrin_2017_002.jpg)
+[![](/media/archive/2017/db3c5e546c75306911ba1027.webp)](/media/archive/2017/original-9ee3e46f2639c08fee42e13a.webp)
 
-[![](/media/archive/2017/17a9dc444834eb6f0cd28ecc.webp)](https://www.freelug.org/IMG/jpg/Expo_Wavrin_2017_003.jpg)
+[![](/media/archive/2017/17a9dc444834eb6f0cd28ecc.webp)](/media/archive/2017/original-9ed0e5f7c44b4eccd3c01fa8.webp)
 
-[![](/media/archive/2017/ff63e10d74b08224ec2ef3f0.webp)](https://www.freelug.org/IMG/jpg/Expo_Wavrin_2017_006.jpg)
+[![](/media/archive/2017/ff63e10d74b08224ec2ef3f0.webp)](/media/archive/2017/original-c8066eabec2822b7695cebf8.webp)
 
-[![](/media/archive/2017/895d0c3dc63ea374dd2e488c.webp)](https://www.freelug.org/IMG/jpg/Expo_Wavrin_2017_007.jpg)
+[![](/media/archive/2017/895d0c3dc63ea374dd2e488c.webp)](/media/archive/2017/original-1048b2a2f157d4fe7c9e1259.webp)
 
-[![](/media/archive/2017/a9ab49d1632baddf7d7b3650.webp)](https://www.freelug.org/IMG/jpg/Expo_Wavrin_2017_009.jpg)
+[![](/media/archive/2017/a9ab49d1632baddf7d7b3650.webp)](/media/archive/2017/original-53ddbc149c60aa58af957a0f.webp)
 
-[![](/media/archive/2017/45656b1f32cd4f8b5f1d7e3f.webp)](https://www.freelug.org/IMG/jpg/Expo_Wavrin_2017_013.jpg)
+[![](/media/archive/2017/45656b1f32cd4f8b5f1d7e3f.webp)](/media/archive/2017/original-4bc1a8fec1ef004ce04a5d28.webp)
 
-[![](/media/archive/2017/b1d5c9c4af4a98e17efbc099.webp)](https://www.freelug.org/IMG/jpg/Expo_Wavrin_2017_004.jpg)
+[![](/media/archive/2017/b1d5c9c4af4a98e17efbc099.webp)](/media/archive/2017/original-63903e485ca32b6ee53a1c18.webp)
 
-[![](/media/archive/2017/f8f5dad3bcca58075ba05282.webp)](https://www.freelug.org/IMG/jpg/Expo_Wavrin_2017_005-2.jpg)
+[![](/media/archive/2017/f8f5dad3bcca58075ba05282.webp)](/media/archive/2017/original-6e325c5d0acee4470b3a66f1.webp)
 
-[![](/media/archive/2017/1080122990550b3c4c14274f.webp)](https://www.freelug.org/IMG/jpg/Expo_Wavrin_2017_008.jpg)
+[![](/media/archive/2017/1080122990550b3c4c14274f.webp)](/media/archive/2017/original-53df6cec00d6220001566767.webp)
 
 A cet espace, se sont ajoutés une table sur laquelle nous avons versé un bac de briques rouges, pour que les jeunes laissent exprimer leur créativité, et un espace pour de l’initiation et un tournoi de TechBall.  
 A ce sujet, nous avons eu la belle surprise en arrivant de nous voir offrir un terrain de TechBall complet, de 2m x 1m, en contreplaqué, fabriqué par le menuisier local et offert par l’ACA.  
 Il ne nous restera plus qu’à le mettre en peinture, dès les beaux jours revenus.
 
-[![](/media/archive/2017/b2b4b66814ad324b29c5c81d.webp)](https://www.freelug.org/IMG/jpg/Expo_Wavrin_2017_014.jpg)
+[![](/media/archive/2017/b2b4b66814ad324b29c5c81d.webp)](/media/archive/2017/original-80bd7cc09a1740a8c2756f21.webp)
 
-[![](/media/archive/2017/7026597e89532e8fc175a255.webp)](https://www.freelug.org/IMG/jpg/Expo_Wavrin_2017_011.jpg)
+[![](/media/archive/2017/7026597e89532e8fc175a255.webp)](/media/archive/2017/original-3fbca212c560e644c285bf13.webp)
 
-[![](/media/archive/2017/a4f12ff8053700301f0d42a4.webp)](https://www.freelug.org/IMG/jpg/Expo_Wavrin_2017_012.jpg)
+[![](/media/archive/2017/a4f12ff8053700301f0d42a4.webp)](/media/archive/2017/original-1abb5771742d2641b8dcef6e.webp)
 
 Les gagnants du Tournoi de TechBall.
 

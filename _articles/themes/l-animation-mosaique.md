@@ -104,11 +104,11 @@ Regrouper les pièces nécessaires à la création des plus grandes fresques né
 
 **Une fresque géante à Fana’briques en 2011**
 
-[![](/media/archive/2013/282dba8815a07f00e307921d.webp)](https://www.freelug.org/IMG/jpg/P9230076_2_.jpg)
+[![](/media/archive/2013/282dba8815a07f00e307921d.webp)](/media/archive/2013/original-c660df1267826d8a6dd5bdbd.webp)
 
 **Veneux-les-sablons en 2012**
 
-[![](/media/archive/2015/3d55595f09c70097c89c37f5.webp)](https://www.freelug.org/IMG/jpg/MosaiqueDiemoz2015.jpg)
+[![](/media/archive/2015/3d55595f09c70097c89c37f5.webp)](/media/archive/2015/original-2433670cc86443f45b804b3d.webp)
 
 **Diémoz 2015**
 
@@ -120,7 +120,7 @@ Regrouper les pièces nécessaires à la création des plus grandes fresques né
 
 **Marcillat en Combrailles 2016**
 
-[![](/media/archive/2016/6554e8f782b06ae227bbaccc.jpg)](https://www.freelug.org/IMG/jpg/image_4.jpg)
+[![](/media/archive/2016/6554e8f782b06ae227bbaccc.jpg)](/media/archive/2016/original-6a629d02dd51f93b65de2939.webp)
 
 [![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/AnimationMosaique.pdf "PDF - 405.6 kio")
 

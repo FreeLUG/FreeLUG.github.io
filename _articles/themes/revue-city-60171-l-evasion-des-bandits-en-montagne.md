@@ -26,23 +26,23 @@ Le thème de la police est, avec celui des pompiers, le thème récurent chez la
 
 La première chose que l’on remarque sur cette nouvelle gamme CITY, c’est le relooking de l’emballage. Le bandeau bleu est toujours présent, mais il est travaillé de manière à donner un effet de texture, pas seulement sur la face avant, mais sur 5 des côtés de la boîte (seule la face avec le code barre ne change pas).
 
-[![](/media/archive/2018/f2d618510c0ae65f63ddce15.webp)](https://www.freelug.org/IMG/jpg/2017-12-28_-_60171_L_evasion_des_bandits_en_montagne_003.jpg)
+[![](/media/archive/2018/f2d618510c0ae65f63ddce15.webp)](/media/archive/2018/original-64a91e7520346dc8c4daabef.webp)
 
 La partie droite du bandeau propose toujours une tête de minifig, mais un élément de décor travaillé est placé en arrière plan. Pour cette thématique police de la montagne, il s’agit d’un beau sommet enneigé duquel dépasse un soleil couchant (ou levant). Le contenu de la boîte est également mis en valeur sur un beau décor, dépassant du cadre. L’ensemble est vraiment dynamique.
 
-[![](/media/archive/2018/286363a5a4580a9047ebaefc.webp)](https://www.freelug.org/IMG/jpg/2017-12-28_-_60171_L_evasion_des_bandits_en_montagne_004.jpg)
+[![](/media/archive/2018/286363a5a4580a9047ebaefc.webp)](/media/archive/2018/original-2b5066d11d735b65c1f7bb57.webp)
 
 La face arrière, à son habitude, propose les différents éléments de jouabilité dans 4 vignettes mises en relief. Là encore, le contenu dépasse des bords, dynamisant l’ensemble.
 
 ![](/media/archive/2018/be05aebb52a18ff1ad8f91c3.webp)
 
-[![](/media/archive/2018/4f1637ddcaf1c3d43378cee0.webp)](https://www.freelug.org/IMG/jpg/2017-12-28_-_60171_L_evasion_des_bandits_en_montagne_006.jpg)
+[![](/media/archive/2018/4f1637ddcaf1c3d43378cee0.webp)](/media/archive/2018/original-45d6cd6ba773819979b14899.webp)
 
 Il n’y a pas à dire, avec ce nouveau relooking de la gamme les boites gagnent vraiment en attrait. Ça fait vraiment envie.
 
 Deux sachets et une notice, le contenu habituel des boites dans cette catégorie de prix.
 
-[![](/media/archive/2018/21fadc5a079d96ff0561a3f4.webp)](https://www.freelug.org/IMG/jpg/2017-12-28_-_60171_L_evasion_des_bandits_en_montagne_007.jpg)
+[![](/media/archive/2018/21fadc5a079d96ff0561a3f4.webp)](/media/archive/2018/original-1249ceebbaf3ec4de5ca4623.webp)
 
 Contrairement au set similaire de la série mineurs, le 60184, les figurines sont montées dès le début de la notice. deux bandits et deux policiers, c’est équitable, un homme et une femme dans chaque camp, la parité est respectée.
 
@@ -50,9 +50,9 @@ On construit ensuite les éléments de jouabilité de chacun.
 
 Le tronc d’arbre sur laquelle madame bandit s’enfuit avec ses lingots d’or sur le dos.
 
-[![](/media/archive/2018/4738be04b7eac6d6634f9446.webp)](https://www.freelug.org/IMG/jpg/2017-12-28_-_60171_L_evasion_des_bandits_en_montagne_001.jpg)
+[![](/media/archive/2018/4738be04b7eac6d6634f9446.webp)](/media/archive/2018/original-2588f20788fb0a5c6796e57b.webp)
 
-[![](/media/archive/2018/b949030ec6bb0b3284107c3e.webp)](https://www.freelug.org/IMG/jpg/2017-12-28_-_60171_L_evasion_des_bandits_en_montagne_011.jpg)
+[![](/media/archive/2018/b949030ec6bb0b3284107c3e.webp)](/media/archive/2018/original-4fc04df27869390d146534d3.webp)
 
 On notera la tile round 2x2 reddish brown sérigraphiée pour faire le tronc d’arbre, qui n’apparaissait auparavant que dans le set Disney Princess : Snow White Cottage.
 
@@ -60,18 +60,18 @@ On notera la tile round 2x2 reddish brown sérigraphiée pour faire le tronc d�
 
 On équipe ensuite le policier de son quad afin qu’il se lance à la poursuite du tronc d’arbre, le long des rives de la rivière déchaînée.
 
-[![](/media/archive/2018/afb264fc10b54e165ddcf716.webp)](https://www.freelug.org/IMG/jpg/2017-12-28_-_60171_L_evasion_des_bandits_en_montagne_012.jpg)
+[![](/media/archive/2018/afb264fc10b54e165ddcf716.webp)](/media/archive/2018/original-b4050bc50979bf95559d3676.webp)
 
 Nouvelle pièce à l’inventaire : le garde boue. N’ayez crainte, il ne restera pas longtemps inédit à cette boite...
 
-[![](/media/archive/2018/6ce71872381795a847f4f30b.webp)](https://www.freelug.org/IMG/jpg/2017-12-28_-_60171_L_evasion_des_bandits_en_montagne_010.jpg)
+[![](/media/archive/2018/6ce71872381795a847f4f30b.webp)](/media/archive/2018/original-2538d4559aa2e19a907ac604.webp)
 
 Vient le temps de monter l’arbre creux, autour duquel se retrouvent la policière et le bandit armé d’une pelle. Un peu de branchage vient habilement dissimuler la cachette (hu hu hu). C’est ici qu’intervient LA nouvelle pièce qui a été largement commentée dans les différents forums lorsque les premiers visuels ont fuité : l’essaim d’abeille.  
 C’est sympa, elle s’emboite sur la tête de la fig. Je suis très curieux et impatient de voir comment cette pièce va être détournée dans de futurs sets ou par les MOCeurs sur la toile.
 
-[![](/media/archive/2018/6ed31f569e0069fc7f649a5b.webp)](https://www.freelug.org/IMG/jpg/2017-12-28_-_60171_L_evasion_des_bandits_en_montagne_002.jpg)
+[![](/media/archive/2018/6ed31f569e0069fc7f649a5b.webp)](/media/archive/2018/original-14f16f4349ade00b3df556d2.webp)
 
-[![](/media/archive/2018/5384b3ef66692e3a1d12ef47.webp)](https://www.freelug.org/IMG/jpg/2017-12-28_-_60171_L_evasion_des_bandits_en_montagne_013.jpg)
+[![](/media/archive/2018/5384b3ef66692e3a1d12ef47.webp)](/media/archive/2018/original-59c9af6d70ba2b77b10a103b.webp)
 
 Du côté des figs :
 
@@ -89,7 +89,7 @@ Pourquoi TLC se sent obligé de coller systématiquement une dent en or ou manqu
 
 _La policière :_
 
-[![](/media/archive/2018/a303a90968ffdad3d7d71d08.webp)](https://www.freelug.org/IMG/jpg/2017-12-28_-_60171_L_evasion_des_bandits_en_montagne_017.jpg)
+[![](/media/archive/2018/a303a90968ffdad3d7d71d08.webp)](/media/archive/2018/original-0b948971fc3f5be6ca8b7665.webp)
 
 Il n’est jamais évident de faire du neuf lorsqu’on doit évoquer un uniforme de policier. LEGO® réutilise les jambes en dark tan qui figurent également dans le thème mineurs, et équipe sa policière d’un gilet tactique avec talkie-walkie, gourde, micro, et badge. Le travail est propre, fin et fait parfaitement le job !
 
@@ -99,7 +99,7 @@ _Le policier pilote de quad :_
 
 On notera les deux petites décorations sur les pointes du col de chemise. Pour le reste, même si la sérigraphie est propre, rien de vraiment original.
 
-[![](/media/archive/2018/6354f300284e706ce2626f74.webp)](https://www.freelug.org/IMG/jpg/2017-12-28_-_60171_L_evasion_des_bandits_en_montagne_014.jpg)
+[![](/media/archive/2018/6354f300284e706ce2626f74.webp)](/media/archive/2018/original-51d14c93621739645bc9d588.webp)
 
 **Conclusion :**  
 Malgré ses 6 pièces de plus, je suis moins emballé par ce set que par le [60184 : l’équipe minière](/articles/revue-city-60184-l-equipe-miniere/). Il faut reconnaître que les sets police ont du mal à se renouveler malgré l’environnement dans lequel les personnages évoluent. On tourne en rond entre les différentes évasions et poursuites. Ce ne sont pas les deux pièces inédites du set, ni les nouveaux vêtements qui feront la différence. J’attends avec impatience que le motif chemise à carreaux trappeur soit utilisé sans un uniforme de prisonnier en dessous.

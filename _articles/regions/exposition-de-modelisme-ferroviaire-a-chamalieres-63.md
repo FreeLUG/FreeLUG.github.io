@@ -17,11 +17,11 @@ Nous étions deux adhérents à avoir répondu présents pour cette modeste expo
 
 Après une coordination de notre stand menée à l’aide des outils web de l’association (liste de discussion, échange de photos, plan du stand), nous avons choisi de faire cohabiter un diorama interactif de trains, proposé par Frogleap, et de grues et une ville pleine de détails et de petites scènes cocasses, proposée par Mamy Danny.
 
-[![](/media/archive/2013/99f1a665b005925ca86889b1.webp)](https://www.freelug.org/IMG/jpg/small-CIMG8897.jpg)
+[![](/media/archive/2013/99f1a665b005925ca86889b1.webp)](/media/archive/2013/original-de22561d18187d7b20001fad.webp)
 
 Les enfants étaient à la fête, car c’était un des rares stands où ils avaient le droit de toucher et même de jouer autant qu’ils voulaient... dans la limite de la patience des parents :)
 
-[![](/media/archive/2013/2629ea5eab8458177d12581d.webp)](https://www.freelug.org/IMG/jpg/small-CIMG8906.jpg)
+[![](/media/archive/2013/2629ea5eab8458177d12581d.webp)](/media/archive/2013/original-a9da74ddd83ad8f881d76ecb.webp)
 
 Un week-end agréable à jouer au LEGO entre enfants plus ou moins grands.
 

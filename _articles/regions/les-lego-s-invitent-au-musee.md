@@ -34,27 +34,27 @@ Benoît restera avec la partie City et Technic, Rémi sera avec la construction 
 
 Voici quelques photos de notre exposition :
 
-[![](/media/archive/2016/fc743713da4fd19f0219ca24.webp)](https://www.freelug.org/IMG/jpg/expo_chartres_SH_36.jpg)
+[![](/media/archive/2016/fc743713da4fd19f0219ca24.webp)](/media/archive/2016/original-4abf01c17a92cd70f2b9e2a1.webp)
 
 **Construction des enfants**
 
-[![](/media/archive/2016/a53702052d5450ce0c1ccf20.webp)](https://www.freelug.org/IMG/jpg/expo_chartres_SH_04.jpg)
+[![](/media/archive/2016/a53702052d5450ce0c1ccf20.webp)](/media/archive/2016/original-f1b3cd35e2e379d89b6905b8.webp)
 
 **Partie Technic de Rémi**
 
-[![](/media/archive/2016/086d0cd41fb3745ccbb55248.webp)](https://www.freelug.org/IMG/jpg/expo_chartres_SH_02.jpg)
+[![](/media/archive/2016/086d0cd41fb3745ccbb55248.webp)](/media/archive/2016/original-a14c103fb35b664a358529ae.webp)
 
 **Partie City de Sébastien**
 
-[![](/media/archive/2016/fd7ab16b1e6b8c6879ab0229.webp)](https://www.freelug.org/IMG/jpg/20160604_191929.jpg)
+[![](/media/archive/2016/fd7ab16b1e6b8c6879ab0229.webp)](/media/archive/2016/original-e6fd6491fab86b1eb6a06abc.webp)
 
 **Partie Technic de Benoît**
 
-[![](/media/archive/2016/8011df48f9b7e8a1076f09ca.webp)](https://www.freelug.org/IMG/jpg/13323357_1300356589993977_1207152545016661594_o.jpg)
+[![](/media/archive/2016/8011df48f9b7e8a1076f09ca.webp)](/media/archive/2016/original-922d8234732380c351623025.webp)
 
 **Mosaïque une fois finie**
 
-[![](/media/archive/2016/92911e3818812e36716be972.png)](https://www.freelug.org/IMG/gif/mosaique.gif)
+[![](/media/archive/2016/92911e3818812e36716be972.png)](/media/archive/2016/original-0fa5a183b6f3701150361554.gif)
 
 **Petit gif de la construction de la mosaïque**
 

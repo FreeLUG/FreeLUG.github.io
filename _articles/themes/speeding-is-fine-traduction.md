@@ -30,7 +30,7 @@ De retour dans le monde de LEGO, la vitesse n’est pas facilement réalisable. 
 **La voie des puristes**
 
 Quelques trucs existent pour résoudre ces problèmes. Des courbes de très grand rayon peuvent être construites comme décrit dans l’article « Lisser les courbes sans angles de coupe » dans le numéro de RailBricks n ° 1 ou "Fun avec des rayons" dans RailBricks question 7 #. Cela permet aux trains de rouler à plein régime sans les incliner ni dérailler. Ces courbes peuvent également être améliorées en élevant le côté extérieur du rail, créant ainsi un dévers.  
-[Grande courbe](http://www.freelug.org/spip.php?article1195)
+[Grande courbe](/articles/une-ligne-moyenne-vitesse-pour-la-mise-au-point-des-trains-pour-la-lgv2/)
 
 La question de l’alimentation est plus technique à résoudre. A première vue, on pourrait penser que l’augmentation du nombre de moteurs rendrait le train plus rapide. C’est vrai, mais à une très petite échelle : vous ne pourrez certainement pas doubler la vitesse de votre train de cette façon. Pire, vous pourriez même le ralentir car les moteurs sont lourds.
 
@@ -67,7 +67,7 @@ Les rails droits LEGO sont de 12,8 cm de long. En conséquence, le train rencont
 **Les courbes**
 
 La courbe de la ligne à grande vitesse n’a pas seulement un grand rayon (1,5 m), mais elle dispose également d’un dévers (maximum 13 °). Comme dans le monde réel, une clotoïde est utilisée comme courbe de transition de voie dans le but de limiter les conséquences de l’accélération centrifuge  
-[Trains et virages](http://www.freelug.org/spip.php?article1041)
+[Trains et virages](/articles/trains-et-virages/)
 
 ![](/media/archive/2012/7fc98081aa4cdaba124cca6c.webp)
 
@@ -95,12 +95,12 @@ Pour en voir plus :
 
 [Le record du monde de vitesse d’un train LEGO - 06/2014](http://railbricks.com/magazine/issue-14/)
 
-[Règlement V3 : record du monde de vitesse d’un train LEGO](http://www.freelug.org/spip.php?article1687)
+[Règlement V3 : record du monde de vitesse d’un train LEGO](/articles/reglement-v3-record-du-monde-de-vitesse-d-un-train-lego/)
 
-[Le record du monde de vitesse d’un train LEGO - 07/2012](http://www.freelug.org/spip.php?article1513)
+[Le record du monde de vitesse d’un train LEGO - 07/2012](/articles/le-record-du-monde-de-vitesse-d-un-train-lego-07-2012/)
 
-[Construction de la LGV V.2](http://www.freelug.org/spip.php?article1220)
+[Construction de la LGV V.2](/articles/construction-de-la-lgv-v-2/)
 
-[Construction de la LGV V.1](http://www.freelug.org/spip.php?article1368)
+[Construction de la LGV V.1](/articles/construction-de-la-lgv-v-1/)
 
-[Fana L.G.V. et record train grande vitesse - le B a BA](http://www.freelug.org/spip.php?article1136)
+[Fana L.G.V. et record train grande vitesse - le B a BA](/articles/fana-l-g-v-et-record-train-grande-vitesse-le-b-a-ba/)

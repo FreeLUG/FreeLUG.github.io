@@ -12,7 +12,7 @@ layout: default
         {% if page.authors.size > 0 %}<p>Par {% include author-credits.html article=page %}</p>{% endif %}
       </div>
     </header>
-    {% if page.source_url and page.source_url != "" %}<p class="archive-notice">Un article de l’histoire de FreeLUG. Les informations et liens correspondent à sa date de publication.</p>{% endif %}
+    {% if page.source_url and page.source_url != "" and page.archive_notice != false %}<p class="archive-notice">Un article de l’histoire de FreeLUG. Les informations et liens correspondent à sa date de publication.</p>{% endif %}
     <div class="article-body">{{ content }}</div>
     <footer class="article-footer">
       {% assign section = site.sections | where: "permalink", page.section | first %}

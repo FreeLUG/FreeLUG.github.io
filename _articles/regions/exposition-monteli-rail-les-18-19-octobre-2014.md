@@ -12,13 +12,13 @@ source_url: "https://www.freelug.org/spip.php?article1927"
 
 Un aller-retour en covoiturage sur la journée qui valait le coup, pour voir les copains et s’en faire de nouveaux !
 
-[![](/media/archive/2015/2cdde5867d2d7dbeacbaf182.webp)](https://www.freelug.org/IMG/jpg/20141018_113604.jpg)
+[![](/media/archive/2015/2cdde5867d2d7dbeacbaf182.webp)](/media/archive/2015/original-9cc21748f07fda93bc85f23b.webp)
 
 Et puis l’intérêt de ce genre d’expo c’est qu’on peut aussi s’intéresser à autre chose qu’aux briques LEGO... Mais bon : "chassez le naturiste : il revient au bungalow..." ! Je veux dire par là, euh... que... euh... Mais bon, vous aviez compris : c’est nous qu’on est les plus beaux ! ;-)
 
-[![](/media/archive/2015/d8b0e5d72d25a852e4831c87.webp)](https://www.freelug.org/IMG/jpg/20141018_142250.jpg)
+[![](/media/archive/2015/d8b0e5d72d25a852e4831c87.webp)](/media/archive/2015/original-fd7c27a8d11d745c4a6aa43e.webp)
 
-[![](/media/archive/2015/dc674c2c8e25cf613db96039.webp)](https://www.freelug.org/IMG/jpg/20141018_113710.jpg)
+[![](/media/archive/2015/dc674c2c8e25cf613db96039.webp)](/media/archive/2015/original-e9664d5532f128adca73fc2d.webp)
 
 La prochaine, c’est quand ?
 
@@ -51,15 +51,15 @@ Montélirail c’est tous les 2 ans et on nous attend de pied ferme en 2016, ave
 Alors à très bientôt et encore MERCI à tous !!  
 Pour finir quelques souvenirs :
 
-[![](/media/archive/2015/63ce9f922b91667c15373e9e.webp)](https://www.freelug.org/IMG/jpg/la_gare_de_montelimar.jpg)
+[![](/media/archive/2015/63ce9f922b91667c15373e9e.webp)](/media/archive/2015/original-8f2943c793835c681e5b5acd.webp)
 
 **la superbe gare de Montélimar**
 
-[![](/media/archive/2015/fce2f067288c7a25e9f76fe0.webp)](https://www.freelug.org/IMG/jpg/le_TGV.jpg)
+[![](/media/archive/2015/fce2f067288c7a25e9f76fe0.webp)](/media/archive/2015/original-5311baf452333603f2d1e049.webp)
 
 **Le TGV à fond !**
 
-[![](/media/archive/2015/342f5563b5d99439ba6a4780.webp)](https://www.freelug.org/IMG/jpg/l_envers_du_decor.jpg)
+[![](/media/archive/2015/342f5563b5d99439ba6a4780.webp)](/media/archive/2015/original-28de9bfc86628d1483ae8a39.webp)
 
 **L’envers du décor**
 

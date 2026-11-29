@@ -35,11 +35,11 @@ Plus de la moitié des 13 heures de montage fut consacrée à l’installation d
 
 Heureusement le "fil de fer en cuivre" de Gilles a été omniprésent, et nous a permis de résoudre les nombreux cas de fixation et accrochages divers ;-))
 
-[![](/media/archive/2009/3da092693db9ce405d98553e.webp)](https://www.freelug.org/IMG/jpg/Vue_generale.jpg)
+[![](/media/archive/2009/3da092693db9ce405d98553e.webp)](/media/archive/2009/original-e9059d250836aa2f912bdc46.webp)
 
 La fête n’aurait pas été complète sans la fanfare qui a accompagné le vin d’honneur de l’inauguration en présence des officiels.
 
-[![](/media/archive/2009/729716b1969edd2d23e792a8.webp)](https://www.freelug.org/IMG/jpg/La_Fanfare.jpg)
+[![](/media/archive/2009/729716b1969edd2d23e792a8.webp)](/media/archive/2009/original-4e76a2ad5207c169ef5ef776.webp)
 
 Passons au petit tour du stand en images.
 
@@ -63,7 +63,7 @@ _Jean-Marc_
 
 Ma petite brique à cet article pour souligner que Gilles a eu bien raison d’insister pour qu’on le fasse ce triage. On s’est bien amusé et ses lampadaires ont été tout simplement magnifiques dans la pénombre, la classe !
 
-[![](/media/archive/2009/bbf73c86f2790dded796ba86.webp)](https://www.freelug.org/IMG/jpg/Gilles_Philippe_et_Jeremy_1600x1200_.jpg)
+[![](/media/archive/2009/bbf73c86f2790dded796ba86.webp)](/media/archive/2009/original-72c090114764116bc09e630e.webp)
 
 **Gilles et Philippe**
 
@@ -75,11 +75,11 @@ _Philippe_
 
 Le camping a été installé derrière le croisement des rails. Il est vrai que les pauvres vacanciers avaient du mal à rester calmes avec tous ces trains qui déraillaient autour d’eux.
 
-[![](/media/archive/2009/cb4386ce2b6e67f33bd0e75c.webp)](https://www.freelug.org/IMG/jpg/Daniela_Sylvain_1600x1200_.jpg)
+[![](/media/archive/2009/cb4386ce2b6e67f33bd0e75c.webp)](/media/archive/2009/original-d39ff519ce37d4ba69a34da0.webp)
 
 A la ferme, c’était beaucoup plus calme. Les agriculteurs travaillaient au champ, à la tombée de la nuit, sous les yeux presque fermés des vaches et des chevaux.
 
-[![](/media/archive/2009/ddfa1f03ef6ec4cceaf29e17.webp)](https://www.freelug.org/IMG/jpg/Daniela_et_Sylvain_1600x1200_.jpg)
+[![](/media/archive/2009/ddfa1f03ef6ec4cceaf29e17.webp)](/media/archive/2009/original-642b6a3994dc948c70e0faf0.webp)
 
 _Daniela et Sylvain_
 
@@ -91,7 +91,7 @@ La mine est posée sur 2 plaques 48x48 : pas facile à transporter car je n’a
 On peut donc y voir deux galeries de mines, l’intérieur est éclairé avec des guirlandes led à piles, recouvertes de diamants ou de plaques rondes 1x1 transparentes.  
 Les leds permettaient d’avoir suffisamment de lumière tout en gardant la lumière ambiante que l’on peut avoir à l’intérieur d’une vraie mine.
 
-[![](/media/archive/2009/a1626824ad1e05cf03603dcf.webp)](https://www.freelug.org/IMG/jpg/La_mine.jpg)
+[![](/media/archive/2009/a1626824ad1e05cf03603dcf.webp)](/media/archive/2009/original-af22bce4451e278dfcb0ecd1.webp)
 
 Le dimanche, Denis a rajouté une lumière noire, ce qui a augmenté la brillance de certaines pièces en avant-plan (rochers, monstres Power Miners, araignées, diamants...).  
 Une arche en premier plan permettait de faire passer une voie de chemin de fer à 60 cm de hauteur sur 96 tenons.  
@@ -103,7 +103,7 @@ _Jérémy_
 
 Les scouts se sont installés au pied d’un château d’eau et d’une petite éolienne. Ils souhaitaient aussi la tranquillité, mais à leur grand surprise, sur la route pas loin de là, il y avait des énormes embouteillages. Afin de trouver la raison de ce vacarme, un éclaireur est parti chercher l’explication. "C’est à cause d’un parc d’attractions pas loin !" dit-il à son retour. "Ne serait-il pas agréable d’aller y faire un tour ?"
 
-[![](/media/archive/2009/8ee442366e91e63180427551.webp)](https://www.freelug.org/IMG/jpg/Le_camp_scouts.jpg)
+[![](/media/archive/2009/8ee442366e91e63180427551.webp)](/media/archive/2009/original-737ce2431ff476bfe37a2f97.webp)
 
 **Les Scouts autour du feu de camp**
 
@@ -113,7 +113,7 @@ _Daniela, Denis et Syvain_
 
 Un volcan... J’ai de temps en temps regretté d’avoir eu cette idée ;-), car à la fin, tout n’était pas comme prévu au début. Des idées de départ n’ont pas été réalisées, ou n’étaient pas fonctionnelles... Mais d’autres ont pris leur place.
 
-[![](/media/archive/2009/550da1f1690fb5dcdb821e23.webp)](https://www.freelug.org/IMG/jpg/Le_volcan2.jpg)
+[![](/media/archive/2009/550da1f1690fb5dcdb821e23.webp)](/media/archive/2009/original-43cd6bcafc860d5073ec2a60.webp)
 
 L’idée de Denis de faire une exposition dans l’obscurité nous a fait pas mal réfléchir et pour ma part, obligé à ressortir mon fer à souder qui n’avait pas chauffé autant depuis bien longtemps... Mais l’ambiance donnée au "stand" FreeLUG était au rendez-vous.
 
@@ -128,13 +128,13 @@ _Gilles_
 
 Le petit village était paisible et les gens heureux d’être chez eux dans leurs petites maisons chaleureusement illuminées.
 
-[![](/media/archive/2009/df43f5db8654bba7b1cbd41c.webp)](https://www.freelug.org/IMG/jpg/Daniela_et_Sylvain_detai_1_1600x1200_.jpg)
+[![](/media/archive/2009/df43f5db8654bba7b1cbd41c.webp)](/media/archive/2009/original-67afb0dcbf8703200fada62d.webp)
 
 Certains sont tout de même sortis pour se faire un petit restaurant entre amis dans la pizzeria du village, mais ils avaient beaucoup de mal à trouver leur chemin, car par un mystère inexplicable, les lampadaires dans les rues étaient tous en panne.  
 Une équipe d’intervention a été envoyée rapidement sur place, mais, malgré tous leurs efforts, ils n’ont pas réussi à résoudre le problème.  
 Mystère...
 
-[![](/media/archive/2009/5e6f48d59b2cfa8e40535401.webp)](https://www.freelug.org/IMG/jpg/Daniela_et_Sylvain_detail_1600x1200_.jpg)
+[![](/media/archive/2009/5e6f48d59b2cfa8e40535401.webp)](/media/archive/2009/original-13123afe440c8bedfa76844d.webp)
 
 _Daniela et Sylvain_
 
@@ -180,7 +180,7 @@ Mon module est une maison en feu. Les flammes en papier crépon sont actionnées
 
 Dernière et ultime sortie de la grue 7905 après quelques modifications (motorisation des mouvements et éclairage) par rapport au modèle original. Elle est mise en scène pour la construction d’un immeuble de type [Brickciel](/articles/projet-brickciel/)
 
-[![](/media/archive/2009/6819af1e63fa772eda7b73c0.webp)](https://www.freelug.org/IMG/jpg/DSCF5114-philo.jpg)
+[![](/media/archive/2009/6819af1e63fa772eda7b73c0.webp)](/media/archive/2009/original-de68fd5974f384c3a7770084.webp)
 
 **Manifestation d’agriculteur (photo de Philo)**
 
@@ -208,7 +208,7 @@ L’idée m’est venue en lisant une revue de train miniature, mais les problè
 
 Après avoir presque tout résolu, raccorder le module au réseau FreeLUG fut pour moi une grande satisfaction.
 
-[![](/media/archive/2009/4526762bbe23de626077250e.webp)](https://www.freelug.org/IMG/jpg/Rotonde.jpg)
+[![](/media/archive/2009/4526762bbe23de626077250e.webp)](/media/archive/2009/original-ac4e2af96c80ee4a78e27868.webp)
 
 **La gare de fret et la rotonde**
 
@@ -249,7 +249,7 @@ Une double table était à la disposition des constructeurs, improvisateurs, des
 A la table de jeux, il y avait toujours du monde curieux de voir ce qu’on y faisait. Il y avait un jeu inventé par Florian, un puzzle de LEGO CITY ainsi que les jeux de société qui seront commercialisés prochainement par LEGO.  
 Mon activité de devinette sur le thème du sport, qui avait déjà fait un tour à [Fana’briques 2009](/articles/fanabriques-2009-dunk-reussi/) était présente également et les participants au jeu étaient heureux de repartir avec un petit cheval marron.
 
-[![](/media/archive/2009/2331aeb8c08e95a76de0e357.webp)](https://www.freelug.org/IMG/jpg/Table_des_jeux_1600x1200_.jpg)
+[![](/media/archive/2009/2331aeb8c08e95a76de0e357.webp)](/media/archive/2009/original-0cfa2fa3dbee83f1d4cccbbe.webp)
 
 _Daniela et Sylvain_
 

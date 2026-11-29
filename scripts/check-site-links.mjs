@@ -142,6 +142,9 @@ for (const collection of ['_articles', '_sections', '_authors']) {
     if (metadata.source_id) assert.equal(legacy[kind + metadata.source_id], metadata.permalink, `Stale legacy map: ${name}`);
     assert.equal(document.querySelector('link[rel="canonical"]').getAttribute('href'), url);
     if (collection !== '_articles') continue;
+    const hasSource = Boolean(metadata.source_url);
+    assert.equal(Boolean(document.querySelector('article > .archive-notice')), hasSource && metadata.archive_notice !== false, `Wrong archive notice: ${name}`);
+    if (hasSource) assert.equal(document.querySelector('.article-footer a.text-link')?.getAttribute('href'), metadata.source_url, `Missing original source: ${name}`);
     const schema = JSON.parse(document.querySelector('script[type="application/ld+json"]').textContent);
     assert.equal(schema['@type'], 'Article');
     assert.equal(schema.headline, metadata.title);

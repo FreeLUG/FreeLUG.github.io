@@ -26,7 +26,7 @@ Dans ce petit test, nous allons voir en détail un de leur produit, les rails dr
 
 Tout d’abord, commençons par l’emballage. Les rails sont livrés dans une boite rectangulaire de bonne facture. On voit le modèle de rail, sa référence, la quantité dans la boite.
 
-[![](/media/archive/2021/261f36951ff4d62eefe11609.webp)](https://www.freelug.org/IMG/jpg/boite_recto.jpg)
+[![](/media/archive/2021/261f36951ff4d62eefe11609.webp)](/media/archive/2021/original-4aa3ecd7e1476768ae5e0944.webp)
 
 **Boite Recto**
 
@@ -34,7 +34,7 @@ DOAN Duy Hai
 
 Côté verso, on voit quelques descriptions du produit mais surtout l’explication du système de notation **Rxx**.
 
-[![](/media/archive/2021/250b97f3dc4ebe332f596b00.webp)](https://www.freelug.org/IMG/jpg/boite_verso.jpg)
+[![](/media/archive/2021/250b97f3dc4ebe332f596b00.webp)](/media/archive/2021/original-29bad0273520695e4402ced3.webp)
 
 **Boite Verso**
 
@@ -42,7 +42,7 @@ DOAN Duy Hai
 
 Un petit zoom sur l’explication du système de courbure **Rxx**
 
-[![](/media/archive/2021/881b1776c0e5873bf5fc559f.webp)](https://www.freelug.org/IMG/jpg/boite_verso_zoom.jpg)
+[![](/media/archive/2021/881b1776c0e5873bf5fc559f.webp)](/media/archive/2021/original-4214d16db4869535f5bbdc0b.webp)
 
 **Système de courbure Rxx**
 
@@ -68,7 +68,7 @@ On voit donc que pour les gros amateurs de trains 9V, avec une commande groupée
 
 ## #Déballage
 
-[![](/media/archive/2021/f0ee5d31a4a779b63509c175.webp)](https://www.freelug.org/IMG/jpg/boite_ouverte.jpg)
+[![](/media/archive/2021/f0ee5d31a4a779b63509c175.webp)](/media/archive/2021/original-5efbfd9d198404e732c95cbd.webp)
 
 **Boite Ouverte**
 
@@ -76,7 +76,7 @@ DOAN Duy Hai
 
 Une fois déballé, nous voyons 2 lignes de rails tenus par des cartons à chaque bout. Ce sont des rails droits de **32 tenons** de longueur, soit la longueur **double** des rails droits standards LEGO (ref. 2865).
 
-[![](/media/archive/2021/df7b89c70abebdb6a3b80fe9.webp)](https://www.freelug.org/IMG/jpg/rail_zoom.jpg)
+[![](/media/archive/2021/df7b89c70abebdb6a3b80fe9.webp)](/media/archive/2021/original-83e5527af315840ac6fe2cbb.webp)
 
 **Zoom sur Rail**
 
@@ -84,7 +84,7 @@ DOAN Duy Hai
 
 En regardant de près, on voit que la forme générale est identique aux rails LEGO originaux, y compris le système pour emboîter les rails les uns aux autres.
 
-[![](/media/archive/2021/47b354eb1cfc8b3928e19528.webp)](https://www.freelug.org/IMG/jpg/rail_tenon.jpg)
+[![](/media/archive/2021/47b354eb1cfc8b3928e19528.webp)](/media/archive/2021/original-5fa51a6cd1cbafb4f48cdc9a.webp)
 
 **Logo sur Tenons**
 
@@ -108,7 +108,7 @@ Concernant l’emboitement entre 2 rails, que ce soit les nouveaux rails FxBrick
 
 ## ##Colorimétrie
 
-[![](/media/archive/2021/d05c040ebb2e6abe4f57be8b.webp)](https://www.freelug.org/IMG/jpg/rail_clipse_.jpg)
+[![](/media/archive/2021/d05c040ebb2e6abe4f57be8b.webp)](/media/archive/2021/original-e919c8fead0ee869940410df.webp)
 
 **Rails clipsés**
 
@@ -116,7 +116,7 @@ DOAN Duy Hai
 
 Quant à la couleur, évidemment on voit une différence lorsque c’est mélangé avec les anciens rails officiels car ces derniers sont dans l’ancienne teinte Dark Gray.
 
-[![](/media/archive/2021/295f9046734a8086e6735322.webp)](https://www.freelug.org/IMG/jpg/rail_dark_bluish_gray.jpg)
+[![](/media/archive/2021/295f9046734a8086e6735322.webp)](/media/archive/2021/original-eb4b302d296c2e63ffa1a60a.webp)
 
 **Comparaison de teinte**
 
@@ -126,13 +126,13 @@ Mis côte à côte avec un plate en nouveau Dark Bluish Gray, on ne distingue au
 
 ## ##Effet de torsion
 
-[![](/media/archive/2021/bb1d5d328241ce22dafca587.webp)](https://www.freelug.org/IMG/jpg/rail_sure_leve_1.jpg)
+[![](/media/archive/2021/bb1d5d328241ce22dafca587.webp)](/media/archive/2021/original-9750fc5dd73e8e005096e9cc.webp)
 
 **Effet de torsion 1**
 
 DOAN Duy Hai
 
-[![](/media/archive/2021/6613851dd9e27a0e95667ce1.webp)](https://www.freelug.org/IMG/jpg/rail_sure_leve_2.jpg)
+[![](/media/archive/2021/6613851dd9e27a0e95667ce1.webp)](/media/archive/2021/original-3042311d38b35941ee751c45.webp)
 
 **Effet de torsion 2**
 
@@ -148,13 +148,13 @@ Je dirais que c’est un point à surveiller effectivement. Je mettrai à jour c
 
 ## ##En selle Marcel !
 
-[![](/media/archive/2021/2ead3289b245cbab46cddbc4.webp)](https://www.freelug.org/IMG/jpg/rails_en_action.jpg)
+[![](/media/archive/2021/2ead3289b245cbab46cddbc4.webp)](/media/archive/2021/original-fdb82246fc27077b299a1193.webp)
 
 **En Action !**
 
 DOAN Duy Hai
 
-[![](/media/archive/2021/4fff618f8474e7ed765730a0.webp)](https://www.freelug.org/IMG/jpg/zoom_sur_le_train.jpg)
+[![](/media/archive/2021/4fff618f8474e7ed765730a0.webp)](/media/archive/2021/original-540d9e91f7dd92e566df413f.webp)
 
 **Petit train de Noël**
 

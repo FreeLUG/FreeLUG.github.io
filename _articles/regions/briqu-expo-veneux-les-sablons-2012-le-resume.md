@@ -37,11 +37,11 @@ Côté exposants il y avait la ville de Georg, un diorama Star Wars de Fabien et
 
 Nous avons eu la chance de pouvoir accueillir Nicolas avec le stand Culture LEGO, le graveur Eric avec ses amis Steven, Johan et Karine, et Jenni et Martin avec leur stand de pièces détachées.
 
-[![](/media/archive/2013/201024a93048072c2fca0da4.webp)](https://www.freelug.org/IMG/jpg/P9230093_2_.jpg)
+[![](/media/archive/2013/201024a93048072c2fca0da4.webp)](/media/archive/2013/original-b44e5ea3ffacb88dbab12169.webp)
 
 En animation nous avons eu la superbe mosaïque de Simon. Le thème c’était les super héros ainsi que la construction libre avec les briques jaunes 2x4.
 
-[![](/media/archive/2013/282dba8815a07f00e307921d.webp)](https://www.freelug.org/IMG/jpg/P9230076_2_.jpg)
+[![](/media/archive/2013/282dba8815a07f00e307921d.webp)](/media/archive/2013/original-c660df1267826d8a6dd5bdbd.webp)
 
 **Veneux-les-sablons en 2012**
 
@@ -112,25 +112,25 @@ _Sébastien_
 
 C’est la deuxième année que je fais cette exposition. L’an passé, j’avais exposé un circuit avec du city, mais cette année, changement de thème avec l’Egypte.
 
-[![](/media/archive/2013/d8517da41e0f78ab79f706dd.webp)](https://www.freelug.org/IMG/jpg/DSC_0933.jpg)
+[![](/media/archive/2013/d8517da41e0f78ab79f706dd.webp)](/media/archive/2013/original-ae936ea2d42f7d52d53390e0.webp)
 
 C’était la première sortie de la montagne animée et tu temple au format complet.
 
-[![](/media/archive/2013/7da0563a8a96caec475a0962.webp)](https://www.freelug.org/IMG/jpg/DSC_0922.jpg)
+[![](/media/archive/2013/7da0563a8a96caec475a0962.webp)](/media/archive/2013/original-63de6bc8dc28b0087a69a4de.webp)
 
 Malgré quelques soucis de mise en route, le mécanisme n’a pas eu trop de ratés le samedi. Quelques dents de pignons ont commencé à sauter en fin de journée… Une modification le dimanche matin a permis de résoudre le problème.
 
-[![](/media/archive/2013/092f448266d7ce43983bdea7.webp)](https://www.freelug.org/IMG/jpg/DSC_0923.jpg)
+[![](/media/archive/2013/092f448266d7ce43983bdea7.webp)](/media/archive/2013/original-d23b7f3408ebd6c6f317f4b2.webp)
 
 Beaucoup de visiteurs durant ce week-end et beaucoup d’échanges avec des passionnés peut-être futurs membres de FreeLUG.
 
 Beaucoup de belles réalisations avec le tas de briques, les visiteurs se sont vraiment impliqués.
 
-[![](/media/archive/2013/c049d934e7e102b186a288cb.webp)](https://www.freelug.org/IMG/jpg/DSC_1167.jpg)
+[![](/media/archive/2013/c049d934e7e102b186a288cb.webp)](/media/archive/2013/original-d4ed89c3aa8cf8919943e794.webp)
 
 Et les exposants ont offert un accueil chaleureux à l’entrée.
 
-[![](/media/archive/2013/42c6bf5b9867fe55b3bdc34d.webp)](https://www.freelug.org/IMG/jpg/DSC_1120.jpg)
+[![](/media/archive/2013/42c6bf5b9867fe55b3bdc34d.webp)](/media/archive/2013/original-674c26569bea081ccf8cfda6.webp)
 
 Bref une édition avec beaucoup de plaisir et de visiteurs, vivement l’édition 2013.
 
@@ -147,13 +147,13 @@ _Damien_
 J’ai beaucoup apprécié ma première exposition.  
 Les échanges avec les autres exposants et les visiteurs étaient une grande nouveauté pour moi qui n’avait réalisé que des vitrines de magasin.
 
-[![](/media/archive/2013/6d72a4c3c21715d36ed7c8e0.webp)](https://www.freelug.org/IMG/jpg/VENEUX_2012_2.jpg)
+[![](/media/archive/2013/6d72a4c3c21715d36ed7c8e0.webp)](/media/archive/2013/original-724dfb552c557a30e337f219.webp)
 
 Quelques petits soucis allant de la petite casse pendant le transport à mon moteur de train 9 V qui refuse de fonctionner sans être pousser, encore merci à Gilles pour sa loco.
 
 J’ai eu la preuve le dimanche matin que nos chère minifigs n’en font qu’à leur tête lorsqu’elles sont seules et qu’elles ne savent pas conduire.
 
-[![](/media/archive/2013/07cc8817e4316114306c4624.webp)](https://www.freelug.org/IMG/jpg/VENEUX_2012_7.jpg)
+[![](/media/archive/2013/07cc8817e4316114306c4624.webp)](/media/archive/2013/original-9fe2b916b87fea04e96b94d9.webp)
 
 Merci à l’équipe de bénévoles qui nous à accueilli, Daniela tu auras peut être une petite place pour moi en 2013 ?
 
@@ -161,7 +161,7 @@ _Cédric_
 
 L’équipe d’exposants :
 
-[![](/media/archive/2013/0c11bfe2ae18439134f90a90.webp)](https://www.freelug.org/IMG/jpg/DSC_1200.jpg)
+[![](/media/archive/2013/0c11bfe2ae18439134f90a90.webp)](/media/archive/2013/original-6fed1bbd1e5c2cfe55039f4d.webp)
 
 ## galeries de photos
 

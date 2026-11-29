@@ -24,11 +24,11 @@ L’AFMC fêtait ses 25 ans. Nous avons eu en cadeau une belle plaque commémora
 
 Après un petit tour par la [piscine de Chamalières](http://www.clermontcommunaute.net/index.php?option=com_content&view=article&id=564&Itemid=482), bel endroit que JAC vous conseille particulièrement mais assez pauvre en exposition LEGO, nous sommes arrivés sur le site de la salle omnisports du [Lycée Hôtelier de Chamalières](http://www.lyceedechamalieres.fr/) où se tenait l’exposition de modélisme ferroviaire attendue. Le montage a commencé vers 17h00 vendredi et c’est vers 13h00 le lendemain que tout était presque en place. Heureusement que nous sommes allés nous reposer dans la nuit.
 
-[![](/media/archive/2012/4a4e0b6c150badaf07207b0c.webp)](https://www.freelug.org/IMG/jpg/CIMG8351_1600x1200.jpg)
+[![](/media/archive/2012/4a4e0b6c150badaf07207b0c.webp)](/media/archive/2012/original-9f0cf488df96478db2cb1854.webp)
 
 A l’inauguration du samedi midi, les trains tournent dès le premier passage alors que le décors continu d’être monté pour l’ouverture au public à 14h00 ; signe d’une certaine habitude des expositions de la part de notre équipe de choc renforcée.
 
-[![](/media/archive/2012/6ad4f847dfc587502d3a686c.webp)](https://www.freelug.org/IMG/jpg/884061.jpg)
+[![](/media/archive/2012/6ad4f847dfc587502d3a686c.webp)](/media/archive/2012/original-2d6cc2b7bfeac14bd3240c4e.webp)
 
 **(c) 2012 La Montagne - groupe Centre France**
 
@@ -36,19 +36,19 @@ A l’inauguration du samedi midi, les trains tournent dès le premier passage a
 
 Le réseau tenait sur une partie seulement du diorama, avec la volonté de ne pas envahir de rails toutes les tables, ce qui laisse finalement plus de place utilisable aux constructions de ville. D’où une zone ferroviaire qui se tient d’un côté et une belle ville urbanisée et de loisirs de l’autre. Ce choix s’est avéré un bon pari car les visiteurs appréciaient autant les vues plus fouillées de la ville que le passage des trains.
 
-[![](/media/archive/2012/b3fd37d4c05773f5395dd69c.webp)](https://www.freelug.org/IMG/jpg/CIMG8415_1600x1200.jpg)
+[![](/media/archive/2012/b3fd37d4c05773f5395dd69c.webp)](/media/archive/2012/original-80a5090a03bf2afe14e2740a.webp)
 
 C’était un [réseau piloté en DCC](/articles/jouer-en-reseau-au-train-lego-ou-comment-concilier-plusieurs-passions-ludiques/) avec de l’équipement standard, quoique rôdé, et le tout dissimulé [dans les briques](/articles/module-de-commande-dcc-pour-six-aiguillages-motorises-9v-lego/) et les [moteurs 9V modifiés](/articles/integrer-un-module-dcc-dans-un-moteur-9v-lego/). Encore beaucoup de question de la part de nombreux visiteurs sur l’existence des rails 9V métalliques... "Ah non ma pauv’ Dame, ça ne se fait plus. Maintenant c’est tout en plastique et avec des piles" ; "Non cher Monsieur, les rails ne sont pas modifiés, ce sont les rails qui étaient vendus avant les rails plastiques". Des évidences pour nous les AFOLs et un étonnement systématique des spectateurs intéressés. Je vais finir par avoir l’impression d’exposer des pièces de musée, ce qui est un peu le cas.
 
-[![](/media/archive/2012/88fdaa0ff02e2a43c380e94d.webp)](https://www.freelug.org/IMG/jpg/CIMG8449_1600x1200.jpg)
+[![](/media/archive/2012/88fdaa0ff02e2a43c380e94d.webp)](/media/archive/2012/original-fcd3cff005bc6f7e2d828e87.webp)
 
 A propos de nostalgie, voici un visiteur ému déclarant avoir joué enfant avec [ce camion jaune](http://www.brickset.com/detail/?set=335-1) qu’il n’avait pas revu depuis au moins trente ans. Voyage dans le temps pendant quelques minutes avec ce Monsieur et retour précipité aux trains qui tournent et se percutent faute d’attention soutenue.
 
-[![](/media/archive/2012/6903f73e3534b83c459c0396.webp)](https://www.freelug.org/IMG/jpg/CIMG8423_1600x1200.jpg)
+[![](/media/archive/2012/6903f73e3534b83c459c0396.webp)](/media/archive/2012/original-721614b2c4bf729c00e35066.webp)
 
 La journée du dimanche se passe en distribuant des friandises avec un train transporteur de vrac qui s’arrête devant les enfants médusés qui n’en reviennent pas d’avoir les bonbons sous le nez, de pouvoir se servir et par la même occasion de toucher au train. Beaucoup de tabous qui sautent et un peu d’air frais qui passe dans le monde du modélisme ferroviaire.
 
-[![](/media/archive/2012/9cb3ed286f0858d2084b4d58.webp)](https://www.freelug.org/IMG/jpg/CIMG8411_1600x1200.jpg)
+[![](/media/archive/2012/9cb3ed286f0858d2084b4d58.webp)](/media/archive/2012/original-28862bb90b475705335c6b19.webp)
 
 Enfin le démontage qui est plié (passez moi l’expression...) en une grosse heure, record de rangement battu grâce à la solidarité collective. Merci à tous les organisateurs, et particulièrement aux six AFOLs de cette exposition, pour ces moments d’amusement et de jeu LEGO ensemble.
 

@@ -198,7 +198,7 @@ J’ai moi aussi rencontré FreeLUG par hasard lors du [mondial de la maquette d
 
 Arrivé vendredi en fin d’après-midi, je commence par une première prise de contact avec la communauté d’afols et première discussion pour trouver un endroit pour mes véhicules. Eh oui, venant du Canada, je n’ai pu venir avec autant de LEGO que j’aurais souhaité ! Pierrolego m’accueille gentiment sur son Layout où nous mettons en place différentes petites scènes.
 
-[![](/media/archive/2008/70a4047c1ca435d568627d33.webp)](https://www.freelug.org/IMG/jpg/P6290122.jpg)
+[![](/media/archive/2008/70a4047c1ca435d568627d33.webp)](/media/archive/2008/original-1267d299124d6d3a2e3e6abb.webp)
 
 **un accident et un**
 
@@ -211,13 +211,13 @@ Samedi matin, réveil à 6h du matin, mise en place des derniers détails et pre
 
 Une longue journée nous a donc attendus. Mais nous entendons des OHHH !!! AHH !!! devant nos modules qui nous réconfortent pour le reste de la journée ! Début du record de vitesse des TGVs, allons voir ce qui si passe et apporter une aide éventuelle ! Si on évitait qu’ils tombent par terre au niveau du virage ? J’assiste à l’arrivée du premier TGV et au premier arrêt à la dernière seconde, comme beaucoup qui suivront.
 
-[![](/media/archive/2008/35da684dcdaeb7ef32774306.webp)](https://www.freelug.org/IMG/jpg/P6290048.jpg)
+[![](/media/archive/2008/35da684dcdaeb7ef32774306.webp)](/media/archive/2008/original-051befcfb1cfa8293fdc51c0.webp)
 
 **attention ! trafic anoncé !**
 
 Deux jours d’exposition très intenses, un public très chaleureux, merci à tous les exposants et une mention spéciale à Thierry Meyer, Pierrolego et Jean-Marc Barre. À Fana’brique 2009 avec plus de LEGO et plus d’intensité. Ainsi je vous laisse sur une note humoristique de nos amis belges.
 
-[![](/media/archive/2008/9b850ad678d5e18da1a69f97.webp)](https://www.freelug.org/IMG/jpg/P6290105.jpg)
+[![](/media/archive/2008/9b850ad678d5e18da1a69f97.webp)](/media/archive/2008/original-7bcd9029cbead11e099a5ebf.webp)
 
 **le Manken Pis de nos amis belges**
 

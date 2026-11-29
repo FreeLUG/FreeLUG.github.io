@@ -59,7 +59,7 @@ Dix exemplaires du journal dans lequel nous sommes ont été envoyés à Nicolas
 
 La date limite de dépot des candidatures est fixée 31 octobre 2005 (9 pour ; 1 contre).
 
-Le procédé de l’année dernière est retenu ( cf [Rencontre estivale itinérante FreeLUG](https://www.freelug.org/spip.php?article312) dans la zone adhérent, rubrique _Qu’est ce que le dossier doit comporter ?_ )
+Le procédé de l’année dernière est retenu ( cf [Rencontre estivale itinérante FreeLUG](/articles/rencontre-estivale-itinerante-freelug/) dans la zone adhérent, rubrique _Qu’est ce que le dossier doit comporter ?_ )
 
 Si plusieurs propositions sont retenues, un vote par les adhérents sera réalisé.
 

@@ -13,7 +13,7 @@ source_url: "https://www.freelug.org/spip.php?article1887"
 
 Dans le cadre du partenariat avec le magasin la Grande Récré de St Bonnet de Mure pour la prochaine édition de la BRIQU’Expo Diémoz, nous avons mis en place un diorama qui restera une dizaine de jours en place.
 
-[![](/media/archive/2014/d269aad2646c59e726546a1f.webp)](https://www.freelug.org/IMG/jpg/Aimation_Grande_Recre_Aout_2014_22.jpg)
+[![](/media/archive/2014/d269aad2646c59e726546a1f.webp)](/media/archive/2014/original-4cea1de5e4b548d50f63330a.webp)
 
 **Présentation du Diorama**
 

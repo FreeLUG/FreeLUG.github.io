@@ -22,38 +22,38 @@ L’ambiance était comme l’an passé sympathique, les visiteurs étaient comm
 
 Ca m’a fait des bornes pour monter là-haut, mais je ne regrette pas.
 
-[![](/media/archive/2023/12de7572ac5485fc07d2f73a.jpg)](https://www.freelug.org/IMG/jpg/francorchamps2022a.jpg)
+[![](/media/archive/2023/12de7572ac5485fc07d2f73a.jpg)](/media/archive/2023/original-efb6f84010590a4be85b20f0.webp)
 
-[![](/media/archive/2023/3dfa3ecdf8d3808ebb3096cd.webp)](https://www.freelug.org/IMG/jpg/francorchamps2022b.jpg)
+[![](/media/archive/2023/3dfa3ecdf8d3808ebb3096cd.webp)](/media/archive/2023/original-62c958e9c61d33d1715a6c7c.webp)
 
-[![](/media/archive/2023/70d5f59b06838efa6e30e1a3.webp)](https://www.freelug.org/IMG/jpg/francorchamps2022c.jpg)
+[![](/media/archive/2023/70d5f59b06838efa6e30e1a3.webp)](/media/archive/2023/original-cc87db626df03e81802a51db.webp)
 
-[![](/media/archive/2023/97eb39f8a231cad14597e568.webp)](https://www.freelug.org/IMG/jpg/francorchamps2022f.jpg)
+[![](/media/archive/2023/97eb39f8a231cad14597e568.webp)](/media/archive/2023/original-f132d876876ef727faff4187.webp)
 
-[![](/media/archive/2023/d35618971d69d977d4d31ae1.webp)](https://www.freelug.org/IMG/jpg/francorchamps2022g.jpg)
+[![](/media/archive/2023/d35618971d69d977d4d31ae1.webp)](/media/archive/2023/original-79a0448f58e806f1ef801f35.webp)
 
-[![](/media/archive/2023/2b4506d457a532ca21e4f4c9.webp)](https://www.freelug.org/IMG/jpg/francorchamps2022h.jpg)
+[![](/media/archive/2023/2b4506d457a532ca21e4f4c9.webp)](/media/archive/2023/original-f05b171f08f3f37acaae304b.webp)
 
-[![](/media/archive/2023/1beb98f09cc72df7bd8cefdd.webp)](https://www.freelug.org/IMG/jpg/francorchamps2022l.jpg)
+[![](/media/archive/2023/1beb98f09cc72df7bd8cefdd.webp)](/media/archive/2023/original-1e52de94064beefae175fb80.webp)
 
-[![](/media/archive/2023/373259445b36a9270617fed1.jpg)](https://www.freelug.org/IMG/jpg/francorchamps2022m.jpg)
+[![](/media/archive/2023/373259445b36a9270617fed1.jpg)](/media/archive/2023/original-43bb376451a057e26980fcf3.webp)
 
-[![](/media/archive/2023/8f064486637bda27066e8f7e.jpg)](https://www.freelug.org/IMG/jpg/francorchamps2022n.jpg)
+[![](/media/archive/2023/8f064486637bda27066e8f7e.jpg)](/media/archive/2023/original-7f61effd26fd5e60f56f8cd4.webp)
 
-[![](/media/archive/2023/6c3432f1fc727d47bf7ba43d.jpg)](https://www.freelug.org/IMG/jpg/francorchamps2022o.jpg)
+[![](/media/archive/2023/6c3432f1fc727d47bf7ba43d.jpg)](/media/archive/2023/original-c64f5d43e87819be52341008.webp)
 
-[![](/media/archive/2023/0fe810585857f354306fae83.jpg)](https://www.freelug.org/IMG/jpg/francorchamps2022p.jpg)
+[![](/media/archive/2023/0fe810585857f354306fae83.jpg)](/media/archive/2023/original-2be1a82a508089843ff36e78.webp)
 
-[![](/media/archive/2023/4999e307c9d777e9acd7a6e1.jpg)](https://www.freelug.org/IMG/jpg/francorchamps2022q.jpg)
+[![](/media/archive/2023/4999e307c9d777e9acd7a6e1.jpg)](/media/archive/2023/original-e177927f069bb63b84347434.webp)
 
-[![](/media/archive/2023/cb0375609b169b72f843d48c.jpg)](https://www.freelug.org/IMG/jpg/francorchamps2022r.jpg)
+[![](/media/archive/2023/cb0375609b169b72f843d48c.jpg)](/media/archive/2023/original-644566b4bd3639a618855c52.webp)
 
-[![](/media/archive/2023/030060654463da65e1e82084.jpg)](https://www.freelug.org/IMG/jpg/francorchamps2022s.jpg)
+[![](/media/archive/2023/030060654463da65e1e82084.jpg)](/media/archive/2023/original-843d8f2f030845ae802ae635.webp)
 
-[![](/media/archive/2023/2abb277d0693698c440f9eae.jpg)](https://www.freelug.org/IMG/jpg/francorchamps2022t.jpg)
+[![](/media/archive/2023/2abb277d0693698c440f9eae.jpg)](/media/archive/2023/original-c8de29e53dbd3e293097dd4b.webp)
 
-[![](/media/archive/2023/30e20c5626fd7046f2aa377a.webp)](https://www.freelug.org/IMG/jpg/francorchamps2022j.jpg)
+[![](/media/archive/2023/30e20c5626fd7046f2aa377a.webp)](/media/archive/2023/original-a02892df0851b55ffd259ba2.webp)
 
-[![](/media/archive/2023/88cca1aaa104d89e5a572523.webp)](https://www.freelug.org/IMG/jpg/francorchamps2022k.jpg)
+[![](/media/archive/2023/88cca1aaa104d89e5a572523.webp)](/media/archive/2023/original-d90707c8cc7b37ee453a3ff5.webp)
 
 Lionel

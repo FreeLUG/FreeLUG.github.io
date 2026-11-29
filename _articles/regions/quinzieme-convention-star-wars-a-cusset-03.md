@@ -48,7 +48,7 @@ _Rémi_
 
 Toujours aussi funky de venir exposer à Cusset !
 
-[![](/media/archive/2013/c5c434bb1cf33efe2de29e3d.webp)](https://www.freelug.org/IMG/jpg/2013-04-27-341.jpg)
+[![](/media/archive/2013/c5c434bb1cf33efe2de29e3d.webp)](/media/archive/2013/original-126c04b8b10fbc5f185d0c41.webp)
 
 **Ah ! C’est le rallye d’Endor aujourd’hui !**
 

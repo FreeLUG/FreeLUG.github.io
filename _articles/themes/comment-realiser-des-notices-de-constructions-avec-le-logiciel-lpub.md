@@ -4,17 +4,19 @@ permalink: "/articles/comment-realiser-des-notices-de-constructions-avec-le-log\
   iciel-lpub/"
 section: "/themes/cad/"
 published_at: "2004-11-15T18:19:53Z"
-authors: []
+authors: [ "Laurent Ellerbach" ]
 description: "Réaliser de belles notices de montages devient facile avec l’aide
   du logiciel Lpub créé par Kevin Clague."
 source_id: 324
 source_url: "https://www.freelug.org/spip.php?article324"
+archive_notice: false
 ---
+
+> **Archive historique**, publiée à l’origine le 15 novembre 2004. Elle décrit une ancienne version de LPub et des outils qui ne correspondent plus aux interfaces actuelles. Pour créer une notice aujourd’hui, consultez le [guide BrickLink Studio](/articles/creer-une-notice-avec-bricklink-studio/).
 
 Réaliser de belles notices de montages devient facile avec l’aide du logiciel Lpub créé par Kevin Clague.
 
-Tous les logiciel requis se trouvent dans l’installateur complet des outils Ldraw. Le fichier à télécharger se trouve [ICI](http://www.ldraw.org/modules.php?op=modload&name=News&file=article&sid=104).  
-Attention le fichier est assez gros, environ 45 Mo.
+Tous les logiciels requis se trouvaient dans l’installateur complet des outils Ldraw. Le fichier était assez gros, environ 45 Mo.
 
 ## Modélisation du modèle
 

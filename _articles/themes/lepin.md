@@ -52,7 +52,7 @@ Les clones font des progrès, LEPIN en est le plus bel exemple, et cela doit int
 
 Mais LEPIN lui aussi innove. A l’image du programme de crowdsourcing LEGO Ideas, LEPIN fait appel aux fans pour proposer de nouveaux modèles. A travers une de ses filiales, Xiangbao, LEPIN a recruté des grands noms AFOLs comme Arvo Brothers ou Crowkillers comme l’explique encore une fois Brickset dans [cet article](https://brickset.com/article/27554/lepin-subsidiary-now-licensing-afol-designs).
 
-[![](/media/archive/2017/19e4cd8c241aaad4f6ae2cf1.webp)](https://www.freelug.org/IMG/jpg/lepin2.jpg)
+[![](/media/archive/2017/19e4cd8c241aaad4f6ae2cf1.webp)](/media/archive/2017/original-33ae28a1b126fa7510b3e89d.webp)
 
 Pour la société LEGO, une réponse à double tranchant se met en place : éliminer la concurrence et concurrencer celle-ci sur son propre marché. Ainsi sur le plan légal, une cour chinoise a accepté de se saisir d’une [plainte de la société LEGO contre LEPIN](https://www.hothbricks.com/contrefacon-lego-sattaque-a-marque-lepin/) (sept. 2016). Mais cela prendra plus d’un an avant qu’une décision soit prise - décision elle-même sujette à un appel. Sur le terrain, la société LEGO "attaque" le marché asiatique en investissant dans une usine [^1] sur le sol chinois, alors même qu’elle était déjà présente avec ses bureaux de Shangaï.
 

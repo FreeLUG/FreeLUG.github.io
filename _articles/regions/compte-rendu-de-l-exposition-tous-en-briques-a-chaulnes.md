@@ -36,7 +36,7 @@ Les 3 meilleurs stands ont également été récompensés par une boîte.
 Une tombola a aussi été proposée, permettant de gagner un large panel de boites.  
 Des briques vertes et des briques Minecraft ont été mise à la disposition des visiteurs, afin qu’ils expriment leur créativité.
 
-[![](/media/archive/2017/da80b60f3912ff7f23140f85.webp)](https://www.freelug.org/IMG/jpg/chaulnes2017.jpg)
+[![](/media/archive/2017/da80b60f3912ff7f23140f85.webp)](/media/archive/2017/original-d7d0cf0fad1cf7e4ecf1755c.webp)
 
 Tout le support lots visiteurs/exposants et briques a été fourni par BrickPirate. Un draft sauvage a été organisé le samedi soir,  
 et chaque exposant est reparti avec un Hélicoptère de Pompier City et bien sûr la brique de l’exposition.

@@ -39,11 +39,11 @@ Et avec tout ces participants, il y avait de quoi discuter !
 
 Avec des gars sérieux comme ça (calvitie, barbe) [^1], je pense que l’association va être bien gérée.
 
-[![](/media/archive/2010/d2a9e663206b28ec58797f03.webp)](https://www.freelug.org/IMG/jpg/AG_2010_Prez.jpg)
+[![](/media/archive/2010/d2a9e663206b28ec58797f03.webp)](/media/archive/2010/original-c2fe4d17f8dba276ec3339bc.webp)
 
 Bon, apparemment, le public (les membres - à jour de cotisation) est tout aussi sérieux (bras croisés).
 
-[![](/media/archive/2010/f392142ca133c82d54de3131.webp)](https://www.freelug.org/IMG/jpg/AG_2010_AGPublique.jpg)
+[![](/media/archive/2010/f392142ca133c82d54de3131.webp)](/media/archive/2010/original-07c77c79c40207f7d353fda1.webp)
 
 Bon, le sérieux n’a pas duré, heureusement : nous sommes allés jouer avec nos chères petites briques :-D
 
@@ -87,7 +87,7 @@ Superbe diorama "city" par les Havrais, et notamment Méderik qui présentait so
 
 Les plus jeunes de nos visiteurs ont pu s’amuser avec les briques Duplo de Brigitte qui reçut l’aide d’Alain et de Danièle.
 
-[![](/media/archive/2010/c1cffc46ecf07a972291e7c2.webp)](https://www.freelug.org/IMG/jpg/AG_2010_Duplo_Primo_by_Brigitte.jpg)
+[![](/media/archive/2010/c1cffc46ecf07a972291e7c2.webp)](/media/archive/2010/original-e6ff9f95c49655bd50eede84.webp)
 
 Denis exposait sa formidable grande roue
 
@@ -119,7 +119,7 @@ d’échanger des tas de notices, de jouer aux jeux de société
 
 Et on n’oubliera pas les repas, qui ponctuent le week-end.
 
-[![](/media/archive/2010/42fb646d9beabd134603ea94.webp)](https://www.freelug.org/IMG/jpg/AG_2010_Repas.jpg)
+[![](/media/archive/2010/42fb646d9beabd134603ea94.webp)](/media/archive/2010/original-356744b9aaf4567ecf84ef83.webp)
 
 Comme vous pouvez le constater, une grande richesse et grande variété attendaient à la fois les membres présents et les visiteurs.
 

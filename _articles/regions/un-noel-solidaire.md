@@ -23,20 +23,20 @@ Je leur suggère donc une animation où le public contribuera à une œuvre part
 Afin de représenter au mieux FreeLUG, je propose à Denis alias "Lego Builder 33" (déjà présent à "Fans de Briques LEGO") de me rejoindre pour l’aventure.  
 Nous prenons donc possession des lieux le vendredi 20 au matin, afin de mettre tout en place pour l’animation. Bonne surprise, sur mes conseils, l’agence à réalisé des plateaux avec rebords et recouverts de tissus traité anti-feu sur lesquels nous allons pouvoir poser d’une part les plaques servant de bases à la "ville" et d’autre part le stock de briques.
 
-[![](/media/archive/2014/54042f583f01bae9ade214d7.webp)](https://www.freelug.org/IMG/jpg/20131220_135216.jpg)
+[![](/media/archive/2014/54042f583f01bae9ade214d7.webp)](/media/archive/2014/original-4dbe53ebf4d0d3e22ad8097f.webp)
 
 Une fois la "matière première" de l’animation mis en place, nous nous chargeons de la décoration :
 
-[![](/media/archive/2014/c0d57adf83f73b86dd6086a1.webp)](https://www.freelug.org/IMG/jpg/20131220_125525.jpg)
+[![](/media/archive/2014/c0d57adf83f73b86dd6086a1.webp)](/media/archive/2014/original-c68d14c354878f39427333b8.webp)
 
-[![](/media/archive/2014/a727273e42b5d74dd24a0549.webp)](https://www.freelug.org/IMG/jpg/20131220_125514.jpg)
+[![](/media/archive/2014/a727273e42b5d74dd24a0549.webp)](/media/archive/2014/original-677614631420d5dbe069cd45.webp)
 
 Enfin à 14h, nous ouvrons et débutons l’animation avec nos premiers visiteurs. Comme à chaque fois, le public est hétéroclite. Parents comme enfants s’amusent ensemble et ce qui devait être une "ville" devient très rapidement une œuvre d’art participative, ou chacun y va de sa construction au gré de son imagination.
 
-[![](/media/archive/2014/2332f2f32a7d7ec43438c1d6.webp)](https://www.freelug.org/IMG/jpg/20131221_154252.jpg)
+[![](/media/archive/2014/2332f2f32a7d7ec43438c1d6.webp)](/media/archive/2014/original-b911767a3b6d03d25cb0a9c0.webp)
 
 Nous bouclons le dimanche soir avec une petite montagne de jouets collectés au profit des Restos du Coeur, et une fois de plus de nombreuses rencontres avec des curieux ou des AFOL’s à qui nous avons pu présenter l’association FreeLUG.
 
-[![](/media/archive/2014/8e661ab6d6e8d48a7cc37a93.webp)](https://www.freelug.org/IMG/jpg/20131221_140118.jpg)
+[![](/media/archive/2014/8e661ab6d6e8d48a7cc37a93.webp)](/media/archive/2014/original-49d0920589408e831a1b2549.webp)
 
 _Merci à Maryline "La trieuse" et Marie-Laure "City Curly 33" nos compagnes qui nous laissé passer un week-end entre "hommes" ;)_

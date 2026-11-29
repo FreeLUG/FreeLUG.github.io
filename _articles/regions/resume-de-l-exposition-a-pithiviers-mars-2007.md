@@ -14,7 +14,7 @@ Pithiviers-loisirs-passions a invité FreeLUG pour son exposition Modélisme les
 
 Invités par l’association Pithiviers-loisirs-passions (suite à une rencontre lors du salon des passionnés de La Ville Du Bois en 2005), trois membres de FreeLUG ont donné le spectacle les 10 et 11 mars 2007 dans la salle des fêtes de Pithiviers(45).
 
-[![](/media/archive/2007/27015990fbb451028c99f1cc.webp)](https://www.freelug.org/IMG/jpg/DSCN3338.jpg)
+[![](/media/archive/2007/27015990fbb451028c99f1cc.webp)](/media/archive/2007/original-8549eaf691f9f1bb23f1fcf9.webp)
 
 **Vue d’ensemble**
 
@@ -22,25 +22,25 @@ Parmi de nombreux exposants de maquettes (trains, camion, voitures, maisons, avi
 
 Un diorama de 8m par 1,5m a été offert aux yeux ébahis des visiteurs. Le module de Jérémy mettait en scène la gare, la caserne de pompier et le quartier général de la police
 
-[![](/media/archive/2007/d921c0ad9544428916d41f21.webp)](https://www.freelug.org/IMG/jpg/didier_3.jpg)
+[![](/media/archive/2007/d921c0ad9544428916d41f21.webp)](/media/archive/2007/original-94c82a82aa184d94185faae8.webp)
 
 **Module de Thaaz**
 
 tandis que le rappel des métiers anciens (fabrication du papier) était assuré par Denis avec son moulin à papier animé.
 
-[![](/media/archive/2007/810ede25b80dd8d767aaf3c6.webp)](https://www.freelug.org/IMG/jpg/DSCN3334.jpg)
+[![](/media/archive/2007/810ede25b80dd8d767aaf3c6.webp)](/media/archive/2007/original-0f800c7ff78017e021646d4d.webp)
 
 **Module de DenisL**
 
 Enfin le campement indien et le fort de Gilles terminaient de donner un aperçu de ce que peut réaliser une poignée de passionnés.
 
-[![](/media/archive/2007/5f2092c0bf5bf61cd1518c55.webp)](https://www.freelug.org/IMG/jpg/DSCN3325.jpg)
+[![](/media/archive/2007/5f2092c0bf5bf61cd1518c55.webp)](/media/archive/2007/original-151ee27b188126db4a3f991b.webp)
 
 **Module de Gmi**
 
 Une petite boîte à dons animée a retenu l’intérêt de quelques visiteurs curieux.
 
-[![](/media/archive/2007/75e28ccb65b89035531a8a6c.webp)](https://www.freelug.org/IMG/jpg/DSCN3326.jpg)
+[![](/media/archive/2007/75e28ccb65b89035531a8a6c.webp)](/media/archive/2007/original-7cd4b5734ad489200a3362e4.webp)
 
 **Boîte à Dons**
 

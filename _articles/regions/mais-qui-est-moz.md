@@ -19,7 +19,7 @@ Pour la prochaine édition qui aura lieu les 12 et 13 Septembre 2015, il paraiss
 
 Heureusement, nous pouvons compter sur le petit Moz, la mascotte qui va s’en aller promouvoir la prochaine édition. Les présentations ont été officiellement faites lors d’une réunion entre les membres organisateurs de FreeLUG, et le Sou-des-Ecoles de Diemoz.
 
-[![](/media/archive/2014/48d1fcec1ad250c8ab025ef0.webp)](https://www.freelug.org/IMG/jpg/Dauphine_05_Mars_2014.jpg)
+[![](/media/archive/2014/48d1fcec1ad250c8ab025ef0.webp)](/media/archive/2014/original-870f331b51144248f36ccea7.webp)
 
 **Moz à la Une**
 

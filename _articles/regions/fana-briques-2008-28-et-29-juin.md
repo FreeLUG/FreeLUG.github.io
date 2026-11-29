@@ -14,7 +14,7 @@ Jamais 2 sans 3...
 
 [Fana’briques](http://fanabriques.freelug.org/) Numéro 3 aura lieu à Rosheim les 28 et 29 juin 2008.
 
-[![](/media/archive/2008/07b4f4f57fb6dac277b2cd15.webp)](https://www.freelug.org/IMG/jpg/AFFICHE_HAUT_PETIT.jpg)
+[![](/media/archive/2008/07b4f4f57fb6dac277b2cd15.webp)](/media/archive/2008/original-2852c30c8aa3b79449a9fddb.webp)
 
 Pour marquer ce troisième anniversaire et pour accueillir des exposants toujours plus nombreux, nous changeons de salle. Nous passerons ainsi de 700 m2 d’expo à 1.400 m2 consacrés uniquement à nos briques préférées. Nous souhaitons atteindre les 3000 visiteurs.
 

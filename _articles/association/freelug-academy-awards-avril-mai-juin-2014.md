@@ -32,7 +32,7 @@ La FAA ou FreeLUG Academy Awards est le nom donné à un groupe de personnes, me
 Ce groupe a pour rôles d’imaginer les concours, leurs règlements et d’être jury.  
 Ce groupe est composé actuellement de 12 membres.
 
-[![](/media/archive/2014/5bec9cdf498b0a3c72830e13.png)](https://www.freelug.org/IMG/png/diapo_1.png)
+[![](/media/archive/2014/5bec9cdf498b0a3c72830e13.png)](/media/archive/2014/original-aded6879ccb969a505d4470f.png)
 
 Trois concours furent proposés au deuxième trimestre 2014. Voici leurs comptes-rendus respectifs.
 
@@ -63,11 +63,11 @@ Stéphane B. a proposé sa vignette intitulée “Luke... C’est ton fils ! ..
 
 Dark Vador grimé en femme, dans la célèbre scène où il avoue être le père de Luke. Mais cette fois ci, dans une version remaniée !
 
-[![](/media/archive/2014/7d72d0854296caa7f554fd71.webp)](https://www.freelug.org/IMG/jpg/Luke____C_est_ton_fils_______NOOOON___.jpg)
+[![](/media/archive/2014/7d72d0854296caa7f554fd71.webp)](/media/archive/2014/original-317ba6598cab92397c482f7e.webp)
 
 Samir L. a proposé sa vignette intitulée “Mommy, may this song be with you !”
 
-[![](/media/archive/2014/add15cbddb70d86fe8b1164c.webp)](https://www.freelug.org/IMG/jpg/Mommy__may_this_song_be_with_you__.jpg)
+[![](/media/archive/2014/add15cbddb70d86fe8b1164c.webp)](/media/archive/2014/original-057d2b00528be9f1bf2dc475.webp)
 
 Le jury était composé de :  
 **–** 11 membres de la FAA ne participant pas au concours ;  
@@ -95,7 +95,7 @@ Quelle brique peut s’emboiter parfaitement sur le dessus d’une brique Quatro
 -   C – Une brique Duplo 2x4
 
 La réponse était B, une brique Duplo 2x2. La brique Modulex n’est emboitable sur aucun autre type de brique. La brique Duplo 2x4 ne s’adapte pas non plus aux briques Quatro. Ceci est principalement dû à la plaque de rigidification entre les tubes.  
-[http://www.freelug.org/spip.php?article372](http://www.freelug.org/spip.php?article372)
+[http://www.freelug.org/spip.php?article372](/articles/system-duplo-and-quatro/)
 
 2ème question :  
 Voici une photo représentant l’entrée d’un parc Legoland. De quel parc s’agit-il ?
@@ -145,7 +145,7 @@ La réponse était B, Milhouse Van Houten. Contrairement à la plupart des const
 6ème question :  
 Combien y a-t-il de pièces dans ce MOC ?
 
-[![](/media/archive/2014/85ce97d5e355fd4e5ffc9823.webp)](https://www.freelug.org/IMG/jpg/1-IMG_5778.jpg)
+[![](/media/archive/2014/85ce97d5e355fd4e5ffc9823.webp)](/media/archive/2014/original-88060b5f39501f119d7c67a4.webp)
 
 Cette question servait à départager les participants ayant correctement répondu aux cinq précédentes questions.  
 La bonne réponse était 71 pièces (deux ewoks contenant 3 pièces chacun, un tronc d’arbre N°30131, 4 feuilles N°30239, 3 plantes avec trois feuilles N°x8, 4 feuilles d’arbres N°2417, 2 petites feuilles d’arbres N°2423, 1 tige de fleur N°3741, 4 fleurs N°3742, 7 arches marron formant les branches N°2339, 1 tile 2x2 rouge décorée N°88409, 9 plate round 1x1 N°4073, 5 round 1x1 N°4062, 1 lance N°3841, 12 plates 2x4 N°3020, 2 plates 2x8 N°3034, 2 plates 4x4 N°3031, 4 plates 1x6 N°3666, 2 cordes N°x127c11 et 1 verre)

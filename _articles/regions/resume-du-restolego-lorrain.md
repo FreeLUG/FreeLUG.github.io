@@ -18,7 +18,7 @@ Tout au long de la soirée de 17 h à 2h, 8 personnes ont eu l’occasion d’é
 
 ![](/media/archive/2011/070ebfdeb666cfdb4db98d3f.webp)
 
-Ce fut l’occasion de parler de l’organisation de l’[exposition du 26 et 27 novembre](https://www.freelug.org/spip.php?article1351), de consulter des livres, de parler des commandes groupées, des nouveautés, de regarder quelques photos...
+Ce fut l’occasion de parler de l’organisation de l’[exposition du 26 et 27 novembre](/articles/expo-lorraine-26-27-novembre-2011/), de consulter des livres, de parler des commandes groupées, des nouveautés, de regarder quelques photos...
 
 ![](/media/archive/2011/8cc44f52c8870fe0e191533d.webp)
 

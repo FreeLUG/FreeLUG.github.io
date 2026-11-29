@@ -36,17 +36,17 @@ Son vrai nom est Alexander Summers. Il est le frère du mutant nommé _Cyclope_ 
 
 De face la sérigraphie respecte complètement le costume du super-héros, les sérigraphies du torse, bien que simples sont sublimes. Le visage est très bien réalisé, le ton "chair" ne parait pas passé sur la tête noire.
 
-[![](/media/archive/2017/76accdcf058fca197e58dd43.webp)](https://www.freelug.org/IMG/jpg/CustomHavok_01.jpg)
+[![](/media/archive/2017/76accdcf058fca197e58dd43.webp)](/media/archive/2017/original-50daabea15efbfbb09f08cea.webp)
 
 De dos on retrouve quasiment le même dessin que sur le recto. La réalisation est toujours impeccable.
 
-[![](/media/archive/2017/987cb6be7ba35122e47d694f.webp)](https://www.freelug.org/IMG/jpg/CustomHavok_02.jpg)
+[![](/media/archive/2017/987cb6be7ba35122e47d694f.webp)](/media/archive/2017/original-a72d8818f65dc3f55118ec3d.webp)
 
 Côtés gauche et droit, nous avons droit à une sérigraphie sur chaque bras. C’est un plus qui ajoute au réalise du costume.
 
-[![](/media/archive/2017/60ff18a2b7a96f079ecf04ae.webp)](https://www.freelug.org/IMG/jpg/CustomHavok_03.jpg)
+[![](/media/archive/2017/60ff18a2b7a96f079ecf04ae.webp)](/media/archive/2017/original-e7edfef182ca204043dd97d9.webp)
 
-[![](/media/archive/2017/952fcf0ddf75c6188a9cd89f.webp)](https://www.freelug.org/IMG/jpg/CustomHavok_04.jpg)
+[![](/media/archive/2017/952fcf0ddf75c6188a9cd89f.webp)](/media/archive/2017/original-383ff3d5addb0d193e3b2e9e.webp)
 
 * * *
 

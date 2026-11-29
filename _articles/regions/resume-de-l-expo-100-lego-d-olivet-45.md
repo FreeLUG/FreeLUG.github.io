@@ -28,7 +28,7 @@ source_url: "https://www.freelug.org/spip.php?article2777"
 
 FreeLUG a été invitée à cette exposition 100% LEGO pour présenter une mosaïque. Certains adhérents y étaient également présents. En contrepartie nous avons obtenu un peu de visibilité de la part des organisateurs : l’ATL 45.
 
-[![](/media/archive/2018/671f2a803c74f4b34218ce17.png)](https://www.freelug.org/IMG/png/affiche_olivet_2017.png)
+[![](/media/archive/2018/671f2a803c74f4b34218ce17.png)](/media/archive/2018/original-88fa88be33108db1ecedec92.png)
 
 Affiche de l’exposition
 
@@ -44,7 +44,7 @@ De bien bonnes trouvailles à renouveler dès l’année prochaine !
 
 [https://www.flickr.com/photos/15359...](https://www.flickr.com/photos/153590198@N03/)
 
-[![](/media/archive/2018/6e8f27adb28165dc83b05c41.webp)](https://www.freelug.org/IMG/jpg/37329572774_087abd2082_o.jpg)
+[![](/media/archive/2018/6e8f27adb28165dc83b05c41.webp)](/media/archive/2018/original-2aa9508a7542d51b37c93753.webp)
 
 * * *
 
@@ -63,7 +63,7 @@ Un (trop) rapide coup d’œil sur les créations des voisins, des petites idée
 Et comme dirai un célèbre robot... je reviendrai !  
 [Mes photos de ces deux jours](https://public.joomeo.com/users/HonnyPict/albums)
 
-[![](/media/archive/2018/58aa6ee094617619f49c58b7.webp)](https://www.freelug.org/IMG/jpg/dsc00015_1.jpg)
+[![](/media/archive/2018/58aa6ee094617619f49c58b7.webp)](/media/archive/2018/original-2ae61467e42614e48c32aecc.webp)
 
 * * *
 
@@ -96,6 +96,6 @@ En fin de journée le dimanche les visiteurs nous ont donné un coup de main pou
 
 Voici le rendu de la mosaïque
 
-[![](/media/archive/2018/385c6993b6339dbfaf80341f.webp)](https://www.freelug.org/IMG/jpg/imag1073.jpg)
+[![](/media/archive/2018/385c6993b6339dbfaf80341f.webp)](/media/archive/2018/original-ddece1e45c7bab8a848fc46c.webp)
 
 **Gare à bateau sur le Loiret**

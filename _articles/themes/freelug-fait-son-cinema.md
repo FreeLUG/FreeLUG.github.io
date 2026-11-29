@@ -61,11 +61,11 @@ Après plusieurs heures de travail (pizza et boissons gracieusement offertes par
 
 C’est sûr qu’avec plus de temps et plus de briques, nous aurions pu faire ça :
 
-[![](/media/archive/2007/b1ff9b79997b2c38085cf0d5.webp)](https://www.freelug.org/IMG/jpg/DSCN2510.jpg)
+[![](/media/archive/2007/b1ff9b79997b2c38085cf0d5.webp)](/media/archive/2007/original-6f0c29b973e654a46e2aa508.webp)
 
 Mais nous sommes quand même heureux d’avoir pu arriver à ce résultat :
 
-[![](/media/archive/2007/8cc3496f3a05570191b9e47b.webp)](https://www.freelug.org/IMG/jpg/DSCN2209.jpg)
+[![](/media/archive/2007/8cc3496f3a05570191b9e47b.webp)](/media/archive/2007/original-d4367b128faf227c804ae499.webp)
 
 En plus il a fallu étudier le truc pour que le château puisse quand même arriver entier sur le plateau de tournage, fragiliser certaines zones pour qu’il soit facile à casser et laisser certains modules assez compacts pour qu’il puisse être remonté aisément par l’équipe dans le cas où plusieurs prises seraient nécessaires. Nous avons réussi quand même à faire 2 châteaux de bonne taille.
 

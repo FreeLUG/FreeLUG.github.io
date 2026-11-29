@@ -15,7 +15,7 @@ les 12 et 13 novembre 2016, Thomas et moi-même avons participé à la seconde c
 
 Lors de ma visite à la première édition en 2015, l’organisateur a validé notre participation à Thomas et moi les 12 et 13 novembre 2016. Turretot se trouve en Normandie (76), proche d’Etretat, pas très loin du Havre. Pour nous c’est à 5mn de route de la maison. La première édition a eu lieu dans un gymnase. Pour la seconde édition en plus du gymnase il y une autre salle.
 
-[![](/media/archive/2017/def96ede91b0b78db8790152.webp)](https://www.freelug.org/IMG/jpg/Turretot.jpg)
+[![](/media/archive/2017/def96ede91b0b78db8790152.webp)](/media/archive/2017/original-2096dcc49154ac8bdccb804d.webp)
 
 **Turretot**
 
@@ -41,7 +41,7 @@ Le clou de l’animation, R2D2, Iron Man
 
 Différents Cosplay
 
-[![](/media/archive/2017/31603adf5a5a07621b9ec6c7.webp)](https://www.freelug.org/IMG/jpg/cosplay_1_.jpg)
+[![](/media/archive/2017/31603adf5a5a07621b9ec6c7.webp)](/media/archive/2017/original-63dff238467afc59a7e5e544.webp)
 
 **Cosplay**
 

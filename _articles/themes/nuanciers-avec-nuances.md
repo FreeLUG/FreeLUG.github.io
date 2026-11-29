@@ -26,11 +26,11 @@ Mais à quoi sert un nuancier ? Pour certains c’est simplement un nuancier _�
 
 ## _Ensemble des pièces du Old Fishing Store reflétant la planche de tendance définie par Robert Botenbal, concepteur du modèle._
 
-[![](/media/archive/2017/904dc633f86b6f1f61b051cd.webp)](https://www.freelug.org/IMG/jpg/Monofig.jpg)
+[![](/media/archive/2017/904dc633f86b6f1f61b051cd.webp)](/media/archive/2017/original-fdd0738cf393d64612e769d7.webp)
 
 ## _Minifigurines monochromatiques parfois dénommées "monofig", en référence au site marchand "monofigs.com"._
 
-[![](/media/archive/2017/688e03cc6187515edab49452.webp)](https://www.freelug.org/IMG/jpg/NuancierLaurent.jpg)
+[![](/media/archive/2017/688e03cc6187515edab49452.webp)](/media/archive/2017/original-bf149fb1ac87b7642d23b93e.webp)
 
 ## _Un beau nuancier sous la forme de façade par Laurent._
 
@@ -48,7 +48,7 @@ On fera aussi attention au fait que les couleurs environnantes et donc en partic
 
 Ensuite, si l’on n’est pas collectionneur pathologique, je déconseille la recherche de l’exhaustivité. Les raisons sont multiples. Tout d’abord aucune pièce n’existe dans toutes les couleurs. Votre nuancier sera donc très hétérogène.
 
-[![](/media/archive/2017/18240e3ab55af0fa8db1aab1.webp)](https://www.freelug.org/IMG/jpg/NuancierHeterogene.jpg)
+[![](/media/archive/2017/18240e3ab55af0fa8db1aab1.webp)](/media/archive/2017/original-0f437459644b816894169ae0.webp)
 
 ## _Un très beau nuancier par Ronan/Yopunk mais aussi très hétérogène._
 
@@ -58,7 +58,7 @@ De plus, dans votre élan, vous avez peut être perdu de vue votre objectif : c
 
 Car de toute façon il est nécessaire d’ordonner les couleurs que vous allez retenir. Très probablement, votre nuancier séparera les couleurs "solides" (opaques et unies, sans effet) des transparentes, elles-mêmes séparées des autres effets (chrome, phosphorescente,...). Les couleurs solides sont, de loin, les plus nombreuses. Nous nous concentrons sur celles-ci.
 
-[![](/media/archive/2017/38c904d12f0f078493afd5e1.webp)](https://www.freelug.org/IMG/jpg/LEGOCOLORCHARTbyYopunk.jpg)
+[![](/media/archive/2017/38c904d12f0f078493afd5e1.webp)](/media/archive/2017/original-3d3f088124e538bc278d4a38.webp)
 
 ## _Zoom sur les couleurs solides du nuancier de Ronan/Yopunk_
 
@@ -66,7 +66,7 @@ Naturellement, les nuanciers sont ordonnés en rassemblant des couleurs similair
 
 Un nuancier de briques LEGO devrait donc comporter 3 dimensions, ce qui n’est, avouons le, pas pratique et dans les faits, les nuanciers comportent deux dimensions. Etudions quelques exemples.
 
-[![](/media/archive/2017/83db21e57b84c64f01ca628e.webp)](https://www.freelug.org/IMG/jpg/LegoOfficialColorPalette.jpg)
+[![](/media/archive/2017/83db21e57b84c64f01ca628e.webp)](/media/archive/2017/original-9bacec255503c44e3e20ff52.webp)
 
 ## _Nuancier LEGO officiel_
 
@@ -76,7 +76,7 @@ Ce nuancier présente un ordre assez sommaire. Les couleurs solides semblent org
 
 ## _Nuancier par TigrOO de Ch’tiLUG_
 
-[![](/media/archive/2017/ae6b06ace8da23102bdcace3.webp)](https://www.freelug.org/IMG/jpg/LEGOColorChartLUGNET.jpg)
+[![](/media/archive/2017/ae6b06ace8da23102bdcace3.webp)](/media/archive/2017/original-ed6a9384a608a9a775ccdf70.webp)
 
 ## _Nuancier LUGNET_
 

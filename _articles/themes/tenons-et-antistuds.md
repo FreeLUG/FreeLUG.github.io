@@ -97,7 +97,7 @@ Pour comprendre l’antistud, il faut revenir à la création de la brique 2x4. 
 
 Ainsi la brique 2x4, après plusieurs essais, reçut officiellement en 1958, date du dépôt de brevet, des antistuds sous la forme de tubes (système tubulaire – angl. Tube , Tubular system). Les pièces plus étroites pour leur part reçurent des antistuds sous la forme de barres (celles-là même qui peuvent s’emboîter dans le tenon creux). C’est l’ensemble tenon et tube (angl. stud-and-tube) qui permet aujourd’hui à la société LEGO de défendre (sans succès) sa propriété intellectuelle sur la brique de construction.
 
-[![](/media/archive/2016/16f1fb8b56a0f4ec56307b8b.png)](https://www.freelug.org/IMG/gif/antistud2.gif)
+[![](/media/archive/2016/16f1fb8b56a0f4ec56307b8b.png)](/media/archive/2016/original-649039705c56c8678afce8d6.gif)
 
 _Un dessin du dépôt de brevet américain décrivant le système tubulaire  
 ainsi que d’autres antistuds (croix et cabochons)._

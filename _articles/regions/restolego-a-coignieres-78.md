@@ -22,4 +22,4 @@ La soirée très animée en discussion est passée très vite et a fini par un g
 
 Pour cette soirée, était au rendez-vous des membres de différentes associations : Brique Mulsanne, Brisy et bien sûr FreeLUG.
 
-[![](/media/archive/2015/3d475b6f34d74b3de9f8c1f1.webp)](https://www.freelug.org/IMG/jpg/Phare_20Coigniere_2015-01_20v20.jpg)
+[![](/media/archive/2015/3d475b6f34d74b3de9f8c1f1.webp)](/media/archive/2015/original-0e757c590e17e1871c978c07.webp)

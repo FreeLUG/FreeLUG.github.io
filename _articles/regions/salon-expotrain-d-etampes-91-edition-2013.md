@@ -16,7 +16,7 @@ FreeLUG était invitée et, à ce titre, a sollicité ses adhérents pour y expo
 
 L’exposition prenait place dans une salle des fêtes d’Etampes. De nombreux clubs de modélisme ferroviaire, ainsi que des professionnels, mais également des particuliers, avaient fait le déplacement. Chacun y présentait ses réalisations, souvent impressionnantes, tant en taille que dans le niveau de détail réalisé.
 
-[![](/media/archive/2013/e958de75fb8e1119d94ca888.webp)](https://www.freelug.org/IMG/jpg/DSC03366.jpg)
+[![](/media/archive/2013/e958de75fb8e1119d94ca888.webp)](/media/archive/2013/original-93a4a3a0e50c2365fdbaa595.webp)
 
 **Le livre d’or du stand FreeLUG**
 
@@ -26,7 +26,7 @@ Pour sa part, FreeLUG était doté d’un stand de 11 m x 6,50 m, positionné su
 
 Toutes les générations de trains LEGO y étaient représentées et tous les modules interconnectés par des routes.
 
-[![](/media/archive/2013/723814cdab9b7dbf22c2096b.webp)](https://www.freelug.org/IMG/jpg/DSC03377.jpg)
+[![](/media/archive/2013/723814cdab9b7dbf22c2096b.webp)](/media/archive/2013/original-9a1965a0fb48e752f3c41996.webp)
 
 **Le module 12V d’Alexis**
 
@@ -44,7 +44,7 @@ Stéphane présentait son diorama 9V avec des modulars. Il y avait une partie in
 
 **La gare de ferroutage de Denis**
 
-[![](/media/archive/2013/5c2a39eb1ccb06adc72a75fe.webp)](https://www.freelug.org/IMG/jpg/IMG_1808.jpg)
+[![](/media/archive/2013/5c2a39eb1ccb06adc72a75fe.webp)](/media/archive/2013/original-9d5c8eb69b758816b686e081.webp)
 
 **La tour FreeLUG**
 
@@ -56,7 +56,7 @@ Denis exposait sa gare de ferroutage, dominée de très haut par la tour FreeLUG
 
 Quant à Bruno, ses trains PFS avaient élu domicile au centre du dispositif avec une boucle à double voie.
 
-[![](/media/archive/2013/ce19721a7e273fb2c9aee41b.webp)](https://www.freelug.org/IMG/jpg/IMG_1807.jpg)
+[![](/media/archive/2013/ce19721a7e273fb2c9aee41b.webp)](/media/archive/2013/original-b7edfbf3e152b1849ade7780.webp)
 
 **Vue générale**
 

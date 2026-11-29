@@ -19,4 +19,4 @@ En attendant la grande animation qui aura lieu samedi 25 avril dans le magasin [
 
 Un travail collaboratif qui met en lumière des gammes peu présentes en exposition : Friends, Princess, Elves, etc. avec un décors très coloré !
 
-_Rendez-vous le [25 avril dans le Magasin Cultura pour la prochaine animation](https://www.freelug.org/spip.php?article2047)._
+_Rendez-vous le [25 avril dans le Magasin Cultura pour la prochaine animation](/articles/animation-a-cultura-bourgoin-jallieu-38/)._

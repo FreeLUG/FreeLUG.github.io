@@ -21,7 +21,7 @@ Parts Catalog est téléchargeable gratuitement à l’adresse suivante :
 **–** [http://www.bong69.com/pages/software.php](http://www.bong69.com/pages/software.php)  
 C’est un logiciel en anglais pour Windows, développé par Bob Kojima. Attention, il vous faut une résolution d’au moins 1024x768. Cet article se base sur la version 0.0.46 de Parts Catalog.
 
-[![](/media/archive/2008/2dac525e0e87787dad887ecd.webp)](https://www.freelug.org/IMG/jpg/inventaire.jpg)
+[![](/media/archive/2008/2dac525e0e87787dad887ecd.webp)](/media/archive/2008/original-a1c118833325c9e08dc6d6a4.webp)
 
 Pour l’installer, pas grand chose à faire, il suffit d’extraire l’archive zip. Une fois lancé, la première chose à faire est de mettre à jour la liste maîtresse des pièces, c’est à dire l’inventaire complet des pièces existantes. Ce fichier, master.txt, est téléchargé depuis [Peeron](http://www.peeron.com/). Pour se faire, se rendre dans le menu Help > Update master.txt.
 
@@ -33,7 +33,7 @@ Par défaut, Parts Catalog ne vient pas avec les images des pièces. Vous pouvez
 
 **–** 
 
-[![](/media/archive/2008/ef15412f8d972e6c8cf3c551.webp)](https://www.freelug.org/IMG/jpg/ajoutjpg2.jpg)
+[![](/media/archive/2008/ef15412f8d972e6c8cf3c551.webp)](/media/archive/2008/original-e7fb1fd5e724b8bcf54db199.webp)
 
 ## Options
 

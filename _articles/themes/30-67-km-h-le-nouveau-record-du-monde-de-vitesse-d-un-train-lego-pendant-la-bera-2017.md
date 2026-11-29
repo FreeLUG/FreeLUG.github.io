@@ -36,7 +36,7 @@ Record actuel : 30,67 km/h - nouveau record établi lors de BERA 2017 (Briqu’
 
 **L’AGV Italo - nouveau record à 27,47 Km/h**
 
-[![](/media/archive/2017/3d9766f90d92caede6329452.webp)](https://www.freelug.org/IMG/jpg/Record_201709_Alls3Run_A04_Officiel.jpg)
+[![](/media/archive/2017/3d9766f90d92caede6329452.webp)](/media/archive/2017/original-bb678468772032768e62cd68.webp)
 
 **Récapitulatif catégorie "Proto"**
 
@@ -46,7 +46,7 @@ Record actuel : 29,99 km/h - nouveau record établi lors de Briqu’Expo Diémo
 
 ![](/media/archive/2015/60bd253105fed4e02e013fc8.webp)
 
-[![](/media/archive/2017/75245246296c1f13b79e09be.webp)](https://www.freelug.org/IMG/jpg/Record_201709_Alls3Run_A03_Proto.jpg)
+[![](/media/archive/2017/75245246296c1f13b79e09be.webp)](/media/archive/2017/original-6f089e651b20bf209e4315ee.webp)
 
 **Récapitulatif catégorie "Hors catégorie"**
 

@@ -14,11 +14,11 @@ Un week-end bien chargé nous attend. Pour que tout le monde s’y retrouve, voi
 
 ## Emploi du temps
 
-[![](/media/archive/2010/3be48021cfeceddd5a9ba923.png)](https://www.freelug.org/IMG/png/Planning_AG2010_Samedi.png)
+[![](/media/archive/2010/3be48021cfeceddd5a9ba923.png)](/media/archive/2010/original-c1d2c7991ee163f91f6835e3.png)
 
 **Emploi du temps du samedi**
 
-[![](/media/archive/2010/596001ca0c1003d2016b50fd.png)](https://www.freelug.org/IMG/png/Planning_AG2010_Dimanche.png)
+[![](/media/archive/2010/596001ca0c1003d2016b50fd.png)](/media/archive/2010/original-12ab85f7f6a6d7f8a6938c4c.png)
 
 **Emploi du temps du dimanche**
 

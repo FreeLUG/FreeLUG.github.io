@@ -27,18 +27,18 @@ Les engrenages à base de knobs se caractérisent par un fort chevauchement des 
 
 ## **Comparaison avec les engrenages Technic classiques**.
 
-[![](/media/archive/2014/10b6c2c806b7146121a30534.png)](https://www.freelug.org/IMG/png/C2-2.png)
+[![](/media/archive/2014/10b6c2c806b7146121a30534.png)](/media/archive/2014/original-7444febfe1dd6638673b9386.png)
 
 **comparaison des engrenages**
 
-[![](/media/archive/2014/76d71da4631eb150bdaac7ed.png)](https://www.freelug.org/IMG/png/C1.png)
+[![](/media/archive/2014/76d71da4631eb150bdaac7ed.png)](/media/archive/2014/original-1c0cc186241b9a6fef48ac6c.png)
 
 **comparaison des engrenages**
 
 On peut observer que les knobs sont légèrement plus petites que les 24d mais que lors d’un montage dans un engrenage droit l’entre-axes des roues est le même que celui des 12d.  
 Les engrenages à 90° réalisés avec les knobs sont comparables a ceux réalisés avec les 20d (même encombrement, même jeux)
 
-[![](/media/archive/2014/8dcd4e4c86fff5ac31292b35.png)](https://www.freelug.org/IMG/png/An.png)
+[![](/media/archive/2014/8dcd4e4c86fff5ac31292b35.png)](/media/archive/2014/original-fa92f309a3e6eca44c01aa04.png)
 
 L’avantage principal des knobs est sont fort engrènement. De celui-ci découle les qualités suivantes :  
 **–**  Un transfert de couple important ;  
@@ -59,7 +59,7 @@ Les montages suivant sont soit réalisables uniquement avec des knobs, soit fiab
 
 _Renvoie d’angle variable_
 
-[![](/media/archive/2014/57970f225c3307b4472bc437.png)](https://www.freelug.org/IMG/png/RA.png)
+[![](/media/archive/2014/57970f225c3307b4472bc437.png)](/media/archive/2014/original-2b56f0d212174795be843c80.png)
 
 **Renvoie d’angle**
 
@@ -67,7 +67,7 @@ Ce montage permet un débattement angulaire de 180°. L’axe de rotation passe 
 
 _Réducteur épicycloïdal_
 
-[![](/media/archive/2014/fb0a769999058841c97f8a94.png)](https://www.freelug.org/IMG/png/Epi.png)
+[![](/media/archive/2014/fb0a769999058841c97f8a94.png)](/media/archive/2014/original-33b1f45daa849c7484fc2d08.png)
 
 **Réducteur épicycloïdale**
 
@@ -75,7 +75,7 @@ Dans ce montage, la couronne extérieure est réalisée avec des Technic bush.
 
 _Transmission mono-directive à embrayage piloté_
 
-[![](/media/archive/2014/e4c1485e2a8a147852d93dc9.png)](https://www.freelug.org/IMG/png/Tr.png)
+[![](/media/archive/2014/e4c1485e2a8a147852d93dc9.png)](/media/archive/2014/original-871a8ca3fdba0e0ca82b214e.png)
 
 **Transmission mono-directive**
 
@@ -83,7 +83,7 @@ Ce mécanisme permet dans un sens d’entraîner l’axe de sortie (avec la poul
 
 _Multiplexeur à échappement\*_
 
-[![](/media/archive/2014/ddd2305fe3339ba5f54484ea.png)](https://www.freelug.org/IMG/png/MU.png)
+[![](/media/archive/2014/ddd2305fe3339ba5f54484ea.png)](/media/archive/2014/original-8fee3cb859a5c64fc188446e.png)
 
 **Multiplexeur à échappement**
 

@@ -53,7 +53,7 @@ Les organisateurs avaient en effet décidé au dernier moment de nous séparer d
 
 Jean-Marc a une nouvelle fois ébloui son public en faisant défiler sans discontinuer les enfants aux manettes de ses trains électriques, tandis que mes innovations ont suscité de nombreuses réactions chez les visiteurs qui ont été très nombreux à s’arrêter pour discuter avec nous, ou simplement admirer en prenant des photos.
 
-[![](/media/archive/2012/749b53da6767128ee143d688.webp)](https://www.freelug.org/IMG/jpg/DSC_0835.jpg)
+[![](/media/archive/2012/749b53da6767128ee143d688.webp)](/media/archive/2012/original-9e4fb86c35ac9f9c0596a06a.webp)
 
 De mon côté, je présentais une version améliorée de ma bataille navale. Le treuil a en effet été revu pour une version gagnante ; l’Archiviste se déplace désormais à une vitesse suffisante pour ne pas ennuyer le public, et ça, c’est une victoire.
 
@@ -65,15 +65,15 @@ Je présentais également un train un peu particulier puisqu’il s’agissait d
 
 Mais le clou de mon stand, c’était l’inauguration de mon nouveau stade. Énorme carton ! Une véritable foule s’est amassée devant l’enceinte remplie de pas moins de 1300 minifigs, projecteurs allumés et travaux de finitions encore en cours. D’ailleurs, mon prototype de monorail périphérique a été mis en marche l’après-midi, rendant l’ensemble encore plus attractif. De ce côté-là, c’est mon papa qui se chargeait d’assurer la promotion !
 
-[![](/media/archive/2012/015bb9f23b771338384b076b.webp)](https://www.freelug.org/IMG/jpg/DSC_0900.jpg)
+[![](/media/archive/2012/015bb9f23b771338384b076b.webp)](/media/archive/2012/original-15badca4851d000c180846cd.webp)
 
 Premiers arrivés derniers partis, le rangement a pris deux petites heures.
 
-[![](/media/archive/2012/ff0266bbd63467f1b5e0be44.webp)](https://www.freelug.org/IMG/jpg/DSC_0895.jpg)
+[![](/media/archive/2012/ff0266bbd63467f1b5e0be44.webp)](/media/archive/2012/original-602e3807cd0c00bb3fed7299.webp)
 
 Merci beaucoup à Jean-Marc pour m’avoir accompagné sur cette première grosse exposition pour moi, à Mickbatto pour nous avoir rendu visite, mais surtout au jeune et prometteur Titouan, que j’ai rencontré ce jour-là, et qui m’a grandement aidé à garder et à animer le stand !
 
-[![](/media/archive/2012/3346ad14112df287cd5f7419.webp)](https://www.freelug.org/IMG/jpg/DSC_0937.jpg)
+[![](/media/archive/2012/3346ad14112df287cd5f7419.webp)](/media/archive/2012/original-fb40ae15b5bb5e268389865c.webp)
 
 Jean-Marc et moi nous sommes à nouveau la semaine prochaine pour les festivités de la mer, à Roscoff.
 

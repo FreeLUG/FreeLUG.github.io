@@ -23,51 +23,51 @@ Après un _Venice_ vraiment réussi (lire la review _[ICI](/articles/review-lego
 
 La boîte revêt le traditionnel habit noir de la gamme _Architecture_, c’est toujours aussi sobre et classe.
 
-[![](/media/archive/2016/cc181e613b6607fa9044c5ee.png)](https://www.freelug.org/IMG/png/Berlin_Recto.png)
+[![](/media/archive/2016/cc181e613b6607fa9044c5ee.png)](/media/archive/2016/original-270e05c5a2f6a7b08ae18faf.png)
 
 Au dos on découvre les différents monuments qui composent le diorama, avec des photos des vrais édifices.
 
-[![](/media/archive/2016/3f8d5d76739d0562d3e4cf34.png)](https://www.freelug.org/IMG/png/Berlin_Verso.png)
+[![](/media/archive/2016/3f8d5d76739d0562d3e4cf34.png)](/media/archive/2016/original-e3d60f7d5ec0c813a415f551.png)
 
 Ce set est composé de quatre sachets et d’un épais manuel d’instructions. Ce dernier a une finition impeccable et luxueuse avec un dos carré.
 
-[![](/media/archive/2016/6654feafe666767a34c37725.webp)](https://www.freelug.org/IMG/jpg/Berlin_01.jpg)
+[![](/media/archive/2016/6654feafe666767a34c37725.webp)](/media/archive/2016/original-92bd93fa21091ea34697997c.webp)
 
 Le diorama fera donc 32x4 tenons (avec une petite excroissance de 2x4 tenons pour le _Reichstag_), vous voyez ici la base montée avec la tile sérigraphiée "_Berlin_".
 
-[![](/media/archive/2016/0f8d2eff3be76daa67fc40ae.webp)](https://www.freelug.org/IMG/jpg/Berlin_02.jpg)
+[![](/media/archive/2016/0f8d2eff3be76daa67fc40ae.webp)](/media/archive/2016/original-2bb85057f741ffa207f3a559.webp)
 
 Le sol est composé, entre autres, de tiles grises. On voit sur la gauche les pièces sérigraphiées qui figurent les vestiges du mur de Berlin.
 
-[![](/media/archive/2016/9dde40824376117bb9649007.webp)](https://www.freelug.org/IMG/jpg/Berlin_03.jpg)
+[![](/media/archive/2016/9dde40824376117bb9649007.webp)](/media/archive/2016/original-cddd774318e0f6ce437e5303.webp)
 
 Le premier édifice monté, le _Reichstag_.
 
-[![](/media/archive/2016/41b264afc7b5835ef65882a7.webp)](https://www.freelug.org/IMG/jpg/Berlin_04.jpg)
+[![](/media/archive/2016/41b264afc7b5835ef65882a7.webp)](/media/archive/2016/original-f81a8bfb311a705179c0569c.webp)
 
 Gros plan sur le _Reichstag_ et la _colonne de la victoire_. On peut voir la construction ingénieuse pour la coupole.
 
-[![](/media/archive/2016/85208da3d675084fe74f1eeb.webp)](https://www.freelug.org/IMG/jpg/Berlin_05.jpg)
+[![](/media/archive/2016/85208da3d675084fe74f1eeb.webp)](/media/archive/2016/original-329af2d388e09a037a82df9b.webp)
 
 S’ensuit la _Deutsch Bahn Tower_ avec son design contemporain.
 
-[![](/media/archive/2016/c4f0e3f8dac81769cfda70a9.webp)](https://www.freelug.org/IMG/jpg/Berlin_06.jpg)
+[![](/media/archive/2016/c4f0e3f8dac81769cfda70a9.webp)](/media/archive/2016/original-07f17229637684185d35813f.webp)
 
 Puis la _Berlin TV Tower_.
 
-[![](/media/archive/2016/61992f1b9fcd1bb9b4f23742.webp)](https://www.freelug.org/IMG/jpg/Berlin_07.jpg)
+[![](/media/archive/2016/61992f1b9fcd1bb9b4f23742.webp)](/media/archive/2016/original-84c2a8d2549d564d5d39d9c3.webp)
 
 On finit par la _Porte de Brandenburg_ et la troisième pièce du mur de Berlin de ce set.
 
-[![](/media/archive/2016/3a4d5a8d42b7e0b601b8cfdd.webp)](https://www.freelug.org/IMG/jpg/Berlin_08.jpg)
+[![](/media/archive/2016/3a4d5a8d42b7e0b601b8cfdd.webp)](/media/archive/2016/original-1cbf3d0f91d978e3105d6e1d.webp)
 
 Le set une fois terminé. La _Berlin TV Tower_ est vraiment grande.
 
-[![](/media/archive/2016/14d22bc9a368ec3ae2fa2db0.webp)](https://www.freelug.org/IMG/jpg/Berlin_10-2.jpg)
+[![](/media/archive/2016/14d22bc9a368ec3ae2fa2db0.webp)](/media/archive/2016/original-ad1da8e3e30ca516ea9ca4b1.webp)
 
 Avec une Minifig pour vous rendre compte de l’échelle.
 
-[![](/media/archive/2016/59362bb0d2621594d27e7cd1.webp)](https://www.freelug.org/IMG/jpg/Berlin_11.jpg)
+[![](/media/archive/2016/59362bb0d2621594d27e7cd1.webp)](/media/archive/2016/original-2389a4b76f8abf8768d607cd.webp)
 
 * * *
 

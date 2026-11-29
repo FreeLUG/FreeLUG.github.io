@@ -23,7 +23,7 @@ source_url: "https://www.freelug.org/spip.php?article3038"
 
 Depuis sa naissance, le chemin de fer a toujours connu différents types d’écartements et ce pour des raisons diverses et variées. Au fur et à mesure du temps l’écartement de 1 435 mm s’est imposé comme la référence en Europe, voire aujourd’hui dans le monde. Il est encore utilisé de nos jours, notamment (à de rares exceptions près) par la SNCF. Mais au cours du temps d’autres écartements se sont imposés. On distingue ainsi les voies larges, dont l’écartement est supérieur à 1 435 mm, la voie métrique, dont l’écartement entre chaque rail est de 1m, ainsi que les voies étroites, qui vont nous intéresser aujourd’hui. Aujourd’hui l’écartement étroit (ou « narrow gauge » en anglais) est un terme qui regroupe l’ensemble des voies dont l’écartement est inférieur à 1m. En France, l’écartement le plus connu est "la voie de 60" cm qui a connu un véritable essor grâce à l’industriel Français Paul Decauville.
 
-[![](/media/archive/2020/04c9dfac7d2acd8b895f8f7c.webp)](https://www.freelug.org/IMG/jpg/pechot_bourdon_de_1888-2.jpg)
+[![](/media/archive/2020/04c9dfac7d2acd8b895f8f7c.webp)](/media/archive/2020/original-09c54b2fbfb232d26b7028a1.webp)
 
 _Mise en situation de ma locomotive Péchot Bourdon de 1888. Cette locomotive fut construite en grande partie dans les usines de l’industriel Decauville._
 
@@ -48,7 +48,7 @@ Dans cette partie on ne s’intéressera qu’à une voie de 2 tenons de large, 
 
 Sur voie étroite on peut tout reproduire voire imaginer, tant le matériel est diversifié. Jusqu’à présent je me suis intéressé à des écartements de voies étroites différents. Il s’agit d’une part de la voie de 60 cm, et d’autre part de la voie de 918 mm, que l’on retrouve en Irlande, ainsi que sur l’Ile de Man. Mais les inspirations peuvent être nombreuses ! En France, beaucoup de trains touristiques (qui sont souvent les restes de chemins de fer secondaires) sont à voie métrique et peuvent être une formidable source d’inspiration.
 
-[![](/media/archive/2020/3810a2e09696691b1fa4498d.webp)](https://www.freelug.org/IMG/jpg/z_118_ter_23010_la_tour_de_carol_-_villefranche_gare_de_sauto_02.08.2019.jpg)
+[![](/media/archive/2020/3810a2e09696691b1fa4498d.webp)](/media/archive/2020/original-d0bfabb2f9e073f4eec64c99.webp)
 
 _Ici, une photo du "Train Jaune", près du village de Sauto. A écartement métrique, ce peut être une formidable source d’inspiration, tant par la beauté des paysages traversés que par l’ambiance dégagée_
 
@@ -62,21 +62,21 @@ Voici donc, de manière non exhaustive, quelques idées de bogies à voie étroi
 
 -   Pour faire un bogie simplement, le mieux c’est d’utiliser les mêmes pièces que celles proposées pour la fixation des roues sur une voiture. ([référence 4600 chez BrickLink](https://www.bricklink.com/v2/catalog/catalogitem.page?P=4600#T=S&O={{ '{%' }}22iconly%22:0}) ) On peut alors y fixer très simplement deux petites roues de train de manière à former un essieu ou un bogie.
 
-[![](/media/archive/2020/a5583ec80fa48447340ddd99.webp)](https://www.freelug.org/IMG/jpg/bogie_pechot_lego_narrow_gauge.jpg)
+[![](/media/archive/2020/a5583ec80fa48447340ddd99.webp)](/media/archive/2020/original-afb1a9bc55b127353cdf62a9.webp)
 
 _Vue du bogie une fois monté_
 
-[![](/media/archive/2020/eb95bcec77527d33069095e0.webp)](https://www.freelug.org/IMG/jpg/pieces_construction_bogie_pechot.jpg)
+[![](/media/archive/2020/eb95bcec77527d33069095e0.webp)](/media/archive/2020/original-094cd3c109500a8b47353f3b.webp)
 
 _Vue des pièces utilisées pour la fabrication du bogie_
 
 -   On peut également imaginer des techniques plus complexes. Pour évoquer les bogies Pershing, j’ai du imaginer d’autres solutions. En voici une qui m’a donné satisfaction. Attention, il est bien important, lors du montage, de ne pas serrer les roues, qui auquel cas ne tourneront plus.
 
-[![](/media/archive/2020/bf38c8701938485a2f2f1ccb.webp)](https://www.freelug.org/IMG/jpg/wagon_pershing_lego_narrow_gauge.jpg)
+[![](/media/archive/2020/bf38c8701938485a2f2f1ccb.webp)](/media/archive/2020/original-f599a1ceb151e02615666539.webp)
 
 _Vue d’un wagon Pershing, doté de bogie du même nom. Ce type de wagon fut très employé pendant la guerre, et bien après notamment pour le transport de betteraves à sucre_
 
-[![](/media/archive/2020/e247859aeeef52763c984d30.webp)](https://www.freelug.org/IMG/jpg/pieces_construction_bogie_pershing.jpg)
+[![](/media/archive/2020/e247859aeeef52763c984d30.webp)](/media/archive/2020/original-31df18084000be34643f2d9f.webp)
 
 _Pièces nécessaires à la réalisation du bogie_
 
@@ -84,31 +84,31 @@ Voici les différentes étapes nécessaires à la réalisation du bogie
 
 Étape 1
 
-[![](/media/archive/2020/f8cc6767477e5a24fdb64ade.webp)](https://www.freelug.org/IMG/jpg/etape_1_bogie_pershing.jpg)
+[![](/media/archive/2020/f8cc6767477e5a24fdb64ade.webp)](/media/archive/2020/original-a4906bacb396593e3157e601.webp)
 
 Étape 2
 
-[![](/media/archive/2020/235259a801ddd1e9a897024c.webp)](https://www.freelug.org/IMG/jpg/etape_2_bogie_pershing.jpg)
+[![](/media/archive/2020/235259a801ddd1e9a897024c.webp)](/media/archive/2020/original-ce9669d66118d848130c97c7.webp)
 
 -   Pour concevoir la locomotive Péchot Bourdon de 1888, j’ai également dû réfléchir à un autre type de bogie. En effet, la locomotive possède un diamètre de roue intermédiaire entre les petites roues présentées ci-dessus et les roues de train standard. J’ai donc utilisé des jantes de voitures. Le modèle n’est plus fonctionnel, mais l’esthétique est préservé.
 
-[![](/media/archive/2020/46057b18f80aef6d4bd8f988.webp)](https://www.freelug.org/IMG/jpg/pechot_bourdon_de_1888_lego_narrow_gauge.jpg)
+[![](/media/archive/2020/46057b18f80aef6d4bd8f988.webp)](/media/archive/2020/original-42023144669df1c0b844885a.webp)
 
 _Vue de la locomotive Péchot Bourdon de 1888. La locomotive est de type Fairlie et a donc nécessité la fabrication de 2 bogies similaires_
 
-[![](/media/archive/2020/38dc1caf50d82911ccfcbfe6.webp)](https://www.freelug.org/IMG/jpg/bogie_pechot_bourdon.jpg)
+[![](/media/archive/2020/38dc1caf50d82911ccfcbfe6.webp)](/media/archive/2020/original-6f985a2dc28fe7fab6a97a56.webp)
 
-[![](/media/archive/2020/5b75f9a0ec516d82748cdb01.webp)](https://www.freelug.org/IMG/jpg/bogie_pechot_bourdon_2_.jpg)
+[![](/media/archive/2020/5b75f9a0ec516d82748cdb01.webp)](/media/archive/2020/original-d9acf874c136537711da52e5.webp)
 
 _Deux vues du bogie en détail_
 
 J’ai également réutilisé ces roues (mais cette fois-ci fixes avec le châssis) pour réaliser une Alco Cooke de 1917. Le système de fixation des roues est exactement le même.
 
-[![](/media/archive/2020/2d988d29b05ad96c3b31c8fd.webp)](https://www.freelug.org/IMG/jpg/alco_cook_de_1917_lego_narrow_gauge.jpg)
+[![](/media/archive/2020/2d988d29b05ad96c3b31c8fd.webp)](/media/archive/2020/original-2726c78ecf53e909446beb4f.webp)
 
 -   Enfin, pour la réalisation d’un railcar Irlandais sur voie de 918 mm (donc aux dimensions plus onéreuses), j’ai utilisé des roues de trains standards.
 
-[![](/media/archive/2020/7c8cec3f6934078b5626649f.webp)](https://www.freelug.org/IMG/jpg/railcar_18_lego_narrow_gauge.jpg)
+[![](/media/archive/2020/7c8cec3f6934078b5626649f.webp)](/media/archive/2020/original-0684a30c5842f1fbf7e98080.webp)
 
 Ce railcar montre également que si l’écartement est réduit, les dimensions ne sont pas obligées de l’être. En effet, ce modèle est en 8 tenons de larges, soit autant, voire plus qu’un train Lego roulant sur une voie Lego standard. La aussi, il ne faut pas se restreindre.
 
@@ -119,13 +119,13 @@ Là aussi j’ai eu recours à plusieurs solutions :
 
 -   La première reprend les attelages classiques de chez Lego. Ils sont petits et similaires à ceux utilisés en voie de 60 cm. Cependant ils sont parfois un peu durs à mettre et à défaire, ce qui peut faire perdre en jouabilité.
 
-[![](/media/archive/2020/7dcc47c9dd1f8523f488d1b0.webp)](https://www.freelug.org/IMG/jpg/etape_3_bogie_pershing.jpg)
+[![](/media/archive/2020/7dcc47c9dd1f8523f488d1b0.webp)](/media/archive/2020/original-f00a3cedae444a2ecdb6d98e.webp)
 
 _Vue de la pièce utilisée pour les attelages (pièce mâle). Elle est ici installée sur le bogie Pershing_
 
 -   Pour le railcar Irlandais, j’ai opté pour un autre type d’attelage avec une simple barre technique. Cependant je n’ai pas encore eu l’occasion de faire des tests dessus. Je le soumets à titre expérimental.
 
-[![](/media/archive/2020/6a3ad9b325dd93fe5617678d.webp)](https://www.freelug.org/IMG/jpg/bogie_porteur_railcar.jpg)
+[![](/media/archive/2020/6a3ad9b325dd93fe5617678d.webp)](/media/archive/2020/original-35ab57d14f659bb2783452e5.webp)
 
 _Vue du bogie porteur_
 
@@ -135,17 +135,17 @@ En exposition, le diorama peut être magnifique, s’il ne bouge pas, il ne capt
 
 Malgré ça, par souci de complexité, j’ai renoncé à motoriser mes locomotives à vapeur (les jantes de voitures les empêchent de rouler correctement). Quant à mon locotracteur Baldwin 50HP, il n’y a tout simplement pas la place pour y loger un moteur.
 
-[![](/media/archive/2020/2fa3d2ecf1cb06ce54a3c24e.webp)](https://www.freelug.org/IMG/jpg/dechargement.jpg)
+[![](/media/archive/2020/2fa3d2ecf1cb06ce54a3c24e.webp)](/media/archive/2020/original-e88c457b2a4cbe32c02e1c34.webp)
 
 _Le Baldwin 50HP mis en scène_
 
 J’ai donc remédié au problème en réalisant deux wagons couverts, le premier contenant le moteur, le second, le boitier à piles. Le système semble plutôt bien fonctionner, cependant, j’attends d’être en exposition et de l’avoir fait fonctionner pendant plusieurs heures d’affilées avant de le valider.
 
-[![](/media/archive/2020/d57da28cc2236032ce78998d.webp)](https://www.freelug.org/IMG/jpg/wagons_couverts_moteur_narrow_gauge.jpg)
+[![](/media/archive/2020/d57da28cc2236032ce78998d.webp)](/media/archive/2020/original-b7fed0dfbce1de0b27f30e1e.webp)
 
-[![](/media/archive/2020/de6d6ffc30af61b4ee06642e.webp)](https://www.freelug.org/IMG/jpg/systeme_moteur_wagon_couvert.jpg)
+[![](/media/archive/2020/de6d6ffc30af61b4ee06642e.webp)](/media/archive/2020/original-6b20c03def2c11a9184f5307.webp)
 
-[![](/media/archive/2020/54bfeca435fd4c5aa208cedc.webp)](https://www.freelug.org/IMG/jpg/essieux_moteur_wagon_couvert.jpg)
+[![](/media/archive/2020/54bfeca435fd4c5aa208cedc.webp)](/media/archive/2020/original-999882b7c416fbd87d026564.webp)
 
 _Trois vues différentes du wagon_
 
@@ -153,7 +153,7 @@ On peut également imaginer d’autres possibilités tel qu’ un ensemble de 2 
 
 Pour le railcar Irlandais, l’opération fut beaucoup plus simple, car il y a de la place (ou tout du moins plus que dans un train de 4 tenons de larges). J’ai donc pu loger sans trop de soucis boitier à piles, récepteur et le moteur. Ce dernier est situé parallèle à la structure, au niveau de la cabine. Il entraine le bogie avant par l’intermédiaire de l’axe de rotation du bogie par rapport à la caisse. Le mouvement est ensuite distribué de la manière suivante, via l’engrenage central :
 
-[![](/media/archive/2020/f1b5bce74f29bed657eede9a.webp)](https://www.freelug.org/IMG/jpg/bogie_moteur_railcar_18.jpg)
+[![](/media/archive/2020/f1b5bce74f29bed657eede9a.webp)](/media/archive/2020/original-e846465cc3b43172c78406ba.webp)
 
 _Vue du bogie moteur avant du railcar Irlandais_
 

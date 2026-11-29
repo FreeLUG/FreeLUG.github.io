@@ -30,13 +30,13 @@ Samedi 27 Février, une nouvelle journée de Tri LEGO a été organisée avec le
 
 De nombreuses personnes ont répondu à l’appel et sont venues apporter leur aide à trier les nombreuses caisses de vrac qu’Emmaüs proposera ensuite à la vente, notamment lors des événements LEGO organisés par FreeLUG dans la région lyonnaise.
 
-[![](/media/archive/2016/6e8141f46f131da5dd56bc66.webp)](https://www.freelug.org/IMG/jpg/Journee_Tri_Emmaus_05.jpg)
+[![](/media/archive/2016/6e8141f46f131da5dd56bc66.webp)](/media/archive/2016/original-65cfc8d74e93b1d4d95c34f4.webp)
 
 **Caisses de Vrac**
 
 Les précédentes journées de tri étaient organisées chez Emmaüs, à Bourgoin, en plein air. Mais cette fois, compte tenu de la date hivernale, c’est à Diemoz, dans la salle des jeunes que tout ce beau monde s’est donné rendez-vous.
 
-[![](/media/archive/2016/0ff92ea0f0928f382fd07762.webp)](https://www.freelug.org/IMG/jpg/Journee_Tri_Emmaus_02.jpg)
+[![](/media/archive/2016/0ff92ea0f0928f382fd07762.webp)](/media/archive/2016/original-e61cefaad70669daa3e835fc.webp)
 
 **Afols, bénévoles et compagnons au travail**
 
@@ -44,13 +44,13 @@ Ces journées sont toujours aussi agréables, l’occasion de faire de belles re
 
 Outre les nombreuses pièces LEGO, les bénévoles ont pu compter aussi sur le traditionnel casse-croûte.
 
-[![](/media/archive/2016/d0636af9865d6feae8926708.webp)](https://www.freelug.org/IMG/jpg/Journee_Tri_Emmaus_06.jpg)
+[![](/media/archive/2016/d0636af9865d6feae8926708.webp)](/media/archive/2016/original-b8f6aeea2abbd25e7548c112.webp)
 
 **Le casse-croûte**
 
 Enfin, cette fois encore, cela a été relaté dans la presse :
 
-[![](/media/archive/2016/89b9e7c95993519f679ece96.webp)](https://www.freelug.org/IMG/jpg/Dauphine_04_Mars_2016_-_Tri_Emmaus.jpg)
+[![](/media/archive/2016/89b9e7c95993519f679ece96.webp)](/media/archive/2016/original-7fb74cbf03ed36136d8958a0.webp)
 
 **Article paru dans le Dauphiné Libéré**
 

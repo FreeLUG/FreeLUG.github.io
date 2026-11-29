@@ -13,41 +13,41 @@ Salut tout le monde !
 
 Noël est encore loin mais la société LEGO prend de l’avance avec la sortie récente de ses calendriers de l’avent. Je vous propose donc un petit aperçu de la version City™ sortie en septembre 2016 au prix de 19,99€ pour 290 pièces (soit un ratio de 6,8cts / pièce).
 
-[![](/media/archive/2016/ce71cf899749396fd9e2e39e.png)](https://www.freelug.org/IMG/png/LEGO_60133_Box1_na_1488.png)
+[![](/media/archive/2016/ce71cf899749396fd9e2e39e.png)](/media/archive/2016/original-1620f58872474dcda8523c5e.png)
 
 * * *
 
 Comme il est de coutume, le recto de la boîte met en scène les minifigurines présentes dans la boîte avec leurs accessoires ou éléments de décor. Tout cela dans une ambiance de Noël (logique me direz-vous). Cette année, les pompiers semblent être à l’honneur.
 
-[![](/media/archive/2016/c84bead086a3e508961ecbd1.webp)](https://www.freelug.org/IMG/jpg/1_-_Face.jpg)
+[![](/media/archive/2016/c84bead086a3e508961ecbd1.webp)](/media/archive/2016/original-b8be9f3e34cbe5d2d6c29bbb.webp)
 
 De l’autre côté, un petit schéma nous montrant que la boîte une fois ouverte peut servir de présentoir et le Père Noël en profite pour faire un peu de publicité pour d’autres sets de la gamme.
 
-[![](/media/archive/2016/801faa3ff9de195dd6be9b6f.webp)](https://www.freelug.org/IMG/jpg/2_-_Dos.jpg)
+[![](/media/archive/2016/801faa3ff9de195dd6be9b6f.webp)](/media/archive/2016/original-87ea7d611aaacb7c0d75d32a.webp)
 
 Une fois la boîte ouverte comme sur l’exemple, nous avons droit à nos 24 petites cases ainsi que le fameux petit décor pour poser nos futurs mini-sets.
 
-[![](/media/archive/2016/9362650de13dd64577a92624.webp)](https://www.freelug.org/IMG/jpg/3_-_Boite_ouverte.jpg)
+[![](/media/archive/2016/9362650de13dd64577a92624.webp)](/media/archive/2016/original-ad59373cf939645518fa5502.webp)
 
-[![](/media/archive/2016/d94ab469b09d21b27202a948.webp)](https://www.freelug.org/IMG/jpg/4_-_Bas_boite_ouverte.jpg)
+[![](/media/archive/2016/d94ab469b09d21b27202a948.webp)](/media/archive/2016/original-c22cd62af5b4a4bb2751da36.webp)
 
 A chaque case, la fenêtre ouverte sert de mini-notice extrêmement succincte (avec pour exemple, ici, la fenêtre de la première case).
 
-[![](/media/archive/2016/7f1d0b0893008d35c4b173d6.webp)](https://www.freelug.org/IMG/jpg/5_-_Exemple.jpg)
+[![](/media/archive/2016/7f1d0b0893008d35c4b173d6.webp)](/media/archive/2016/original-372f8308ddf3c0cc4acd2096.webp)
 
 Et dans chaque case, on retrouve bien évidemment un petit sachet contenant les pièces nécessaires à la construction.
 
-[![](/media/archive/2016/842e73deada44d3e8ab93417.webp)](https://www.freelug.org/IMG/jpg/6_-_Pochette.jpg)
+[![](/media/archive/2016/842e73deada44d3e8ab93417.webp)](/media/archive/2016/original-11cbbf6b7d1f07d7014c2cf0.webp)
 
 Le principe étant exposé, on commence de ce pas.
 
 * * *
 
-[![](/media/archive/2016/6bf56171aed01282c02b68fc.webp)](https://www.freelug.org/IMG/jpg/7_-_Case_1.jpg)
+[![](/media/archive/2016/6bf56171aed01282c02b68fc.webp)](/media/archive/2016/original-8d48e788c5898d0cca1588dc.webp)
 
 Première case, deux petits bonhommes de neige portant des accessoires reconnaissables des sapeurs-pompiers.
 
-[![](/media/archive/2016/572d1429b386898c5933248d.webp)](https://www.freelug.org/IMG/jpg/8-3.jpg)
+[![](/media/archive/2016/572d1429b386898c5933248d.webp)](/media/archive/2016/original-c04754788380e0ab7f52ce83.webp)
 
 La première minifigurine se trouve dans la deuxième case et est justement un pompier ou plutôt une pompière qui a troqué la lance ou la hache contre une guitare électrique. Après tout, c’est la fête ! La sérigraphie est très réussie autant recto que verso sur le torse et les jambes. Seul petit bémol, une fois tout son accoutrement en place, la sérigraphie du dos est totalement cachée...
 
@@ -69,15 +69,15 @@ Les cases 5 et 6 vont ensemble et permettent de monter un petit chasse-neige.
 
 Une décoration se cache derrière la fenêtre 7.
 
-[![](/media/archive/2016/9f0eb13c521398c61a1a959b.webp)](https://www.freelug.org/IMG/jpg/17.jpg)
+[![](/media/archive/2016/9f0eb13c521398c61a1a959b.webp)](/media/archive/2016/original-b435f9ce45cfbfd221dcf9ad.webp)
 
 En case 8, on retrouve une minifigurine, ici un jeune garçon qui joue au hockey. La sérigraphie du torse recto-verso est bien sympa une fois de plus avec la représentation d’une doudoune.
 
-[![](/media/archive/2016/231207b69be843ac012dac3b.webp)](https://www.freelug.org/IMG/jpg/20_-_Case_9.jpg)
+[![](/media/archive/2016/231207b69be843ac012dac3b.webp)](/media/archive/2016/original-f9dd925ed7baf54dc407e0a2.webp)
 
 Les pièces contenues dans la case 9 nous font monter le but de hockey.
 
-[![](/media/archive/2016/ff2466d300117cd4658f761d.webp)](https://www.freelug.org/IMG/jpg/21.jpg)
+[![](/media/archive/2016/ff2466d300117cd4658f761d.webp)](/media/archive/2016/original-8a6ef8fdeb2e5dacf9758626.webp)
 
 Et pour terminer cette petite scénette en 3 parties, derrière la dixième fenêtre, on trouve une minifigurine d’une jeune fille (qui, comme le petit garçon, a des tâches de rousseur et un beau sourire) avec, à nouveau, un joli torse sérigraphié recto-verso.
 
@@ -87,7 +87,7 @@ Et pour terminer cette petite scénette en 3 parties, derrière la dixième fen�
 
 Les cases 11 et 12 nous offrent de petites décorations avec un arbre de Noël improvisé et un lampadaire.
 
-[![](/media/archive/2016/03208edab8288eb4862b5d3a.webp)](https://www.freelug.org/IMG/jpg/26.jpg)
+[![](/media/archive/2016/03208edab8288eb4862b5d3a.webp)](/media/archive/2016/original-26b20124eea29b014331c344.webp)
 
 Une minifigurine de plus se cache derrière la fenêtre numéro 13 en la personne du... (comment le traduire...?) surveillant de volcan. Les détails sur le torse (sérigraphié recto-verso une nouvelle fois) sont sympathiques avec le petit talkie-walkie à la ceinture (totalement ridicule à côté de celui que notre minifig a dans la main !) et ses petites poches à l’arrière. La tête de baroudeur ajoute un petit plus à la tenue.
 
@@ -123,11 +123,11 @@ Deux petits cadeaux se trouvent dans la vingtième case.
 
 Et ces petits cadeaux vont trouver leur place sous le sapin que nous pouvons construire avec les pièces contenues dans la case suivante.
 
-[![](/media/archive/2016/c1963c5fe50ece9b63959101.webp)](https://www.freelug.org/IMG/jpg/37_-_Case_22.jpg)
+[![](/media/archive/2016/c1963c5fe50ece9b63959101.webp)](/media/archive/2016/original-7174d643e9eb03213fefe4cb.webp)
 
 On s’approche de la fin avec la case 22 où on trouve un husky avec sa grande gamelle.
 
-[![](/media/archive/2016/3ca329d16ea715eaa0226fcd.webp)](https://www.freelug.org/IMG/jpg/38_-_Case_23.jpg)
+[![](/media/archive/2016/3ca329d16ea715eaa0226fcd.webp)](/media/archive/2016/original-648e5d7b2e0fb52f10a99b68.webp)
 
 La case 23 permet de construire un petit traîneau pour le Père Noël qui peut être fixé au chien de traîneau de la case précédente.
 
@@ -135,7 +135,7 @@ La case 23 permet de construire un petit traîneau pour le Père Noël qui peut 
 
 Et enfin, pour finir, pas de surprise, le Père Noël. Je pense que d’année en année, la société LEGO ne change pas trop son design donc je ne m’étendrai pas sur cette minifigurine qui n’a rien d’extraordinaire (seul le torse recto est sérigraphié). A noter qu’elle tient ses habituels mug et sac.
 
-[![](/media/archive/2016/ac77f28a8ae51f6c062feae6.webp)](https://www.freelug.org/IMG/jpg/40_-_Boite_ouverte_finie.jpg)
+[![](/media/archive/2016/ac77f28a8ae51f6c062feae6.webp)](/media/archive/2016/original-c12c9b7b2899c0c46418f9ba.webp)
 
 Voici la boîte une fois entièrement ouverte.
 
@@ -151,7 +151,7 @@ Mention supplémentaire à la présence des pompiers (ma compagne étant ancienn
 
 Je recommande ce set à ceux qui, comme moi, veulent ajouter quelques décorations à leurs sets de Noël ou se rajouter quelques jolies minifigs à leur collection ou encore, bien sûr, aux petits enfants qui s’amuseront chaque jour à découvrir ce qui se cache derrière la case à ouvrir.
 
-[![](/media/archive/2016/3320fb21a805f16506016718.webp)](https://www.freelug.org/IMG/jpg/42_-_Fin.jpg)
+[![](/media/archive/2016/3320fb21a805f16506016718.webp)](/media/archive/2016/original-0efa26d6eb41413335deb0b1.webp)
 
 Pour finir, voici tous les éléments réunis. En vous souhaitant, avec BEAUCOUP d’avance, de joyeuses fêtes !
 

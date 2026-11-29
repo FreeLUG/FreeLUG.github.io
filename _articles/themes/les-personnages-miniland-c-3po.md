@@ -14,7 +14,7 @@ source_url: "https://www.freelug.org/spip.php?article2005"
 
 Les constructions qui vous sont proposées ici sont recréés à partir de modèles présentés dans les parcs LEGOLAND ou les LEGO Stores. Elles sont notamment adaptées pour être plus solides et en utilisant des pièces abordables et non modifiées.
 
-Après vous avoir [présenté Yoda](http://www.freelug.org/spip.php?article2001), nous allons rencontrer aujourd’hui un autre "gentil" de l’univers Star Wars. Il n’est pas humain, mais humanoïde, c’est C-3PO.
+Après vous avoir [présenté Yoda](/articles/les-personnages-miniland-yoda/), nous allons rencontrer aujourd’hui un autre "gentil" de l’univers Star Wars. Il n’est pas humain, mais humanoïde, c’est C-3PO.
 
 ![](/media/archive/2015/3c631caf6f3eff9a7eb053d6.webp)
 

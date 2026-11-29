@@ -3,25 +3,33 @@ title: "Où puis-je trouver des instructions de montage de créations personnell
 permalink: "/articles/ou-puis-je-trouver-des-instructions-de-montage-de-creatio\
   ns-personnelles/"
 section: "/association/faq/"
-published_at: "2004-05-31T21:00:48Z"
-authors: [ "Didier ENJARY" ]
-description: "Où puis-je trouver des instructions de montage de créations personnelles ?"
+published_at: "2026-11-29T11:56:16Z"
+authors: [ "Didier ENJARY", "Laurent Ellerbach" ]
+description: "Trouver des notices de créations LEGO® de fans, distinguer les offres gratuites et payantes et vérifier les pièces nécessaires."
 source_id: 259
 source_url: "https://www.freelug.org/spip.php?article259"
 ---
 
-Où puis-je trouver des instructions de montage de créations personnelles ?
+Les créations personnelles des fans sont souvent appelées **MOC**, pour *My Own Creation*. Certains auteurs proposent des notices pour permettre à d’autres de reconstruire leurs modèles.
 
-Vous pouviez trouver des instructions de montage de créations personnelles sur un site anglophone : [Building Instructions Portal (BIP)](http://www.bricksonthebrain.com/instructions/index.cfm) :
+## Où chercher ?
 
-[![](/media/archive/2004/32637b958e31373181f3e18a.webp)](http://www.bricksonthebrain.com/instructions/index.cfm)
+- [Rebrickable](https://rebrickable.com/mocs/) propose un catalogue de créations avec des instructions gratuites ou payantes. Les fiches présentent les pièces nécessaires ; vous pouvez aussi chercher des modèles alternatifs à construire à partir d’un set que vous possédez.
+- Les sites et pages des créateurs sont également de bonnes sources. Sur le [forum FreeLUG](https://forum.freelug.org/), vous pouvez présenter votre recherche ou demander à un auteur s’il partage une notice. Toutes les créations présentées ne disposent pas d’instructions.
+- Pour les trains, les [numéros archivés du magazine RAILBRICKS](https://brickmodelrailroader.com/index.php/download-railbricks/) restent une ressource historique à explorer. Cette archive ne remplace pas l’ancien catalogue de notices du site RailBricks.
 
-Il s’agissait d’un site portail qui regroupait non pas les instructions de montage mais des liens pointant vers des sites qui en proposent comme [FreeLUG](http://photos.freelug.org/category.php?cat=26&expand=25,26).
+## Avant de télécharger ou d’acheter
 
-Vous pouviez très facilement soumettre vos propres notices de montage.
+Vérifiez si la notice est gratuite ou payante, si elle comprend un PDF ou seulement un fichier de modèle, et si la liste des pièces est fournie. L’achat d’une notice ne comprend pas les briques, sauf indication explicite.
 
-Malheureusement, ce site est aujourd’hui disparu.
+Comparez l’inventaire avec vos pièces et lisez les précisions de l’auteur : couleurs, éléments rares, pièces supplémentaires pour un modèle alternatif et éventuelles corrections.
 
-Le site [RailBricks](http://www.railbricks.com/) propose dans sa section "Build Instructions" quelques notices de montage dans le domaine ferroviaire.
+Respectez les conditions de l’auteur. Une notice gratuite n’autorise pas automatiquement sa redistribution ou sa vente.
 
-Il faut aussi souligner que la plus grande partie des notices de montages officielles, anciennes ou récentes, sont disponibles. (voir notre [article sur le sujet](/articles/ou-puis-je-me-procurer-des-instructions-de-montage-lego-officiels/))
+## Un repère historique
+
+La première version de cet article présentait **Building Instructions Portal (BIP)**, aujourd’hui disparu, ainsi que l’ancienne galerie FreeLUG. Ces références témoignent des premières ressources de la communauté ; elles ne constituent plus une procédure pour trouver ou publier des notices.
+
+![Capture historique du portail Building Instructions Portal](/media/archive/2004/32637b958e31373181f3e18a.webp)
+
+Les notices des sets officiels sont traitées dans une [FAQ distincte](/articles/ou-puis-je-me-procurer-des-instructions-de-montage-lego-officiels/).

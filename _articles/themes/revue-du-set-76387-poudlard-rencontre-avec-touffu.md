@@ -17,15 +17,15 @@ Ce petit set, 397 pièces, prend place dans l’ensemble des sets de la vague "2
 
 Il permet, comme les autres sets, d’obtenir une des figurines "dorées" exclusives. Ici, il s’agit d’Hermione.
 
-[![](/media/archive/2021/5c76c612e6813518913bc110.png)](https://www.freelug.org/IMG/png/screenshot_2021-10-25_at_15-09-22_poudlard_tm_rencontre_avec_touffu_76387_harry_potter_tm_boutique_lego_r_officielle_fr_.png)
+[![](/media/archive/2021/5c76c612e6813518913bc110.png)](/media/archive/2021/original-a9b5f1d2f16b329d20da4306.png)
 
 Ce set est assez facile à assembler. La partie "bâtiment" est composée de deux éléments qui s’assemblent grâce à des "pin Technic" : une partie horizontale et une tour.
 
-[![](/media/archive/2021/06a5740b7802fbc1427c6685.png)](https://www.freelug.org/IMG/png/screenshot_2021-10-22_at_14-17-51_poudlard_tm_rencontre_avec_touffu_76387_harry_potter_tm_boutique_lego_r_officielle_fr_.png)
+[![](/media/archive/2021/06a5740b7802fbc1427c6685.png)](/media/archive/2021/original-65fb7d796fce3ba86be3eb26.png)
 
 Rien d’extraordinaire si ce n’est que la modularité de la tour permet de la séparer en 3 et ainsi de recréer une scène du livre "La pierre philosophale". Deux parties de la tour viennent se placer sous la partie horizontale. Reste que du coup, on a le chapeau de la tour qui se retrouve seul...
 
-[![](/media/archive/2021/47e26e92a979f8521ea7d392.png)](https://www.freelug.org/IMG/png/screenshot_2021-10-25_at_15-11-08_poudlard_tm_rencontre_avec_touffu_76387_harry_potter_tm_boutique_lego_r_officielle_fr_.png)
+[![](/media/archive/2021/47e26e92a979f8521ea7d392.png)](/media/archive/2021/original-798a3933dcb8df4794fb869b.png)
 
 Les 3 figurines fournies ont les nouveaux uniformes et des jambes courtes.
 

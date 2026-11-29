@@ -4,27 +4,20 @@ title: "Ou puis-je trouver un logiciel pour faire des mosaïques LEGO® ?"
 source_id: 250
 permalink: "/articles/ou-puis-je-trouver-un-logiciel-pour-faire-des-mosaiques-lego/"
 source_url: "https://freelug.org/spip.php?article250"
-published_at: "2005-01-31T14:32:39Z"
-authors: [ "Didier ENJARY" ]
-description: "Si vous vous posez cette question , c’est sans doute que vous avez
-  déjà réalisé une des mosaïques que la société LEGO propose sur son site
-  internet."
+published_at: "2026-11-29T12:41:06Z"
+authors: [ "Didier ENJARY", "Laurent Ellerbach" ]
+description: "Deux outils en ligne pour transformer une image en mosaïque de briques LEGO®."
 section: "/association/faq/"
+archive_notice: false
 ---
 
-Si vous vous posez cette question , c’est sans doute que vous avez déjà réalisé une des mosaïques que la société LEGO propose sur son [site internet](http://shop.lego.com/leaf.asp?d=14&t=7&Type=4&c=487271C4-7C76-4242-85EE-7CA5C150531A).
+Pour transformer une image en mosaïque de briques LEGO®, ces outils fonctionnent dans un navigateur :
 
-Mais l’on peut souhaiter réaliser des créations plus personnelles (portraits par exemple) et plus ambitieuses comme le fait [Eric Harshbarger](http://www.ericharshbarger.org/cgi-bin/photo.cgi?mona_lego_0.jpg+lego/images/mona_lego).
+- [BrickIt](https://brickit.build/app) transforme une image en mosaïque et affiche un aperçu réglable ainsi qu’une liste de pièces. Son éditeur permet de retoucher les couleurs et propose des instructions de construction.
+- [LEGO Art Remix](https://lego-art-remix.com/) permet de recadrer une image, de choisir les couleurs ou les pièces disponibles et de générer un motif. Il propose également une liste de pièces et des instructions.
 
-Pour cela, des logiciels sont disponibles sur internet pour vous simplifier la tâche.
+Pour commencer, choisissez une image, réglez la taille et la palette, puis examinez le motif et les quantités avant de construire. Les deux outils ont été essayés avec une image de test. L’apparence des couleurs à l’écran et les stocks disponibles peuvent différer des pièces réelles : vérifiez les références, les quantités et le coût avant tout achat.
 
-**–** Le premier de ces logiciels que je vous présenterais est [Brick’o’lizer](http://shop.lego.com/product.asp?p=3443&t=7&d=14&c=487271C4-7C76-4242-85EE-7CA5C150531A) de la société LEGO®. Il est relativement simple d’emploi mais les possibilités sont très limités...notamment la mosaïque obtenue est monochrome (noir, blanc et gris). Il faudra de plus que vous ayez préalablement installé Java.
+Respectez les droits associés aux images utilisées et vérifiez les conditions de confidentialité du service avant d’y utiliser une photo personnelle. Ces outils sont indépendants du groupe LEGO.
 
-**–** Le deuxième est [Lugnet Mosaic Maker](http://www.lugnet.com/cad/mosaic/). Ce logiciel est bien plus évolué que le précédent : il permet notamment le choix du style de mosaïque (plaque 1x1 vue de coté, plaque lisse vue de dessus...), la taille de la mosaïque et le style de la transformation (diffusion (dithering) ou à-plats). Et tout cela en fonction des couleurs que vous aurez vous même préalablement choisies.  
-Cependant contrairement au Brick’o’lizer, l’image à transformer doit se trouver sur le net.
-
-**–** Le troisième est [Bricksaic](http://www.fial.com/bob/partscatalog/aboutbricksaic.php) par Bob Kojima. Il réunit les avantages des deux précédents sans les inconvénients, avec des innovations comme par exemple la possibilité de superposer une grille paramétrable à votre mosaïque.
-
-**–** Le quatrième est [PicToBrick](http://www.pictobrick.de/). Il a été réalisé par deux étudiants allemands. PicToBrick à l’avantage d’être non seulement très complet, mais en plus d’être facile d’emploi et traduit en français. Comme c’est le dernier-né, il regroupe les avantages des précédents.
-
-Une fois votre mosaïque définie, il ne vous reste plus qu’à vous procurer les précieuses pièces LEGO® afin de la réaliser. Ajoutons que ceux qui sont familier avec la langue anglaise pourront aussi trouver des renseignements généraux sur les mosaïques en LEGO® sur le site de [Lugnet](http://news.lugnet.com/build/mosaic/)
+La version initiale de cette FAQ, publiée le 31 janvier 2005, présentait notamment Brick’o’lizer, Lugnet Mosaic Maker, Bricksaic et PicToBrick ; les anciennes procédures ne sont plus recommandées ici.

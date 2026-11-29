@@ -20,41 +20,41 @@ S’il y a un sujet qui partage le quotidien des enfants à qui les jouets LEGO 
 
 Nous avons maintenant avec ce set LEGO City 60329 l’illustration d’un beau bâtiment qui va peupler nos villes en complément des éternelles casernes de Police ou de Pompier. Et comme nous sommes en 2022, cette école s’adresse aussi bien aux petites filles qu’aux petits garçons, aux petits valides comme à ceux qui doivent malheureusement se déplacer en fauteuil roulant.
 
-[![](/media/archive/2022/2cd307ce344baad904e74cfc.webp)](https://www.freelug.org/IMG/jpg/img_2632-l.jpg)
+[![](/media/archive/2022/2cd307ce344baad904e74cfc.webp)](/media/archive/2022/original-c152f16ce71ba507c8473d0c.webp)
 
 Sans plus attendre jetons un oeil dans ce qu’il y a dans cette boîte de 396 pièces, prix public sur le Shop LEGO à 59,99€.
 
-[![](/media/archive/2022/57f13987967f06da1492a620.jpg)](https://www.freelug.org/IMG/jpg/img_2621-l.jpg)
+[![](/media/archive/2022/57f13987967f06da1492a620.jpg)](/media/archive/2022/original-8af1f203b064f5a4a78db2a3.webp)
 
 Dans la boîte se trouvent donc 6 sachets de briques, dont 5 sont numérotés, 2 notices et une petite planche d’autocollants qui viendront enrichir la décoration du bus scolaire et du bâtiment.
 
 La décomposition des sachets numérotés permet de séquencer les étapes de montage, les étapes 1 à 4 concernent le bâtiment, le 5 le bus scolaire typé "School bus" Américain. Le sixième sachet regroupe les plaques et éléments de route qui permettent d’insérer le bâtiment dans la ville.
 
-[![](/media/archive/2022/c56e8b5c0208290eca644ba4.webp)](https://www.freelug.org/IMG/jpg/img_2623-l.jpg)
+[![](/media/archive/2022/c56e8b5c0208290eca644ba4.webp)](/media/archive/2022/original-e3acf59965af7cffd3211931.webp)
 
 Nostalgique du très beau modèle de School Bus réalisé en son temps par notre ami designer [Pierre Normandin](/articles/freelug-rencontre-pierre-normandin/), j’ai d’abord commencé par le sachet n°5 et la notice de ce petit bus.
 
 Pas de difficulté particulière dans ce montage très classique. A signaler une nouvelle pièce avec ce module moteur en brique 2/3 de haut 4x4 avec des stries de ventilation, que nous présente la préposée à la conduite du bus.
 
-[![](/media/archive/2022/be309350b1ec5500d892af1f.webp)](https://www.freelug.org/IMG/jpg/img_2624-l.jpg)
+[![](/media/archive/2022/be309350b1ec5500d892af1f.webp)](/media/archive/2022/original-5e4f8dbf582a14c17b293cb9.webp)
 
 Uniquement 2 sièges dans ce petit bus, dont celui de la préposée, c’est un peu surprenant, mais il vient en écho à la diversité des enfants fréquentant cette école dont l’un d’entre eux voyage avec son propre siège et qui dispose d’une plate-forme pour accéder au bus. Bon point à LEGO pour nous sensibiliser sur le sujet, même si on se posera la question de l’accès à la salle de science.
 
 Quoiqu’il en soit une fois terminé, ce petit bus a plutôt fière allure.
 
-[![](/media/archive/2022/9697ca263a3f4834520e2b25.webp)](https://www.freelug.org/IMG/jpg/img_2625-l.jpg)
+[![](/media/archive/2022/9697ca263a3f4834520e2b25.webp)](/media/archive/2022/original-a1870e74ba15a455442be541.webp)
 
 Passons maintenant à la construction du bâtiment. Là aussi pas de difficulté particulière dans la construction de ce petit immeuble qui se décompose entre les fondations (sachet 1), les infrastructures du rez de chaussée avec la salle de musique (sachet 2), la salle de science (sachet 3) et les éléments de route (sachet 4).
 
-[![](/media/archive/2022/b6801b779a5bc665fac0ab07.webp)](https://www.freelug.org/IMG/jpg/img_2627-l.jpg)
+[![](/media/archive/2022/b6801b779a5bc665fac0ab07.webp)](/media/archive/2022/original-76e934eb9bd302c89754067a.webp)
 
-[![](/media/archive/2022/9c8b204f20006aacfd1ce18d.webp)](https://www.freelug.org/IMG/jpg/img_2629-l.jpg)
+[![](/media/archive/2022/9c8b204f20006aacfd1ce18d.webp)](/media/archive/2022/original-018c5bf03cc70958ab0ec9c4.webp)
 
 On notera que tous les enfants ont des pieds d’enfants de taille réduite (ce qui est normal) mais que notre petit garçon en fauteuil roulant possède quant à lui des pieds de taille réduite, mais articulés, ce qui lui permet de plier ses jambes pour s’installer dans son fauteuil. Il est par contre équipé de 2 batons dont on se demande à quoi ils peuvent bien servir. La réponse vient à la fin de la construction du rez de chaussée, la salle de musique étant équipée d’une batterie qui n’attend plus que son batteur échevelé.
 
 Les détails de la salle de science équipée d’une loupe binoculaire, d’un bec benzène et d’une roche ouverte de toute beauté vont élargir l’apport pédagogique de ce set pour lequel les questions ne manqueront pas.
 
-[![](/media/archive/2022/2afbffe725765452f000348b.webp)](https://www.freelug.org/IMG/jpg/img_2635-l.jpg)
+[![](/media/archive/2022/2afbffe725765452f000348b.webp)](/media/archive/2022/original-df479e51488cfae3fd971b58.webp)
 
 Les illustrations présentes sur les autocollants ouvriront également la porte à quelques séances d’explication en chimie, botanique et astronomie...
 

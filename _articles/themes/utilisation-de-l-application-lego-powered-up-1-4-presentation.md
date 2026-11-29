@@ -53,11 +53,11 @@ L’écosystème Powered Up utilise 4 types de moteurs :
 -   les moteurs simples : sur les moteurs simples, la vitesse de rotation est contrôlée par une fréquence envoyée par le hub. il n’y a pas de contrôle interne de vitesse ou position – exemple le [moteur M 45303](https://www.bricklink.com/v2/catalog/catalogitem.page?S=45303-1&name=WeDo%202.0%20Medium%20Motor&category=%5BEducational%20&%20Dacta%5D%5BWeDo%5D#T=S&O={{ '{%' }}22iconly%22:0})
 -   les moteurs tachymétriques : sur le moteur tachymétrique, un encodeur et des capteurs de positions internes permettent de piloter finement la rotation du moteur (en vitesse angulaire ou en degré) – exemple les [moteurs L](https://www.bricklink.com/v2/catalog/catalogitem.page?S=88013-1#T=S&O={{ '{%' }}22iconly%22:0})/[moteurs XL](https://www.bricklink.com/v2/catalog/catalogitem.page?S=88014-1#T=S&O={{ '{%' }}22iconly%22:0}) et le [moteur 88008](https://www.bricklink.com/v2/catalog/catalogitem.page?S=88008-1&name=Medium%20Linear%20Motor&category=%5BPower%20Functions%5D%5BPowered%20Up%5D#T=S&O={{ '{%' }}22iconly%22:0})
 
-[![](/media/archive/2024/bd560e54e7e3ac5fdd64cd30.webp)](https://www.freelug.org/IMG/jpg/moteur.jpg)
+[![](/media/archive/2024/bd560e54e7e3ac5fdd64cd30.webp)](/media/archive/2024/original-6a162a91709ecd0ecdf3296e.webp)
 
 -   les moteurs angulaires : sur le moteur angulaire, un encodeur et des capteurs de positions interne permettent de piloter finement la rotation du moteur (en vitesse angulaire ou en degré) et de pouvoir l’utiliser en capteur d’angle – exemple les moteur M/L ([88018](https://www.bricklink.com/v2/catalog/catalogitem.page?S=88018-1&name=Medium%20Angular%20Motor&category=%5BPower%20Functions%5D%5BPowered%20Up%5D#T=S&O={{ '{%' }}22iconly%22:0}) et [88017](https://www.bricklink.com/v2/catalog/catalogitem.page?S=88017-1&name=Large%20Angular%20Motor&category=%5BPower%20Functions%5D%5BPowered%20Up%5D#T=S&O={{ '{%' }}22iconly%22:0})
 
-[![](/media/archive/2024/cb8d33da7a36580d6cd2d8e6.webp)](https://www.freelug.org/IMG/jpg/moteur-2.jpg)
+[![](/media/archive/2024/cb8d33da7a36580d6cd2d8e6.webp)](/media/archive/2024/original-56fdeca9c5e8ffd8dd281b99.webp)
 
 Il existe également un moteur spécifique pour les trains ([88011](https://www.bricklink.com/v2/catalog/catalogitem.page?S=88011-1#T=S&O={{ '{%' }}22iconly%22:0}))
 
@@ -101,11 +101,11 @@ Ensuite l’application va afficher le menu choisi.
 
 Cette partie est destinée à paramétrer l’application.
 
-[![](/media/archive/2024/4f035bbe87c2ac62031c6bea.webp)](https://www.freelug.org/IMG/jpg/1690186797447.jpg)
+[![](/media/archive/2024/4f035bbe87c2ac62031c6bea.webp)](/media/archive/2024/original-2f315a135f7cb5f3bc607dfd.webp)
 
 On y retrouve la version de l’application et les menus / sous-menus suivants :
 
-[![](/media/archive/2024/f9de6978d66f261adef80e04.webp)](https://www.freelug.org/IMG/jpg/parametre.jpg)
+[![](/media/archive/2024/f9de6978d66f261adef80e04.webp)](/media/archive/2024/original-8445dd3f90ab992cf1d1df6c.webp)
 
 **Partie _Jouer_**
 

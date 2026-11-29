@@ -12,7 +12,7 @@ source_url: "https://www.freelug.org/spip.php?article1111"
 
 Deux jours de jeu et de construction, presque sans dormir, ce n’est pas si long que ça !
 
-[![](/media/archive/2010/1531635e439c9a899bdfe112.webp)](https://www.freelug.org/IMG/jpg/Sans-titre-1-2.jpg)
+[![](/media/archive/2010/1531635e439c9a899bdfe112.webp)](/media/archive/2010/original-e459970b921e75f63f553809.webp)
 
 **vue d’ensemble du stand**
 

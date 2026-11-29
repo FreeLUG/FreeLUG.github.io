@@ -27,7 +27,7 @@ _**3) Es-tu plutôt collection ou mocceur ? De quelle création ou pièce de ta
 
 J’achète bien de temps en temps une ou deux boites lors des AFOL Day, mais je suis plutôt un mocceur, un petit mocceur. La construction qui m’a le plus marquée, c’est une draisine rouge motorisée en 9v, que j’ai reproduit à partir d’une simple photo.
 
-[![](/media/archive/2017/fa0aa76af08d7185f2d4bda8.webp)](https://www.freelug.org/IMG/jpg/Draisine-2.jpg)
+[![](/media/archive/2017/fa0aa76af08d7185f2d4bda8.webp)](/media/archive/2017/original-9a0f7b150be68c72c4000f5f.webp)
 
 **Draisine rouge motorisée en 9v**
 
@@ -41,7 +41,7 @@ _**4) Parlons maintenant un peu de l’exposition de Bourgoin qui aura lieu à l
 
 Cela a commencé en 2003, nous étions 2 ou 3, et nous avions juste posé quelques sets sur une table, avec entre autres des UCS Star Wars. Mais l’année marquante, c’est 2004. Cette année-là, nous étions 7, avec entre autres Denis Huot, Philippe Label et Didier Enjary. Nous avions présenté pratiquement tout ce qui existait en train LEGO(R) : du 4,5v, du 12v, du 9v et du monorail.
 
-[![](/media/archive/2017/cca2de7019ed6ebecb13d501.webp)](https://www.freelug.org/IMG/jpg/bj2004.jpg)
+[![](/media/archive/2017/cca2de7019ed6ebecb13d501.webp)](/media/archive/2017/original-0cccb7f09c0ec4efd9a68946.webp)
 
 **Exposition Bourgoin 2003**
 

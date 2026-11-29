@@ -14,6 +14,6 @@ Pour vous aider dans les commandes LUGBULK ou pour commander par téléphone, vo
 
 Voici le tableau officiel des couleurs LEGO en 2010 :
 
-[![](/media/archive/2011/e85b3b5f14d83bf9e6c89a8a.webp)](https://www.freelug.org/IMG/jpg/couleur_lego.jpg)
+[![](/media/archive/2011/e85b3b5f14d83bf9e6c89a8a.webp)](/media/archive/2011/original-4ca96f717b8db6f75e314e58.webp)
 
 Vous pouvez retrouver sur [Peeron un tableau de correspondance entre les couleurs](http://www.peeron.com/inv/colors).

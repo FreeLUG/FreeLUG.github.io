@@ -20,7 +20,7 @@ Le set comporte 609 pièces. Il n’est pas très compliqué à construire, rest
 
 Les dimensions des dents du godet avant jusqu’au bras replié, entre les stabilisateurs (les pneus sont plus petits de environ 1,5t de chaque cotés) en passant par le coude du bras le point le plus haut, Longueur x largeur x hauteur : 53t x 23t x 24t.
 
-[![](/media/archive/2010/bc4d482e6d746905ca17d673.webp)](https://www.freelug.org/IMG/jpg/tracto_pelle_20.jpg)
+[![](/media/archive/2010/bc4d482e6d746905ca17d673.webp)](/media/archive/2010/original-06a9de07f9d327c3029e20d9.webp)
 
 Il possède comme on le voit sur la photo encart dans le coin en bas, 2 mouvements manuels qui sont le déploiement des stabilisateurs , et 5 mouvements mécaniques qui sont :  
 **–** Basculement du godet avec la rotation de la cheminée  
@@ -50,11 +50,11 @@ Pour plus d’informations, vous pouvez [voir ces articles sur TB’s](http://te
 
 Bon maintenant, rentrons dans le vif du sujet, les mécaniques !
 
-[![](/media/archive/2010/3df9726feec4dc41ed03bb72.webp)](https://www.freelug.org/IMG/jpg/tracto_pelle_29.jpg)
+[![](/media/archive/2010/3df9726feec4dc41ed03bb72.webp)](/media/archive/2010/original-e7e3864341bb526bd30e1441.webp)
 
-[![](/media/archive/2010/36750965e2ad1227458a749c.webp)](https://www.freelug.org/IMG/jpg/tracto_pelle_23.jpg)
+[![](/media/archive/2010/36750965e2ad1227458a749c.webp)](/media/archive/2010/original-7008ea62716516c5c917fd06.webp)
 
-[![](/media/archive/2010/b4ea9b63e1668803ffc4f13e.webp)](https://www.freelug.org/IMG/jpg/tracto_pelle_24.jpg)
+[![](/media/archive/2010/b4ea9b63e1668803ffc4f13e.webp)](/media/archive/2010/original-b8b08be83c8f0191ebd7af88.webp)
 
 **–** La direction, qui part de la HOG, le gyrophare sur le toit, renvoi d’angle par knob/knob sous le siège du conducteur, et une 12t double bevel noir sur une crémaillère de 7t de long.
 
@@ -62,9 +62,9 @@ Le chargeur avant comporte deux mouvement :
 **–** montée/descente du bras, se commande par des 12t double bevel noir, l’axe passe à travers deux cotés juste au niveaux des mLA, 20t simple bevel tan/12t simple bevel tan qui articulent les mLA.  
 **–** L’inclinaison du godet se fait par la cheminée sur le capot moteur, il actionne une VSF (vis sans fin)/24t dark gray/12t noir double bevel, qui actionne à son tour un jeu de bielle et biellette (dont la poutre studless de 5t dark bluish gray peut aussi faire office de pédale vue qu’elle sort dans la cabine au niveau des pieds du conducteur) pour retransmettre le mouvement par la poutre de 15t jaune qui est parallèle au bras pour arriver au godet.
 
-[![](/media/archive/2010/b167139c50a154b2a3bfab9a.webp)](https://www.freelug.org/IMG/jpg/tracto_pelle_05.jpg)
+[![](/media/archive/2010/b167139c50a154b2a3bfab9a.webp)](/media/archive/2010/original-d3c683570fbf6abae4da41d7.webp)
 
-[![](/media/archive/2010/d704a31610861df0cd198aad.webp)](https://www.freelug.org/IMG/jpg/tracto_pelle_06.jpg)
+[![](/media/archive/2010/d704a31610861df0cd198aad.webp)](/media/archive/2010/original-0498b3e5dd430bca0d787036.webp)
 
 **–** Les deux stabilisateurs sont indépendants du reste, ils sont actionnés par des Technic pole reverser handle, qui verrouillent un jeu de biellette pour assurer l’irréversibilité du mouvement.
 
@@ -78,7 +78,7 @@ Le chargeur avant comporte deux mouvement :
 
 **–** Lever/baisser de la flèche ainsi que du godet qui est associé. La manette est la 12t double bevel noir à gauche également sur le toit qui commande une mécanique identique juste au dessus de la précédente, le cardan est celui du haut et assure la liaison avec le mLA supérieur.
 
-[![](/media/archive/2010/3af2c2da7a7ef2edb0c49563.webp)](https://www.freelug.org/IMG/jpg/tracto_pelle_27.jpg)
+[![](/media/archive/2010/3af2c2da7a7ef2edb0c49563.webp)](/media/archive/2010/original-e639241dc07aaccae51aefa2.webp)
 
 Coté esthétique : la proportion est bonne, il est agréable à l’oeil.
 
@@ -86,21 +86,21 @@ Coté jouabilité, dans l’ensemble la prise en main est très simple mais l’
 
 Dans l’ensemble le set présente très bien et fonctionne correctement aussi avec fluidité.
 
-[![](/media/archive/2010/791344bc6408a01bba1a9ebc.webp)](https://www.freelug.org/IMG/jpg/tracto_pelle_21.jpg)
+[![](/media/archive/2010/791344bc6408a01bba1a9ebc.webp)](/media/archive/2010/original-f1fa4c85fd7b7c96a0f3c5fc.webp)
 
-[![](/media/archive/2010/ae869686d9aba1e1950abbc6.webp)](https://www.freelug.org/IMG/jpg/tracto_pelle_22.jpg)
+[![](/media/archive/2010/ae869686d9aba1e1950abbc6.webp)](/media/archive/2010/original-3f9aa5e74262318e16e929a9.webp)
 
-[![](/media/archive/2010/c520e5cd92a785f3c9888811.webp)](https://www.freelug.org/IMG/jpg/tracto_pelle_28.jpg)
+[![](/media/archive/2010/c520e5cd92a785f3c9888811.webp)](/media/archive/2010/original-a5f325be12b3796737de04ee.webp)
 
-[![](/media/archive/2010/18c6a451e6caad84d15dc192.webp)](https://www.freelug.org/IMG/jpg/tracto_pelle_33.jpg)
+[![](/media/archive/2010/18c6a451e6caad84d15dc192.webp)](/media/archive/2010/original-31f9d9aade6848f9f14e328d.webp)
 
-[![](/media/archive/2010/821ac331bf4878267a87272f.webp)](https://www.freelug.org/IMG/jpg/tracto_pelle_35.jpg)
+[![](/media/archive/2010/821ac331bf4878267a87272f.webp)](/media/archive/2010/original-bd22c8752d1a616a6678e668.webp)
 
-[![](/media/archive/2010/58136b20c49ef697c554a81f.webp)](https://www.freelug.org/IMG/jpg/tracto_pelle_34.jpg)
+[![](/media/archive/2010/58136b20c49ef697c554a81f.webp)](/media/archive/2010/original-a60c94f4e470c334732eddad.webp)
 
 Ah oui aussi un petit bonus, le capot moteur s’ouvre, ce qui fait un grand coffre :)
 
-[![](/media/archive/2010/78a10ad2d4619ce3125e1e86.webp)](https://www.freelug.org/IMG/jpg/tracto_pelle_02.jpg)
+[![](/media/archive/2010/78a10ad2d4619ce3125e1e86.webp)](/media/archive/2010/original-5dd183b900b71845948c9bfd.webp)
 
 Le model-B est un grumier.
 

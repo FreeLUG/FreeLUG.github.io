@@ -44,7 +44,7 @@ Il faut tout d’abord rappeler le ratio 5:2, 5 plates (à la verticale) = 2 ten
 **Les pièces utiles**
 
 Pour réaliser les 2 décalages, une petite armada de briques spéciales dont on connait la géometrie va être nécessaire :  
-**–** la brique de Erling ou "headlight brick" étudiée par [Didier Enjary](https://www.freelug.org/spip.php?auteur24) dans son [Etude de pièce - #2](/articles/etude-de-piece-2/) ;  
+**–** la brique de Erling ou "headlight brick" étudiée par [Didier Enjary](/auteurs/24/) dans son [Etude de pièce - #2](/articles/etude-de-piece-2/) ;  
 **–** le jumper, également étudié par le même Didier dans son [Etude de pièce - #3](/articles/etude-de-piece-3/) ;  
 **–** la charnière de 2 tenons (hinge) (qu’il n’a pas encore eu l’occasion d’étudier :) )
 
@@ -106,7 +106,7 @@ Le trou des jambes est plus bas d’un cinquieme de brique du trou de la brique 
 
 Si on couche la brique de Erling, les trous sont au meme niveau, mais elle depasse d’un cinquieme
 
-Une autre façon d’obtenir ce décalage est l’usage d’une brique Technic (merci [Alban](https://www.freelug.org/spip.php?auteur30) pour cette remarque) mais qui présente l’inconvénient de ne plus être sur une même horizontale niveau support.
+Une autre façon d’obtenir ce décalage est l’usage d’une brique Technic (merci [Alban](/auteurs/30/) pour cette remarque) mais qui présente l’inconvénient de ne plus être sur une même horizontale niveau support.
 
 ![](/media/archive/2005/2c5d4a35964e84ac3fa8a964.webp)
 

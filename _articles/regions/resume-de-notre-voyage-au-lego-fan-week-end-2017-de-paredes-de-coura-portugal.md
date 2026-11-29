@@ -31,17 +31,17 @@ Avec plus de 300 participants, il y avait de nombreuses à choses à voir, du to
 
 Côté FreeLUG, Erik est venu avec sa ville présentée en différents lieux en 2016.
 
-[![](/media/archive/2018/663d738bdc2514cad3c06bdc.webp)](https://www.freelug.org/IMG/jpg/img_7563.jpg)
+[![](/media/archive/2018/663d738bdc2514cad3c06bdc.webp)](/media/archive/2018/original-afc3319ff3c58989cbb438fa.webp)
 
 Laurent, venu en avion, a opté pour la présentation de vignettes mettant en scène les figurines à collectionner.
 
-[![](/media/archive/2018/b78a8970f797dd4c804d653f.webp)](https://www.freelug.org/IMG/jpg/img_7629.jpg)
+[![](/media/archive/2018/b78a8970f797dd4c804d653f.webp)](/media/archive/2018/original-54afcadc71688b09c373314b.webp)
 
 Quant à Pierrick, victime d’un incendie quelques jours avant le départ, il a du se résigner et venir sans ce qu’il avait prévu.
 
 Parmi les LUGs présents, on retrouvait de nombreuses têtes connues, francaises (FestiBriques et Brickouest) ou étrangères déjà rencontrées sur d’autres expositions internationales.
 
-[![](/media/archive/2018/38891374d0c1eda2e935b284.webp)](https://www.freelug.org/IMG/jpg/img_7613.jpg)
+[![](/media/archive/2018/38891374d0c1eda2e935b284.webp)](/media/archive/2018/original-fe8973bbbac9ce426078a167.webp)
 
 ## Les activités et rencontres
 
@@ -52,15 +52,15 @@ On regrettera que les activités sur inscription (due à un nombre de place limi
 
 Pour les autres activités, il y avait à disposition des exposants tout un ensemble de petites pièces pour produire des modules Micropolis, des boites de la Beetle pour réaliser un MOC en n’utilisant que les pièces de la boite, des petits concours d’agilité ou rapidité... Mais également des présentations faites par des AFOLs.
 
-[![](/media/archive/2018/04e71cc42d06ef03697b1d8f.webp)](https://www.freelug.org/IMG/jpg/img_7569.jpg)
+[![](/media/archive/2018/04e71cc42d06ef03697b1d8f.webp)](/media/archive/2018/original-9e0dcd8a9bcc75c647a82375.webp)
 
 **Transformation de la Beetle**
 
-[![](/media/archive/2018/a523caec9af4be676e417267.webp)](https://www.freelug.org/IMG/jpg/img_7567.jpg)
+[![](/media/archive/2018/a523caec9af4be676e417267.webp)](/media/archive/2018/original-d8375acd7e9c2628f0db180b.webp)
 
 Côté rencontres, nous avons pu discuter - l’anglais est nécessaire - avec des AFOLs venus de différents endroits, Angleterre (et notamment Huw de Brickset), Espagne, Pays-Bas, Italie... et Portugal bien sûr :)
 
-[![](/media/archive/2018/c640d6f320682d18e8871e40.webp)](https://www.freelug.org/IMG/jpg/pdc2017_mascotte.jpg)
+[![](/media/archive/2018/c640d6f320682d18e8871e40.webp)](/media/archive/2018/original-9026efc6a3b0164185fa5ab5.webp)
 
 **Avec la mascotte de l’événement !**
 

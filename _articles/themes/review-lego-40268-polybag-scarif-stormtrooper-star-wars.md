@@ -21,11 +21,11 @@ Ce polybag sorti en 2017 est composé de 25 pièces, il était offert dans les _
 
 Sur le polybag, le _Scarif Stormtrooper_ est mis en situation sur son socle et un fond ressemblant à une plage, on a connu mieux comme décors. Les logos _LEGO_ et _Star Wars_ sont présent sur le bandeau en haut du polybag, ainsi que le casque d’un _Deathtrooper_.
 
-[![](/media/archive/2018/8a7e3ee4a816141c47ed5a00.webp)](https://www.freelug.org/IMG/jpg/PolyScarifST_01.jpg)
+[![](/media/archive/2018/8a7e3ee4a816141c47ed5a00.webp)](/media/archive/2018/original-b1945cbc966f9644fbb2a314.webp)
 
 A l’intérieur on trouve un sachet de pièces, un sticker avec le nom de la figurine, un décor de fond, un carton contenant la jupe et une notice de montage.
 
-[![](/media/archive/2018/42552683be9bfcab468a15c9.webp)](https://www.freelug.org/IMG/jpg/PolyScarifST_02.jpg)
+[![](/media/archive/2018/42552683be9bfcab468a15c9.webp)](/media/archive/2018/original-fae975ceb6b18c9991cee7d6.webp)
 
 * * *
 
@@ -33,21 +33,21 @@ Le _[Scarif Stormtrooper](https://brickset.com/minifigs/sw850/scarif-stormtroope
 
 Encore une fois le visage des Troopers _LEGO_ est le même qu’ils soient clone ou non, c’est dommage que _LEGO_ ne fasse pas un effort a ce niveau là.
 
-[![](/media/archive/2018/d5e20a8286a7fb19fa546b79.webp)](https://www.freelug.org/IMG/jpg/PolyScarifST_03.jpg)
+[![](/media/archive/2018/d5e20a8286a7fb19fa546b79.webp)](/media/archive/2018/original-83b10af827d7786f27146f39.webp)
 
-[![](/media/archive/2018/53f4e1301fa582e823920bac.webp)](https://www.freelug.org/IMG/jpg/PolyScarifST_04.jpg)
+[![](/media/archive/2018/53f4e1301fa582e823920bac.webp)](/media/archive/2018/original-ef3fd69cf7ab49042a42a727.webp)
 
 De dos, on voit de nombreux détails de l’armure.
 
-[![](/media/archive/2018/a45e1baae78ae0a17ee9a422.webp)](https://www.freelug.org/IMG/jpg/PolyScarifST_05.jpg)
+[![](/media/archive/2018/a45e1baae78ae0a17ee9a422.webp)](/media/archive/2018/original-7b5f73267038601b573af054.webp)
 
 Le _Scarif Stormtrooper_ sur son stand de présentation.
 
-[![](/media/archive/2018/67b851b757619eab3b1919b1.webp)](https://www.freelug.org/IMG/jpg/PolyScarifST_06.jpg)
+[![](/media/archive/2018/67b851b757619eab3b1919b1.webp)](/media/archive/2018/original-304dcef586743a26993dd599.webp)
 
-[![](/media/archive/2018/28b0aef0f556249f5a51fdc6.webp)](https://www.freelug.org/IMG/jpg/PolyScarifST_07.jpg)
+[![](/media/archive/2018/28b0aef0f556249f5a51fdc6.webp)](/media/archive/2018/original-7e293b19020181f70034b52d.webp)
 
-[![](/media/archive/2018/2f9553fa7c49633011a9e3fb.webp)](https://www.freelug.org/IMG/jpg/PolyScarifST_08.jpg)
+[![](/media/archive/2018/2f9553fa7c49633011a9e3fb.webp)](/media/archive/2018/original-e8777681b29ab48a7187acd2.webp)
 
 _R3-M2_ et le _Scarif Stormtrooper_ avec leurs stands accolés (image trouvée sur internet).
 

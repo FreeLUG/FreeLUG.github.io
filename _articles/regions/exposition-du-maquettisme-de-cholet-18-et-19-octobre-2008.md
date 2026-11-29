@@ -39,7 +39,7 @@ Prochain salon dans une semaine au Relecq-Kerhuon.
 
 Jean-Marc de Morlaix.
 
-[![](/media/archive/2008/f347190402428eea677a62ca.webp)](https://www.freelug.org/IMG/jpg/DSC06138.jpg)
+[![](/media/archive/2008/f347190402428eea677a62ca.webp)](/media/archive/2008/original-26adca38c1c9212f10a04073.webp)
 
 Quant à moi, je tiens à remercier Jean-Marc et son club de m’avoir accueilli sur leur stand : ce qui m’a enfin permis de ressortir mes LEGO des cartons.  
 j’y ai passé un agréable weekend à ne parler que de LEGO.

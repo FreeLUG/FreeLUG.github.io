@@ -19,13 +19,13 @@ Depuis ma sortie du _dark-age_, je m’offre un luxe que je n’avais pas lorsqu
 
 [L’étagère à trains dont NICO-57 a parlé dans son article](/articles/une-etagere-pour-vos-trains-lego/) me plaisait beaucoup mais occupe une place au mur trop importante. Voici donc une variante... qu’on pourrait appeler "présentoir rétractable". Il est vrai que l’espace au mur doit rester dégagé, mais l’aspect "musée permanent" disparait lorsque c’est fermé (l’armoire sera également garnie de portes en façade).
 
-[![](/media/archive/2009/99dde3137130f47906f97144.webp)](https://www.freelug.org/IMG/jpg/lego-armoire-01-580.jpg)
+[![](/media/archive/2009/99dde3137130f47906f97144.webp)](/media/archive/2009/original-34d7b23c7a393beb41591cb8.webp)
 
 Mon armoire habituelle a été écartée du mur d’une douzaine de centimètres... Mais elle a été fixée au mur pour éviter de basculer accidentellement.
 
 Un rayonnage amovible a été construit sur mesure, en novopan "mélaminé". Ce rayonnage a couté environ une soixantaine d’euros en matériaux achetés en grande surface de bricolage (17 euros pour le bois, 10 euros de frais de découpe, 32 euros de quincaillerie, visserie, roulettes, poignée, chants thermocollants).
 
-[![](/media/archive/2009/2606f379128a861ef9e0ea9b.webp)](https://www.freelug.org/IMG/jpg/lego-armoire-02-580.jpg)
+[![](/media/archive/2009/2606f379128a861ef9e0ea9b.webp)](/media/archive/2009/original-01c035fc37383b3d90798041.webp)
 
 Le rail en alu permet d’installer un "arrêt" pour éviter de sortir complètement l’étagère.
 
@@ -37,7 +37,7 @@ Une roulette maintient l’écartement entre l’étagère et l’armoire.
 
 Le dessous est renforcé car l’ensemble pèse tout de même un certain poids. Malgré cela, mon fiston de 7 ans parvient à manipuler cette étagère d’une seule main. Les roues de grand diamètre sur roulements et la poignée aident bien.
 
-[![](/media/archive/2009/24c6af8548d4518cb0148698.webp)](https://www.freelug.org/IMG/jpg/lego-armoire-05-580.jpg)
+[![](/media/archive/2009/24c6af8548d4518cb0148698.webp)](/media/archive/2009/original-ce709b34b8d59a4a3dc6a93b.webp)
 
 L’intérieur est réglable pour gérer au mieux la place disponible.
 

@@ -28,23 +28,23 @@ _
 
 A la base Artofbrick a été créée pour pouvoir réaliser une grande exposition annuelle. Mais la passion est présente toute l’année, avec les membres de l’association nous réalisons plusieurs événements par an comme des ateliers NAP / TAP dans les écoles, des interventions dans les magasins de jouets, et le reste de l’année, on envahit la ville de LEGO en réalisant bénévolement des vitrines sur mesures dans des lieux bien ciblés, des logos ou des enseignes.
 
-[![](/media/archive/2017/050cb20fba12fb1c81ad8ec0.webp)](https://www.freelug.org/IMG/jpg/Enseigne_Subway.jpg)
+[![](/media/archive/2017/050cb20fba12fb1c81ad8ec0.webp)](/media/archive/2017/original-5944e7f98f2beb447ebf3f65.webp)
 
 **Enseigne Subway**
 
-[![](/media/archive/2017/627d85e0bfdb100864683b55.webp)](https://www.freelug.org/IMG/jpg/Vitrine_McDo_Angry_birds.jpg)
+[![](/media/archive/2017/627d85e0bfdb100864683b55.webp)](/media/archive/2017/original-1d89af6a7c348ce80e0b0062.webp)
 
 **Vitrine Angry Birds pour Restaurant McDonald’s**
 
 Mêmes les plafonds des cantines des écoles ont été décorés avec des avions, des figurines, engins, et bannières tissu Star Wars.
 
-[![](/media/archive/2017/fd22e212c8cd3abda72c8f37.webp)](https://www.freelug.org/IMG/jpg/Decoration_de_la_Cantine.jpg)
+[![](/media/archive/2017/fd22e212c8cd3abda72c8f37.webp)](/media/archive/2017/original-a0fc69fe4505850810dcfac3.webp)
 
 **Décoration de la catine des écoles**
 
 Personnellement je réalise aussi des jeux en LEGO : spash, crazy ball, puissance 4, dames, échiquiers…….
 
-[![](/media/archive/2017/7d54ef3fb45f0a7b3e9a1be1.webp)](https://www.freelug.org/IMG/jpg/mini_jeux.jpg)
+[![](/media/archive/2017/7d54ef3fb45f0a7b3e9a1be1.webp)](/media/archive/2017/original-6a3de6837fa1190e65fe23b4.webp)
 
 **Mini jeux**
 
@@ -66,7 +66,7 @@ _**Question 3 : Peux-tu nous parler de quelques événements que vous avez orga
     Pour cette 2ème édition, je suis contacté par plusieurs visiteurs qui souhaitent se joindre à nous. Alex rejoint l’équipe. Jeune professeur du Lycée d’Alès, il enseigne la programmation avec les LEGO Mindstorm, avec des combats qu’il organise entre élèves.  
     Puis c’est un AFOL spécialiste du City qui se joint à nous : Noël, également membre de FreeLUG !
 
-[![](/media/archive/2017/bef644b95fb75ef7dda02b53.webp)](https://www.freelug.org/IMG/jpg/presse_.jpg)
+[![](/media/archive/2017/bef644b95fb75ef7dda02b53.webp)](/media/archive/2017/original-fa66ac4bd114472a415141f7.webp)
 
 **2ème édition**
 
@@ -87,7 +87,7 @@ De nombreuses choses devraient arriver prochainement :
     Le coin jeux y sera fortement développé, le concours pour les enfants sera renouvelé. Un écran géant sera présent avec sonorisation, pour mettre en avant les animations et démonstrations !  
     Enfin, il y aura plus de 26m linéaire de ville avec un réseau ferroviaire !
 
-[![](/media/archive/2017/7cb7cf1e69a9782342625727.webp)](https://www.freelug.org/IMG/jpg/Affiche-expo_2017-2.jpg)
+[![](/media/archive/2017/7cb7cf1e69a9782342625727.webp)](/media/archive/2017/original-f1d19797cd01d2093c598490.webp)
 
 **Exposition LEGO(r) les 14 et 15 Janvier 2017**
 
@@ -97,7 +97,7 @@ _**Question 5 : Enfin, peux-tu nous parler un peu plus de toi et des LEGO : qu
 
 J’ai 39 ans, AFOL depuis 3 ans. Je ne me suis pas vu le devenir en fait ! La maison se remplit doucement de LEGO toute seule !
 
-[![](/media/archive/2017/a35c71bb9181ffedb600456e.webp)](https://www.freelug.org/IMG/jpg/c_est_moi_ds_mon_antre.jpg)
+[![](/media/archive/2017/a35c71bb9181ffedb600456e.webp)](/media/archive/2017/original-d9225d02b33dc94b6e6c6f8a.webp)
 
 **Gilles dans son antre**
 

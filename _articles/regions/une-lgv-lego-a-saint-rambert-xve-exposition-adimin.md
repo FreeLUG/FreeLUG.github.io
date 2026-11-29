@@ -160,7 +160,7 @@ Après Fana’briques 2008, cette exposition était la deuxième occasion pour m
 
 Ayant profité d’un contact aux US et d’une promo à 13 USD sur les moteurs 9V, j’ai acquis 10 moteurs neufs spécialement pour l’occasion et assemblé un train officiel 4511 avec 8 véhicules (2 locomotives et 6 wagons). Avec ces deux trains (le 4511 léger et le Shinkansen lourd et trapu) et ces 10 moteurs, je comptais bien faire un maximum d’essais en changeant la configuration des trains, le nombre des moteurs et leur répartition.
 
-[![](/media/archive/2009/2415acf4d3717dfe438fbff8.jpg)](https://www.freelug.org/IMG/jpg/TGV_au_repos.jpg)
+[![](/media/archive/2009/2415acf4d3717dfe438fbff8.jpg)](/media/archive/2009/original-0e2fda4a147e4b9f34230dcf.webp)
 
 **Les TGV au repos**
 
@@ -169,7 +169,7 @@ Durant l’expo, j’ai ainsi fait rouler mon Shinkansen avec 4, 6, 8 et même 1
 Que faut-il conclure de cette expérience ? Que les moteurs neufs nécessitent un rodage (hypothèse de Denis), que les composants ne sont pas les mêmes d’une année sur l’autre (hypothèse de Philo), que les moteurs les plus récents ont été plus bridés par LEGO pour plus de sécurité (mon hypothèse), que 4 moteurs suffisent pour un TGV léger...  
 En tout cas, j’ai passé un super week-end à voir rouler ces trains, à faire rouler les miens (parfois avec chute de la table pour le plus grand plaisir du public et provoquant l’effarement des modélistes), à discuter avec les autres exposants et le public. J’ai particulièrement apprécié l’ambiance entre AFOLs et la compétition de vitesse qui a plus fait l’objet d’une saine stimulation entre participants pour établir la meilleure marque que d’une rivalité entre concurrents. J’en profite d’ailleurs pour remercier Loys pour le sérieux de son organisation.
 
-[![](/media/archive/2009/bc3044cd41bedad91a4fd8be.webp)](https://www.freelug.org/IMG/jpg/Record_dans_le_Dauphine.jpg)
+[![](/media/archive/2009/bc3044cd41bedad91a4fd8be.webp)](/media/archive/2009/original-75eb6957b73fd40b29c007c9.webp)
 
 **Article paru dans le Dauphiné avec une photo de la fine équipe.**
 
@@ -247,7 +247,7 @@ J’ai pu exposé pour la troisième fois mon château de Quéribus (après [Mon
 
 J’ai aussi pu, comme mes petits camarades, me tester à la grande vitesse, pour moi dans la catégorie prototype.
 
-[![](/media/archive/2009/d0ee94112c33a26be87dd9de.webp)](https://www.freelug.org/IMG/jpg/Photo-48.jpg)
+[![](/media/archive/2009/d0ee94112c33a26be87dd9de.webp)](/media/archive/2009/original-a8198ac0051e154878e83344.webp)
 
 **Mon Prototype à Grande Vitesse**
 

@@ -18,25 +18,25 @@ Voici le dossier :
 
 Le dossier de presse se compose d’une pochette cartonnée qui comporte un dossier de 4 pages
 
-[![](/media/archive/2011/5d433aacf846522979b2f3fb.webp)](https://www.freelug.org/IMG/jpg/01b.jpg)
+[![](/media/archive/2011/5d433aacf846522979b2f3fb.webp)](/media/archive/2011/original-cce570e50290d0419e49f45e.webp)
 
-[![](/media/archive/2011/dda0817dfcd610702447bf60.webp)](https://www.freelug.org/IMG/jpg/02b.jpg)
+[![](/media/archive/2011/dda0817dfcd610702447bf60.webp)](/media/archive/2011/original-fdd1df7d301ab93010435bda.webp)
 
-[![](/media/archive/2011/04657e73058618b4e6c4ecf1.webp)](https://www.freelug.org/IMG/jpg/03b.jpg)
+[![](/media/archive/2011/04657e73058618b4e6c4ecf1.webp)](/media/archive/2011/original-c0b2ec31eeb1481a1b428721.webp)
 
-[![](/media/archive/2011/4c5265cca17bc036629365d4.webp)](https://www.freelug.org/IMG/jpg/04b.jpg)
+[![](/media/archive/2011/4c5265cca17bc036629365d4.webp)](/media/archive/2011/original-3a56dfced28ed310df6ddc20.webp)
 
 un descriptif technique qui compare le set au modèle taille réelle
 
-[![](/media/archive/2011/427a3c4ce75436810c0a68cd.webp)](https://www.freelug.org/IMG/jpg/techb.jpg)
+[![](/media/archive/2011/427a3c4ce75436810c0a68cd.webp)](/media/archive/2011/original-5553a6273953987b6944e622.webp)
 
 une photo avec le set et la version taille réelle
 
-[![](/media/archive/2011/2b77cde83fa668cf890f383f.webp)](https://www.freelug.org/IMG/jpg/8880.jpg)
+[![](/media/archive/2011/2b77cde83fa668cf890f383f.webp)](/media/archive/2011/original-2fd22f4fd820dc291341c259.webp)
 
 et une carte postale qui reprend la photo de la couverture et qui montre le montage.
 
-[![](/media/archive/2011/ee9e760ed14d8699fe2950d4.webp)](https://www.freelug.org/IMG/jpg/8880_carte.jpg)
+[![](/media/archive/2011/ee9e760ed14d8699fe2950d4.webp)](/media/archive/2011/original-a45f4a194d0ed66086ae58a1.webp)
 
 Cette réalisation m’avait marqué à l’époque, pour sa ressemblance avec celle du set, sa taille impressionnante, le tout réalisé en briques de base. Seules les roues (pneus et jantes) ne sont pas en briques LEGO.
 

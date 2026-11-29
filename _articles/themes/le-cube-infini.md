@@ -35,7 +35,7 @@ Les autres pièces nécessaires sont courantes :
 
 C’est la pièce qui va permettre de transformer le cube.
 
-[![](/media/archive/2021/563d4b8c6527fa2a615e5573.png)](https://www.freelug.org/IMG/png/infcube2.png)
+[![](/media/archive/2021/563d4b8c6527fa2a615e5573.png)](/media/archive/2021/original-113bedcabe94a525be412735.png)
 
 N’utilisez pas des pièces plus grandes (plaques et tiles) et respectez bien leurs positions, sinon le mouvement du mécanisme sera bloqué.
 

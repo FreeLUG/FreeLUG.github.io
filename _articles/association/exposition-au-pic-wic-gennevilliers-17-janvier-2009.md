@@ -29,6 +29,6 @@ En conclusion, une journée bien remplie avec beaucoup de monde et un public tr�
 
 Encore merci à tout notre public et à très bientôt
 
-[![](/media/archive/2009/76a5fcbf79570c2080d1eae7.webp)](https://www.freelug.org/IMG/jpg/IMG_2970.jpg)
+[![](/media/archive/2009/76a5fcbf79570c2080d1eae7.webp)](/media/archive/2009/original-03400be2264821d20f4d62ce.webp)
 
 [Galerie de Tof](http://photos.freelug.org/main.php/v/Tof92/expo+pic+wic+gennevilliers+le+17+janvier+2009/)

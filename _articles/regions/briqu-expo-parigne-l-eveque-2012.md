@@ -29,7 +29,7 @@ source_url: "https://www.freelug.org/spip.php?article1494"
 
 Joli succès pour cette seconde édition, puisque c’est près de 1500 visiteurs qui sont venus admirer les réalisations des exposants.
 
-[![](/media/archive/2012/9af3b6a91df64b44046f217d.webp)](https://www.freelug.org/IMG/jpg/BEPL2012_Public.jpg)
+[![](/media/archive/2012/9af3b6a91df64b44046f217d.webp)](/media/archive/2012/original-68a2c5e1de4bd8adbc70823a.webp)
 
 ## Les animations
 
@@ -39,7 +39,7 @@ En fil rouge sur les deux jours, une mosaique, préparée par notre spécialiste
 
 Le samedi, en exclusivité, nous proposions pour la première fois la construction du jeu Minotaurus à l’échelle 6.
 
-[![](/media/archive/2012/6f3de968cf21a383bf9f1a5f.webp)](https://www.freelug.org/IMG/jpg/BEPL2012_Minotaurus.jpg)
+[![](/media/archive/2012/6f3de968cf21a383bf9f1a5f.webp)](/media/archive/2012/original-7cf8f1eccea5f9f996619338.webp)
 
 Et le dimanche, la fusée Ariane permettait d’occuper les petites mains.
 
@@ -71,45 +71,45 @@ Damien
 
 ## C’est reparti ! (Stéphane)
 
-[![](/media/archive/2012/ed9ff8803e252a49f05971f3.webp)](https://www.freelug.org/IMG/jpg/DSC00289_20-05_.jpg)
+[![](/media/archive/2012/ed9ff8803e252a49f05971f3.webp)](/media/archive/2012/original-87c5da4e91f82391a07f368d.webp)
 
 Tôt le samedi matin, j’arrive sur place, et commence mon installation. Tout le monde n’est pas encore arrivé, certains ont dormi sur place (vive le camping sauvage au milieu des minifigs !), d’autres ont préféré le confort d’un bon lit ! Il m’aura fallu un peu moins de deux heures pour reconstituer le diorama City que j’avais préparé pendant les semaines précédentes : un Centre ville constitué de plusieurs modulars, et un petit aéroport de province.
 
-[![](/media/archive/2012/f1f826dab8391a9b97ce04c1.webp)](https://www.freelug.org/IMG/jpg/DSC00180_2820-05_29.jpg)
+[![](/media/archive/2012/f1f826dab8391a9b97ce04c1.webp)](/media/archive/2012/original-3e50ada5c80f52569cb183c1.webp)
 
 Ce montage rapide me laissera un peu de temps pour voir tout le monde avant le coup de feu de 12h (heure de l’ouverture au public), faire un tour rapide de notre réseau City / ferroviaire (un grand "U" d’environ 10 mètres de long tout de même !), et bien sûr, saluer tous mes compagnons de jeu (flûte... on a oublié de faire LA photo de groupe !). Le maître de cérémonie, Jean-Claude, ouvre le bal avec les officiels, et nous accueillons nos premiers visiteurs sous un ciel qui commence à se charger. La météo de ce week-end ayant décidé d’être assez capricieuse.
 
-[![](/media/archive/2012/1610020245b8427787d09ff5.webp)](https://www.freelug.org/IMG/jpg/DSC00165_19-05_.jpg)
+[![](/media/archive/2012/1610020245b8427787d09ff5.webp)](/media/archive/2012/original-df18750c6259e1ab73700640.webp)
 
 Dès l’entrée, le visiteur a le choix. Il peut se laisser tenter par de la construction toute personnelle avec des milliers de petites briques 2x4 jaunes...  
 Les plus jeunes n’étant pas en reste, avec une "piscine" remplie de Duplo ! Une double activité vraiment addictive, et qui a même lancé des idées de construction pour, pourquoi pas, une troisième édition !
 
-[![](/media/archive/2012/33dca69fd865800a3c50e4aa.webp)](https://www.freelug.org/IMG/jpg/DSC00261_20-05_.jpg)
+[![](/media/archive/2012/33dca69fd865800a3c50e4aa.webp)](/media/archive/2012/original-1f2bb24221eb6d4cc6064a48.webp)
 
-[![](/media/archive/2012/9b7aedab1149c5e210411a50.webp)](https://www.freelug.org/IMG/jpg/DSC00062_19-05_.jpg)
+[![](/media/archive/2012/9b7aedab1149c5e210411a50.webp)](/media/archive/2012/original-1b1971cde091d20dd21670d1.webp)
 
 Puis, en suivant la foule, il (le visiteur) entre pleinement dans la grande salle de pratiquement 600m² et subit le choc en découvrant toutes nos créations ! De StarWars à la nouvelle gamme Friends, du City avec ses trains traversant des villes, des buildings, des tunnels ; une incursion dans l’ancienne Egypte, un tour sur une piste de course, et finir par un GBB (Grand Bidule à Balle) rodé aux petits oignons. Tenter de tout décrire, tout montrer serait vraiment très difficile, alors petit tour de ce que vous avez pu voir, admirer, apprécier (si... vous aviez été sur place :-D ... Aller, je ne t’en veux pas, à toi qui n’a pas pu venir ;-) ... On t’attendra l’année prochaine !).
 
-[![](/media/archive/2012/bc330139671acbbfc23839a1.webp)](https://www.freelug.org/IMG/jpg/DSC00096_19-05_.jpg)
+[![](/media/archive/2012/bc330139671acbbfc23839a1.webp)](/media/archive/2012/original-8736618d822c4a153b48a3e1.webp)
 
-[![](/media/archive/2012/80d0d72fba46451ffb14305f.webp)](https://www.freelug.org/IMG/jpg/DSC00113_19-05_.jpg)
+[![](/media/archive/2012/80d0d72fba46451ffb14305f.webp)](/media/archive/2012/original-1a07bfa1cc37d89ed4d38178.webp)
 
 En marge de l’exposition, plusieurs activités communautaires ont permis de faire participer le public à trois constructions "modulaires". La première était une reproduction à grande échelle du jeu de plateau Minautorus.
 
-[![](/media/archive/2012/b49744973f73964b9df85b8e.webp)](https://www.freelug.org/IMG/jpg/DSC00155_19-05_.jpg)
+[![](/media/archive/2012/b49744973f73964b9df85b8e.webp)](/media/archive/2012/original-9d30ed29733f738e46dbb554.webp)
 
 La seconde, une reproduction de la magnifique, l’unique, la prestigieuse fusée Ariane 5 ! (Oui, ben c’est du "Made in chez nous", alors, on applaudit ! Non mais oh !)
 
-[![](/media/archive/2012/06d1fbb9d69ee40e1710aed0.webp)](https://www.freelug.org/IMG/jpg/DSC00013-2.jpg)
+[![](/media/archive/2012/06d1fbb9d69ee40e1710aed0.webp)](/media/archive/2012/original-713817c8e590c2d5e49d9976.webp)
 
 Et enfin, ce qui aura donné beaucoup de sueurs (surtout si on voulait manger des crêpes samedi soir, petit clin d’oeil), d’ingéniosité (parce que forcément, ça dépasse de tes caisses Jean-Claude !!), d’attention (pour corriger les petites fautes), d’usures de petits doigts, et toute une génération de visiteurs de 7 à 77 ans, pour construire une mosaïque géante représentant la mairie de Parigné l’Evêque !
 
-[![](/media/archive/2012/7f36c3d5b8e5499bd2b5d027.webp)](https://www.freelug.org/IMG/jpg/DSC00026-2.jpg)
+[![](/media/archive/2012/7f36c3d5b8e5499bd2b5d027.webp)](/media/archive/2012/original-f641a6a47afaef056de2d3b1.webp)
 
 Mais mais... parlons un peu de mon diorama, parce que bon... hein ^^ ...  
 Seconde sortie de mon TER AGC 81500 avec des boggies modifiés pour encaisser les virages, les différences de niveau inhérentes aux tables (tout n’est jamais vraiment plat en exposition !), qui s’est soldé par une belle réussite visuelle ! Les deux moteurs 9V ont bien tracté l’ensemble sans jamais faillir, et il n’a pas une seule fois déraillé... (ou presque ! ... le passage sur le grand réseau ne s’est pas fait sans mal du fait de son grand débord en virage ! Le tunnel de Sylvain a été profondément modifié sans succès, et le réseau a finalement était scindé pour l’éviter. Merci à Philippe et Sylvain pour leur aide et compréhension de mon problème !). Le public l’a semble t-il bien accueilli, et j’ai même eu droit à des petites taquineries et anecdotes sur les déboires de la SNCF le concernant !
 
-[![](/media/archive/2012/2285b7de8de7436230ec18ad.webp)](https://www.freelug.org/IMG/jpg/DSC00208_20-05_.jpg)
+[![](/media/archive/2012/2285b7de8de7436230ec18ad.webp)](/media/archive/2012/original-984dadd73a02d512bda12944.webp)
 
 Sur le stand, j’avais mis en place un questionnaire très simple qui invitait les spectateurs à trouver des petits détails plus ou moins cachés... Dans le désordre, une famille de cro-magnon, un diner de monstres, un incident nucléaire, un gorille, des skateurs, un groupe de marins, un étrange pêcheur, un petit garçon avec son doudou, un mécanicien d’avion, une chèvre pas contente (qui s’est transformée dans la nuit en une chèvre abusée !) ! Pour les plus grands, quelques recherches plus corsées comme un Michael Schumacher (souvent confondu, il y avait un piège !), le mime Marceau, un garde anglais typique, et le Docteur Who (très peu connu !).
 
@@ -117,7 +117,7 @@ Mais je n’étais pas le seul à présenter des scènes cocasses (parfois gores
 
 Malheureusement, tout à une fin.... et le dimanche soir, il a fallu fermer les portes... sortir les boites, les cartons, et ranger nos rêves, nos présentations,... et comme si le ciel de Parigné regrettait déjà notre départ, il déversa des tonnes d’eau sur nous pendant que l’on chargeait les voitures ! ... Satanée météo
 
-[![](/media/archive/2012/d647714e072054220cb2ebf8.webp)](https://www.freelug.org/IMG/jpg/DSC00040-2.jpg)
+[![](/media/archive/2012/d647714e072054220cb2ebf8.webp)](/media/archive/2012/original-ac9f0171d8bc7cac6448973d.webp)
 
 **Merci** à Lydie pour m’avoir permis de passer un week-end coloré (et les corrections de fautes !). **Merci** à Jean-Claude de m’avoir fait confiance. **Merci** à Sylvain pour les idées qui fusent et les arbres. **Merci** à mes voisins de table pour ce partage. **Merci** à Gaelle pour mon cutter !
 
@@ -163,11 +163,11 @@ De mon côté je jouais avec des trains de voyageurs sur le grand triage au pied
 
 L’ordinateur était là pour se souvenir à ma place du plan du réseau et des numéros d’aiguillages à actionner à distance. Nous avons pris quand même une leçon sur cette exposition : éviter de placer le chef de gare derrière un mur d’immeubles. Ce fut la cause de plusieurs accidents ayant pour origine un manque de visibilité.
 
-[![](/media/archive/2012/4f474474118a17dc63975cd5.webp)](https://www.freelug.org/IMG/jpg/DSC00229_20-05_.jpg)
+[![](/media/archive/2012/4f474474118a17dc63975cd5.webp)](/media/archive/2012/original-803b0bfa02c3ffbbb50e105f.webp)
 
 Je terminerai en ayant une pensée pleine de respect et de gratitude pour tous les discrets de l’organisation qui ont tant facilité la vie collective aux exposants pendant ces deux jours et demi. Je pense à Jean-Claude bien sûr, mais aussi à Edwige, Nelly, Jérémy, Julie et les cuisinier(e)s de crêpes qui nous régalèrent.
 
-[![](/media/archive/2012/8383a26593c8a5a3e129d3d8.webp)](https://www.freelug.org/IMG/jpg/DSC00226_20-05_.jpg)
+[![](/media/archive/2012/8383a26593c8a5a3e129d3d8.webp)](/media/archive/2012/original-8a40374266499f7a53337aa0.webp)
 
 Un hommage au passage (... à niveau) à Timothy Gould et James Mathis, deux MOCeurs remarquables de trains dont la rame Capitole (Tim) et l’intercité rouge (James) sont présents sur cette photo.
 

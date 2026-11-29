@@ -24,15 +24,15 @@ Aujourd’hui je fais une petite news pour vous donner la liste officielle des _
 
 Même si les _UCS_ sont principalement des sets issus de la gamme _Star Wars_, il existe des exceptions du côté de nos chers super-héros.
 
-[![](/media/archive/2017/86e291316e7a1612ba97f19f.webp)](https://www.freelug.org/IMG/jpg/UCS_Helicarrier_Box.jpg)
+[![](/media/archive/2017/86e291316e7a1612ba97f19f.webp)](/media/archive/2017/original-78cc42494d86e305a20ea12b.webp)
 
 Pour rappel, certains _UCS_ n’ont pas le logo sur la boite (le 10179 par exemple).
 
-[![](/media/archive/2017/a4855350fedc33ea3190a29e.webp)](https://www.freelug.org/IMG/jpg/UCS_Millenium_Falcon_Box.jpg)
+[![](/media/archive/2017/a4855350fedc33ea3190a29e.webp)](/media/archive/2017/original-28205c054e0691273505dbf6.webp)
 
 D’autres n’ont pas de plaque de présentation.
 
-[![](/media/archive/2017/d2b8d0f805d1c5f4b88100ab.webp)](https://www.freelug.org/IMG/jpg/UCS_10221_Plate.jpg)
+[![](/media/archive/2017/d2b8d0f805d1c5f4b88100ab.webp)](/media/archive/2017/original-0cd957e28e4271ed46602fd7.webp)
 
 * * *
 
@@ -88,4 +88,4 @@ Voici donc la fameuse liste (numéro, nom et année de sortie du set) :
 
 Tout autre set que ceux indiqués au dessus ne sont pas considérés par _LEGO_ comme des _UCS_.
 
-[![](/media/archive/2017/f8f77a5e85528d75d6622f8a.webp)](https://www.freelug.org/IMG/jpg/UCS_Sandcrawler_Box.jpg)
+[![](/media/archive/2017/f8f77a5e85528d75d6622f8a.webp)](/media/archive/2017/original-0dd7922517ab3ecfbe25ee31.webp)

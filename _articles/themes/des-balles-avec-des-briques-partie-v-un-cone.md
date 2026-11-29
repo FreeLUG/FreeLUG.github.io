@@ -55,9 +55,9 @@ ne demande pas la mise en œuvre de technique particulière mais juste une petit
 Pour les formes plus complexes, nous vous proposons d’utiliser les  
 techniques classiques de mosaïque. Il s’agit de transférer l’image, de manière virtuelle ou physique, Un premier modèle uniforme, sans motif, est créé sur lequel on applique par transparence le motif à reproduire. Cela peut sembler simple a priori mais tout comme avec une mosaïque « à plat », plusieurs essais peuvent être nécessaires pour obtenir un résultat convenable, et celui-ci ne peut être fidèle que sur des modèles de grandes tailles. L’exemple ci-contre représente le transfert des pentagones sur un ballon de football.
 
-[![](/media/archive/2012/95a64bf411d9fbdf9bd98044.webp)](https://www.freelug.org/IMG/jpg/foot90.jpg)
+[![](/media/archive/2012/95a64bf411d9fbdf9bd98044.webp)](/media/archive/2012/original-843d69408a062496857a1282.webp)
 
-[![](/media/archive/2012/2920edd589229ea7f07e18bb.webp)](https://www.freelug.org/IMG/jpg/footdessus.jpg)
+[![](/media/archive/2012/2920edd589229ea7f07e18bb.webp)](/media/archive/2012/original-e9d4ad61128a6bf032415be6.webp)
 
 L’exercice du globe terrestre est aussi apprécié comme vous pourrez en juger sur [BrickShelf](http://www.brickshelf.com/cgi-bin/search.cgi?q=globe&stype=dfic).
 

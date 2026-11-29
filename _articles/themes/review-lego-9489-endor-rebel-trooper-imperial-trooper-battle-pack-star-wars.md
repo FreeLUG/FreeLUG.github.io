@@ -26,87 +26,87 @@ Les sets de la trilogie originale traitant de _Tatooine_, de _Hoth_ ou comme ici
 Le visuel de la boite reprend une scène du film _Le retour du Jedi_. Le bandeau du haut est constitué des logos _LEGO_ et _Star Wars_ et de _Darth Maul_ (comme toute la gamme sortie en 2012).  
 Le contenu du set est intégré dans le décor de la forêt d’_Endor_.
 
-[![](/media/archive/2016/3b9cf9cbf34b2044c3d97e28.png)](https://www.freelug.org/IMG/png/EndorRebelImperialTrooperBP_01.png)
+[![](/media/archive/2016/3b9cf9cbf34b2044c3d97e28.png)](/media/archive/2016/original-b6316863aae9e0981a971876.png)
 
 Au verso plusieurs vignettes avec les éléments de jouabilités du set.
 
-[![](/media/archive/2016/0c4d2e163c4fbabd0dfdf2e5.webp)](https://www.freelug.org/IMG/jpg/EndorRebelImperialTrooperBP_02.jpg)
+[![](/media/archive/2016/0c4d2e163c4fbabd0dfdf2e5.webp)](/media/archive/2016/original-3d24b8ddb279ed7601008def.webp)
 
 Une fois ouvert, le set contient deux sachets et une notice de construction.
 
-[![](/media/archive/2016/127838b1ca6e2bdd76abde53.webp)](https://www.freelug.org/IMG/jpg/EndorRebelImperialTrooperBP_03.jpg)
+[![](/media/archive/2016/127838b1ca6e2bdd76abde53.webp)](/media/archive/2016/original-b0b361f0aea59702d3b0aff9.webp)
 
 * * *
 
 La minifig du _[Scout Trooper](http://brickset.com/minifigs/sw005b/Scout-Trooper-\(Patterned-Head-Dark-Bluish-Gray-Torso-Pattern\)-\(9489\))_ est plutôt simple même si la sérigraphie est de bonne facture.
 
-[![](/media/archive/2016/2dab845ef4cc2fd8c0fd2ce8.webp)](https://www.freelug.org/IMG/jpg/EndorRebelImperialTrooperBP_04.jpg)
+[![](/media/archive/2016/2dab845ef4cc2fd8c0fd2ce8.webp)](/media/archive/2016/original-b0046c745cd9698f508039d2.webp)
 
 De dos aucune sérigraphie ne vient agrémenter le torso, nous avons par contre droit à un visage sérigraphié (alors que dans les sets de 2011, les têtes étaient sans sérigraphie).
 
-[![](/media/archive/2016/4fbd5ba15df73fb9c4a8e959.webp)](https://www.freelug.org/IMG/jpg/EndorRebelImperialTrooperBP_06.jpg)
+[![](/media/archive/2016/4fbd5ba15df73fb9c4a8e959.webp)](/media/archive/2016/original-97d1e444566622221fc4273a.webp)
 
 Le _[Stormtrooper](http://brickset.com/minifigs/sw366/Stormtrooper-\(Detailed-Armor-Patterned-Head-Dotted-Mouth-Pattern\))_, bien que moins détaillé que ceux du cru 2016, n’en reste pas moins une des figs les plus emblématiques et des plus réussies de la franchise chez _LEGO_.
 
-[![](/media/archive/2016/2f3dd810a7ecd0b3b77e4bdb.webp)](https://www.freelug.org/IMG/jpg/EndorRebelImperialTrooperBP_07.jpg)
+[![](/media/archive/2016/2f3dd810a7ecd0b3b77e4bdb.webp)](/media/archive/2016/original-56ed2270306aadf2c0b2f055.webp)
 
 Nous avons le droit à la même tête que pour le _Scout Trooper_.
 
-[![](/media/archive/2016/5e4ba81b1bb9674be4b2ac1b.webp)](https://www.freelug.org/IMG/jpg/EndorRebelImperialTrooperBP_08.jpg)
+[![](/media/archive/2016/5e4ba81b1bb9674be4b2ac1b.webp)](/media/archive/2016/original-396170cbf30ea4aafff45e87.webp)
 
 De dos, on retrouve une sérigraphie précise et détaillée.
 
-[![](/media/archive/2016/b2f3fcd41119f4bfb3a66ea9.webp)](https://www.freelug.org/IMG/jpg/EndorRebelImperialTrooperBP_09.jpg)
+[![](/media/archive/2016/b2f3fcd41119f4bfb3a66ea9.webp)](/media/archive/2016/original-1fb99b14811ed12ac53dac15.webp)
 
 Le _[Rebel Commando Stubble](http://brickset.com/minifigs/sw368/Rebel-Commando-Stubble-\(9489\))_ est exclusif à ce set. La sérigraphie est très belle pour l’époque avec moult détails, le casque est lui aussi très bien réalisé.
 
-[![](/media/archive/2016/7dfe3e942e9aa691d7479eba.webp)](https://www.freelug.org/IMG/jpg/EndorRebelImperialTrooperBP_10.jpg)
+[![](/media/archive/2016/7dfe3e942e9aa691d7479eba.webp)](/media/archive/2016/original-c7d389ae7f96713277072c48.webp)
 
 De dos on retrouve les motifs camouflage et les pochettes de ceinture chères aux designers _LEGO_.
 
-[![](/media/archive/2016/786f94e10dc104242e141b4c.webp)](https://www.freelug.org/IMG/jpg/EndorRebelImperialTrooperBP_11.jpg)
+[![](/media/archive/2016/786f94e10dc104242e141b4c.webp)](/media/archive/2016/original-865ee66f6d97fd1336a8088a.webp)
 
 Le deuxième _[Rebel Commando](http://brickset.com/minifigs/sw367/Rebel-Commando-Dark-Tan-Vest)_ perd la cartouchière mais gagne une veste du plus bel effet. Le visage fait âgé et permet de ne pas avoir des fig qui se ressemblent comme deux gouttes d’eau.
 
-[![](/media/archive/2016/0ca671ff1b4d52c3977fdd8d.webp)](https://www.freelug.org/IMG/jpg/EndorRebelImperialTrooperBP_12.jpg)
+[![](/media/archive/2016/0ca671ff1b4d52c3977fdd8d.webp)](/media/archive/2016/original-957cc5947db82432d75afac7.webp)
 
 De dos la sérigraphie est bien en adéquation avec le recto avec les plis de la veste.
 
-[![](/media/archive/2016/9f32ca7f26e1d3cb3f652dcb.webp)](https://www.freelug.org/IMG/jpg/EndorRebelImperialTrooperBP_13.jpg)
+[![](/media/archive/2016/9f32ca7f26e1d3cb3f652dcb.webp)](/media/archive/2016/original-308f53ce8b24d64ca85f119e.webp)
 
 * * *
 
 On commence par construire l’arbre des _Rebels_.
 
-[![](/media/archive/2016/bcc1304b71d1e87cffaa4c2c.webp)](https://www.freelug.org/IMG/jpg/EndorRebelImperialTrooperBP_14.jpg)
+[![](/media/archive/2016/bcc1304b71d1e87cffaa4c2c.webp)](/media/archive/2016/original-cc71f3ff781c5e09769dad88.webp)
 
 La construction est simpliste.
 
-[![](/media/archive/2016/75c60296a8399851ff5af6a9.webp)](https://www.freelug.org/IMG/jpg/EndorRebelImperialTrooperBP_15.jpg)
+[![](/media/archive/2016/75c60296a8399851ff5af6a9.webp)](/media/archive/2016/original-e46ba9251ca03701d2729e18.webp)
 
 Une fois fini il y a peu à se mettre sous la dent.
 
-[![](/media/archive/2016/e705781a58fd6a40541cb25b.webp)](https://www.freelug.org/IMG/jpg/EndorRebelImperialTrooperBP_17.jpg)
+[![](/media/archive/2016/e705781a58fd6a40541cb25b.webp)](/media/archive/2016/original-1cb9550fc01847243abd68ad.webp)
 
 Vue sous un autre angle.
 
-[![](/media/archive/2016/8543d225904ffb75092dad0e.webp)](https://www.freelug.org/IMG/jpg/EndorRebelImperialTrooperBP_18.jpg)
+[![](/media/archive/2016/8543d225904ffb75092dad0e.webp)](/media/archive/2016/original-aec74d14cf554cc063f353e9.webp)
 
 On s’attaque maintenant au _Speeder Bike_.
 
-[![](/media/archive/2016/a1b6521993b4e7cfce420241.webp)](https://www.freelug.org/IMG/jpg/EndorRebelImperialTrooperBP_19.jpg)
+[![](/media/archive/2016/a1b6521993b4e7cfce420241.webp)](/media/archive/2016/original-6ea44bb13093cae25734632f.webp)
 
 Qui prend forme rapidement.
 
-[![](/media/archive/2016/a2c67c714e57bc9e4530a626.webp)](https://www.freelug.org/IMG/jpg/EndorRebelImperialTrooperBP_20.jpg)
+[![](/media/archive/2016/a2c67c714e57bc9e4530a626.webp)](/media/archive/2016/original-39eb3e22cdfd6593f08ee307.webp)
 
 C’est déjà terminé.
 
-[![](/media/archive/2016/209f7d1a2dbc4ec5df959dca.webp)](https://www.freelug.org/IMG/jpg/EndorRebelImperialTrooperBP_21.jpg)
+[![](/media/archive/2016/209f7d1a2dbc4ec5df959dca.webp)](/media/archive/2016/original-20e2baa4dd25453f87c90e7a.webp)
 
 Voici une petite mise en situation du set.
 
-[![](/media/archive/2016/aeffb25d1b4bdf609a1aba5a.webp)](https://www.freelug.org/IMG/jpg/EndorRebelImperialTrooperBP_22.jpg)
+[![](/media/archive/2016/aeffb25d1b4bdf609a1aba5a.webp)](/media/archive/2016/original-662f4008655589cc5bddf3f5.webp)
 
 **AVIS :**
 

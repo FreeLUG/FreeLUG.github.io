@@ -16,19 +16,19 @@ Souhaitant me détendre ce midi, je suis allé faire un tour a "Pique à brique"
 
 Le "Pique à brique", ça ressemble à ça :
 
-[![](/media/archive/2005/72ed7c75c7289c2d761ea15d.jpg)](https://www.freelug.org/IMG/jpg/pab1.jpg)
+[![](/media/archive/2005/72ed7c75c7289c2d761ea15d.jpg)](/media/archive/2005/original-0c0173b9d8256bff8327a62b.webp)
 
 Soit 32 bacs contenant des briques assez basiques de différentes couleurs.
 
 Voici quelques gros plans des bacs pour mieux apprécier leur contenu.
 
-[![](/media/archive/2005/af439456b8bd32d4f3bb2e36.jpg)](https://www.freelug.org/IMG/jpg/pab2.jpg)
+[![](/media/archive/2005/af439456b8bd32d4f3bb2e36.jpg)](/media/archive/2005/original-deed82b042d7545b5caf3ffc.webp)
 
-[![](/media/archive/2005/c8a8039b24d40d033683b6fb.jpg)](https://www.freelug.org/IMG/jpg/pab3.jpg)
+[![](/media/archive/2005/c8a8039b24d40d033683b6fb.jpg)](/media/archive/2005/original-e745902c2a3046deb13cc225.webp)
 
-[![](/media/archive/2005/925b54e9afa02d38c1e6896a.jpg)](https://www.freelug.org/IMG/jpg/pab4.jpg)
+[![](/media/archive/2005/925b54e9afa02d38c1e6896a.jpg)](/media/archive/2005/original-cafd1dce134f43d0bbf7daf4.webp)
 
-[![](/media/archive/2005/598d4c33656f31c61e066e63.jpg)](https://www.freelug.org/IMG/jpg/pab5.jpg)
+[![](/media/archive/2005/598d4c33656f31c61e066e63.jpg)](/media/archive/2005/original-8c5658773cbed1654721ea05.webp)
 
 * * *
 

@@ -39,31 +39,31 @@ Ce custom est inspiré du personnage de **Spider-Man**.
 
 Depuis le custom _[Galactic Master](/articles/review-lego-minifigure-custom-galactic-master/)_, les productions de _Phoenix_ sont emballés dans une boite en carton noire du plus bel effet.
 
-[![](/media/archive/2018/bdeda599e97fcf76f9d758ba.webp)](https://www.freelug.org/IMG/jpg/CustomSpiderManHC_01.jpg)
+[![](/media/archive/2018/bdeda599e97fcf76f9d758ba.webp)](/media/archive/2018/original-dd2d03bfda833b04fcf7270e.webp)
 
 A l’intérieur, la figurine est protégée dans un sachet plastique, lui-même entouré de bourre en fibre.
 
-[![](/media/archive/2018/3b061d5d10f0e25af9ae7987.webp)](https://www.freelug.org/IMG/jpg/CustomSpiderManHC_02.jpg)
+[![](/media/archive/2018/3b061d5d10f0e25af9ae7987.webp)](/media/archive/2018/original-a68f329579237040431a2f4a.webp)
 
 De face, **Spider-Man** est une réussite. La tampographie est magnifique.
 
 Dommage tout de même que _Phoenix_ n’ai pas choisi de jambes bi-injectées, au prix du custom cela aurait été bienvenu.
 
-[![](/media/archive/2018/089bbc1bca14f47ed7bf2c73.webp)](https://www.freelug.org/IMG/jpg/CustomSpiderManHC_03.jpg)
+[![](/media/archive/2018/089bbc1bca14f47ed7bf2c73.webp)](/media/archive/2018/original-f207f95373aa814b2e063e5d.webp)
 
 Au dos l’impression est simple mais toujours très bien réalisée, les détails des plis de la capuche sont vraiment réalistes.
 
-[![](/media/archive/2018/67775ece838ea626d7ed46fe.webp)](https://www.freelug.org/IMG/jpg/CustomSpiderManHC_04.jpg)
+[![](/media/archive/2018/67775ece838ea626d7ed46fe.webp)](/media/archive/2018/original-a5818aef19858d347eeeac95.webp)
 
 Sur les côtés on a le droit à l’impression des cartouches de fluide servant à la fabrication de la célèbre toile de l’**Homme Araignée**.
 
-[![](/media/archive/2018/828e4145bed62746c1453274.webp)](https://www.freelug.org/IMG/jpg/CustomSpiderManHC_05.jpg)
+[![](/media/archive/2018/828e4145bed62746c1453274.webp)](/media/archive/2018/original-7035b5b776d8c7c5f7bef4ce.webp)
 
-[![](/media/archive/2018/5a7c6deba5ae9b9677e632e1.webp)](https://www.freelug.org/IMG/jpg/CustomSpiderManHC_06.jpg)
+[![](/media/archive/2018/5a7c6deba5ae9b9677e632e1.webp)](/media/archive/2018/original-ea98f11935eb9c8f1899b318.webp)
 
 Une petite vue de trois-quart pour finir cette review.
 
-[![](/media/archive/2018/4e635a6dd594ac9b2d95c2e9.webp)](https://www.freelug.org/IMG/jpg/CustomSpiderManHC_07.jpg)
+[![](/media/archive/2018/4e635a6dd594ac9b2d95c2e9.webp)](/media/archive/2018/original-893797139ef27fadbeef91c5.webp)
 
 * * *
 

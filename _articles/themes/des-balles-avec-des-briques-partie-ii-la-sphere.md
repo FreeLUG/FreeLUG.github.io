@@ -26,17 +26,17 @@ Il est temps de passer à la pratique. Parmi tout les objets qui nous entourent,
 
 Vous avez déjà construit la moitié de la balle dans la première partie, voici la suite de la notice de montage. Commencer par retourner le dôme supérieur et suivez les instructions.
 
-[![](/media/archive/2012/0d5c84699b137e1132ce5ea0.png)](https://www.freelug.org/IMG/png/TennisBall_0_05_ci-2.png)
+[![](/media/archive/2012/0d5c84699b137e1132ce5ea0.png)](/media/archive/2012/original-bcb5940a308421a35e8f917d.png)
 
-[![](/media/archive/2012/a82127f992643ef3860b7bb8.png)](https://www.freelug.org/IMG/png/TennisBall_0_06_ci.png)
+[![](/media/archive/2012/a82127f992643ef3860b7bb8.png)](/media/archive/2012/original-8163c6f6e2d49a094fac0456.png)
 
-[![](/media/archive/2012/335981cc265c56632e0c3438.png)](https://www.freelug.org/IMG/png/TennisBall_0_07_ci.png)
+[![](/media/archive/2012/335981cc265c56632e0c3438.png)](/media/archive/2012/original-c38699e5dfe8036663dc1d7c.png)
 
-[![](/media/archive/2012/2526b5d176aa68be3c5ff894.png)](https://www.freelug.org/IMG/png/TennisBall_0_08_ci.png)
+[![](/media/archive/2012/2526b5d176aa68be3c5ff894.png)](/media/archive/2012/original-9385728ed85ee8d8adb4b2ba.png)
 
-[![](/media/archive/2012/770600eae3fa8f74f09829c5.png)](https://www.freelug.org/IMG/png/TennisBall_0_09_ci.png)
+[![](/media/archive/2012/770600eae3fa8f74f09829c5.png)](/media/archive/2012/original-68e648067d005d4a5a4f80a9.png)
 
-[![](/media/archive/2012/d0a39674ee4a32cb345950e3.png)](https://www.freelug.org/IMG/png/TennisBall_0_10_ci.png)
+[![](/media/archive/2012/d0a39674ee4a32cb345950e3.png)](/media/archive/2012/original-21bd29225d95ab10135630d7.png)
 
 Comme vous le voyez, construire la seconde moitié de la sphère est aussi simple que de construire de façon symétrique un second dôme.
 

@@ -59,7 +59,7 @@ Votes exprimés : 10
 **–** Stéphane : 9 voix  
 **–** Mickbatto : 1 voix
 
-[![](/media/archive/2014/aa5f9477ee98b7fd4ff26bea.webp)](https://www.freelug.org/IMG/jpg/02-2.jpg)
+[![](/media/archive/2014/aa5f9477ee98b7fd4ff26bea.webp)](/media/archive/2014/original-3ee0ecec34de914ff1d3ae48.webp)
 
 Stéphane remporte donc ce concours et, de ce fait, un lot de 5 LEGO Minifigures®.
 
@@ -86,33 +86,33 @@ Nous avons reçu 7 participations pour ce concours.
 
 L’Abribus de Loop :
 
-[![](/media/archive/2014/97bcfdf020c2336607b96ee3.webp)](https://www.freelug.org/IMG/jpg/abribus_1.jpg)
+[![](/media/archive/2014/97bcfdf020c2336607b96ee3.webp)](/media/archive/2014/original-cf0065b073347835bcfe0345.webp)
 
 La station de vélo de Thomas L. :
 
-[![](/media/archive/2014/4f38f87662b713668c9c72f3.webp)](https://www.freelug.org/IMG/jpg/Station_de_velo_1.jpg)
+[![](/media/archive/2014/4f38f87662b713668c9c72f3.webp)](/media/archive/2014/original-09a9bb7614bdcef2fd23889a.webp)
 
 Le passage à niveau de Soda Maître :
 
-[![](/media/archive/2014/bd042e6dfd3db8a82a540edf.webp)](https://www.freelug.org/IMG/jpg/grand_passage_a_niveau_1.jpg)
+[![](/media/archive/2014/bd042e6dfd3db8a82a540edf.webp)](/media/archive/2014/original-18f7a24bc850b9af9aa7e7d0.webp)
 
 **Le passage à niveau de Soda Maître**
 
 Le lampadaire de JAC :
 
-[![](/media/archive/2014/3bd969acb0f305d16c813dc7.webp)](https://www.freelug.org/IMG/jpg/Lampadaire_2.jpg)
+[![](/media/archive/2014/3bd969acb0f305d16c813dc7.webp)](/media/archive/2014/original-8814fb58d0e58eed6a4fac71.webp)
 
 La poubelle de Denis Ha. :
 
-[![](/media/archive/2014/d3ca8b64c24f4889601f6b6b.webp)](https://www.freelug.org/IMG/jpg/Poubelle.jpg)
+[![](/media/archive/2014/d3ca8b64c24f4889601f6b6b.webp)](/media/archive/2014/original-775e249431ef7e7d576d634b.webp)
 
 La barrière de chantier d’Eric B. :
 
-[![](/media/archive/2014/f791105e51a16b1f7fbc749e.webp)](https://www.freelug.org/IMG/jpg/Barriere_de_chantier.jpg)
+[![](/media/archive/2014/f791105e51a16b1f7fbc749e.webp)](/media/archive/2014/original-d5d7dafeaa4f4354e40b8c19.webp)
 
 Le kiosque de Laurent C. :
 
-[![](/media/archive/2014/b5bae222ef345dbf19646d8c.webp)](https://www.freelug.org/IMG/jpg/Kiosque_1.jpg)
+[![](/media/archive/2014/b5bae222ef345dbf19646d8c.webp)](/media/archive/2014/original-63486ad79a4ae95dcf757900.webp)
 
 Le jury était composé de :  
 **–** 11 membres de la FAA ne participant pas au concours ;  
@@ -138,11 +138,11 @@ Nous avons reçu deux participations pour ce concours.
 
 Denis Ha. a proposé un Rubik’s Cube :
 
-[![](/media/archive/2014/6d246cdc0429deb249899db0.webp)](https://www.freelug.org/IMG/jpg/LEGO_-_Rubix_Cube.jpg)
+[![](/media/archive/2014/6d246cdc0429deb249899db0.webp)](/media/archive/2014/original-444e9251edf0b2165bf82bd1.webp)
 
 Et Scrat1982 (membre FAA) a proposé une église :
 
-[![](/media/archive/2014/ccdebbc8f21e960b3f9c8dfd.webp)](https://www.freelug.org/IMG/jpg/Concours_Trimestriel_-_Scrat1982_Medium_.jpg)
+[![](/media/archive/2014/ccdebbc8f21e960b3f9c8dfd.webp)](/media/archive/2014/original-fd1704b1174c460a2846d175.webp)
 
 Le jury était composé de :  
 **–** 10 membres de la FAA ne participant pas au concours ;  
@@ -178,9 +178,9 @@ Il s’agissait donc d’imaginer ce dicton ou son contraire, sur une vignette 1
 
 Membres du Jury : "JAC", Géraldine, "Jul-boy" et "Bibou"
 
-[![](/media/archive/2014/bee58edafc5858e47973cd71.webp)](https://www.freelug.org/IMG/jpg/DSC_7026.jpg)
+[![](/media/archive/2014/bee58edafc5858e47973cd71.webp)](/media/archive/2014/original-d130cee16e61fb206b7b54e8.webp)
 
-[![](/media/archive/2014/ea72b1e9d8d39588e0f898e1.webp)](https://www.freelug.org/IMG/jpg/DSC_7027.jpg)
+[![](/media/archive/2014/ea72b1e9d8d39588e0f898e1.webp)](/media/archive/2014/original-fd08af2aa09b6624235dbe6d.webp)
 
 2nd concours :
 
@@ -200,9 +200,9 @@ guider, vous deviez construire un phare sur la base d’un thème ayant déjà �
 
 Membres du Jury : Yann , Rémi L., Jean Yves B., Mickael E. et un bulletin sans nom (mais ne participant au concours)
 
-[![](/media/archive/2014/45bb01718123a9d5ac883b88.webp)](https://www.freelug.org/IMG/jpg/DSC_7006.jpg)
+[![](/media/archive/2014/45bb01718123a9d5ac883b88.webp)](/media/archive/2014/original-6064f8335f29ef4e6d07aaa3.webp)
 
-[![](/media/archive/2014/2eb7f013084d6b37c10522ae.webp)](https://www.freelug.org/IMG/jpg/DSC_7001.jpg)
+[![](/media/archive/2014/2eb7f013084d6b37c10522ae.webp)](/media/archive/2014/original-150c1f9bc823a28cd0c6bc86.webp)
 
 L’ensemble des concours était noté sur 3 critères : créativité, esthétisme et complexité de la création. Une échelle de 1 à 10 pts a été utilisée avec 10 pts comme maximum.
 

@@ -53,15 +53,15 @@ Ainsi, samedi après-midi, après avoir remplacé un moteur défectueux, mon AGV
 Comme il se doit, après un Shinkansen en 2008, un Thalys en 2010 et un AGV Italo en 2012, j’ai amené un nouveau train qui se veut une évolution de l’AGV en 8 tenons de large avec quelques innovations techniques : pivots amortis, bogies à deux moteurs, grandes roues et double prise de contact électrique.  
 J’avais préparé ce train pour la catégorie officielle mais la commission ne l’a pas reconnu comme tel et il a participé au challenge proto : en ligne droite, il a tout de même atteint 29,00 km/h mais, comme il freine mal, il n’a pas bouclé le tour.
 
-[![](/media/archive/2015/783b046f08b2fc1399882b1b.webp)](https://www.freelug.org/IMG/jpg/2015_06_27Andreas_OverbergFanabriques0941.jpg)
+[![](/media/archive/2015/783b046f08b2fc1399882b1b.webp)](/media/archive/2015/original-dc49bcb0265dbfa220e7cb90.webp)
 
 _Mes trois trains du weekend : au premier rang, le Thalys de 2010 à 10 voitures (seules 7 sont alignées), juste derrière, l’AGV rouge à vitres bleues qui a établi le nouveau record dans sa catégorie et au troisième rang, l’AGV-NG (Next Generation) blanc (le gros avec 5 voitures articulées). (Photo A. Overberg)_
 
-[![](/media/archive/2015/cb00da9202fa20e636b01dec.webp)](https://www.freelug.org/IMG/jpg/AGVs_by_France_et_Alex.jpg)
+[![](/media/archive/2015/cb00da9202fa20e636b01dec.webp)](/media/archive/2015/original-6e1ffafacda325c472b29bc2.webp)
 
 _Les deux AGV (galerie de France et Alex)._
 
-[![](/media/archive/2015/19933f9dc74b7d7605f38a47.webp)](https://www.freelug.org/IMG/jpg/AGV-NG_crashed.jpg)
+[![](/media/archive/2015/19933f9dc74b7d7605f38a47.webp)](/media/archive/2015/original-aa79cbfdbcd1cc2dcd7d39ee.webp)
 
 _L’AGV-NG crashé au bout de la ligne droite (photo de Silvood du forum BrickTechnic)._
 

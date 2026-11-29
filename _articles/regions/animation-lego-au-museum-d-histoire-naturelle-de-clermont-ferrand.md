@@ -16,8 +16,8 @@ Le mercredi 5 juillet après-midi, le service d’action sociale et culturelle d
 
 A la suite de cette visite, la vingtaine d’enfants présents ont participé à un atelier de construction sur le thème « Reproduire l’habitat des animaux en LEGO ». Cette animation a été montée par une adhérente FreeLUG, responsable du service organisateur, grâce au prêt d’un stock de 6000 briques LEGO par l’association. Elle a, en outre, reçu le soutien très apprécié de deux autres FreeLUGiens : Florent, qui a prêté son stock personnel de briques en vrac et Damien, qui est venu bénévolement animer l’atelier conjointement avec la médiatrice du Musée.
 
-[![](/media/archive/2017/0eb20f60beeece2fb94e4c44.webp)](https://www.freelug.org/IMG/jpg/IMG_4209.jpg)
+[![](/media/archive/2017/0eb20f60beeece2fb94e4c44.webp)](/media/archive/2017/original-0df78b0b6625abfd43309355.webp)
 
 Les enfants, âgés de 4 à 12 ans, ont été ravis de cette animation ludique et se sont montrés très créatifs dans leur construction, reproduisant des terriers de lapins, des tanières de loutres ou encore les animaux eux-mêmes décrits dans la visite vue précédemment.
 
-[![](/media/archive/2017/ca3f9a0097313d8eb5f2d4ab.webp)](https://www.freelug.org/IMG/jpg/IMG_4175.jpg)
+[![](/media/archive/2017/ca3f9a0097313d8eb5f2d4ab.webp)](/media/archive/2017/original-b40bbcd10df8e81e2ede9ac8.webp)

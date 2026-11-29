@@ -15,7 +15,7 @@ Du 8 au 13 Mai 2012, une exposition sur le thème « l’agriculture et l’her
 
 Pour cette première exposition, aussi bien en tant qu’exposant et qu’organisateur, le thème retenu était donc l’agriculture, d’une part parce que notre département est très rural et agricole, et d’autre part, cela est aussi en relation avec mon activité professionnelle. Deux dioramas étaient donc exposés, le premier réalisé en miniatures agricoles à l’échelle 1/32ème (par Joachim), et le second réalisé en brique LEGO, par moi-même.
 
-[![](/media/archive/2012/5b753d9f496ffee91d90dee7.webp)](https://www.freelug.org/IMG/jpg/P6060077.jpg)
+[![](/media/archive/2012/5b753d9f496ffee91d90dee7.webp)](/media/archive/2012/original-e4eb571706d046af690a6236.webp)
 
 **Apercu des dioramas**
 
@@ -23,13 +23,13 @@ Au premier plan le diorama miniatures agricoles 1/32ème, au second, le diorama 
 
 Sur une surface de quelques mètres carrés, j’ai donc exposé pour la première fois nos briques adorées. Au premier plan, la partie agricole/rurale, au second, la partie city/train, le réseau ferroviaire englobant le tout. La plupart des modèles exposés sont issus des sets officiels, certains avec quelques modifications, le camion TP par exemple. Cependant, concernant les modèles agricoles, ceux-ci étant peu présents chez LEGO, ce sont donc des réalisations personnelles (tracteurs, faucheuse, faneuse, andaineur...). Prochainement je ferais un article complet et détaillé avec tous les modèles agricoles réalisés. Pour accompagner le diorama, des fiches explicatives permettaient aux visiteurs d’en savoir un peu plus sur chaque matériel agricole (ou étape). Un exemple de fiche est disponible en fin d’article, au format PDF.
 
-[![](/media/archive/2012/79a9b615ca8228aece7323bc.webp)](https://www.freelug.org/IMG/jpg/P6060040.jpg)
+[![](/media/archive/2012/79a9b615ca8228aece7323bc.webp)](/media/archive/2012/original-ed5c0c8fd5267744a248cc61.webp)
 
 **Diorama Lego**
 
 L’espace réservé aux Lego
 
-[![](/media/archive/2012/e9acae0cce233103b7269cc9.webp)](https://www.freelug.org/IMG/jpg/P6060100.jpg)
+[![](/media/archive/2012/e9acae0cce233103b7269cc9.webp)](/media/archive/2012/original-04a9fd90b3c2c78d232bf194.webp)
 
 **Tracteur et presse**
 

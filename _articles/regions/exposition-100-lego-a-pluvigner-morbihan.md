@@ -34,47 +34,47 @@ Avec plus de 2600 entrées, nous dépassons toutes nos espérances !
 
 Voici quelques photos qui illustrent les différents stands :
 
-[![](/media/archive/2012/b04a8915966410adfeb9cb59.webp)](https://www.freelug.org/IMG/jpg/028.jpg)
+[![](/media/archive/2012/b04a8915966410adfeb9cb59.webp)](/media/archive/2012/original-996f9274ee6f02b8971f906b.webp)
 
-[![](/media/archive/2012/480371a98ae126cd2463cf16.webp)](https://www.freelug.org/IMG/jpg/061.jpg)
+[![](/media/archive/2012/480371a98ae126cd2463cf16.webp)](/media/archive/2012/original-58e64e64039d5c50cb157cd4.webp)
 
-[![](/media/archive/2012/138c6a36c88a927ba46440cd.webp)](https://www.freelug.org/IMG/jpg/027.jpg)
+[![](/media/archive/2012/138c6a36c88a927ba46440cd.webp)](/media/archive/2012/original-77f178be81d5ba5d7c1dd0d9.webp)
 
-[![](/media/archive/2012/7d68464244f82e3985235041.webp)](https://www.freelug.org/IMG/jpg/036.jpg)
+[![](/media/archive/2012/7d68464244f82e3985235041.webp)](/media/archive/2012/original-2f315ba3d576b58d262034cc.webp)
 
-[![](/media/archive/2012/2759e08b302cb4a800af073b.webp)](https://www.freelug.org/IMG/jpg/bionicle.jpg)
+[![](/media/archive/2012/2759e08b302cb4a800af073b.webp)](/media/archive/2012/original-ce76d5135f8764fe9bad19dc.webp)
 
-[![](/media/archive/2012/6916c4d156465bc19b28c4eb.webp)](https://www.freelug.org/IMG/jpg/049.jpg)
+[![](/media/archive/2012/6916c4d156465bc19b28c4eb.webp)](/media/archive/2012/original-7c362ab4302c77956d945582.webp)
 
-[![](/media/archive/2012/6cda8a8fbf95be68148dc43d.webp)](https://www.freelug.org/IMG/jpg/040.jpg)
+[![](/media/archive/2012/6cda8a8fbf95be68148dc43d.webp)](/media/archive/2012/original-567b6a00213c148a6f06812c.webp)
 
-[![](/media/archive/2012/00d34e5adbdddcf6df05ce5c.webp)](https://www.freelug.org/IMG/jpg/030.jpg)
+[![](/media/archive/2012/00d34e5adbdddcf6df05ce5c.webp)](/media/archive/2012/original-88dacc67a7f52bc4e646d1de.webp)
 
-[![](/media/archive/2012/b100b29f91347d2103b57d45.webp)](https://www.freelug.org/IMG/jpg/038.jpg)
+[![](/media/archive/2012/b100b29f91347d2103b57d45.webp)](/media/archive/2012/original-526ce48b3c745552bf7d3e64.webp)
 
-[![](/media/archive/2012/501417d88d63df3c66ed0516.webp)](https://www.freelug.org/IMG/jpg/022.jpg)
+[![](/media/archive/2012/501417d88d63df3c66ed0516.webp)](/media/archive/2012/original-7756e3b922be345b81bc5b02.webp)
 
-[![](/media/archive/2012/6e5f2175c5f056b6f6b1a32e.webp)](https://www.freelug.org/IMG/jpg/013rognee1.jpg)
+[![](/media/archive/2012/6e5f2175c5f056b6f6b1a32e.webp)](/media/archive/2012/original-ceefea16d6fbf1fc0a3c20b5.webp)
 
-[![](/media/archive/2012/746624f3821590f8be3f6d99.webp)](https://www.freelug.org/IMG/jpg/montagne.jpg)
+[![](/media/archive/2012/746624f3821590f8be3f6d99.webp)](/media/archive/2012/original-ca27d24726cf7e8595b297fd.webp)
 
-[![](/media/archive/2012/385d24054a23e527afc980ed.webp)](https://www.freelug.org/IMG/jpg/020.jpg)
+[![](/media/archive/2012/385d24054a23e527afc980ed.webp)](/media/archive/2012/original-3adfc495c2bd6514b05861e6.webp)
 
-[![](/media/archive/2012/71c301c5f3f5baccad7a2cd0.webp)](https://www.freelug.org/IMG/jpg/dio01.jpg)
+[![](/media/archive/2012/71c301c5f3f5baccad7a2cd0.webp)](/media/archive/2012/original-c889e7662b4ba312a47257ba.webp)
 
-[![](/media/archive/2012/96b8459ab6108b7d727f1255.webp)](https://www.freelug.org/IMG/jpg/ville_cyril.jpg)
+[![](/media/archive/2012/96b8459ab6108b7d727f1255.webp)](/media/archive/2012/original-56c426681d7ed8d8d8584788.webp)
 
-[![](/media/archive/2012/8b9526966baf7926b31dc594.webp)](https://www.freelug.org/IMG/jpg/012.jpg)
+[![](/media/archive/2012/8b9526966baf7926b31dc594.webp)](/media/archive/2012/original-707d8538a7cc21607761678c.webp)
 
-[![](/media/archive/2012/d27473b8c8bd33e615607358.webp)](https://www.freelug.org/IMG/jpg/009-3.jpg)
+[![](/media/archive/2012/d27473b8c8bd33e615607358.webp)](/media/archive/2012/original-6ec9a4dba9c7bd08b69a6a02.webp)
 
-[![](/media/archive/2012/01837c5c7c4325b7c695643a.webp)](https://www.freelug.org/IMG/jpg/002-4.jpg)
+[![](/media/archive/2012/01837c5c7c4325b7c695643a.webp)](/media/archive/2012/original-7e54706f56de8fb95126c8cc.webp)
 
-[![](/media/archive/2012/504f0cea84ca5ff2d21b62f5.webp)](https://www.freelug.org/IMG/jpg/006rognee.jpg)
+[![](/media/archive/2012/504f0cea84ca5ff2d21b62f5.webp)](/media/archive/2012/original-2d00820be95ef198893c156e.webp)
 
-[![](/media/archive/2012/0b1f43f0aa0cfe53af0ef00c.webp)](https://www.freelug.org/IMG/jpg/034rognee.jpg)
+[![](/media/archive/2012/0b1f43f0aa0cfe53af0ef00c.webp)](/media/archive/2012/original-2cc9e96aef58431d215ead21.webp)
 
-[![](/media/archive/2012/3566bafff9157da83de9057f.webp)](https://www.freelug.org/IMG/jpg/005-3.jpg)
+[![](/media/archive/2012/3566bafff9157da83de9057f.webp)](/media/archive/2012/original-9cbad21d2a1c700638afc123.webp)
 
 Je remercie tous les exposants qui ont répondu à mon appel et qui ont apporté leur bonne humeur en plus de leurs LEGO.
 

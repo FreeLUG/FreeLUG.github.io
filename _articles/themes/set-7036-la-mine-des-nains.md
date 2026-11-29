@@ -63,7 +63,7 @@ Le montage s’effectue en 4 grandes étapes : le montage de l’entrée de la 
 
 ## L’entrée principale
 
-[![](/media/archive/2008/b72d9da5c63191f0673496aa.webp)](https://www.freelug.org/IMG/jpg/image007.jpg)
+[![](/media/archive/2008/b72d9da5c63191f0673496aa.webp)](/media/archive/2008/original-d622f988cc3abe373219b927.webp)
 
 L’entrée de la mine est forte élégante, 2 grandes portes, renforcées par des barres noires et des pics métalliques. Le roi trône juste au dessus de cette porte lui offrant une magnifique vue. Ici, aucune difficulté, si ce n’est le positionnement des portes pour les plus jeunes.
 
@@ -83,7 +83,7 @@ Le rendu final est simple mais efficace.
 
 Voici la tour de défense avec sa catapulte. L’avant est simple mais il sera complété a posteriori lors du montage final.
 
-[![](/media/archive/2008/0e6b62c1fe0af8ea9f215a8d.webp)](https://www.freelug.org/IMG/jpg/image010.jpg)
+[![](/media/archive/2008/0e6b62c1fe0af8ea9f215a8d.webp)](/media/archive/2008/original-43244299c582c4a59280c32f.webp)
 
 Le plus intéressant ici est vraiment la catapulte. La conception est très soignée et elle propulse ses projectiles à très bonne distance. Ses renforts sur les côtés l’ancre vraiment solidement à la base pivotante et il est donc possible de jouer avec sans la casser. Rares sont les sets à catapulte aussi solide et aussi designs.
 

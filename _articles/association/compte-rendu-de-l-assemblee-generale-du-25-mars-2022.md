@@ -12,7 +12,7 @@ source_id: 3220
 source_url: "https://www.freelug.org/spip.php?article3220"
 ---
 
-Faisant suite à la [convocation diffusée aux adhérents le 10 mars 2022](https://www.freelug.org/spip.php?article3191), l’Assemblée Générale (AG) 2022 de l’association FreeLUG s’est tenue en présentiel dans la salle Berlioz, mise à disposition par la municipalité de Saint-Michel-sur-Orge.
+Faisant suite à la [convocation diffusée aux adhérents le 10 mars 2022](/articles/convocation-a-l-assemblee-generale-ordinaire-2022-de-freelug/), l’Assemblée Générale (AG) 2022 de l’association FreeLUG s’est tenue en présentiel dans la salle Berlioz, mise à disposition par la municipalité de Saint-Michel-sur-Orge.
 
 Compte tenu de l’épidémie de Covid, cette mise à disposition confirmée tardivement n’a pas permis la mise en place d’un dispositif de vote à distance et seuls les adhérents à jour de cotisation et présents et les procurations de vote enregistrés avant l’ouverture de l’AG fixée à 15h ont pu être prises en compte sur les différents sujets présentés.
 
