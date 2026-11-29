@@ -40,13 +40,13 @@ La première partie du montage vous emmène ainsi jusqu’à l’étape 73 (113 
 
 La direction avec crémaillère s’actionne pour une fois non pas par le dessus mais à l’arrière.
 
-[Voir la vidéo (MP4)](/media/video/direction.mp4)
+[Vidéo de la publication d’origine](https://www.freelug.org/IMG/mov/direction.mov)
 
 **Direction**
 
 Les commandes des bêches ont pris sa place sur le toit de la cabine et s’actionnent indépendamment l’une de l’autre - rendant le montage plus aisé - à travers des engrenages particuliers : les [Technic wheel knob](http://www.bricklink.com/catalogItemPic.asp?P=32072).
 
-[Voir la vidéo (MP4)](/media/video/beche.mp4)
+[Vidéo de la publication d’origine](https://www.freelug.org/IMG/mov/beche.mov)
 
 **Bêche**
 
@@ -58,13 +58,13 @@ Les montants avant de la cabine sont réalisés à l’aide de tubes flexibles n
 
 La deuxième étape prendra 35 minutes aux plus rapides : montage des dévidoirs arrières et de la tourelle de la nacelle.
 
-[Voir la vidéo (MP4)](/media/video/tourelle.mp4)
+[Vidéo de la publication d’origine](https://www.freelug.org/IMG/mov/tourelle.mov)
 
 **Tourelle**
 
 Enfin la troisième et dernière étape est la plus courte (25 minutes pour construire le bras et la nacelle) et fort heureusement car le plaisir du montage commençait à laisser place à l’impatience de pouvoir jouer avec les fonctions mécaniques.
 
-[Voir la vidéo (MP4)](/media/video/bras.mp4)
+[Vidéo de la publication d’origine](https://www.freelug.org/IMG/mov/bras.mov)
 
 **Bras**
 

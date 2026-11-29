@@ -177,7 +177,7 @@ Le moteur se loge dans la remorque.
 
 Voici le manège motorisé.
 
-[Voir la vidéo (MP4)](/media/video/P1080380.mp4)
+[Vidéo de la publication d’origine](https://www.freelug.org/IMG/mov/P1080380.mov)
 
 **Motorisé**
 

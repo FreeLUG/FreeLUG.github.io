@@ -23,7 +23,7 @@ Constitué de peu de pièces, ce radar se glissera subtilement entre des buisson
 
 Ou téléchargez la vidéo :
 
-[Voir la vidéo (MP4)](/media/video/radarfixe.mp4)
+[Vidéo de la publication d’origine](https://www.freelug.org/IMG/mov/radarfixe.mov)
 
 **Un motard pris en photo**
 

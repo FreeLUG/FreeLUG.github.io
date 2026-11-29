@@ -58,7 +58,7 @@ Les 5 robots construits, et la carcasse du marcheur, les enfants voulant constru
 
 Vidéo d’une démonstration des deux sortes de robots qui ont émergé, un "danseur" sans capteurs, et un "éviteur" d’obstacle avec capteur à ultrasons.
 
-[Voir la vidéo (MP4)](/media/video/test1.mp4)
+[Vidéo de la publication d’origine](https://www.freelug.org/IMG/mov/test1.mov)
 
 ## Comment ça c’est passé ?
 

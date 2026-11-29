@@ -129,7 +129,7 @@ et le résultat final !
 
 Pour finir rien de mieux qu’un petit film pour vraiment apprécier le résultat.
 
-[Voir la vidéo (MP4)](/media/video/feux.mp4)
+[Vidéo de la publication d’origine](https://www.freelug.org/IMG/mp4/feux.mp4)
 
 En espérant que cela vous aura intéressé.
 

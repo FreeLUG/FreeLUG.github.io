@@ -25,7 +25,7 @@ Dans la [première](/articles/moc-locomotive-cc-6500-rc-1ere-partie/) puis [la s
 
 Les boucles d’essais du prototype jaune et gris avaient validé les proportions et la cinématique du châssis...
 
-[Voir la vidéo (MP4)](/media/video/DSCN1975.mp4)
+[Vidéo de la publication d’origine](https://www.freelug.org/IMG/mov/DSCN1975.mov)
 
 **Les premiers tours de roues !**
 

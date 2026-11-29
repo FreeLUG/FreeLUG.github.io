@@ -22,13 +22,13 @@ Au fin fond de la France profonde en juillet 2007 ; après une nuit à la belle
 
 Les tous premiers essais d’accélération au delà des 9 volt préconisés par LEGO pour ses moteurs ont été faits à l’[exposition de Claix en 2005](/articles/exposition-de-claix-2005/) avec un premier réseau en « longueur » d’environ 15m.
 
-[Voir la vidéo (MP4)](/media/video/xavier_tgv1.mp4)
+[Vidéo de la publication d’origine](https://www.freelug.org/IMG/avi/xavier_tgv1.avi)
 
 **1er test (Claix 2007)**
 
 Suite à cet essai, l’idée est venue d’améliorer un peu le système en le dotant d’un chronomètre afin d’évaluer la vitesse réelle des trains. Ceci se fait à [St Rambert en 2007](/articles/compte-rendu-de-l-exposition-de-saint-rambert-d-albon/) avec toujours environ 15m mais déjà riche d’enseignement comme on peut le voir sur la vidéo suivante (faut vraiment une voie parfaite sinon...) :
 
-[Voir la vidéo (MP4)](/media/video/LGVStRamb2007.mp4)
+[Vidéo de la publication d’origine](https://www.freelug.org/IMG/wmv/LGVStRamb2007.wmv)
 
 **St Rambert 2009**
 

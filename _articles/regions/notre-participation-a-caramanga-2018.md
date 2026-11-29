@@ -44,7 +44,7 @@ Mon fils a présenté ses vaisseaux Star Wars.
 
 Et j’ai fait un petit train qui tourne autour avec des Micro Fighters.
 
-[Voir la vidéo (MP4)](/media/video/vid_20180310_115144883.mp4)
+[Vidéo de la publication d’origine](https://www.freelug.org/IMG/mp4/vid_20180310_115144883.mp4)
 
 Pour l’animation MineCraft, nous nous sommes lancés le dimanche matin dans quelques petits défis :
 

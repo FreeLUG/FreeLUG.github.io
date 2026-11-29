@@ -46,7 +46,7 @@ Les participations sont présentées dans l’ordre de réception.
 
 [![](/media/archive/2022/9edb812bccd7254a868c9fdb.webp)](https://www.freelug.org/IMG/jpg/01-07.jpg)
 
-[Voir la vidéo (MP4)](/media/video/01-video.mp4)
+[Vidéo de la publication d’origine](https://www.freelug.org/IMG/mp4/01-video.mp4)
 
 Pour les plus curieux, voici le Making-Of :
 
@@ -64,7 +64,7 @@ Pour les plus curieux, voici le Making-Of :
 
 [![](/media/archive/2022/304e1bdfad524ec97643c2c5.webp)](https://www.freelug.org/IMG/jpg/02-04_personnalise_.jpg)
 
-[Voir la vidéo (MP4)](/media/video/02_-_video.mp4)
+[Vidéo de la publication d’origine](https://www.freelug.org/IMG/mp4/02_-_video.mp4)
 
 * * *
 
@@ -80,7 +80,7 @@ Pour les plus curieux, voici le Making-Of :
 
 [![](/media/archive/2022/cd84c6f5d63a43f3d7e2e971.webp)](https://www.freelug.org/IMG/jpg/03-04_personnalise_.jpg)
 
-[Voir la vidéo (MP4)](/media/video/03-video.mp4)
+[Vidéo de la publication d’origine](https://www.freelug.org/IMG/mp4/03-video.mp4)
 
 * * *
 
