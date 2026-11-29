@@ -24,7 +24,7 @@ Le concours est dont lancé, avec ses délais. On a 4 semaines pour la création
 
 Nous inaugurons en même temps une nouvelle façon de procéder pour les concours qui assure une meilleure visibilité à tous et en même temps une motivation à participer. Apparemment, cela a bien porté ses fruits, avec 19 créations, toutes pleine d’ingéniosité. Dans la galerie avec le liens ci-dessous, vous trouverez toutes les entrées au concours ainsi que les explications de leurs créateurs. Je laisse maintenant la place aux gagnants pour un petit résumé de leur participation.
 
-[Galerie contenant toute les créations](http://photos.freelug.org/main.php/v/FreeLUG/Concours/Noel2012/)
+[Galerie contenant toute les créations](/galeries/e11af9bb0854f45a07c59b27/)
 
 Merci à tous les participants. Les prix seront distribués au plus vite et à bientôt à tous pour un prochain concours.
 
@@ -50,7 +50,7 @@ Merci à Jac et au CA de FreeLUG pour l’organisation de ce concours.
 
 A bientôt
 
-[Galerie photo de ma création](http://photos.freelug.org/main.php/v/ronan/noel+2012/)
+[Galerie photo de ma création](/galeries/457ec11e6e7d2f7fe30f6a4c/)
 
 _Ronan_
 
@@ -74,7 +74,7 @@ Tout ceci est bien entendu piloté par ordinateur, et une tasse de chocolat chau
 
 Voilà, j’ai fabriqué ce petit truc en un jet ce matin, dans un garage glacial en un peu plus de 2 h. Je me suis terriblement amusé à le faire et vais peut-être le conserver un moment !
 
-[Galerie photo de ma création](http://photos.freelug.org/main.php/v/mickbatto/concours+noel/)
+[Galerie photo de ma création](/galeries/34c6a7b2ccf303095cc4b847/)
 
 _Mickbatto_
 
@@ -124,6 +124,6 @@ C’est la première fois que je me lance dans un concours FreeLUG, franchement 
 
 Alors la prochaine fois qu’un concours débarque, n’hésitez pas foncez. Après tout l’essentiel est de participer et de s’amuser avec nos petites briques !
 
-[Galerie photo de ma création](http://photos.freelug.org/main.php/v/bordolego/Concours+noel/)
+[Galerie photo de ma création](/galeries/e5e704ff6ab05321c5f09cea/)
 
 _Christophe « Bordolego »_

@@ -48,7 +48,7 @@ Avec ce mode d’attribution de points, le vainqueur est celui qui à le moins d
 
 En cas d’égalité c’est la photo ayant obtenu le plus de 1er, 2éme... places qui l’emporte.
 
-[Galerie des photos](http://photos.freelug.org/main.php/v/FreeLUG/Concours/BobaFett/PhotoDeClasse/)
+[Galerie des photos](/galeries/1b4e3c6e8d7c5d64a9cd0aa5/)
 
 ## Résultat
 

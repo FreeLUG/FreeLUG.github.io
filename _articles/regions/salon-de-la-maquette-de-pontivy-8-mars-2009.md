@@ -39,6 +39,6 @@ Pour clore la journée, le salon m’a offert une médaille de la ville de Ponti
 
 Prochain salon, 28 et 29 mars 2009 à Pont-Péan prés de Rennes (voie express de Nantes à Rennes ).
 
-[Galerie de photos sous le soleil](http://photos.freelug.org/main.php/v/barr__/expositions/2009/Pontivy2009/)
+[Galerie de photos sous le soleil](/galeries/b16619042a5bf609ffc027cc/)
 
 jean marc de Morlaix

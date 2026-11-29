@@ -107,4 +107,4 @@ J’ai monté le deuxième modèle de la boite du van, avec mes pièces. A part 
 
 Ce fut un moment agréable à passer avec mes filles. Il a fallu prendre des pauses, mais c’est tout à fait normal. On se rend compte aussi de l’évolution des sets. Il y a plus de possibilités de jeux avec le van. Les deux boites n’ont pas le même nombre de pièces et n’ont pas le même thème, mais on sent tout de même l’évolution.
 
-[Toutes les photos ici](https://photos.freelug.org/main.php/v/JAC/review/Creator/31009-79/)
+[Toutes les photos ici](/galeries/927d6ec591a727db854622dd/)

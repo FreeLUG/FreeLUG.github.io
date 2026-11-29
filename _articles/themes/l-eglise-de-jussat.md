@@ -41,4 +41,4 @@ J’ai pu la mettre en place sur quelques expositions, lors de la reproduction d
 
 [![](/media/archive/2014/f33783693bcb29d507c896a1.webp)](/media/archive/2014/original-98fb86dfe3db7f71a710b140.webp)
 
-[Photo de l’église en briques LEGO](http://photos.freelug.org/main.php/v/JAC/MOC/Batiment/Medieval/Eglise2Jussat/)
+[Photo de l’église en briques LEGO](/galeries/268c98f326de04d80a56a350/)

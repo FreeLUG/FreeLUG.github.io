@@ -157,8 +157,8 @@ Quelques heures de boulot, une nuit agitée sur place, encore quelques heures de
 Et puis les échanges avec les gens, leurs questions sur notre passion : depuis quand ? Combien de temps passé ? Combien de pièces ? Quel budget ? Et parfois des questions plus pratiques, surtout de la part des mamans : où rangez-vous tout ça ? Comment faites-vous la poussière ? Et votre femme ?! Bref, un vrai bonheur de partager et d’échanger pendant ces deux jours ! Et des rencontres très sympas avec les autres exposants. On n’a pas arrêté, on est rentré fatigués mais vivement la prochaine édition ! C’est un drôle de virus mais une fois qu’on l’a attrapé, difficile de s’en débarrasser (d’ailleurs qui voudrait s’en débarrasser ?).
 
 Voici pour finir quelques photos sur les liens suivants :  
-**–** [ma présentation](http://photos.freelug.org/main.php/v/RIGO/Expo+Fans+de+Briques+LEGO+Talence+2012/)  
-**–** [celles des autres exposants](http://photos.freelug.org/main.php/v/RIGO/Expo+Fans+de+Briques+LEGO+Talence+2012_001/)
+**–** [ma présentation](/galeries/310c9e712e7583591eaf7456/)  
+**–** [celles des autres exposants](/galeries/a49c76976e1386475d6cb64f/)
 
 Rendez-vous donc début décembre à Talence pour la 2ème édition !
 

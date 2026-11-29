@@ -68,4 +68,4 @@ Pour ce premier MOC, qui m’a prit quelques heures, le camion a connu différen
 
 Mais le principal, et c’est ça le plus important, c’est que je me suis amusé comme un gosse (et avec les gosses).
 
-[Galerie photos](http://photos.freelug.org/main.php/v/Timivox/)
+[Galerie photos](/galeries/8813e515bc90fc2d5be62f27/)

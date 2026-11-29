@@ -28,5 +28,5 @@ Liens :
 **–** [Exposition à la Nef des Jouets à Soultz (68)](/articles/exposition-a-la-nef-des-jouets-a-soultz-68/)  
 **–** [Expo à la Nef des Jouets à Soultz (68), Suite...](/articles/expo-a-la-nef-des-jouets-a-soultz-68-suite/)  
 **–** [Exposition à la Nef des Jouets à Soultz (68), Prolongation...](/articles/exposition-a-la-nef-des-jouets-a-soultz-68-prolongation/)  
-**–** [Galerie photos](http://photos.freelug.org/main.php/v/samrotule/nef_jouet_2006/)  
+**–** [Galerie photos](/galeries/b9759ffb575640a2438b3f3e/)  
 **–** [Musée d’alsace](http://www.musees-alsace.org/Pages/Fiche.php?Type=Manif&NumMusee=269000583)

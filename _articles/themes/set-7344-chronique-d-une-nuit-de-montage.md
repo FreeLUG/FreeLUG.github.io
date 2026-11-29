@@ -87,4 +87,4 @@ Voilà, je vais me coucher maintenant, à vous de jouer ....
 
 ## Liens
 
-le reste des photos : [http://photos.freelug.org/main.php/...](http://photos.freelug.org/main.php/v/Gyclore/Sets/7344/)
+le reste des photos : [http://photos.freelug.org/main.php/...](/galeries/d9d549de71d384118c1ea6c0/)

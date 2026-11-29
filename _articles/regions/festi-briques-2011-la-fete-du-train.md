@@ -28,7 +28,7 @@ Le fait de se regrouper sur un seul layout doit aussi permettre que chacun puiss
 
 **Vue générale du layout**
 
-Voir détails : [Layout FestiBriques](http://photos.freelug.org/main.php/v/dhuot/Expo/festi2011/)
+Voir détails : [Layout FestiBriques](/galeries/170189dec4f596f1b027d522/)
 
 La zone FreeLUG (surface pour exposition derrière la LGV) est coordonnée par CDHD/Denis.
 

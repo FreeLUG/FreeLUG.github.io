@@ -32,7 +32,7 @@ Une photo de mon diorama :
 [![](/media/archive/2018/8d2085191553a9cde638f08e.webp)](/media/archive/2018/original-5ee8c0a87894180156bc53f1.webp)
 
 Ma galerie :  
-[Conventions SW et SF 2018](https://photos.freelug.org/main.php/v/JAC/Exposition/2018/generationSW/)
+[Conventions SW et SF 2018](/galeries/2df65eaf368d94395f04997c/)
 
 Jac
 

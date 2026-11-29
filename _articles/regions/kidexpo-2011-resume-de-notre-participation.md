@@ -86,5 +86,5 @@ Encore un grand merci à Jean-Claude pour avoir ramené tout cela.
 
 ## Galeries photos
 
-**–** [Galerie d’Erik](http://photos.freelug.org/main.php/v/brickerik/expositions/2011/Kidexpo/)  
-**–** [Photos de la tour par DenisL](http://photos.freelug.org/main.php/v/dlaurencon/Expo/Kidexpo+2011/)
+**–** [Galerie d’Erik](/galeries/68f6e870f3d946fa93d040b7/)  
+**–** [Photos de la tour par DenisL](/galeries/567b4928f045d13a842906f6/)

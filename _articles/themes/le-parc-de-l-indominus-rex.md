@@ -46,4 +46,4 @@ Je me suis posé plein de questions sur la réussite de mon projet car je savais
 
 En exposition, je n’ai pas pu prendre le temps de faire de belles photos. Il y avait du monde, et je préférais échanger et discuter avec le public. J’ai donc remonté tout le diorama chez moi.  
 J’ai sélectionné mes meilleurs clichés :  
-\[[https://photos.freelug.org/main.php/v/JAC/MOC/Diorama/IndominusPark/](https://photos.freelug.org/main.php/v/JAC/MOC/Diorama/IndominusPark/)\]
+\[[/galeries/12720eed87c056ac6b622883/](/galeries/12720eed87c056ac6b622883/)\]

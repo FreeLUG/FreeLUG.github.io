@@ -16,7 +16,7 @@ Je vous laisse découvrir de petites modifications de ce modèle rallongé par r
 
 ![](/media/archive/2003/a3d4cc2113dfb5fef6c0557c.webp)
 
-Sur le toit, on retrouve le panneau publicitaire ou vous pourrez aposer des [autocollants "maison".](http://photos.freelug.org/main.php/v/6studs/BI/album49/)
+Sur le toit, on retrouve le panneau publicitaire ou vous pourrez aposer des [autocollants "maison".](/galeries/d9d00787a43c23e9ddd5caea/)
 
 Vous retrouverez aussi le fichier MLCad zippée de ce modèle :
 

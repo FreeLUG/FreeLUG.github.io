@@ -37,11 +37,11 @@ L’ambiance était très sympathique. Le site recelait multiples choses à déc
 
 Merci à Monsieur Roussel, pour la prise de contact. Et grand merci à vous, les participants, pour présenter à nouveau un très beau réseau.
 
-[Galerie de JAC](http://photos.freelug.org/main.php/v/JAC/Exposition/Expositions2009/Miramas-2009/)
+[Galerie de JAC](/galeries/29d8267a791d77827da710d1/)
 
-[Galerie de Pierrick](http://photos.freelug.org/main.php/v/-PZ/Exposition/miramas09/)
+[Galerie de Pierrick](/galeries/546f11b36a6c0d37d91da63b/)
 
-[Galerie de Guss](http://photos.freelug.org/main.php/v/guss/evenements/Miramas2009/)
+[Galerie de Guss](/galeries/f91919a75912a47c7f5f2618/)
 
 Et une petite vidéo...
 

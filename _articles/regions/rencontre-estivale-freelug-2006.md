@@ -143,7 +143,7 @@ En fonction de vos inscriptions sur le wiki, un plan d’occupation de la salle 
 
 Pour le moment, nous ne savons pas de combien de tables nous pouvons bénéficier (p’tet 0).
 
-Les photos de la salle et des environs sont visibles [ici](http://photos.freelug.org/main.php/v/FreeLUG/Evennements/ref2006/)
+Les photos de la salle et des environs sont visibles [ici](/galeries/c21f39b82693e14f90d2334b/)
 
 **Menus**
 

@@ -107,4 +107,4 @@ Dernière précision : Que veulent les Alfreds ? Et bien tout simplement régn
 Comment se fabrique l’Alfred
 
 **–** [Résumé du week-end dans le Gard des 6 et 7 septembre 2008](/articles/resume-du-week-end-dans-le-gard-des-6-et-7-septembre-2008/)  
-**–** [Galerie de photos d’Alfreds](http://photos.freelug.org/main.php/v/-PZ/moc/alfred/)
+**–** [Galerie de photos d’Alfreds](/galeries/2ca741785bd589c2249b5518/)

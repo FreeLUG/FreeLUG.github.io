@@ -157,5 +157,5 @@ Pour plus de photos :
 **–** [Photos de Didier](http://gallery.freelug.org/main.php/v/La-Gallerie-de-qdm/Expositions/2007-La+Ville+du+Bois/)  
 **–** [Photos de Sébastien](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=285995)  
 **–** [Photos de Jérémy](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=286494)  
-**–** [Photos de Denis](http://photos.freelug.org/main.php/v/dlaurencon/LVDB+2007/)  
-**–** [Photos de Philo](http://photos.freelug.org/main.php/v/philo/lvdb2007/)
+**–** [Photos de Denis](/galeries/da045c2c83f2832f2198d081/)  
+**–** [Photos de Philo](/galeries/11069f0ae047cb93aab05415/)

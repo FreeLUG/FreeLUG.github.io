@@ -115,8 +115,8 @@ _Didier_
 
 ## Galeries de photos
 
-**–** [Galerie de JérômeJAC](http://photos.freelug.org/main.php/v/JAC/Exposition/Estivareilles-2008/)  
-**–** [Galerie de Didier/6Studs](http://photos.freelug.org/main.php/v/6studs/estivareilles08/)  
-**–** [Galerie de Pierre Laurenge/PierroLego](http://photos.freelug.org/main.php/v/pierrel/exposition/estivareilles08/)  
-**–** [Galerie de Pierre Charles/TriboLego](http://photos.freelug.org/main.php/v/Pierre_13/Estivareilles+2008/)  
-**–** [Galerie de Pierrick/PZ](http://photos.freelug.org/main.php/v/-PZ/Exposition/Estivareilles/)
+**–** [Galerie de JérômeJAC](/galeries/98ffb28f707e835791043256/)  
+**–** [Galerie de Didier/6Studs](/galeries/6a6e382f2b331991a42c42ca/)  
+**–** [Galerie de Pierre Laurenge/PierroLego](/galeries/66b3573d16c181091c49927d/)  
+**–** [Galerie de Pierre Charles/TriboLego](/galeries/4de4cdf8876dae9c2719a593/)  
+**–** [Galerie de Pierrick/PZ](/galeries/3054e602690c1a1ffb24e4ad/)

@@ -234,7 +234,7 @@ Les courbes larges, plus adaptées aux trains en 8 sont en configuration C-D-C-D
 
 La zone colorée représente la zone concernée par le gabarit en courbe.
 
-L’encombrement actuel en courbe étroite est fixé par rapport à la [Z6300 d’Erik.](https://photos.freelug.org/main.php/v/brickerik/Moc/trains/Z6300/)
+L’encombrement actuel en courbe étroite est fixé par rapport à la [Z6300 d’Erik.](/galeries/9a44ea741e1649ad7ca23e04/)
 
 **Débordement intérieur**
 

@@ -56,4 +56,4 @@ Journée agréable, merci à tous !
 
 Galerie photos
 
-[JAC](http://photos.freelug.org/main.php/v/JAC/AfolDays/2014-02-01/)
+[JAC](/galeries/9fc5145ad53869c98c99264e/)

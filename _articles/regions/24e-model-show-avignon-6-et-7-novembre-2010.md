@@ -70,5 +70,5 @@ _Pierre L./Pierrolego_
 
 ## Galerie des photos
 
-**–** [JAC](http://photos.freelug.org/main.php/v/JAC/Exposition/Expositions2010/24eModelShow/)  
-**–** [Pierrolego](http://photos.freelug.org/main.php/v/pierrel/exposition/2010/avignon2010/)
+**–** [JAC](/galeries/e703b1f48abe78841821028d/)  
+**–** [Pierrolego](/galeries/16609902739f4ba0f67e5a2f/)

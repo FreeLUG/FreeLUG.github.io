@@ -147,4 +147,4 @@ _Didier/Sixtuds_
 
 ## Galerie photos
 
-**–** [Photos de Jac](http://photos.freelug.org/main.php/v/JAC/Exposition/Expositions2010/SoireeIndian/)
+**–** [Photos de Jac](/galeries/8df9cfbcee219b410582a0a5/)

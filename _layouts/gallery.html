@@ -1,0 +1,52 @@
+---
+layout: default
+---
+<div class="container">
+  {% include breadcrumbs.html %}
+  <header class="page-heading">
+    <p class="eyebrow">Les photos de l’histoire de FreeLUG</p>
+    <h1>{{ page.title | escape }}</h1>
+    <div class="editorial">{{ content }}</div>
+    {% if page.url != '/galeries/' %}<a class="text-link" href="{{ '/galeries/' | relative_url }}">Tous les albums repris</a>{% endif %}
+  </header>
+
+  {% if page.children.size > 0 %}
+  <section class="archive-section" aria-labelledby="titre-albums">
+    <h2 id="titre-albums">Les albums</h2>
+    <div class="category-grid">
+      {% for album in page.children %}
+      <article class="card">
+        <h3><a href="{{ album.url | relative_url | escape_once }}">{{ album.title | escape }}</a></h3>
+      </article>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+
+  {% if page.photos.size > 0 %}
+  <section class="archive-section" aria-labelledby="titre-photos">
+    <h2 id="titre-photos">Les photos <span class="article-count">({{ page.photos.size }})</span></h2>
+    <div class="category-grid gallery-grid">
+      {% for photo in page.photos %}
+      <figure class="card">
+        <a href="{{ photo.image | relative_url | escape_once }}">
+          <img src="{{ photo.image | relative_url | escape_once }}" alt="{{ photo.title | escape }}" width="{{ photo.width }}" height="{{ photo.height }}" loading="lazy" decoding="async">
+        </a>
+        <figcaption>{{ photo.title | escape }}</figcaption>
+      </figure>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+
+  {% if page.articles.size > 0 %}
+  <section class="archive-section" aria-labelledby="titre-publications">
+    <h2 id="titre-publications">Les pages associées</h2>
+    <ul>
+      {% for article in page.articles %}
+      <li><a href="{{ article.url | relative_url | escape_once }}">{{ article.title | escape }}</a></li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+</div>

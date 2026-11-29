@@ -29,4 +29,4 @@ Tout les week-ends, Jérôme animait les trains et laissait les enfants les comm
 Des ateliers pour les enfants ont été organisés le mercredi par Brigitte et la responsable des animations, Mme Daure.
 
 **–** [Galerie de brigitte](http://photos.freelug.org/main.php/v/EURY/la+glacerie/)  
-[Galerie de Jerome](http://photos.freelug.org/main.php/v/Jerominus/LaGlacerie2011/)
+[Galerie de Jerome](/galeries/f5e06ed9221d093b7bca54a8/)

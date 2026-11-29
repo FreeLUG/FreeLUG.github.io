@@ -47,7 +47,7 @@ Voilà un set qui se monte facilement et qui ravira les amateurs de mangas, seul
 
 C’est tout, à vous de jouer maintenant.
 
-Le [reste des photos](http://photos.freelug.org/v/Gyclore/Sets/7701) sur la galerie.
+Le [reste des photos](/galeries/67f83129ccb19bfd93659395/) sur la galerie.
 
 ## Fiche technique
 

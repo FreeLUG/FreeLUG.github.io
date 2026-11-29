@@ -27,6 +27,6 @@ Le dinosaure Creator a quant à lui remporté du succès et effrayé les plus je
 
 Merci à Jean-Louis d’être passé nous dire coucou, à Saïd le stagiaire dévoué qui était là pour nous aider (et notamment tenir le stand pendant la pause déjeuner) et bien sûr à toute l’équipe du MaxiToys pour l’accueil et les bons moments de plaisanterie.
 
-[Photos de la journée](http://photos.freelug.org/main.php/v/brickerik/expositions/2007/maxitoys2007/)
+[Photos de la journée](/galeries/38150c15718054380e0ce92c/)
 
 Amis FreeLUGiens, si vous êtes dans le coin, n’hésitez pas à passer, vous y serez les bienvenus.

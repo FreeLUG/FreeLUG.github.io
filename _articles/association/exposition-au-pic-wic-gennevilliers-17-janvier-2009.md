@@ -31,4 +31,4 @@ Encore merci à tout notre public et à très bientôt
 
 [![](/media/archive/2009/76a5fcbf79570c2080d1eae7.webp)](/media/archive/2009/original-03400be2264821d20f4d62ce.webp)
 
-[Galerie de Tof](http://photos.freelug.org/main.php/v/Tof92/expo+pic+wic+gennevilliers+le+17+janvier+2009/)
+[Galerie de Tof](/galeries/2bbd56e350b0ae9b4b454e45/)

@@ -11,7 +11,7 @@ source_url: "https://www.freelug.org/spip.php?article871"
 
 Compte-rendu de l’Assemblée Générale du 21 février 2009
 
-La présentation dans sa version corrigée faite pendant l’Assemblée Générale est disponible dans la galerie FreeLUG : [http://photos.freelug.org/main.php/...](http://photos.freelug.org/main.php/v/FreeLUG/Documents/AG2009/)
+La présentation dans sa version corrigée faite pendant l’Assemblée Générale est disponible dans la galerie FreeLUG : [http://photos.freelug.org/main.php/...](/galeries/c21dbd2c0125600a9ac94280/)
 
 ## Ordre du jour
 

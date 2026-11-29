@@ -111,6 +111,6 @@ _Pierre L./Pierrolego_
 
 ## Galerie photos
 
-**–** [JAC](http://photos.freelug.org/main.php/v/JAC/Exposition/Expositions2011/SW-Cusset/)  
-**–** [Laurent](http://photos.freelug.org/main.php/v/LaurentT/Expositions/Cusset2011/)  
+**–** [JAC](/galeries/8d28c77badf43e96ce16373d/)  
+**–** [Laurent](/galeries/e85fdf805cb94ea100d23324/)  
 **–** [Pierrolego](http://photos.freelug.org/main.php/v/pierrel/exposition/2011/cusset2011/)

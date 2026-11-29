@@ -195,13 +195,13 @@ Dans les détails divers, nous noterons :
 
 ## Galeries photos
 
-**–** [Galerie d’Erik](http://photos.freelug.org/main.php/v/brickerik/expositions/2009/LW2009/)  
-**–** [Galerie d’Eric](http://photos.freelug.org/main.php/v/f1tvf/expositions/lw2009/)  
-**–** [Galerie de PierreL](http://photos.freelug.org/main.php/v/pierrel/exposition/2009/LEGOWorld+2009/)
+**–** [Galerie d’Erik](/galeries/d7b4b1107269a6b6d1b4ab56/)  
+**–** [Galerie d’Eric](/galeries/2f2e3666ef37dbfbf3a2b7ec/)  
+**–** [Galerie de PierreL](/galeries/f18bf43bd9d1329aed97e2f7/)
 
 ## Epilogue
 
-Comme si six jours de LEGO à plein temps ne suffisaient pas, nous avons fait une halte sur le chemin du retour au [Picwic de Lomme qui organisait avec LEGO 4 jours de fête](http://photos.freelug.org/main.php/v/f1tvf/expositions/lomme/). Et voilà encore quelques achats supplémentaires...
+Comme si six jours de LEGO à plein temps ne suffisaient pas, nous avons fait une halte sur le chemin du retour au [Picwic de Lomme qui organisait avec LEGO 4 jours de fête](/galeries/fe7b88fe17bd48786e81faec/). Et voilà encore quelques achats supplémentaires...
 
 Nous avons également planifié en route l’heure d’arrivée afin que Gilles puisse récupérer les tables pour l’exposition de la Ville du Bois. Fort heureusement, car le pauvre Jérémy n’avait plus la place dans sa voiture pour tout reprendre.
 

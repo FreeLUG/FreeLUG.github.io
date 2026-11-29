@@ -69,6 +69,6 @@ Merci à vous pour le suivi de ces quatre articles, bien étalés dans le temps 
 
 ## Galerie photos
 
-**–** [La gare en briques LEGO](http://photos.freelug.org/main.php/v/JAC/MOC/Train/Fayologes/),  
+**–** [La gare en briques LEGO](/galeries/6b21a266673d371935608558/),  
 **–** [Fay aux Loges](http://fr.wikipedia.org/wiki/Fay-aux-Loges),  
 **–** [Les signaux mécaniques français](http://www.carreweb.fr/european-railway-signalling-server/stfr/smfr_fr.html).

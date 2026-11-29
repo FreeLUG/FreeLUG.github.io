@@ -85,4 +85,4 @@ Et puis tant que j’y étais, je me suis aussi lancé dans une version moto.
 
 ![](/media/archive/2015/66a03864990e4b3654b99f79.webp)
 
-[Galerie pour plus de photos](http://photos.freelug.org/main.php/v/JAC/review/60012/)
+[Galerie pour plus de photos](/galeries/e4acba308c43dfedca77dd84/)

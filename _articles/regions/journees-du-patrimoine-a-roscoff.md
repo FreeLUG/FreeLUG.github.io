@@ -31,6 +31,6 @@ Idem pour le dimanche.
 J’ai rencontré Mr le Maire, l’adjointe au maire chargée de la culture et des responsables, félicitations au passage.  
 Dimanche soir, démontage et retour avec pleins de souvenirs.
 
-[Galerie de photos](http://photos.freelug.org/main.php/v/barr__/expositions/2010/roscoff/)
+[Galerie de photos](/galeries/5ce7060df0253d4aed902640/)
 
 _Votre serviteur breton_

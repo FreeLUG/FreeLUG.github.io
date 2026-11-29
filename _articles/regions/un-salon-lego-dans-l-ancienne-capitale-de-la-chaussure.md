@@ -236,8 +236,8 @@ _Dominick_
 ## Galeries photos
 
 **–** [Galerie de Brigitte](http://photos.freelug.org/main.php/v/EURY/EXPO/)  
-**–** [Galerie de Ghislain](http://photos.freelug.org/main.php/v/Dagobot/expo_cholet_2009/)  
-**–** [Galerie de Daniela et Sylvain](http://photos.freelug.org/main.php/v/Daniela+et+Sylv1/Expositions/Cholet+2009/)  
-**–** [Galerie de DenisL](http://photos.freelug.org/main.php/v/dlaurencon/Expo/cholet2009/)  
-**–** [Galerie de Jean-Marc](http://photos.freelug.org/main.php/v/barr__/expositions/2009/cholet2009/)  
+**–** [Galerie de Ghislain](/galeries/2081842f34bd961a0baaa1b0/)  
+**–** [Galerie de Daniela et Sylvain](/galeries/6f756d2cc54ba0dd494a5d03/)  
+**–** [Galerie de DenisL](/galeries/772c00842090ac6ec3888873/)  
+**–** [Galerie de Jean-Marc](/galeries/58601c4cf51557c07205a089/)  
 **–** [Topic sur Legopirate](http://www.legopirate.fr/forum/phpBB3/viewtopic.php?f=33&t=5025)

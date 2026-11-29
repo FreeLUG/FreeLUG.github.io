@@ -13,7 +13,7 @@ Il y a 2 ans, un pique-nique avait eu lieu en août sur Paris.
 
 Je vous propose de refaire la même chose pour le 15 août 2009 au Parc André Citroën.
 
-[Photos du petit pique-nique en 2007](http://photos.freelug.org/main.php/v/FreeLUG/Evennements/PiqueNique2007/)
+[Photos du petit pique-nique en 2007](/galeries/ef4c866f3342551cf42509ce/)
 
 Rendez-vous vers midi, au pied du ballon _Air de Paris_. Pour les retardataires, il faudra faire le tour du parc pour nous retrouver :)
 

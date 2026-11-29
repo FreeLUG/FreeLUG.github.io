@@ -55,7 +55,7 @@ Dans l’ordre :
 
 Le public était ébahi devant les délires de nos trains, les collègues des réseaux HO se sont amusés devant de telles prouesses...
 
-[La galerie des photos](http://photos.freelug.org/main.php/v/samrotule/plosheim2007/).
+[La galerie des photos](/galeries/a416dba6c3ef82e95f191456/).
 
 Voilà, c’est déjà fini.. Heu, j’allais oublier le 3ème défi :(
 

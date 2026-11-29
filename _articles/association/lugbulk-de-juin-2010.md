@@ -65,4 +65,4 @@ Retour à la maison à 01h30 du matin, restaurant oblige.
 
 Merci aux parents d’Erik pour l’accueil, et le stockage du bulk et du reste.
 
-[Quelques photos supplémentaires](http://photos.freelug.org/main.php/v/FreeLUG/Promotions_speciales/lugbulk2010_06/)
+[Quelques photos supplémentaires](/galeries/3b75cc20066b9fad000e7511/)

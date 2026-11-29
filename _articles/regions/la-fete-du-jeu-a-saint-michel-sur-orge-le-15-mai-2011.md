@@ -32,7 +32,7 @@ Comme toujours avec ce type d’activité, le démarrage est un peu dur, mais gr
 
 Nous avions aussi la concurrence d’autres activité : murs d’escalade, structure gonflable et jeux divers. Nous n’avons malheureusement pas pu essayer et pas vu toutes les activités proposées.
 
-Les enfants ont réussi à finir la fusée vers 18H15 (fin de la manifestation à 19H00), une adresse internet a été donnée pour pouvoir voir le [résultat final](http://photos.freelug.org/main.php/v/gmifr/FUSEE/STMichel2011/) :
+Les enfants ont réussi à finir la fusée vers 18H15 (fin de la manifestation à 19H00), une adresse internet a été donnée pour pouvoir voir le [résultat final](/galeries/3f718a25c05f1dfdc5c7f9f9/) :
 
 ![](/media/archive/2011/9ee592b66198dc0f7ec80e0e.webp)
 
@@ -46,4 +46,4 @@ Merci aux organisateurs, pour l’accueil, l’aide et les repas du midi, tous c
 
 Les liens :  
 **–** [Présentation de la manifestation du site de Saint-Michel-sur-Orge](http://saintmichelsurorge.fr/actualites-mairie/555)  
-**–** [Photos de Thaaz](http://photos.freelug.org/main.php/v/gmifr/FUSEE/STMichel2011/)
+**–** [Photos de Thaaz](/galeries/3f718a25c05f1dfdc5c7f9f9/)

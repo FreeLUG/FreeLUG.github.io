@@ -53,8 +53,8 @@ Je tiens à tous vous remercier, sans citer nommément pour être sûr de n’ou
 Merci encore.  
 _Brigitte_
 
-**–** [Photos de Brigitte](http://photos.freelug.org/main.php/v/EURY/EXPO+DLB/)  
-**–** [Revue de presse](http://photos.freelug.org/main.php/v/EURY/presse_002/)  
+**–** [Photos de Brigitte](/galeries/fc5cde275a44189cf90ee472/)  
+**–** [Revue de presse](/galeries/a99e5fd5a6ea239d956e5435/)  
 **–** [Revue de presse](http://photos.freelug.org/main.php/v/EURY/presse_001/)
 
 * * *
@@ -106,7 +106,7 @@ Merci à Brigitte et Alain pour la ballade dans les environs.
 
 _Jean-Marc_
 
-[Photos de Jean-Marc](http://photos.freelug.org/main.php/v/barr__/expositions/2012/donville/)
+[Photos de Jean-Marc](/galeries/181a9d8d193785d9922cae5d/)
 
 * * *
 
@@ -130,16 +130,16 @@ Un grand merci donc à l’office de tourisme que nous avons enfin pu rencontrer
 
 _LaurentB&Bruno_
 
-[Photos de Laurent](http://photos.freelug.org/main.php/v/Laurent+B/Donville/)
+[Photos de Laurent](/galeries/b41785d7eea260824fae8192/)
 
 * * *
 
 ## Tous les autres liens photos
 
 **–** [Thierry](http://www.fanabriques.fr/accueil.php?action=articles&catid=2&artid=299)  
-**–** [Annie et Philo](http://photos.freelug.org/main.php/v/philo/DLB2012/)  
+**–** [Annie et Philo](/galeries/23ebaba129714f9d074550fe/)  
 **–** [Hélène et Myrtille](http://www.flickr.com/photos/myrtille14/sets/72157631271731200/)  
 **–** [Dominick](http://www.flickr.com/photos/dominickollivier/7824768762/in/photostream)  
-**–** [Gilles](http://photos.freelug.org/main.php/v/FIRE+GARDEN/donville+2012/)  
-**–** [Jérome](http://photos.freelug.org/main.php/v/Jerominus/expodlb2012/)  
+**–** [Gilles](/galeries/759a7baa693bc39af8138772/)  
+**–** [Jérome](/galeries/eb96482c6351d5ea5ffef391/)  
 **–** [Vincent](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=513621)

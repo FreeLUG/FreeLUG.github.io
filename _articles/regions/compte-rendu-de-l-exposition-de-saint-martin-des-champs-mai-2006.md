@@ -41,6 +41,6 @@ Pour Toulouse, le train + ferry sera de retour dans sa forme définitive (j’es
 
 Prochain rendez-vous du salon de Saint-Martin en 2008.
 
-[La galerie photos complète](http://photos.freelug.org/main.php/v/barr__/)
+[La galerie photos complète](/galeries/b1c9b50f935ff65ad053d9e9/)
 
 Jean-Marc

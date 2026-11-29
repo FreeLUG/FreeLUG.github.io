@@ -31,4 +31,4 @@ Le thème de la Briqu’Expo à venir étant "les héros", il est fort à parier
 
 Rendez-vous les 14-15 septembre 2013 au même endroit mais cette fois avec une surface dédiée à nos chères briques de 800m² !
 
-[Plus de photos](http://photos.freelug.org/main.php/v/yannoch06/Expositions/2012+-+Forum+des+Associations+Diemoz/).
+[Plus de photos](/galeries/9c415111023ee145279f5f79/).

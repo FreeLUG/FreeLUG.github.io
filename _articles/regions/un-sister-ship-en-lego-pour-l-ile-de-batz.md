@@ -36,4 +36,4 @@ Un service après vente est toutefois prévu, sait-on jamais quand c’est du LE
 Signé le papa de la barge,  
 Jean-Marc, architecte naval en LEGO
 
-[Galerie de photos](http://photos.freelug.org/main.php/v/barr__/creations/barge_ile_batz/)
+[Galerie de photos](/galeries/78b198e992a202457741f5c0/)

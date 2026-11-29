@@ -36,4 +36,4 @@ Quelques souvenirs échangés avec Saroux qui était passé à Diemoz et une bon
 Bref une petite exposition sympathique qui a fait du bien, accueil chaleureux et bonne nuit de repos dans la salle malgré les ronfleurs.
 
 Toutes les photos sont visibles en suivant ce lien :  
-[https://photos.freelug.org/main.php/v/JAC/Exposition/2021/Babelbrique/](https://photos.freelug.org/main.php/v/JAC/Exposition/2021/Babelbrique/)
+[/galeries/5486c5b303b7c09cacdc6567/](/galeries/5486c5b303b7c09cacdc6567/)

@@ -25,6 +25,6 @@ Qui dit Saint-Lô, dit Famille EURY (Alain et Brigitte), figures emblématiques 
 
 En conclusion, un salon très plaisant et sympathique à voir malgré une fréquentation faible (620 entrées), une rencontre toujours aussi chaleureuse avec nos amis adhérents de Saint-Lô.
 
-[Galerie photos](http://photos.freelug.org/main.php/v/barr__/expositions/2009/SaintLo/)
+[Galerie photos](/galeries/2e69c64793d373d4270e0272/)
 
 Jean-Marc de MORLAIX

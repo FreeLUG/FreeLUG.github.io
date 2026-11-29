@@ -103,7 +103,7 @@ La commande des séries 5 est en cours. La vente des doubles des séries précé
 
 ## Concours de créations
 
-Il y a eu 13 participants au [concours sur les "personnages célèbres"](http://photos.freelug.org/main.php/v/FreeLUG/Concours/BobaFett/PersonnagesCelebres/). Le vote pour désigner un vainqueur est en cours.
+Il y a eu 13 participants au [concours sur les "personnages célèbres"](/galeries/0a5f87dfafc0da657f8c5b2e/). Le vote pour désigner un vainqueur est en cours.
 
 ## Évolution des sites
 

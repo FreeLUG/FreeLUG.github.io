@@ -57,4 +57,4 @@ Je remercie également les membres de l’équipe municipale d’Angerville pour
 
 Chapeau à tous et à bientôt, vraisemblablement pour Orléans 2010.
 
-[Photos de l’événement.](http://photos.freelug.org/main.php/v/La-Gallerie-de-qdm/Expositions/2009-Angerville/)
+[Photos de l’événement.](/galeries/a395fe1eea8cca410e3b6dfe/)

@@ -19,5 +19,5 @@ Placé à coté du stand de Dany, ce fût l’occasion de discussions, d’écha
 
 Le stand de Dany est en arrière-plan.
 
-[Les photos de l’exposition sont visibles ici](http://photos.freelug.org/main.php/v/samrotule/haguenau2007/).  
+[Les photos de l’exposition sont visibles ici](/galeries/3ca316bfe04e6def43c0102d/).  
 Merci à Nicolas pour les photos. Quelle idée d’aller à une exposition sans appareil-photo !

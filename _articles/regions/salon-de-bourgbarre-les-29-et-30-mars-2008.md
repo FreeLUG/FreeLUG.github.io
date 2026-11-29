@@ -37,6 +37,6 @@ FanaBriques fin juin.
 
 Aux bretons qui me lisent, je reste à votre disposition pour toute information concernant un salon cité ci-dessus proche de chez vous.
 
-[La galerie de photos](http://photos.freelug.org/main.php/v/barr__/expositions/bourgbarre2008/)
+[La galerie de photos](/galeries/77d9eba091c5eae46e38019d/)
 
 Jean-Marc le légoman breton circus

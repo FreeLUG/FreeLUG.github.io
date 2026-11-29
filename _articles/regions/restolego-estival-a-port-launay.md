@@ -25,7 +25,7 @@ Xavier nous a fait une démonstration de Techball.
 
 En conclusion, les convives m’ont demandé de renouveler ces rencontres plus souvent.
 
-[Quelques photos](http://photos.freelug.org/main.php/v/barr__/rencontres/Restolego_aout2009/)
+[Quelques photos](/galeries/17208a1a4c0903014f7a3c18/)
 
 _Jean-Marc_
 

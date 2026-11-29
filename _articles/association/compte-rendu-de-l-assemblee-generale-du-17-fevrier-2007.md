@@ -11,7 +11,7 @@ source_url: "https://www.freelug.org/spip.php?article580"
 
 Compte-rendu de l’Assemblée Générale du 17 Février 2007
 
-_La présentation faite pendant l’Assemblée Générale est disponible dans la galerie FreeLUG : [http://photos.freelug.org/main.php/...](http://photos.freelug.org/main.php/v/FreeLUG/Documents/AG2007/)._
+_La présentation faite pendant l’Assemblée Générale est disponible dans la galerie FreeLUG : [http://photos.freelug.org/main.php/...](/galeries/752f23a76ef10bba5232faf5/)._
 
 ## Ordre du jour
 

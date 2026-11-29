@@ -38,6 +38,6 @@ Pour 2012, comme Laurent est absent , je pr√©senterai un nouveau diorama marin √
 
 ......FLASH...............
 
-[Galerie photos](http://photos.freelug.org/main.php/v/barr__/expositions/2011/crozon/)
+[Galerie photos](/galeries/ca9138fe2fb3d1556f6d9c30/)
 
 _Jean-Marc_

@@ -39,7 +39,7 @@ Enfin un dernier point qui peut avoir toute son importance, l’association poss
 **–** **Quels outils peuvent faciliter l’élaboration ?**  
 Comme dit plus haut, on va souvent préparer à distance en utilisant les moyens de communication Internet. Donc il y a aussi des petits logiciels réalisés par d’autres AFOLs qui rendent bien service dans ce cas. Par exemple, pour un plan à plat du stand on utilisera [Track Designer](http://www.ngltc.org/train_depot/td.htm), qui originellement était destiné à dessiner des plans de train, mais est bien utile même si il n’y pas de train sur le stand (cela dit c’est bien rare en LEGO).
 
-Pour montrer l’avancement de nos réalisations, une petite photo fait bien l’affaire, à charger sur votre [galerie de photos de FreeLUG](http://photos.freelug.org/main.php). Pour raccorder nos réalisations aux voisins, rien de tel qu’un petit schéma du bord de la jointure réalisé avec [MLcad](http://www.lm-software.com/mlcad/). Tout cela va produire des fichiers qu’on échangera grâce aux outils coopératifs disponibles sur le site de FreeLUG.
+Pour montrer l’avancement de nos réalisations, une petite photo fait bien l’affaire, à charger sur votre [galerie de photos de FreeLUG](/galeries/). Pour raccorder nos réalisations aux voisins, rien de tel qu’un petit schéma du bord de la jointure réalisé avec [MLcad](http://www.lm-software.com/mlcad/). Tout cela va produire des fichiers qu’on échangera grâce aux outils coopératifs disponibles sur le site de FreeLUG.
 
 **–** **Quel budget cela représente-t-il ?**  
 Les coûts inévitables sont le trajet pour rejoindre le lieu de l’exposition, les repas et éventuellement l’hébergement.  

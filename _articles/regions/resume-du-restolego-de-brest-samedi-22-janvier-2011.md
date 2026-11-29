@@ -49,4 +49,4 @@ _Julien_
 
 * * *
 
-**–** [Photos de Jean-Marc](http://photos.freelug.org/main.php/v/barr__/rencontres/restobrest2011/)
+**–** [Photos de Jean-Marc](/galeries/aeb4548931a65178b1804f5b/)

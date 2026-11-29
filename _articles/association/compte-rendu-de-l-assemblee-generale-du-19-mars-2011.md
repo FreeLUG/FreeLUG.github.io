@@ -35,7 +35,7 @@ _Début de séance : 15h15_
 **–** Questions - Réponses  
 **–** Quelques photos
 
-_Les diapositives de la présentation sont disponibles dans la [galerie de l’association](http://photos.freelug.org/main.php/v/FreeLUG/Documents/AG2011/)._
+_Les diapositives de la présentation sont disponibles dans la [galerie de l’association](/galeries/1acdfc84f10904f6a9e95fef/)._
 
 ## Rapport moral
 

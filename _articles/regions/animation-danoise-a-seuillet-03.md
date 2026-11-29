@@ -30,4 +30,4 @@ Une petite troupe déguisée en vikings nous donne quelques informations sur ce 
 
 J’ai passé un après-midi très agréable dans une ambiance sympathique, l’accueil était excellent. Le petit stand a été très apprécié.
 
-[Lien vers la galerie pour plus de photos](https://photos.freelug.org/main.php/v/JAC/Exposition/2019/Seuillet03/)
+[Lien vers la galerie pour plus de photos](/galeries/a3d85d21f14fa666971c1340/)

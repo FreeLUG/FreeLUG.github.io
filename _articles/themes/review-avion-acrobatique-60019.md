@@ -71,4 +71,4 @@ Avec les autocollants l’avion est vraiment terminé. On est prêts pour le dé
 
 C’est un petit set bien sympa que nous avons là. Il est monté assez vite et permet le jeu. J’imagine que cet avion va faire beaucoup de figures dans les airs grâce aux petites mains des enfants et aussi à leur imagination.
 
-[Galerie photo pour plus de vue.](https://photos.freelug.org/main.php/v/JAC/review/60019/)
+[Galerie photo pour plus de vue.](/galeries/91c4f0544fbf7d6da52d1eb6/)

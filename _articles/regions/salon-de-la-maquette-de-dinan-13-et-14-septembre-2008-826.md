@@ -24,7 +24,7 @@ Le samedi soir, le club local de la maquette a décerné des prix dans trois cat
 
 En conclusion, excellent week-end, matériel fiable et tables correctes.
 
-[Galerie de photos](http://photos.freelug.org/main.php/v/barr__/expositions/2008/dinan2008/)
+[Galerie de photos](/galeries/eb4876ec4879b836d9e96ca4/)
 
 [Prochain salon à Cholet](/articles/exposition-du-maquettisme-de-cholet-18-et-19-octobre-2008/).
 

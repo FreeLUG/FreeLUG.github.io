@@ -43,7 +43,7 @@ Le public s’est montré très respectueux des dioramas et c’est un plaisir d
 Un grand merci à Kris Heirman pour nous avoir permis de jouer au LEGO entre adhérents et aussi merci aux exposants pour l’ambiance familiale et sympathique de toute l’exposition.
 
 Philippe - frogleap,  
-[Photos de l’expo](http://photos.freelug.org/main.php/v/Frogleap/ExpositionsLego/BE-Combrailles-2016/)
+[Photos de l’expo](/galeries/3d84db1a734bb908b14d3d4c/)
 
 * * *
 
@@ -84,7 +84,7 @@ Très belle exposition en tout cas avec une bonne ambiance. Merci à tous les or
 [![](/media/archive/2016/f3e7156604ff6e51b7072055.webp)](/media/archive/2016/original-4359ea8913bd22d2e21faace.webp)
 
 JAC  
-[Ma galerie photos](http://photos.freelug.org/main.php/v/JAC/Exposition/2016/BEMarcillat/)
+[Ma galerie photos](/galeries/4e25d4f35fbf29239c84bfe8/)
 
 * * *
 

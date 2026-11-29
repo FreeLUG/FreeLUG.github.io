@@ -60,4 +60,4 @@ _Pierrolego et Kit Fisto_
 
 * * *
 
-[Galerie photos de Pierre](http://photos.freelug.org/main.php/v/pierrel/exposition/monistrol/)
+[Galerie photos de Pierre](/galeries/bd59619795bbad1b67534b60/)

@@ -62,4 +62,4 @@ Tails et Knukles doivent suivre, mais je n’ai aucune date de leur sortie. Je f
 
 Au final, ça reste un pack bien cher si on veut juste la minifig. Elle est très réussie mais est-ce qu’elle en vaut le prix je vous laisse juge. Si c’est pour le jeu vidéo par contre, comme annoncé au début, je ne pourrai pas en dire plus car je n’ai pas prévu de l’acheter, enfin pour l’instant...
 
-Toutes les photos du montage dans la galerie [Sonic LEGO dimensions](http://photos.freelug.org/main.php/v/JAC/review/71244/).
+Toutes les photos du montage dans la galerie [Sonic LEGO dimensions](/galeries/05e520a8e097d16db5c7cc2f/).

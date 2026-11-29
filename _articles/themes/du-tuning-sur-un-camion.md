@@ -58,6 +58,6 @@ Ce qui est marrant, c’est que le camion qui m’a servi de modèle pour le pre
 
 **Liens pour les galeries photos**
 
-[Le camion d’origine.](http://photos.freelug.org/main.php/v/JAC/MOC/vehicules/Camion2Route/Oversizeload/)
+[Le camion d’origine.](/galeries/8d74f92d9111abab7128aee0/)
 
-[Le "truck tuning".](http://photos.freelug.org/main.php/v/JAC/MOC/vehicules/Camion2Route/OversizeCustom/)
+[Le "truck tuning".](/galeries/0278163093005a1b7d608107/)

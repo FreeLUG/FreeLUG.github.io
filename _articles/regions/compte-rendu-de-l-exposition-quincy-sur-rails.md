@@ -59,6 +59,6 @@ C’était une belle exposition, avec un public nombreux et chaleureux, nous avo
 Merci également aux quelques FreeLUGiens qui sont venus nous rendre visite et à bientôt pour la [prochaine exposition "Trains" à Orléans](/articles/salon-du-train-miniature-a-orleans-les-11-et-12-novembre-2006/).
 
 **Galeries photos**  
-**–** [Photos de Didier](http://photos.freelug.org/main.php/v/La-Gallerie-de-qdm/Expositions/2006-Quincy-sous-Senart/)  
-**–** [Photos de Denis](http://photos.freelug.org/main.php/v/dlaurencon/Quincy+2006/)  
-**–** [Photos de Erik](http://photos.freelug.org/main.php/v/brickerik/expositions/2006/2006_09_Quincy/)
+**–** [Photos de Didier](/galeries/7c56c9a15fc8b753099529f2/)  
+**–** [Photos de Denis](/galeries/684539c9f2ee3ed62a4d108a/)  
+**–** [Photos de Erik](/galeries/4df3b6baf028ae87757e7d71/)

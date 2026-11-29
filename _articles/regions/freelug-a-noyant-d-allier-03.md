@@ -46,4 +46,4 @@ Une très bonne ambiance a régné durant ces deux jours. La vie avec de tels pa
 
 Un seul regret, comme d’habitude, je n’ai vraiment pas pris assez de photos !
 
-[Galerie photo](http://photos.freelug.org/main.php/v/JAC/Exposition/Expositions2010/Noyant/)
+[Galerie photo](/galeries/0e33629f65547406b80f4566/)

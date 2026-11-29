@@ -221,10 +221,10 @@ Pour conclure je dirai juste :
 
 ## Galeries photos et vidéo
 
-**–** [Galerie photos d’Erik](http://photos.freelug.org/main.php/v/brickerik/expositions/2012/BE_PL/)  
-**–** [Galerie photos de Damien](http://photos.freelug.org/main.php/v/meda1979/Expositions/)  
+**–** [Galerie photos d’Erik](/galeries/5cb69ee002457b12e90532e5/)  
+**–** [Galerie photos de Damien](/galeries/cc06340d026eb53bbe210c94/)  
 **–** [Vidéo du GBB](http://www.youtube.com/watch?v=5SZtys8RLag)  
 **–** [Galerie photos de Stéphane](https://picasaweb.google.com/stebenard/19052012LEGOBriquExpo2012DeParigneLEveque?authuser=0&authkey=Gv1sRgCK-s9d2I3tiVGA&feat=directlink)  
 **–** [Galerie photos de Stéphane (Mosaïque)](https://picasaweb.google.com/stebenard/19052012LEGOBriquExpo2012LaMosaique?authuser=0&authkey=Gv1sRgCPTv2ZC57umw9gE&feat=directlink)  
-**–** [Galerie photos de SystemDbrick](http://photos.freelug.org/main.php/v/f1tvf/expositions/parigne2012/)  
-**–** [Galerie photos de Pierrolego](http://photos.freelug.org/main.php/v/pierrel/exposition/2012/beparigne12/)
+**–** [Galerie photos de SystemDbrick](/galeries/f28a45a00536217b45891b91/)  
+**–** [Galerie photos de Pierrolego](/galeries/5b77c47341191395200bef37/)

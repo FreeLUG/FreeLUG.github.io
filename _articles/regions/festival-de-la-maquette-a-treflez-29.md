@@ -28,4 +28,4 @@ Une mosaïque a été construite au cours du week-end et présentée lors de la 
 
 Damien
 
-[Voir toutes les photos de l’exposition.](http://photos.freelug.org/main.php/v/dam29/expo+2013/treflez/)
+[Voir toutes les photos de l’exposition.](/galeries/0caed0dfecccee590d528411/)

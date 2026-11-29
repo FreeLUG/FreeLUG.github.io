@@ -31,7 +31,7 @@ Merci à tous pour la réussite de cette nouvelle édition.
 
 [![](/media/archive/2016/c54f523e8e0e3fcb4745aff3.webp)](/media/archive/2016/original-0b0649acaa975a6e5da4c6aa.webp)
 
-_JAC63, [ma galerie photo](http://photos.freelug.org/main.php/v/JAC/Exposition/2016/Generation+SW/)_
+_JAC63, [ma galerie photo](/galeries/e9059aee97136856c5a0d2c6/)_
 
 * * *
 

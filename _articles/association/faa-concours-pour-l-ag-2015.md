@@ -47,7 +47,7 @@ Les règles du jeu devront être rédigées et fournies lors de l’AG. Les jeux
 Ces concours sont ouverts à tous les membres de FreeLUG. Les chars et les jeux devront être nouveaux dans leur unité, c’est-à-dire n’avoir jamais été présentés dans tout autre lieu. Toutes les pièces utilisées pour la réalisation du char carnavalesque et du jeu de société doivent avoir été fabriquées par The LEGO Group. Une seule participation par personne. Les deux concours sont indépendants. Vous pouvez participer à l’un ou à l’autre ... ou aux deux.  
 Les participants donnent autorisation de publication de photos de participation sur les sites (et leurs extensions) :
 
-[Galerie FreeLUG FAA](http://photos.freelug.org/main.php/v/FreeLUG/FAA/)
+[Galerie FreeLUG FAA](/galeries/01b2bf0e28ebbb5e20fa35b3/)
 
 [Site FreeLUG](/)
 

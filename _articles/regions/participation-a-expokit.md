@@ -45,4 +45,4 @@ Cédric
 
 **ma ville**
 
-[lien vers ma gallery](http://photos.freelug.org/main.php/v/maitresoda/expo++2013/expokit/)
+[lien vers ma gallery](/galeries/ab051332f2519a3576a81bea/)

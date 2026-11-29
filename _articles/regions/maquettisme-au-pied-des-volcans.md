@@ -25,4 +25,4 @@ Deux jours sympathiques pendant lesquels notre stand fut une fois de plus une be
 
 Galerie photo :
 
--   [Les photos de Danielle](http://photos.freelug.org/main.php/v/dannylou/expos/Chamalieres+2014/)
+-   [Les photos de Danielle](/galeries/aa356d5cfd2e6b82533e0e65/)

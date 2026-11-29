@@ -63,7 +63,7 @@ Il est apparu que ce genre de concours est très amusant et addictif quand vous 
 
 ![](/media/archive/2010/a0a692133b2b559db93baa59.webp)
 
-Retrouver d’[autres images et une vidéo](http://photos.freelug.org/main.php/v/6studs/Expos/AG2010/shunters/).
+Retrouver d’[autres images et une vidéo](/galeries/6932a78ca097247719d071c7/).
 
 ## Le concours de créations
 
@@ -128,12 +128,12 @@ Un grand merci à tous ceux qui ont participé, et également à la municipalit�
 ## Galeries photos
 
 Tout mettre dans l’article serait trop long, visionnez plutôt les galeries pour tout découvrir !  
-**–** [Didier "SixStudS"](http://photos.freelug.org/main.php/v/6studs/Expos/AG2010)  
-**–** [Richard "Charlie"](http://photos.freelug.org/main.php/v/Charlie/AG2010/)  
-**–** [Eric "f1tvf"](http://photos.freelug.org/main.php/v/f1tvf/expositions/ag2010/)  
-**–** [Jac](http://photos.freelug.org/main.php/v/JAC/Assemblee+Generale/AG-2010/)  
-**–** [Daniela](http://photos.freelug.org/main.php/v/Daniela+et+Sylv1/AG/AG+2010/)  
-**–** [Samuel](http://photos.freelug.org/main.php/v/samuel/AG2010/)  
-**–** [Danièle](http://photos.freelug.org/main.php/v/dannylou/)
+**–** [Didier "SixStudS"](/galeries/bf4f99da7c28615622af436c/)  
+**–** [Richard "Charlie"](/galeries/424c37f4f8a74b6d1737a72e/)  
+**–** [Eric "f1tvf"](/galeries/f57ddfd3c868bd9ae308a4c9/)  
+**–** [Jac](/galeries/baab73bbe8584bc002c52109/)  
+**–** [Daniela](/galeries/abb9cbd8115f729292964584/)  
+**–** [Samuel](/galeries/7885ca285b3bfc41f6eeb10a/)  
+**–** [Danièle](/galeries/9e08bf90fdc1db1daae57858/)
 
 [^1]: On avait dit qu’on se ne moquait pas du physique

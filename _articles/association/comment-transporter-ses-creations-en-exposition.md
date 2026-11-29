@@ -215,4 +215,4 @@ Autres articles sur le sujet des expositions :
 **–** [Quelques réflexions sur les expositions](/articles/quelques-reflexions-sur-les-expositions/)  
 **–** [Quel plaisir y a-t-il à participer à une exposition ?](/articles/quel-plaisir-y-a-t-il-a-participer-a-une-exposition/)
 
-Et bien sûr notre [galerie photos](http://photos.freelug.org/) dans laquelle vous trouverez plein de photos des phases montage/démontage des expositions :)
+Et bien sûr notre [galerie photos](/galeries/) dans laquelle vous trouverez plein de photos des phases montage/démontage des expositions :)

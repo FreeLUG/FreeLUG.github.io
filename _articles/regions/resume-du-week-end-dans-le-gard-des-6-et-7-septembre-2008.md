@@ -139,8 +139,8 @@ Bravo à Pierrick et merci à toutes et tous pour ce beau week-end. Vivement le 
 
 [Vidéo de la publication d’origine](http://www.youtube.com/v/q1SoIk6BGSE&hl=fr&fs=1)
 
-[Galerie photos de brickerik](http://photos.freelug.org/main.php/v/brickerik/expositions/2008/gard2008/)
+[Galerie photos de brickerik](/galeries/1d983dadebebff8b73e6ac8c/)
 
-[Galerie photos de christophe](http://photos.freelug.org/main.php/v/Tof92/week-end+dans+le+gard//)
+[Galerie photos de christophe](/galeries/39d796da4dbf52a4d5345c00/)
 
-[Galerie photos de pierrick](http://photos.freelug.org/main.php/v/-PZ/we6-9-08/)
+[Galerie photos de pierrick](/galeries/4b5e2e70c0723f1923b487d6/)

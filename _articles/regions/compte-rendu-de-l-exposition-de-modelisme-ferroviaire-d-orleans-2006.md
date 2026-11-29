@@ -41,7 +41,7 @@ Contrairement au « Mondial de Paris » qui s’étend sur 5 jours, cette expo
 
 les 28 mètres du réseau, dont il est difficile de voir le bout...
 
-[Voir le plan schématique du stand](http://photos.freelug.org/main.php/v/Frogleap/ExpositionsLego/PreparationAMFC2006/plan-stand-Freelug-17.jpg.html?g2_imageViewsIndex=1).
+[Voir le plan schématique du stand](/media/archive/2006/gallery-916fdc811c6600c450dbc540.webp).
 
 Didier Malon débutait le réseau avec une large boucle dotée d’une voie de garage. Une très belle scène de campagne décorait celle-ci, ornementée d’une éolienne motorisée mais surtout d’une zone de chargement de charbon pour la 141R.
 
@@ -89,13 +89,13 @@ Cela faisait la transition parfaite avec la scène plus moderne des Havrais de p
 
 Didier (l’autre), notre ambassadeur est passé nous soutenir et pas que moralement, car il a entreprit de mettre à jour sa bibliothèque de modèles de trains Français et ses fichiers MLCAD - vous retrouverez d’ailleurs ici les notices de montages de petits éléments présents à Orléans :
 
-**–** Le lapin : [Notice](http://photos.freelug.org/main.php/v/6studs/orleans2006/lapin.JPG.html)
+**–** Le lapin : [Notice](/media/archive/2006/gallery-4acc36a302f5dad431c3d283.webp)
 
 **–** Le wagonnet à charbon pour la 141R de Didier : [Notice](http://gallery2.freelug.org/main.php/v/6studs/orleans2006/notices+de+montage_001/Wagonnet600.JPG.html)
 
 ![](/media/archive/2006/4b13fda6ccfd88bf4ee479a0.webp)
 
-**–** La voiture du train touristique : [Notice](http://photos.freelug.org/main.php/v/6studs/orleans2006/touristique/)
+**–** La voiture du train touristique : [Notice](/galeries/eedc4d98309eb593d1eac082/)
 
 [![](/media/archive/2006/196ad87767983c5c233da843.webp)](/media/archive/2006/original-36101b7e50fd798d80ea7280.webp)
 
@@ -128,12 +128,12 @@ Photos :
 **–** [photos de Jac](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=215312)  
 **–** [photos de Brickerik](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=215329)  
 **–** [photos de Didier M.](http://gallery2.freelug.org/main.php/v/La-Gallerie-de-qdm/Expositions/2006-Orleans/)  
-**–** [photos de frogleap](http://photos.freelug.org/main.php/v/Frogleap/ExpositionsLego/PreparationAMFC2006/PhotosAMFC2006/)  
+**–** [photos de frogleap](/galeries/fe8309728f309bbffc92f6cd/)  
 **–** [photos de Didier E.](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=215374)  
 **–** [photos de Legnome](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=215363)  
 **–** [photos de Sébastien](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=215203)  
 **–** [photos de Nicolas](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=180922)  
-**–** [photos de f1tvf](http://photos.freelug.org/main.php/v/f1tvf/expositions/Orleans2006/)  
+**–** [photos de f1tvf](/galeries/991faab94d35585b2255741a/)  
 **–** [photos de DenisL](http://gallery.freelug.org/main.php/v/dlaurencon/Orleans+2006/)  
 **–** [photos de Chimere](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=215713)
 

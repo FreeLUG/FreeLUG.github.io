@@ -17,7 +17,7 @@ Nous allons diner et manger des Flammekueche au [Flam’S](http://www.flams.fr/r
 
 Merci de [s’inscrire sur le wiki](http://wiki.ipsyn.net/tiki-index.php?page=Resto+Lyon+septembre+2010) pour la réservation.
 
-Par contre, ne seront admis à la table uniquement ceux qui auront ramené leur réalisation sur le [Trifouillis du mois : les toilettes publiques](http://photos.freelug.org/main.php/v/FreeLUG/Triffouillis/toilettes/) !
+Par contre, ne seront admis à la table uniquement ceux qui auront ramené leur réalisation sur le [Trifouillis du mois : les toilettes publiques](/galeries/6465bebcbb6f37b354a71fb5/) !
 
 Vous pourrez en profiter pour récupérer vos commandes de boîtes exclusives ou des séries complètes de minifigs, ou bien encore vos BrickJournal.
 

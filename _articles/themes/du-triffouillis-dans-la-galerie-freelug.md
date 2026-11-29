@@ -25,4 +25,4 @@ A l’heure où je vous présente cette galerie, vous pouvez trouver des bancs, 
 
 Vous aussi, si une idée vous vient pour un des thèmes proposés, n’hésitez pas à joindre votre création.
 
-["Le Triffouillis des briques"](http://photos.freelug.org/main.php/v/FreeLUG/Triffouillis/).
+["Le Triffouillis des briques"](/galeries/669950a4bf05ddd1bbdfab9f/).

@@ -205,15 +205,15 @@ Thierry
 
 ## Galerie photos et vidéos
 
-**–** [Galerie d’Erik](http://photos.freelug.org/main.php/v/brickerik/expositions/2009/Fanabriques2009/)  
-**–** [Galerie de Didier](http://photos.freelug.org/main.php/v/6studs/Expos/FB09/)  
-**–** [Galerie de Phil-c](http://photos.freelug.org/main.php/v/legophil/fanabriques2009/)  
-**–** [Galerie de Philo](http://photos.freelug.org/main.php/v/philo/album_004/)  
-**–** [Galerie de Pierrick](http://photos.freelug.org/main.php/v/-PZ/Exposition/fanabrique09/)  
-**–** [Galerie de Daniel](http://photos.freelug.org/main.php/v/DanSto/Evenements/Fanabriques_09/)  
+**–** [Galerie d’Erik](/galeries/b6c0e904cb8d44ea00a531e2/)  
+**–** [Galerie de Didier](/galeries/e438af7e4e042b36c0b41d0d/)  
+**–** [Galerie de Phil-c](/galeries/97bb5bda4a03dd34392425ad/)  
+**–** [Galerie de Philo](/galeries/5f31ffa6d9c124fcc168e4c4/)  
+**–** [Galerie de Pierrick](/galeries/0c8becebd0e19219d0ca467b/)  
+**–** [Galerie de Daniel](/galeries/f91eb2eee9a09e9ddfe94376/)  
 **–** [Galerie de Jordan](http://picasaweb.google.com/tuningxxl92/Fanabriques2009#)  
 **–** [Galerie de Yannick](http://picasaweb.google.fr/yann243/Fanabriques200902#)  
 **–** [Galerie de Joris](http://picasaweb.google.fr/BrickActu/Fanabriques_2009#)  
-**–** [Galerie de Jac](http://photos.freelug.org/main.php/v/JAC/Exposition/Expositions2009/Fanabriques-2009/)  
+**–** [Galerie de Jac](/galeries/1f520aa5e509a9ad3b9b6029/)  
 **–** [Vidéos sur Dailymotion](http://www.dailymotion.com/relevance/search/fanabriques)  
 **–** [La page des liens photos et vidéos de Fana’briques](http://fanabriques.freelug.org/?menu=old&langue=fr)

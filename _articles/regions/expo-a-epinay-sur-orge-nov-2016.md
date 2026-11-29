@@ -88,4 +88,4 @@ Un grand merci pour l’organisation impeccable du CME.
 Mosaïque terminée
 
 Pour plus de photos :  
-[http://photos.freelug.org/main.php/v/dlaurencon/Expo/Epinay2016/](http://photos.freelug.org/main.php/v/dlaurencon/Expo/Epinay2016/)
+[/galeries/f1b9e18486d6fbc98ae9ad31/](/galeries/f1b9e18486d6fbc98ae9ad31/)

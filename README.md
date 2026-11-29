@@ -170,6 +170,20 @@ sans altérer les couleurs. Un profil couleur invalide impose de conserver
 l'original pour vérification manuelle. Les originaux téléchargés et le manifeste
 de récupération restent hors du dépôt.
 
+Les albums liés depuis les publications et leurs sous-albums récupérés sont
+consultables dans [galeries/](galeries/), avec le gabarit
+[_layouts/gallery.html](_layouts/gallery.html). Leurs liens ouvrent les pages
+locales ; les liens vers une photo individuelle ouvrent sa copie optimisée.
+Les photos utilisent le préfixe `gallery-` dans les dossiers annuels de
+`media/archive/`, sans remplacer les vignettes existantes. Les légendes sont
+conservées et les pages associées restent accessibles depuis chaque album.
+L’index présente uniquement les albums et photos repris, pas toute l’ancienne
+galerie. Les anciens liens sans correspondance vérifiable sont conservés en
+attendant une restauration ou un index historique ; aucune photo de substitution
+n’est inventée. Les vidéos ne font pas partie de cet import. Les originaux et
+le manifeste sont conservés hors du dépôt. Tenir compte du volume de ces
+galeries avant de publier sur un hébergement soumis à une limite de taille.
+
 Les vidéos archivées des articles sont hébergées dans `media/video/` et
 référencées par des liens Markdown locaux vers les fichiers `.mp4`.
 Utiliser le codec vidéo H.264 avec le format de pixels `yuv420p` et le codec

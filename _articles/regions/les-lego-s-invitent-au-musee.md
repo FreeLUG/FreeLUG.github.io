@@ -68,7 +68,7 @@ Article paru dans l’Écho Républicain
 
 Voilà d’autres photos de l’exposition
 
-[Photos](http://photos.freelug.org/main.php/v/sebhamon/2016/COMPA/)
+[Photos](/galeries/5199bebc1ddbc45ffe9c1dae/)
 
 Seb
 

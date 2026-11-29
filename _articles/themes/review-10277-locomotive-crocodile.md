@@ -116,4 +116,4 @@ Lors de ce montage il y a bien sûr quelques reproches à formuler, comme la not
 Au final, cette locomotive est vraiment magnifique et on se prend à rêver d’un prochain modèle dans la même lignée. La firme se tourne en général vers les productions américaines. Mais nous avons aussi en France des trains et des autorails qui ont marqué l’histoire. On a déjà eu le TGV. Alors pourquoi pas un autorail Bugatti ou une Micheline...
 
 Toutes les photos :  
-[https://photos.freelug.org/main.php/v/JAC/review/train/10277/](https://photos.freelug.org/main.php/v/JAC/review/train/10277/)\]
+[/galeries/8e0b3161acb49e208c67f6af/](/galeries/8e0b3161acb49e208c67f6af/)\]

@@ -71,4 +71,4 @@ Un petit avion sympa, que l’on prendra plaisir à voir voler dans ses mains, j
 
 La gamme Ninjago n’a pas fini de nous surprendre encore et ce n’est pas pour me déplaire. Même si on peut remarquer une certaine redondance avec les dragons, quelques robots ou les espaces d’entrainement, il y a quelques sets comme celui là qui sortent du lot. Justement, il y a encore de belles choses à découvrir cette année.
 
-[Les photos dans ma galerie](https://photos.freelug.org/main.php/v/JAC/review/70650/)
+[Les photos dans ma galerie](/galeries/78fe94d1a56bac11282ae84a/)

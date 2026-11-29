@@ -56,5 +56,5 @@ Enfin, nous n’avons plus l’exclusivité de vues aériennes puisqu’un dirig
 Erik
 
 Galeries de photos :  
-**–** [Photos de Jean-Marc](http://photos.freelug.org/main.php/v/barr__/expositions/ploulech2007/)  
-**–** [Photos d’Erik](http://photos.freelug.org/main.php/v/brickerik/expositions/2007/ploulech2007/)
+**–** [Photos de Jean-Marc](/galeries/4ac47011131e0f9daff4482e/)  
+**–** [Photos d’Erik](/galeries/e64c1da913698d4cc43e53a3/)

@@ -55,4 +55,4 @@ Il se place très bien sur la remorque. C’est très bien prévu.
 
 Pour conclusion, c’est vraiment un bel ensemble. Je l’avais mis sur ma liste de souhait dès sa sortie. Tant pis pour tout ce qui ne convient pas. LEGO nous sort tout de même de beaux ensembles avec des parties intéressantes à monter. Par contre, plutôt que de faire des modifications interminables sur le set original, il vaut mieux partir de rien. Mais ce n’est que mon avis.
 
-[Pour voir toutes les photos](https://photos.freelug.org/main.php/v/JAC/review/60183/)
+[Pour voir toutes les photos](/galeries/2678325a1e3622212807cd6c/)

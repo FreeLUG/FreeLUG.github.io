@@ -28,4 +28,4 @@ C’était très sympa de présenter nos LEGO au milieu de pièces en bois tourn
 
 L’expérience est à renouveler car avec la bonne ambiance qui régnait dans la salle, le stand LEGO a apporté du sang neuf. Les montages sur place ont confirmé l’aspect très technique et la difficulté d’assembler certaines constructions.
 
-[Galerie photos](http://photos.freelug.org/main.php/v/JAC/Exposition/2013/Randan/)
+[Galerie photos](/galeries/cc3609c6d8ddc5fddb1019d7/)

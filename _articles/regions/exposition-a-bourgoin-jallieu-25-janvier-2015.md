@@ -154,7 +154,7 @@ JY Brot
 
 * * *
 
-**–** [photos de Loys/Chimere](http://photos.freelug.org/main.php/v/Chimere/Bourgoin+2015/)  
+**–** [photos de Loys/Chimere](/galeries/b29eef6ce5aa1b473d0cdb10/)  
 **–** [Vidéo de cdhd](http://www.youtube.com/attribution_link?a=97RQhCtUu44&u=/watch%3Fv%3DlgyYD9eNCTs%26feature%3Dem-share_video_user)
 
 [http://www.youtube.com/attribution\_link?a=97RQhCtUu44&u=/watch%3Fv%3DlgyYD9eNCTs%26feature%3Dem-share\_video\_user](http://www.youtube.com/attribution_link?a=97RQhCtUu44&u=/watch%3Fv%3DlgyYD9eNCTs%26feature%3Dem-share_video_user)

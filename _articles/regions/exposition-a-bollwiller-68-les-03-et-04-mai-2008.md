@@ -51,7 +51,7 @@ ont hanté les gares et les quais admirant les beaux trains à l’arrêt, tout 
 
 * * *
 
-Voici le lien vers mon site internet où vous trouverez toutes les autres photos : [http://photos.freelug.org/main.php/...](http://photos.freelug.org/main.php/v/niconico57/exposition/photo+expo+bollwiller/)
+Voici le lien vers mon site internet où vous trouverez toutes les autres photos : [http://photos.freelug.org/main.php/...](/galeries/4c10dcca7ebb9eacc1880dce/)
 
 Et mon site pour le reste :  
 [http://niconico57.neuf.fr](http://niconico57.neuf.fr/)

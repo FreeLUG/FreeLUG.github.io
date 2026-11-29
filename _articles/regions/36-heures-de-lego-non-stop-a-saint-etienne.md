@@ -133,6 +133,6 @@ _Pierre C. / Tribolego_
 
 ## Galeries de photos
 
-**–** [Galerie de photos d’Erik](http://photos.freelug.org/main.php/v/brickerik/expositions/2009/Imaginaire2009)  
-**–** [Galerie de photos de Laurent](http://photos.freelug.org/main.php/v/LaurentT/Expositions/StEtienne2009)  
-**–** [Galerie de photos de Pierre L.](http://photos.freelug.org/main.php/v/pierrel/exposition/nocturnes+foreziennes/)
+**–** [Galerie de photos d’Erik](/galeries/eb8df4f977d8c1bb21f1fda4/)  
+**–** [Galerie de photos de Laurent](/galeries/2bc454d1d4974083f4bd9969/)  
+**–** [Galerie de photos de Pierre L.](/galeries/90a664aea57c01c507c486a5/)

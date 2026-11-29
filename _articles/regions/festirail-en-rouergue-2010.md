@@ -77,5 +77,5 @@ En somme, si on exclut la météo, un bien beau week-end.
 
 ## Galerie photo
 
-**–** [Galerie photos JAC](http://photos.freelug.org/main.php/v/JAC/Exposition/Expositions2010/Festirail/)  
-**–** [Galerie photos Pierrick](http://photos.freelug.org/main.php/v/-PZ/Exposition/Capdenac10/)
+**–** [Galerie photos JAC](/galeries/44d89fe444f3792afa944477/)  
+**–** [Galerie photos Pierrick](/galeries/6e535cf1da33ddab2be1f0b7/)

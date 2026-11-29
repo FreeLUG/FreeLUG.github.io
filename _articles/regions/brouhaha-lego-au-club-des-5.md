@@ -101,5 +101,5 @@ Pierre C. / Tribolego
 
 * * *
 
-**–** [Galerie de JAC](http://photos.freelug.org/main.php/v/JAC/Exposition/Expositions2009/Sainte-2009-09-12/)  
-**–** [Galerie de Sixtuds](http://photos.freelug.org/main.php/v/6studs/Expos/StEtienne/)
+**–** [Galerie de JAC](/galeries/0494730c18f01e298410a99e/)  
+**–** [Galerie de Sixtuds](/galeries/28af16f386f17f034fbc6a24/)

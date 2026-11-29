@@ -111,4 +111,4 @@ Photo issue d’un article parue sur le site "autonews"
 
 **Photo issue d’un article parue sur le site "autonews"**
 
-Pour voir plus de photos du montage, cliquez directement sur ma [galerie.](http://photos.freelug.org/main.php/v/JAC/review/21307/)
+Pour voir plus de photos du montage, cliquez directement sur ma [galerie.](/galeries/29968b9daf487b58be45dea4/)

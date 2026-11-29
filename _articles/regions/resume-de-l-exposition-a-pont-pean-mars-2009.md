@@ -29,7 +29,7 @@ Pour terminer mon article, je remercie très chaleureusement Marc et Francois-Xa
 
 Jean-Marc
 
-[Galerie de photos](http://photos.freelug.org/main.php/v/barr__/expositions/2009/PontPean2009/)
+[Galerie de photos](/galeries/7bf907bd728eee6d4d9ca05a/)
 
 * * *
 

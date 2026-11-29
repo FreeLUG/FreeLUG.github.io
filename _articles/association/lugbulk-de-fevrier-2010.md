@@ -33,4 +33,4 @@ Les premiers lots ont été remis aux personnes sur place, les suivants se feron
 
 Nous ne sommes pas autorisés à communiquer publiquement les prix des pièces, mais ils sont très avantageux. Résultat, alors que la première commande n’était pas encore arrivée, l’engouement pour la seconde commande LUGBULK a augmenté puisqu’il y a désormais 50% de participants supplémentaires inscrits au programme via FreeLUG, soit un total de 48 membres.
 
-[Les photos de la commande](http://photos.freelug.org/main.php/v/FreeLUG/Promotions_speciales/lugbulk2010_01/)
+[Les photos de la commande](/galeries/39f6a22c0f12a4516f82a8ed/)

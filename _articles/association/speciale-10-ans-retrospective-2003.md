@@ -29,7 +29,7 @@ Au mois d’avril, c’est au tour de l’Alsace de participer à [une première
 
 Le [22 mai, se tient la première assemblée générale](/articles/cr-de-l-assemblee-generale-du-22-mai-2003/). Huit membres se retrouvent à Paris tandis que douze autres y assistent à distance par IRC (irc.freelug.org #freelug). Au 17 mai, l’association compte 45 adhérents.
 
-Les 19 et 20 juillet, Gaël organise à Rennes la première rencontre de ce qui deviendra la Rencontre Estivale, [la Breizhou LEGO© Fête](http://photos.freelug.org/main.php/v/brickerik/expositions/2003/Breizhou/).
+Les 19 et 20 juillet, Gaël organise à Rennes la première rencontre de ce qui deviendra la Rencontre Estivale, [la Breizhou LEGO© Fête](/galeries/8202b6fe3ff5918356f9aeb9/).
 
 [![](/media/archive/2013/6a61fe49e41a4787253afd6f.webp)](/media/archive/2013/original-befe33b0a6f12e4c0b4d06af.webp)
 

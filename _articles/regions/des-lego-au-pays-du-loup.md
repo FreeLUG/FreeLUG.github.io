@@ -70,7 +70,7 @@ Pierre L. / Pierrolego
 
 **La partie de Daniel**
 
-De passage dans la Lozère le dimanche après-midi, nous avons fait un crochet par St Chély d’Apcher, un peu court mais réussi de par l’accueil des exposants et de par la qualité du salon (ex : [porte-avion FOCH](http://photos.freelug.org/main.php/v/rigal_daniel/st_chely/IMG_3582.JPG.html))
+De passage dans la Lozère le dimanche après-midi, nous avons fait un crochet par St Chély d’Apcher, un peu court mais réussi de par l’accueil des exposants et de par la qualité du salon (ex : [porte-avion FOCH](/media/archive/2009/gallery-e394cbaa69b9381fd1b29e34.webp))
 
 Justin et Antoine ont abusé d’un énorme terrain de jeu mis à leur disposition encore une fois magnifique.
 
@@ -114,9 +114,9 @@ Pierrick et Stéphanie.
 
 * * *
 
-**–** [Galerie de Jérôme/JAC](http://photos.freelug.org/main.php/v/JAC/Exposition/Expositions2009/St-Chely-2009/)  
-**–** [Galerie de Xavier/BrikoLego](http://photos.freelug.org/main.php/v/vroum/Expositions/StChely/)  
-**–** [Galerie de PierreL/Pierrolego](http://photos.freelug.org/main.php/v/pierrel/exposition/stchely/)  
-**–** [Galerie de PierreC/Tribolego](http://photos.freelug.org/main.php/v/Pierre_13/Saint-Chelly-2009/)  
-**–** [Galerie de Daniel&Justin](http://photos.freelug.org/main.php/v/rigal_daniel/st_chely/)  
-**–** [Galerie de Pierrick et Stephanie](http://photos.freelug.org/main.php/v/-PZ/Exposition/St+chely/)
+**–** [Galerie de Jérôme/JAC](/galeries/4a41ae701bc45ae86e56629d/)  
+**–** [Galerie de Xavier/BrikoLego](/galeries/5da304b41e831eff01e06850/)  
+**–** [Galerie de PierreL/Pierrolego](/galeries/f2fbc95806da78e72e2873d3/)  
+**–** [Galerie de PierreC/Tribolego](/galeries/1af79c9852214b52bb9e0a68/)  
+**–** [Galerie de Daniel&Justin](/galeries/14e8b252936136763be551e9/)  
+**–** [Galerie de Pierrick et Stephanie](/galeries/c9f846f63ac4f6a480ba9944/)

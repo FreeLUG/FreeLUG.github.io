@@ -53,4 +53,4 @@ _Frogleap_
 
 * * *
 
-[Galerie photo](http://photos.freelug.org/main.php/v/JAC/Exposition/2017/cournon/)
+[Galerie photo](/galeries/795299db091bf10aa5d04513/)

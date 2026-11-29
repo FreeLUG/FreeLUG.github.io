@@ -13,7 +13,7 @@ source_url: "https://www.freelug.org/spip.php?article2207"
 
 Description et construction de mes deux camions de course préférés. Et puis dans la foulée, présentation d’une version noire et rouge pour "Lego Idea".
 
-Fort de l’expérience que j’ai eue pour la création de ma première boite ([voir le team TCS avec un Volvo](http://photos.freelug.org/main.php/v/JAC/Notices/TCS/)), j’ai été contacté pour un nouveau projet concernant un tracteur Renault. Après plusieurs essais qui ne m’ont pas réellement satisfait, j’ai mis un peu le projet de côté. Plus tard, le team n’ayant pas donné plus de suite à cette création, j’ai abandonné la construction. Mais l’idée d’un camion de course Renault restait ancré dans mon esprit, avec dans la tête le montage de la cabine si particulière des séries "Premium".
+Fort de l’expérience que j’ai eue pour la création de ma première boite ([voir le team TCS avec un Volvo](/galeries/f4974c23f71154a0e6bc4338/)), j’ai été contacté pour un nouveau projet concernant un tracteur Renault. Après plusieurs essais qui ne m’ont pas réellement satisfait, j’ai mis un peu le projet de côté. Plus tard, le team n’ayant pas donné plus de suite à cette création, j’ai abandonné la construction. Mais l’idée d’un camion de course Renault restait ancré dans mon esprit, avec dans la tête le montage de la cabine si particulière des séries "Premium".
 
 ![](/media/archive/2016/4e48a40ae038f065c8d4c8b4.webp)
 
@@ -25,7 +25,7 @@ Sur un châssis que j’avais fait en noir, je trouvais qu’une cabine en jaune
 
 [![](/media/archive/2016/73789d36a419cd7af26f8686.webp)](/media/archive/2016/original-d920a5f6afd5ea871b0cca0a.webp)
 
-Pour le diorama que j’ai présenté en [novembre 2013 à Randan](http://photos.freelug.org/main.php/v/JAC/Exposition/2013/Randan/), je me disais que, un camion ça ne suffisait pas et que ça irait mieux avec 2 ! Ça permet d’imaginer un duel entre 2 pilotes, une vraie course quoi. Vu que je suis en Auvergne j’ai eu l’idée de faire la deuxième version en bleu et jaune, cette fois aux couleurs de l’ASM Auvergne. Je ne suis pas du tout les manifestations sportives de ce club, mais les couleurs collaient très bien. Donc après quelques récupérations de sponsor et une petite recherche de pièces, j’ai pu faire le deuxième bolide. C’était en novembre et c’est que aujourd’hui que je vous le présente, comme quoi tout arrive. Plus tard viendra le diorama complet, enfin, de la taille d’un module. Mais trêve de blabla, voilà enfin quelques photos........
+Pour le diorama que j’ai présenté en [novembre 2013 à Randan](/galeries/cc3609c6d8ddc5fddb1019d7/), je me disais que, un camion ça ne suffisait pas et que ça irait mieux avec 2 ! Ça permet d’imaginer un duel entre 2 pilotes, une vraie course quoi. Vu que je suis en Auvergne j’ai eu l’idée de faire la deuxième version en bleu et jaune, cette fois aux couleurs de l’ASM Auvergne. Je ne suis pas du tout les manifestations sportives de ce club, mais les couleurs collaient très bien. Donc après quelques récupérations de sponsor et une petite recherche de pièces, j’ai pu faire le deuxième bolide. C’était en novembre et c’est que aujourd’hui que je vous le présente, comme quoi tout arrive. Plus tard viendra le diorama complet, enfin, de la taille d’un module. Mais trêve de blabla, voilà enfin quelques photos........
 
 ![](/media/archive/2016/4fa59f9b3bf8d7251509ff25.webp)
 

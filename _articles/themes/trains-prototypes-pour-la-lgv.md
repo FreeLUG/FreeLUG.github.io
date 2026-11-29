@@ -96,13 +96,13 @@ Reste à patienter pour les prochaines sorties de la LGV. Avec une bonne journé
 
 **Les expositions :**
 
--   [Fanabriques 2008.](http://photos.freelug.org/main.php/v/JAC/Exposition/Expositions2008/Fanabrik-2008/)
--   [Fanabriques 2010.](http://photos.freelug.org/main.php/v/JAC/Exposition/Expositions2010/Fanabriques/)
--   [Festibriques 2010bis.](http://photos.freelug.org/main.php/v/JAC/Exposition/Expositions2010/FestibriquesBis/)
--   [Festibriques 2011](http://photos.freelug.org/main.php/v/JAC/Exposition/Expositions2011/Festibriques/)
+-   [Fanabriques 2008.](/galeries/08c39e20055d8e8efdf5519f/)
+-   [Fanabriques 2010.](/galeries/07eef411ae00295e1ba40b0c/)
+-   [Festibriques 2010bis.](/galeries/695ce7b17bd6850b2b86defe/)
+-   [Festibriques 2011](/galeries/613896d8938a361515b5997d/)
 
 **Les prototypes :**
 
--   [Prototype version III](http://photos.freelug.org/main.php/v/JAC/MOC/Train/Proto-LGV/Version3/)
--   [Prototype version IV](http://photos.freelug.org/main.php/v/JAC/MOC/Train/Proto-LGV/Version4/)
--   [La "Flèche Auvergne"](http://photos.freelug.org/main.php/v/JAC/MOC/Train/Proto-LGV/FlechDauvergne/)
+-   [Prototype version III](/galeries/6b356554703bada3d2f9830b/)
+-   [Prototype version IV](/galeries/ef3f30d945a8a0a11836cd61/)
+-   [La "Flèche Auvergne"](/galeries/6c9879f654d855b70be6f736/)

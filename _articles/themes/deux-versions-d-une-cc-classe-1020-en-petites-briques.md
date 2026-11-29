@@ -32,4 +32,4 @@ Voici leurs caractéristiques :
 **–** feux avant et arrière alimentés par boitier 9v  
 **–** 1 moteur 9v sous châssis .
 
-[http://photos.freelug.org/main.php/...](http://photos.freelug.org/main.php/v/barr__/creations/locomotives/)
+[http://photos.freelug.org/main.php/...](/galeries/8ad7b146c285d2426dab0aa4/)

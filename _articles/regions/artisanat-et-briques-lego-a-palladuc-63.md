@@ -32,4 +32,4 @@ Jac/Jérôme
 
 * * *
 
-[Galerie photos](http://photos.freelug.org/main.php/v/JAC/Exposition/Palladuc-2009/)
+[Galerie photos](/galeries/f9fe94e908f005d14022c0a3/)

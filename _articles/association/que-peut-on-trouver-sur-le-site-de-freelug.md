@@ -64,7 +64,7 @@ Vous êtes passionnés de trains, de StarWars ou bien encore de Technic, consult
 
 ## La galerie photos
 
-Des articles historiques renvoient à la [galerie photos FreeLUG](http://photos.freelug.org/). Pour partager une création ou des photos d’exposition avec la communauté actuelle, vous pouvez aussi publier sur le [forum](https://forum.freelug.org/).
+Des articles historiques renvoient à la [galerie photos FreeLUG](/galeries/). Pour partager une création ou des photos d’exposition avec la communauté actuelle, vous pouvez aussi publier sur le [forum](https://forum.freelug.org/).
 
 ## Les archives et les guides
 

@@ -303,17 +303,17 @@ People !
 ## Coupures de presse
 
 **–** [L’article dans le Dauphiné.](http://www.ledauphine.com/index.jspz?article=218791)  
-**–** [Aujourd’hui en France du 2009/11/09](http://photos.freelug.org/main.php/v/JAC/Exposition/Expositions2009/St-ambert+-2009/img148.jpg.html)
+**–** [Aujourd’hui en France du 2009/11/09](/media/archive/2009/gallery-369dc923e1d6212d75693830.jpg)
 
 ## Galeries photos
 
-**–** [Galerie de Xavier Duvert](http://photos.freelug.org/main.php/v/XavierD/Expo+St+Rambert/)  
-**–** [Galerie d’Erik](http://photos.freelug.org/main.php/v/brickerik/expositions/2009/2009_StRambert/)  
-**–** [Galerie de Nicolas Carel](http://photos.freelug.org/main.php/v/nicolas_carel/StRambert2009/)  
-**–** [Galerie de Daniel Stoeffler](http://photos.freelug.org/main.php/v/DanSto/Saint-Rambert_08/)  
-**–** [Galerie de Sébastien Hamon](http://photos.freelug.org/main.php/v/sebhamon/Saint+Rambert+2009/)  
-**–** [Galerie de Pierrik](http://photos.freelug.org/main.php/v/-PZ/Exposition/st+ramber+09/)  
-**–** [Galerie de JAC](http://photos.freelug.org/main.php/v/JAC/Exposition/Expositions2009/St-ambert+-2009/)  
-**–** [Galerie de Daniel&Justin](http://photos.freelug.org/main.php/v/rigal_daniel/expositions/st_rambert_2009/)  
-**–** [Galerie de Pierrolego](http://photos.freelug.org/main.php/v/pierrel/exposition/2009/strambert/)  
+**–** [Galerie de Xavier Duvert](/galeries/9af152ceb03abcd2f2250492/)  
+**–** [Galerie d’Erik](/galeries/a547bb10816a754171d756a1/)  
+**–** [Galerie de Nicolas Carel](/galeries/8b9efbee889fbc0e0c57efcd/)  
+**–** [Galerie de Daniel Stoeffler](/galeries/c2e4cb91f353e0c40911219e/)  
+**–** [Galerie de Sébastien Hamon](/galeries/3af33aab12d60768935c9b90/)  
+**–** [Galerie de Pierrik](/galeries/f4b6e2fd400ce081caaf22a3/)  
+**–** [Galerie de JAC](/galeries/a09db7077c7e12f24d6b23bb/)  
+**–** [Galerie de Daniel&Justin](/galeries/ef9e4d0179844858ac9ff834/)  
+**–** [Galerie de Pierrolego](/galeries/595a8bf1f8c1b1ac3d0664ca/)  
 **–** [Résumé sur le site de Fanabriques](http://fanabriques.free.fr/index.php?conect=&action=articles&catid=2&scatid=&artid=64)

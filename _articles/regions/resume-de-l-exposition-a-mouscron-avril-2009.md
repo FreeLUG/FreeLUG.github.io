@@ -56,6 +56,6 @@ Quelques jours plus tôt, je lui avais confié quelques MOCs pour le week-end (q
 
 Dans la famille, un AFOL pouvant en cacher un autre, c’est mon père qui s’est rendu à l’exposition. Il avait déjà apprécié ces grands dioramas en LEGO : [Mondial](/articles/le-mondial-du-modelisme-2007-au-jour-le-jour/), [KidExpo](/articles/kidexpo-2008/). Et cette fois, Jean-Marc étant très partageur, il n’a pu résister et a pris en main les commandes de ses bateaux. Et ce sont ces photos qui sont à présent sur ma Galerie.
 
-**–** [Galerie de Jean-Marc](http://photos.freelug.org/main.php/v/barr__/expositions/2009/mouscron_2009/)  
+**–** [Galerie de Jean-Marc](/galeries/2f26336584fb8ca667e83431/)  
 **–** [Galerie BeLUG sur Brickshelf](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=378027)  
-**–** [Galerie de Richard "Charlie"](http://photos.freelug.org/main.php/v/Charlie/Mouscron/)
+**–** [Galerie de Richard "Charlie"](/galeries/cc1bebe71b892c05fc1b4f60/)

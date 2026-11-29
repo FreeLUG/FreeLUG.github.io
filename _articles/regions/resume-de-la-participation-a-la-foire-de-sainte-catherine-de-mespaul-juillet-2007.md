@@ -34,4 +34,4 @@ En conclusion, j’ai été sidéré par l’engouement populaire pour ce type d
 
 Jean-Marc alias le Legoman Breton Circus de Morlaix
 
-[Coupures de presse](http://photos.freelug.org/main.php/v/barr__/expositions/mespaul2007/)
+[Coupures de presse](/galeries/373d1fac010ecf4c007c6944/)

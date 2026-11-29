@@ -58,4 +58,4 @@ Pour cette super ballade, je remercie Jicé, Médérick, Pierre L, pis aussi Flo
 
 Il me manque plus que le parc Californien et évidement Billund. Je patiente gentiment...
 
-[Galerie photo](http://photos.freelug.org/main.php/v/JAC/Exposition/Expositions2011/Windsor/)
+[Galerie photo](/galeries/97ec2f00067886781ed53aa8/)

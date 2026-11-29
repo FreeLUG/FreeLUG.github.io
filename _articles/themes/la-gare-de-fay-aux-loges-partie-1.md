@@ -21,7 +21,7 @@ La gare en elle même est constituée d’éléments courant sur les réseaux SN
 
 L’ensemble est conforme à la réalité, avec son hangar à marchandise attenant, son bâtiment d’habitation typique et le poste d’aiguillage déplacé. Le quai et son abris sont inspirés des plans contenue dans la boîte. Par contre, j’ai laissé libre cours à mon imagination pour l’implantation des voies. C’est simplifié pour une meilleure jouabilité, et pour placer au mieux les signaux mécaniques fonctionnels. Et puis, c’est un bâtiment SNCF dont l’architecture sert à plusieurs gares de même importance.
 
-Je me suis servi de cette gare de Fay-aux-Loges sur plusieurs réseaux en exposition, dont celui d’[Orléans en 2004](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=104768). Et c’est normal, puisque c’est dans la région... Par contre, je n’avais pas de photos valables à vous montrer. Il a fallu attendre [Miramas](http://photos.freelug.org/main.php/v/JAC/Exposition/Miramas-2009/), et l’appareil photo de David pour vous présenter la gare dans son ensemble.
+Je me suis servi de cette gare de Fay-aux-Loges sur plusieurs réseaux en exposition, dont celui d’[Orléans en 2004](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=104768). Et c’est normal, puisque c’est dans la région... Par contre, je n’avais pas de photos valables à vous montrer. Il a fallu attendre [Miramas](/galeries/29d8267a791d77827da710d1/), et l’appareil photo de David pour vous présenter la gare dans son ensemble.
 
 ![](/media/archive/2009/5a874289db8084c0e011be86.webp)
 

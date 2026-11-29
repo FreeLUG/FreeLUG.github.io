@@ -22,7 +22,7 @@ Pour ma part, et ce n’est pas une surprise, le bouche à oreille a fonctionné
 
 Certains enfants avaient carrément demandé à leurs parents d’acheter mes bateaux : NEIN, NON, NO, NIET...
 
-[Galerie de photos](http://photos.freelug.org/main.php/v/barr__/expositions/carantec2008/)
+[Galerie de photos](/galeries/7b71a1591a48f6b48da7ef6d/)
 
 Maintenant, avez-vous vu les intrus ?
 

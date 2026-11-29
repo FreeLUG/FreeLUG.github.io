@@ -80,5 +80,5 @@ Visiblement ce salon, pour sa première édition a rempli son objectif et il y a
 
 ## Les galeries de photos :
 
-**–** [Photos de qdm](http://photos.freelug.org/main.php/v/La-Gallerie-de-qdm/Expositions/2007-Kultima/)  
-**–** [Photos d’Erik](http://photos.freelug.org/main.php/v/brickerik/expositions/2007/kultima2007)
+**–** [Photos de qdm](/galeries/92fe095e6c22a24d4f48b1e0/)  
+**–** [Photos d’Erik](/galeries/b856444ee7cd8f1065be238b/)

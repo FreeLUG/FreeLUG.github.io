@@ -95,6 +95,6 @@ A l’année prochaine, pour du Lord of the Rings ou du Marvel ?
 
 Galerie photos :
 
--   [JAC](http://photos.freelug.org/main.php/v/JAC/Exposition/2012/SW/)
--   [Pierrolego](http://photos.freelug.org/main.php/v/pierrel/exposition/2012/cusset2012/)
--   [Rémi](http://photos.freelug.org/main.php/v/scrat1982/Cusset+2012/)
+-   [JAC](/galeries/fdbf95b7cc15311fe6e52c40/)
+-   [Pierrolego](/galeries/2e92c967bec5df34e51354b5/)
+-   [Rémi](/galeries/02c95c59e13844a371f52861/)

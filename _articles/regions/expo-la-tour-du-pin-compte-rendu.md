@@ -16,7 +16,7 @@ Ce qui est particulierement appréciable dans ce genre d’évènement, c’est 
 
 Alors, il y avait(de gauche à droite) Denis (Cdhd), David(Rivaldo369), Gilles(un cousin de David), Jibouille (et son enseigne), Gael(Khan, en bas), Didier Malon et ses garçons, Pablo(Paboss38), votre serviteur et l’autre Didier(Dicky-didier)
 
-[![](/media/archive/2003/24f410ad53001bdb9865e8c7.webp)](http://photos.freelug.org/galleries/expos/tdp_08062003/P1050031.jpg)
+[![](/media/archive/2003/24f410ad53001bdb9865e8c7.webp)](/media/archive/2003/gallery-5aec0f95bcd4bd4a3dc61d44.webp)
 
 Les deux tables de 15m² trônaient au milieu de la salle, juste en face de l’entrée. La première fut investie par les cousins et leur ville, plus Cdhd et son train. Sur la seconde, il y avait les Space Classic de Jibouille, quelques véhicules technic de Dicky-didier, et le Star wars.
 
@@ -28,14 +28,14 @@ Didier Malon était descendu de Paris avec le coffre plein de belles choses que 
 a occasionner une agréable réaction du public.
 
 Ce sont les Moc (création perso) qui ont remporté le plus de succès. Il y avait :  
-**–** [La tour Smart](http://photos.freelug.org/galleries/expos/tdp_08062003/GF-smart04.jpg) initiés par une idée de Obi, et développés à 5 freeluguiens.  
-**–** [Le chateau/tunnel](http://photos.freelug.org/galleries/expos/tdp_08062003/DSCF0060.JPG) créé par Denis.  
-**–** [La caserne de pompier](http://photos.freelug.org/galleries/expos/tdp_08062003/DSCF0061.JPG) conçue par Gael.  
-**–** [Le space-monorail](http://photos.freelug.org/galleries/expos/tdp_08062003/P1060044.JPG) de Jibouille.  
-**–** [Le bunker de Endor](http://photos.freelug.org/galleries/expos/tdp_08062003/P1060042.JPG) monté par Didier Malon.  
-**–** [La plage](http://photos.freelug.org/galleries/expos/tdp_08062003/DSCF0110.JPG) de David et Pablo
+**–** [La tour Smart](/media/archive/2003/gallery-f0f7ec3b5866b1843f7762a8.webp) initiés par une idée de Obi, et développés à 5 freeluguiens.  
+**–** [Le chateau/tunnel](/media/archive/2003/gallery-5e97fd5e2d86a4d112ca5d6a.webp) créé par Denis.  
+**–** [La caserne de pompier](/media/archive/2003/gallery-196338bd957f4976dd4d9a2f.webp) conçue par Gael.  
+**–** [Le space-monorail](/media/archive/2003/gallery-77a728c6dfe635169a81b975.jpg) de Jibouille.  
+**–** [Le bunker de Endor](/media/archive/2003/gallery-63fa4f8479f14addd62128ec.jpg) monté par Didier Malon.  
+**–** [La plage](/media/archive/2003/gallery-bdb2a8d4127bc72b444f8cce.webp) de David et Pablo
 
-D’autre freeluguiens nous ont rendu visite, tel que [Steinmeg et Olivier Meritto](http://photos.freelug.org/galleries/expos/tdp_08062003/DSCF0112.JPG)
+D’autre freeluguiens nous ont rendu visite, tel que [Steinmeg et Olivier Meritto](/media/archive/2003/gallery-ccd37b28ab7e43d1707da1a1.webp)
 
 Voilà, je pense que cet évènement fut une réussite, surtout le fait de nous rencontrer... Une expo est fédératrice de ces réunions, et dans cette idée qui me tient particulierement à coeur, je vous incite encore une fois à vous investir dans les prochaines.
 

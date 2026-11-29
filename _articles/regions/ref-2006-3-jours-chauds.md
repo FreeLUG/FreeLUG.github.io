@@ -128,7 +128,7 @@ Je suis très heureux d’avoir retrouvé des fans de briques après ma premièr
 
 ## Photos de la rencontre
 
-[FreeLUG Photos](http://photos.freelug.org/main.php/v/FreeLUG/Evennements/ref2006/photos/)
+[FreeLUG Photos](/galeries/5562938c6fa0d9ac6a9fc706/)
 
 [Didier BS](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=194626)
 

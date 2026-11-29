@@ -17,6 +17,6 @@ Si vous pouvez venir nous voir, n’hésitez pas ;-)
 Notre attraction principale sera le [montage de la fusée Ariane](/articles/fusee-ariane-5/), ainsi qu’un diorama FarWest à base de sets originaux avec un peu de train et du monorail autour.
 
 les photos du montage suivront (après la manifestation)  
-[http://photos.freelug.org/main.php/v/gmifr/FUSEE/STMichel2011/](http://photos.freelug.org/main.php/v/gmifr/FUSEE/STMichel2011/)
+[/galeries/3f718a25c05f1dfdc5c7f9f9/](/galeries/3f718a25c05f1dfdc5c7f9f9/)
 
 [Wiki de l’exposition](http://wiki.freelug.org/tiki-index.php?page=StMichelOrge2011)

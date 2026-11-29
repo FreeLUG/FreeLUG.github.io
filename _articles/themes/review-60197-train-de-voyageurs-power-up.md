@@ -140,4 +140,4 @@ Vraiment, c’est une très belle rame. Les passagers sont assis en face des fen
 
 [Autre revue du set écrite par Erik en 2018](/articles/revue-revue-du-train-passager-60197/)
 
-[Liens vers toutes les photos](https://photos.freelug.org/main.php/v/JAC/review/train/60197/)
+[Liens vers toutes les photos](/galeries/f62d72793988d02ecb40bb3f/)

@@ -35,4 +35,4 @@ Les organisateurs m’ont donné deux sacs de LEGO dont une boite Technic (moto,
 Votre serviteur  
 Le Legoman Breton CIRCUS
 
-[Galerie de photos](http://photos.freelug.org/main.php/v/barr__/expositions/Plovenez2007/)
+[Galerie de photos](/galeries/87801869723359278436fee2/)

@@ -314,7 +314,7 @@ Je remercie toutes les personnes qui sont passées nous voir, nous aider le temp
 Ainsi s’achève ce résumé au quotidien.
 
 Galeries de photos  
-**–** [Photos de Didier](http://photos.freelug.org/main.php/v/La-Gallerie-de-qdm/Expositions/Mondial-2007/)  
+**–** [Photos de Didier](/galeries/c00d465683194ddfa37e28b1/)  
 **–** [Photos d’Erik](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=247375)  
 **–** [Photos de Pascal](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=232490)
 

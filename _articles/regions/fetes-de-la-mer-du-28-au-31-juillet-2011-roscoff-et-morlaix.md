@@ -78,7 +78,7 @@ _LaurentB & Bruno_
 
 * * *
 
-[Galerie Photos](http://photos.freelug.org/main.php/v/barr__/expositions/2011/fetes_mer/)
+[Galerie Photos](/galeries/ef098e7ceb82c4ab92009281/)
 
 **Vidéo de la bataille navale :**
 

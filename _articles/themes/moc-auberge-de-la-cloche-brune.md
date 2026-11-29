@@ -57,4 +57,4 @@ Avant de prendre toutes les photos, il y a une préparation du diorama à faire.
 
 Comme je l’ai dit, cette construction a quelques années. Aujourd’hui j’aurais mis plus de détails, comme un vrai accès à la cave, un dallage sur le sol, un souterrain et des loges pour les gardes. Sûrement que le bâtiment serait plus grand et mieux construit. Ce sera pour d’autres projets.
 
-[La galerie avec toutes les photos](https://photos.freelug.org/main.php/v/JAC/MOC/Batiment/Medieval/AubergeCloche/)
+[La galerie avec toutes les photos](/galeries/9ae9e788ba78498f20585fba/)

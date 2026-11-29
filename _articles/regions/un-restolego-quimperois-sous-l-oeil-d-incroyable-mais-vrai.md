@@ -85,7 +85,7 @@ _Erik B_
 
 ## Photos
 
-**–** [Photos de Jean-Marc](http://photos.freelug.org/main.php/v/barr__/rencontres/Resto2010/)  
-**–** [Photos de Daniela](http://photos.freelug.org/main.php/v/Daniela+et+Sylv1/Rencontres/Resto+Quimper+2010/)  
-**–** [Photos de Sébastien](http://photos.freelug.org/main.php/v/sebhamon/Restolego+Quimper+aout+2010/)  
-**–** [Photos de Xavier](http://photos.freelug.org/main.php/v/XavierD/Resto+Quimper/)
+**–** [Photos de Jean-Marc](/galeries/ad56230c03076780bb8f1958/)  
+**–** [Photos de Daniela](/galeries/f768802fac1791afb5a82803/)  
+**–** [Photos de Sébastien](/galeries/17947bd3ffb57260aa3d6cd2/)  
+**–** [Photos de Xavier](/galeries/17ba8c3ca415d9590d8a4648/)

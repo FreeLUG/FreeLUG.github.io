@@ -20,7 +20,7 @@ A cette occasion, une place m’a été réservée à la demande de Mr le Maire
 
 Le but de cette participation est la création d’un club LEGO. Déjà, deux élèves suivent mes cours. Un nouvel article de presse sortira bientôt pour finaliser mon projet.
 
-[Galerie photos](http://photos.freelug.org/main.php/v/barr__/expositions/2009/saintmartin2009/)
+[Galerie photos](/galeries/7355010add1e40b613b4f542/)
 
 La participation à la journée du patrimoine du 19 septembre à Roscoff a été annulée, salle non conforme...
 

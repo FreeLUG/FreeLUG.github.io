@@ -43,6 +43,6 @@ Z’avez vu !! la mienne est plus grosse !!!!!!
 
 Dites ! Vous n’auriez pas vue une Bugatti en briques bleues par ici ?
 
-Par ici, [quelques photos en prime](http://photos.freelug.org/main.php/v/samrotule/festbugatti2007/)...
+Par ici, [quelques photos en prime](/galeries/d1fdeea7f55efeb65dcb0bac/)...
 
 A bientôt pour de nouvelles aventures.

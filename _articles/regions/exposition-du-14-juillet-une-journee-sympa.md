@@ -127,5 +127,5 @@ Pierrick
 **Des AFOLs.....!**
 
 Galeries photos :  
-**–** [Pierrolego](http://photos.freelug.org/main.php/v/pierrel/exposition/14+juillet+2008/)  
-**–** [PZ](http://photos.freelug.org/main.php/v/-PZ/Toys+14-07-08/)
+**–** [Pierrolego](/galeries/872a7d87aff39e28c2500b1d/)  
+**–** [PZ](/galeries/d8a5372e19af2db2fc554577/)

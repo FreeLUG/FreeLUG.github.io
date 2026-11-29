@@ -172,6 +172,6 @@ _Denis_
 ## Galeries photos
 
 **–** [Photo de Pascal](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=507529)  
-**–** [Photo de Séverine](http://photos.freelug.org/main.php/v/JAC/Exposition/2012/fanabrique/)  
-**–** [Photos de Sylca](http://photos.freelug.org/main.php/v/sylca/Expos_001/Fana2012/)  
-**–** [Photos d’Erik](http://photos.freelug.org/main.php/v/brickerik/expositions/2012/fanabriques2012/)
+**–** [Photo de Séverine](/galeries/ac027c2389cf2d6037b0da23/)  
+**–** [Photos de Sylca](/galeries/fdb317a953fdd846c4fa07d0/)  
+**–** [Photos d’Erik](/galeries/29f41d66143a8e00879f698c/)

@@ -59,7 +59,7 @@ Voici donc quelques photos de ces portes assemblées.
 
 [![](/media/archive/2014/b7218fc53f901c0020e0e679.webp)](/media/archive/2014/original-13e58606d79613fb65d8b28a.webp)
 
-Toutes les autres photos sont [la](http://photos.freelug.org/main.php/v/vroum/Creations/porte_bois/).
+Toutes les autres photos sont [la](/galeries/fc4f0c64d41fad81327ab789/).
 
 Xavier
 

@@ -26,13 +26,13 @@ Philo avait prévu le barbecue, et ses voisins ont pû s’en rendre compte... Q
 
 | Nom | Description | Poids | Photo | Auteur |
 | --- | --- | --- | --- | --- |
-| Cube Noir | L’étoile de la mort mais en cube ! Technique simple, mais assez efficace. | 1140g | [<IMG SRC="http://photos.freelug.org/galleries/concours/sumo/Philo\_24062003/thumbnail/TN-PDRM0353.jpg" ALT="Le cube Noir">](http://photos.freelug.org/galleries/concours/sumo/Philo_24062003/PDRM0353.JPG) | Legnome |
-| Fragilus | Le nom dit tout :o) | 670g | [<IMG SRC="http://photos.freelug.org/galleries/concours/sumo/Philo\_24062003/thumbnail/TN-PDRM0355.jpg" ALT="Fragilus">](http://photos.freelug.org/galleries/concours/sumo/Philo_24062003/PDRM0355.JPG) | LL7 |
-| JLB2 (bis) | Le retour du vainqueur du precedent concours, en version un peu renforce (rajout de contours) | 995g | [<IMG SRC="http://photos.freelug.org/galleries/concours/sumo/Philo\_24062003/thumbnail/TN-PDRM0357.jpg" ALT="JLB2">](http://photos.freelug.org/galleries/concours/sumo/Philo_24062003/PDRM0357.JPG) | JLB |
-| JLB3 (po original) | ce roboto deploie ses longs bras sur les cote et pousse droit .. mais pas forcement assez fort. | 925g | [<IMG SRC="http://photos.freelug.org/galleries/concours/sumo/Philo\_24062003/thumbnail/TN-PDRM0356.jpg" ALT="JLB3">](http://photos.freelug.org/galleries/concours/sumo/Philo_24062003/PDRM0356.JPG) | JLB |
-| Juggernaut II | Vive la mécanique... Il est complexe celui-là. le premier sumo avec un changement de vitesse, suivant la poussée. | 1355g | [<IMG SRC="http://photos.freelug.org/galleries/concours/sumo/Philo\_24062003/thumbnail/TN-PDRM0358.jpg" ALT="Juggernaut II">](http://photos.freelug.org/galleries/concours/sumo/Philo_24062003/thumbnail/PDRM0358.jpg%22) | Philo |
-| J’y suis, j’y reste | Mais non, il n’est pas statique (enfin presque :-)) ! | 1360g | [<IMG SRC="http://photos.freelug.org/galleries/concours/sumo/Philo\_24062003/thumbnail/TN-PDRM0359.jpg" ALT="j'y suis j'y reste">](http://photos.freelug.org/galleries/concours/sumo/Philo_24062003/thumbnail/PDRM0359.jpg) | Philo |
-| Raclette | Miam ! c’est bon la raclette... et son principe n’est pas mal non plus :-) | 1340g | [<IMG SRC="http://photos.freelug.org/galleries/concours/sumo/Philo\_24062003/thumbnail/TN-PDRM0354.jpg" ALT="La raclette">](http://photos.freelug.org/galleries/concours/sumo/Philo_24062003/PDRM0354.JPG) | Legnome |
+| Cube Noir | L’étoile de la mort mais en cube ! Technique simple, mais assez efficace. | 1140g | [<IMG SRC="/media/archive/2003/gallery-703a902be4b62f719ca544d8.webp" ALT="Le cube Noir">](/media/archive/2003/gallery-703a902be4b62f719ca544d8.webp) | Legnome |
+| Fragilus | Le nom dit tout :o) | 670g | [<IMG SRC="/media/archive/2003/gallery-e4a64e5fd6828a79cca591af.webp" ALT="Fragilus">](/media/archive/2003/gallery-e4a64e5fd6828a79cca591af.webp) | LL7 |
+| JLB2 (bis) | Le retour du vainqueur du precedent concours, en version un peu renforce (rajout de contours) | 995g | [<IMG SRC="/media/archive/2003/gallery-80fb96700f49ab3d1f292932.webp" ALT="JLB2">](/media/archive/2003/gallery-80fb96700f49ab3d1f292932.webp) | JLB |
+| JLB3 (po original) | ce roboto deploie ses longs bras sur les cote et pousse droit .. mais pas forcement assez fort. | 925g | [<IMG SRC="/media/archive/2003/gallery-f80c90b319bb5500ce25e21a.webp" ALT="JLB3">](/media/archive/2003/gallery-f80c90b319bb5500ce25e21a.webp) | JLB |
+| Juggernaut II | Vive la mécanique... Il est complexe celui-là. le premier sumo avec un changement de vitesse, suivant la poussée. | 1355g | [<IMG SRC="/media/archive/2003/gallery-27d8429bf24c4a637d07e1e1.webp" ALT="Juggernaut II">](/media/archive/2003/gallery-27d8429bf24c4a637d07e1e1.webp) | Philo |
+| J’y suis, j’y reste | Mais non, il n’est pas statique (enfin presque :-)) ! | 1360g | [<IMG SRC="/media/archive/2003/gallery-e0b74c3aaeb82e156636a7c0.webp" ALT="j'y suis j'y reste">](/media/archive/2003/gallery-e0b74c3aaeb82e156636a7c0.webp) | Philo |
+| Raclette | Miam ! c’est bon la raclette... et son principe n’est pas mal non plus :-) | 1340g | [<IMG SRC="/media/archive/2003/gallery-6581e099b94351fb22d3269c.webp" ALT="La raclette">](/media/archive/2003/gallery-6581e099b94351fb22d3269c.webp) | Legnome |
 
 ## Competition
 
@@ -64,7 +64,7 @@ Voici le deroulement des competitions :
 
 Sans oublier la baston generale :
 
-[<IMG SRC="http://photos.freelug.org/galleries/concours/sumo/Philo\_24062003/thumbnail/TN-DSCN9450.jpg">](http://photos.freelug.org/galleries/concours/sumo/Philo_24062003/DSCN9450.JPG) [<IMG SRC="http://photos.freelug.org/galleries/concours/sumo/Philo\_24062003/thumbnail/TN-DSCN9452.jpg">](http://photos.freelug.org/galleries/concours/sumo/Philo_24062003/DSCN9452.JPG) [<IMG SRC="http://photos.freelug.org/galleries/concours/sumo/Philo\_24062003/thumbnail/TN-DSCN9453.jpg">](http://photos.freelug.org/galleries/concours/sumo/Philo_24062003/DSCN9453.JPG)
+[<IMG SRC="/media/archive/2003/gallery-cac0825099ff8da121d89f76.webp">](/media/archive/2003/gallery-cac0825099ff8da121d89f76.webp) [<IMG SRC="/media/archive/2003/gallery-9f9beab46a59726e6d5c818e.webp">](/media/archive/2003/gallery-9f9beab46a59726e6d5c818e.webp) [<IMG SRC="/media/archive/2003/gallery-f32deadc5b5e99d8e39846b8.webp">](/media/archive/2003/gallery-f32deadc5b5e99d8e39846b8.webp)
 
 ## Résultats
 

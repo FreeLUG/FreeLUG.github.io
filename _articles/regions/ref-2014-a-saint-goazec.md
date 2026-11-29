@@ -78,6 +78,6 @@ JAC
 
 **Galerie photo**
 
-[JAC](http://photos.freelug.org/main.php/v/JAC/REF/2014/)
+[JAC](/galeries/b25a8de741811ab0adf6214b/)
 
-[Sébastien](http://photos.freelug.org/main.php/v/sebhamon/2014/REF/)
+[Sébastien](/galeries/fff6dbe42b1c639ba60edcb3/)

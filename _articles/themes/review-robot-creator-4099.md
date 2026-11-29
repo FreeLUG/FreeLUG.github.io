@@ -73,4 +73,4 @@ J’étais parti pour monter pratiquement toutes les créations possibles de la 
 
 Comme je l’ai dit, ce robot est sympa à première vue mais je suis déçu par les positions que l’on peut lui donner. Reste que cette boite permet d’avoir un beau stock de pièces en complément. Je lui préfère sans hésiter le titan XP.
 
-Vous trouverez toutes les photos dans la galerie dédiée à cette construction : \[[https://photos.freelug.org/main.php/v/JAC/review/Creator/4099/](https://photos.freelug.org/main.php/v/JAC/review/Creator/4099/)\]
+Vous trouverez toutes les photos dans la galerie dédiée à cette construction : \[[/galeries/bf0dacc0b68b44ff7dd93ab9/](/galeries/bf0dacc0b68b44ff7dd93ab9/)\]

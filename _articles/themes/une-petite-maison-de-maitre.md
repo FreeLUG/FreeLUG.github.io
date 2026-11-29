@@ -37,7 +37,7 @@ Pour finaliser le tout, j’ai clôturé le parc par un mur d’enceinte constru
 
 [![](/media/archive/2015/821e73d9a2f21eadbabaf791.webp)](/media/archive/2015/original-d4b56b1168a5cba6e122a65d.webp)
 
-Dernière présentation à l’exposition "[La foire de la St loup](http://photos.freelug.org/main.php/v/JAC/Exposition/2014/Aubiere/)" à Aubière.
+Dernière présentation à l’exposition "[La foire de la St loup](/galeries/e67c967431905c2bb9990739/)" à Aubière.
 
 [![](/media/archive/2015/3b9bf6f9c876874995c68b6b.webp)](/media/archive/2015/original-979c47f78bda71896d492dfd.webp)
 
@@ -45,4 +45,4 @@ Aujourd’hui il existe d’autres moyens pour représenter cette particularité
 
 Très passionné par cette construction, j’ai mis quelques années à me décider à m’en séparer. Aujourd’hui elle est de nouveau en vrac dans mon stock de briques. Mais en parlant de celui ci justement, il a évolué, grâce aux nouvelles pièces. J’ai donc vraiment dans l’idée de repartir sur le même genre de construction en améliorant encore des choses, sans pour autant faire plus grand.
 
-Pour voir plus de photos de l’ensemble et de la destruction, c’est dans la [galerie correspondante](http://photos.freelug.org/main.php/v/JAC/MOC/Batiment/maison-immeuble/maison2maitre/).
+Pour voir plus de photos de l’ensemble et de la destruction, c’est dans la [galerie correspondante](/galeries/c03eb8ed16a697906e792a37/).

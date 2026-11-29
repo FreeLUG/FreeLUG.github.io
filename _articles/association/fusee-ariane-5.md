@@ -22,7 +22,7 @@ source_id: 1282
 source_url: "https://www.freelug.org/spip.php?article1282"
 ---
 
-L’association ayant bénéficié d’un [don en briques de la part de la société LEGO](http://photos.freelug.org/main.php/v/FreeLUG/Dons/LEGOFrance2010/vrac_fusee.JPG.html) contenant une belle petite Ariane 5 collée, nous nous sommes dit qu’elle devait servir de modèle pour la construction d’une plus grande.
+L’association ayant bénéficié d’un [don en briques de la part de la société LEGO](/media/archive/2011/gallery-3f65a7e719bce3735600b45a.webp) contenant une belle petite Ariane 5 collée, nous nous sommes dit qu’elle devait servir de modèle pour la construction d’une plus grande.
 
 De plus elle était accompagnée d’un maillet et d’une cale martyre, accessoires utilisés pour l’assemblage de grande structure.
 
@@ -34,7 +34,7 @@ Le but étant d’arriver à faire des modules qui seront montés par le public 
 
 Pour ce genre d’animations, l’échelle standard est du x4. Une brique 2x4 est donc représentée par une brique 8x16. Cette option nous convenait puisque le vrac de pièces est constitué exclusivement de briques 2x4 et 2x8.
 
-Avant de se retrouver, Gilles a [modélisé un essai de brique x4 et essayé de faire une partie des boosters pour estimer le nombre de briques](http://photos.freelug.org/main.php/v/gmifr/album41/fusee/Model_01/).
+Avant de se retrouver, Gilles a [modélisé un essai de brique x4 et essayé de faire une partie des boosters pour estimer le nombre de briques](/galeries/638ff7d8ae433b1665238c83/).
 
 * * *
 
@@ -90,7 +90,7 @@ Merci à Nelly qui nous a gavés de pizzas maison ;-)
 
 Merci à Jérémy d’avoir fait de la place pour que nous soyons bien installés, et démonté une porte pour que nous puissions travailler assis.
 
-[Lien de la galerie vers les fichiers MLCAD](http://photos.freelug.org/main.php/v/gmifr/album41/fusee/)
+[Lien de la galerie vers les fichiers MLCAD](/galeries/596336c631f3bf788c33c9cc/)
 
 * * *
 

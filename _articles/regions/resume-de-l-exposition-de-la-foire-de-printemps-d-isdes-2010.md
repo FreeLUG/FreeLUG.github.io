@@ -35,4 +35,4 @@ En cour d’après-midi, Sébastien Hamon m’a rejoint pour voir un peu mon exp
 
 Je vous donnes rendez-vous l’année prochaine pour une nouvelle exposition LEGO le second dimanche de mai.
 
-[Galerie photos](http://photos.freelug.org/main.php/v/davidkurys/)
+[Galerie photos](/galeries/f25f981108f72f6082f86b50/)

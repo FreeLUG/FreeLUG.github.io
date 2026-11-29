@@ -184,11 +184,11 @@ Philippe.
 ## Les galeries sur l’exposition :
 
 **–** [Pascal BRÉARD](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=446891)  
-**–** [Gilles MICHELETTI](http://photos.freelug.org/main.php/v/gmifr/Expositions/2010/ORLEANS+2010/)  
-**–** [Sébastien HAMON](http://photos.freelug.org/main.php/v/sebhamon/Orleans+2010/)  
-**–** [Béatrice GOBERVILLE](http://photos.freelug.org/main.php/v/goberville/orleans2010/)  
-**–** [Rémi BOURRE](http://photos.freelug.org/main.php/v/Bug_s/Orlean+2010/)  
-**–** [Denis LAURENÇON](http://photos.freelug.org/main.php/v/dlaurencon/Expo/Orleans+2010/)
+**–** [Gilles MICHELETTI](/galeries/ca9e22bbcefa7f68726c0e00/)  
+**–** [Sébastien HAMON](/galeries/784cb9a004f809c5bcb676b2/)  
+**–** [Béatrice GOBERVILLE](/galeries/e02e6bed7932442d9127e709/)  
+**–** [Rémi BOURRE](/galeries/b1e50384c060dac2c4ffe1a5/)  
+**–** [Denis LAURENÇON](/galeries/2b955a7896591a52883baed8/)
 
 * * *
 

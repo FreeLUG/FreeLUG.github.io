@@ -48,4 +48,4 @@ L’association des commerçants a rapidement validé le succès de cette opéra
 
 _LaurentB & Bruno_
 
-[Galerie photos](http://photos.freelug.org/main.php/v/barr__/expositions/2011/carrefour/)
+[Galerie photos](/galeries/bc9211267505e236c3358523/)

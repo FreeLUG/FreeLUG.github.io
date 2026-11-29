@@ -44,4 +44,4 @@ On remercie Jean-Louis et les habitants de Fonsorbes pour leur accueil. On peut 
 
 * * *
 
-[Galerie photos](http://photos.freelug.org/main.php/v/chatpin/Fonsorbes2009/)
+[Galerie photos](/galeries/aa1182088f8c2bbb75471a23/)

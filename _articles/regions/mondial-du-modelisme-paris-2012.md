@@ -78,6 +78,6 @@ Georg
 MadLegoFan
 
 PS : Vous pouvez déjà trouver quelques images sur la galerie FreeLug :  
-[http://photos.freelug.org/main.php/v/madlegofan/MondialModelisme2012/](http://photos.freelug.org/main.php/v/madlegofan/MondialModelisme2012/)
+[/galeries/1aaa051275bea0cc3fc5a929/](/galeries/1aaa051275bea0cc3fc5a929/)
 
 D’autres images suivront, notamment les films faits avec des caméras embarquées dans les trains ou hélicoptères... il faut juste nous laisser un peu de temps pour récupérer et le retour à nos activités professionnelles... ;-)

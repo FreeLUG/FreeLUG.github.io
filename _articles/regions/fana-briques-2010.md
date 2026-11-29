@@ -311,10 +311,10 @@ Photos d’ambiance...
 
 ## Galerie photos
 
-**–** [Galerie de JAC](http://photos.freelug.org/main.php/v/JAC/Exposition/Expositions2010/Fanabriques/)  
-**–** [Galerie d’Erik](http://photos.freelug.org/main.php/v/brickerik/expositions/2010/fanabriques/)  
-**–** [Galerie de Daniela](http://photos.freelug.org/main.php/v/Daniela+et+Sylv1/Expositions/2010/Fana/)  
-**–** [Galerie de Xavier Duvert](http://photos.freelug.org/main.php/v/XavierD/Fanabriques+2010/)  
-**–** [Galerie de Pierre L.](http://photos.freelug.org/main.php/v/pierrel/exposition/2010/fanabriques10/)  
-**–** [Galerie de DanSto](http://photos.freelug.org/main.php/v/DanSto/Evenements/Fanabriques_2010/)  
-**–** [Galerie de Laurent](http://photos.freelug.org/main.php/v/LaurentT/Expositions/Fanabriques+2010/)
+**–** [Galerie de JAC](/galeries/07eef411ae00295e1ba40b0c/)  
+**–** [Galerie d’Erik](/galeries/6bd15a221ffc9f4886c391d2/)  
+**–** [Galerie de Daniela](/galeries/b8dc07f20e78ba1d8e131725/)  
+**–** [Galerie de Xavier Duvert](/galeries/987ea4b26104c82df6806a98/)  
+**–** [Galerie de Pierre L.](/galeries/75a2a3eab54fa7f5a02955e0/)  
+**–** [Galerie de DanSto](/galeries/ae61bf1805047c410c862036/)  
+**–** [Galerie de Laurent](/galeries/0034ba12519cc43fe047fe5c/)

@@ -70,6 +70,6 @@ Enfin tout pour passer un moment agréable en famille.
 
 Merci à tous pour votre accueil et à Cheub pour l’organisation heureuse de cette exposition particulière.
 
-[Voir mes quelques photos dans ma galerie.](http://photos.freelug.org/main.php/v/JAC/Exposition/2017/Mosaiques/)
+[Voir mes quelques photos dans ma galerie.](/galeries/d46668711bc862b470871ed1/)
 
 Jac63

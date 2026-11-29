@@ -29,4 +29,4 @@ L’impact est aussi fort qu’au milieu des modélistes finalement. A part le f
 
 Ce temps automnal a gâché la belle journée prévue depuis longtemps dans ce beau village. Mais, ce n’est que partie remise, car l’année prochaine, le comité des fêtes réorganisera sûrement un nouveau vide-grenier. Les constructions en LEGO ont du plaire puisque je serais réinvité. L’ambiance était donc un peu à la déception, au début, mais avec une bonne buvette, ça passe !!
 
-[Galerie photos](http://photos.freelug.org/main.php/v/JAC/Exposition/Expositions2008/Busseol-2008/)
+[Galerie photos](/galeries/e357efd69b067eb701772e04/)

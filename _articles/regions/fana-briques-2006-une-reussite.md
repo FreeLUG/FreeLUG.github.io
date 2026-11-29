@@ -65,7 +65,7 @@ Les briques, ça se mange, Si ! Si !... Un délice ! Un grand Merci au pâtis
 
 Et Dimanche, le Tour de France est de passage, devant le grand vélo.
 
-Ainsi s’achève le reporting de cette exposition qui a tout de même attiré environ 750 visiteurs. Et en prime, deux albums-photos sont visibles dans la [galerie de Marc](http://photos.freelug.org/main.php/v/samrotule/Fana_briques_2006/) et [celle de Philippe](http://photos.freelug.org/main.php/v/legophil/fanabriques-2006/?g2_page=2).
+Ainsi s’achève le reporting de cette exposition qui a tout de même attiré environ 750 visiteurs. Et en prime, deux albums-photos sont visibles dans la [galerie de Marc](/galeries/3d0f39906c590061ba643f23/) et [celle de Philippe](/galeries/7b8c05149697d3999d33c76b/).
 
 Tous les exposants ont été ravis par cette première manifestation, et tous, sont prêts à se donner rendez-vous pour la prochaine édition.
 

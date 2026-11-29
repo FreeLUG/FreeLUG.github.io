@@ -37,13 +37,13 @@ Comme les deux éditions précédentes ([2004](/articles/exposition-modelisme-fe
 
 Le salon du modélisme ferroviaire d’Orléans a lieu tous les deux ans sur les samedi et dimanche les plus proches du 11 novembre. Cette année c’était les 8 et 9 novembre au parc des expositions de la ville d’Orléans. Cette exposition est organisée par l’[Association des Modéliste Ferroviaire du Centre (AMFC)](http://amfc-orleans.fr/).
 
-Cette grosse exposition nationale d’environ 5000 mètres carrés, dont 130 pour notre stand, se prépare longtemps à l’avance. C’est en janvier 2007 que notre association a été sollicitée par l’AMFC pour déposer un dossier de candidature. FreeLUG a répondu présent et délégué la coordination du stand à Philippe "frogleap", régional de l’étape. Chaque participant était membre de FreeLUG en 2008, condition _sine qua non_ pour permettre sa présence. Outre cette adhésion, deux associations régionales d’adultes fans de LEGO ont été représentées, BàB et Festi’briques. Pour la préparation en commun, les outils du site web ont été mis à contribution : la liste de diffusion freelug-amfc, [le site de photos photos.freelug.org](http://photos.freelug.org/) et bien sûr le bavardage sur irc (canal #freelug) pour les passages d’informations en temps réel.
+Cette grosse exposition nationale d’environ 5000 mètres carrés, dont 130 pour notre stand, se prépare longtemps à l’avance. C’est en janvier 2007 que notre association a été sollicitée par l’AMFC pour déposer un dossier de candidature. FreeLUG a répondu présent et délégué la coordination du stand à Philippe "frogleap", régional de l’étape. Chaque participant était membre de FreeLUG en 2008, condition _sine qua non_ pour permettre sa présence. Outre cette adhésion, deux associations régionales d’adultes fans de LEGO ont été représentées, BàB et Festi’briques. Pour la préparation en commun, les outils du site web ont été mis à contribution : la liste de diffusion freelug-amfc, [le site de photos photos.freelug.org](/galeries/) et bien sûr le bavardage sur irc (canal #freelug) pour les passages d’informations en temps réel.
 
 [![](/media/archive/2008/db22c834735faa4ab763c1a8.webp)](/media/archive/2008/original-efdd5491efb89cec8d9f73fe.webp)
 
 **L’ensemble du stand FreeLUG**
 
-Une fois la liste des participants bouclée, nous avons concocté un [plan de stand](http://photos.freelug.org/main.php/v/Frogleap/ExpositionsLego/2008-AMFC-Orleans/PlanB_AMFC2008004fev08.jpg.html) pour maximiser à la fois la surface proposée aux participants et la vue dégagée pour le public. Rapidement la question des tables sur lesquelles faire tenir les LEGO prévus s’est posée. L’AMFC nous proposait des tables pliantes de banquets et nous en connaissions les avantages, disponibles et grandes, et les inconvénients, dimensions non LEGO et délicates à mettre de niveau. Pour cette troisième participation, l’association régionale BàB nous a proposé ses tables modulaires. Imaginez un peu la logistique pour la fabrication, le stockage et le transport de ces 80 tables. Cette contribution a été décisive pour l’organisation du stand.
+Une fois la liste des participants bouclée, nous avons concocté un [plan de stand](/media/archive/2008/gallery-ad9a44ce4aa47cd03cb33476.webp) pour maximiser à la fois la surface proposée aux participants et la vue dégagée pour le public. Rapidement la question des tables sur lesquelles faire tenir les LEGO prévus s’est posée. L’AMFC nous proposait des tables pliantes de banquets et nous en connaissions les avantages, disponibles et grandes, et les inconvénients, dimensions non LEGO et délicates à mettre de niveau. Pour cette troisième participation, l’association régionale BàB nous a proposé ses tables modulaires. Imaginez un peu la logistique pour la fabrication, le stockage et le transport de ces 80 tables. Cette contribution a été décisive pour l’organisation du stand.
 
 Ce sont 26 personnes de FreeLUG qui ont été prises en charge par l’AMFC pour les repas sur deux jours et demi et 10 personnes pour l’hébergement sur deux nuits. Le repas de gala du samedi soir a demandé une participation aux frais. Remarquez que les frais de déplacement étaient à la charge des participants, ce qui représente une dépense importante et non-remboursée pour ceux qui viennent de loin et encore plus lorsqu’ils louent une camionnette pour tout leur matériel, n’est-ce pas les rhône-alpins ? Le montage avait lieu dès le vendredi après-midi pour une ouverture au public le samedi à partir de 10h00. Il nous a fallu près de 12 heures de montage avec l’aide d’accompagnateurs pour présenter quelque chose de correct au public à l’ouverture de l’exposition.
 
@@ -298,11 +298,11 @@ _Jérôme/JAC_
 
 **–** [Galerie Le Gnome](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=351757)  
 **–** [Galerie Brikolego](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=348608)  
-**–** [Galerie JAC](http://photos.freelug.org/main.php/v/JAC/Exposition/Orleans-2008/)  
-**–** [Galerie qdm](http://photos.freelug.org/main.php/v/La-Gallerie-de-qdm/Expositions/2008-Orleans/)  
+**–** [Galerie JAC](/galeries/d80c5f0649640f2fafc1ac28/)  
+**–** [Galerie qdm](/galeries/ea7e26b254f6ca0173011dcc/)  
 **–** [Galerie Sébastien](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=351444)  
-**–** [Galerie Tribolego](http://photos.freelug.org/main.php/v/Pierre_13/Orleans2008/)  
-**–** [Galerie DenisL](http://photos.freelug.org/main.php/v/dlaurencon/Expo/Orleans_2008/)  
+**–** [Galerie Tribolego](/galeries/a2e3ada6bf75641be5f7b0b9/)  
+**–** [Galerie DenisL](/galeries/7aacec66789b2db1450e550b/)  
 **–** [Galerie JeanG](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=349243)  
 **–** [Galerie cdhd](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=352877)  
-**–** [Galerie d’Erik (démontage)](http://photos.freelug.org/main.php/v/brickerik/expositions/2008/Orleans2008/)
+**–** [Galerie d’Erik (démontage)](/galeries/a782a9c9d33b495739487e93/)

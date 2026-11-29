@@ -119,4 +119,4 @@ J’ai relâché un peu ma vigilance et le Stormtrooper en a profité. Heureusem
 [![](/media/archive/2018/49bcaf7b8e316304398ad5cb.webp)](/media/archive/2018/original-6db232fc716f6f21e2a2208a.webp)
 
 Lien vers ma galerie pour plus de photos :  
-[75178 Quadjumper](https://photos.freelug.org/main.php/v/JAC/review/75178/)
+[75178 Quadjumper](/galeries/0733a5dbc995c6f50e3736a0/)

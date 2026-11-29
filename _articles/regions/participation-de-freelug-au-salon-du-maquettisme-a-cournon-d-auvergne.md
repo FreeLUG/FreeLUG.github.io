@@ -34,6 +34,6 @@ Des enfants toujours aussi ébahis et scotchés au stand, avec certains parents 
 
 **Une grue de levage lourd**
 
-Encore une édition très agréable, à l’ambiance calme avec un public respectueux du matériel exposé. Merci à l’AFMC et Michel en particulier pour l’invitation. rendez-vous dans deux ans, si on veut bien encore de nous. Merci à Franck pour [ses photos de notre stand](https://photos.freelug.org/main.php/v/Frogleap/ExpositionsLego/Cournon2019/).
+Encore une édition très agréable, à l’ambiance calme avec un public respectueux du matériel exposé. Merci à l’AFMC et Michel en particulier pour l’invitation. rendez-vous dans deux ans, si on veut bien encore de nous. Merci à Franck pour [ses photos de notre stand](/galeries/d6b69e5b8171d27acb2eea3f/).
 
 Voir en ligne : [Site de l’AFMC en Auvergne](https://afmc63.fr/)

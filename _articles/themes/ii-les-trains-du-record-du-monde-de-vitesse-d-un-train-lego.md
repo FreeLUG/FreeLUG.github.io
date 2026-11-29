@@ -305,9 +305,9 @@ Il n’y a plus qu’à attendre une prochaine installation de la LGV pour teste
 
 Mon prototype profilé blanc et orange en est à sa quatrième version. J’ai mis en route ce que j’avais de plus grand, en sachant qu’il fallait que ça passe avec l’empattement du boggie. J’ai trouvé des roues Technic à pneu. Il a fallu que je modifie tout le boggie pour qu’il ait un système de guidage sur les rails. Ce qui fait qu’il est un peu énorme, long et encombrant. Du coup le moteur est long à se lancer. Il est long aussi à freiner. La conduite est d’autant plus difficile et les gamelles étaient là, malgré les amortisseurs. De plus les pneus salissent prématurément les voies, ce qui va gêner énormément les autres trains.
 
-[http://photos.freelug.org/main.php/v/JAC/MOC/Train/Proto-LGV/Version3/](http://photos.freelug.org/main.php/v/JAC/MOC/Train/Proto-LGV/Version3/)
+[/galeries/6b356554703bada3d2f9830b/](/galeries/6b356554703bada3d2f9830b/)
 
-[http://photos.freelug.org/main.php/v/JAC/MOC/Train/Proto-LGV/Version4/](http://photos.freelug.org/main.php/v/JAC/MOC/Train/Proto-LGV/Version4/)
+[/galeries/ef3f30d945a8a0a11836cd61/](/galeries/ef3f30d945a8a0a11836cd61/)
 
 * * *
 
@@ -435,7 +435,7 @@ La fleche d’Auvergne
 
 Très important, le freinage. On a beaucoup de mal à passer la courbe à vitesse "normale", car il est très difficile de ralentir le train une fois lancé. J’ai donc essayé de faire une sorte d’aéro-frein sur un côté du prototype. Le système était commandé par infrarouge grâce au capteur LEGO situé à l’arrière du train. Mais il s’est avéré que d’envoyer une impulsion au bon moment n’a pas été facile, de plus la pièce qui freinait le train n’était pas efficace. Heureusement, Xavier (Technicien d’alimentation de la LGV) avait rajouté un bouton permettant un freinage électrique.
 
-[http://photos.freelug.org/main.php/v/JAC/MOC/Train/Proto-LGV/FlechDauvergne/](http://photos.freelug.org/main.php/v/JAC/MOC/Train/Proto-LGV/FlechDauvergne/)
+[/galeries/6c9879f654d855b70be6f736/](/galeries/6c9879f654d855b70be6f736/)
 
 * * *
 

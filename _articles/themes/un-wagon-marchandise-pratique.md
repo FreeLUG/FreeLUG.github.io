@@ -29,7 +29,7 @@ Ce wagon tout simple en apparence a fait son lot de tours de roues sur nos rése
 
 **Simulation de charge du wagon**
 
-Comme vous le savez, lorsque l’on charge une voiture pour une exposition, toutes les places disponibles sont bonnes à prendre. C’est d’autant plus valable lorsqu’on prépare ses affaires et surtout ses constructions pour exposer. Donc, trimbaler un grand wagon vide, cela aurait été bien dommage. J’ai construit un système simulant le wagon plein avec de grande plaques noires. Cela m’a permis de le transporter effectivement plein, mais avec les [lampadaires](http://photos.freelug.org/main.php/v/FreeLUG/Triffouillis/Lampadaire/LampadaireJac.jpg.html) qui servent à aménager la ville. Et c’est vraiment dingue la quantité que j’ai pu en mettre ! Ceux qui ne prennent pas place dans le décor restent dans le wagon, sans être vue...
+Comme vous le savez, lorsque l’on charge une voiture pour une exposition, toutes les places disponibles sont bonnes à prendre. C’est d’autant plus valable lorsqu’on prépare ses affaires et surtout ses constructions pour exposer. Donc, trimbaler un grand wagon vide, cela aurait été bien dommage. J’ai construit un système simulant le wagon plein avec de grande plaques noires. Cela m’a permis de le transporter effectivement plein, mais avec les [lampadaires](/media/archive/2010/gallery-5fc890e70ef61afab016158b.webp) qui servent à aménager la ville. Et c’est vraiment dingue la quantité que j’ai pu en mettre ! Ceux qui ne prennent pas place dans le décor restent dans le wagon, sans être vue...
 
 ![](/media/archive/2011/a930cca934b6971c86eb96f4.webp)
 
@@ -37,7 +37,7 @@ Comme vous le savez, lorsque l’on charge une voiture pour une exposition, tout
 
 J’ai choisi ce wagon comme exemple. On peut très bien se servir d’un autre véhicule camion, container ou même une maison sans décor intérieur, pour rentabiliser l’espace. Enfin, les idées ne manquent pas quand il faut caser des petites constructions.
 
-[Galerie photos](http://photos.freelug.org/main.php/v/JAC/MOC/Train/Wagontombero8t/)
+[Galerie photos](/galeries/c93dad7128ceda6f8592f185/)
 
 [Liens wikipédia "wagon tombereau"](http://fr.wikipedia.org/wiki/Wagon-tombereau)
 

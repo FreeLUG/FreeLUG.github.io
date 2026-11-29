@@ -38,7 +38,7 @@ Cette reproduction a sa place dans le nouveau port en compagnie des pompiers et 
 
 Pour ceux qui recherchent une notice, désolé, c’est une création.
 
-[Galerie photos](http://photos.freelug.org/main.php/v/barr__/creations/StarSirius/)
+[Galerie photos](/galeries/7f5f60ec8131b190b4b86a71/)
 
 Prochainement, un nouveau bateau : un bateau des Phares et Balises.
 

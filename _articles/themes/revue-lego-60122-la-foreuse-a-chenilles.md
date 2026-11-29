@@ -85,4 +85,4 @@ J’aime bien le côté asymétrique avec la petite grille sur le capot.
 Cette nouvelle gamme fait partie des sujets traités par LEGO pour la partie "City". On aime ou pas. Mais je trouve sympa d’apporter à chaque fois des engins un peu insolites avec des couleurs spéciales. Et ce thème là est bien trouvé à mon sens. Après on peut en avoir assez des hélicoptères et des tout terrains, c’est un peu mon cas d’ailleurs. Avec la foreuse sur chenilles on sort un peu du lot. Et puis l’idée du pneu intégré est excellente.  
 Par contre, je regrette vraiment le temps des pièces sérigraphiées...
 
-[Ici vous trouverez toutes les photos du montage.](http://photos.freelug.org/main.php/v/JAC/review/60122/)
+[Ici vous trouverez toutes les photos du montage.](/galeries/177864d68693991fdc454b3f/)

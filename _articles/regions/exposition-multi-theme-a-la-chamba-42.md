@@ -30,4 +30,4 @@ L’accueil a été particulièrement sympathique, avec café, aide, repas gratu
 
 mamy danny
 
-[Galerie photos](http://photos.freelug.org/main.php/v/dannylou/expos/La+Chamba+42/)
+[Galerie photos](/galeries/e8da7b65489098afedfa5ac7/)

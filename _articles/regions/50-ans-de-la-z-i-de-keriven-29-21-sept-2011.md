@@ -59,7 +59,7 @@ En conclusion, FreeLUG locale et la petite brique ont été très heureuses de p
 
 Une brique sérigraphiée est sortie pour l’occasion.
 
-[Galerie photos](http://photos.freelug.org/main.php/v/barr__/expositions/2011/keriven/)
+[Galerie photos](/galeries/b5f6538465a653a5864b9930/)
 
 _Jean-Marc_
 

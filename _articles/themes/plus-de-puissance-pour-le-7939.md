@@ -43,4 +43,4 @@ Il est possible de faire la même chose avec d’autres locomotives munies du sy
 
 Par contre, il faut surveiller l’état des piles régulièrement, pour éviter que l’une des locomitives tracte l’autre. J’aurais bien voulu, aussi, modifier la position du capteur qui ne reçoit pas très bien les informations. Mais cela aurait trop modifié la ligne générale. Mon but était vraiment de conserver l’aspect que je trouve réussi. Toutefois, ma locomotive n’a pas de pantographe. En fait, je ne l’ai pas mis dès le premier montage, car impossible d’installer la caténaire sur nos réseaux. Mais, les moteurs utilisent un carburant bio-renouvelable...
 
-Toutes les photos de ce train dans la [galerie](http://photos.freelug.org/main.php/v/JAC/MOC/Train/7939/).
+Toutes les photos de ce train dans la [galerie](/galeries/8df5c3101addb5846f295125/).

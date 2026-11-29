@@ -192,4 +192,4 @@ _Damien_
 
 ## Galeries photos
 
-[JAC](http://photos.freelug.org/main.php/v/JAC/Exposition/Expositions2011/Briquexpo-Mai/)
+[JAC](/galeries/e3b997b7be7e8e6562445dca/)

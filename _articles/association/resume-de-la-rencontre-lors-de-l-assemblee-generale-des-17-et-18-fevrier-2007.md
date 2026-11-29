@@ -115,5 +115,5 @@ La fatigue de quelques-uns des participants ayant passé nuit blanche à jouer a
 ## Photos
 
 Quelques galeries de photos :  
-**–** [Photos de Philippe](http://photos.freelug.org/main.php/v/legophil/FreelugAG2007/)  
+**–** [Photos de Philippe](/galeries/9a6268ea96189fc44646dee2/)  
 **–** [Photos de Jac](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=238553)

@@ -149,7 +149,7 @@ Jean-Marc de Morlaix, membre ACTIF de la FPABP.
 
 **Le mot de Richard :**
 
-Un bon et beau week-end d’AG, et une nuit de gardiennage sur le thème de l’humour cinématographique... Pour ma part, côté MOC, pas de trains cette année... Mais un petit [ATAT](http://photos.freelug.org/main.php/v/Charlie/AG+2009_001/AG_2009-060.jpg.html) et la première sortie de "JOE" cousin d’ALFRED.
+Un bon et beau week-end d’AG, et une nuit de gardiennage sur le thème de l’humour cinématographique... Pour ma part, côté MOC, pas de trains cette année... Mais un petit [ATAT](/media/archive/2009/gallery-d6877a43bde15342c44e0442.webp) et la première sortie de "JOE" cousin d’ALFRED.
 
 ![](/media/archive/2009/8a20abf2089d12a08980f8a5.webp)
 
@@ -159,13 +159,13 @@ En fait c’était une petite famille de JOE, avec quelques briques à l’éche
 
 ## Galeries photos
 
-**–** [Galerie d’Erik](http://photos.freelug.org/main.php/v/brickerik/expositions/2009/AG2009/)  
-**–** [Galerie d’Eric](http://photos.freelug.org/main.php/v/f1tvf/expositions/ag2009/)  
-**–** [Galerie de Jean-Marc](http://photos.freelug.org/main.php/v/barr__/expositions/AG2009/)  
-**–** [Galerie de Jac](http://photos.freelug.org/main.php/v/JAC/Assemblee+Generale/AG-2009/)  
-**–** [Galerie de Jean-Yves](http://photos.freelug.org/main.php/v/JY+BROT/AG2009/)  
-**–** [Galerie de Christophe](http://photos.freelug.org/main.php/v/Tof92/AG+2009/)  
-**–** [Galerie de Xavier D.](http://photos.freelug.org/main.php/v/XavierD/AG2009/)  
-**–** [Galerie de Philo](http://photos.freelug.org/main.php/v/philo/AG2009/)  
-**–** [Galerie de Richard](http://photos.freelug.org/main.php/v/Charlie/AG+2009_001)  
-**–** [Galerie de DenisL](http://photos.freelug.org/main.php/v/dlaurencon/AG/AG2009/)
+**–** [Galerie d’Erik](/galeries/954e6955803b1e082bc19391/)  
+**–** [Galerie d’Eric](/galeries/0142b3e4095af0970d910337/)  
+**–** [Galerie de Jean-Marc](/galeries/73ee9feaabeea3cc70896bf4/)  
+**–** [Galerie de Jac](/galeries/c2673e0595236c98835c5ae7/)  
+**–** [Galerie de Jean-Yves](/galeries/36965095243b508af1a038fb/)  
+**–** [Galerie de Christophe](/galeries/93a4ba30543fd074abc80d5f/)  
+**–** [Galerie de Xavier D.](/galeries/96995a86709b81fb21caaf8b/)  
+**–** [Galerie de Philo](/galeries/2e8e526bf73fbc7f6e23acae/)  
+**–** [Galerie de Richard](/galeries/0fff9cfe45def8310887687f/)  
+**–** [Galerie de DenisL](/galeries/d0f41e91f285d458ce5e8847/)

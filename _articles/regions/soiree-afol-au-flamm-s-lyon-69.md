@@ -30,7 +30,7 @@ Pour ce 18 septembre 2010, le rendez-vous était pris devant le restaurant qui p
 
 Le restaurant est situé dans le centre de Lyon, pour éviter de chercher trop longtemps une place très cher pour la voiture, nous avons pris le métro de chez PierreC. Les frères Laurenge nous y ayant rejoint, c’est à 5 que nous nous engouffrons dans les tunnels grouillants et chauds ! Une petite frénésie nous secouait, sûrement le fait de cette balade en transport en commun et de la soirée qui nous attendait. Mais il y avait tout de même un petit pincement, avec le déménagement de Pierre et Emilie pour rejoindre la capitale.
 
-Comme d’habitude, enfin pour nous, les briques LEGO ont envahi la table largement avant l’apéritif. Pour honorer le thème du [triffouillis du mois de septembre](http://photos.freelug.org/main.php/v/FreeLUG/Triffouillis/toilettes/), ce sont des toilettes publiques qui se sont dispersées devant certains convives.
+Comme d’habitude, enfin pour nous, les briques LEGO ont envahi la table largement avant l’apéritif. Pour honorer le thème du [triffouillis du mois de septembre](/galeries/6465bebcbb6f37b354a71fb5/), ce sont des toilettes publiques qui se sont dispersées devant certains convives.
 
 ![](/media/archive/2010/52c007b48b4786f5d6bf2109.webp)
 
@@ -101,4 +101,4 @@ _Pierre C. & Emilie_
 
 ## Galerie photos
 
-[Galerie de JAC](http://photos.freelug.org/main.php/v/JAC/Exposition/Expositions2010/Resto2Lyon/)
+[Galerie de JAC](/galeries/030b8b40cd618f84d6afd04f/)

@@ -19,7 +19,7 @@ Comme les éditions antérieures, la surface couverte sera d’environ 4500 m2 (
 Ce salon couvre tous les types de modélisme ferroviaire, toutes les échelles, un choix de professionnels et de commerçants permettant de découvrir les nouveautés et la promotion du modélisme envers les jeunes (Juniors du rail).
 
 FreeLUG participera à cette exposition les 11 et 12 novembre en apportant de quoi monter un réseau occupant un espace d’environ 28m par 2m incluant une ville (moderne et quartier médiéval), une montagne, un téléphérique, une zone industrielle, un pont tournant, une zone de triage, des trains pilotés en numérique (DCC), des aiguillages motorisés et automatisés pour la circulation, etc... Et le tout rien qu’en LEGO ! Enfin presque, car il y aura aussi deux caméras vidéos, l’une montée dans une rame circulante et l’autre montée sur une grue mobile. Et puis le DCC qui n’est pas fabriqué par LEGO.  
-Vous pouvez vous faire une toute petite idée de ce qui se prépare en consultant [le plan](http://photos.freelug.org/main.php/v/Frogleap/ExpositionsLego/PreparationAMFC2006/) concocté par les 14 participants. Bref, on devrait bien s’amuser à monter tout ça et intéresser le public qui viendra voir le spectacle, en espérant que vous y serez !
+Vous pouvez vous faire une toute petite idée de ce qui se prépare en consultant [le plan](/galeries/4e9bea7d40574a55c8aa283b/) concocté par les 14 participants. Bref, on devrait bien s’amuser à monter tout ça et intéresser le public qui viendra voir le spectacle, en espérant que vous y serez !
 
 Les adhérents de FreeLUG participant à cette exposition sont par ordre alphabétique :  
 Loys Bailly  

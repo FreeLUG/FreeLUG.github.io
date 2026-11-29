@@ -62,4 +62,4 @@ Quant à Bruno, ses trains PFS avaient élu domicile au centre du dispositif ave
 
 L’exposition a été un grand succès pour une première (1 300 personnes), dépassant même les espérances des organisateurs. Et il y a fort à parier qu’une nouvelle édition verra le jour !
 
-Les photos en ligne : [Denis](http://photos.freelug.org/main.php/v/dlaurencon/Expo/Etampes+2013/).
+Les photos en ligne : [Denis](/galeries/e8dc49ba575eae26884d7e90/).
