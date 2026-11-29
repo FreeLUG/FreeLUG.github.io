@@ -16,7 +16,7 @@ source_url: "https://www.freelug.org/spip.php?article1177"
 
 ## La première fois : exposition de Claix - novembre 2005
 
-![](/media/archive/6ccfd324ee1e03da0960244e.jpg)
+![](/media/archive/2006/6ccfd324ee1e03da0960244e.webp)
 
 **1ère ligne droite à Claix en 2005. Pas encore une LGV !**
 
@@ -25,21 +25,17 @@ Xavier avait construit un TGV, alors pour cette exposition, on fait une ligne dr
 
 On en parle...
 
-Video Player
-
-[Vidéo de la publication d’origine](https://www.freelug.org/IMG/avi/xavier_tgv_claix2005_01.avi)
+[Voir la vidéo (MP4)](/media/video/xavier_tgv_claix2005_01.mp4)
 
 **TGV Xavier -a**
 
-Video Player
-
-[Vidéo de la publication d’origine](https://www.freelug.org/IMG/avi/xavier_tgv_claix2005_02.avi)
+[Voir la vidéo (MP4)](/media/video/xavier_tgv_claix2005_02.mp4)
 
 **TGV Xavier - b**
 
 ## Puis Saint-Rambert novembre 2007
 
-![](/media/archive/8c5fb7cf67e5648b397d51e5.jpg)
+![](/media/archive/2010/8c5fb7cf67e5648b397d51e5.jpg)
 
 **En 2007 à St Rambert d’Albon. 18 m de ligne droite**
 
@@ -62,7 +58,7 @@ La ligne droite fait 30 mètres et la mesure de vitesse se fait sur 10 mètres. 
 
 ## Saint-Rambert, novembre 2009
 
-![](/media/archive/e58fbcce67b594c5ce8e9815.jpg)
+![](/media/archive/2010/e58fbcce67b594c5ce8e9815.webp)
 
 Seconde sortie officielle de tout le système. Il n’y a pas de nouveauté coté voie. Mais coté alimentation électrique et chrono le système est maintenant complètement fiabilisé avec l’expérience de Fana’briques en 2008. La ligne droite fait 27 mètres et la mesure de vitesse se fait sur 7 mètres.  
 **–** 639 : le nombre de runs effectués pendant les 16h d’ouverture de l’exposition. Ca fait quand même un run toutes les minutes et demi pause repas et reconstruction comprises.  
@@ -78,7 +74,7 @@ Nous avons donc eu deux records de vitesse réelle : Jérôme et son prototype 
 
 Pour cette édition de Fana’briques 2010, c’est la première sortie de la LGV V2. Certes, sur un tour complet, cette LGV permet une circulation beaucoup plus rapide avec son grand rayon de courbure et son dévers ; mais pas record de vitesse pure à la clef !
 
-![](/media/archive/da72125268f671072feef3f6.jpg)
+![](/media/archive/2010/da72125268f671072feef3f6.webp)
 
 La plus haute vitesse atteinte pour la catégorie officielle est de 20,42 Km/H réel par le tout nouveau Thalys de Daniel Stoeffler.
 
@@ -86,11 +82,11 @@ Dans la catégorie proto, encore Daniel Stoeffler avec le BBR50x6 pour une vites
 
 ## Récapitulatif catégorie officielle
 
-![](/media/archive/102068c7d771ab309facba57.jpg)
+![](/media/archive/2010/102068c7d771ab309facba57.webp)
 
 ## Récapitulatif catégorie ’proto’
 
-![](/media/archive/d7d6af360dc8b47bac95c2f4.jpg)
+![](/media/archive/2010/d7d6af360dc8b47bac95c2f4.webp)
 
 _Nota important à propos des ces deux tableaux récapitulatifs_
 

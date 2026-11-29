@@ -23,7 +23,7 @@ L’électricien qui sommeille en nous se pose donc la question de comment utili
 
 Le premier type de branchement est le plus simple : on veut faire fonctionner un moteur en utilisant le régulateur 9V. Il suffit d’utiliser le câble adaptateur 9V-PFS pour cela.
 
-![](/media/archive/1a38fb99cf0787e365e23659.jpg)
+![](/media/archive/2008/1a38fb99cf0787e365e23659.webp)
 
 **Alimentation directe**
 
@@ -50,7 +50,7 @@ En actionnant l’interrupteur du boîtier dans le bon sens (cela dépend du sen
 Nous nous saisissons de la télécommande, et d’une pression sur le levier, nous actionnons le moteur.  
 Mais encore plus intéressant, la vitesse du moteur dépend la tension délivrée par le régulateur 9V.
 
-![](/media/archive/b405572d4babdcde991300d2.jpg)
+![](/media/archive/2008/b405572d4babdcde991300d2.webp)
 
 **Alimentation via récepteur IR**
 

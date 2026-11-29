@@ -18,19 +18,19 @@ Le personnage que nous vous proposons de construire aujourd’hui est le Obi-Wan
 
 Le personnage mesure un peu moins de 9 plaques (8,3cm) pour 56 pièces qui vous coûteront environ 6 euros. C’est un personnage un peu petit - nous mettrons cela sur le compte de l’âge.
 
-[![](/media/archive/f11e9107eaf966285216c3dc.png)](https://www.freelug.org/IMG/png/OWK.png)
+[![](/media/archive/2015/f11e9107eaf966285216c3dc.png)](https://www.freelug.org/IMG/png/OWK.png)
 
 Ce qui est intéressant avec ce personnage, c’est qu’en lieu et place de jambes, il est construit sur des briques pentues de grandes tailles pour simuler les manteaux amples et les capes Jedi.
 
-[![](/media/archive/7701e1cdc89bc822cecda406.png)](https://www.freelug.org/IMG/png/OWKStage1.png)
+[![](/media/archive/2015/7701e1cdc89bc822cecda406.png)](https://www.freelug.org/IMG/png/OWKStage1.png)
 
 La tête est un design on ne peut plus classique. Barbe et cheveux court.
 
-[![](/media/archive/5caaa4fcb43d14b75cdd26f5.png)](https://www.freelug.org/IMG/png/OWKStage2.png)
+[![](/media/archive/2015/5caaa4fcb43d14b75cdd26f5.png)](https://www.freelug.org/IMG/png/OWKStage2.png)
 
 Les bras utilisent des plaques charnières à clic et c’est peut être là que vous aurez le plus de difficultés à reproduire le personnage. En effet la [plaque hinge avec un doigt](http://alpha.bricklink.com/pages/clone/catalogitem.page?P=44301#T=C), en marron, n’apparaît que dans trois sets plutôt confidentiels.
 
-[![](/media/archive/5338172c5b288e83a82c3da0.png)](https://www.freelug.org/IMG/png/OWKStage3.png)
+[![](/media/archive/2015/5338172c5b288e83a82c3da0.png)](https://www.freelug.org/IMG/png/OWKStage3.png)
 
 Pour finir, le vieux Ben utilise un sabre laser bleu. Mais la barre 6.6L bleue est d’une rareté telle qu’il est peut probable que vous la possédiez ou que vous souhaitiez l’acheter (plus de 10 euros !). Toutefois d’autres couleurs sont disponibles (comme le Pearl Gold très courant en version 6L qui peux faire un bel effet). La Bar 3L, quant à elle, est vraiment trop courte à cette échelle même si elle est disponible dans un très joli bleu transparent.
 

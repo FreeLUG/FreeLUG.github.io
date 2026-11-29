@@ -16,7 +16,7 @@ On attaque maintenant les choses sérieuses avec les grosses boîtes de la gamme
 
 Et voici un autre thème très apprécié des AFOLs : l’espace ! Comble du bonheur le célèbre logo classic-space a été repris pour le nom de la boîte que l’on va s’empresser d’ouvrir :
 
-![](/media/archive/ba49db1cdc764dff25c3e3b1.jpg)
+![](/media/archive/2009/ba49db1cdc764dff25c3e3b1.webp)
 
 **Ouverture de la boîte**
 
@@ -24,7 +24,7 @@ Le montage du set s’avère très facile bien qu’un peu répétitif. Facile p
 
 Un peu répétitif, car on a tout de même à construire 26 murs identiques constitués d’une brique 1x4 surmontée d’une tile grille 1x2. Je pense qu’en fait les designers auraient pu se contenter d’un mur fait d’une simple brique 1x4, la décoration avec la grille étant superflue (et fastidieuse à monter).
 
-![](/media/archive/cad053b6ea99fb7f8493104d.jpg)
+![](/media/archive/2009/cad053b6ea99fb7f8493104d.webp)
 
 **Montage à la chaîne**
 
@@ -32,7 +32,7 @@ Le jeu est donc un jeu de construction qui pourrait de très loin s’apparenter
 
 Sur les deux cotés de la plaque de base, il y a une échelle de points, une pour chaque joueur. Une microfig (puisque c’est maintenant le terme consacré) pour chaque joueur sert de marqueur de point et se déplace le long de l’échelle de points. Les joueurs doivent marquer suffisamment de points (11 points en fait) pour atteindre la fusée (qui est purement décorative).
 
-![](/media/archive/70805237aa07c5bc334d221a.jpg)
+![](/media/archive/2009/70805237aa07c5bc334d221a.webp)
 
 **En cours de partie**
 
@@ -40,7 +40,7 @@ Pour marquer des points, c’est assez simple, il suffit de déplacer les robots
 
 Admirez cette microfig avec le logo space-classic !
 
-![](/media/archive/17edce8be0a6f191dd000bbf.jpg)
+![](/media/archive/2009/17edce8be0a6f191dd000bbf.webp)
 
 **Une nouvelle Fig space-classic débarque sur notre planète !**
 
@@ -50,7 +50,7 @@ A son tour de jeu, on lance le dé et selon les couleurs obtenues (parfois une m
 **–** jaune : déplacement d’un astronaute et/ou robot de 4 tenons (pouvant être séparés entre plusieurs pions)  
 **–** gris : déplacement des OVNI (qui sont des bloqueurs de robots et empêchent la construction de murs).
 
-![](/media/archive/e4973979925a6e97941432e5.jpg)
+![](/media/archive/2009/e4973979925a6e97941432e5.webp)
 
 **Un dé bien coloré**
 
@@ -58,7 +58,7 @@ Un autre point de règle important du point de vue tactique est que les joueurs 
 
 En lisant les règles j’ai un peu craint que les soucoupes volantes soient difficiles à manier. J’ai eu peur que le syndrome [Race 3000](/articles/revue-de-la-boite-3839-race-3000/) refasse surface, mais en fait pas du tout. Car les soucoupes chapeautent complètement les robots donc il est très facile de voir si un robot est bloqué ou non, il n’y a aucune ambiguïté.
 
-![](/media/archive/6a6b68eacec7ccd4292c89ee.jpg)
+![](/media/archive/2009/6a6b68eacec7ccd4292c89ee.webp)
 
 **Deux robot coincés sous la soucoupe...**
 
@@ -66,7 +66,7 @@ Finalement pour savoir à qui appartient une base, il suffit de compter le nombr
 
 Autant vous dire que ce jeu est très tactique et ma fille de 4 ans n’a pas pu y jouer, c’était beaucoup trop compliqué pour elle. L’âge conseillé sur la boîte est de 7 ans, mais pour moi, ce jeu est résolument adulte.
 
-![](/media/archive/3888b23a2b15aed6b2fe0750.jpg)
+![](/media/archive/2009/3888b23a2b15aed6b2fe0750.webp)
 
 **Photo de famille**
 

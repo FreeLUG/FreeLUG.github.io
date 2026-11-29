@@ -11,7 +11,7 @@ source_url: "https://www.freelug.org/spip.php?article753"
 
 Traduction de l’[article de Linus Bohman](http://www.brothers-brick.com/2008/05/05/lego-is-communication-context/) paru sur [The Brothers Brick (TBB)](http://www.brothers-brick.com/).
 
-![](/media/archive/28e356b2d12c8e856fe21332.jpg)
+![](/media/archive/2008/28e356b2d12c8e856fe21332.webp)
 
 Comme je l’ai écrit en [introduction](/articles/le-lego-est-communication-introduction/), nous considérons ici les créations LEGO comme un message. Cela signifie que nous plaçons les MOCs (pour My Own Creation - ma création perso - souvenez-vous) au même niveau qu’un article dans un magazine, qu’une lettre au Père Noël ou qu’une œuvre d’art. Le LEGO est en ce sens simplement un autre média. Mais à quoi nous conduit cette définition ?
 
@@ -21,7 +21,7 @@ Je diviserai ici les relations contextuelles en deux parties : le message (le M
 
 Un de mes amis m’a dit un jour "Pour dire quelque chose, il faut d’abord que tu aies quelque chose à dire". C’est une phrase que l’on peux citer spontanément mais qui est porteuse de plus de sagesse : Tu ne peux pas exprimer tes pensées si tu ne comprends pas ce que tu penses. Il est hautement probable que [les frères du collectif Arvo](http://www.brickshelf.com/cgi-bin/gallery.cgi?m=arvo) ont fait des recherches approfondies avant de construire cette incroyable [sculpture d’alien](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=284681).
 
-![](/media/archive/952a40bc8e24fb27c96f5125.jpg)
+![](/media/archive/2008/952a40bc8e24fb27c96f5125.webp)
 
 Cette création respecte ici des conventions que nous allons illustrer à l’aide d’un scénario alambiqué. Imaginons que les frères Arvo n’aient pas créé cette sculpture. Imaginez qu’ils aient intitulé [leurs écouteurs](http://www.brickshelf.com/gallery/arvo/Legodreams/Objects/lego_headphones_01.jpg) "l’alien de H.R. Giger" (ce qu’en théorie ils auraient parfaitement pu faire). Cela aurait-il été adéquat ?
 

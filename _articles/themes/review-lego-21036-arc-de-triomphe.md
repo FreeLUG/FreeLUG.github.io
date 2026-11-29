@@ -16,50 +16,50 @@ Bonjour à tous, aujourd’hui je vous propose une review du set 21036 dans la g
 
 Ce set sorti en 2017 est composé de 386 pièces et coûte 34,99 euros, soit un ratio prix/pièce de 9 centimes d’euros.
 
-![](/media/archive/c0ed264eb342c74b87fef56e.png)
+![](/media/archive/2018/c0ed264eb342c74b87fef56e.png)
 
 Au recto, on retrouve la signature de la gamme _Architecture_, boite totalement noire avec le set mis en avant sur des plans de construction.
 
-[![](/media/archive/64469abf3d3436ad7fbbdada.png)](https://www.freelug.org/IMG/png/arctriomphebox_recto.png)
+[![](/media/archive/2018/64469abf3d3436ad7fbbdada.png)](https://www.freelug.org/IMG/png/arctriomphebox_recto.png)
 
 Au verso, des photos de l’édifice, la taille du modèle _LEGO_ et des informations.
 
-[![](/media/archive/0620ec3ad54eade0e55ee49e.png)](https://www.freelug.org/IMG/png/arctriomphebox_verso.png)
+[![](/media/archive/2018/0620ec3ad54eade0e55ee49e.png)](https://www.freelug.org/IMG/png/arctriomphebox_verso.png)
 
 La boite contient quatre sachets et une notice.
 
-[![](/media/archive/432e4ce3474933bfa6368ff7.png)](https://www.freelug.org/IMG/png/arctriomphe_02.png)
+[![](/media/archive/2018/432e4ce3474933bfa6368ff7.png)](https://www.freelug.org/IMG/png/arctriomphe_02.png)
 
 * * *
 
 On commence la construction par le socle qui portera l’édifice.  
 Vous apercevez aussi une des technique de montage, un sachet par boite. D’autres préfèrent mélanger toutes les pièces.
 
-[![](/media/archive/3621ad186080046849fb2ab8.png)](https://www.freelug.org/IMG/png/arctriomphe_03.png)
+[![](/media/archive/2018/3621ad186080046849fb2ab8.png)](https://www.freelug.org/IMG/png/arctriomphe_03.png)
 
 Le socle de base avec sa tile sérigraphiée "**Arc de Triomphe**".
 
-[![](/media/archive/7c80391e2f7bb462d0a387a2.png)](https://www.freelug.org/IMG/png/arctriomphe_04.png)
+[![](/media/archive/2018/7c80391e2f7bb462d0a387a2.png)](https://www.freelug.org/IMG/png/arctriomphe_04.png)
 
 Le socle décoré avec des _tile tan_ et des _plates_ grises, on voit distinctement où vont venir les pieds de l’Arc et la flamme du soldat inconnu.
 
-[![](/media/archive/084f1a170ced68130399f470.png)](https://www.freelug.org/IMG/png/arctriomphe_05.png)
+[![](/media/archive/2018/084f1a170ced68130399f470.png)](https://www.freelug.org/IMG/png/arctriomphe_05.png)
 
 La flamme est en place, ainsi que les quatre pieds reliés par des arches, notez l’utilisation des microfigs pour les statues.
 
-[![](/media/archive/0836ea0a6b0cf4b779b0dae3.png)](https://www.freelug.org/IMG/png/arctriomphe_06.png)
+[![](/media/archive/2018/0836ea0a6b0cf4b779b0dae3.png)](https://www.freelug.org/IMG/png/arctriomphe_06.png)
 
 Nous sommes presque à la fin, manque plus que le haut de l’Arc.
 
-[![](/media/archive/89d000f8dd8d8f9db2536042.png)](https://www.freelug.org/IMG/png/arctriomphe_07.png)
+[![](/media/archive/2018/89d000f8dd8d8f9db2536042.png)](https://www.freelug.org/IMG/png/arctriomphe_07.png)
 
 Et voici l’Arc de Triomphe terminé.
 
-[![](/media/archive/4232577cfa835c59b7f6710b.png)](https://www.freelug.org/IMG/png/arctriomphe_08.png)
+[![](/media/archive/2018/4232577cfa835c59b7f6710b.png)](https://www.freelug.org/IMG/png/arctriomphe_08.png)
 
 Vue de trois-quart.
 
-[![](/media/archive/d8b3b19cd2d7249bbdd0bc80.png)](https://www.freelug.org/IMG/png/arctriomphe_09.png)
+[![](/media/archive/2018/d8b3b19cd2d7249bbdd0bc80.png)](https://www.freelug.org/IMG/png/arctriomphe_09.png)
 
 * * *
 

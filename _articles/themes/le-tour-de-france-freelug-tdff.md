@@ -20,11 +20,11 @@ L’idée est que le Tour de France puisse servir de fil rouge pour des layouts 
 
 Il est à noter que la société LEGO a sorti seulement quatre sets privés Deutsche Telekom en 2000 sur ce thème ; sets avec les fameux vélos roses.
 
-![](/media/archive/8f71b21332d46cf98af9b618.jpg)
+![](/media/archive/2012/8f71b21332d46cf98af9b618.webp)
 
 Et pour le vélo jaune , un seul set à l’appel : le 6420 ’Post Office’
 
-![](/media/archive/6a43a194e5f98e3a5b160724.jpg)
+![](/media/archive/2012/6a43a194e5f98e3a5b160724.webp)
 
 [Tous les autres sets ayant au moins une bicyclette](http://www.bricklink.com/catalogItemIn.asp?P=4719c01&in=S)
 
@@ -32,9 +32,9 @@ Et pour le vélo jaune , un seul set à l’appel : le 6420 ’Post Office’
 
 [Fana’Briques 2006](/articles/fana-briques-2006-une-reussite/) : le Tour de France passe à Rosheim devant la salle d’exposition !
 
-![](/media/archive/2bad6f33b7118454cc8ff232.jpg)
+![](/media/archive/2012/2bad6f33b7118454cc8ff232.webp)
 
-![](/media/archive/f7d6c96774bb1595182117f8.jpg)
+![](/media/archive/2012/f7d6c96774bb1595182117f8.webp)
 
 ## Le Tour de France FreeLUG ? ( TDFF)
 
@@ -60,7 +60,7 @@ Il faut que des trains puissent circuler devant le Tour de France car en exposit
 
 Pour que les différents modules puissent se raccorder sans problème, il faut (un peu comme le GBB) définir un point d’entrée et un point de sortie standard pour le module type du TDFF ainsi qu’une dimension minimum.
 
-![](/media/archive/a660ae2425bfaba3b00fea5f.jpg)
+![](/media/archive/2012/a660ae2425bfaba3b00fea5f.webp)
 
 ## Taille d’un module TDFF
 

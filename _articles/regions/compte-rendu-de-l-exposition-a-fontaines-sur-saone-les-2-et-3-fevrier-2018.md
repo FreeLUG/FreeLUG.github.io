@@ -35,27 +35,27 @@ En [2016](/articles/exposition-a-fontaines-sur-saone-le-7-fevrier-2016/), nous �
 
 Cette année, avec Fabrice, nous présentions un diorama médiéval.
 
-![](/media/archive/3b95947fa2e3a4c13986389e.jpg)
+![](/media/archive/2018/3b95947fa2e3a4c13986389e.webp)
 
 Même la Justice League s’était mise à jouer le jeu et revêtir sa tenue médiévale :)
 
-![](/media/archive/4dde1abd2c5eff5156671fa8.jpg)
+![](/media/archive/2018/4dde1abd2c5eff5156671fa8.webp)
 
 A nos côtés, Loys a fait sensation avec sa ville à l’échelle micro.
 
-![](/media/archive/23a4cd7092804c42bc69e257.jpg)
+![](/media/archive/2018/23a4cd7092804c42bc69e257.webp)
 
 La variété était une nouvelle fois au rendez-vous, avec du Star Wars, du Space, du City, etc.
 
-![](/media/archive/c15b2fdf9727e83e50f09c4c.jpg)
+![](/media/archive/2018/c15b2fdf9727e83e50f09c4c.webp)
 
-![](/media/archive/fa7e4cf2cb88d66456105579.jpg)
+![](/media/archive/2018/fa7e4cf2cb88d66456105579.webp)
 
-![](/media/archive/da85358d70f0b0362ddd162b.jpg)
+![](/media/archive/2018/da85358d70f0b0362ddd162b.webp)
 
 Et bien sûr, la traditionnelle animation mosaïque permettait aux petits et grands de participer à une belle construction collaborative !
 
-![](/media/archive/57355cb9b6edfa42fdcd83b8.jpg)
+![](/media/archive/2018/57355cb9b6edfa42fdcd83b8.webp)
 
 Rendez-vous dans 2 ans pour une prochaine !
 

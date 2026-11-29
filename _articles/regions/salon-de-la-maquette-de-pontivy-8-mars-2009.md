@@ -19,7 +19,7 @@ Ma dernière prestation sur une journée remonte à 2 ans et, pour moi, il n’�
 **–** la Z850 de la ligne de Chamonix  
 **–** le train de secours SNCF avec la Cockeryl 85t.
 
-![](/media/archive/42d9746d063ccd664eb7e0ec.jpg)
+![](/media/archive/2009/42d9746d063ccd664eb7e0ec.webp)
 
 Parti sur la base de 3m, je me suis retrouvé avec 6m de tables suite à défection de mon président de la maquette, il a fallu donc improviser sous un soleil généreux :  
 **–** Le diorama de la barge au milieu et deux circuits simples avec les différents trains .  
@@ -29,7 +29,7 @@ Bien entendu, par curiosité, j’ai du expliquer au public le mécanisme des mo
 
 Le stand LEGO a dégagé une forte impression et j’ai eu beaucoup d’encouragements... le livre d’or était là même pour les Anglais très nombreux !!!
 
-![](/media/archive/bab61981716204557ef049f3.jpg)
+![](/media/archive/2009/bab61981716204557ef049f3.webp)
 
 Sur place, un nouvel adhérent de FreeLUG de Redon est venu spécialement me voir, c’était très sympa de sa part, j’espère qu’on se reverra à la fin du mois à Pont-Péan s’il lit mon article.
 

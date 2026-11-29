@@ -29,7 +29,7 @@ Ce devait être une petite exposition d’une petite journée !!
 
 C’était notre quatrième participation aux expositions organisées par OMNIBUS, le club ferroviaire de Bourgoin-Jallieu. On peut presque dire que FreeLUG et Omnibus sont des "partenaires historiques". Et du coup, les organisateurs comptaient bien sur nous pour leur exposition "les jeux de construction". Nous disposions donc de tout l’étage supérieur de la salle pour nos LEGO.
 
-![](/media/archive/5d5f101259da284b5839f2c1.jpg)
+![](/media/archive/2009/5d5f101259da284b5839f2c1.webp)
 
 Nous nous sommes organisés sur plusieurs thèmes, mais pour une journée, franchement nous ne cherchions ni à faire de l’exclusivité, ni à faire du trop grand (ah bon ??? ^^). Il y avait un réseau ville/train qui reprenait une portion de [l’exposition d’Orléans 2008](/articles/resume-du-salon-du-modelisme-ferroviaire-d-orleans-2008/), complété par un module de Pierre Laurenge, et d’un triage. Il y avait aussi une reconstitution d’une bataille terrestre Star Wars présentée par Pierre Charles et Etienne Laurenge.
 
@@ -66,7 +66,7 @@ Je me suis donc incrusté dans le module de Loys, Denis, Jac et Xavier, qu’ils
 
 J’ai présenté un centre commercial, une petite zone de travaux et quelques villas...
 
-![](/media/archive/641442e46488389a6e640a80.jpg)
+![](/media/archive/2009/641442e46488389a6e640a80.webp)
 
 Cette exposition sur une journée fut intense puisque commencé la veille.
 

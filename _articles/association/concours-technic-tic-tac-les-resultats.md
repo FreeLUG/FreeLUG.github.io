@@ -32,43 +32,39 @@ Les participations sont présentées dans l’ordre de réception.
 
 **01 - Philippe H. (Philo) - "Santa Clock"**
 
-[![](/media/archive/89d821790b9907b27da1efd0.jpg)](https://www.freelug.org/IMG/jpg/01-01.jpg)
+[![](/media/archive/2022/89d821790b9907b27da1efd0.webp)](https://www.freelug.org/IMG/jpg/01-01.jpg)
 
-[![](/media/archive/299b474a47798961b9bade23.jpg)](https://www.freelug.org/IMG/jpg/01-02.jpg)
+[![](/media/archive/2022/299b474a47798961b9bade23.webp)](https://www.freelug.org/IMG/jpg/01-02.jpg)
 
-[![](/media/archive/92b369efea4ffbf8cbdd4146.jpg)](https://www.freelug.org/IMG/jpg/01-03.jpg)
+[![](/media/archive/2022/92b369efea4ffbf8cbdd4146.webp)](https://www.freelug.org/IMG/jpg/01-03.jpg)
 
-[![](/media/archive/b1a123a7c94271c408f1f407.jpg)](https://www.freelug.org/IMG/jpg/01-04.jpg)
+[![](/media/archive/2022/b1a123a7c94271c408f1f407.webp)](https://www.freelug.org/IMG/jpg/01-04.jpg)
 
-[![](/media/archive/14199cb258fd8cbb8aeae418.jpg)](https://www.freelug.org/IMG/jpg/01-05.jpg)
+[![](/media/archive/2022/14199cb258fd8cbb8aeae418.webp)](https://www.freelug.org/IMG/jpg/01-05.jpg)
 
-[![](/media/archive/c395f2a2604e533d7c3ef0de.jpg)](https://www.freelug.org/IMG/jpg/01-06.jpg)
+[![](/media/archive/2022/c395f2a2604e533d7c3ef0de.webp)](https://www.freelug.org/IMG/jpg/01-06.jpg)
 
-[![](/media/archive/9edb812bccd7254a868c9fdb.jpg)](https://www.freelug.org/IMG/jpg/01-07.jpg)
+[![](/media/archive/2022/9edb812bccd7254a868c9fdb.webp)](https://www.freelug.org/IMG/jpg/01-07.jpg)
 
-Video Player
-
-[Vidéo de la publication d’origine](https://www.freelug.org/IMG/mp4/01-video.mp4)
+[Voir la vidéo (MP4)](/media/video/01-video.mp4)
 
 Pour les plus curieux, voici le Making-Of :
 
-[![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/making-of_01.pdf "PDF - 377.1 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/making-of_01.pdf "PDF - 377.1 kio")
 
 * * *
 
 **02 - Thomas B. - "Un Père Noël renversant"**
 
-[![](/media/archive/b2ce7ba0e8ee179811c536b0.jpg)](https://www.freelug.org/IMG/jpg/02-01_personnalise_.jpg)
+[![](/media/archive/2022/b2ce7ba0e8ee179811c536b0.webp)](https://www.freelug.org/IMG/jpg/02-01_personnalise_.jpg)
 
-[![](/media/archive/94bf0140a0ebb4de4a14b323.jpg)](https://www.freelug.org/IMG/jpg/02-02_personnalise_.jpg)
+[![](/media/archive/2022/94bf0140a0ebb4de4a14b323.webp)](https://www.freelug.org/IMG/jpg/02-02_personnalise_.jpg)
 
-[![](/media/archive/51bff6dd5909de14d9b73eed.jpg)](https://www.freelug.org/IMG/jpg/02-03_personnalise_.jpg)
+[![](/media/archive/2022/51bff6dd5909de14d9b73eed.webp)](https://www.freelug.org/IMG/jpg/02-03_personnalise_.jpg)
 
-[![](/media/archive/304e1bdfad524ec97643c2c5.jpg)](https://www.freelug.org/IMG/jpg/02-04_personnalise_.jpg)
+[![](/media/archive/2022/304e1bdfad524ec97643c2c5.webp)](https://www.freelug.org/IMG/jpg/02-04_personnalise_.jpg)
 
-Video Player
-
-[Vidéo de la publication d’origine](https://www.freelug.org/IMG/mp4/02_-_video.mp4)
+[Voir la vidéo (MP4)](/media/video/02_-_video.mp4)
 
 * * *
 
@@ -76,17 +72,15 @@ Video Player
 3 aiguilles, les secondes, les minutes et les heures. Tout est fonctionnel.  
 3600 tours de la petite fait 1 tour des minutes et 60 tours des minutes font 1 tour des heures.
 
-[![](/media/archive/d871b5a075fcf2f1bba61a72.jpg)](https://www.freelug.org/IMG/jpg/03-01_personnalise_.jpg)
+[![](/media/archive/2022/d871b5a075fcf2f1bba61a72.webp)](https://www.freelug.org/IMG/jpg/03-01_personnalise_.jpg)
 
-[![](/media/archive/87af57432f4d74574a20fbea.jpg)](https://www.freelug.org/IMG/jpg/03-02_personnalise_.jpg)
+[![](/media/archive/2022/87af57432f4d74574a20fbea.webp)](https://www.freelug.org/IMG/jpg/03-02_personnalise_.jpg)
 
-[![](/media/archive/33035bc318684f8f47f99343.jpg)](https://www.freelug.org/IMG/jpg/03-03_personnalise_.jpg)
+[![](/media/archive/2022/33035bc318684f8f47f99343.webp)](https://www.freelug.org/IMG/jpg/03-03_personnalise_.jpg)
 
-[![](/media/archive/cd84c6f5d63a43f3d7e2e971.jpg)](https://www.freelug.org/IMG/jpg/03-04_personnalise_.jpg)
+[![](/media/archive/2022/cd84c6f5d63a43f3d7e2e971.webp)](https://www.freelug.org/IMG/jpg/03-04_personnalise_.jpg)
 
-Video Player
-
-[Vidéo de la publication d’origine](https://www.freelug.org/IMG/mp4/03-video.mp4)
+[Voir la vidéo (MP4)](/media/video/03-video.mp4)
 
 * * *
 

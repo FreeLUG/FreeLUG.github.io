@@ -17,19 +17,19 @@ Après la motorisation des aiguillages 9V, il est bien besoin d’organiser un p
 
 Le Principe est basé sur un levier basculant commandant un inverseur de polarité 9V Technic.
 
-![](/media/archive/46e64c2d35feb3f6e8721a4f.jpg)
+![](/media/archive/2004/46e64c2d35feb3f6e8721a4f.webp)
 
 Il y a un petit élastique (courroie blanche) dans le bloc pour garantir le retour en position centrale du levier après commande.
 
-![](/media/archive/9f05dc5c2fcc5d23627e6012.jpg)
+![](/media/archive/2004/9f05dc5c2fcc5d23627e6012.webp)
 
 La structure est modulaire permettant d’emboiter plusieurs blocs les uns aux autres pour unifier un pupitre de commande des aiguillages.
 
-![](/media/archive/15566b45a001c013d32859a9.jpg)
+![](/media/archive/2004/15566b45a001c013d32859a9.webp)
 
 En faisant attention à la polarité des branchements, on peut s’arranger pour avoir la commande "voie déviée" toujours vers le haut et la commande "voie directe" toujours vers le bas, comme montré sur les photos.
 
-![](/media/archive/dd107d173c68775396921d9d.jpg)
+![](/media/archive/2004/dd107d173c68775396921d9d.webp)
 
 De cette manière, la gestion du réseau en marche se trouve simplifiée. Vous remarquerez le codage couleur sur chaque levier. Une brique de couleur correspondante est montée sur chaque aiguillage pour faciliter le repérage pendant les phases de jeu. Les enfants apprécient bien :-)
 

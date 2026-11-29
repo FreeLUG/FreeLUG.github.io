@@ -31,7 +31,7 @@ Après les présentations, nous avons rejoint notre table au chaud.
 
 Ce premier restolego de l’année fut l’occasion de saluer l’arrivée de Julien, Laurent et Bruno, Jean-Noel, Thierry, Laurence, de présenter le calendrier 2011 des salons bretons et surtout de discuter.
 
-![](/media/archive/09ea06c5062c4b7593ec957e.jpg)
+![](/media/archive/2011/09ea06c5062c4b7593ec957e.webp)
 
 Pour ma part, j’avais amené la 8043, 8258, un camion JouéClub et en exclusivité, mon dernier bateau, un canot SNSM. Je laisse le soin aux autres de présenter leurs créations, collections...
 

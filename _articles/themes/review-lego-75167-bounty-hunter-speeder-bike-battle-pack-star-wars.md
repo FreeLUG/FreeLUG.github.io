@@ -14,21 +14,21 @@ Aujourd’hui, je vous propose la review du set 75167 dans la gamme _Star Wars_�
 
 Ce set, sorti en 2017 au prix de 14,99 €, est composé de 122 pièces, soit un ratio prix/pièce de 12 centimes d’euro.
 
-![](/media/archive/e157dc35a5c1d4ce003ff287.jpg)
+![](/media/archive/2018/e157dc35a5c1d4ce003ff287.webp)
 
 * * *
 
 Le contenu du set est intégré dans le décor désertique ressemblant à un couloir de vaisseau. Le bandeau du haut est constitué des logos _LEGO_ et _Star Wars_ et du casque de _Deathtrooper_ (comme tous les sets _Star Wars_ fournée 2017).
 
-![](/media/archive/fb98602de869840fbab62d03.png)
+![](/media/archive/2018/fb98602de869840fbab62d03.png)
 
 Au verso, plusieurs vignettes avec les rares éléments de jouabilité du set.
 
-![](/media/archive/518f6d87acddbd6d5eddf40d.png)
+![](/media/archive/2018/518f6d87acddbd6d5eddf40d.png)
 
 Une fois ouvert, le set contient trois sachets et une notice de construction.
 
-[![](/media/archive/147a420533c295ea40d9d031.jpg)](https://www.freelug.org/IMG/jpg/bountyhunterbp_03.jpg)
+[![](/media/archive/2018/147a420533c295ea40d9d031.webp)](https://www.freelug.org/IMG/jpg/bountyhunterbp_03.jpg)
 
 * * *
 
@@ -36,75 +36,75 @@ _[Dengar](https://brickset.com/minifigs/sw751/dengar-\(white-torso\))_ est une t
 
 **Il est à noter que toutes les figs sont exclusives à ce set**.
 
-[![](/media/archive/70fb4b1ba719fb722f8a7541.jpg)](https://www.freelug.org/IMG/jpg/bountyhunterbp_04.jpg)
+[![](/media/archive/2018/70fb4b1ba719fb722f8a7541.webp)](https://www.freelug.org/IMG/jpg/bountyhunterbp_04.jpg)
 
 Le dos fourmille de détails, c’est une bonne surprise.
 
-[![](/media/archive/c219f1cf1342e71452946f15.jpg)](https://www.freelug.org/IMG/jpg/bountyhunterbp_05.jpg)
+[![](/media/archive/2018/c219f1cf1342e71452946f15.webp)](https://www.freelug.org/IMG/jpg/bountyhunterbp_05.jpg)
 
-[![](/media/archive/d1070d0d23fa6cad50553210.jpg)](https://www.freelug.org/IMG/jpg/bountyhunterbp_06.jpg)
+[![](/media/archive/2018/d1070d0d23fa6cad50553210.webp)](https://www.freelug.org/IMG/jpg/bountyhunterbp_06.jpg)
 
 _[Bossk](https://brickset.com/minifigs/sw828/bossk-olive-green-\(75167\))_ est vraiment réussi, tant au niveau de la tête que de la couleur de la combinaison. Les sérigraphies sont fidèles à l’original et comprennent une foule de détails.
 
-[![](/media/archive/7ad8a4357a6b4a2c1746105c.jpg)](https://www.freelug.org/IMG/jpg/bountyhunterbp_07.jpg)
+[![](/media/archive/2018/7ad8a4357a6b4a2c1746105c.webp)](https://www.freelug.org/IMG/jpg/bountyhunterbp_07.jpg)
 
 Au verso, encore une fois les détails sont nombreux.
 
-[![](/media/archive/40f0c08fa763919c36aab947.jpg)](https://www.freelug.org/IMG/jpg/bountyhunterbp_08.jpg)
+[![](/media/archive/2018/40f0c08fa763919c36aab947.webp)](https://www.freelug.org/IMG/jpg/bountyhunterbp_08.jpg)
 
 _[4-LOM](https://brickset.com/minifigs/sw830/4-lom-\(75167\))_, ancien droïd protocolaire, est lui aussi une franche réussite. La tête aux yeux insectoïde et le corps ressemblant à _C-3PO_ font bon ménage, surtout dans cette couleur.
 
-[![](/media/archive/da1054f9f72e36aa69051c54.jpg)](https://www.freelug.org/IMG/jpg/bountyhunterbp_09.jpg)
+[![](/media/archive/2018/da1054f9f72e36aa69051c54.webp)](https://www.freelug.org/IMG/jpg/bountyhunterbp_09.jpg)
 
 Le dos est lui aussi richement décoré.
 
-[![](/media/archive/3c1bd99e1b8ee81074264eb8.jpg)](https://www.freelug.org/IMG/jpg/bountyhunterbp_10.jpg)
+[![](/media/archive/2018/3c1bd99e1b8ee81074264eb8.webp)](https://www.freelug.org/IMG/jpg/bountyhunterbp_10.jpg)
 
 _[IG-88](https://brickset.com/minifigs/sw831a/ig-88-\(75167\))_, rien de particulier à dire sur cette minifig quand on connait mon aversion pour ces corps _LEGO_. Seule la brique ronde 1x1 sérigraphiée trouve grâce à mes yeux.
 
-[![](/media/archive/0c12c37d11b23a83e2a8ae08.jpg)](https://www.freelug.org/IMG/jpg/bountyhunterbp_11.jpg)
+[![](/media/archive/2018/0c12c37d11b23a83e2a8ae08.webp)](https://www.freelug.org/IMG/jpg/bountyhunterbp_11.jpg)
 
 Faut-il vraiment commenter le dos ?
 
-[![](/media/archive/440636988b5a3e37e712ad49.jpg)](https://www.freelug.org/IMG/jpg/bountyhunterbp_12.jpg)
+[![](/media/archive/2018/440636988b5a3e37e712ad49.webp)](https://www.freelug.org/IMG/jpg/bountyhunterbp_12.jpg)
 
 * * *
 
 On commence la construction du _Speeder Bike_.
 
-[![](/media/archive/af87e96bfdb40aba02492460.jpg)](https://www.freelug.org/IMG/jpg/bountyhunterbp_14.jpg)
+[![](/media/archive/2018/af87e96bfdb40aba02492460.webp)](https://www.freelug.org/IMG/jpg/bountyhunterbp_14.jpg)
 
 Comme tout les _Battle Pack_, la construction n’est pas le point fort du modèle.
 
-[![](/media/archive/2a715fc19a51ab94e273e237.jpg)](https://www.freelug.org/IMG/jpg/bountyhunterbp_15.jpg)
+[![](/media/archive/2018/2a715fc19a51ab94e273e237.webp)](https://www.freelug.org/IMG/jpg/bountyhunterbp_15.jpg)
 
 Le montage est rapide.
 
-[![](/media/archive/d4ddc93b11311fcd09d092d5.jpg)](https://www.freelug.org/IMG/jpg/bountyhunterbp_16.jpg)
+[![](/media/archive/2018/d4ddc93b11311fcd09d092d5.webp)](https://www.freelug.org/IMG/jpg/bountyhunterbp_16.jpg)
 
 C’est déjà quasiment fini.
 
-[![](/media/archive/c3cd92fe141809945eab0f11.jpg)](https://www.freelug.org/IMG/jpg/bountyhunterbp_17.jpg)
+[![](/media/archive/2018/c3cd92fe141809945eab0f11.webp)](https://www.freelug.org/IMG/jpg/bountyhunterbp_17.jpg)
 
 Mis en situation avec les minifigs du set. Il faut avouer que ce n’est pas le pire des véhicules proposés dans un _Battle Pack_.
 
-[![](/media/archive/453220ec015d7f0fe8919fe0.jpg)](https://www.freelug.org/IMG/jpg/bountyhunterbp_18.jpg)
+[![](/media/archive/2018/453220ec015d7f0fe8919fe0.webp)](https://www.freelug.org/IMG/jpg/bountyhunterbp_18.jpg)
 
 Photos du set sous plusieurs angles de vue.
 
-[![](/media/archive/7048ee5424e28d4355806b0c.jpg)](https://www.freelug.org/IMG/jpg/bountyhunterbp_19.jpg)
+[![](/media/archive/2018/7048ee5424e28d4355806b0c.webp)](https://www.freelug.org/IMG/jpg/bountyhunterbp_19.jpg)
 
-[![](/media/archive/f84abc7a4f14dc0db24e299b.jpg)](https://www.freelug.org/IMG/jpg/bountyhunterbp_20.jpg)
+[![](/media/archive/2018/f84abc7a4f14dc0db24e299b.webp)](https://www.freelug.org/IMG/jpg/bountyhunterbp_20.jpg)
 
-[![](/media/archive/4f6d033eb3356304b0427e8d.jpg)](https://www.freelug.org/IMG/jpg/bountyhunterbp_21.jpg)
+[![](/media/archive/2018/4f6d033eb3356304b0427e8d.webp)](https://www.freelug.org/IMG/jpg/bountyhunterbp_21.jpg)
 
-[![](/media/archive/c0aa70c9768cee14aa7655d2.jpg)](https://www.freelug.org/IMG/jpg/bountyhunterbp_22.jpg)
+[![](/media/archive/2018/c0aa70c9768cee14aa7655d2.webp)](https://www.freelug.org/IMG/jpg/bountyhunterbp_22.jpg)
 
-[![](/media/archive/d8b74bd753b49836bf72ae52.jpg)](https://www.freelug.org/IMG/jpg/bountyhunterbp_23.jpg)
+[![](/media/archive/2018/d8b74bd753b49836bf72ae52.webp)](https://www.freelug.org/IMG/jpg/bountyhunterbp_23.jpg)
 
-[![](/media/archive/6fa0c79a52a0ccaa4802ee91.jpg)](https://www.freelug.org/IMG/jpg/bountyhunterbp_24.jpg)
+[![](/media/archive/2018/6fa0c79a52a0ccaa4802ee91.webp)](https://www.freelug.org/IMG/jpg/bountyhunterbp_24.jpg)
 
-[![](/media/archive/d97a622fea89083bbf51c972.jpg)](https://www.freelug.org/IMG/jpg/bountyhunterbp_25.jpg)
+[![](/media/archive/2018/d97a622fea89083bbf51c972.webp)](https://www.freelug.org/IMG/jpg/bountyhunterbp_25.jpg)
 
 * * *
 
@@ -118,4 +118,4 @@ Encore une fois, il est urgent d’attendre les soldes si vraiment vous voulez c
 
 Voici un GIF animé réalisé avec la totalité des photos prises pour cette review (cliquez sur l’image pour lancer l’animation).
 
-![](/media/archive/7e1bf188b6e2e4c83101b158.gif)
+![](/media/archive/2018/7e1bf188b6e2e4c83101b158.gif)

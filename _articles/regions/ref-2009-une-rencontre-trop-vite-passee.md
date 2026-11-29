@@ -39,7 +39,7 @@ La REF, c’est l’occasion de venir montrer ce que l’on a envie, que ce soit
 
 Jac est venu avec sa vallée traversée par un pont rail, ainsi que quelques créations. Avec beaucoup d’efforts, il a réussi à faire venir un ami passionné discret, Frank, qui a proposé une ville médiévale fortifiée intégrant les éléments de la gamme moyen-âge des années 80, ainsi qu’un train motorisé en voie étroite.
 
-![](/media/archive/9c2250699fdaf64bb08f1b14.jpg)
+![](/media/archive/2009/9c2250699fdaf64bb08f1b14.webp)
 
 **Stand de Franck**
 
@@ -51,7 +51,7 @@ Julien proposait un petit diorama Fabuland, Xavier des modules GBB. Pierre avait
 
 Premier concours officiel de [bull-train](/articles/le-bull-train/), les participants s’affrontaient avec des créations réalisées à l’avance ou à l’aide du stock de pièces mis à disposition par Pierrick. Nolanne nous a construit un superbe gabarit permettant la vérification de la taille des bull-trains avant le départ.
 
-![](/media/archive/a2ed4cfb429fe5ff6128063b.jpg)
+![](/media/archive/2009/a2ed4cfb429fe5ff6128063b.webp)
 
 Classement (basé sur la somme des minifigs renversées des 2 runs de seconde manche)
 
@@ -113,13 +113,13 @@ Classement du tournoi de techball
 - Pierrick - Bastien  
   4
 
-![](/media/archive/2f2f5a75707a2baa7cf6fa22.jpg)
+![](/media/archive/2009/2f2f5a75707a2baa7cf6fa22.webp)
 
 ## Le Tas de Briques
 
 Une activité simple consistait à évaluer le nombre de briques d’un tas de briques dont la valeur était inconnue de tous.
 
-![](/media/archive/cced61b64dabd1a0dfeb0dbf.jpg)
+![](/media/archive/2009/cced61b64dabd1a0dfeb0dbf.webp)
 
 **Tas de briques**
 
@@ -138,7 +138,7 @@ Celui qui s’est approché le plus de la bonne valeur fut David avec 2800 briqu
 
 Sur les 10 sucres à catapulter, un seul participant a atteint la barre fatidique de trois lancés réussis :)
 
-![](/media/archive/e17d1f754470aa76cac85c0d.jpg)
+![](/media/archive/2009/e17d1f754470aa76cac85c0d.webp)
 
 En tête, nous avions donc Nicolas (3 sucres), Jac et Sylvie avec 2 sucres. Neuf participants n’ont mis qu’un seul sucre, tandis que 13 autres n’y parvenaient pas du tout ! Pas facile d’être un bon nain catapulteur.
 
@@ -148,13 +148,13 @@ Sylvie finit par remporter le tournoi tandis que Jac et Nicolas s’éternisait 
 
 Le chanceux du jour fut encore David, qui repart avec un 5971.
 
-![](/media/archive/484cfd240528c4e3298ecdb6.jpg)
+![](/media/archive/2009/484cfd240528c4e3298ecdb6.webp)
 
 ## Les enchères
 
 Didier proposait des pièces et sets Technic, ainsi que des modèles exclusifs Brickmaster, à la vente aux enchères dont les recettes serviront à financer d’autres événements FreeLUG.
 
-![](/media/archive/5d475d3a276427d9dec4be18.jpg)
+![](/media/archive/2009/5d475d3a276427d9dec4be18.webp)
 
 Si les enchères étaient plus calmes au début, les participants ont joué le jeu sur les exclusivités StarWars !
 
@@ -164,7 +164,7 @@ Samedi soir, Jean-Yves nous a préparé sa spécialité, la paella.
 
 Dimanche midi (enfin, après-midi), Jean-Yves, aidé de Sylvain et d’un Pierrick dépassé par un barbecue fait maison, a remis la main à la cuisine pour nous servir viandes et saucisses.
 
-![](/media/archive/1bcbba98c26f01c87868cc18.jpg)
+![](/media/archive/2009/1bcbba98c26f01c87868cc18.webp)
 
 Un grand merci aussi à Stéphanie et aux autres compagnes pour la préparation des buffets.
 
@@ -172,7 +172,7 @@ Un grand merci aussi à Stéphanie et aux autres compagnes pour la préparation 
 
 Samedi en fin d’après-midi, une ballade dans Vénéjan nous permettait de découvrir ce charmant village provincial adossé à un flanc de montagne. Félicitations aux mariés que nous avons croisés dans les ruines ;)
 
-![](/media/archive/926292492e1ba7ecf275fbf4.jpg)
+![](/media/archive/2009/926292492e1ba7ecf275fbf4.webp)
 
 ## Les prolongations
 

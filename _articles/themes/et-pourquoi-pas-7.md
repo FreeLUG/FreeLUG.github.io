@@ -28,15 +28,15 @@ Le seul problème réside dans les techniques de montage pour obtenir des dimens
 
 Pour y parvenir nous pouvons utiliser une pièce présentant elle même un décalage. La première qui nous vient à l’esprit car elle est courante est la "jumper plate" :
 
-![](/media/archive/3f756f0eb507a047c8fe9c99.png)
+![](/media/archive/2006/3f756f0eb507a047c8fe9c99.png)
 
 mais d’autres peuvent être très utiles aussi :
 
-![](/media/archive/6456a29e2381bb4726cbe419.png)
+![](/media/archive/2006/6456a29e2381bb4726cbe419.png)
 
 Enfin ne résistons pas à vous montrer ce montage astucieux, ne réclamant pas de pièces rares, très solide et malgré cela peu utilisé :
 
-![](/media/archive/c67c09b5bde83c0eb6df9ee3.png)
+![](/media/archive/2006/c67c09b5bde83c0eb6df9ee3.png)
 
 La [motrice de Pascal](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=119428) est une 8 de large mais le capot moteur est large de 5 tenons, grâce à l’emploi de jumper plates.
 

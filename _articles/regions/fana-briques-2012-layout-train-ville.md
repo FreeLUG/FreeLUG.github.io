@@ -26,7 +26,7 @@ source_url: "https://www.freelug.org/spip.php?article1506"
 
 Pour l’édition 2012 de Fana’briques, la LGV est de retour donnant l’occasion de se retrouver sur un grand layout train - ville.
 
-![](/media/archive/12e9584632c89b01306eb417.jpg)
+![](/media/archive/2012/12e9584632c89b01306eb417.webp)
 
 Cette fois-ci, j’ai posé des congés pour venir enfin à FANA’BRIQUES. Je dois avouer que je n’ai pas regretté !
 
@@ -57,7 +57,7 @@ On reviendra !
 
 _Pascal ( LEGnOme )_
 
-![](/media/archive/8b959b7736c6489c42cafa59.jpg)
+![](/media/archive/2012/8b959b7736c6489c42cafa59.webp)
 
 * * *
 
@@ -65,11 +65,11 @@ A cause de mon travail, nous n’avons pu arriver sur les lieux de l’expositio
 
 Je regrette ce temps qui passe si vite... Mais cela veut dire que l’on passe de bons moments. Il y en aura d’autres, encore plus grands. Aucune photo de ma part. J’ai seulement pensé aux runs... Heureusement que Séverine était là pour les souvenirs visuels.
 
-![](/media/archive/a34e4d0eefbd3349e73ef669.jpg)
+![](/media/archive/2012/a34e4d0eefbd3349e73ef669.webp)
 
 **Maison de Séverine pour la rue FreeLUG**
 
-![](/media/archive/a7a4d81e63e27efce003903d.jpg)
+![](/media/archive/2012/a7a4d81e63e27efce003903d.webp)
 
 **Immeuble "Bleu azur", JAC**
 
@@ -101,7 +101,7 @@ PS : un regret tout de même... l’orage qui a gâché la fête samedi soir et
 
 C’est toujours avec impatience que j’attends la venue de l’exposition Fana’briques !
 
-![](/media/archive/68e4bd1277b591dc3467ad14.jpg)
+![](/media/archive/2012/68e4bd1277b591dc3467ad14.webp)
 
 Cette année encore et toujours plein de surprises et de nouveautés !  
 \_Je remercie Erik pour son soutien logistique sans failles.  
@@ -124,7 +124,7 @@ Comme à chaque itération, j’ai vu de bien belles réalisation, que ce soit c
 
 En ce qui me concerne, j’étais un AFOL 100% Technic jusqu’ici, et cette année, avec le concours de ma compagne (que je pourris de LEGO pour qu’elle s’y mette - oui, je sais, c’est fourbe, mais ça a marché), nous avons rempli un petit espace de la LGV avec du City. Un premier jet, fait de maison Creator en majorité, qui nous a donné envie d’aller plus loin.
 
-[![](/media/archive/d64f5bbb5d82efb109e2a389.jpg)](https://www.freelug.org/IMG/jpg/BaB_08_FreeLUG_mon_espace_resized.jpg)
+[![](/media/archive/2012/d64f5bbb5d82efb109e2a389.webp)](https://www.freelug.org/IMG/jpg/BaB_08_FreeLUG_mon_espace_resized.jpg)
 
 Oui, je n’ai pas résisté, j’ai quand même un peu de Technic recyclé en éolienne :-)
 

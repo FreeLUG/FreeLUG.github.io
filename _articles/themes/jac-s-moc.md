@@ -15,13 +15,13 @@ Au même titre que certains articles présentent des sets LEGO, je vous propose 
 Ceux qui connaissent JAC savent qu’il est presque partout lorsqu’il s’agit de parler ou de présenter des LEGO.  
 Jac propose actuellement un CD permettant la construction d’un Grumier.
 
-![](/media/archive/c9e44d723ebae3b3762fa104.jpg)
+![](/media/archive/2008/c9e44d723ebae3b3762fa104.webp)
 
 **Grumier**
 
 J’ai pu l’acheter (référence J04-010 chez Jac)lors de l’exposition ’Orléans 2008’ ainsi qu’un CD plus ancien (Ref J25 008), le camion benne.
 
-![](/media/archive/4a4e87d561821f516180df38.jpg)
+![](/media/archive/2008/4a4e87d561821f516180df38.webp)
 
 **Camion Benne**
 
@@ -50,7 +50,7 @@ Au registre des petites options qui pourraient être pratiques, le CD pourrait c
 
 _Thierry_
 
-![](/media/archive/2edd2637ea6913cab0454aec.jpg)
+![](/media/archive/2008/2edd2637ea6913cab0454aec.webp)
 
 **Félix**
 
@@ -58,7 +58,7 @@ Dès que j’ai vu ce superbe grumier, j’ai commencé à dire papa je peux con
 
 _Félix_
 
-![](/media/archive/ab06cafb8b60b82c84c7a398.jpg)
+![](/media/archive/2008/ab06cafb8b60b82c84c7a398.webp)
 
 **Paul**
 

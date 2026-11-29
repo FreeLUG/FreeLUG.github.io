@@ -22,13 +22,13 @@ Le Salon du Cinéma se tenait du 16 au 18 janvier 2009 à la Grande Halle de la 
 
 Nous avons participé à ce salon sur le stand que LEGO France a mis notre disposition (car il n’y avait pas de stand gratuit) ainsi que quelques sculptures StarWars.
 
-[![](/media/archive/b81da6038dbc1a5ba4bc7e22.jpg)](https://www.freelug.org/IMG/jpg/DSCN0650.jpg)
+[![](/media/archive/2009/b81da6038dbc1a5ba4bc7e22.webp)](https://www.freelug.org/IMG/jpg/DSCN0650.jpg)
 
 **Quelques visiteurs sur notre stand.**
 
 Voici d’ailleurs le panoramique du stand :
 
-[![](/media/archive/f95b8562fbd894be9344aac0.jpg)](https://www.freelug.org/IMG/jpg/Salon_cinema_2009_Pano.jpg)
+[![](/media/archive/2009/f95b8562fbd894be9344aac0.webp)](https://www.freelug.org/IMG/jpg/Salon_cinema_2009_Pano.jpg)
 
 **Le panoramique du stand**
 
@@ -37,13 +37,13 @@ Le but pour nous était de produire des décors sur les thèmes StarWars et vill
 Nous avions donc un petit stand avec deux dioramas :  
 **–** un diorama StarWars autour de thème Hoth (un bout de base et un champ de bataille)
 
-[![](/media/archive/6780d40fc7e766b5bf440dd1.jpg)](https://www.freelug.org/IMG/jpg/DSCN0647.jpg)
+[![](/media/archive/2009/6780d40fc7e766b5bf440dd1.webp)](https://www.freelug.org/IMG/jpg/DSCN0647.jpg)
 
-[![](/media/archive/9b96c4d31c40cb6c77bcce22.jpg)](https://www.freelug.org/IMG/jpg/DSCN0648.jpg)
+[![](/media/archive/2009/9b96c4d31c40cb6c77bcce22.webp)](https://www.freelug.org/IMG/jpg/DSCN0648.jpg)
 
 **–** un diorama ville comprenant une rue en T
 
-[![](/media/archive/a55137ca836f3ad6fbc9fb50.jpg)](https://www.freelug.org/IMG/jpg/DSCN0646.jpg)
+[![](/media/archive/2009/a55137ca836f3ad6fbc9fb50.webp)](https://www.freelug.org/IMG/jpg/DSCN0646.jpg)
 
 Il était prévu de faire participer le public à la réalisation de brickfilms. Le diorama ville fut utilisé pour cela, ce qui a fait la joie de nombreux enfants pouvant soit voir comment se fait un brickfilm, soit même participer à sa réalisation.
 
@@ -77,13 +77,13 @@ Cela fut très sympa de faire de la stop motion. Je voulais aussi en faire depui
 
 Depuis le salon je me suis rappelé que j’en avais presque fait mais sur une seule image (plutôt de la cinématique) pour la Ville du Bois 2005 :
 
-![](/media/archive/2bafdbffab45e641518ff569.jpg)
+![](/media/archive/2009/2bafdbffab45e641518ff569.webp)
 
 **Cinématique**
 
 Puis à Skaerbaek 2006 (fait en "live" sur l’exposition avec des personnages achetés dans le vrac)
 
-![](/media/archive/553250065c60aee7d3297383.jpg)
+![](/media/archive/2009/553250065c60aee7d3297383.webp)
 
 Mais aussi lors de la construction de la Death Star :
 

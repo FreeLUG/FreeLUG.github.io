@@ -12,7 +12,7 @@ source_url: "https://www.freelug.org/spip.php?article2531"
 
 Aujourd’hui je vous propose la review de la figurine **_Ahsoka Tano_** (SW759) dans la gamme _Star Wars_.
 
-![](/media/archive/8f37a026db575e10afa3e6b4.png)
+![](/media/archive/2017/8f37a026db575e10afa3e6b4.png)
 
 Cette nouvelle mouture vaut-elle la peine ?
 
@@ -20,7 +20,7 @@ Cette nouvelle mouture vaut-elle la peine ?
 
 La fig que je vais vous présenter est issue du set _[75158 - Rebel Combat Frigate](http://brickset.com/sets/75158-1/Rebel-Combat-Frigate)_.
 
-![](/media/archive/b26c9947a583e17b723cce4f.png)
+![](/media/archive/2017/b26c9947a583e17b723cce4f.png)
 
 Ce set ne m’intéressant pas plus que ça, j’ai acheté la figurine seule sur _[Bricklink](http://www.bricklink.com/v2/catalog/catalogitem.page?id=147836#T=S&O={})_.
 
@@ -32,41 +32,41 @@ Ce set ne m’intéressant pas plus que ça, j’ai acheté la figurine seule su
 
 Source _[Wikipedia](https://fr.wikipedia.org/wiki/Ahsoka_Tano)_.
 
-![](/media/archive/445025b2cb12559fb7b53944.png)
+![](/media/archive/2017/445025b2cb12559fb7b53944.png)
 
 * * *
 
 Cette figurine est la troisième version du personnage chez _LEGO_ (_[SW192](http://brickset.com/minifigs/sw192/Ahsoka)_, _[SW452](http://brickset.com/minifigs/sw452/Ahsoka-Tano)_ et enfin _[SW759](http://brickset.com/minifigs/sw759/Ahsoka-Tano-\(75158\))_ qui nous intéresse aujourd’hui). Elle diffère des précédentes versions par un traitement moins dessin animé, nous sommes en présence d’une fig plus réaliste comme le reste de la gamme _LEGO Star Wars_ (photo ci-dessous by _Sébastien LEROUX_).
 
-[![](/media/archive/3fad4398d2a235257a6fbf08.jpg)](https://www.freelug.org/IMG/jpg/Ahsoka75158_07.jpg)
+[![](/media/archive/2017/3fad4398d2a235257a6fbf08.webp)](https://www.freelug.org/IMG/jpg/Ahsoka75158_07.jpg)
 
 De face on voit tout de suite que cette figurine est de 2016, les sérigraphies sont maintenant bien plus détaillées et couvrent le torso et les jambes. La coiffe est elle aussi nouvelle et bien plus longue qu’auparavant.  
 Les sérigraphies sont superbes, et le visage est bien plus réaliste que les anciennes fig.
 
-[![](/media/archive/376ab537d1b2253583f5f73b.jpg)](https://www.freelug.org/IMG/jpg/Ahsoka75158_01.jpg)
+[![](/media/archive/2017/376ab537d1b2253583f5f73b.webp)](https://www.freelug.org/IMG/jpg/Ahsoka75158_01.jpg)
 
 L’arrière de la coiffe, là aussi bien plus longue, n’est pas totalement symétrique ce qui donne un côté "vivant" et naturel.
 
-[![](/media/archive/7a288d07f75100a98ee45527.jpg)](https://www.freelug.org/IMG/jpg/Ahsoka75158_02.jpg)
+[![](/media/archive/2017/7a288d07f75100a98ee45527.webp)](https://www.freelug.org/IMG/jpg/Ahsoka75158_02.jpg)
 
 De dos la sérigraphie est moins riche mais c’est normal vu que la coiffe cache une bonne partie du dos.  
 Le visage alternatif "énervé" est lui aussi une réussite.
 
-[![](/media/archive/307c0fdb05994e6b8e4426a5.jpg)](https://www.freelug.org/IMG/jpg/Ahsoka75158_03.jpg)
+[![](/media/archive/2017/307c0fdb05994e6b8e4426a5.webp)](https://www.freelug.org/IMG/jpg/Ahsoka75158_03.jpg)
 
 * * *
 
 Dans le set 75158, **_Ahsoka_** est fournie avec deux sabres aux lames bleutées. Or comme on peut le voir dans le dessin animé _Star Wars Rebels_, elle possède en fait des sabres à lames blanches (voir l’image d’illustration en haut de la review).
 
-[![](/media/archive/1f087cb289aebe923df27ced.jpg)](https://www.freelug.org/IMG/jpg/Ahsoka75158_04.jpg)
+[![](/media/archive/2017/1f087cb289aebe923df27ced.webp)](https://www.freelug.org/IMG/jpg/Ahsoka75158_04.jpg)
 
 Du coup pour coller un peu plus au personnage, j’ai changé les lames bleutées par des lames blanches phosphorescentes (pièces officielles _LEGO_ que vous pouvez trouver sur _[Bricklink](http://www.bricklink.com/v2/catalog/catalogitem.page?P=30374&idColor=159#T=S&C=159&O={{ '{%' }}22color%22:159})_).
 
-[![](/media/archive/68fd26a0a82f5a36fc4eb639.jpg)](https://www.freelug.org/IMG/jpg/Ahsoka75158_05.jpg)
+[![](/media/archive/2017/68fd26a0a82f5a36fc4eb639.webp)](https://www.freelug.org/IMG/jpg/Ahsoka75158_05.jpg)
 
 Voilà **_Ahsoka_** mise en situation de combat.
 
-[![](/media/archive/115626206cd5921b1b4bd1e9.jpg)](https://www.freelug.org/IMG/jpg/Ahsoka75158_06.jpg)
+[![](/media/archive/2017/115626206cd5921b1b4bd1e9.webp)](https://www.freelug.org/IMG/jpg/Ahsoka75158_06.jpg)
 
 * * *
 

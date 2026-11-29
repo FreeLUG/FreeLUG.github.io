@@ -14,7 +14,7 @@ source_url: "https://www.freelug.org/spip.php?article882"
 
 Le Comité des fêtes de Palladuc (63) organise une exposition artisanale pour la fête de la Saint-Georges. Cette année, elle aura lieu le 26 Avril 2009. L’association FreeLUG est invitée à participer à cette petite fête pour présenter son savoir faire en construction LEGO.
 
-![](/media/archive/59dc6f9c5e7e91de84b8d4b7.jpg)
+![](/media/archive/2009/59dc6f9c5e7e91de84b8d4b7.webp)
 
 De part la situation géographique : le Nord du parc du Livradois Forez, nous allons présenter un diorama bien vert...
 

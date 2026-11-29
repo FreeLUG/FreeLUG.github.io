@@ -22,17 +22,13 @@ Au fin fond de la France profonde en juillet 2007 ; après une nuit à la belle
 
 Les tous premiers essais d’accélération au delà des 9 volt préconisés par LEGO pour ses moteurs ont été faits à l’[exposition de Claix en 2005](/articles/exposition-de-claix-2005/) avec un premier réseau en « longueur » d’environ 15m.
 
-Video Player
-
-[Vidéo de la publication d’origine](https://www.freelug.org/IMG/avi/xavier_tgv1.avi)
+[Voir la vidéo (MP4)](/media/video/xavier_tgv1.mp4)
 
 **1er test (Claix 2007)**
 
 Suite à cet essai, l’idée est venue d’améliorer un peu le système en le dotant d’un chronomètre afin d’évaluer la vitesse réelle des trains. Ceci se fait à [St Rambert en 2007](/articles/compte-rendu-de-l-exposition-de-saint-rambert-d-albon/) avec toujours environ 15m mais déjà riche d’enseignement comme on peut le voir sur la vidéo suivante (faut vraiment une voie parfaite sinon...) :
 
-Video Player
-
-[Vidéo de la publication d’origine](https://www.freelug.org/IMG/wmv/LGVStRamb2007.wmv)
+[Voir la vidéo (MP4)](/media/video/LGVStRamb2007.mp4)
 
 **St Rambert 2009**
 
@@ -52,11 +48,11 @@ On récupère l’information avec un petit microprocesseur et l’on obtient gr
 
 Le tout est envoyé via un port USB à un micro-ordinateur pour les calculs et l’affichage.
 
-![](/media/archive/956e6ea6ad3a859bafa32a6c.jpg)
+![](/media/archive/2010/956e6ea6ad3a859bafa32a6c.webp)
 
 **Test du calcul de vitesse**
 
-![](/media/archive/20b2927aad382800175091b0.jpg)
+![](/media/archive/2010/20b2927aad382800175091b0.webp)
 
 **L’affichage en expo du reccord actuel**
 
@@ -78,7 +74,7 @@ La LGV est alimentée tous les 1,5 mètres par des fils électriques, venant dir
 
 Pour la voie elle même, sur les 35 mètres de la longueur totale, il y a 15 mètres de "vrai voie" LGV. Le chronométrage de la vitesse du train se fera sur 10m. Les rails sont en aluminium (code 250) posés (collé) sur les traverses (plates 8\*1) par tronçons de 76,8 cm. Cela permet d’assurer les meilleurs conditions possibles de roulement : rectitude, planéité, moins de raccord entre tronçons de voie donc moins de perte d’adhérence, etc.
 
-![](/media/archive/c8b1cb4fedb7806d0649c353.jpg)
+![](/media/archive/2010/c8b1cb4fedb7806d0649c353.webp)
 
 ## Et la suite ?
 

@@ -17,7 +17,7 @@ Dans la [première](/articles/moc-locomotive-cc-6500-rc-1ere-partie/) puis [la s
 
 ## L’heure des comptes
 
-![](/media/archive/b9d38f0eb7a744cbe0af816e.jpg)
+![](/media/archive/2008/b9d38f0eb7a744cbe0af816e.webp)
 
 **CC 6509 (Photo Roland BADOSA)**
 
@@ -25,9 +25,7 @@ Dans la [première](/articles/moc-locomotive-cc-6500-rc-1ere-partie/) puis [la s
 
 Les boucles d’essais du prototype jaune et gris avaient validé les proportions et la cinématique du châssis...
 
-Video Player
-
-[Vidéo de la publication d’origine](https://www.freelug.org/IMG/mov/DSCN1975.mov)
+[Voir la vidéo (MP4)](/media/video/DSCN1975.mp4)
 
 **Les premiers tours de roues !**
 
@@ -45,7 +43,7 @@ Et accessoirement d’entrer dans le capital de la société Energizer ;-)
 
 _Un bémol : l’aspect esthétique des débordements latéraux du bogie C en courbes serrées (induits par l’articulation et le désaxement de l’ensemble) est un point noir._
 
-![](/media/archive/c60aa1d078e6952f13afa12c.jpg)
+![](/media/archive/2008/c60aa1d078e6952f13afa12c.webp)
 
 La piste d’un bogie C mieux axé et plus compact, qu’il soit réalisé à partir de briques LEGO ou s’appuyant sur une tout autre architecture, reste à explorer.
 
@@ -57,7 +55,7 @@ Mes impressions du [Mondial 2007](/articles/le-mondial-du-modelisme-2007-au-jour
 
 Il n’en demeure qu’une locomotive RC est rapide, très rapide.
 
-![](/media/archive/fa4d73dd70e452fb69130366.jpg)
+![](/media/archive/2008/fa4d73dd70e452fb69130366.webp)
 
 **CC 6524 RC - Vue 1**
 
@@ -71,23 +69,23 @@ Par pudeur, je ne m’étendrai pas sur l’appétit gargantuesque de cette bell
 
 ## Notices de montage
 
-![](/media/archive/be6f7d6016148ed25fe2e2ac.jpg)
+![](/media/archive/2008/be6f7d6016148ed25fe2e2ac.webp)
 
 **CC 6524 RC - Vue 2**
 
 La réalisation d’une notice de montage « léchée » n’était pas la finalité de ma démarche créative. Je ne le cacherai pas, je ne me suis pas foulé le stud :-) même si le logiciel mis à contribution ([LPUB 4](http://www.kclague.net/LPub4.htm)) est à même de générer des livrets comparables à ceux de notre firme danoise préférée. Toutefois, un travail de ce calibre nécessite un fichier MLCAD multi-parties au cordeau, une grande maîtrise de l’outil et surtout... beaucoup, beaucoup de temps ;-)
 
-![](/media/archive/174c85d6e85db1797357ed54.jpg)
+![](/media/archive/2008/174c85d6e85db1797357ed54.webp)
 
 Ces notices des sous-ensembles principaux de ma locomotive sont avant tout destinées à des AFOLs qui ne seront pas déboussolés par l’enchaînement rapide et sans fioriture des étapes, et les quelques coquilles plus ou moins décelables... Oups ;-)
 
 **Cabine et Nez**
 
-[![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/CC_6500_Cabine.pdf "PDF - 515.1 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/CC_6500_Cabine.pdf "PDF - 515.1 kio")
 
 **Notice CC 6500 RC - Cabine**
 
-[![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/CC_6500_Nez.pdf "PDF - 776.9 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/CC_6500_Nez.pdf "PDF - 776.9 kio")
 
 **Notice CC 6500 RC - Nez**
 
@@ -111,17 +109,17 @@ _
 
 La caisse demeure d’une grande sobriété, le châssis RC excluant d’ailleurs toute fantaisie.
 
-[![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/CC_6500_Caisse.pdf "PDF - 2.9 Mio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/CC_6500_Caisse.pdf "PDF - 2.9 Mio")
 
 **Notice CC 6500 RC - Caisse**
 
 **Bogie C**
 
-[![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/CC_6500_Essieu_1.pdf "PDF - 261.6 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/CC_6500_Essieu_1.pdf "PDF - 261.6 kio")
 
 **Notice CC 6500 RC - Essieu 1**
 
-[![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/CC_6500_Bogie_B.pdf "PDF - 236.9 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/CC_6500_Bogie_B.pdf "PDF - 236.9 kio")
 
 **Notice CC 6500 RC - Bogie B**
 
@@ -131,27 +129,27 @@ La caisse demeure d’une grande sobriété, le châssis RC excluant d’ailleur
 
 La locomotive dispose de trois trappes d’accès par le toit, respectivement aux deux postes de conduite, et au boîtier électronique du châssis RC (connectique et sélecteur de canaux).
 
-[![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/CC_6500_Toit.pdf "PDF - 900.8 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/CC_6500_Toit.pdf "PDF - 900.8 kio")
 
 **Notice CC 6500 RC - Toit**
 
 -   _Rajoutez un tube flexible creux noir d’une longueur de 160 mm sur le toit en le clipsant dans les pièces prévues à cet effet._
 
-[![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/CC_6500_Trappe_1_toit.pdf "PDF - 69.6 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/CC_6500_Trappe_1_toit.pdf "PDF - 69.6 kio")
 
 **Notice CC 6500 RC - Trappe de toit cabine 1**
 
-[![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/CC_6500_Trappe_2_toit.pdf "PDF - 65.7 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/CC_6500_Trappe_2_toit.pdf "PDF - 65.7 kio")
 
 **Notice CC 6500 RC - Trappe de toit cabine 2**
 
-[![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/CC_6500_Trappe_centrale_toit.pdf "PDF - 238.2 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/CC_6500_Trappe_centrale_toit.pdf "PDF - 238.2 kio")
 
 **Notice CC 6500 RC - Trappe de toit centrale**
 
 **Pantographe**
 
-[![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/cc_6500_rc_pantographe.pdf "PDF - 306.2 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/cc_6500_rc_pantographe.pdf "PDF - 306.2 kio")
 
 **Notice CC 6500 RC - Pantographe**
 
@@ -163,7 +161,7 @@ La locomotive dispose de trois trappes d’accès par le toit, respectivement au
 
 **Portes**
 
-[![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/CC_6500_Portes.pdf "PDF - 83.9 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/CC_6500_Portes.pdf "PDF - 83.9 kio")
 
 **Notice CC 6500 RC - Portes**
 
@@ -173,15 +171,15 @@ La locomotive dispose de trois trappes d’accès par le toit, respectivement au
 
 -   _Ajouter 8 barres grises de ce type en guise de mains courantes sur la caisse enfin assemblée :_
 
-![](/media/archive/98b1283766b74987cfae6e40.jpg)
+![](/media/archive/2008/98b1283766b74987cfae6e40.webp)
 
 -   _Le motif final du Z de la livrée Arzens s’obtient à l’aide de tiles 1x2 et d’un jumper de la manière suivante :_
 
-![](/media/archive/803b99ba0025b8cfad5d9735.jpg)
+![](/media/archive/2008/803b99ba0025b8cfad5d9735.webp)
 
 -   _La tenue de l’ensemble est assurée par la combinaison jumper/tile insérée en « semi-force », puis par sa « translation compressive ». La technique est stable et ne requiert qu’un ajustement ponctuel de la compression._
 
-![](/media/archive/8297b2d68896e799cd366935.jpg)
+![](/media/archive/2008/8297b2d68896e799cd366935.webp)
 
 -   _La totalité des motifs requiert 12 tiles 1x2 orange et 4 jumpers orange._
 
@@ -203,11 +201,11 @@ _
 
 _Toutes utilisations commerciales, frauduleuses ou autrement préjudiciables faites à partir de tels documents vous exposent à des poursuites dont l’auteur de ces planchettes ou FreeLUG ne sauraient être tenus pour responsables !_
 
-[![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Autocollants_CC_6524_RC_-_Papier_transparent.pdf "PDF - 145.2 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Autocollants_CC_6524_RC_-_Papier_transparent.pdf "PDF - 145.2 kio")
 
 **Autocollants CC 6524 RC - Papier adhésif transparent**
 
-[![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Autocollants_CC_6524_RC_-_Papier_blanc.pdf "PDF - 144.9 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Autocollants_CC_6524_RC_-_Papier_blanc.pdf "PDF - 144.9 kio")
 
 **Autocollants CC 6524 RC - Papier adhésif blanc**
 

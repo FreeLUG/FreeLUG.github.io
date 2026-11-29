@@ -16,7 +16,7 @@ Nous serons présent pour la onzième édition de Japan Expo, maintenant aussi a
 
 L’exposition se déroulera du 1er au 4 juillet 2010 au Parc des Expositions de Villepinte nord.
 
-![](/media/archive/671a07db393837d0dcabbd9c.gif)
+![](/media/archive/2010/671a07db393837d0dcabbd9c.gif)
 
 Détails pratiques :  
 **–** Site de l’exposition : [www.japan-expo.com](http://www.japan-expo.com/)  

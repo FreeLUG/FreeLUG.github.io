@@ -15,20 +15,20 @@ Cette année, j’ai de nouveau partagé le stand avec mes amis de la maquette d
 
 _Ndlr : l’édition 2010 avait été annulée prématurément, suite à accident mortel section aéromodélisme._
 
-![](/media/archive/b34e4ee8ff582594aa2f8879.jpg)
+![](/media/archive/2012/b34e4ee8ff582594aa2f8879.webp)
 
 A mes cotés, un petit jeune a exposé quelques modèles, a mis en concours un Technic du commerce, un camion bleu récemment sorti, je dois vous dire que son culot me gênait mais bon.
 
 Le salon a été excellent, beaucoup de communication sur FreeLUG, beaucoup de personnes ont été intéressées par mon diorama, en particulier, le mécanisme de ma barge animée .
 
-![](/media/archive/411aaaaf3f0739d43cc34d00.jpg)
+![](/media/archive/2012/411aaaaf3f0739d43cc34d00.webp)
 
 Pour ceux et celles qui ne savent pas de quoi il s’agit, j’ai reproduit les marées, le roulis, le tangage avec un système à base de Technic 9v.  
 La barge, à base de briques de toutes sortes, est une reproduction fidèle du vrai bateau qui assure le fret entre Roscoff et l’Ile de Batz.
 
 Dimanche, le jury a récompensé les participants aux concours : médaille de bronze pour moi et médaille d’argent pour le jeunôt, sans commentaire.
 
-![](/media/archive/e814df5595d9e334ac5a415a.jpg)
+![](/media/archive/2012/e814df5595d9e334ac5a415a.webp)
 
 .....FLASH.......
 

@@ -34,13 +34,13 @@ Perso j’ai du retourner chez moi en catastrophe pour aller chercher une table 
 
 Le HIC c’est que du coup les tables n’étant pas à la hauteur il y avait une pente trop dure au AT AT pour avancer correctement ! ( comme quoi il suffisait aux rebelles de faire leur base en haut d’une côte pour contrer l’attaque terrestre de VEERS ;-)
 
-[![](/media/archive/97b11627335308740787b468.jpg)](https://www.freelug.org/IMG/jpg/25022012091.jpg)
+[![](/media/archive/2013/97b11627335308740787b468.webp)](https://www.freelug.org/IMG/jpg/25022012091.jpg)
 
 **La base ECHO de Fréd**
 
 Un décor mûrement réfléchi sur le thème médiéval héroïque fantasy pris forme ainsi qu’une course de pod racer un peu particulière !
 
-[![](/media/archive/c1e792f43dceb87ce788705b.jpg)](https://www.freelug.org/IMG/jpg/25022012060.jpg)
+[![](/media/archive/2013/c1e792f43dceb87ce788705b.webp)](https://www.freelug.org/IMG/jpg/25022012060.jpg)
 
 **Le décort Castle des Pierres**
 
@@ -59,7 +59,7 @@ Amicalement,
 Je tenais à remercier Fred et à sa petite famille pour l’accueil qu’ils nous ont réservé.  
 Merci aussi à mes autres compagnons d’expo, PierreL et son (petit) frère Etienne, avec qui c’est toujours aussi plaisant d’exposer.
 
-[![](/media/archive/39c8ae3cd752638ebddc1282.jpg)](https://www.freelug.org/IMG/jpg/26022012100.jpg)
+[![](/media/archive/2013/39c8ae3cd752638ebddc1282.webp)](https://www.freelug.org/IMG/jpg/26022012100.jpg)
 
 **On se la coule douce à Migenne !**
 

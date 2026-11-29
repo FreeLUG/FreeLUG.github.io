@@ -30,7 +30,7 @@ Cet évènement est la plus grande exposition régionale, sur 1500m² dans deux 
 
 Toute l’équipe des Afols de Rhône-Alpes était assez frustrée par l’annulation de l’exposition lyonnaise. Mais ils ont joué le jeu, et ils ont reporté leur énergie sur l’exposition dromoise. Résultat, 9 participants pour monter un réseau de 18m de long sur 3 de large...
 
-[![](/media/archive/b02a6b710499945c3afb2358.jpg)](https://www.freelug.org/IMG/jpg/StRambert01.jpg)
+[![](/media/archive/2007/b02a6b710499945c3afb2358.webp)](https://www.freelug.org/IMG/jpg/StRambert01.jpg)
 
 **Table d’exposition**
 
@@ -42,7 +42,7 @@ Ensuite, le montage des modules a commencé, et il a fallu 10 heures pour être 
 
 La table se présentait en trois parties. Il y avait la grande zone portuaire de JeanG constituée d’un très grand nombre de sets LEGO. Une jolie touche humoristique avec la manifestation des dockers "Tradilug" face à une impressionnante compagnie de CRS.
 
-![](/media/archive/ef3a863e606c28db89f12855.jpg)
+![](/media/archive/2007/ef3a863e606c28db89f12855.webp)
 
 **La Manif**
 
@@ -66,7 +66,7 @@ Le petit MOC s’est rapidement transformé en module pour des raisons de facili
 
 Puis très vite la contrainte de temps s’est manifestée. En effet, je devais concevoir, construire et modéliser sous [MLCAD](http://www.brickwiki.org/index.php?title=MLCAD) bien avant la date de l’exposition pour laisser le temps à Loys et Denis de construire le module chez eux. Bien sûr, j’ai délivré des versions intermédiaires de la notice de montage afin qu’ils puissent monter leur exemplaire en parallèle ; cela dit les délais étaient quand même assez courts, et j’espère que lors de la prochaine exposition de mon module, ils auront le temps de mettre les minifigs ! :-)
 
-[![](/media/archive/59bd080c0a6a4250b08776c7.jpg)](https://www.freelug.org/IMG/jpg/PICT0051.jpg)
+[![](/media/archive/2007/59bd080c0a6a4250b08776c7.webp)](https://www.freelug.org/IMG/jpg/PICT0051.jpg)
 
 Il m’arrive de concevoir des MOC uniquement en virtuel, mais pour un module entier, j’ai senti le besoin de le construire en réel chez moi, afin de mieux me rendre compte du résultat. J’essayais d’éviter d’utiliser des pièces trop spécifiques ou rares pour faciliter le travail de mes compères, ce qui m’a apporter de nouveaux challenges. Pourtant il semblerait que certains montages aient été encore trop alambiqués, montages qu’ils ont vite qualifié de "banbanteries"... :-)
 
@@ -100,13 +100,13 @@ Pour le reste, des LEGO, et encore des LEGO, et surtout des Afols (et pour certa
 
 Ville, immeubles, pompier, montagne, police, camions, gares, trains, port, transbordeur, viaducs, bateaux, voitures, MOC (même des canadiens - Pierre, merci de ta visite) et modèles officiels cohabitent pour la plus grande joie des visiteurs.
 
-![](/media/archive/71e78ba9824a851d1e47f85a.jpg)
+![](/media/archive/2007/71e78ba9824a851d1e47f85a.webp)
 
 **Ho ! les vaches ! elles tournent la tête comme à la maison !**
 
 Et puis aussi l’expérience de construction à distance avec Loys et Banban. A cette occasion est donc née une nouvelle technique de construction en LEGO : la banbanterie. Cette technique très particulière consiste, par exemple, à faire un banc avec 41 pièces alors qu’il existe un banc LEGO en une pièce. (cette technique a aussi permis à Loys de s’exprimer, par moment, dans un langage que je ne saurais traduire ici...)
 
-![](/media/archive/6324c70e2a394ddff62b63ad.jpg)
+![](/media/archive/2007/6324c70e2a394ddff62b63ad.webp)
 
 **Banbanterie : le banc à Banban.**
 
@@ -120,13 +120,13 @@ _PS : suite à interview réalisé avec DE, nous sommes fiers de pouvoir vous a
 
 ## JeanG
 
-![](/media/archive/bfa57535eec349b0faa32930.jpg)
+![](/media/archive/2007/bfa57535eec349b0faa32930.webp)
 
 Depuis Ceyrat, en mars dernier, le Tradilugien que je suis avait porté toute son énergie sur le thème des sets aéroports : la dernière exposition était le 29 septembre à Dijon. La préparation de cette nouvelle exposition devait changer de thème : alors j’ai choisi le thème du port de marchandise. Tout comme dans la série "mission impossible" je devais sélectionner les sets officiels qui viendraient combler mon layout et me combler moi. La sélection fut plutôt assez simple tout comme le layout.
 
 Après 5h de route avec Oriana et David depuis la Bourgogne nous arrivons enfin à la salle que nous espérions tant. Fatigué par le voyage je fus vite en pleine forme dès que j’ai commencé à monter. Le montage a duré 6h, mais c’est 6h de bonheur !
 
-![](/media/archive/5681dae0985ad10aec278094.jpg)
+![](/media/archive/2007/5681dae0985ad10aec278094.jpg)
 
 Une fois le travail terminé le résultat de notre exposition fut très impressionnant. Je dois dire que la première chose sur laquelle je me suis arrêté c’est le poids lourd de la poste de Denis qui fut pour moi une merveille. Et tout au long de l’exposition on découvre petit à petit les modules géniaux des autres.
 
@@ -142,7 +142,7 @@ Si je fais le bilan : j’ai été très content de revoir mes potes FreeLUG du
 
 Bravo à Denis et Loys pour votre patience, vos efforts et votre travail pour cette exposition qui restera sans nul doute dans nos mémoires.
 
-![](/media/archive/a50fbd3c2c59eddaf3e880ea.jpg)
+![](/media/archive/2007/a50fbd3c2c59eddaf3e880ea.webp)
 
 **Bateau Maersk**
 
@@ -165,13 +165,13 @@ _Samedi 10 novembre 2007, St Rambert, 10h_
 L’exposition commence enfin ! Le public est au rendez-vous. Je passe deux jours à discuter LEGO avec tous le monde, que ce soit les autres Afols ou avec le public qui nous aborde, ébahi par la taille de notre décor/réseau.  
 J’en profite pleinement car il faut dire que je rencontre enfin d’autres Afols...
 
-[![](/media/archive/4b890a923baa9b4c3d54e656.jpg)](https://www.freelug.org/IMG/jpg/100_3631.jpg)
+[![](/media/archive/2007/4b890a923baa9b4c3d54e656.webp)](https://www.freelug.org/IMG/jpg/100_3631.jpg)
 
 **Vue d’ensemble de mon module**
 
 Pour ma première exposition j’ai réalisé une caserne de pompiers (sur la base du set 6389) et un chantier de construction plein de sets officiels (cela a fait plaisir à JeanG)
 
-![](/media/archive/663ddcb077aebea01faaac4f.jpg)
+![](/media/archive/2007/663ddcb077aebea01faaac4f.webp)
 
 **Les contrôles de police étaient accrus en raison de la manifestation Tradilugienne**
 
@@ -203,7 +203,7 @@ l’entrée de la gare.
 Sur le côté gauche j’ai mis mon Corner Café avec le Market Street et entre les deux un bâtiment personnalisé de type médiéval, avec au bout un petit chantier de démolition.  
 Sur la droite de mon module, et mitoyen avec le minigolf de Banban, un petit parc pour que les minifigs puissent se reposer après une rude partie de golf ; ou bien en attendant leur train.
 
-![](/media/archive/35ec1a1e738a1a152c38d8df.jpg)
+![](/media/archive/2007/35ec1a1e738a1a152c38d8df.jpg)
 
 **vue d’ensemble**
 

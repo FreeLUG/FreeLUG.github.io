@@ -63,13 +63,13 @@ Exemples :
 **–** Les aiguillages 9V  
 **–** [Les modèles LEGO®](http://photos.freelug.org/category.php?cat=22&expand=all)
 
-![](/media/archive/549ea1cf7e1537b6734d827d.jpg)
+![](/media/archive/2004/549ea1cf7e1537b6734d827d.webp)
 
 ## 4) L’effacement des décors
 
 Certaines pièces LEGO® présentent des décors ou inscriptions (pattern en anglais). On peut souhaiter les enlever et c’est réalisable sur les pièces présentant une surface parfaitement lisse, sans grains.
 
-![](/media/archive/ad9c941b07acfaf94bc5eb87.jpg)
+![](/media/archive/2004/ad9c941b07acfaf94bc5eb87.webp)
 
 Matériel :
 

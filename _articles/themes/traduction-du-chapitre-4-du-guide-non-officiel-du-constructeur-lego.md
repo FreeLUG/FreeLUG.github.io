@@ -13,13 +13,13 @@ source_url: "https://www.freelug.org/spip.php?article554"
 
 Le livre dont est extrait ce chapitre est paru initialement en 2005 en anglais sous le titre de "The Unofficial LEGO Builder’s Guide"
 
-[![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/chapitre_4_ULBG_fr.pdf "PDF - 1.1 Mio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/chapitre_4_ULBG_fr.pdf "PDF - 1.1 Mio")
 
 **ULBG Chapitre 4 fr**
 
 Traduction française du chapitre 4 de "the Unofficial LEGO Builder’s Guide"
 
-![](/media/archive/ce369abe920ecf1550ded2f4.jpg)
+![](/media/archive/2006/ce369abe920ecf1550ded2f4.webp)
 
 Nous remercions chaleureusement l’auteur du livre, **Allan Bedford**, qui a donné son accord pour la traduction du chapitre 4. Allan est un membre apprécié de la communauté des fans adultes de LEGO. Il maintient un site web, [http://www.apotome.com/](http://www.apotome.com/).
 
@@ -29,7 +29,7 @@ Vous pouvez vous procurer le livre en anglais à cette adresse :
 
 [The Unofficial LEGO Builder’s Guide](http://www.nostarch.com/frameset.php?startat=legobuilder)
 
-![](/media/archive/38d9111b6ce965ccf91f3ae8.jpg)
+![](/media/archive/2006/38d9111b6ce965ccf91f3ae8.webp)
 
 A propos du livre :
 
@@ -39,7 +39,7 @@ Tu y apprendras par exemple comment faire des montages solides, à calculer et u
 
 Le chapitre 4 que nous te proposons ici se focalise sur les techniques de montages qui te permettront de créer des personnages à l’échelle "Miniland", celle-la même qui a été choisie pour les parcs LEGOLAND du monde entier.
 
-![](/media/archive/c3915937e22357f11d127c96.jpg)
+![](/media/archive/2006/c3915937e22357f11d127c96.webp)
 
 Copyright (c) 2005 by Allan Bedford.  
 Title of English-language original :  

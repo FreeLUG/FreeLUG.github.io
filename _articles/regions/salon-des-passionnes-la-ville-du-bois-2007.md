@@ -26,7 +26,7 @@ Le salon permet à de nombreux passionnés de tous poils de venir montrer et par
 
 Ainsi plus de 60 stands étaient présents et les 900 à 1000 visiteurs ont pu admirer qui les médaillons en émaux, qui les collections diverses et variées, qui des tableaux en ailes de papillons de toute splendeur et bien d’autres choses comme un diorama de plus de 30 m² en LEGO.
 
-![](/media/archive/e7b07962966fa7f29c0b8af6.jpg)
+![](/media/archive/2007/e7b07962966fa7f29c0b8af6.webp)
 
 **Vue générale**
 
@@ -45,73 +45,73 @@ Les premières heures de la mise en place ne laissaient pas présager un aboutis
 
 Trois nouveaux venus ont fait leurs premières armes en exposant de belles réalisations
 
-![](/media/archive/ba2b7d6f53f42a2b45a263ca.jpg)
+![](/media/archive/2007/ba2b7d6f53f42a2b45a263ca.webp)
 
 **Daniela avec une maison particulièrement réussie**
 
 .
 
-![](/media/archive/7c189d578e2d820851641249.jpg)
+![](/media/archive/2007/7c189d578e2d820851641249.webp)
 
 **Sylvain (9 ans) et son concert en plein air**
 
 .
 
-![](/media/archive/5d67cd58837c731af95df13c.jpg)
+![](/media/archive/2007/5d67cd58837c731af95df13c.webp)
 
 **Florian (11 ans) et sa scène de tournage de cinéma "l’accident"**
 
 Jean a fourni un stade de football "de campagne".
 
-![](/media/archive/77c0f302c6a098f3743a2d15.jpg)
+![](/media/archive/2007/77c0f302c6a098f3743a2d15.jpg)
 
 **Module de Jean**
 
 Philippe (Frogleap) a animé l’ensemble de notre présentation avec la gestion en DCC d’un réseau de voies ferrées développées d’environ 86 m, auquel chacun avait contribué (d’après le logiciel TrackDesigner que nous avons utilisé pour le plan du stand, il y avait 535 rails droits, 90 rails courbes et 23 aiguillages). Trois rames circulaient simultanément, et une dizaine étaient présentées sur les voies d’arrêt en attente de partir sur le réseau.
 
-![](/media/archive/68b5d9dba32ee5ec340d2ea8.jpg)
+![](/media/archive/2007/68b5d9dba32ee5ec340d2ea8.jpg)
 
 **Module de Philippe**
 
 La louma de Sébastien prenait sa place près de la gare de triage de Philippe.
 
-![](/media/archive/611a45b6ae71625595c25cf4.jpg)
+![](/media/archive/2007/611a45b6ae71625595c25cf4.webp)
 
 **Module de Sébastien**
 
 Gilles (Gmi) a présenté son ensemble de scénettes "à travers les âges".
 
-![](/media/archive/2bf2df9e2d32c58ae1fe415c.jpg)
+![](/media/archive/2007/2bf2df9e2d32c58ae1fe415c.jpg)
 
 **Module de Gilles (partiel)**
 
 Nicolas et Christophe ont installé leur module de ville, vallée et ponts.
 
-![](/media/archive/65f7dc58a1e30b4822af0042.jpg)
+![](/media/archive/2007/65f7dc58a1e30b4822af0042.webp)
 
 **Module de Nicolas et Christophe (Partiel)**
 
 Didier (Qdm) a réalisé un module moyen-âge / fantastique animé.
 
-![](/media/archive/d17b85a0fd8e2e3a704403a5.jpg)
+![](/media/archive/2007/d17b85a0fd8e2e3a704403a5.webp)
 
 **Module de Didier (Partiel)**
 
 Jérémy (Thaaz) & Nelly proposaient une ville en milieu ferroviaire. Pour sa première exposition, Nelly a monté la Tour Eiffel et habillé la gare de passagers et l’atelier de maintenance de Jérémy avec le corner café, le market street, le parc et la course cycliste. On y trouvait également une station service et quelques maisons.
 
-![](/media/archive/51f79ca3d41e12dc99f1edc8.jpg)
+![](/media/archive/2007/51f79ca3d41e12dc99f1edc8.webp)
 
 **Module de Jérémy**
 
 Denis (DenisL) réinstallait son funiculaire, son moulin à papier et ses nouveaux manèges (fête foraine et équestre), le tout animé comme il se doit.
 
-![](/media/archive/e5b2a577bba0dc9d6c5e1a18.jpg)
+![](/media/archive/2007/e5b2a577bba0dc9d6c5e1a18.webp)
 
 **Module de Denis (Patiel)**
 
 Enfin, Philo nous a également apporté quelques robots de sa collection et bien sûr des modules de Bidule à balles.
 
-![](/media/archive/a4c02080caed4920a13f83f0.jpg)
+![](/media/archive/2007/a4c02080caed4920a13f83f0.webp)
 
 **Table de Philo**
 
@@ -123,17 +123,17 @@ Comme à l’habitude, c’est le dimanche à partir de 15 heures que la grosse 
 
 ## Le concours :
 
-![](/media/archive/cb4339d094305b6b162ee5a6.jpg)
+![](/media/archive/2007/cb4339d094305b6b162ee5a6.webp)
 
 Un concours visant à deviner le nombre de pièces de la moissonneuse batteuse de DenisL a été organisé et a recueilli un franc succès.
 
-![](/media/archive/e982436bc1c0bf822bf6cda4.jpg)
+![](/media/archive/2007/e982436bc1c0bf822bf6cda4.webp)
 
 Ce MOC comportait 275 pièces dénombrées après démontage du modèle, le dimanche en fin d’exposition et en public.
 
 Une personne a trouvé le nombre exact.
 
-![](/media/archive/e02d09361ddedae1cbcee13d.jpg)
+![](/media/archive/2007/e02d09361ddedae1cbcee13d.webp)
 
 Bravo à Corentin qui remporte le gros lot : la boîte 7945 offerte par le magasin Oxybul de Ballainvilliers (91).
 

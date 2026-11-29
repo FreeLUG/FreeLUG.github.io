@@ -17,4 +17,4 @@ récemment j’ai reçu une plaquette de remerciements.
 "Le Président et les membres du Strasbourg Plobsheim Model’Club remercie vivement les membres de FreeLug pour leur participation à L’expo Model 2003", qui c’était déroulé en avril 2003.  
 voir [remerciements.jpg](http://photos.freelug.org/photo.php?cat=16&num=0&expand=all) dans Expositions et Parcs − Plobsheim 042003
 
-![](/media/archive/799639ecca454926b165ffbe.jpg)
+![](/media/archive/2003/799639ecca454926b165ffbe.webp)

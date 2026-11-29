@@ -22,7 +22,7 @@ Mais il existe un lieu ou l’on peut voir une grande collection de jouets en bo
 
 _Lire la suite de cet article en pdf_
 
-[![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/LEGO_wooden_trains_french.pdf "PDF - 417.8 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/LEGO_wooden_trains_french.pdf "PDF - 417.8 kio")
 
 **Trains en bois LEGO**
 

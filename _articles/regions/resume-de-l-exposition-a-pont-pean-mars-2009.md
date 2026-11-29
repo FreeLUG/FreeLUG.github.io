@@ -19,7 +19,7 @@ A part mon réseau que vous connaissez bien, mes deux amis ont présenté une pa
 Le public, loin de la cohue (270 visiteurs seulement contre 150 il y a 2 ans) a beaucoup apprécié notre stand.  
 Samedi, vers 17h30, une panne générale a arrêté mes démonstrations fort prisées, et tout le monde a eu peur pour le lendemain. Le courant est revenu vers 10h du matin.
 
-![](/media/archive/250a299b62e6f05815695e2b.jpg)
+![](/media/archive/2009/250a299b62e6f05815695e2b.webp)
 
 Durant le salon, j’ai remarqué une maquette d’un bateau de l’IFREMER fort intéressante. Techniquement et légotiquement parlant, c’est faisable.
 
@@ -37,7 +37,7 @@ Pour un premier salon, le stress était au rendez-vous : est-ce que mon diorama
 
 Malheureusement, ma collection ne me le permettait pas... Je ferais mieux la prochaine fois.
 
-![](/media/archive/d560507bd2eb7297c4a3f5f2.jpg)
+![](/media/archive/2009/d560507bd2eb7297c4a3f5f2.webp)
 
 A retenir de ces deux jours : l’ambiance amicale entre les exposants, l’attention du public pour les petits détails (le père Noël et Charlie s’étaient glissés sur mon diorama), l’hésitation du jeune public pour l’essai d’un prototype de tech-ball...
 

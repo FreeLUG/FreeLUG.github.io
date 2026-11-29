@@ -28,7 +28,7 @@ Bref j’avais donc remarqué comme vous cette particularité, sans y prêter pl
 Vu la taille de mon MOC je dois souvent travailler en aveugle [^2]. J’avais a realiser l’assemblage de la photo 1.  
 J’enclenchais bien la traverse sur le longeron, mais impossible de cliquer les plaques de renforts. Apres maints jurons je retournais grogneugneu sur le dos, pour voir pourquoi ces satanées plaques refusaient de s’enclencher. Je m’aperçut que les longeront étaient décales d’1/2 stud. Sur le moment je n’y prêtais pas plus d’attention. Je positionnais correctement les pièces et tout rentra dans l’ordre.
 
-![](/media/archive/689cbd8b84a3f221831b425a.jpg)
+![](/media/archive/2004/689cbd8b84a3f221831b425a.webp)
 
 **photo 1**
 
@@ -48,7 +48,7 @@ Pourtant ce décalage peut être très utile. Il permet de se libérer dans cert
 
 Vous avez besoin de faire engrener une roue Z 40 avec une roue Z 24 dans les sens vertical. Tous les manuels donnent cette combinaison comme mauvaise. Effectivement les dents s’engrainent très mal. Beaucoup de jeu.  
 
-![](/media/archive/efd55b66995e75f9152dfca7.jpg)
+![](/media/archive/2004/efd55b66995e75f9152dfca7.webp)
 
 **photo 2**
 
@@ -59,13 +59,13 @@ Dans le montage ci-dessus les dents travaillent sur 1/4 de leurs hauteur.
 Mais avec un décalage d’1/2 tenon tout change.  
 Les photos sont explicites.  
 
-![](/media/archive/ff1b98905c8808c3833e54ff.jpg)
+![](/media/archive/2004/ff1b98905c8808c3833e54ff.webp)
 
 **photo 4**
 
 avec le decalage d’1/2 tenon
 
-![](/media/archive/168781f0215772b56bcff83d.jpg)
+![](/media/archive/2004/168781f0215772b56bcff83d.webp)
 
 **photo 5**
 
@@ -76,7 +76,7 @@ DETAIL l’entrainement est parfait
 Les possibilités offertes par le décalage d’1/2 tenons sont nombreuses. Je n’ai malheureusement pas le temps de les chercher. J’ai écrit ces quelques lignes pour vous informer de cette possibilité. Sans doute les maîtres constructeurs la connaissent. Mais peut être quelques débutants tireront profit du temps passé à la lecture.  
 Pour ma part j’ai utilisé la possibilité offerte par le décalage sur mon grogneugneu.
 
-![](/media/archive/fb1fad7b7679eec9a20149f2.jpg)
+![](/media/archive/2004/fb1fad7b7679eec9a20149f2.webp)
 
 **autre exemples**
 

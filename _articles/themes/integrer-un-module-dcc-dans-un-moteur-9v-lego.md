@@ -19,19 +19,19 @@ Après quelques essais, et pour vous mettre l’eau à la bouche, je vous propos
 
 Tout d’abord il faut ouvrir le moteur 9V LEGO.
 
-![](/media/archive/4aea7c4d8017936f80c1bd7c.jpg)
+![](/media/archive/2006/4aea7c4d8017936f80c1bd7c.webp)
 
 Puis après avoir préparé le module LE1000.
 
-![](/media/archive/0922fc352d6fd78b2b3531d1.jpg)
+![](/media/archive/2006/0922fc352d6fd78b2b3531d1.webp)
 
 Il faut l’installer dans le moteur 9V...
 
-![](/media/archive/99153a482013be6eb0ef99d6.jpg)
+![](/media/archive/2006/99153a482013be6eb0ef99d6.webp)
 
 ...qu’on aura un peu ajouré pour faire de la place.
 
-![](/media/archive/35325c083c004e4bb0485c66.jpg)
+![](/media/archive/2006/35325c083c004e4bb0485c66.webp)
 
 Les [explications complètes](https://chezfilou.pagesperso-orange.fr/montages-lego/Moteur9V_DCC/MoteurDCC.html) sont aussi disponibles pour ceux qui auront envie de franchir le pas.
 

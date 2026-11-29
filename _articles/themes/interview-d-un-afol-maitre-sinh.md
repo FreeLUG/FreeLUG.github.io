@@ -17,7 +17,7 @@ _
 
 Je suis de la génération LEGO®. Mon truc, dans les 80s, c’était la gamme "space". Aujourd’hui, je suis papa, professeur et éditeur de jeux... Je ne suis pas collectionneur ni moceur, ou plutôt je ne l’étais pas jusqu’à découvrir [Mobile Frame Zero](http://www.500nuancesdegeek.fr/category/en-cours/mobile-frame-zero/). Il me manquait cette "excuse".
 
-![](/media/archive/a7bfc504e37c01736dd0fe96.jpg)
+![](/media/archive/2017/a7bfc504e37c01736dd0fe96.webp)
 
 _**Question 2 : Comment en es-tu venu à développer/traduire des jeux de société/wargame s’appuyant sur des figurines construites en LEGO® ?**_
 
@@ -36,7 +36,7 @@ _**Question 4 : Alpha Bandit est ton tout nouveau jeu. Peux-tu nous en parler �
 
 C’est la suite de [Mobile Frame Zero](http://www.500nuancesdegeek.fr/category/en-cours/mobile-frame-zero/), mais cette fois, pour faire des batailles spatiales. Les règles sont les mêmes adaptées à ce nouveau thème. C’est un jeu simple et nerveux, comme [Mobile Frame Zero](http://www.500nuancesdegeek.fr/category/en-cours/mobile-frame-zero/), et qui conjugue le plaisir du MOC à celui du jeu et de la science-fiction.
 
-![](/media/archive/3b00cc5e8af5929ce61367cb.jpg)
+![](/media/archive/2017/3b00cc5e8af5929ce61367cb.webp)
 
 _**Question 5 : Nous nous étions croisés très rapidement à la Briqu’Expo Diemoz en septembre 2015, et je vois que depuis, tu as bien développé [Mobile Frame Zero](http://www.500nuancesdegeek.fr/category/en-cours/mobile-frame-zero/) et un nouveau jeu débarque. Tu es très actif ! As-tu d’autres projets dans les tuyaux ?**_
 

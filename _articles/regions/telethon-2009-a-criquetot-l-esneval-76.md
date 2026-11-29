@@ -12,7 +12,7 @@ source_url: "https://www.freelug.org/spip.php?article998"
 
 Participation au Téléthon 2009 à Criquetot l’Esneval (76) les 4 et 5 décembre.
 
-![](/media/archive/6da676c9a9046bddcb66d81e.gif)
+![](/media/archive/2009/6da676c9a9046bddcb66d81e.gif)
 
 Cette année, nous avons été contactés pour la première fois pour participer au Téléthon.
 

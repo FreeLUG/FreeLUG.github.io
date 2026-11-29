@@ -14,7 +14,7 @@ Jamais 2 sans 3...
 
 [Fana’briques](http://fanabriques.freelug.org/) Numéro 3 aura lieu à Rosheim les 28 et 29 juin 2008.
 
-[![](/media/archive/07b4f4f57fb6dac277b2cd15.jpg)](https://www.freelug.org/IMG/jpg/AFFICHE_HAUT_PETIT.jpg)
+[![](/media/archive/2008/07b4f4f57fb6dac277b2cd15.webp)](https://www.freelug.org/IMG/jpg/AFFICHE_HAUT_PETIT.jpg)
 
 Pour marquer ce troisième anniversaire et pour accueillir des exposants toujours plus nombreux, nous changeons de salle. Nous passerons ainsi de 700 m2 d’expo à 1.400 m2 consacrés uniquement à nos briques préférées. Nous souhaitons atteindre les 3000 visiteurs.
 
@@ -36,7 +36,7 @@ Une surface de vente proposera des produits LEGO neufs et occasions. Les exposan
 
 Modalités espace vente :
 
-[![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Espace_Vente.pdf "PDF - 54.6 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Espace_Vente.pdf "PDF - 54.6 kio")
 
 **Espace vente**
 
@@ -44,7 +44,7 @@ La REF (Rencontre Estivale de FreeLUG) se déroulera peut-être lors de Fana’b
 
 Le programme du week-end :
 
-[![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/ProgrammeFB.pdf "PDF - 78.5 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/ProgrammeFB.pdf "PDF - 78.5 kio")
 
 **Le programme**
 
@@ -52,11 +52,11 @@ Le programme du week-end :
 
 Vous pouvez consulter les modalités d’accueil sur la fiche d’inscription à retourner par e-mail obligatoirement avant le 15 Mai :
 
-[![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/aab.pdf "PDF - 30 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/aab.pdf "PDF - 30 kio")
 
 **Bulletin d’inscription (pdf)**
 
-[![](/media/archive/7fe251d6b39597811439d705.svg)](https://www.freelug.org/IMG/doc/Bulletin_inscription.doc "Word - 31.5 kio")
+[![](/media/archive/2004/7fe251d6b39597811439d705.svg)](https://www.freelug.org/IMG/doc/Bulletin_inscription.doc "Word - 31.5 kio")
 
 **Bulletin d’inscription (doc)**
 
@@ -77,7 +77,7 @@ Le plus rapide de chaque catégorie (Record officiel et Pour voir) se verra reme
 
 _Voir le règlement complet "Record TGV" :_
 
-[![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Modalites_TGV.pdf "PDF - 272.4 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Modalites_TGV.pdf "PDF - 272.4 kio")
 
 **Modalités TGV**
 

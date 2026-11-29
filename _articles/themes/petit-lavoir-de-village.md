@@ -22,11 +22,11 @@ Avant l’invention de la machine à laver, il fallait bien pouvoir laver son li
 
 Le style architectural varie en fonction des régions et des matériaux disponibles. Ils sont aussi pour certains classés et font partie intégrale des villages ou des villes. On en trouve encore en très bon état et entretenu. Dans mes souvenirs, c’est un grand bâtiment en pierre Provençale. Elle est de couleur jaune pâle. Dans l’Yonne, je connais aussi le lavoir de Tonerre, construit en cercle autour de la source.
 
-![](/media/archive/1833f2566392161d1b219ec3.jpg)
+![](/media/archive/2011/1833f2566392161d1b219ec3.webp)
 
 **Lavoir à Rosheim (67)**
 
-![](/media/archive/9e8923bc9c2919bf72ac1031.jpg)
+![](/media/archive/2011/9e8923bc9c2919bf72ac1031.webp)
 
 **Lavoir de Maussanes les Alpilles (13)**
 
@@ -36,7 +36,7 @@ Ils sont constitué d’une fontaine et de 2 bassins au minimum. Le deuxième ba
 
 Je garde en souvenir des images de ce lavoir qui était immense. Un très grand hall avec une multitude de bassin de lavage, au moins 6. C’était impressionnant car en général, les villes ont plusieurs petits lavoirs plutôt qu’un seul très grand.
 
-![](/media/archive/389c6702d3a4ba4362833276.jpg)
+![](/media/archive/2011/389c6702d3a4ba4362833276.webp)
 
 **Le grand lavoir au début du XXe siècle**
 
@@ -44,7 +44,7 @@ Je garde en souvenir des images de ce lavoir qui était immense. Un très grand 
 
 Pour ma construction, je me suis inspiré du lavoir de Villeuneuve les Cerfs, à quelques centaines de mètres de Randan. C’est un petit lavoir avec des grilles en bois, une petite difficulté dans la construction qui était intéressante.
 
-![](/media/archive/ffac7fc3990974444834553e.jpg)
+![](/media/archive/2011/ffac7fc3990974444834553e.webp)
 
 **Le lavoir de Villeneuve les Cerfs (63)**
 
@@ -62,12 +62,12 @@ Il n’y a aucune plante dans la construction de la notice. Il faut laisser libr
 
 La représentation de l’eau est un peu simpliste. Sur que si je devais refaire cette construction aujourd’hui, ça serait différent. Mais c’est normal, tout évolue !
 
-![](/media/archive/55dd072a1685d657d77bb03b.jpg)
+![](/media/archive/2011/55dd072a1685d657d77bb03b.webp)
 
 **Ma construction en briques**
 
 [Galerie photos](http://photos.freelug.org/main.php/v/JAC/MOC/Diorama/Lavoir-01/)
 
-[![](/media/archive/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/Notice.zip "Zip - 6 kio")
+[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/Notice.zip "Zip - 6 kio")
 
 **Notice de construction.**

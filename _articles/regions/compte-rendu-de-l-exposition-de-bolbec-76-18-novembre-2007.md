@@ -16,7 +16,7 @@ Cette exposition se voulait sur le thème de la création, et un atelier de cons
 
 Nous avons donc répondu présents Médérik et moi, avec un petit réseau de trains, comprenant une partie ville (quelques maisons et deux immeubles), le manoir hanté, un pont, une présentation d’un bateau de pêche, et entre tout cela, deux zones dégagées pour pouvoir construire.
 
-[![](/media/archive/c77ec59a9134b8102a2dfbd5.jpg)](https://www.freelug.org/IMG/jpg/dsc_3172.jpg)
+[![](/media/archive/2008/c77ec59a9134b8102a2dfbd5.webp)](https://www.freelug.org/IMG/jpg/dsc_3172.jpg)
 
 Bien entendu, vu le peu de temps d’exposition, le temps de tout mettre en place, nous n’avons pas construit grand chose. Seules quelques boîtes officielles achetées récemment ont été assemblées. Malgré cela, certains visiteurs sont restés à nous regarder monter des boîtes...
 
@@ -24,13 +24,13 @@ Amusant.. comme quoi il n’est pas nécessaire de se compliquer pour partager n
 
 En fin de journée, actualité oblige, nous avons improvisé une grève des cheminots, avec traverses sur les voies pour bloquer le train. L’intervention des CRS, avec notre président (si si, le petit minifig au premier plan) en première ligne, ne s’est pas faite attendre.
 
-[![](/media/archive/030fa26cf33b62571aaed5ce.jpg)](https://www.freelug.org/IMG/jpg/dsc_3157.jpg)
+[![](/media/archive/2008/030fa26cf33b62571aaed5ce.webp)](https://www.freelug.org/IMG/jpg/dsc_3157.jpg)
 
 Une charge de la locomotive pour "déblayer" les voies à fait sensation auprès des spectateurs venu voir cela de près. Les modélistes ferroviaires n’ayant pas l’habitude de ce genre de scène.
 
 Courte journée, mais grande rigolade.
 
-[![](/media/archive/33fef61b81f9efac4deb7783.jpg)](https://www.freelug.org/IMG/jpg/dsc_3190.jpg)
+[![](/media/archive/2008/33fef61b81f9efac4deb7783.webp)](https://www.freelug.org/IMG/jpg/dsc_3190.jpg)
 
 Notre prestation leur ayant vraiment beaucoup plu, nous serons présents pour l’édition 2009, en janvier, qui cette fois-ci sera sur deux jours.
 

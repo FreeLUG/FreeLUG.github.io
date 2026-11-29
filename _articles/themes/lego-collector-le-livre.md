@@ -25,23 +25,23 @@ En effet, cette version Premium est magnifique.
 
 Je l’ai donc reçu par La Poste. Après ouverture du carton d’emballage on découvre le coffret.
 
-![](/media/archive/3eeeefa55f6aadf18a270652.jpg)
+![](/media/archive/2008/3eeeefa55f6aadf18a270652.webp)
 
 **la boîte recto**
 
-![](/media/archive/d5e2c0d71e559a47595c6927.jpg)
+![](/media/archive/2008/d5e2c0d71e559a47595c6927.webp)
 
 **la boîte verso**
 
 On ouvre alors ce coffret et on en sort le livre emballé dans un plastique.
 
-![](/media/archive/796afe5348e112d70cbb2788.jpg)
+![](/media/archive/2008/796afe5348e112d70cbb2788.webp)
 
 **le livre recto**
 
 Au verso du livre, il mette bien en avant que c’est un ouvrage "collector" puisqu’il nous indique que j’ai en ma possession le numéro 277 sur 3 333 copies..... Quelle chance !
 
-![](/media/archive/9a11f01d0c680af97c4602d8.jpg)
+![](/media/archive/2008/9a11f01d0c680af97c4602d8.webp)
 
 **le livre verso**
 
@@ -49,19 +49,19 @@ Pourquoi me demanderez-vous 3 333 copies ? Et bien je ne sais pas du tout... su
 
 Ce livre a donc une couverture cartonnée, ce qui en fait un vrai livre "collector". En plus de cet ouvrage, il y a trois petit plus...
 
-![](/media/archive/c4ab6cce6f19764cba81452a.jpg)
+![](/media/archive/2008/c4ab6cce6f19764cba81452a.webp)
 
 **les petits plus !**
 
 Il nous est offert avec ce livre une brique dorée 2x4 marqué dessus 1958-2008, accompagné d’une Minifig avec le logo des 50 ans, et enfin une brique jaune 1x8 avec d’un côté ça :
 
-![](/media/archive/2e9359e8698c6e4586ff2a6c.jpg)
+![](/media/archive/2008/2e9359e8698c6e4586ff2a6c.webp)
 
 **brique face 1**
 
 et de l’autre ça :
 
-![](/media/archive/abca83ce40994a32282d7b4f.jpg)
+![](/media/archive/2008/abca83ce40994a32282d7b4f.webp)
 
 **brique face 2**
 
@@ -73,7 +73,7 @@ Mais avant les nouveautés de juin 2008 puisqu’elles ne sont pas répertoriée
 
 Il est bilingue anglais-allemand, ce qui évite de se poser la question de la langue. On regrettera peut être qu’il ne soit pas en français mais finalement cela ne gène en rien puisque à part les 10 premières pages où on a droit à une petite introduction et à l’histoire de LEGO (que l’on connait tous par coeur...), et bien il n’y a rien d’autre à lire.
 
-![](/media/archive/8100edfac3669435e690c67a.jpg)
+![](/media/archive/2008/8100edfac3669435e690c67a.webp)
 
 **pages intérieures**
 
@@ -86,7 +86,7 @@ Il y a inscrit ensuite le nom de la boîte en anglais puis en allemand. Puis le 
 Sur la dernière ligne on trouve 6 briques, qui servent à définir la rareté du set... Plus les briques passent au jaune plus le set est dit rare.  
 Ils ont surement du définir la rareté d’un set en fonction du nombre de production réalisé.
 
-![](/media/archive/d7dec6ae3385c57459187771.jpg)
+![](/media/archive/2008/d7dec6ae3385c57459187771.webp)
 
 **pages intérieures**
 

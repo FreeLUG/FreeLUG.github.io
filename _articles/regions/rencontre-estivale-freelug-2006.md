@@ -25,17 +25,17 @@ La Rencontre Estivale Freelug 2006 s’inscrit dans la continuité de notre tour
 
 ## La région et le lieu
 
-![](/media/archive/2db1ea2b776ea2256dd62507.gif)
+![](/media/archive/2006/2db1ea2b776ea2256dd62507.gif)
 
 **Localisation de l’évenement.**
 
 Description de la région
 
-![](/media/archive/e9d7a36664642a0723975d6a.png)
+![](/media/archive/2006/e9d7a36664642a0723975d6a.png)
 
 **Position par rapport á Toulouse**
 
-![](/media/archive/f3c06b4d49c53cc8507ea5e8.png)
+![](/media/archive/2006/f3c06b4d49c53cc8507ea5e8.png)
 
 **details de la carte**
 
@@ -71,7 +71,7 @@ Vous prenez à droite direction Ayguesvives.
 
 **Attention** le périphérique toulousain est limité à 90 km/h durant tout l’été. Ca bouchonne généralement le matin entre 7h et 9h, et le soir à partir de 17h jusqu’à 19h (environ). Cela devrait se confirmer avec les départs en grand week-end du 14 juillet. Consulter le site du [Bison Fute](http://www.bison-fute.equipement.gouv.fr/).
 
-[![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Rencontre_Estivale_FreeLUG_2006.pdf "PDF - 919.8 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Rencontre_Estivale_FreeLUG_2006.pdf "PDF - 919.8 kio")
 
 plan détaillé d’acces à la salle.
 

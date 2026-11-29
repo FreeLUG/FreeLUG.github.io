@@ -15,7 +15,7 @@ source_url: "https://www.freelug.org/spip.php?article849"
 
 Traduction de l’entrevue avec Mark Stafford publiée sur [The Brothers Bricks](http://www.brothers-brick.com/) en trois parties ([partie 1](http://www.brothers-brick.com/2009/01/11/from-lego-fan-to-lego-set-designer-the-mark-stafford-interview-part-1/), [partie 2](http://www.brothers-brick.com/2009/01/11/working-as-a-lego-designer-the-mark-stafford-interview-part-2/) et [partie 3](http://www.brothers-brick.com/2009/01/11/lego-fan-vs-lego-designer-the-mark-stafford-interview-part-3/)) avec l’aimable accord d’Andrew Becraft de The Brothers Brick et de The LEGO Compagny.
 
-![](/media/archive/7b7d606dcebfeaef94b846bf.jpg)
+![](/media/archive/2009/7b7d606dcebfeaef94b846bf.webp)
 
 Que ce soit à l’image du gamin que nous étions il y a quelques années ou à celle de l’adulte fan que nous sommes aujourd’hui, je sais que nombre d’entre nous avons rêvé de travailler comme designer pour la société LEGO.
 
@@ -27,7 +27,7 @@ Lors de cette entrevue exclusive avec The Brothers Brick, Mark Stafford nous par
 
 **TBB :** Depuis quand construis-tu ?
 
-![](/media/archive/9c4dc76696072ebda710e533.jpg)
+![](/media/archive/2009/9c4dc76696072ebda710e533.webp)
 
 **Mark :** Depuis l’âge de 4 ans. Le premier set que j’ai eu dans mes souvenirs est [la voiture de police 420/611](http://www.brickset.com/detail.aspx?Set=420-1). J’avais l’habitude de tourner les deux briques marquées "police" pour la banaliser puis de les retourner dès qu’un crime était commis !
 
@@ -41,7 +41,7 @@ Je ne suis revenu aux LEGO qu’à l’âge de 26 ans. Deux de mes colocataires 
 
 **Mark :** Star-Wars. Le fait d’obtenir [le Snowspeeder LEGO](http://www.brickset.com/detail/?Set=7130-1) original et le [X-wing](http://www.brickset.com/detail/?Set=7140-1) le même jour a perverti mon pauvre petit cerveau d’adulte et dans l’année je récupérai dans le grenier de mes parents les LEGO de mon enfance et construisis de nouveau mes MOCs.
 
-![](/media/archive/f2f2d0a6dbb9e133e0042616.jpg)
+![](/media/archive/2009/f2f2d0a6dbb9e133e0042616.webp)
 
 **TBB :** Quand as-tu découvert la communauté internet des fans adultes ?
 
@@ -57,13 +57,13 @@ J’ai immédiatement ressenti le besoin d’avoir plus de LEGO !
 
 **Mark :** Ma compagne Megan Rothrock ([Megs](http://www.brickshelf.com/cgi-bin/gallery.cgi?m=Megs)) avait vu une annonce sur le site web, j’ai envoyé les photos de mes créations et j’ai été invité à un atelier de recrutement de deux jours avec 26 autres personnes au début de Septembre 2006 - huit d’entre nous se sont vu offrir une proposition d’emploi. J’ai commencé à travailler le 1er Octobre 2006.
 
-![](/media/archive/0c117da797eb50d0b4dce14e.jpg)
+![](/media/archive/2009/0c117da797eb50d0b4dce14e.webp)
 
 **TBB :** D’autres fans ont-ils été recrutés à la même occasion ?
 
 **Mark :** oui. Adam Grabowski ([Mister Zumbi](http://www.brickshelf.com/cgi-bin/gallery.cgi?m=misterzumbi)). Il est à noter que deux autres fans "actifs" étaient présents lors de l’atelier mais n’ont pas été retenus à cette occasion. (Je dit "actifs" parce que de nombreux designers présents étaient fans quand ils étaient enfants et que leur "dark-ages" a pris fin à l’occasion de leur embauche.)
 
-![](/media/archive/b739e523b75307d16856e7b3.jpg)
+![](/media/archive/2009/b739e523b75307d16856e7b3.webp)
 
 **TBB :** Quels sets as tu créé ?
 
@@ -83,7 +83,7 @@ J’aime travailler sur les thèmes de Science-Fiction et l’Espace est celui q
 
 Nous devons construire suivant un prix cible, et nous y arrivons en faisant attention au coût de revient de chacune des pièces, tout en sachant que ce coût, en interne, n’est pas toujours logique.
 
-![](/media/archive/f9e55924038e901f39dfe419.gif)
+![](/media/archive/2009/f9e55924038e901f39dfe419.gif)
 
 Par exemple (et je ne crois pas que cette information donnera un avantage à la concurrence) en interne, [un axe de 4](http://peeron.com/inv/parts/3705) coûte plus cher qu’un axe de 5 ou de 6 de long. Cela m’a intrigué pendant longtemps et j’ai finalement demandé à ce que l’on se renseigne à ce sujet.
 
@@ -95,7 +95,7 @@ La période la plus frustrante a été les six premiers mois, j’ai alors accep
 
 **Mark :** Tout à fait. J’avais commencé à adopter un style AFOL de construction intriquée de SNOT environ un an avant d’être embauché par LEGO, mon style restait encore très proche du style classique LEGO, tenon vers le haut, en ayant toujours à l’esprit de construire pour des enfants.
 
-![](/media/archive/5c8fe8fe3b4b12a12d6ed44e.jpg)
+![](/media/archive/2009/5c8fe8fe3b4b12a12d6ed44e.webp)
 
 Mon évènement préféré est le LEGOWorld qui se déroule aux Pays-Bas, parce que tout les jours pendant 6 jours, il y a 10 000 visiteurs dont la moitié sont des enfants, et depuis la première année où j’ai participé je me suis toujours efforcé de construire des modèles qui émerveilleraient ces enfants, et essayé de faire des choses amusantes (comme les [Big Boys Toys](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=170152)) pour susciter les applaudissements (au grand dam des fans à mes côtés).
 
@@ -105,7 +105,7 @@ Je voulais faire des modèles qui inspireraient et émerveilleraient les enfants
 
 **Mark :** Au départ cela m’a rendu la tâche extrêmement compliquée, je faisait du SNOT juste pour cacher les tenons.
 
-[![](/media/archive/38e78b6aa4a21240e464d054.jpg)](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=358182)
+[![](/media/archive/2009/38e78b6aa4a21240e464d054.webp)](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=358182)
 
 Maintenant, je ne fais cela au boulot uniquement quand cela me permet d’obtenir la forme dont j’ai besoin. La société LEGO est fière de ses tenons, d’ailleurs un modèle sans aucun tenon serait rejeté.
 
@@ -131,7 +131,7 @@ Ensuite, nous avons le retour sur la constructibilité pour le public cible de n
 
 Ensuite, il y a les designers graphiques qui travaillent sur les mini-figurines, les briques sérigraphiées et les autocollants, les designers de pièces qui créent de nouveaux éléments et enfin les designers d’emballages qui travaillent dès le début à rendre aussi cool que possible nos modèles photographiés. Au-dessus de tout cela, il y a les directeurs de design qui essayent de maintenir une balance entre tous les thèmes "jeu" et encore au-dessus les directeurs qui s’assurent de la cohérence entre tous les modèles LEGO produits pour le semestre.
 
-![](/media/archive/8dd275fe4d412b902c5f9a1e.jpg)
+![](/media/archive/2009/8dd275fe4d412b902c5f9a1e.webp)
 
 Et ce n’est que pour le design. Il y a aussi la production, l’emballage et la logistique et parfois, la considération de ces aspects peut affecter le processus de design.
 
@@ -141,7 +141,7 @@ En fait, c’est très égocentrique de prétendre qu’un modèle est le sien �
 
 **Mark :** Mes anciens conférenciers à l’université ont essayé de nous dire que les designers n’ont pas le luxe d’avoir une style personnel. Si vous voulez un style personnel, devenez un artiste !
 
-![](/media/archive/af0236ced4d74a4835e8a9bf.jpg)
+![](/media/archive/2009/af0236ced4d74a4835e8a9bf.webp)
 
 Mais ce n’est pas la réponse. Je pense que mon style et mes goûts personnels se retrouvent à l’intérieur de mes modèles et en fait il y a énormément de possibilité pour créer des sets à mon goût. Et quand je ne suis pas bon sur une idée de modèle, je peux au moins essayé d’y mettre plein de pièces sympathiques !
 
@@ -151,17 +151,17 @@ Mark : Cela dépend. Si il doit y avoir une palette de couleurs globale, comme 
 
 Nous sommes allés dans un musée sur les mines en Allemagne et avons vus que la majorité des machines étaient jaunes ou blanches avec des outils de découpe en rouge ou orange, et quelques-unes étaient vert clair ou bleu clair (les équipements de forage doivent être clairs parce que le sous-sol est très sombre !) et nous avons alors regardé les gammes LEGO existantes : Mars Mission est surtout blanche, la partie Construction de la gamme City jaune, les garde-côtes oranges et un thème sous-terrain dans des couleurs foncées n’aurait pas été visible sur un fond foncé. C’est pourquoi nous avons décidé que le vert serait très probablement la couleur principale et que la plupart des palettes de couleurs devraient tourner autour du vert. Au final, les couleurs retenues furent le vert clair et l’orange, et je suis d’accord que cela donne le meilleur impact et attire le regard dans les linéaires des magasins.
 
-![](/media/archive/388c9876f0ea2d4b11d755c3.jpg)
+![](/media/archive/2009/388c9876f0ea2d4b11d755c3.webp)
 
 Cette version préliminaire du Crystal Harvester affiche beaucoup moins d’orange mais vous pouvez voir que l’outil (la grosse roue sur le devant) semble disparaitre dans le reste du véhicule.
 
 Toutefois, dans la gamme Exo-Force, chaque set pouvait être d’une couleur différente et nous avons pu expérimenter différents choses. Mon 8115 Dark Panther a en fait été conçu en noir et rouge puis j’ai fait une version en turquoise, orange puis une autre en mauve, et nous avons choisi mauve.
 
-![](/media/archive/f856cff030a5c4e1800241e2.jpg)
+![](/media/archive/2009/f856cff030a5c4e1800241e2.webp)
 
-![](/media/archive/1082d3fa1f92ee076aec0088.jpg)
+![](/media/archive/2009/1082d3fa1f92ee076aec0088.webp)
 
-![](/media/archive/bcabaa53e5d3644f7c0196bf.jpg)
+![](/media/archive/2009/bcabaa53e5d3644f7c0196bf.webp)
 
 **TBB :** Regardez-vous, toi ou les autres designers, le travail des AFOLs quand vous concevez un modèle ?
 
@@ -181,7 +181,7 @@ J’aimerais également faire taire une fausse idée : nous n’avons pas de br
 
 **Mark :** Le [Big Boys Toys](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=170152) est le seul de mes MOCs dont je pense qu’il pourrait être repris pour faire un set bien que l’aspect militaire aurait besoin d’être retiré, et que plusieurs éléments ne sont plus disponibles ce qui impliquerait un certain travail de re-création.
 
-![](/media/archive/decba10786c0388d4b1935e7.jpg)
+![](/media/archive/2009/decba10786c0388d4b1935e7.webp)
 
 Ce serait chouette de faire un nouveau vaisseau spatial énorme (de la taille du [Gothica](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=149927) ou encore plus grand) mais vous les fans adultes ennuyant que vous êtes ne cessez de demander du StarWars, des Café Corners, des Volkswagen Beetles et des Tours Eiffel !
 

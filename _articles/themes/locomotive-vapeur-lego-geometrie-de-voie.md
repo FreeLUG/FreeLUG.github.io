@@ -19,13 +19,13 @@ Malgré quelques années dans le hobby, en particulier dans le domaine du train 
 
 Lorsque le concept de "Jouons à LEGO" sur les trains a été lancé sur la liste de diffusion FreeLUG, c’est une vapeur qui fût choisi : une 141R de la SNCF (oOOOOo) . Il me fallait donc m’intéresser au sujet de façon plus approfondie. Jusque là je n’avais construit - sans les concevoir - que deux vapeurs : un MOC allemand et l’Emerald Night ([10194](http://www.bricklink.com/catalogItem.asp?S=10194-1)).
 
-![](/media/archive/50d320e6537e19498d752bfa.jpg)
+![](/media/archive/2013/50d320e6537e19498d752bfa.webp)
 
 Il faut dire qu’avant 2009, il n’était pas aisé de construire une locomotive vapeur réaliste. En effet, les roues ferroviaires de grandes tailles qui servent de roues motrices n’existaient pas encore... tout du moins chez LEGO puisque [Big Ben Bricks](http://www.bigbenbricks.com/products/products.html) produisait des roues de tailles variées depuis 2004. A la plus grande joie des puristes, elles existent aujourd’hui chez LEGO aussi bien en rouge qu’en noir [^1] et aussi bien [sans boudin](http://www.bricklink.com/catalogItem.asp?P=85489a) (blind) qu’ [avec](http://www.bricklink.com/catalogItem.asp?P=85489b) (flanged). Nous expliquerons un peu plus loin la différence entre ces deux types de roues.
 
-![](/media/archive/9f9707457b7f9f0847d3fc54.jpg)
+![](/media/archive/2013/9f9707457b7f9f0847d3fc54.webp)
 
-![](/media/archive/81b8ea029b31480cde831de8.jpg)
+![](/media/archive/2013/81b8ea029b31480cde831de8.webp)
 
 ## Roues motrices
 
@@ -37,13 +37,13 @@ Les modèles LEGO, à cause du faible rayon de courbure, doivent avoir soit des 
 
 Pour réduire l’empattement des locomotives vapeur en LEGO, on utilise des roues sans boudin. Les roues avec boudin permettent de guider l’engin. Les roues sans boudin sont un artifice. Elles peuvent se déporter latéralement de façon libre et ne guident pas le châssis. Elles n’entrent pas en compte dans la taille de l’empattement, et dans les cas extrêmes de déport, elles peuvent même se retrouver suspendues dans les airs (aux dépens du réalisme).
 
-[![](/media/archive/99512d43c15c131913ba04d5.jpg)](https://www.freelug.org/IMG/jpg/deport.jpg)
+[![](/media/archive/2013/99512d43c15c131913ba04d5.webp)](https://www.freelug.org/IMG/jpg/deport.jpg)
 
 On ne peux pas non plus utiliser sur un châssis fixe de plus de deux essieux avec boudin. En notant "F" les roues avec boudin et "B" les roues sans, on utilise **généralement** les configurations d’essieux suivantes :
 
 2 roues motrices : FF
 
-[![](/media/archive/16838104fc53dd3e0e6f0937.jpg)](https://www.freelug.org/IMG/jpg/FF.jpg)
+[![](/media/archive/2013/16838104fc53dd3e0e6f0937.webp)](https://www.freelug.org/IMG/jpg/FF.jpg)
 
 **Une américaine de type 220 (ooOO) par Anthony Sava.**
 
@@ -51,23 +51,23 @@ Notez que le bissel avant n’est pas seulement articulé mais qu’il glisse au
 
 3 roues motrices : FBF
 
-[![](/media/archive/728f2742b247db0c0b5baf16.jpg)](https://www.freelug.org/IMG/jpg/FBF.jpg)
+[![](/media/archive/2013/728f2742b247db0c0b5baf16.webp)](https://www.freelug.org/IMG/jpg/FBF.jpg)
 
 4 roues motrices : FBFB/BFBF
 
-[![](/media/archive/779d48a966f6757782569775.jpg)](https://www.freelug.org/IMG/jpg/FBFB.jpg)
+[![](/media/archive/2013/779d48a966f6757782569775.webp)](https://www.freelug.org/IMG/jpg/FBFB.jpg)
 
 **La GWR de Carl Greatrix avec sa configuration 140 (oOOOO)**
 
 5 roues motrices : BFBFB
 
-[![](/media/archive/d197fdb19dda5d7e62899a1c.jpg)](https://www.freelug.org/IMG/jpg/BFBFB.jpg)
+[![](/media/archive/2013/d197fdb19dda5d7e62899a1c.webp)](https://www.freelug.org/IMG/jpg/BFBFB.jpg)
 
 **La Evening Star de Carl Greatrix, une impressionnante 150 (oOOOOO)**
 
 L’alternance des "B" et "F" permet de conserver un écartement réduit au minimum entre les essieux, les boudins de par leur encombrement nécessitant un écartement supérieur des essieux, mais les combinaisons -FF- plus rares sont possibles.
 
-[![](/media/archive/94bfcff965b5a536366c839f.jpg)](https://www.freelug.org/IMG/jpg/BFF.jpg)
+[![](/media/archive/2013/94bfcff965b5a536366c839f.webp)](https://www.freelug.org/IMG/jpg/BFF.jpg)
 
 **Configuration FFB sur cette 130 (oOOO) de Cal Greatrix**
 
@@ -75,7 +75,7 @@ L’alternance des "B" et "F" permet de conserver un écartement réduit au mini
 
 Les locomotives toutefois ne possèdent pas uniquement des roues motrices - celles accouplées à l’aide de bielles - mais aussi des roues plus petites placées à l’avant et/ou à l’arrière.
 
-![](/media/archive/1f02a5d8404dc0d7b3199604.jpg)
+![](/media/archive/2013/1f02a5d8404dc0d7b3199604.webp)
 
 Ces essieux, articulés, sont nommés bissel. Le bissel avant favorise l’inscription dans les courbes, le bissel arrière est principalement porteur.
 
@@ -83,7 +83,7 @@ Pour les modèles LEGO, ces bissels sont sources de problèmes. Comme nous l’a
 
 Si le bissel est constitué de deux essieux, comme c’est le cas de la Emerald Night qui est une Pacific (configuration d’essieu 231 : ooOOOo), une solution consiste à utiliser une double articulation. En effet les essieux double se guident sur les rails de façon indépendante et la double articulation permet de compenser à la fois les angles de trajectoire et les déports.
 
-![](/media/archive/37386bec451a8494ee38b5e0.jpg)
+![](/media/archive/2013/37386bec451a8494ee38b5e0.webp)
 
 Si le bissel est constitué d’un seul essieu, la double articulation n’est pas une solution. En effet, un essieu isolé ne se maintient pas en ligne et se place de travers rapidement. Il faut réduire ses degrés de liberté.
 
@@ -101,7 +101,7 @@ Le problème peux se résoudre de multiples façons en fonction des configuratio
 
 **–** Nous pouvons aussi choisir d’utiliser des "micro"-roues plutôt que les petites roues classiques. Moins encombrantes, le bissel passe les pistons.
 
-![](/media/archive/3884d438404ff6676fc8e7e3.jpg)
+![](/media/archive/2013/3884d438404ff6676fc8e7e3.webp)
 
 **–** On peut aussi imaginer d’éclater le bissel, l’essieu le plus proche des roues motrices devenant fixe, l’autre devenant un bissel à essieu simple devant les pistons.
 
@@ -119,19 +119,19 @@ Il existe deux type de moteurs :
 
 **–** les moteurs dédié aux trains (PFS, 9V)
 
-![](/media/archive/c32d0b9d4a32bdef95619991.jpg)
+![](/media/archive/2013/c32d0b9d4a32bdef95619991.webp)
 
-![](/media/archive/a57f0ab00b46a2acd348ad69.gif)
+![](/media/archive/2013/a57f0ab00b46a2acd348ad69.gif)
 
 **–** et les moteurs PFS Technic comme le XL.
 
-![](/media/archive/1991d7c5f14f833b1189d0ef.jpg)
+![](/media/archive/2013/1991d7c5f14f833b1189d0ef.webp)
 
 Dès lors, on peux discerner deux grands types de motorisation de nos modèles.
 
 A) Les moteurs Technic vont permettre de motoriser nos modèles en entraînant les grandes roues - celles qui sont motrices dans la réalité. C’est ce type de motorisation que LEGO a choisi pour son Emerald Night. Elle est cependant gourmande en espace.
 
-![](/media/archive/fef61140a6bdb39c3c9bc878.jpg)
+![](/media/archive/2013/fef61140a6bdb39c3c9bc878.webp)
 
 **Une locomotive de manœuvre 030, par Benn Coifman, motorisée avec un moteur PFS XL**
 
@@ -141,19 +141,19 @@ B) Les moteurs dédiés aux trains.
 
 1) Le moteur dédié peut prendre la place d’un bissel à deux essieux. C’est par exemple très intéressant dans les modèles de configuration d’essieux 220 (ooOO) ou 231 (ooOOOo).
 
-[![](/media/archive/d9293591dbd5e88d3e2fa6c5.jpg)](https://www.freelug.org/IMG/jpg/motorisation_bissel_arriere.jpg)
+[![](/media/archive/2013/d9293591dbd5e88d3e2fa6c5.webp)](https://www.freelug.org/IMG/jpg/motorisation_bissel_arriere.jpg)
 
 **La 4MT 132 (oOOOoo) de Carl Greatrix motorisé, avec un moteur 9V dédié, sur le bissel arrière**
 
 2) Le moteur dédié peut aussi prendre place d’un boggie du tender. C’est très intéressant pour les modèles très stables car la "pousse" favorise les déraillements.
 
-[![](/media/archive/0580858566b58dc5de1ace27.jpg)](https://www.freelug.org/IMG/jpg/motorisation_tender.jpg)
+[![](/media/archive/2013/0580858566b58dc5de1ace27.webp)](https://www.freelug.org/IMG/jpg/motorisation_tender.jpg)
 
 **Vue arrière de la Pacific A4 de Carl Greatrix motorisée par le tender**
 
 Il est bien sûr intéressant dans la mesure du possible d’améliorer la motricité et la stabilité de la locomotive en multipliant le nombre de moteurs.
 
-![](/media/archive/11acdcc2b5245266ad0f80ea.jpg)
+![](/media/archive/2013/11acdcc2b5245266ad0f80ea.webp)
 
 **Une 242 (ooOOOOoo) de Benn Coifman motorisé à la fois par le bissel avant et arrière.**
 

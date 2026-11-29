@@ -18,7 +18,7 @@ Levé un peu tôt en ce dimanche matin, je ne fus pas ébloui par le soleil. En 
 
 J’avais prévu de présenter des camions, une partie de ma collection qui commence à dater, et une rue de ville un peu animée. Sur place, j’étais en train de préparer les tables, aidé des organisateurs, et de quelques artisans déjà présents, et j’ai eu le plaisir de voir arriver la famille Goberville. Du coup, j’ai été bien aidé pour le déballage et le montage.
 
-![](/media/archive/94da198c3fc05ebecf6ba334.jpg)
+![](/media/archive/2009/94da198c3fc05ebecf6ba334.webp)
 
 **Vue complète du petit stand...**
 

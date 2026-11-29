@@ -22,35 +22,35 @@ L’ouverture de la boîte n’est pas des plus simple. Surtout si comme moi, vo
 
 La boîte contient beaucoup de sachets, mais elle est quand même encore trop grande. Une belle planche d’autocollants, et deux notices qui nous donnent le choix. On peut monter le spyder, ou le coupé. Les caractéristiques techniques diffèrent. Mais pour nous, cela n’a pas beaucoup d’importance. C’est la spyder que je vais assembler, pour le montage du toit escamotable.
 
-![](/media/archive/83117d1bd4dca8c075cbeced.jpg)
+![](/media/archive/2009/83117d1bd4dca8c075cbeced.webp)
 
 **Déballage**
 
 J’ouvre tous les sachets, comme à mon habitude. Pas de numéro ici. Le modèle est destiné à un public plus expérimenté. Par contre, je sépare les grosses pièces, les moyennes, et les petites, cela facilite un peu la recherche, surtout au début. La planche d’autocollants sera replacée dans la notice que je n’utilise pas, pour ne pas l’abimer.
 
-![](/media/archive/0332770fe06a4b7f167fbb53.jpg)
+![](/media/archive/2009/0332770fe06a4b7f167fbb53.webp)
 
 **Ouverture des sachets**
 
 Le montage est logique, et on commence par le châssis. Au fur et à mesure, je trie les pièces imposantes, comme les pneus, jantes, et enjoliveurs, qui servent en dernier, en général.
 
-![](/media/archive/a2d132a66ca3242d3149e292.jpg)
+![](/media/archive/2009/a2d132a66ca3242d3149e292.webp)
 
 **Le châssis.**
 
 On découvre des pièces nouvelles, comme les pièces penchées 1X2X2/3, des plates de 1X12, de nouvelles pièces arrondies, et d’autres plus anciennes, comme les plates en angles.
 
-![](/media/archive/ccf14b0828a38b7ab5dbd482.jpg)
+![](/media/archive/2009/ccf14b0828a38b7ab5dbd482.webp)
 
 **Pièce nouvelle.**
 
-![](/media/archive/f1728b11012e4e67924a15da.jpg)
+![](/media/archive/2009/f1728b11012e4e67924a15da.webp)
 
 **Pièce ancienne...**
 
 Les sièges baquets sont vraiment très bien faits, on a envie de s’assoir dedans. Ou d’y mettre sa minifig, sauf que c’est pas à son échelle. D’ailleurs, rien n’est inscrit à ce sujet sur la boîte.
 
-![](/media/archive/e9c0629922d9f11eb17335cc.jpg)
+![](/media/archive/2009/e9c0629922d9f11eb17335cc.webp)
 
 **Les sièges.**
 
@@ -65,6 +65,6 @@ Mis à par cela, le modèle est très beau. Les roues rendent très bien, le mus
 
 Un petit tour sur le net vous permettra de découvrir quelques versions hallucinantes de la Lamborghini Gallardo. Et là, vous aurez quelques idées pour modifier votre modèle.
 
-![](/media/archive/a0d81500fbc4a77ee0d59083.jpg)
+![](/media/archive/2009/a0d81500fbc4a77ee0d59083.webp)
 
 **La Spyder, avec et sans le toit.**

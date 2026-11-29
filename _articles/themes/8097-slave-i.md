@@ -40,23 +40,23 @@ Boba Fett continua à améliorer ce vaisseau. Suite à des mésaventures, Boba F
 **–** Nombre de Minifigs : 3 + Han dans la carbonite  
 **–** Prix moyen constaté : 95 euros
 
-![](/media/archive/e97762f2681025deca122693.jpg)
+![](/media/archive/2011/e97762f2681025deca122693.webp)
 
 **la boite**
 
 Une boite d’une taille raisonnable mais fine. Relativement sombre, elle met cependant bien en valeur le vaisseau.
 
-![](/media/archive/e684cc36b7f114ff17b52e00.jpg)
+![](/media/archive/2011/e684cc36b7f114ff17b52e00.webp)
 
 **boite de derrière**
 
 Le dos de la boite nous présente quelques fonctions du vaisseau. Trois sets de la nouvelle gamme Star Wars sont aussi mis en avant.
 
-![](/media/archive/c62ec9d638510a5e098ed8e7.jpg)
+![](/media/archive/2011/c62ec9d638510a5e098ed8e7.webp)
 
 Une boite remplie modérément comme à l’habitude...
 
-![](/media/archive/b0c8cf837be6a0360acd9a1d.jpg)
+![](/media/archive/2011/b0c8cf837be6a0360acd9a1d.webp)
 
 4 sachets numérotés (2 numéros 1 + numéro 2 + numéro 3), le pare brise du cockpit, une petite planche d’autocollants et deux livrets de montage sont présents dans cette boite.
 
@@ -64,17 +64,17 @@ Une boite remplie modérément comme à l’habitude...
 
 On commence par ouvrir les deux sachets 1
 
-![](/media/archive/64f03af500af42f3f9f65f94.jpg)
+![](/media/archive/2011/64f03af500af42f3f9f65f94.webp)
 
 Et on monte avec grand plaisir les Minifigs...
 
-![](/media/archive/c5417ee0812dcbf3179ca171.jpg)
+![](/media/archive/2011/c5417ee0812dcbf3179ca171.webp)
 
 **les nouvelles Minifigs**
 
 Nous avons donc trois nouvelles Minifigs :
 
-![](/media/archive/f7c477782d8f840f3cb55ce7.jpg)
+![](/media/archive/2011/f7c477782d8f840f3cb55ce7.webp)
 
 **Boba Fett**
 
@@ -84,7 +84,7 @@ Nous avons donc trois nouvelles Minifigs :
 
 **–** Un nouveau personnage Star Wars apparait ici...
 
-![](/media/archive/32e2f2d3a3fc22c4db0559f9.jpg)
+![](/media/archive/2011/32e2f2d3a3fc22c4db0559f9.webp)
 
 **Bossk**
 
@@ -92,7 +92,7 @@ C’est le trandossan Bossk, très connu dans l’univers étendu Star Wars. Cep
 
 **–** Fini la brique 1x2x5 avec une sérigraphie dessus. mais place à un vrai bloc de carbonite... Ce bloc de carbonite représente fidèlement Han Solo, de plus en relief, avec les écrans de contrôle sur les tranches.
 
-![](/media/archive/5052270fe890148721484a25.jpg)
+![](/media/archive/2011/5052270fe890148721484a25.webp)
 
 **Han Solo et sa carbonite**
 
@@ -102,23 +102,23 @@ A l’arrière du bloc de carbonite, on peut insérer la Minifig d’Han Solo.
 
 Nous attaquons maintenant le montage du Slave !
 
-![](/media/archive/ba53370f31d242b3317cdf22.jpg)
+![](/media/archive/2011/ba53370f31d242b3317cdf22.webp)
 
 Le montage est des plus classique. De plus, celui-ci est fort similaire au précédent Slave.
 
-![](/media/archive/c588abee02d858cef95e9d4f.jpg)
+![](/media/archive/2011/c588abee02d858cef95e9d4f.webp)
 
 Le montage se fait sans aucun soucis majeur. Donc on arrive vite à la fin.
 
-![](/media/archive/9f72724b54e8ae2569a37c0f.jpg)
+![](/media/archive/2011/9f72724b54e8ae2569a37c0f.webp)
 
 Un slave reste un slave, il ressemble donc beaucoup au précédent comme pour les couleurs.
 
-[![](/media/archive/4338d1c764d48cf327643c4a.jpg)](https://www.freelug.org/IMG/jpg/Sans_titre-1_copie.jpg)
+[![](/media/archive/2011/4338d1c764d48cf327643c4a.webp)](https://www.freelug.org/IMG/jpg/Sans_titre-1_copie.jpg)
 
 On retrouve les traditionnels canons et autres missiles...
 
-![](/media/archive/fa6dec7f857e9e1383cce279.jpg)
+![](/media/archive/2011/fa6dec7f857e9e1383cce279.webp)
 
 Han dans la carbonite a sa place sur l’arrière du vaisseau.
 

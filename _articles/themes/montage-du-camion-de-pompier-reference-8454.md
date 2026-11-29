@@ -17,31 +17,31 @@ J’aime bien monter les modèles Lego, ça me plait de suivre une notice à la 
 
 Tout d’abord, la boîte contient une bonne quantité de pièces. Par moment, on a l’impression de jouer au “Tetris”, avec ces formes bizarre. Mais, ça se passe bien, et il m’a fallu environ trois heures pour tout finir. Première constatation, il faut faire bien attention à l’alignement des roues. Je suis allé un peu vite, et l’essieu arrière qui braque à l’envers des deux premiers, ripe un peu. C’est pas vraiment gênant, l’engin a quand même un rayon de braquage très petit, au vu de sa longueur. En tous cas, l’engin est superbe, avec un beau moteur à 6 cylindres en V. Mais, c’est là que vient la critique méchante. J’ai voulu installer un personnage Technic aux commandes. Et bien, c’est impossible. J’ai compris pourquoi ils n’étaient pas dans la boîte. Le conducteur s’assied correctement, mais la tête dépasse largement du haut de la cabine. Franchement, c’est dommage. Cela ne m’a pas empêché de faire les modifications qui suivent. Il faudrait quelque chose d’énorme pour placer un conducteur, je ne me suis pas lancé la dedans, mais, dans quelques rajouts esthétiques que je vais vous présenter, grâce à mon pilote, que j’ai mis de corvée !
 
-![](/media/archive/94dd204aa2a04e7198a140ff.jpg)
+![](/media/archive/2005/94dd204aa2a04e7198a140ff.webp)
 
 Voici mon camion de pompier fini. Je ne regrette pas cet achat, je le trouve superbe.
 
-![](/media/archive/d7560d58103c2bac7381cba8.jpg)
+![](/media/archive/2005/d7560d58103c2bac7381cba8.webp)
 
 Je lui ai rajouté des portes qui s’ouvrent, pour l’accès à la cabine. C’était plus facile de faire une ouverture papillon, mais, ça fait très bien. Alors voilà le premier camion de pompier avec des portières de ce type.
 
-![](/media/archive/617618304e6e97da8510eb72.jpg)
+![](/media/archive/2005/617618304e6e97da8510eb72.webp)
 
 J’ai rajouté un feu supplémentaire à l’avant, en plus du jaune. Oups, j’ai laissé la porte de la cabine ouverte........
 
-![](/media/archive/d325e6733851d2fb97b41c4e.jpg)
+![](/media/archive/2005/d325e6733851d2fb97b41c4e.webp)
 
 J’ai rajouté une petite plate lisse, juste pour que l’on ne voit pas tous ces trous, sur la barre du haut.
 
-![](/media/archive/eb08423f462735ead29625eb.jpg)
+![](/media/archive/2005/eb08423f462735ead29625eb.webp)
 
 J’ai mis deux pots d’échappement à l’arrière du moteur. Ca change la gueule de l’engin.
 
-![](/media/archive/a6a9a1f2c54e74bfaf8c1b26.jpg)
+![](/media/archive/2005/a6a9a1f2c54e74bfaf8c1b26.webp)
 
 Le moteur entraîne maintenant un petit ventilateur de refroidissement. Ca je sais pas pourquoi ça n’y était pas, y’a largement la place ! J’ai rajouté les feux rouges, ils n’y étaient pas.
 
-![](/media/archive/3b8ff1ad12f967b70b9a90f2.jpg)
+![](/media/archive/2005/3b8ff1ad12f967b70b9a90f2.webp)
 
 Une vue générale de l’arrière. Il manque peut être une grille, il faut que je vois ça.
 
@@ -49,6 +49,6 @@ C’est tout pour l’instant, je suis obligé de coucher le pilote pour qu’il
 
 Voilà tous ces petits trucs qui font que mon camion n’est plus « sortie de boîte », et qu’il me plait encore plus. J’ai une photo de ce que je pense être le pré-modèle. Il était de couleur verte, car, sûrement que dans certains pays les camions incendie aéroport sont de cette couleur. J’en avais gardé une photo, la voilà aussi.
 
-![](/media/archive/dbf658f66df22c068fc0d7f7.jpg)
+![](/media/archive/2005/dbf658f66df22c068fc0d7f7.jpg)
 
 J’espère vous avoir donné des idées, et puis, si vous avez des problèmes pour le montage, ou que vous ayez fait d’autres modifications, vous pouvez me demander.

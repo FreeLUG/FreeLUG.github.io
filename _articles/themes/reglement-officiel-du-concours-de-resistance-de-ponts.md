@@ -14,7 +14,7 @@ Ceci constitue le règlement officiel du concours de résistance de ponts qui au
 
 ## CONCOURS DE RESISTANCE DE PONT
 
-![](/media/archive/aeb7d85dd75916be679545f4.jpg)
+![](/media/archive/2005/aeb7d85dd75916be679545f4.jpg)
 
 **quel exploit technique digne des pyramides**
 
@@ -145,4 +145,4 @@ La fixation de la partie fixe sur le banc d’essais par des serres joint est au
 
 **PLAN DU BANC D’ESSAIS**
 
-![](/media/archive/c1e1d277c08504e445f3126f.jpg)
+![](/media/archive/2005/c1e1d277c08504e445f3126f.webp)

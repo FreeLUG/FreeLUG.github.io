@@ -21,12 +21,12 @@ Pour établir les tableaux de résultats, il a été gardé un maximum de 3 chro
 
 Record actuel : 25,59 Km/H
 
-[![](/media/archive/5df3d07dc07e16e4ce531938.jpg)](https://www.freelug.org/IMG/jpg/Tab_Officiel_ModelRail_A01.jpg)
+[![](/media/archive/2014/5df3d07dc07e16e4ce531938.webp)](https://www.freelug.org/IMG/jpg/Tab_Officiel_ModelRail_A01.jpg)
 
 **Récapitulatif catégorie "proto"**
 
 Record actuel : 29,81 Km/H
 
-[![](/media/archive/a3a5bf1614a9f89173102f3f.jpg)](https://www.freelug.org/IMG/jpg/Tab_Proto_ModelRail_A01.jpg)
+[![](/media/archive/2014/a3a5bf1614a9f89173102f3f.webp)](https://www.freelug.org/IMG/jpg/Tab_Proto_ModelRail_A01.jpg)
 
 Normalement, la prochaine sortie de la LGV est Fanabrique 2015 (juin). Puis à Diemoz en septembre.

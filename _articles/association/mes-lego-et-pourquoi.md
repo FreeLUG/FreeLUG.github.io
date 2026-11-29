@@ -15,7 +15,7 @@ Tout a commencé il y a environ 3 ou 4 ans au salon de maquette et du modèle r�
 
 Au salon, il y avait le stand FreeLUG avec la fusée de Tintin, la terre et autres choses - enfin bref, des LEGO partout. C’est là que je suis retombé en enfance, je suis venu deux jours de suite au salon pour voir les LEGO et autre modélisme.
 
-![](/media/archive/f25dc918be25ab1278ab3c4c.jpg)
+![](/media/archive/2008/f25dc918be25ab1278ab3c4c.webp)
 
 Quelques jours plus tard, je vais chez mes parents pour un repas en famille et pendant le repas je demande si on a encore mes LEGO à la maison ? Réponse : "possible" - mais on ne sait pas où ils sont rangés. Dans la semaine qui suit, je passe une journée pour les retrouver et après une demi-journée de recherches, je les trouve ainsi que ceux de mon frère - je les prends tous.
 
@@ -27,13 +27,13 @@ Comme à l’époque je ne savais pas encore que Bricklink existait, je faisais 
 
 A force d’acheter des LEGO, je devais stocker et trier toujours plus. Parfois je remontais les sets inclus dans les lots de pièces. Au bout d’un an et demi, j’avais une belle collection de LEGO m’obligeant à trier avec plusieurs systèmes de stockage. A chaque fois, le même problème se présentait : soit trop petit, soit trop grand. ([Voir photo stockage](http://photos.freelug.org/main.php/v/Tof92/Stockage/)).
 
-![](/media/archive/32a571ebc30868a7c1d734d0.jpg)
+![](/media/archive/2008/32a571ebc30868a7c1d734d0.webp)
 
 L’année suivante de la découverte de FreeLUG, je me suis enfin inscrit sur la liste d’information de l’association. Je suis repassé au salon l’année suivante pour aller directement voir le stand FreeLUG, toujours avec des yeux d’enfants (ceux qu’on a quand on ouvre une boîte LEGO).
 
 Puis un jour, sur la liste générale, tombe une invitation pour un pique-nique dans le parc André Citroën à Paris. C’est à cette occasion que je fais la connaissance de Qdm (Didier) avec sa famille, de Brickerik (Erik), de Gyclore (Manu) avec sa famille, de Philo avec sa femme et d’un autre fan de LEGO. Tous avaient amené une création (sauf moi) que j’ai pu apprécier, dont [la fourmi, la fusée et le ventilateur](http://photos.freelug.org/main.php/v/FreeLUG/Evennements/PiqueNique2007/).
 
-![](/media/archive/9ed748a391d5b555bb3c978a.jpg)
+![](/media/archive/2008/9ed748a391d5b555bb3c978a.webp)
 
 Ce fut ma première sortie LEGO et une première rencontre avec des fans de LEGO. Dans le mois qui suivait cette rencontre, je m’inscrit comme adhérent à l’association et un jour je reçois ma convocation pour l’AG. Entre temps, je discute sur le tchat avec des fans de la France voire même de l’étranger (MrDJ était encore au Canada mais il était en préparation de cartons).
 

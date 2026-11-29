@@ -20,7 +20,7 @@ Une réunion un soir, et un développement via une [page du wiki](http://wiki.fr
 Jour J-1 : vendredi 20, 18h30  
 Ça y est ! Le jour de l’installation tant attendu est arrivé. Manu nous a rejoint en début d’après-midi après un périple de 400km avec un [ISD (Imperial Star Destroyer)](http://guide.lugnet.com/set/10030) qui le poursuivait (presque, il était dans une énorme caisse dans son coffre !).
 
-[![](/media/archive/c505daca41624f24683968a8.jpg)](http://gallery.freelug.org/album11/ISD004)
+[![](/media/archive/2005/c505daca41624f24683968a8.webp)](http://gallery.freelug.org/album11/ISD004)
 
 **L’ISD dans sa caisse de transport**
 
@@ -29,48 +29,48 @@ Les [MOCs](/articles/liste-d-acronymes/) sortent des coffres, caisses et autre m
 
 Et voila un hangar avec un beau [Faucon Millénium](http://guide.lugnet.com/set/7190)
 
-[![](/media/archive/dca729aee5c1f8ae8d72c46b.jpg)](http://gallery.freelug.org/Pic-Wic_Rennes_mai-2005/GF_dscn3855)
+[![](/media/archive/2005/dca729aee5c1f8ae8d72c46b.webp)](http://gallery.freelug.org/Pic-Wic_Rennes_mai-2005/GF_dscn3855)
 
 **Le hangar du Faucon**
 
 Et une cantine, ou s’accumule les détails humoristiques (rat dans la poubelle, squelette et même un stormtrooper qui se soulage sur un mur !)
 
-[![](/media/archive/072561ea7348fb194dac17c9.jpg)](http://gallery.freelug.org/Pic-Wic_Rennes_mai-2005/EB051)
+[![](/media/archive/2005/072561ea7348fb194dac17c9.webp)](http://gallery.freelug.org/Pic-Wic_Rennes_mai-2005/EB051)
 
 **La cantine de Mos "Gyclore" Eisley**
 
 Plus loin apparait une véritable décharge, celle de Watto se plaignant de la chute du cours des termobidulateurs à réaction inversée.
 
-[![](/media/archive/20f4055d0de8275f9fb2e011.jpg)](http://gallery.freelug.org/Pic-Wic_Rennes_mai-2005/EB032)
+[![](/media/archive/2005/20f4055d0de8275f9fb2e011.webp)](http://gallery.freelug.org/Pic-Wic_Rennes_mai-2005/EB032)
 
 **La decharge de watto**
 
 Le milieu de la toile est occupée par la course de modules (pod-racers) avec un large public dont Jabba le Terrible.  
 Les trains attirent beaucoup le regard des enfants, et ce fut exactement le même phénomène avec les pods tournants sur les rails. Certains enfants ne voulaient plus partir !
 
-[![](/media/archive/2e430c1276fdd300b423950d.jpg)](http://gallery.freelug.org/Pic-Wic_Rennes_mai-2005/GF_dscn3853)
+[![](/media/archive/2005/2e430c1276fdd300b423950d.webp)](http://gallery.freelug.org/Pic-Wic_Rennes_mai-2005/GF_dscn3853)
 
 **Course de Pods**
 
 La Superbe barge de Jabba trône également sur le layout, proche du palais du même monstre.
 
-[![](/media/archive/1cd25c1ad6d7852a19ebcd99.jpg)](http://gallery.freelug.org/Pic-Wic_Rennes_mai-2005/EB040)
+[![](/media/archive/2005/1cd25c1ad6d7852a19ebcd99.webp)](http://gallery.freelug.org/Pic-Wic_Rennes_mai-2005/EB040)
 
 **Barge de Jabba**
 
-[![](/media/archive/a3523264bee025585b0f7aaa.jpg)](http://gallery.freelug.org/Pic-Wic_Rennes_mai-2005/Expo_PicWic_21_05_05_004)
+[![](/media/archive/2005/a3523264bee025585b0f7aaa.webp)](http://gallery.freelug.org/Pic-Wic_Rennes_mai-2005/Expo_PicWic_21_05_05_004)
 
 **Palais de Jabba**
 
 Sur une deuxième table sont réunis les modèles techniques. [L’ATAT](http://guide.lugnet.com/set/9754) ainsi que le [R2D2](http://guide.lugnet.com/set/9748) ont eu le droit à leur petit tour dans le magasin, ce qui a plu aux plus grands :) Le chien lui tournait la tête lorsqu’on le regardait (merci la télécommande ! Il est joueur le Manu...)
 
-[![](/media/archive/43f2103dc1f92e27fcdbd2ed.jpg)](http://gallery.freelug.org/Pic-Wic_Rennes_mai-2005/ensemble_technic)
+[![](/media/archive/2005/43f2103dc1f92e27fcdbd2ed.webp)](http://gallery.freelug.org/Pic-Wic_Rennes_mai-2005/ensemble_technic)
 
 **Table technics**
 
 Ainsi que l’ISD qui trône fièrement.
 
-[![](/media/archive/7060204fe821b8205fad88ff.jpg)](http://gallery.freelug.org/Pic-Wic_Rennes_mai-2005/Isd_et_technics)
+[![](/media/archive/2005/7060204fe821b8205fad88ff.webp)](http://gallery.freelug.org/Pic-Wic_Rennes_mai-2005/Isd_et_technics)
 
 **ISD ... sorti de sa boite :)**
 
@@ -85,7 +85,7 @@ Petit bémol, en voulant faire bien on avait mis des affiches de FreeLUG, malheu
 
 Nous avons tous passé une excellente journée et je crois que tout le monde a envie de remettre ça l’an prochain !
 
-[![](/media/archive/0820395d9362d563009aa84a.jpg)](http://gallery.freelug.org/Pic-Wic_Rennes_mai-2005/EB047)
+[![](/media/archive/2005/0820395d9362d563009aa84a.webp)](http://gallery.freelug.org/Pic-Wic_Rennes_mai-2005/EB047)
 
 **nous :)**
 

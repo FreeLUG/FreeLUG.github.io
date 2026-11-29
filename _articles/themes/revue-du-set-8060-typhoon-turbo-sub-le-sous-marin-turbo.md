@@ -31,13 +31,13 @@ Petite description de la boîte.
 
 La face avant
 
-![](/media/archive/7804e0e26f1e7c000a5d5c68.jpg)
+![](/media/archive/2011/7804e0e26f1e7c000a5d5c68.webp)
 
 **boite face avant**
 
 La face arrière
 
-![](/media/archive/94732bec7f929dc6cde3d8ef.jpg)
+![](/media/archive/2011/94732bec7f929dc6cde3d8ef.webp)
 
 **boite face arrière**
 
@@ -50,7 +50,7 @@ A moins que ce ne soit les torpilles manuelles situées sur l’axe pivotant... 
 
 La boite contient une notice, trois sachets, deux roues 4570513, qui feront office de corps pour les propulseurs, et une planche d’autocollants qui, une fois n’est pas coutume, est sortie intacte de la boîte.
 
-![](/media/archive/55ad0fccb2a7310ffabce8bf.jpg)
+![](/media/archive/2011/55ad0fccb2a7310ffabce8bf.webp)
 
 **Les sachets, la notice et les autocollants**
 
@@ -61,7 +61,7 @@ Et il y a aussi une clé jaune du trésor d’Atlantis.
 
 Les minifigs
 
-![](/media/archive/c33a9acd3a896f26449a8bf9.jpg)
+![](/media/archive/2011/c33a9acd3a896f26449a8bf9.webp)
 
 **Les minifigs**
 
@@ -76,13 +76,13 @@ Le châssis est renforcé par des éléments Technic en position verticale, donc
 
 Le châssis
 
-![](/media/archive/9ac20b00dfad28a9c51b963e.jpg)
+![](/media/archive/2011/9ac20b00dfad28a9c51b963e.webp)
 
 **Le chassis**
 
 Le mécanisme de basculement des propulseurs
 
-![](/media/archive/0c704e616ad0ee04f03c7a3f.jpg)
+![](/media/archive/2011/0c704e616ad0ee04f03c7a3f.webp)
 
 **Le mécanisme de basculement des propulseurs**
 
@@ -94,7 +94,7 @@ Pas de difficulté particulière pour cette étape et le rendu est très réalis
 
 La carrosserie du sous-marin
 
-![](/media/archive/eadd0a6eaa4ca78336d08d31.jpg)
+![](/media/archive/2011/eadd0a6eaa4ca78336d08d31.webp)
 
 **La carrosserie du sous-marin**
 
@@ -111,11 +111,11 @@ Le mécanisme de basculement est simple et très pratique à utiliser. Comme il 
 
 Et voilà le résultat final.
 
-![](/media/archive/82e439965ce4c885d3ff2f49.jpg)
+![](/media/archive/2011/82e439965ce4c885d3ff2f49.webp)
 
 Et avec les propulseurs en position de tir.
 
-![](/media/archive/60a943b06b81c952c9694276.jpg)
+![](/media/archive/2011/60a943b06b81c952c9694276.webp)
 
 **propulseur en position d’attaque**
 

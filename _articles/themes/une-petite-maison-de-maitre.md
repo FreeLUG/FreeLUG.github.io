@@ -15,7 +15,7 @@ Je me rends compte que cette construction a plus de 10 ans maintenant, quand on 
 
 J’ai toujours été fasciné par ces grandes maisons, hautes et riches en détails sur les façades. C’est donc tout naturellement que je me suis lancé dans une telle construction, il y a une bonne dizaine d’année maintenant. Sa première présentation a été faite à notre première exposition au salon de [modélisme ferroviaire](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=104768) de la ville d’Orléans en 2004.
 
-![](/media/archive/2e2d00131b48af1099dc7c89.jpg)
+![](/media/archive/2015/2e2d00131b48af1099dc7c89.jpg)
 
 Il n’y a aucun plan. Et oui, à cette époque et toujours maintenant les choses sont assez précises dans mes idées pour que la construction se fasse sans plan ni aucun croquis préalable. Je ne dis pas non plus qu’il n’y a pas eu des ratés avec des destructions pour amélioration, surtout que l’intérieur a été fait une fois la maison finie. Mais il était clair qu’il fallait une belle entrée sous un porche, une tour avec un point de vue accessible, une grande salle à manger avec la cheminée en conséquence, un grand escalier et des fenêtres arrondies sur le haut.
 
@@ -25,21 +25,21 @@ Vint ensuite le problème des pierres d’angles et de l’entourage des ouvertu
 
 J’avais en tête aussi une toiture noire à 2 pentes différentes. Cela m’a permis aussi de construire une frise entre le toit et les murs de façade pour enrichir les volumes. Les petites arches ont été idéales pour cette partie. En plus c’est tombé pile poil comme il faut du premier coup. Comme s’il fallait vraiment que je fasse comme ça. Quelques parties aussi ont été un peu casse tête, mais il n’y a pas de problème seulement des solution et ELTEP !!! (En LEGO Tout Est Possible)
 
-[![](/media/archive/c59bc35a0ac77a7b554aa106.jpg)](https://www.freelug.org/IMG/jpg/Photo-43.jpg)
+[![](/media/archive/2015/c59bc35a0ac77a7b554aa106.webp)](https://www.freelug.org/IMG/jpg/Photo-43.jpg)
 
 Je trouvais certaines parties de la construction très réussies, il faut bien avoir un peu de satisfaction. Les petites fenêtres à l’emplacement des escaliers avec le décrochement de niveau dont voici une photo.
 
-[![](/media/archive/b12e99f6f0390de00d6dd83c.jpg)](https://www.freelug.org/IMG/jpg/Photo-36-2.jpg)
+[![](/media/archive/2015/b12e99f6f0390de00d6dd83c.webp)](https://www.freelug.org/IMG/jpg/Photo-36-2.jpg)
 
 Pour finaliser le tout, j’ai clôturé le parc par un mur d’enceinte construit sur le même principe, avec un portail un peu magistral, pour marquer les choses. Le portail a reçu quelques modifications avant la version que je vous présente. Le mur de clôture a été adapté en fonction de l’espace disponible et aussi des pièces que j’avais en stock. La version exposée à Aubiére était l’une des plus aboutie mais pas la plus grande.
 
-[![](/media/archive/eeb5e2ec276a54eec9aabde4.jpg)](https://www.freelug.org/IMG/jpg/Photo-11.jpg)
+[![](/media/archive/2015/eeb5e2ec276a54eec9aabde4.webp)](https://www.freelug.org/IMG/jpg/Photo-11.jpg)
 
-[![](/media/archive/821e73d9a2f21eadbabaf791.jpg)](https://www.freelug.org/IMG/jpg/Photo-13.jpg)
+[![](/media/archive/2015/821e73d9a2f21eadbabaf791.webp)](https://www.freelug.org/IMG/jpg/Photo-13.jpg)
 
 Dernière présentation à l’exposition "[La foire de la St loup](http://photos.freelug.org/main.php/v/JAC/Exposition/2014/Aubiere/)" à Aubière.
 
-[![](/media/archive/3b9bf6f9c876874995c68b6b.jpg)](https://www.freelug.org/IMG/jpg/Photo__27_.jpg)
+[![](/media/archive/2015/3b9bf6f9c876874995c68b6b.webp)](https://www.freelug.org/IMG/jpg/Photo__27_.jpg)
 
 Aujourd’hui il existe d’autres moyens pour représenter cette particularité de certaines de nos maisons, notamment avec les briques à tenons sur le côté, beaucoup plus répandues en tailles et en couleurs aujourd’hui. Mais je reste fidèle à ce procédé de décalage qui permet aussi des montages sympa. Le principal étant de coller au mieux à ce que l’on a dans notre imagination, enfin pour moi.
 

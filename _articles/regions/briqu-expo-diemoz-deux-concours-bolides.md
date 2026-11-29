@@ -16,7 +16,7 @@ _**1- Concours ouvert à tous : Buggy Technic**_
 
 Les organisateurs vous proposent de réaliser un buggy Technic, dans la lignée du véhicule 9398 4x4 Crawler LEGO Technic pour franchir le parcours proposé en un temps record !
 
-[![](/media/archive/6e42c36fd6308bfcd1c2de55.jpg)](https://www.freelug.org/IMG/jpg/ori-4x4-crawler-lego-technic-9398-1105.jpg)
+[![](/media/archive/2015/6e42c36fd6308bfcd1c2de55.webp)](https://www.freelug.org/IMG/jpg/ori-4x4-crawler-lego-technic-9398-1105.jpg)
 
 **9398 4x4 Crawler LEGO Technic**
 
@@ -24,7 +24,7 @@ Le parcours sera à disposition tout le week-end, et il vous sera possible de fa
 
 Sans vous dévoiler toutes les subtilités du parcours surprise, voici les principaux éléments qui vous permettront de réaliser votre Buggy :
 
-[![](/media/archive/2e5289cfd9302040e35361b9.jpg)](https://www.freelug.org/IMG/jpg/BE_Diemoz_2015_-_Concours_de_Buggy_-_Copie.jpg)
+[![](/media/archive/2015/2e5289cfd9302040e35361b9.webp)](https://www.freelug.org/IMG/jpg/BE_Diemoz_2015_-_Concours_de_Buggy_-_Copie.jpg)
 
 **Le parcours**
 
@@ -50,7 +50,7 @@ _**2- Concours ouvert aux exposants uniquement : Speed Champions**_
 
 Nous vous proposons de créer et amener à Diemoz un véhicule dans la lignée des véhicules proposés par LEGO dans la gamme [Speed Champions](http://shop.lego.com/fr-FR/Speed-Champions-ParTheme?bcBack=yes).
 
-[![](/media/archive/40024f89ce6599572a1ad3e6.jpg)](https://www.freelug.org/IMG/jpg/speed_champion.jpg)
+[![](/media/archive/2015/40024f89ce6599572a1ad3e6.webp)](https://www.freelug.org/IMG/jpg/speed_champion.jpg)
 
 **Gamme Speed Champions**
 

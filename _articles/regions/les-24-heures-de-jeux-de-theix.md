@@ -39,13 +39,13 @@ L’ambiance est très différente de celle d’une exposition de modélisme : 
 
 J’ai réalisé pour l’occasion une maquette du jeu de plateau "Space Hulk", un vaisseau abandonné envahi d’aliens que 5 marines suréquipés doivent anéantir.
 
-![](/media/archive/f89130a0ed67cc646aa51a79.jpg)
+![](/media/archive/2010/f89130a0ed67cc646aa51a79.webp)
 
 **Space Hulk, mission 1**
 
 L’idée de ce MOC est venue de l’organisateur des "24H du jeu" Thomas Munnier, qui, en novembre 2008 lors de la quatrième édition, m’avait demandé si je connaissais un ou des AFOLs intéressés pour réaliser une maquette du jeu "Space Hulk". N’ayant trouvé personne pour relever le défi, je me suis lancé... et voila le résultat.
 
-![](/media/archive/b8b4b031f1f53aadaf92a3c8.jpg)
+![](/media/archive/2010/b8b4b031f1f53aadaf92a3c8.webp)
 
 Mon GGB basketteur était aussi de la partie, branché sur le secteur, il est maintenant beaucoup plus précis et régulier dans ses lancers francs, un succès auprès du public.
 

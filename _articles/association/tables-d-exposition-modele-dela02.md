@@ -20,23 +20,23 @@ Vous trouverez ci-dessous la notice d’assemblage et de montage, mais auparavan
 
 ## La fabrication
 
-![](/media/archive/09709c7ceb439d9ffa8556b2.jpg)
+![](/media/archive/2007/09709c7ceb439d9ffa8556b2.webp)
 
 **Le débit**
 
-![](/media/archive/e3806eb84a144d725414f67e.jpg)
+![](/media/archive/2007/e3806eb84a144d725414f67e.webp)
 
 **Le dégauchissage - rabotage**
 
-![](/media/archive/fe261c76051088c82fa36e3b.jpg)
+![](/media/archive/2007/fe261c76051088c82fa36e3b.webp)
 
 **La mise aux cotes**
 
-![](/media/archive/94aadc3ab0de38f208de24cf.jpg)
+![](/media/archive/2007/94aadc3ab0de38f208de24cf.webp)
 
 **Le toupillage**
 
-![](/media/archive/7179180ca24c2b2c2aafa991.jpg)
+![](/media/archive/2007/7179180ca24c2b2c2aafa991.webp)
 
 **Le ponçage**
 
@@ -50,7 +50,7 @@ Ces tables sont légères, peu encombrantes et un astucieux assemblage permet un
 
 En voici la notice dont la consultation vous donnera tous les détails :
 
-[![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Notice_table_07-07.pdf "PDF - 847.5 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Notice_table_07-07.pdf "PDF - 847.5 kio")
 
 **Notice table DELA02**
 
@@ -68,7 +68,7 @@ Un dernier mot sur le prix de revient d’une table de 3 x 3 (soit 9 plaques LEG
 
 (Montants indicatifs pour Août 2007)
 
-![](/media/archive/2027d9f87e81b0b9cfdd8703.jpg)
+![](/media/archive/2007/2027d9f87e81b0b9cfdd8703.webp)
 
 Et voilà !
 

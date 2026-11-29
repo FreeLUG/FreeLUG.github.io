@@ -31,13 +31,13 @@ Surtout trop haut !!! même si nous avons fait tenir la construction dans un mo
 Principe :  
 Une benne pivotante fixée sur un chariot. Le chariot est prisonnier de ses rails. Au sommet le chemin de roulement se courbe. Le chariot vient en butée et la benne bascule sous l’action des câbles.
 
-![](/media/archive/cebfd4f4153527b1f18f63a1.jpg)
+![](/media/archive/2005/cebfd4f4153527b1f18f63a1.webp)
 
 **le skip de Chrisdigo**
 
 ## Le Module GBB de Nicolas
 
-![](/media/archive/7acc46d97c67271c4a8b3a8e.jpg)
+![](/media/archive/2005/7acc46d97c67271c4a8b3a8e.webp)
 
 **Module GBB de Nicolas**
 
@@ -57,7 +57,7 @@ Pour ce premier GBB, je n’ai pu amener qu’un seul module :
 
 **Le moulin à balles**
 
-![](/media/archive/aaccdcbd144951c8dc7e6be0.jpg)
+![](/media/archive/2005/aaccdcbd144951c8dc7e6be0.webp)
 
 **Module GBB d’Erik : Moulin à balles**
 
@@ -80,14 +80,14 @@ D’autres photos et vidéos sont disponibles sur mon site ([http://philohome.co
 
 **\- Le grand tonneau**
 
-![](/media/archive/141d528c86718d5e670d29a9.jpg)
+![](/media/archive/2005/141d528c86718d5e670d29a9.jpg)
 
 Premier module GBB que j’ai construit, il utilise deux roues de Hailfire Droid pour faire monter les balles. Six petits godets sont attachés aux roues, attrapent les balles dans le bas et les libèrent sur une rampe vers le module suivant.  
 Bonne fiabilité, mais très bruyant (ça fait partie du plaisir !)... La première version ne comportait que 4 godets et avait du mal à suivre le rythme.
 
 **\- La pelleteuse**
 
-![](/media/archive/280d3428db56b3781512265e.jpg)
+![](/media/archive/2005/280d3428db56b3781512265e.jpg)
 
 Une pelleteuse vient récupérer les balles du panier d’entrée. La benne appuie sur la porte, ce qui abaisse celle ci et monte en même temps le fond du panier pour récupérer les balles. La liaison mécanique de la benne permet à celle-ci de basculer et de relâcher les balles vers le module suivant. Des guides, qui viennent se placer au dessus de l’entrée du module suivant, dirigent les balles.
 
@@ -95,7 +95,7 @@ La fiabilité est correcte. Lorsque le panier d’entrée est trop plein (30 bal
 
 **\- La balayette**
 
-![](/media/archive/7f13874ded46e1e82d966439.jpg)
+![](/media/archive/2005/7f13874ded46e1e82d966439.jpg)
 
 L’un des modules les plus simples : une raclette pivotante pousse les balles sur une piste cylindrique (constituée de pistes de skateboard).
 
@@ -103,7 +103,7 @@ Bonne fiabilité. Lorsque de nombreuses balles arrivent simultanément, certaine
 
 **\- La scie sauteuse**
 
-![](/media/archive/abb1b7a8b31210b43fe95e6c.jpg)
+![](/media/archive/2005/abb1b7a8b31210b43fe95e6c.jpg)
 
 Une lame de scie animée d’un mouvement circulaire pousse les balles vers le haut de la rampe, tandis que deux autres (fixes) les empêchent de redescendre. Le mouvement de la scie à la base du godet d’entrée suffit à empêcher le colmatage.
 
@@ -111,7 +111,7 @@ Très bonne fiabilité. Eviter toutefois de faire fonctionner le moteur dans le 
 
 **\- La vague noire**
 
-![](/media/archive/45ec8bbb9ed8f70246a52c41.jpg)
+![](/media/archive/2005/45ec8bbb9ed8f70246a52c41.jpg)
 
 Le coeur de ce module est une bande de roulement constituée de 4 sections (plaques de 8x16). La première et la troisième section ont une pente dirigeant les balles vers la sortie, la troisième section est animée d’un mouvement vertical alternatif permettant de hisser les balles au dessus de l’entrée du module suivant. Les sections 2 et 4 suivent le mouvement de la section 3. La longueur "à plat" de la bande de roulement n’étant pas constante, seul le milieu est fixe (axes rouges). Les sections sont raccordées par des charnières coulissantes avec élastique de rappel.
 
@@ -119,7 +119,7 @@ Très bonne fiabilité. Si la charge d’entrée est importante, toutes les ball
 
 **\- La pompe à balles**
 
-![](/media/archive/cf0015c3ba703ac77e508e5a.jpg)
+![](/media/archive/2005/cf0015c3ba703ac77e508e5a.jpg)
 
 Un rotor à trois lames pousse les balles dans un tube montant. Lorsque la colonne de balles est à son point haut, la nouvelle balle arrivante s’intercale dessous et empêche la redescente. Le panier d’entrée est équipé d’un fond tournant qui alimente la pompe une balle à la fois. Comme toute pompe refoulante, elle ne fonctionne que lorsqu’elle est alimentée, en cas de disette la colonne de balles restantes est animée d’un mouvement alternatif (bruyant).
 
@@ -127,7 +127,7 @@ Fiabilité moyenne. Les essais préliminaires avaient été bons, mais lors du g
 
 **\- La vis d’Archimède**
 
-![](/media/archive/86888d1e349847abd7b665f1.jpg)
+![](/media/archive/2005/86888d1e349847abd7b665f1.jpg)
 
 Une vis sans fin, constituée d’un axe long (L=32) et d’un tuyau annelé, emmène les billes en haut de la rampe. Une pale rotative au fond du panier d’entrée empêche le colmatage. Le débit est auto-régulateur, puisque la vis d’Archimède emporte deux balles à la fois lorsque le godet d’entrée est fort plein. Une descente en zig-zag agrémente la sortie.
 
@@ -135,7 +135,7 @@ Très bonne fiabilité. Comme le module scie sauteuse, explose si on fait foncti
 
 **\- Le train Spybot**
 
-![](/media/archive/696d1074965337b8d1dff232.jpg)
+![](/media/archive/2005/696d1074965337b8d1dff232.webp)
 
 Le petit dernier, montré pour la première fois lors de ce goûter. Une navette équipée d’une benne transporte les balles sur une voie de train placée entre les paniers d’entrée et de sortie. Cette navette, construite autour d’un Spybot, illustre bien le manque de modularité de celui-ci, les moteurs et capteurs n’étant pas placés idéalement pour cette application. L’un des deux moteurs assure la propulsion, tandis que l’autre manoeuvre la benne. La position de la benne est obtenue par le capteur de contact du Spybot : en position basse, la benne appuie directement dessus, et un système de leviers permet de l’enfoncer également en position haute. La navette détecte les extrémités de la voie grâce à son capteur de lumière déporté par fibre optique. La navette libère les balles en poussant la porte du godet d’entrée, tandis qu’un filet récupère les balles, les amortit et les guide vers l’entrée du module suivant.
 
@@ -145,7 +145,7 @@ Fiabilité : correcte. Les fibres optiques du détecteur de lumière rendent ce
 
 **\- L’escalier sans fin**
 
-![](/media/archive/a03491e5fe47df4d086a4f82.jpg)
+![](/media/archive/2005/a03491e5fe47df4d086a4f82.webp)
 
 Le principe est tout simple : passer une bille d’une marche à l’autre pour la faire monter en hauteur.
 
@@ -161,7 +161,7 @@ D’autres photos ici : [http://gallery.freelug.org/Escalier...](http://gallery
 
 Le but étant de rassembler les modules et de s’échanger des billes, voici donc la chose faite (non sans mal) :
 
-![](/media/archive/076d7db8a1bfe4b84e52f4ad.jpg)
+![](/media/archive/2005/076d7db8a1bfe4b84e52f4ad.webp)
 
 **Le GBB Complet**
 

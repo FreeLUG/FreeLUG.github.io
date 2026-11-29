@@ -26,7 +26,7 @@ Pour moi et mes collègues du club, nous avons eu, en hébergement, un bungalow 
 
 Pour le salon, j’ai apporté le célèbre réseau, et le remorqueur "off-shore" qui avait fière allure au milieu du décor.
 
-![](/media/archive/56ff836501e9cdbca6866384.jpg)
+![](/media/archive/2007/56ff836501e9cdbca6866384.webp)
 
 Tout s’est très bien passé, les tables étaient très rigides, ouf !!! Ce fut un très bon test avant le salon de Ploulec’h le week-end prochain.
 

@@ -17,7 +17,7 @@ Trouvant cette solution élégante, j’ai eu envie de faire un petit article po
 
 Voici une image simplifié de cette solution (qui existe peut-être ailleurs, je n’ai pas cherché si quelqu’un avait déjà utilisé ce montage) :
 
-![](/media/archive/16383d8cc4d78955c4503b11.jpg)
+![](/media/archive/2005/16383d8cc4d78955c4503b11.webp)
 
 Les marches de cet escalier font 3 tenons de large, ce qui est malheureusement un peu petit pour une minifig (comparé à une porte standard qui fait 4 tenons de large), mais cela fait l’affaire pour un chateau fort, où les passages sont souvent étroits.
 

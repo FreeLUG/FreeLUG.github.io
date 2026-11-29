@@ -14,7 +14,7 @@ Voici la dernière revue des jeux de société de taille moyenne. Après cela il
 
 Voilà donc un jeu de société dans l’univers des Pirates, un thème particulièrement cher à de nombreux AFOLs. Ne traînons donc pas pour ouvrir la boîte.
 
-![](/media/archive/3478a60e1a88ae4abc4535aa.jpg)
+![](/media/archive/2009/3478a60e1a88ae4abc4535aa.webp)
 
 **Ouverture de la boîte**
 
@@ -22,19 +22,19 @@ On peut remarquer la présence de nombreuses pierres précieuses de différentes
 
 La construction s’avère répétitive, vu qu’il faut créer 4 coffres identiques (à l’exception de quelques couleurs) :
 
-![](/media/archive/81b4566b7055f9ed900b68eb.jpg)
+![](/media/archive/2009/81b4566b7055f9ed900b68eb.webp)
 
 **Construction à la chaîne**
 
 Tous les joyaux sont regroupés dans un grand coffre qui sert de pioche, ce qui est une excellente idée.
 
-![](/media/archive/12dc82546ea4837767cb76c3.jpg)
+![](/media/archive/2009/12dc82546ea4837767cb76c3.webp)
 
 **Le rêve de tout pirate !**
 
 Le coffre en question est la [pièce numéro x516](http://www.bricklink.com/catalogItemIn.asp?P=x516&in=S) qui apparait dans peu de sets (surtout en marron) et surtout des sets Belville ou Scala, tout simplement parce qu’il est un peu disproportionné pour des minifigs...
 
-![](/media/archive/2f351be6dba13f6a1629f33c.jpg)
+![](/media/archive/2009/2f351be6dba13f6a1629f33c.webp)
 
 **Il est à moi ! Je l’ai vu le premier !**
 
@@ -51,7 +51,7 @@ Une fois qu’un nouveau code est testé, il y a alors trois possibilités :
 **–** si la pierre est de la bonne couleur mais mal placée, alors l’adversaire la laisse à sa place ;  
 **–** si la pierre n’est pas de la bonne couleur alors il la déplace sur le côté.
 
-![](/media/archive/61455708f07c07d625d146e3.jpg)
+![](/media/archive/2009/61455708f07c07d625d146e3.webp)
 
 **Au cours de la partie.**
 

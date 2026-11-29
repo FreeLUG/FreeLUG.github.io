@@ -16,7 +16,7 @@ Cet article est la version française de l’article paru dans le BrickJournal n
 
 Qu’est-ce que l’échelle micro ? Ce sont les échelles inférieures à l’échelle minifig qui est environ au 48ème [^1]. Certains auteurs considèrent que les personnages à cette échelle ne doivent pas être plus haut que 3 plaques [^2], ce qui conduit à une valeur d’échelle de 1:150. Après une rapide recherche sur l’internet, on constate que la grande majorité des trains à l’échelle micro est large de deux tenons [^3], ce qui correspond à une échelle de 1 pour 200 [^4].
 
-![](/media/archive/063568413fde9f40391034e6.jpg)
+![](/media/archive/2006/063568413fde9f40391034e6.webp)
 
 Les modèles officiels de trains LEGO sont "en 6 de large" (comprendre larges de 6 tenons). Les pièces spécifiques qui existent peuvent être utilisées dans des créations personnelles même en 7 ou en 8 de large : essieu, tampon, base de train, pare-brise, moteur... mais vous comprenez aisément qu’il en va autrement quand vous faites du train en échelle micro. Chacune des pièces maîtresses du modèle doit être repensée.
 
@@ -32,19 +32,19 @@ Les techniques de décalage (offset) sont pleinement employées en échelle micr
 
 La plus connue (et la plus simple) fait usage de la plaque lisse 1x2 avec un tenon (la plaque "jumper"). Elle est employée de manière intensive dans les modèles de trains en micro, veillez à en avoir un paquet à portée de main.
 
-![](/media/archive/2eb8d68b5e938fa551a4ee31.jpg)
+![](/media/archive/2006/2eb8d68b5e938fa551a4ee31.webp)
 
 La seconde technique de décalage est la technique du tenon dans le tube. Elle aussi est plutôt simple. Plutôt que d’empiler les briques de manière à ce que les tubes sous les pièces s’insèrent ENTRE les tenons de la manière habituelle, on imbrique les tubes directement SUR les tenons. Cette technique ne fonctionne que si la plaque sur laquelle vous emboîtez est plus grande que celle sur laquelle vous la placez, à cause d’effets de bords.
 
-![](/media/archive/898a0e71f3680e27c963efec.jpg)
+![](/media/archive/2006/898a0e71f3680e27c963efec.webp)
 
-![](/media/archive/11119c5042b2534f3e6a28b7.jpg)
+![](/media/archive/2006/11119c5042b2534f3e6a28b7.webp)
 
 Vous comprenez pourquoi les base de train en échelle micro sont des plaques 2xn et non pas deux plaques 1xn côte à côte : cela rendrait impossible le centrage des boggies.
 
 Il y a d’autres techniques de décalage, parmi elles l’astuce des oreilles de poneys (plaques placées verticalement entre les tenons),
 
-![](/media/archive/f141843d3ecb13dddcec4719.jpg)
+![](/media/archive/2006/f141843d3ecb13dddcec4719.webp)
 
 et la technique de la barre et du clip.
 
@@ -54,31 +54,31 @@ La créativité est une bonne chose mais elle a ses limites. Nous allons créer 
 
 Les [hauts de charnières 1x2](http://www.peeron.com/inv/parts/3938) sont faciles à mettre en oeuvre et ne demandent pas à faire du SNOT mais elles sont sous dimensionnées. Elle conviendront bien pour des métros, des unités multiples (voir le BOB de James Mathis) ou pour des modèles de wagons surbaissés ou à boggies partagées (voir le micro porte-conteneurs TTX de David Vinzant).
 
-![](/media/archive/a15e8a4c18054e5e1b77c7e5.jpg)
+![](/media/archive/2006/a15e8a4c18054e5e1b77c7e5.webp)
 
 Les [roues de skateboard](http://www.peeron.com/inv/parts/2496) clipsées sur des [plaques 1x1 avec clip](http://www.peeron.com/inv/parts/2555) nécessitent un montage inversé à 180 (SNOT180). Plus grandes, elles conviendront à la plupart des modèles de wagons mais l’absence de flancs les fait apparaître peu réalistes.
 
-![](/media/archive/34774b189f0305e17fc8e87a.jpg)
+![](/media/archive/2006/34774b189f0305e17fc8e87a.webp)
 
 Les [plaques 1x1 rondes](http://www.peeron.com/inv/parts/4073) sont bien souvent le meilleur choix. Elles représentent parfaitement les roues des trains avec leur bande de roulement et leur flanc. Elles aussi nécessitent un montage SNOT, le plus simple dans ce cas précis étant l’emploi de [plaques 1x1 avec clip](http://www.peeron.com/inv/parts/4081b).
 
-![](/media/archive/7d360372de018ba1688178e7.jpg)
+![](/media/archive/2006/7d360372de018ba1688178e7.webp)
 
-![](/media/archive/aa3e26ab91d04131b12d8ea9.jpg)
+![](/media/archive/2006/aa3e26ab91d04131b12d8ea9.webp)
 
 Ces solutions valent aussi pour les roues porteuses non motrices des locomotives vapeurs. Par contre les roues motrices de grands diamètres bénéficieront de l’utilisation des pièces rondes 2x2 comme les [plaques lisses](http://www.peeron.com/inv/parts/4150) ou les paraboles [1](http://www.peeron.com/inv/parts/2654) et [2](http://www.peeron.com/inv/parts/4740).
 
-![](/media/archive/34774b189f0305e17fc8e87a.jpg)
+![](/media/archive/2006/34774b189f0305e17fc8e87a.webp)
 
 **Les voies ferrées**
 
 Les voies sont faites de rails et de traverses. Les rails seront très bien reproduites par des plaques 1x8 avec sillon placées sur le côté ou par des panneaux 1x4x1. Les traverses pour leur part profiteront de plaques lisses modifiées ou non avec grilles en brun (pour imiter le bois) ou en gris (pour imiter le béton).
 
-![](/media/archive/23365274e350d75c80e3e436.jpg)
+![](/media/archive/2006/23365274e350d75c80e3e436.webp)
 
-![](/media/archive/1af529e819b4d2c599931a28.jpg)
+![](/media/archive/2006/1af529e819b4d2c599931a28.webp)
 
-![](/media/archive/ba8ab7fa0d1cf286f36b655b.jpg)
+![](/media/archive/2006/ba8ab7fa0d1cf286f36b655b.webp)
 
 **Les couplages**
 
@@ -86,15 +86,15 @@ Comme les trains en 2 de large ne sont pas fonctionnels (ils ne roulent pas), le
 
 Les systèmes de pièces LEGO du type boule de remorquage sont trop grosses pour les trains micro. Jason Allemann a trouvé une solution élégante dans son modèle micro de tracteur agricole en utilisant un levier coincé entre deux plaque 1x1 avec clip.
 
-![](/media/archive/b06825dfd9a12014a6018bd5.jpg)
+![](/media/archive/2006/b06825dfd9a12014a6018bd5.webp)
 
-![](/media/archive/46389c93d02a46b7b86e0cc8.jpg)
+![](/media/archive/2006/46389c93d02a46b7b86e0cc8.webp)
 
 Et c’est encore Jason qui propose l’utilisation d’une plaque 3x2 avec un trou et d’une plaque 1x2 avec une barre pour faire des couplages. La plaque 3x2 avec un trou peut aussi être utilisée en combinaison avec une des chevilles Technic.
 
-![](/media/archive/0a1c97998a1b4c30178127c2.jpg)
+![](/media/archive/2006/0a1c97998a1b4c30178127c2.webp)
 
-![](/media/archive/9056131e0103cd3fd479daab.jpg)
+![](/media/archive/2006/9056131e0103cd3fd479daab.webp)
 
 James Mathis propose lui l’utilisation d’une barre et d’un clip, le couplage est plus compact mais n’est pas complètement libre en rotation, il y a des frottements (voir le BOB).
 

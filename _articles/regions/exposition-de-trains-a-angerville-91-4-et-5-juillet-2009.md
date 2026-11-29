@@ -21,7 +21,7 @@ C’est donc un réseau de type "tour de table" qui a été présenté au public
 
 Monté la veille sur une surface de table en "O", le réseau mêlait à la fois quelques sets du commerce et quelques réalisations personnelles.
 
-![](/media/archive/b8997cdf279c49b0ff1ee4a9.jpg)
+![](/media/archive/2009/b8997cdf279c49b0ff1ee4a9.webp)
 
 **Eglise Romane**
 
@@ -29,7 +29,7 @@ Le réseau en rails 9V a permis de faire tourner trains électriques et trains R
 
 Pour m’aider, dès le montage, j’ai pu bénéficier de l’aide du petit Thomas et de sa grande sœur Léa dont la mamie exposait à coté de la salle "train", les réalisations des différents ateliers de travaux manuels de la commune.
 
-![](/media/archive/2157ba1c30b43b484101ae5a.jpg)
+![](/media/archive/2009/2157ba1c30b43b484101ae5a.webp)
 
 **La ville, avec Thomas mon chef de gare adjoint.**
 
@@ -41,7 +41,7 @@ Cependant l’usage sur un circuit développé de ce train m’a quand même con
 
 Dans le même ordre d’idée des chalenges mécaniques à relever, j’ai également testé le modélisme train LEGO en voie étroite : "Le" (L pour LEGO gauge et e pour voie étroite).
 
-![](/media/archive/6d0e2e12ff1ad6ea890e4040.jpg)
+![](/media/archive/2009/6d0e2e12ff1ad6ea890e4040.webp)
 
 **Train de Mine en Le**
 
@@ -51,7 +51,7 @@ Le dimanche j’ai été rejoint par Sébastien Hamon, qui a pu s’extraire de 
 
 Je remercie également les membres de l’équipe municipale d’Angerville pour leur accueil et leur mot de remerciement et merci également à tous nos amis exposants et visiteurs de la FFMF. J’en profite également pour attirer l’attention des personnes à la fois fans de trains et de techniques, que la vapeur vive en modèle réduit est une autre activité de "dingues".
 
-![](/media/archive/20da2a1cf19e3541aad551d7.jpg)
+![](/media/archive/2009/20da2a1cf19e3541aad551d7.webp)
 
 **Vapeur Vive**
 

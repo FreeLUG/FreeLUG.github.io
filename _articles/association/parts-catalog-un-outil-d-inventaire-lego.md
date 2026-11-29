@@ -21,19 +21,19 @@ Parts Catalog est téléchargeable gratuitement à l’adresse suivante :
 **–** [http://www.bong69.com/pages/software.php](http://www.bong69.com/pages/software.php)  
 C’est un logiciel en anglais pour Windows, développé par Bob Kojima. Attention, il vous faut une résolution d’au moins 1024x768. Cet article se base sur la version 0.0.46 de Parts Catalog.
 
-[![](/media/archive/2dac525e0e87787dad887ecd.jpg)](https://www.freelug.org/IMG/jpg/inventaire.jpg)
+[![](/media/archive/2008/2dac525e0e87787dad887ecd.webp)](https://www.freelug.org/IMG/jpg/inventaire.jpg)
 
 Pour l’installer, pas grand chose à faire, il suffit d’extraire l’archive zip. Une fois lancé, la première chose à faire est de mettre à jour la liste maîtresse des pièces, c’est à dire l’inventaire complet des pièces existantes. Ce fichier, master.txt, est téléchargé depuis [Peeron](http://www.peeron.com/). Pour se faire, se rendre dans le menu Help > Update master.txt.
 
-![](/media/archive/29786cc282a1ae86c63ddfb4.jpg)
+![](/media/archive/2008/29786cc282a1ae86c63ddfb4.webp)
 
 Par défaut, Parts Catalog ne vient pas avec les images des pièces. Vous pouvez toutefois en télécharger une bonne partie depuis les liens indiqués dans le readme.txt de Parts Catalog. Il faut alors les placer dans le répertoire "images" puis dans le sous-répertoire correspondant au type d’images (gif, jpg, png).
 
-![](/media/archive/6ee795228b535072533326de.jpg)
+![](/media/archive/2008/6ee795228b535072533326de.webp)
 
 **–** 
 
-[![](/media/archive/ef15412f8d972e6c8cf3c551.jpg)](https://www.freelug.org/IMG/jpg/ajoutjpg2.jpg)
+[![](/media/archive/2008/ef15412f8d972e6c8cf3c551.webp)](https://www.freelug.org/IMG/jpg/ajoutjpg2.jpg)
 
 ## Options
 
@@ -43,13 +43,13 @@ Si vous disposez d’un compte sur Peeron (inscription gratuite), vous pouvez é
 
 La partie concernant LDView ne semble pas fonctionnelle.
 
-![](/media/archive/8d56726777293522971e905b.jpg)
+![](/media/archive/2008/8d56726777293522971e905b.webp)
 
 ## Télécharger un inventaire
 
 Si vous avez renseigné la partie identification à Peeron, vous pouvez télécharger un inventaire depuis le menu "Peeron > Download a set inventory".
 
-![](/media/archive/77bfea5b466eff3a2a0000eb.jpg)
+![](/media/archive/2008/77bfea5b466eff3a2a0000eb.webp)
 
 Saisissez simplement la référence du modèle. Le second chiffre (-1 à -4) permet de préciser la variante dans les quelques rares cas où un même numéro a été attribué à différents modèles.
 
@@ -69,7 +69,7 @@ Maintenant, vous souhaitez réaliser l’inventaire un modèle encore non-invent
 
 Commencez déjà par vous assurez de travailler sur un nouvel inventaire en cliquant sur "New". Il suffit ensuite de chercher la pièce qui nous intéresse dans les listes à droite à travers les catégories, puis de cliquer sur le bouton "Add". On peut alors préciser la couleur et la quantité, ainsi que des observations.
 
-![](/media/archive/e8a05ac38feceb2829faf945.jpg)
+![](/media/archive/2008/e8a05ac38feceb2829faf945.webp)
 
 Si vous connaissez déjà la référence de la pièce, vous pouvez faire une recherche en utilisant le champ de recherche en haut à droite et en cliquant sur le bouton "Find".
 
@@ -117,7 +117,7 @@ En cliquant sur le bouton "Need" ou "Have", vous devez choisir un inventaire Pee
 
 Le bouton "Need" donne la liste des pièces nécessaires et qui ne sont pas présentes (ou dans des quantités insuffisantes) dans votre inventaire.
 
-![](/media/archive/8bc701e0fc5973a059d88384.jpg)
+![](/media/archive/2008/8bc701e0fc5973a059d88384.webp)
 
 Le bouton "Have" donne la liste des pièces nécessaires que vous disposez déjà.
 

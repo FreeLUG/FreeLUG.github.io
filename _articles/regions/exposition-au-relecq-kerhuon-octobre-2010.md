@@ -18,7 +18,7 @@ A peine de retour de Rennes, je passe mon vendredi soir à mettre mes pièces et
 
 La mâture est visiblement plus solide que ce que j’ai pensé, et nous arrivons au complexe de l’Astrolabe à 9h30 le samedi matin, sans déplorer le moindre dégât. Placé dans la salle du sous-sol, au milieu du quartier manifestement consacré au modélisme naval, j’ai jusqu’à midi pour mettre mon stand en place, ce qui n’est, en fait, pas une mince épreuve. Aussitôt arrivé, je peux cependant compter sur l’efficacité et la cordialité des membres du club hôte, lesquels m’ont rapidement accueilli et m’ont aidé à installer l’indispensable électricité sur mon stand. Bon, au final je n’aurai reçu aucun prix, mais ils étaient bien sympathiques !
 
-[![](/media/archive/89d2ecdb777f2f4b20703691.jpg)](https://www.freelug.org/IMG/jpg/IMGP4524.jpg)
+[![](/media/archive/2011/89d2ecdb777f2f4b20703691.webp)](https://www.freelug.org/IMG/jpg/IMGP4524.jpg)
 
 **Stand1**
 
@@ -28,7 +28,7 @@ Avant même l’ouverture au public, j’engage une conversation passionnée en 
 
 A 13h, je finis de poser le dernier rail pour le train que j’ai tout spécialement conçu sur le modèle du Christmas Train, et ce n’est pas plus mal, car c’est le début de l’affluence, et de plus en plus de curieux s’arrêtent en face de mon stand ; je commence à faire de la sérieuse concurrence aux modélistes confirmés qui tiennent les stands voisins. Sans réelle surprise, mon train, équipé de sa lampe frontale, attire l’attention des petits et des grands, lesquels gratifient mon enthousiasme de toutes sortes de questionnements au sujet de notre brique en plastique préférée. Juste après, ce sont mes engins volants steampunk (quoi qu’un peu enrayés de la machinerie), qui ont la côte du public, suivis de mon vaisseau de ligne en coupe : tous ces petits personnages entassés dans de si petits compartiments amusent les observateurs les plus attentifs, mais tous ont l’air de saluer la créativité et l’animation de mon stand.
 
-![](/media/archive/33854dd2da2aa1de3a7f2d39.jpg)
+![](/media/archive/2011/33854dd2da2aa1de3a7f2d39.webp)
 
 **HMS Promotheus**
 
@@ -36,7 +36,7 @@ Vaisseau en coupe, mais pièce à succès !
 
 Ce sont d’ailleurs ces critères qui attirent l’attention d’un homme d’apparence sympathique sur mes dioramas ; il se présente comme le designer de la vitrine d’un magasin de jouets à Brest, et insiste pour prendre mes coordonnées en vue d’une collaboration pour son projet de Noël. Je n’aurai en fait jamais de nouvelles de cet individu qui n’a suscité en moi que de grands faux espoirs. Avis s’il se reconnaît =) L’après-midi passe lentement, pour mon plus grand plaisir, mais bientôt je réalise qu’un "bide cuisant" s’est glissé dans mon stand : le diaporama que j’avais amené pour passer en boucle sur l’écran de mon ordinateur les photos du reste de ma collection et de ma ville en LEGO, n’a intéressé strictement personne.
 
-[![](/media/archive/cfff89058c04eddaaf00faff.jpg)](https://www.freelug.org/IMG/jpg/IMGP4652.jpg)
+[![](/media/archive/2011/cfff89058c04eddaaf00faff.webp)](https://www.freelug.org/IMG/jpg/IMGP4652.jpg)
 
 **Duel**
 
@@ -50,7 +50,7 @@ Tour de chauffe pour mon appareil, et c’est dans la boîte !
 
 Je rencontre successivement un bonhomme qui me donne cash une invitation pour exposer sur huit mètres au festival de Sainte-Catherine au mois de juillet prochain, puis des amis de Jean-Marc Barré en personne qui me poussent à m’inscrire à FreeLUG, et même un jeune homme amusé par le chariot de mon appareil photo, et qui me prête son téléphone pour lui faire faire un tour de circuit à bord de mon train ! Sans compter un flux intarissable d’enfants hypnotisés par mes grandes créations qui bougent de partout, de jeunes adultes émerveillés par les LEGO, des parents nostalgiques se mordant les lèvres, et de grand-parents se rappelant de leurs toutes premières briques. Plus dense, plus amusant, plus extravagant, le dimanche passe plus vite, et je me suis amusé comme presque jamais auparavant lorsqu’il faut déjà procéder au démontage du salon, ce qui ne prendra qu’une déchirante demi-heure.
 
-[![](/media/archive/e73d9f5cd9dbf6b9ed06db9a.jpg)](https://www.freelug.org/IMG/jpg/IMGP4581.jpg)
+[![](/media/archive/2011/e73d9f5cd9dbf6b9ed06db9a.webp)](https://www.freelug.org/IMG/jpg/IMGP4581.jpg)
 
 **Fort Coq**
 
@@ -58,7 +58,7 @@ A l’intérieur du bastion, la vie des soldats français s’active.
 
 L’angoisse est d’autant plus prononcée que le temps s’est gâté, et dehors il souffle des bourrasques ; un vent mortel pour mes navires qui sont toutes voiles dehors. L’Archiviste franchit bravement les quelques mètres qui séparent la sortie de service de la porte du fourgon, mais le Rose n’aura pas la même chance puisque l’instabilité de sa mâture et la fragilité de ses cordages l’abandonnent rapidement à un coup de vent : le navire démâte brutalement, emportant une partie de la coque et disloquant le pont, le tout dans un inextricable fatras de cordes distendues. Le malheureux bateau, ainsi que mes deux machines volantes rouillées, seront ensuite démantelés pour mettre leurs pièces au service de constructions plus ambitieuses.
 
-[![](/media/archive/02fb0553c407e154310c8b14.jpg)](https://www.freelug.org/IMG/jpg/IMGP4649.jpg)
+[![](/media/archive/2011/02fb0553c407e154310c8b14.webp)](https://www.freelug.org/IMG/jpg/IMGP4649.jpg)
 
 **Naufrage**
 

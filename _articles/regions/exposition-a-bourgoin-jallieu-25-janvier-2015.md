@@ -30,21 +30,21 @@ Et donc pour ce dimanche 25 janvier 2015, soit une seule journée d’exposition
 
 La table "médiéval" était proposée par Yannick et Mathieu, avec notamment un superbe jeu d’échec "Hobbit".
 
-[![](/media/archive/9b81eb3e70f3e8f0933a17fd.jpg)](https://www.freelug.org/IMG/jpg/IMG_1156.jpg)
+[![](/media/archive/2015/9b81eb3e70f3e8f0933a17fd.webp)](https://www.freelug.org/IMG/jpg/IMG_1156.jpg)
 
 L’espace far west était organisé par deux spécialistes du genre, Jean Yves et Xavier, où on retrouvait les désormais célèbres crottes de mammouth.
 
-[![](/media/archive/d3763a2c4b80bb4914ee6cc8.jpg)](https://www.freelug.org/IMG/jpg/IMG_1098.jpg)
+[![](/media/archive/2015/d3763a2c4b80bb4914ee6cc8.webp)](https://www.freelug.org/IMG/jpg/IMG_1098.jpg)
 
 Bien sûr, la table "City" était la plus grande. Ils étaient sept. Au niveau des constructions, on peut dire qu’il y avait 90% de MOCs, et de très belles choses ! L’intérêt de ces petites expos tranquilles, c’est l’intégration de nouveaux exposants. Ils étaient quatre à se lancer, et ils ont même réussi à s’adapter au raccourcissement de la table en dernière minute. Bravo à eux, et je les encourage à continuer ainsi !!
 
-[![](/media/archive/17867330e8a43ee0cb06112a.jpg)](https://www.freelug.org/IMG/jpg/IMG_1117.jpg)
+[![](/media/archive/2015/17867330e8a43ee0cb06112a.webp)](https://www.freelug.org/IMG/jpg/IMG_1117.jpg)
 
-[![](/media/archive/2fc512975daa28baf648dc3b.jpg)](https://www.freelug.org/IMG/jpg/IMG_1126.jpg)
+[![](/media/archive/2015/2fc512975daa28baf648dc3b.webp)](https://www.freelug.org/IMG/jpg/IMG_1126.jpg)
 
 Enfin, au centre de la salle, une quatrième table permettait de présenter tout ce que l’on voulait. Denis nous a sorti les sets Architecture, tandis que nos amis de BrickPirate ont exposé une série de MOCs comme ils savent les faire !
 
-[![](/media/archive/745302d9ac8252d762811704.jpg)](https://www.freelug.org/IMG/jpg/GEDC0011.jpg)
+[![](/media/archive/2015/745302d9ac8252d762811704.webp)](https://www.freelug.org/IMG/jpg/GEDC0011.jpg)
 
 Pour ma part, je suis passé en mode "Gentil Organisateur" pour gérer cette joyeuse bande. Un petit entrainement pour préparer la Briqu’Expo Diemoz 2015....
 
@@ -55,7 +55,7 @@ Loys/Chimère
 Comme d’habitude, je profite de cette expo d’un jour pour présenter des choses que je ne sors pas d’habitude.  
 Donc cette année je me suis fait plaisir en aérant pour la première fois la collection complète de tous les sets LEGO architecture ’du commerce’ plus d’autres en sortie limitée (uniquement pour le personnel LEGO) et que j’ai donc reproduit.
 
-[![](/media/archive/6c81e46f3b762b8be0da540a.jpg)](https://www.freelug.org/IMG/jpg/IMG_1099.jpg)
+[![](/media/archive/2015/6c81e46f3b762b8be0da540a.webp)](https://www.freelug.org/IMG/jpg/IMG_1099.jpg)
 
 Cela a donné une table finalement assez grande et je me suis fait bien plaisir.
 
@@ -65,7 +65,7 @@ Cdhd
 
 * * *
 
-![](/media/archive/04a6b1aec37cc7effaad1784.jpg)
+![](/media/archive/2015/04a6b1aec37cc7effaad1784.webp)
 
 Pour cette édition, mon apport fût limité au train 9v avec une automatisation par cantons construite autour d’un NXT. A cette occasion, j’ai réalisé à l’aide de l’article [Un feu de signalisation de train](http://www.freelug.org/spip.php?article512) une série de feux bicolores pouvant être alimentés par une logique PCF8574. Pour les curieux, le fonctionnement autour du NXT est puisé dans le livre de Philo **Extreme NXT** au chapitre 13 **i2C Bus Communication**.  
 Les capteurs optiques permettant de détecter la présence des trains ont été capricieux le matin, dérangés par le jeu des nuages et du soleil. L’après-midi le fonctionnement était rodé et le dispositif a pu fonctionner plus d’une demie-heure sans intervention.  
@@ -85,7 +85,7 @@ Yannick/Yannoch06
 
 J’ai adoré cette expo ! Très bon accueil par Omnibus et un lieu extra avec une belle lumière.
 
-[![](/media/archive/302ffad83d70a5f428a8e058.jpg)](https://www.freelug.org/IMG/jpg/main-1.jpg)
+[![](/media/archive/2015/302ffad83d70a5f428a8e058.webp)](https://www.freelug.org/IMG/jpg/main-1.jpg)
 
 J’ai certes un peu stressé lors de l’installation de mon dio City-rails-bleus mais c’est parce que j’avais vu (trop ?) grand et que le temps passe vite. Une bonne leçon !
 

@@ -16,11 +16,11 @@ Le salon de Tréflez (Finistère nord) a organisé une nouvelle édition les 16 
 
 Ce salon n’était pas prévu dans mon planning mais la présence de Mickael, exposant naval, m’a fait changé d’avis, j’ai donc réussi à avoir une petite surface.
 
-![](/media/archive/c33ffc2195771423c878b96d.jpg)
+![](/media/archive/2012/c33ffc2195771423c878b96d.webp)
 
 Mon petit stand se limitait à un simple circuit ferroviaire 9v en forme de L avec présentation de wagons conteneurs fabrication maison, rame de secours SNCF et locos-crocodiles allemande et autrichienne, inconnues du public, nous étions en pleine mode du train Maersk.
 
-![](/media/archive/caf5bfc80b0f348bcbc9e00f.jpg)
+![](/media/archive/2012/caf5bfc80b0f348bcbc9e00f.webp)
 
 J’avais aussi présenté en avant-première un portique (prototype ) pour les 50 ans de la zone de Keriven.
 
@@ -28,7 +28,7 @@ Tout au long des 2 jours, le public s’est longtemps attardé sur mon stand qui
 
 Beaucoup de communication au sujet de FreeLUG et des briques à acheter.
 
-![](/media/archive/12eb7377c43ec35371aae478.jpg)
+![](/media/archive/2012/12eb7377c43ec35371aae478.webp)
 
 FLASH..........
 

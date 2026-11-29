@@ -22,7 +22,7 @@ Les petites poubelles ont été décrites dans la première partie. Elles sont i
 
 Les panneaux indicateurs de directions sont au nombre de deux. Dans les petites gares de village, très souvent, le train vient d’une grande ville pour aller à une autre. Il y a donc seulement deux directions. Sur le réseaux SNCF, les trains roulent à gauche. Du coup, pas besoin d’écran afficheur, les directions sont fixes.
 
-![](/media/archive/2821d5275aa6f1058e8fd8f6.jpg)
+![](/media/archive/2010/2821d5275aa6f1058e8fd8f6.webp)
 
 **Indication de direction.**
 
@@ -30,13 +30,13 @@ Lors de la construction de cette gare, je n’ai pas pu reproduire la cloche qui
 
 Les quais sont en général placés de part et d’autres des 2 voies. Avec le système de rails 9V, on a la place de construire un quai entre les deux voies. De plus, en exposition, la gare se trouve en bord de réseau. Et donc, ce n’est pas facile de placer des objets trop en avant. Cela gène le champ de vision... Un plan incliné permet aux minifigs de traverser les voies sans enjamber les rails.
 
-![](/media/archive/8e144fd222efb0f772798d35.jpg)
+![](/media/archive/2010/8e144fd222efb0f772798d35.webp)
 
 **Traversée autorisée des voies LEGO...**
 
 Très souvent sur les quais, on trouvait aussi un chariot à bagages. Il permettait au personnel de la gare de transporter facilement Les colis et autres bagages du train à la gare.
 
-![](/media/archive/85983e365301ec2f9c6fcbf5.jpg)
+![](/media/archive/2010/85983e365301ec2f9c6fcbf5.webp)
 
 **Petit chariot à bagages.**
 

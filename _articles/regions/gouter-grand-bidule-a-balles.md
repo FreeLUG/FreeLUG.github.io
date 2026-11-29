@@ -15,7 +15,7 @@ Vous êtes tous cordialement invités à vous joindre à un goûter qui aura lie
 
 Tous, oui, mais... **_ne sont invités que ceux et celles amenant un module_** (au moins !) à ajouter au "Grand Bidule à Balles" qui sera assemblé lors de cette rencontre.
 
-![](/media/archive/b72242d4687ea9d1bf334508.jpg)
+![](/media/archive/2005/b72242d4687ea9d1bf334508.jpg)
 
 ## Modalités pratiques
 

@@ -21,11 +21,11 @@ J’avais tout d’abord rendez vous avec Steinmeg pour une petite brocante ou n
 
 En passant chez Steinmeg je découvre une collection impressinante mêlant allègrement sets Star wars, Technic ou FarWest.
 
-![](/media/archive/2bfe06d50aa5a26dbcf764eb.jpg)
+![](/media/archive/2003/2bfe06d50aa5a26dbcf764eb.webp)
 
 Mais rapidement nous avons le plaisir de nous rendre chez Chimère pour la découverte de MOC villes et du si fameux 10018, agrémenté de quelques miniset sw.
 
-![](/media/archive/13453ca33a63f6e43205a141.jpg)
+![](/media/archive/2003/13453ca33a63f6e43205a141.webp)
 
 Après le repas et moultes discussions (ils sont aussi bavards que sur Freelug) il est grand tant de nous diriger chez Denis.
 

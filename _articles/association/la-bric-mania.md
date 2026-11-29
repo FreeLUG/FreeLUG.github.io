@@ -14,7 +14,7 @@ Cet été, FreeLUG vous organise un week-end de Lego, histoire de nous rencontre
 
 **Cet été c’est la....**
 
-![](/media/archive/26ee0f0b44487575b2770c60.jpg)
+![](/media/archive/2004/26ee0f0b44487575b2770c60.webp)
 
 Apres Rennes en 2003, c’est au tour de **Grenoble** de vous accueillir les **24 & 25 juillet 2004** pour deux jours de rencontre, d’amusement et d’admiration de vos réalisations.
 
@@ -35,7 +35,7 @@ L’auberge de jeunesse propose des possibilités d’hébergement (avec acces p
 
 -   la salle : en forme de L, elle est au rez-de-chaussée de l’auberge de jeunesse. Elle est aussi équipée pour des connexions internets.
     
-    ![](/media/archive/b8507239697ccb02d645585a.jpg)
+    ![](/media/archive/2004/b8507239697ccb02d645585a.webp)
     
 
 **–** Acces à l’auberge : [Carte](http://perso.freelug.org/rhone_alpes/BricMania/Map2km.gif)

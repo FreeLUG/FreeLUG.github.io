@@ -43,4 +43,4 @@ de modélisme de Bourbon-Lancy) TEL : 03.80.20.40.37
 
 Place disponible : 1m par 12m
 
-![](/media/archive/14bbca1bf404382809d5ae0f.jpg)
+![](/media/archive/2007/14bbca1bf404382809d5ae0f.webp)

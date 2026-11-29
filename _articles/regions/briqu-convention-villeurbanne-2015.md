@@ -59,11 +59,11 @@ A chaque salle, le public découvre un nouvel univers.
 Une salle était dédié à la stopmotion et l’atelier de Jean-Yves qui permettait aux enfants de réaliser des petites séquences en stop motion.  
 Et dans la salle voisine étaient diffusées en continu Les Aventures d’Henri et Edmond avec les 3 Brickfilms de Maxime.
 
-![](/media/archive/10c0a9705b07ffe4ba9987d4.jpg)
+![](/media/archive/2016/10c0a9705b07ffe4ba9987d4.webp)
 
 Durant l’après midi, un groupe d’Afols a monté en "speed building" le set 10246 Detective office. Ils étaient 5 à se partager le montage du set.
 
-![](/media/archive/208b9e4e30304f92956e6952.jpg)
+![](/media/archive/2016/208b9e4e30304f92956e6952.webp)
 
 **c’est construit en un temps record !**
 
@@ -71,7 +71,7 @@ Durée du montage : 1h 20min 46s
 
 L’artiste Samsofy était présent avec une galerie de ses photos.
 
-![](/media/archive/10c34d8a97457142ed1122a4.jpg)
+![](/media/archive/2016/10c34d8a97457142ed1122a4.webp)
 
 **Samsofy interviewé par BriqueFan !**
 
@@ -90,7 +90,7 @@ Des jeux ont permis une distribution de boites... Il y a eu quelques heureux !
 Après une nuit de repos, de nouvelles présentations avaient lieu le dimanche matin.  
 A partir de 10h, c’est un draft qui a été proposé avec le set 75076 republic gunship. Les Afols participant se sont attribués des pièces chacun leur tour.
 
-![](/media/archive/1d06a6ba8dd05072e0bcb30a.jpg)
+![](/media/archive/2016/1d06a6ba8dd05072e0bcb30a.webp)
 
 A 11h c’est Erik "Brickerik" qui nous a proposé une présentation sur les nouvelles pièces LEGO, et leur usage possible.
 
@@ -99,7 +99,7 @@ Des groupes se formaient pour débattre des derniers sets ou dernières Minifigs
 
 Vers 16h, le dernier module de la mosaïque a été posé.
 
-![](/media/archive/0a9efadd7b8da61252b7128e.jpg)
+![](/media/archive/2016/0a9efadd7b8da61252b7128e.webp)
 
 **Une formule 1 en LEGO !**
 
@@ -123,11 +123,11 @@ Le compte rendu de BriqueFan
 
 Excellente formule ! Très bonne idée et plein de bonnes choses comme le regroupement dans une même travée, au rez-de-chaussée, avec des salles pas trop grandes. Je pense qu’exposants et visiteurs ont apprécié.
 
-[![](/media/archive/a499082a64f7d61a1cc83ffb.jpg)](https://www.freelug.org/IMG/jpg/20150404_094829b.jpg)
+[![](/media/archive/2016/a499082a64f7d61a1cc83ffb.webp)](https://www.freelug.org/IMG/jpg/20150404_094829b.jpg)
 
 Cette année Grodédeu est revenu avec le badge officiel ! La classe... Et oui, ne pas oublier qu’il a fait ses débuts en public lors de l’édition 2014 de cette même Briqu’Convention. Mais il n’était alors qu’un invité de dernière minute, obligé de partager la pièce avec un photographe à chapeau ! C’est dire si les conditions n’étaient pas les mêmes... ;-)
 
-![](/media/archive/3e9c6a1e7e2927ec3f550b6a.jpg)
+![](/media/archive/2016/3e9c6a1e7e2927ec3f550b6a.webp)
 
 Merci à tous et à la prochaine !
 
@@ -139,13 +139,13 @@ Pour cette seconde édition, c’est avec les membres de l’association Ludodie
 
 L’association [Ludodiem](https://www.facebook.com/pages/Ludodiem/197088343706442?ref=hl), est une association locale, à Diemoz qui propose des ateliers d’initiation à la robotique avec du Mindstorm et d’autres activités autour du jeu en général et Lego en particulier. L’association entretien des liens privilégiés avec l’INSA et avait donc répondu avec plaisir à leur invitation.
 
-![](/media/archive/3ae73ff936ae141f4eccc7ae.jpg)
+![](/media/archive/2016/3ae73ff936ae141f4eccc7ae.webp)
 
 **Les enfants en pleine conception de leur module GBB**
 
 Pour cette journée, j’ai proposé aux enfants de construire un module de GBB (Grand Bidule à Balles). C’est une activité à laquelle ils se sont déjà essayé et qui rencontre en général un franc succès.
 
-[![](/media/archive/4dd450a58f4d40a54b654757.jpg)](https://www.freelug.org/IMG/jpg/IMG_6657.jpg)
+[![](/media/archive/2016/4dd450a58f4d40a54b654757.webp)](https://www.freelug.org/IMG/jpg/IMG_6657.jpg)
 
 **Les GBB construits par les enfants**
 
@@ -153,7 +153,7 @@ A côté de cela, nous proposions un espace Duplo pour les plus jeunes.
 
 La journée s’est terminée en beauté avec la finale du Lego Robot challenge. Un moment de rigolade devant les robots qui étaient parfois très capricieux, mais aussi un moment d’émerveillement devant les performances de certains. Il faut dire que le sujet était particulièrement ardu !
 
-![](/media/archive/03b2098a1ee3a6897d788ec7.jpg)
+![](/media/archive/2016/03b2098a1ee3a6897d788ec7.webp)
 
 **Explication des règles du Lego Robot Challenge**
 

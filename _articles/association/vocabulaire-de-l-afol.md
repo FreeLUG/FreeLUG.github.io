@@ -19,7 +19,7 @@ Ce lexique est un complément à l’article sur les [acronymes](/articles/liste
 
 **Draft** _(n. m. ; angl.)_ : Pratique consistant à partager un ensemble de sets entre plusieurs personnes par piochage à tour de role des pièces triées. (Ndlr : Prière de laisser les pièces blanches à Jean-Louis.)
 
-![](/media/archive/f6faf93ec78f3b0c846248d1.jpg)
+![](/media/archive/2004/f6faf93ec78f3b0c846248d1.webp)
 
 **Grogneugneu** _(n.m. ; neol.)_ : Robot LEGO® dont la taille imposante rend sa construction difficile voire inextricable, surtout en ce qui concerne le cablage des RCX.
 
@@ -33,7 +33,7 @@ Ce lexique est un complément à l’article sur les [acronymes](/articles/liste
 
 **Scout** _(n.m.)_ : Boitiers électroniques préprogrammés de la gamme Mindstorms®
 
-![](/media/archive/d42f69cae1a4feec4e655e6d.png)
+![](/media/archive/2004/d42f69cae1a4feec4e655e6d.png)
 
 **Set** _(n. m. ; angl.)_ : Boite de LEGO®
 

@@ -22,7 +22,7 @@ Il est assez difficile de définir ce qu’est un véhicule ou un vaisseau. Cert
 **–** TIE Fighter (System : [7146,7150,7152,7262,7263](http://guide.lugnet.com/set/?q=7146%2C7150%2C7152%2C7262%2C7263) Mini : [3219](http://guide.lugnet.com/set/3219))  
 **–** TIE Interceptor (UCS [^2] : [7181](http://guide.lugnet.com/set/7181) Mini : [6965](http://guide.lugnet.com/set/6965))
 
-![](/media/archive/e5908b1e8afca907c4863eef.jpg)
+![](/media/archive/2005/e5908b1e8afca907c4863eef.webp)
 
 4 TIEs différents, qui pour les novices se ressemblent plus ou moins. Le TIE Fighter, comme on le voit, est une vedette qui à fait l’objet de plusieurs modèles LEGO® et de rééditions.
 
@@ -35,7 +35,7 @@ Il est assez difficile de définir ce qu’est un véhicule ou un vaisseau. Cert
 
 4 Speeders et la aussi une vedette, le SnowSpeeder.
 
-![](/media/archive/11842afc09c31b7e5230d634.jpg)
+![](/media/archive/2005/11842afc09c31b7e5230d634.webp)
 
 **Les "Wings" :**
 
@@ -48,7 +48,7 @@ Le nom des "Wings" fait correspondre une lettre de l’alphabet à la forme gén
 
 4 Wings, mais 2 vedettes ,le Y-wing et surtout le X-wing :
 
-![](/media/archive/6f6ec610d6bd93206d6fe35b.jpg)
+![](/media/archive/2005/6f6ec610d6bd93206d6fe35b.webp)
 
 **Autres Fighters (6) :**
 
@@ -59,14 +59,14 @@ Le nom des "Wings" fait correspondre une lettre de l’alphabet à la forme gén
 **–** Jedi StarFighter (System : [7143](http://guide.lugnet.com/set/7143) Mini : [4487, 6966](http://guide.lugnet.com/set/?q=4487%2C+6966))  
 **–** Naboo fighter (UCS : [10026](http://guide.lugnet.com/set/10026) System : [7141](http://guide.lugnet.com/set/7141))
 
-![](/media/archive/80300058a7320e16f613e229.jpg)
+![](/media/archive/2005/80300058a7320e16f613e229.webp)
 
 **PodRacers (2) :**
 
 **–** Sebulba’s Podracer (Mini : [4485](http://guide.lugnet.com/set/4485))  
 **–** Anakin’s Podracer (System : [7131](http://guide.lugnet.com/set/7131) Mini : [4485](http://guide.lugnet.com/set/4485))
 
-![](/media/archive/cd056a2e001c047840ba4ee8.jpg)
+![](/media/archive/2005/cd056a2e001c047840ba4ee8.webp)
 
 **Autres (10) :**
 
@@ -83,7 +83,7 @@ Le nom des "Wings" fait correspondre une lettre de l’alphabet à la forme gén
 
 Cette catégorie réunit un ensemble hétéroclite de vaisseaux parmi les plus populaires : Le Star Destroyer (ISD), Le Rebel Block Runner (RBR) et le Faucon Millénium
 
-![](/media/archive/ee6cbfaeb471d48c0c6def0e.jpg)
+![](/media/archive/2005/ee6cbfaeb471d48c0c6def0e.webp)
 
 **Véhicules de transport :**
 
@@ -112,7 +112,7 @@ Cette catégorie réunit un ensemble hétéroclite de vaisseaux parmi les plus p
 **–** Wookie Catamaran (System : [7260](http://guide.lugnet.com/set/7260))  
 **–** Gungan Sub (System : [7161](http://guide.lugnet.com/set/7161))
 
-![](/media/archive/c744cb522199d82585279ae7.jpg)
+![](/media/archive/2005/c744cb522199d82585279ae7.webp)
 
 **Véhicules et vaisseaux dans des sets complets :**
 
@@ -129,7 +129,7 @@ Cette catégorie réunit un ensemble hétéroclite de vaisseaux parmi les plus p
 
 Sans oublier la Death Star (UCS : [10143](http://guide.lugnet.com/set/10143))
 
-![](/media/archive/123ebeb1afd32b251e886dd1.jpg)
+![](/media/archive/2005/123ebeb1afd32b251e886dd1.webp)
 
 Notons deux absents de marque : La [Barge de Jabba](http://www.starwars.com/databank/vehicle/sailbarge/index.html) et le [SandCrawler](http://www.starwars.com/databank/vehicle/sandcrawler/index.html)même si nous gardons espoir de les voir apparaître dans les futurs catalogues LEGO®.
 

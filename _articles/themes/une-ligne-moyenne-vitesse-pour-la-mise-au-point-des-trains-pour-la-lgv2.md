@@ -22,13 +22,13 @@ La version actuelle de la LGV2 avec ses virages relevés de grand rayon de courb
 
 La version minimale correspond à un anneau de 3 mètres de diamètre réalisé à partir de 75 rails droits légèrement désorientés en ne les emboitant pas entièrement à l’extérieur du virage. L’ouverture angulaire de 5 degrés est obtenue à l’aide d’un écart d’un demi-tenon au niveau du rail extérieur en juxtaposant un [jumper](http://www.bricklink.com/catalogItem.asp?P=3794) et une [plaque 1x1](http://www.bricklink.com/catalogItem.asp?P=3024) sur une [plaque 1x3](http://www.bricklink.com/catalogItem.asp?P=3623). Pour compléter l’assemblage, deux autres plaques 1x3 sont fixées sur les traverses extrêmes (qui sont creuses au niveau du rail extérieur) et deux [plaques 1x2](http://www.bricklink.com/catalogItem.asp?P=3023) prennent les traverses extrêmes en sandwich à l’intérieur du virage.
 
-![](/media/archive/52d1bff28e3ba6951b9b0093.jpg)
+![](/media/archive/2010/52d1bff28e3ba6951b9b0093.webp)
 
 **Assemblage des rails**
 
 Ce mode d’assemblage introduit un dévers d’environ 8 degrés (2 plaques d’écart sur une largeur de 6 tenons) que l’on peut augmenter à 12 degrés en ajoutant une plaque 1x3 sous celle en noir et à 14 degrés (proche de l’angle de la LGV2) en ajoutant un morceau 1x3 découpé dans une plaque de base sous cette seconde plaque 1x3.
 
-![](/media/archive/0cf2cd79f206541b5de59e68.jpg)
+![](/media/archive/2010/0cf2cd79f206541b5de59e68.webp)
 
 **Anneau de 75 rails droits entourant la table du séjour**
 
@@ -38,7 +38,7 @@ La continuité électrique est très bonne et un seul point d’alimentation de 
 
 Avec une alimentation LEGO, les trains paraissent particulièrement lents sur cette ligne. Pour les booster, il est possible de mettre deux alimentations en série en interposant un rail indépendant permettant de connecter la borne "plus" d’une alimentation avec la borne "moins" de l’autre. Ainsi, les tensions de 9,3 volts de sortie s’additionnent pour produire une tension finale de 18,4 volts.
 
-![](/media/archive/c983cc9816e09cb94d579594.jpg)
+![](/media/archive/2010/c983cc9816e09cb94d579594.webp)
 
 **Mise en série de deux alimentations via un rail indépendant**
 

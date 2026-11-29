@@ -14,7 +14,7 @@ En 2013, pour la première édition de la BRIQU’Expo Diémoz, nous étions fie
 
 Nous sommes très contents de pouvoir compter une nouvelle fois sur leur présence pour la prochaine [BRIQU’Expo Diémoz](http://chezyannoch.com/briquexpodiemoz/briquexpo_diemoz2015.php). Afin de préparer au mieux leur venue, nous avons passé une petite matinée avec eux - sous le soleil - pour les aider à trier leurs caisses de vrac qu’ils mettront en vente à Diémoz ou ailleurs.
 
-![](/media/archive/aacb5c942570bca698a066fd.jpg)
+![](/media/archive/2014/aacb5c942570bca698a066fd.webp)
 
 **Des caisses à trier**
 

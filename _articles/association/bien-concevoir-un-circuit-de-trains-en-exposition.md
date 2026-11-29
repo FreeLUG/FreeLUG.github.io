@@ -33,7 +33,7 @@ Une boucle, deux boucles, trois boucles... Si vous voulez changer les trains san
 
 On peut donc parfois préférer des trains à quai dans une gare, de part et d’autre de la voie principale, qu’un triage trop compliqué.
 
-[![](/media/archive/68af68609808cfed92ef6034.jpg)](https://www.freelug.org/IMG/jpg/Frogleap053.jpg)
+[![](/media/archive/2013/68af68609808cfed92ef6034.webp)](https://www.freelug.org/IMG/jpg/Frogleap053.jpg)
 
 **Une belle rame à admirer sur sa voie de garage. Réalisation "Brickerik". Orléans 2006.**
 
@@ -48,7 +48,7 @@ Grossièrement, trois catégories peuvent être distinguées :
 **–** les deux boucles imbriquées et variantes incluant des croisements de niveau ou par ponts ;  
 **–** l’aller-retour avec gares aux extrémités.
 
-[![](/media/archive/080726e2678e8be7ef2a40d8.jpg)](https://www.freelug.org/IMG/jpg/plan-stand-Freelug-17.jpg)
+[![](/media/archive/2013/080726e2678e8be7ef2a40d8.webp)](https://www.freelug.org/IMG/jpg/plan-stand-Freelug-17.jpg)
 
 **Un réseau "étagère" de 27 mètres, l’union fait la force. Orléans 2006.**
 
@@ -65,7 +65,7 @@ On peut également ajouter la LGV, toute particulière (voir plus loin).
 **–** Les courbe-contre-courbe sont à bannir absolument, il faut placer au moins un rail droit entre les deux courbes inversées ;  
 **–** Il faut toujours mettre un rail droit devant un aiguillage ;
 
-![](/media/archive/33fa624df4ce7dcea8e5d3ba.jpg)
+![](/media/archive/2013/33fa624df4ce7dcea8e5d3ba.webp)
 
 **–** Il vaut mieux éviter les croisements à niveau, source d’accidents quand plusieurs trains tournent, sauf si il n’y a qu’une seule rame par boucle ;  
 **–** Essayez d’éviter les aiguillages en voie déviée pour la ligne de circulation principale ;  
@@ -91,7 +91,7 @@ Vous aurez alors :
 **–** Favorisez les circuits permettant la circulation simultanée d’au moins deux trains.  
 **–** Prévoyez des voies de garage visibles au public pour exposer les rames "qui en jettent" lorsqu’elles ne roulent pas.
 
-[![](/media/archive/2b5ccbeca43beac8f26137bd.jpg)](https://www.freelug.org/IMG/jpg/DSCN3097.jpg)
+[![](/media/archive/2013/2b5ccbeca43beac8f26137bd.webp)](https://www.freelug.org/IMG/jpg/DSCN3097.jpg)
 
 **Les trains se croisent et se cachent, le spectacle est réussi. Paris 2005.**
 
@@ -126,7 +126,7 @@ Il est aussi possible de construire complètement une LGV spéciale comme ce qu�
 **–** Assurez-vous d’avoir assez de rails et d’aiguillages pour le jour J.  
 **–** Essayez de faire rouler des rames le plus homogènes possibles, assez longues pour le spectacle mais pas trop pour la maniabilité.
 
-[![](/media/archive/e716b9dcd1f44976f65beea2.jpg)](https://www.freelug.org/IMG/jpg/Chamalieres2012_047.jpg)
+[![](/media/archive/2013/e716b9dcd1f44976f65beea2.webp)](https://www.freelug.org/IMG/jpg/Chamalieres2012_047.jpg)
 
 **Des rames longues et homogènes. Chamalières 2012.**
 
@@ -142,7 +142,7 @@ Il est aussi possible de construire complètement une LGV spéciale comme ce qu�
 
 A placer devant le public mais pas sur la voie de circulation principale, plutôt sur une voie déviée. Les rames doivent pouvoir s’y arrêter.
 
-[![](/media/archive/5a43a52033abcd3f48e44b28.jpg)](https://www.freelug.org/IMG/jpg/Frogleap054-2.jpg)
+[![](/media/archive/2013/5a43a52033abcd3f48e44b28.webp)](https://www.freelug.org/IMG/jpg/Frogleap054-2.jpg)
 
 **Une gare sur un réseau "étagère". Orléans 2006. Réalisation "Chimère".**
 
@@ -155,6 +155,6 @@ On peut aussi ajouter tout ce qui roule sur rail :
 
 Dans ce cas, un très petit réseau peut suffire car ce qui compte alors, c’est la variété que cela apporte dans l’ensemble.
 
-[![](/media/archive/80144e610a53b65e5aefab48.jpg)](https://www.freelug.org/IMG/jpg/dsc_1785.jpg)
+[![](/media/archive/2013/80144e610a53b65e5aefab48.webp)](https://www.freelug.org/IMG/jpg/dsc_1785.jpg)
 
 **Plusieurs niveaux, plusieurs modes de transport. Un long moment à tout observer. Réalisation "LeGnome". Orléans 2008.**

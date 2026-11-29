@@ -14,7 +14,7 @@ source_url: "https://www.freelug.org/spip.php?article806"
 
 Apparus lors du [second week-end dans le Gard](/articles/resume-du-week-end-dans-le-gard-des-6-et-7-septembre-2008/), ces êtres étranges nous ont suivis pendant deux jours. Mais qui sont-ils ? Comment sont-ils faits ? Comment vivent-ils et surtout que veulent-ils ? Voila les questions auxquelles nous allons essayer de répondre.
 
-![](/media/archive/2d2f63840b40e580b8bf3b52.jpg)
+![](/media/archive/2008/2d2f63840b40e580b8bf3b52.webp)
 
 **Equipe olympique de natation**
 
@@ -45,7 +45,7 @@ Il faut noter que l’on trouve des Alfreds dans de multiples couleurs et formes
 
 ## Habitat
 
-![](/media/archive/42ab08877fd526a456cab9d9.jpg)
+![](/media/archive/2008/42ab08877fd526a456cab9d9.webp)
 
 **Tas d’Alfreds**
 
@@ -55,7 +55,7 @@ D’une façon générale, les Alfreds sont attirés par les zones riches en bri
 
 ## Caractère
 
-![](/media/archive/874d25ad96eba3d3f0d49243.jpg)
+![](/media/archive/2008/874d25ad96eba3d3f0d49243.webp)
 
 **Deux Alfreds s’amusent**
 
@@ -92,7 +92,7 @@ Dans tout les cas les Alfreds ont besoin d’un démontage et remontage par sema
 
 ## Conclusion
 
-![](/media/archive/01183c5ec4581d4775358585.jpg)
+![](/media/archive/2008/01183c5ec4581d4775358585.webp)
 
 **Alfred chez le coiffeur**
 
@@ -100,7 +100,7 @@ Les Alfreds sont des créatures drôles et très attachantes qui aiment particul
 
 Dernière précision : Que veulent les Alfreds ? Et bien tout simplement régner en maîtres absolus sur le monde de la brique MOUAHAHAHAHAHA !
 
-[![](/media/archive/b8a274c365d52345b6bcf4e8.jpg)](https://www.freelug.org/IMG/pdf/Alfred.pdf "PDF - 1.8 Mio")
+[![](/media/archive/2008/b8a274c365d52345b6bcf4e8.webp)](https://www.freelug.org/IMG/pdf/Alfred.pdf "PDF - 1.8 Mio")
 
 **Notice de montage**
 

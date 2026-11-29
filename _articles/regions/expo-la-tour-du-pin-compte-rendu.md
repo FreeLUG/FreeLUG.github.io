@@ -16,13 +16,13 @@ Ce qui est particulierement appréciable dans ce genre d’évènement, c’est 
 
 Alors, il y avait(de gauche à droite) Denis (Cdhd), David(Rivaldo369), Gilles(un cousin de David), Jibouille (et son enseigne), Gael(Khan, en bas), Didier Malon et ses garçons, Pablo(Paboss38), votre serviteur et l’autre Didier(Dicky-didier)
 
-[![](/media/archive/24f410ad53001bdb9865e8c7.jpg)](http://photos.freelug.org/galleries/expos/tdp_08062003/P1050031.jpg)
+[![](/media/archive/2003/24f410ad53001bdb9865e8c7.webp)](http://photos.freelug.org/galleries/expos/tdp_08062003/P1050031.jpg)
 
 Les deux tables de 15m² trônaient au milieu de la salle, juste en face de l’entrée. La première fut investie par les cousins et leur ville, plus Cdhd et son train. Sur la seconde, il y avait les Space Classic de Jibouille, quelques véhicules technic de Dicky-didier, et le Star wars.
 
-![](/media/archive/6540619b48a66a637569b057.jpg)
+![](/media/archive/2003/6540619b48a66a637569b057.jpg)
 
-![](/media/archive/65797c53bb160294598b9e0c.jpg)
+![](/media/archive/2003/65797c53bb160294598b9e0c.webp)
 
 Didier Malon était descendu de Paris avec le coffre plein de belles choses que LEGO© nous prétait pour l’occasion, à savoir le nouveau train de marchandises, le nouveau train voyageurs et la nouvelle gare. J’en profite pour remercier la société LEGO&copy au nom de FreeLUG pour cette exclusivité, qui notons le,  
 a occasionner une agréable réaction du public.

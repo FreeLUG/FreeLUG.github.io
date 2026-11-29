@@ -23,7 +23,7 @@ C’est un cube géant de 112m de hauteur. Les flanc sont recouverts de verre et
 
 Des ascenseurs très discrets permettent d’accéder directement à la partie supérieure du cube, les côtés étant des bureau privées.
 
-![](/media/archive/60545a88bc0859db64875692.jpg)
+![](/media/archive/2012/60545a88bc0859db64875692.webp)
 
 **Lumixane**
 
@@ -35,7 +35,7 @@ Pour la construction du modèle en briques LEGO, je n’ai pas voulu empiler des
 
 Il fallait aussi pouvoir le traverser de part en part. J’ai donc construit quelques marches. Mais très peu par rapport au vrai...
 
-![](/media/archive/9f097d00ecfd8823091719c9.jpg)
+![](/media/archive/2012/9f097d00ecfd8823091719c9.webp)
 
 Il m’était possible aussi de le rendre tout lisse, grâce à des pièces sans tenons 2X2 (tiles). Mais j’aime bien aussi voir les tenons apparents, même s’ils sont dans tous les sens.
 

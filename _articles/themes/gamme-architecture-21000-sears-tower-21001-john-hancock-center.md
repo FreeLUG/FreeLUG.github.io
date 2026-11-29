@@ -24,27 +24,27 @@ Les deux boîtes sont parées d’un superbe habit noir, on voit que l’attenti
 
 Sur la face, image du modèle et nom du bâtiment. Sur le verso, descriptif du bâtiment réel.
 
-![](/media/archive/a2c7368c074771ea98531f99.jpg)
+![](/media/archive/2008/a2c7368c074771ea98531f99.webp)
 
-![](/media/archive/ef66b0cb16e9a5d557875510.jpg)
+![](/media/archive/2008/ef66b0cb16e9a5d557875510.webp)
 
 Les boîtes s’ouvrent par le dessus qui est un couvercle à battant. Là encore, on découvre que même le carton est noir.
 
-![](/media/archive/945a0691db1be1024c879728.jpg)
+![](/media/archive/2008/945a0691db1be1024c879728.webp)
 
 ## Le contenu
 
 Deux sachets pour chaque modèle, ainsi que la notice. La notice, à l’image de la boîte et finalement de la couleur des briques, est elle aussi noire. Le papier est de bonne facture type qualité photo, ce n’est pas le même que les notices traditionnelles.
 
-![](/media/archive/c3b0e58134f3fca9bda75a7e.jpg)
+![](/media/archive/2008/c3b0e58134f3fca9bda75a7e.webp)
 
-![](/media/archive/8ad3585894421361a7cee613.jpg)
+![](/media/archive/2008/8ad3585894421361a7cee613.webp)
 
 Les deux premières pages présentent le bâtiment réel. Les suivantes la construction. On y trouve même l’inventaire des pièces. Les deux dernières pages présentent l’auteur des boîtes et le concept du LEGO en architecture.
 
 Si le contenu en briques de ces boîtes est très classique, la présence de plaques lisses 1x8 sérigraphiées avec le nom du bâtiment donne tout le cachet de ces exclusivités.
 
-![](/media/archive/f3e7f546c2df3bf85b69f214.jpg)
+![](/media/archive/2008/f3e7f546c2df3bf85b69f214.webp)
 
 La construction est on ne peut plus simple : 69 pièces de base à empiler dans chaque cas. La notice réduit certaines étapes répétitives.
 
@@ -52,8 +52,8 @@ Enfin, sur la dernière couverture, les dessins laissent deviner la forme des de
 
 ## Conclusion
 
-![](/media/archive/ca8f056d83b1529710ea06f2.jpg)
+![](/media/archive/2008/ca8f056d83b1529710ea06f2.webp)
 
-![](/media/archive/a08e2c0a2efe5d15414bf6ab.jpg)
+![](/media/archive/2008/a08e2c0a2efe5d15414bf6ab.webp)
 
 Ce n’est évidemment pas pour le modèle en lui même que nous achèterons ces boîtes, mais bien la pièce de collection. L’attention portée à la qualité du produit et de son emballage ainsi que l’âge minimum indiqué (10 ans) et bien évidemment le prix élevé pour le faible nombre de pièces indiquent bien que ces modèles sont destinés à un public averti, collectionneur de LEGO ou amoureux d’architecture.

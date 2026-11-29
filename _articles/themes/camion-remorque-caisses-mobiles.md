@@ -24,7 +24,7 @@ Le modèle qui a servi de base est un MAN TGA. Je n’avais pas pensé à le pre
 
 Concernant les caisses mobiles, voici à quoi elles ressemblent :
 
-![](/media/archive/32968e0c326fd304d2918df7.png)
+![](/media/archive/2011/32968e0c326fd304d2918df7.png)
 
 ## Utilité des caisses mobiles (d’après mon expérience) ?
 
@@ -42,25 +42,25 @@ On peut aussi déposer une caisse vide à quai pour un chargement, effectuer un 
 
 En réalité un tel ensemble ne doit pas dépasser 18,75 m. Je suis donc parti sur une base d’un modèle de 46 tenons (un tenon équivaut à 0,40 mètre), ce qui permet aussi d’être pas trop mal au niveau de la largeur avec 6 tenons, soit 2,40 m. Pour les caisses, avec 18 tenons on arrive à 7,20 m, donc possibilité de charger 18 palettes par caisse, soit 36 palettes sur l’ensemble.
 
-![](/media/archive/0e8f2be9d23fe12879695435.jpg)
+![](/media/archive/2011/0e8f2be9d23fe12879695435.webp)
 
 ## Le porteur
 
 On y trouve notamment les barres anti-encastrement (dont une rabattable), la roue de secours, le réservoir, les branchements pour les flexibles, les feux, rétroviseurs... A noter que les portières de la cabine ne s’ouvrent pas. Par contre y a la glacière dans la cabine (non je plaisante).
 
-![](/media/archive/ef08835968ebb6fab0b3d42f.jpg)
+![](/media/archive/2011/ef08835968ebb6fab0b3d42f.webp)
 
 ## La remorque
 
 Là aussi pas mal de détails, barres anti-encastrement, roue de secours, cale... Compte tenu des béquilles de la caisse et des roues utilisées, 3 essieux ne passaient pas, du coup c’est une remorque 2 essieux (on trouve des 2 et 3 essieux en réalité).
 
-![](/media/archive/5e46f1d0dbc42dafaa4e6df1.jpg)
+![](/media/archive/2011/5e46f1d0dbc42dafaa4e6df1.webp)
 
 ## La caisse mobile
 
 La caisse est assez basique. On y trouve les béquilles, ainsi que les portes, réalisées d’un seul bloc, et qui ne s’ouvrent pas !
 
-![](/media/archive/e664a61b654f62a906efb92f.jpg)
+![](/media/archive/2011/e664a61b654f62a906efb92f.webp)
 
 ## Conclusion
 

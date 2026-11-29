@@ -39,21 +39,21 @@ Les triplets pythagoriciens sont des triplets x,y,z d’entiers (naturels non nu
 
 Malheureusement, les triplets pythagoriciens utile en construction LEGO sont réduits. La technique n’a à ma connaissance pas été employé dans un modèle officiel LEGO jusqu’à cette année avec le set Simpson "Kwik-e-Mart".
 
-![](/media/archive/b9c0bdbc7b1f3bab01399bc1.jpg)
+![](/media/archive/2015/b9c0bdbc7b1f3bab01399bc1.webp)
 
 Les triplets pythagoriciens peuvent aussi être utile à la vertical, en utilisant la relation "5 pour 2" , pour créer l’entretoisement de structure comme des grues, ponts, etc.
 
-![](/media/archive/29a6c3be07a3fe6ab91a764d.jpg)
+![](/media/archive/2015/29a6c3be07a3fe6ab91a764d.webp)
 
 **La diagonale double**
 
 Une pièce parallélépipédique possède deux diagonales de même longueur. Ainsi les pièces de taille mxn avec m différent de n et supérieur à 1 (2x4 par exemple) peuvent se placer suivant deux positions différentes par rapport à la matrice orthogonale qui sert de support de référence : parallèlement ou suivant un angle égal à l’angle que font entre elles ces deux diagonales.
 
-![](/media/archive/f5cf5948a106122529633733.jpg)
+![](/media/archive/2015/f5cf5948a106122529633733.webp)
 
 Cette technique réclame simplement une épaisseur d’une plaque pour être mise en œuvre. La compréhension de cette technique permet aussi de mieux comprendre l’emploi des briques charnières (brick hinges) qui suivent exactement la loi de la diagonale double pour les pièces 1xn.
 
-![](/media/archive/05a7397723bcb95cde834a7e.jpg)
+![](/media/archive/2015/05a7397723bcb95cde834a7e.webp)
 
 **Les ailes de Poulsom** [^4]
 
@@ -63,11 +63,11 @@ La technique consiste à utiliser des pièces de grandes longueurs et de les emb
 
 Thomas Poulsom, l’initiateur du set LEGO Ideas "Les oiseaux" est grand amateur de cette technique, technique qui malgré ce que l’on pourrait penser, n’est pas si fragile que cela et qui est très "aérienne".
 
-![](/media/archive/56799646662f75a37db87027.jpg)
+![](/media/archive/2015/56799646662f75a37db87027.webp)
 
 On peut utiliser cette technique avec des pièces plus courtes mais pour conserver une solidité suffisante, l’angle doit être plus fermé et la courbe résultante possède un rayon de courbure bien plus grand.
 
-![](/media/archive/d96e142e652b06f8d79bda55.jpg)
+![](/media/archive/2015/d96e142e652b06f8d79bda55.webp)
 
 **Le pavage SNIR**
 
@@ -75,23 +75,23 @@ Le pavage SNIR permet de créer une nouvelle matrice orthogonale à partir de la
 
 C’est une technique SNIR parce qu’elle apporte la notion d’angle spécial mais elle amène aussi à des espacements de dimensions non entières. Cela permet de créer des joints larges. J’ai repris ici des éléments présentés dans l’article ["Pavage"](http://www.freelug.org/spip.php?article1935), qui illustrent deux angles différents.
 
-![](/media/archive/3d6de4811b73a992f869429c.jpg)
+![](/media/archive/2014/3d6de4811b73a992f869429c.webp)
 
 **Tessel 5- 5simpleA**
 
-![](/media/archive/b6578efdd385fc3ae58cc618.jpg)
+![](/media/archive/2014/b6578efdd385fc3ae58cc618.webp)
 
 **Tessel2-05simple**
 
 Comme le montre cet exemple de dallage en arceau, les éléments de bases peuvent, grâce aux écartements importants, être placés en entrelacs de courbes plutôt que d’être aligné.
 
-![](/media/archive/09ad1b43401e573bc9578541.jpg)
+![](/media/archive/2014/09ad1b43401e573bc9578541.webp)
 
 L’usage de cette technique par Grant Davis dans l’exemple qui suit est à la fois imposante par sa taille et ingénieuse : notez les plantes qui profite des joints entre les dalles pour s’insinuer vers la lumière.
 
-![](/media/archive/02d68a0aa1771ffd10155eeb.jpg)
+![](/media/archive/2015/02d68a0aa1771ffd10155eeb.webp)
 
-![](/media/archive/a44693e8f8ab9eda78f469e0.jpg)
+![](/media/archive/2015/a44693e8f8ab9eda78f469e0.webp)
 
 **Le SNIR Erickéen**
 
@@ -103,17 +103,17 @@ Il exploite aussi le fait que la hauteur d’une brique correspond à la hauteur
 
 Théorie
 
-![](/media/archive/f7a9310eee4dc3d6f85025b1.jpg)
+![](/media/archive/2015/f7a9310eee4dc3d6f85025b1.webp)
 
 Exemple
 
-![](/media/archive/8d3e5270d399bb78c9b33bd6.jpg)
+![](/media/archive/2015/8d3e5270d399bb78c9b33bd6.webp)
 
 Belle exemple de SNIR Erikéen par Nicolas Picot avec cette nappe "Vichy" dans cette création de la Belle et Le Clochard.
 
 Erik a employé des éléments translucides et placé l’ensemble verticalement pour obtenir cet effet de fenêtre à petits carreaux - A votre santé !
 
-![](/media/archive/1d5a4ff914017bcc698f4743.jpg)
+![](/media/archive/2015/1d5a4ff914017bcc698f4743.webp)
 
 **Les cercles sous contraintes...ou pas**
 
@@ -125,21 +125,21 @@ Dans la réalité, si vous souhaitez avoir un mur avec un léger rayon de courbu
 
 Mais comme vous pouvez le voir sur cet exemple de Paul Vermeesch, si les pièces sont petites (1x2) et que le cercle est grand, cela fonctionne très bien.
 
-![](/media/archive/d683a67eb103f484db96a8f2.jpg)
+![](/media/archive/2015/d683a67eb103f484db96a8f2.webp)
 
 Pour réduire les tensions, utilisez un mélange de pièces 1x2 et de pièce 1x1 ronde. Les pièces rondes apportent de l’espace et le joint est plus grand. Les tensions sont réduites et les rayons de courbures peuvent être réduits au minimum.
 
-![](/media/archive/748e2d8a7b789b3eb1d5a9ce.jpg)
+![](/media/archive/2015/748e2d8a7b789b3eb1d5a9ce.webp)
 
 Rizière par Disco86
 
-![](/media/archive/c01baa0b096422075aefaa48.jpg)
+![](/media/archive/2015/c01baa0b096422075aefaa48.webp)
 
 L’emploi de briques structurées permet de réduire l’écart visuel avec les briques rondes 1x1 comme nous le montre ici Joshua.
 
-![](/media/archive/13978c37e7f9e91ea27fe837.jpg)
+![](/media/archive/2015/13978c37e7f9e91ea27fe837.webp)
 
-![](/media/archive/8553c019e0ae4e6235a19cd1.jpg)
+![](/media/archive/2015/8553c019e0ae4e6235a19cd1.webp)
 
 Notez que les briques 1x2 "log" sont aussi des briques rondes qui peuvent être employés pour mettre en œuvre cette technique.
 
@@ -151,13 +151,13 @@ Elle me plait moins car elle "triche" en employant les pièces flexibles que son
 
 Ici, Gabe Umland en fait un usage délicat dans la reconstitution d’une arche (en ogive ?) pour cette porte.
 
-![](/media/archive/b4424a4f2bce8d67919e9fdf.jpg)
+![](/media/archive/2015/b4424a4f2bce8d67919e9fdf.webp)
 
-![](/media/archive/a3445ed8caf859d61bcb59e2.jpg)
+![](/media/archive/2015/a3445ed8caf859d61bcb59e2.webp)
 
 Et ce superbe rod dog par Lucius Sweet met en œuvre le tubing non pas en utilisant des "clips" mais les trous d’axe des plaques rondes 2x2 pour réaliser cette saucisse.
 
-![](/media/archive/05fe8e12e4e9989fd8297c86.jpg)
+![](/media/archive/2015/05fe8e12e4e9989fd8297c86.webp)
 
 **Conclusion**
 

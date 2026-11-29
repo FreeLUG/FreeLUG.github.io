@@ -28,25 +28,25 @@ Lors du discours d’inauguration, la responsable des affaires culturelles de la
 
 Ce n’est évidemment pas avec nos petits trains "LEGO" que nous avons pu répondre à leur besoin, car notre réseau s’éloignait un peu de l’environnement du PLM pour offrir une vision plus internationale du trafic ferroviaire... et maritime également. Car le point d’orgue de notre diorama était sans contestation le ferry de notre ami Jean-Marc, venu spécialement de Morlaix (en voiture), présenter sa magnifique réalisation entièrement fonctionnelle de terminal de transbordement.
 
-![](/media/archive/3be8804980194e2863acb3c2.jpg)
+![](/media/archive/2006/3be8804980194e2863acb3c2.webp)
 
 C’est toujours avec la plus grande approche pédagogique que Denis nous a apporté une fabrique de papier à l’ancienne (moulin à papier du XIVème siècle). Evidemment pour que tout "baigne", Denis ne conçoit pas une réalisation sans faire appel à une débauche de moyens technologiques (pompe, micro-ordinateur, RCX). Il a su éviter la pression et a lui aussi offert au public un grand échantillon d’interactivité.
 
-![](/media/archive/e56f9e2ad682d9350574d908.jpg)
+![](/media/archive/2006/e56f9e2ad682d9350574d908.webp)
 
 Saluons également les débuts de Jérémy, alias "Thaaz", sur cette exposition. Il est certain que devant la qualité de réalisation de son "Earth Museum", nous aurons l’occasion de le retrouver de nouveau pour les prochaines expositions.
 
-![](/media/archive/47a00891379727787d5ccca8.jpg)
+![](/media/archive/2006/47a00891379727787d5ccca8.jpg)
 
 Erik nous a apporté de sa "quasi-Normandie" (c’est ça la banlieue Ouest) ses "Meuh !" de classe internationale, ainsi que ses déclinaisons sur base de BB17000/25500.
 
 Gilles a quant à lui rafflé son stock de plates 1x1 jaunes pour réaliser le blason de la commune, qui a bien marqué les esprits et qui a suscité un intérêt particulier chez certains visiteurs VIP.
 
-![](/media/archive/5b0648a7dee8d8a5ad145452.jpg)
+![](/media/archive/2006/5b0648a7dee8d8a5ad145452.webp)
 
 Il a également contribué à enrichir le quartier "Batman" d’une splendide caserne de "chasseurs de fantômes", que nous reverrons certainement sur de prochaines expositions. La quartier de Gotham City était offert par le dernier participant de cette exposition, Didier, qui a su savamment mélanger SpiderMan et Batman sur un même réseau.
 
-![](/media/archive/4b68dd99bd5160567aaa5d0f.jpg)
+![](/media/archive/2006/4b68dd99bd5160567aaa5d0f.webp)
 
 Ce fut également l’occasion de tester pour la première fois en exposition le nouveau train à piles à commande infra-rouge, dans [sa version marchandises (présenté dans nos colones)](/articles/autopsie-du-train-de-marchandises-7898/). Même si il est beau, on découvre rapidement les limites d’un tel train en exposition : usure prématurée des piles, et surtout l’infra-rouge peu efficace dans un gymnase bien éclairé. Toutefois, on a pu s’initier aux joies de conduire indépendamment deux trains à vitesses différentes sur une même boucle.
 

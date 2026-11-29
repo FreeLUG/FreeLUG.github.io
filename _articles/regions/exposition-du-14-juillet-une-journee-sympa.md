@@ -22,7 +22,7 @@ Après une exposition en solo en 2007, me voici entouré de PierreL, PierreC , D
 
 Un 14 juillet, à Dijon...
 
-![](/media/archive/0d96984fcb51eb5406ac2f0d.jpg)
+![](/media/archive/2008/0d96984fcb51eb5406ac2f0d.webp)
 
 **L’ensemble**
 
@@ -36,7 +36,7 @@ JeanG
 
 * * *
 
-![](/media/archive/b53fa785423f9e0c1e438753.jpg)
+![](/media/archive/2008/b53fa785423f9e0c1e438753.webp)
 
 **ma partie**
 
@@ -55,17 +55,17 @@ Pour qu’il y ait comme même des minifigs à pieds, j’ai mis en place mes de
 
 Un défilé n’est rien sans sa tribune officielle, j’ai donc pris 5 min pour en faire une petite et ainsi y mettre notre président...
 
-![](/media/archive/102b995a9a1316246774b0dd.jpg)
+![](/media/archive/2008/102b995a9a1316246774b0dd.webp)
 
 **La tribune officielle**
 
 Quelques vues de ma participation.
 
-![](/media/archive/a0a14ea7396b46c95ad90358.jpg)
+![](/media/archive/2008/a0a14ea7396b46c95ad90358.webp)
 
 **vue d’ensemble 1**
 
-![](/media/archive/15ee0e84e3c849ff515214dd.jpg)
+![](/media/archive/2008/15ee0e84e3c849ff515214dd.webp)
 
 **vue d’ensemble 2**
 
@@ -86,25 +86,25 @@ Pour l’occasion j’ai décidé de réaliser des gardes républicains. J’ai 
 
 J’ai aussi fait réaliser des autocollants pour les torses de minifigs, mais ceci sera le sujet d’un autre article.
 
-[![](/media/archive/abf098f8d3b9e34fe85934c1.jpg)](https://www.freelug.org/IMG/jpg/IMG_2303.jpg)
+[![](/media/archive/2008/abf098f8d3b9e34fe85934c1.webp)](https://www.freelug.org/IMG/jpg/IMG_2303.jpg)
 
 **Planche de stickers**
 
 Voici donc mon modèle de garde :
 
-[![](/media/archive/338d174ee7c7c8cdb2170492.jpg)](https://www.freelug.org/IMG/jpg/IMG_2293.jpg)
+[![](/media/archive/2008/338d174ee7c7c8cdb2170492.webp)](https://www.freelug.org/IMG/jpg/IMG_2293.jpg)
 
 **Un garde et son cheval**
 
 Voila, mes gardes sont prêts pour circuler sur les Champs-Elysées !
 
-[![](/media/archive/979491040eebca3c228fbdf6.jpg)](https://www.freelug.org/IMG/jpg/100_4453.jpg)
+[![](/media/archive/2008/979491040eebca3c228fbdf6.webp)](https://www.freelug.org/IMG/jpg/100_4453.jpg)
 
 **La garde républicaine défille**
 
 En tête de cortège, on peut trouver la fanfare de la garde qui a l’habitude de précéder le défilé des troupes montées.
 
-![](/media/archive/f0b9e00b6bcb99ed96d70ae4.jpg)
+![](/media/archive/2008/f0b9e00b6bcb99ed96d70ae4.jpg)
 
 **En tête de notre cortège : la fanfare !**
 
@@ -122,7 +122,7 @@ En fait c’était ma première exposition en tant que participant. Alors j’av
 
 Pierrick
 
-![](/media/archive/6f9de7a0dcde9fec2907a665.jpg)
+![](/media/archive/2008/6f9de7a0dcde9fec2907a665.webp)
 
 **Des AFOLs.....!**
 

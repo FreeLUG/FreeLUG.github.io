@@ -16,35 +16,35 @@ Mise à part la banalité de sa longueur, la brique 6 tenons est aussi une large
 
 La Pièce 6 tenons est apparue en 1955 :
 
-![](/media/archive/415a3033e586796ef6715625.gif)
+![](/media/archive/2011/415a3033e586796ef6715625.gif)
 
 **brick 1 x 6 sans tubes**
 
 A ne pas confondre avec le [Sixstuds](https://www.freelug.org/spip.php?auteur24) né lui en 1972 :
 
-![](/media/archive/d058b2e2d1802b5660b2567c.jpg)
+![](/media/archive/2011/d058b2e2d1802b5660b2567c.webp)
 
 **Sixstuds**
 
 Ce n’est que quelques années plus tard que la 6 tenons a gagné ces fameux tubes qui en ont fait la pièce 3009 que nous connaissons tous maintenant !
 
-![](/media/archive/4eb2e4c8fb3fab88d7641035.jpg)
+![](/media/archive/2011/4eb2e4c8fb3fab88d7641035.webp)
 
 **la pièce 3009**
 
 Elle a connu aussi une autre évolution qui lui a fait perdre tous ses tubes :
 
-![](/media/archive/37375bb45150f0649c029a23.jpg)
+![](/media/archive/2011/37375bb45150f0649c029a23.webp)
 
 **la brique 1 x 6 transparente**
 
 La 6 tenons a servi donc de largeur de référence à un grand nombre de plates et à beaucoup de modèles :
 
-![](/media/archive/5b147b7939593917bd50a30f.jpg)
+![](/media/archive/2011/5b147b7939593917bd50a30f.webp)
 
 **wagon largeur 1 x 6**
 
-![](/media/archive/c0839120f77c27ae063746d5.jpg)
+![](/media/archive/2011/c0839120f77c27ae063746d5.webp)
 
 **Le dernier train "Maersk"**
 

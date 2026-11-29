@@ -16,7 +16,7 @@ Du soleil, un peu de fraicheur le matin, mais du soleil.
 
 En fin d’après-midi, il y a eu 2 personnes de FreeLUG qui sont passées me voir et aider à ranger, Philippe Label et Sébastien Hamon.
 
-![](/media/archive/833d602953441d1409ae94b4.jpg)
+![](/media/archive/2012/833d602953441d1409ae94b4.webp)
 
 **Remerciements :**  
 **–** Au CA de FreeLUG, pour la banderole LEGO et d’avoir accepté la mise en avant de l’association FreeLUG.  

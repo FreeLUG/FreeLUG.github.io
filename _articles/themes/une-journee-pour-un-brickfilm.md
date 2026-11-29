@@ -19,11 +19,11 @@ Moi même Jean-Yves qui ai commis 1 court de 10 min ("La gadoue", malheureusemen
 **Le décor :**  
 J’ai réalisé le décor par avance, car le but de la journée était l’animation proprement dite, il s’agit d’un décor de ville type fantastique, un peu hétéroclite, je savais que ce décor ne servirai pas dans son intégralité, mais je me suis fait plaisir :
 
-![](/media/archive/39dbdbeb7153674dcb40d20d.jpg)
+![](/media/archive/2005/39dbdbeb7153674dcb40d20d.webp)
 
 Ce décor est démontable, ce qui est un minimum pour pouvoir faire des prises de vues assez libres :
 
-![](/media/archive/3fb0618826f4fc7b229173da.jpg)
+![](/media/archive/2005/3fb0618826f4fc7b229173da.webp)
 
 **Le matériel :**  
 Une webcam, le logiciel gratuit « anasazi » [^3], Adobe Première, des pieds photo, des lucioles de modélismes, 2 mini projecteurs focalisables [^4] trouvés chez IKEA (une merveille), une boite à lumière pro (dont on aurait pu largement se passer), un halogène monté dans un petit boîtier, un plan de travail et un fond bleu [^5].
@@ -36,25 +36,25 @@ On peut résumer la journée ainsi : la stop-motion c’est 30% de technique de
 
 **–** Speeder monté sur rotules pour reproduire le roulis d’un véhicule en lévitation :
 
-![](/media/archive/1800c505d032157f60fc8b5d.jpg)
+![](/media/archive/2005/1800c505d032157f60fc8b5d.webp)
 
 **–** Travelling [^6] du premier plan réalisé en faisant bouger le décor et non la caméra.  
 **–** Feux tricolores éclairés par un pinceau de lumière pour donner l’apparence du feu rouge.  
 **–** Joe vig éclairé par des lucioles de modélisme placées entre lui et la Webcam (4cm !) :
 
-![](/media/archive/55a1fbcec4202fe71743c4b5.jpg)
+![](/media/archive/2005/55a1fbcec4202fe71743c4b5.webp)
 
 **–** Animation de la boite de pizza devant le nez de Dark Vador : Joe Vig n’apparaît pas, seule la boite est animée grâce à une antenne lego devant la webcam :
 
-![](/media/archive/23288c4188200b7d775e1547.jpg)
+![](/media/archive/2005/23288c4188200b7d775e1547.webp)
 
 Sur cette photo on voit bien l’ensemble du plateau (hormis la boite à lumière), la webcam est simplement scotchée au pied et en légère contre-plongée afin de masquer le pied à rotules du speeder, le projo vertical éclaire l’intérieur de l’appartement, le projo de face éclaire simplement la partie du bâtiment situé au-dessus du speeder (dirigé grâce aux couteaux [^7] et adouci par un morceau de calque [^8]), le projo du fond + la boite à lumière créent l’ambiance [^9] :
 
-![](/media/archive/ebf4a7fee7e21b939683d92b.jpg)
+![](/media/archive/2005/ebf4a7fee7e21b939683d92b.webp)
 
 Une boite Harry Potter s’invite au tournage (si le pied ne descend plus, une seule solution rehausser l’ensemble du décor !) :
 
-![](/media/archive/2e092cd4180373c0488e32cc.jpg)
+![](/media/archive/2005/2e092cd4180373c0488e32cc.webp)
 
 Voilà, comme disent les pro lors du dernier plan tourné (qui peut être le premier du film) : « c’est dans la boite » il nous reste tout le travail de post-prod [^10] et ensuite la diffusion sur le net via le site de Banban [lswproject](http://www.lswproject.com/) et tentative de diffusion sur [brickfilm](http://www.brickfilms.com/) (mais le film a été refusé).
 
@@ -89,6 +89,6 @@ Jean-Yves et Alban.
 
 [^12]: _Technique de marche_ :
     
-    ![](/media/archive/368c0b3cb674858e67a9bbbe.jpg)
+    ![](/media/archive/2005/368c0b3cb674858e67a9bbbe.webp)
 
 [^13]: _Blue tack_ : De l’anglais "petit clou bleu". En fait il s’agit d’utiliser de la patafix (genre de pate a modeler utilisée pour coller des affiches sur des murs lisses), pour faire tenir les personnages dans des positions de déséquilibre. La patafix a un gros avantage sur la pate a modeler, c’est qu’elle s’enlève beaucoup plus facilement des Lego et ne tache pas les briques.

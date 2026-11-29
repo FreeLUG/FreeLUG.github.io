@@ -14,7 +14,7 @@ source_url: "https://www.freelug.org/spip.php?article626"
 
 James Jessiman est l’auteur de LDraw, l’origine de tous les systèmes de CAO LEGO, de MLCad à LeoCAD... Il est décédé voici 10 ans, le 25 juillet 1997. A cette occasion, le comité de direction de LDraw organise un hommage à James. Voici la traduction de l’annonce.
 
-![](/media/archive/ad5ca1fb97a75ccad09cee15.png)
+![](/media/archive/2007/ad5ca1fb97a75ccad09cee15.png)
 
 Le 25 Juillet 1997, James Jessiman est décédé de suite à des complications de la grippe. Le LDraw Steering Committee souhaite commémorer le 10ème anniversaire de ce triste évènement par un hommage à James et à sa grande fondation. Nous vous invitons à envoyer l’image d’une :
 

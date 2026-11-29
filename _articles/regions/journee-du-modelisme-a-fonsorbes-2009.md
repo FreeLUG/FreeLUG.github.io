@@ -17,20 +17,20 @@ Nous fûment accueilli samedi après-midi par Jean-Louis et son équipe pour le 
 
 Nous avons présenté : espace classique, un aéroport, un port et un diorama train et ville.
 
-![](/media/archive/4de79378e505331d5779ebc6.jpg)
+![](/media/archive/2010/4de79378e505331d5779ebc6.webp)
 
 **Vue en longueur**
 
 Vue en longueur du stand avec de bas en haut :  
 port, entrepôt, pompiers + plage, la ville, l’aéroport + ferme et enfin le Classic Space
 
-![](/media/archive/b743cc2877b1d5cb7517bb02.jpg)
+![](/media/archive/2010/b743cc2877b1d5cb7517bb02.jpg)
 
 **Vue générale des pompiers**
 
 Le dimanche fut consacré au montage de l’[isd](http://www.bricklink.com/catalogItem.asp?S=10030-1) de Yann (qui était en vrac dans un carton) qui fut fini vers 17h.
 
-![](/media/archive/854f5d596e06975fc19fe58e.jpg)
+![](/media/archive/2010/854f5d596e06975fc19fe58e.jpg)
 
 **Fin de montage**
 

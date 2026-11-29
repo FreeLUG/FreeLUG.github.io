@@ -33,7 +33,7 @@ Sticker Generator permet également de gérer la transparence avec une toléranc
 
 Prenons pour exemple le logo FreeLUG que nous souhaitons appliquer sur un container LEGO (on choisit la pièce [4215b, Panel 1x4x3](http://www.peeron.com/inv/parts/4215b) pour cela). Notre logo ne devra donc pas dépasser 72 x 63 px.
 
-![](/media/archive/d89b4cb29f41a939d9a60018.png)
+![](/media/archive/2008/d89b4cb29f41a939d9a60018.png)
 
 Après avoir défini l’emplacement de l’image et le chemin vers le fichier de sortie, nous pouvons préciser quelques options. Comme mon image possède un fond un blanc, je décide ici d’ignorer les couleurs blanches.
 
@@ -41,6 +41,6 @@ Il suffit de lancer l’aperçu, et si le résultat est satisfaisant, il suffit 
 
 Il faut ensuite importer le .dat généré dans son modèle, et voici ce que nous pouvons obtenir :
 
-![](/media/archive/957c3ca501085938c6cf1e49.png)
+![](/media/archive/2008/957c3ca501085938c6cf1e49.png)
 
 Maintenant, il n’y a plus d’excuse pour ne plus customiser vos modèles LDraw !

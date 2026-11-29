@@ -16,13 +16,13 @@ FreeLUG était invité à participer à la première de Bures en Briques, à l�
 
 Vos serviteurs, Laurent et Nicolas, se portent volontaires. Après discussion avec le personnel de la ludothèque, nous décidons d’investir le hall du centre culturel le week-end des 7 au 8 mars 2020. Au programme : MOC et sets officiels mis en scènes sur des tables ou exposés dans des vitrines.
 
-[![](/media/archive/0e99c389ddf4be6c6730b82a.jpg)](https://www.freelug.org/IMG/jpg/img_20200307_164115.jpg)
+[![](/media/archive/2020/0e99c389ddf4be6c6730b82a.webp)](https://www.freelug.org/IMG/jpg/img_20200307_164115.jpg)
 
 **Vue générale du hall d’exposition et des tables**
 
 Grâce au prêt d’un lot de 16000 briques par FreeLUG, le personnel de la ludothèque en profite pour animer 4 ateliers de construction libre et de défis ludiques. Ainsi qu’un atelier avec Primo et Duplo pour les plus petits.
 
-[![](/media/archive/b1222f68cae08c8e5d02ce5c.jpg)](https://www.freelug.org/IMG/jpg/libre_img_1129.jpg)
+[![](/media/archive/2020/b1222f68cae08c8e5d02ce5c.webp)](https://www.freelug.org/IMG/jpg/libre_img_1129.jpg)
 
 **L’espace de construction libre**
 
@@ -34,55 +34,55 @@ L’épidémie de Coronavirus a jeté un doute sur la tenue de l’événement, 
 
 Après des convoyages de briques préparatoires, rendez-vous est pris pour une installation le samedi matin. Le véhicule garé juste devant l’entrée est rapidement déchargé. Nous constatons que le personnel de la ludothèque nous a déjà installé les tables, gain de temps assuré ! Nous les recouvrons avec les nappes de l’association et déversons délicatement MOCs et sets dessus suivant une répartition préétablie (**Laurent :** comment Nicolas a-t-il pu rentrer tout ça dans si peu de caisses ?)
 
-[![](/media/archive/a60313fb2f0b9f7253552897.jpg)](https://www.freelug.org/IMG/jpg/dsc02340.jpg)
+[![](/media/archive/2020/a60313fb2f0b9f7253552897.webp)](https://www.freelug.org/IMG/jpg/dsc02340.jpg)
 
 **Une caisse Space en vrac !**
 
 La gare, la ville bordée par la mer, le parc, la fête foraine et la campagne montagneuse occupent sans problème la moitié des 10 m linéaires.
 
-[![](/media/archive/c891852e48c3d1a3d3fdbcb0.jpg)](https://www.freelug.org/IMG/jpg/dsc02404.jpg)
+[![](/media/archive/2020/c891852e48c3d1a3d3fdbcb0.webp)](https://www.freelug.org/IMG/jpg/dsc02404.jpg)
 
 **Aperçu de la ville**
 
-[![](/media/archive/3850bfe0a888c0be3216ab96.jpg)](https://www.freelug.org/IMG/jpg/dsc02419.jpg)
+[![](/media/archive/2020/3850bfe0a888c0be3216ab96.webp)](https://www.freelug.org/IMG/jpg/dsc02419.jpg)
 
 **Aperçu de la campagne**
 
 Sur un peu plus de 2 m, la collection de sets espace de Nicolas et deux MOC de son voisin ne passent pas inaperçus.
 
-[![](/media/archive/4816678af332a9ba7ab88143.jpg)](https://www.freelug.org/IMG/jpg/dsc02421.jpg)
+[![](/media/archive/2020/4816678af332a9ba7ab88143.webp)](https://www.freelug.org/IMG/jpg/dsc02421.jpg)
 
 **Le coin Space classique et moins classique !**
 
-[![](/media/archive/2ab2e287bf51d252ce47c8c8.jpg)](https://www.freelug.org/IMG/jpg/dsc02438.jpg)
+[![](/media/archive/2020/2ab2e287bf51d252ce47c8c8.webp)](https://www.freelug.org/IMG/jpg/dsc02438.jpg)
 
 **Autre aperçu du coin Space**
 
 Sur les derniers mètres, la zone d’exposition des créations présente : Notre-Dame (avec sa toiture !), un bâtiment emblématique local (La Grande Maison), le logo de la ville d’accueil, tous de Laurent ainsi qu’[un monastère et sa chapelle (présenté par son créateur Nicolas)](https://forum.freelug.org/viewtopic.php?t=174).
 
-[![](/media/archive/ed365d149ac4d9d539f98822.jpg)](https://www.freelug.org/IMG/jpg/grdmaison_20200307_121240.jpg)
+[![](/media/archive/2020/ed365d149ac4d9d539f98822.webp)](https://www.freelug.org/IMG/jpg/grdmaison_20200307_121240.jpg)
 
 **La Grande Maison de Bures sur Yvette**
 
 Et pour animer l’ensemble, le train de marchandises 7939 tourne tout autour, sur une voie construite au ras du précipice que constitue le bord des tables.
 
-[![](/media/archive/e0c7e73596820fbea4c978c5.jpg)](https://www.freelug.org/IMG/jpg/vuegal_dsc_0463.jpg)
+[![](/media/archive/2020/e0c7e73596820fbea4c978c5.webp)](https://www.freelug.org/IMG/jpg/vuegal_dsc_0463.jpg)
 
 **La vue panoramique**
 
 Nous terminons par le garnissage des vitrines avec des sets Architecture, Technic, Bionicle et Ideas ainsi que quelques petits MOC de véhicules et de monuments (réalisés par Laurent).
 
-[![](/media/archive/a99e5995ba973507b1241764.jpg)](https://www.freelug.org/IMG/jpg/vitrine-1_dsc_0456-r90.jpg)
+[![](/media/archive/2020/a99e5995ba973507b1241764.webp)](https://www.freelug.org/IMG/jpg/vitrine-1_dsc_0456-r90.jpg)
 
 **La vitrine des figurines articulées et du thème Architecture**
 
-[![](/media/archive/a937994d31a46f3fb3cb070e.jpg)](https://www.freelug.org/IMG/jpg/vitrine-2_20200307_121720-r90.jpg)
+[![](/media/archive/2020/a937994d31a46f3fb3cb070e.webp)](https://www.freelug.org/IMG/jpg/vitrine-2_20200307_121720-r90.jpg)
 
 **La vitrine du thème Ideas**
 
 La configuration des tables en rectangle et la voie de chemin de fer en boucle nous obligent à ramper sous les tables pour naviguer entre intérieur et extérieur. Mais des tapis d’évolution pour les tous petits permettent de ménager nos vieux os.
 
-[![](/media/archive/7f53205eae3d564d3b20867e.jpg)](https://www.freelug.org/IMG/jpg/tapis_img-20200308-wa0015.jpg)
+[![](/media/archive/2020/7f53205eae3d564d3b20867e.jpg)](https://www.freelug.org/IMG/jpg/tapis_img-20200308-wa0015.jpg)
 
 **Accès sous-marinier au centre des tables...**
 
@@ -118,11 +118,11 @@ Et pour finir, un grand merci au personnel de la ludothèque : organisation, an
 
 Le week-end s’achève avec une fréquentation de 270 visiteurs, essentiellement venus de la commune de Bures sur Yvette (75%).
 
-[![](/media/archive/91e7361f0361e98e760b752b.jpg)](https://www.freelug.org/IMG/jpg/monastere_dsc02361.jpg)
+[![](/media/archive/2020/91e7361f0361e98e760b752b.webp)](https://www.freelug.org/IMG/jpg/monastere_dsc02361.jpg)
 
 **Le monastère**
 
-[![](/media/archive/41c1e5090a78cb7236454df9.jpg)](https://www.freelug.org/IMG/jpg/nddp_img_1111.jpg)
+[![](/media/archive/2020/41c1e5090a78cb7236454df9.webp)](https://www.freelug.org/IMG/jpg/nddp_img_1111.jpg)
 
 **Notre-Dame de Paris**
 

@@ -17,11 +17,11 @@ Nous avons participé pour la 1ère fois au salon de la maquette de L’UNION qu
 Notre stand FreeLUG était composé d’un diorama City avec trains, maisons, port, zone en construction, aéroport et autres bizarreries puis d’une partie classic space pour les plus nostalgiques.  
 Après quelques heures de mise en place, nous voilà prêt pour démarrer le week end et l’accueil des 1ères questions des enfants et des parents.
 
-[![](/media/archive/0b719b39a0e2fdfaf0cef275.jpg)](https://www.freelug.org/IMG/jpg/Expo-Union-02.jpg)
+[![](/media/archive/2015/0b719b39a0e2fdfaf0cef275.jpg)](https://www.freelug.org/IMG/jpg/Expo-Union-02.jpg)
 
 **Vue panoramique**
 
-[![](/media/archive/77d8cd013c9e3b4e2e0aad86.jpg)](https://www.freelug.org/IMG/jpg/Expo-Union-03.jpg)
+[![](/media/archive/2015/77d8cd013c9e3b4e2e0aad86.jpg)](https://www.freelug.org/IMG/jpg/Expo-Union-03.jpg)
 
 **Space classic**
 
@@ -29,7 +29,7 @@ Malgré un temps capricieux, il y a eu pas mal de monde tout au long du week-end
 Ce week-end, nous a permis d’échanger avec enfants et parents, passionnés et novices, partager des moments avec nos camarades maquettistes et modélistes ainsi que replonger certains adultes dans l’envie de refaire du LEGO.  
 A l’issue de leur visite, les visiteurs pouvaient voter pour leur stand préféré. A la fin du salon, nous avons eu la surprise et la joie de recevoir le 3ème prix du stand préféré.
 
-[![](/media/archive/b1b3100d428180f409ec4c0a.jpg)](https://www.freelug.org/IMG/jpg/Expo-Union-01.jpg)
+[![](/media/archive/2015/b1b3100d428180f409ec4c0a.jpg)](https://www.freelug.org/IMG/jpg/Expo-Union-01.jpg)
 
 **La fine équipe ;-)**
 

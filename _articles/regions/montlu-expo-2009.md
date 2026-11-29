@@ -19,7 +19,7 @@ Après la prise de contact et la recherche de l’emplacement pour le stand Free
 
 Après 3h et demi de "travail" acharné, un joli petit réseau a pris forme. L’emplacement est idéal. On est visible de la buvette, à l’autre bout du hall puisque en bout d’une allée. L’éolienne, de par sa hauteur, a bien servi à attirer l’oeil des visiteurs. Elle a aussi fourni le courant aux trains 9V qui circulaient sur les rails. Enfin, c’était surtout dans les rêves de certains visiteurs imaginatifs...
 
-![](/media/archive/fd6f5fcfb6b0969b01f46cc8.jpg)
+![](/media/archive/2009/fd6f5fcfb6b0969b01f46cc8.webp)
 
 **Vue générale du stand freeLUG**
 
@@ -27,13 +27,13 @@ L’exposition se déroule sans problème, le stand est très bien accueilli par
 
 Comme nous étions trois personnes sur le stand, nous pouvions nous permettre quelques escapades. Et là, c’était fantastique. L’exposition était d’un grand niveau. Il y avait de très beaux réseaux de trains et de superbes maquettes. C’était un régal pour nos yeux. Du coup nous n’allions pas bien loin à chaque fois, et il a fallu quitter notre stand à plusieurs reprises afin de tout voir. De plus, on se rend compte que nous sommes connus, et très demandés pour d’autres expositions...
 
-![](/media/archive/56bd4fb7d877f7770ecfd1cb.jpg)
+![](/media/archive/2009/56bd4fb7d877f7770ecfd1cb.webp)
 
 **Quelques maquettes....**
 
 Le reste du week-end a connu quelques déraillements impressionnants. Jonathan et Pierre réunis se sont bien amusés. Sans pour autant les provoquer, de beaux arrêts resteront en mémoire. Le coup de la voiture postale, et celui de l’erreur d’aiguillage ! Même petit, et sans voie de triage, le réseau était très amusant.
 
-![](/media/archive/d8db6d552036c4e3c1309b53.jpg)
+![](/media/archive/2009/d8db6d552036c4e3c1309b53.webp)
 
 **Erreur d’aiguillage devant la coupe....**
 

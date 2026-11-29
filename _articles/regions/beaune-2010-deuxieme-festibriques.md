@@ -35,13 +35,13 @@ Pour ma deuxième participation à cette exposition consacrée uniquement à la 
 
 Merci à tous les organisateurs (comme ça je n’oublie personne :) ) pour l’accueil. Tout était impeccable. Un week-end passé dans la bonne humeur et la franche rigolade. Même la salle était réchauffée par l’ambiance.
 
-![](/media/archive/513181ea3b48037663f99a83.jpg)
+![](/media/archive/2010/513181ea3b48037663f99a83.webp)
 
 **La partie crèpes de Vendredi soir. Merci de m’avoir attendue.**
 
 Une très belle exposition qui donne envie de la refaire encore et encore. le cadre est fantastique. On sort de la salle et on est envahi par une ambiance médiévale et viticole. J’ai fait une balade matinale blanche très agréable autour des remparts de la très belle ville de Beaune (21).
 
-![](/media/archive/9b268f6af5f6f0902b82d018.jpg)
+![](/media/archive/2010/9b268f6af5f6f0902b82d018.webp)
 
 **Les remparts de Beaune.**
 
@@ -55,7 +55,7 @@ Nous avions improvisé un village fortifié avec trois "Médieval Market" de dif
 Nous avons aussi installé une plage pour permettre aux redoutables orcs de débarquer grâce à leur drakkar !  
 Heureusement, entre l’armée des Black Falcon de Fenix et mes soldats Fantasy Era, l’invasion de squelettes démoniaques a été évitée !
 
-[![](/media/archive/1bfef1e50a5559a1b74942e5.jpg)](https://www.freelug.org/IMG/jpg/P1310017.jpg)
+[![](/media/archive/2010/1bfef1e50a5559a1b74942e5.webp)](https://www.freelug.org/IMG/jpg/P1310017.jpg)
 
 Quéribus de le diorama Castle de Tribolego et Fenix
 
@@ -69,7 +69,7 @@ _Pierre/TriboLego_
 
 Pour ma première participation à Festibriques, j’ai amené mes deux modules City dans le style corner café. Ils n’en ont maintenant plus que le nom, puisque le bâtiment "Corner Café" a fait place à une nouvelle construction :
 
-[![](/media/archive/6db4c49a0a2d7ff228bf7195.jpg)](https://www.freelug.org/IMG/jpg/CC1.jpg)
+[![](/media/archive/2010/6db4c49a0a2d7ff228bf7195.webp)](https://www.freelug.org/IMG/jpg/CC1.jpg)
 
 **ModulesCC**
 
@@ -117,13 +117,13 @@ On espère tous à l’année prochaine.
 
 _Thierry_
 
-![](/media/archive/be8af9db771d3591c5bfe356.jpg)
+![](/media/archive/2010/be8af9db771d3591c5bfe356.webp)
 
 **Vintage\_TM**
 
 Layout vintage de Thierry et Eliane Meyer, dont la maintenance est assurée par Tom Meyer, qui émerveille petits par la simplicité des montages d’époque et grands parce que celà leur rappelle leur jeunesse.
 
-![](/media/archive/8a12b806d5896972c07db224.jpg)
+![](/media/archive/2010/8a12b806d5896972c07db224.webp)
 
 **Paul\_et\_Felix**
 
@@ -139,13 +139,13 @@ En tout cas, ce fut une super expérience humaine en terme de rencontre avec les
 
 _Daniel de la famille Stoeffler_
 
-![](/media/archive/38e24123f89be925cd581cd2.jpg)
+![](/media/archive/2010/38e24123f89be925cd581cd2.webp)
 
 **Harry\_Potter**
 
 Layout du monde de Harry Potter de Daniel et Clara Stoeffler avec Poudlard Express, saule cogneur, basilic grinçant et mosaique.
 
-![](/media/archive/6b28e315592e86aad8e3e0c2.jpg)
+![](/media/archive/2010/6b28e315592e86aad8e3e0c2.webp)
 
 **SW\_vs\_W40k**
 
@@ -165,7 +165,7 @@ Je viens mettre ma petite note personnelle sur ce week-end de folie.
 
 En effet, c’était ma première exposition ouverte au public (j’avais déjà fait un rassemblement avec les membres de SeTechnic à l’été 2009), ce fut donc une grande première. Beaucoup d’appréhension, de stress (à cause du train entre autres) mais au final du grand régal.
 
-![](/media/archive/5528c68db59bdb355f09231f.jpg)
+![](/media/archive/2010/5528c68db59bdb355f09231f.webp)
 
 **L’espace Technic de SeTechnic**
 

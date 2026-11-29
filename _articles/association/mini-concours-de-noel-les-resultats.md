@@ -29,13 +29,13 @@ Les participations sont présentées dans l’ordre de réception.
 
 La difficulté d’empiler les cadeaux quand il y en a trop et surtout de les cacher au fur et à mesure des années.
 
-[![](/media/archive/d312b8d299646c6590387656.jpg)](https://www.freelug.org/IMG/jpg/01-01_personnalise_.jpg)
+[![](/media/archive/2022/d312b8d299646c6590387656.webp)](https://www.freelug.org/IMG/jpg/01-01_personnalise_.jpg)
 
-[![](/media/archive/27a66b094b1cdbac755311d8.jpg)](https://www.freelug.org/IMG/jpg/01-02_personnalise_.jpg)
+[![](/media/archive/2022/27a66b094b1cdbac755311d8.webp)](https://www.freelug.org/IMG/jpg/01-02_personnalise_.jpg)
 
-[![](/media/archive/955da6b1e15e882848047216.jpg)](https://www.freelug.org/IMG/jpg/01-03_personnalise_.jpg)
+[![](/media/archive/2022/955da6b1e15e882848047216.webp)](https://www.freelug.org/IMG/jpg/01-03_personnalise_.jpg)
 
-[![](/media/archive/ee73bb7bb2fcfd74a4b12e93.jpg)](https://www.freelug.org/IMG/jpg/01-04_personnalise_.jpg)
+[![](/media/archive/2022/ee73bb7bb2fcfd74a4b12e93.webp)](https://www.freelug.org/IMG/jpg/01-04_personnalise_.jpg)
 
 **02 - Non Papa ! Pas çui-là !**
 
@@ -43,77 +43,77 @@ Rien de tel qu’une balade en forêt pour choisir son sapin en famille.
 Le père, le regard fou : « Celui-là fiston ! Regarde, IL est PAR-FAIT ! Il finira dans le salon ! ».  
 Le fils, suppliant : « Non Papa ! Pas çui-là, c’est un bébé sapin… tu vas quand-même pas le tuer ? Regarde il est encore avec sa maman ! ».
 
-[![](/media/archive/7270b3a6e8f242a7819acea3.jpg)](https://www.freelug.org/IMG/jpg/02-01_personnalise_-2.jpg)
+[![](/media/archive/2022/7270b3a6e8f242a7819acea3.webp)](https://www.freelug.org/IMG/jpg/02-01_personnalise_-2.jpg)
 
-![](/media/archive/7e9a2357549d23f8451d7e4f.jpg)
+![](/media/archive/2022/7e9a2357549d23f8451d7e4f.webp)
 
 **03 - Décoration du sapin**
 
 La décoration du sapin peut-être acrobatique, pendant que papa monte sur un meuble, sa fille reste sage au sol !
 
-[![](/media/archive/a81a60974e22d6ccf09f3463.jpg)](https://www.freelug.org/IMG/jpg/03-01_-_personnalise.jpg)
+[![](/media/archive/2022/a81a60974e22d6ccf09f3463.webp)](https://www.freelug.org/IMG/jpg/03-01_-_personnalise.jpg)
 
-[![](/media/archive/c024d1a7d280098e31cd07bd.jpg)](https://www.freelug.org/IMG/jpg/03-02_-_personnalise.jpg)
+[![](/media/archive/2022/c024d1a7d280098e31cd07bd.webp)](https://www.freelug.org/IMG/jpg/03-02_-_personnalise.jpg)
 
-[![](/media/archive/af1a65c87ca452e4ab9b2663.jpg)](https://www.freelug.org/IMG/jpg/03-03_-_personnalise.jpg)
+[![](/media/archive/2022/af1a65c87ca452e4ab9b2663.webp)](https://www.freelug.org/IMG/jpg/03-03_-_personnalise.jpg)
 
 **04 - Chargement du sapin !**
 
 Les préparatifs de Noël, c’est aussi l’achat et surtout le transport du sapin de Noël ! Est-ce que ça va rentrer dans le coffre ?
 
-[![](/media/archive/68b785feb57fae57603480d7.jpg)](https://www.freelug.org/IMG/jpg/04-01.jpg)
+[![](/media/archive/2022/68b785feb57fae57603480d7.webp)](https://www.freelug.org/IMG/jpg/04-01.jpg)
 
-[![](/media/archive/38685dfc53e4f1d8382e86a8.jpg)](https://www.freelug.org/IMG/jpg/04-02.jpg)
+[![](/media/archive/2022/38685dfc53e4f1d8382e86a8.webp)](https://www.freelug.org/IMG/jpg/04-02.jpg)
 
 **05 - Préparatif du festin de Noël !**
 
 Tandis que Madame s’affère à emballer les cadeaux de Noël, Monsieur prépare le festin de cette belle soirée pour toute la famille !
 
-[![](/media/archive/0b7674a802261611b4b832a1.jpg)](https://www.freelug.org/IMG/jpg/05-01_personnalise.jpg)
+[![](/media/archive/2022/0b7674a802261611b4b832a1.webp)](https://www.freelug.org/IMG/jpg/05-01_personnalise.jpg)
 
-[![](/media/archive/0b081f23fb2f3c142c539d2d.jpg)](https://www.freelug.org/IMG/jpg/05-02_personnalise.jpg)
+[![](/media/archive/2022/0b081f23fb2f3c142c539d2d.webp)](https://www.freelug.org/IMG/jpg/05-02_personnalise.jpg)
 
-[![](/media/archive/13792b07ba7ca204e98a4706.jpg)](https://www.freelug.org/IMG/jpg/05-03_personnalise.jpg)
+[![](/media/archive/2022/13792b07ba7ca204e98a4706.webp)](https://www.freelug.org/IMG/jpg/05-03_personnalise.jpg)
 
-[![](/media/archive/b423ffafd1b7caf58a15d091.jpg)](https://www.freelug.org/IMG/jpg/05-04_personnalise.jpg)
+[![](/media/archive/2022/b423ffafd1b7caf58a15d091.webp)](https://www.freelug.org/IMG/jpg/05-04_personnalise.jpg)
 
 **06 - On ne perd pas de temps !**
 
 Puisque nous sommes un peu en retard sur les cadeaux, le Père Noël a décidé de délocaliser la fabrique de jouets et d’installer des antennes locales un peu partout pour réduire les coûts de transport et les délais de livraison.
 
-[![](/media/archive/99f4e086cb9d44c03c7f0a2e.jpg)](https://www.freelug.org/IMG/jpg/06-01_personnalise_.jpg)
+[![](/media/archive/2022/99f4e086cb9d44c03c7f0a2e.webp)](https://www.freelug.org/IMG/jpg/06-01_personnalise_.jpg)
 
-[![](/media/archive/f03d781c9d3041cda5594509.jpg)](https://www.freelug.org/IMG/jpg/06-02_personnalise_.jpg)
+[![](/media/archive/2022/f03d781c9d3041cda5594509.webp)](https://www.freelug.org/IMG/jpg/06-02_personnalise_.jpg)
 
-[![](/media/archive/3efb00ec94f7a6bbcfc43c6d.jpg)](https://www.freelug.org/IMG/jpg/06-03_personnalise_.jpg)
+[![](/media/archive/2022/3efb00ec94f7a6bbcfc43c6d.webp)](https://www.freelug.org/IMG/jpg/06-03_personnalise_.jpg)
 
-[![](/media/archive/87a4214f9553d9634336a578.jpg)](https://www.freelug.org/IMG/jpg/06-04_personnalise_.jpg)
+[![](/media/archive/2022/87a4214f9553d9634336a578.webp)](https://www.freelug.org/IMG/jpg/06-04_personnalise_.jpg)
 
-[![](/media/archive/983fd968506974ea08405916.jpg)](https://www.freelug.org/IMG/jpg/06-05_personnalise_.jpg)
+[![](/media/archive/2022/983fd968506974ea08405916.webp)](https://www.freelug.org/IMG/jpg/06-05_personnalise_.jpg)
 
 **07 - Catwoman contre lutin Freeze**
 
 Fait reconnu, Noël ravive les esprits les plus givrés. A peine échappé d’Arkham, le lutin Freeze s’est mis en tête de jeter un froid sur Gotham City en congelant fissa tous les cadeaux sous le sapin. Mais Catwoman ne restera pas de glace quand il s’agit de défendre son territoire.
 
-[![](/media/archive/b76835fc7547af9385104ebb.jpg)](https://www.freelug.org/IMG/jpg/07-01.jpg)
+[![](/media/archive/2022/b76835fc7547af9385104ebb.webp)](https://www.freelug.org/IMG/jpg/07-01.jpg)
 
-[![](/media/archive/ed6ab3a65941c94cc59b4d47.jpg)](https://www.freelug.org/IMG/jpg/07-02.jpg)
+[![](/media/archive/2022/ed6ab3a65941c94cc59b4d47.webp)](https://www.freelug.org/IMG/jpg/07-02.jpg)
 
-[![](/media/archive/effc9487ac1f80283343f06e.jpg)](https://www.freelug.org/IMG/jpg/07-03.jpg)
+[![](/media/archive/2022/effc9487ac1f80283343f06e.webp)](https://www.freelug.org/IMG/jpg/07-03.jpg)
 
-[![](/media/archive/e3d29c4a6500511af9375803.jpg)](https://www.freelug.org/IMG/jpg/07-04.jpg)
+[![](/media/archive/2022/e3d29c4a6500511af9375803.webp)](https://www.freelug.org/IMG/jpg/07-04.jpg)
 
-[![](/media/archive/de3cbb0cfb16af3e1eb44547.jpg)](https://www.freelug.org/IMG/jpg/07-05.jpg)
+[![](/media/archive/2022/de3cbb0cfb16af3e1eb44547.webp)](https://www.freelug.org/IMG/jpg/07-05.jpg)
 
 **08 - Cadeau de Noël**
 
 Le plus beau des cadeaux de Noël c’est tout simplement le plaisir de la préparation des fêtes dans la bonne humeur, le sapin, les présents et le repas. Le tout avec un pull de Noël !!!
 
-[![](/media/archive/6cc277520d2b76943b0828c0.jpg)](https://www.freelug.org/IMG/jpg/08-01_personnalise_.jpg)
+[![](/media/archive/2022/6cc277520d2b76943b0828c0.webp)](https://www.freelug.org/IMG/jpg/08-01_personnalise_.jpg)
 
-[![](/media/archive/d284983503ee79b19bbbb416.jpg)](https://www.freelug.org/IMG/jpg/08-02_personnalise_.jpg)
+[![](/media/archive/2022/d284983503ee79b19bbbb416.webp)](https://www.freelug.org/IMG/jpg/08-02_personnalise_.jpg)
 
-[![](/media/archive/e61ccd71637e5c5e1fed06e1.jpg)](https://www.freelug.org/IMG/jpg/08-03_personnalise_.jpg)
+[![](/media/archive/2022/e61ccd71637e5c5e1fed06e1.webp)](https://www.freelug.org/IMG/jpg/08-03_personnalise_.jpg)
 
 **09 - La barbe ! Quel choix...**
 
@@ -121,15 +121,15 @@ Pour bien préparer Noël, le père Noël se rend chez sa barbière attitrée af
 Celle-ci, avec son côté rock, a choisi un sapin plutôt piquant pour célébrer l’événement.  
 Il ne reste plus qu’à faire le bon choix : blanche, grise, rousse, courte ou longue...
 
-[![](/media/archive/dd6be562f61ec179caffb932.jpg)](https://www.freelug.org/IMG/jpg/09-01_personnalise_.jpg)
+[![](/media/archive/2022/dd6be562f61ec179caffb932.webp)](https://www.freelug.org/IMG/jpg/09-01_personnalise_.jpg)
 
-[![](/media/archive/46a10c21c01070eac8826527.jpg)](https://www.freelug.org/IMG/jpg/09-02_personnalise_.jpg)
+[![](/media/archive/2022/46a10c21c01070eac8826527.webp)](https://www.freelug.org/IMG/jpg/09-02_personnalise_.jpg)
 
-[![](/media/archive/7dfc911b7e301a3e8c763852.jpg)](https://www.freelug.org/IMG/jpg/09-03_personnalise_.jpg)
+[![](/media/archive/2022/7dfc911b7e301a3e8c763852.webp)](https://www.freelug.org/IMG/jpg/09-03_personnalise_.jpg)
 
-[![](/media/archive/b4134811f55d9c1d940d5d13.jpg)](https://www.freelug.org/IMG/jpg/09-04_personnalise_.jpg)
+[![](/media/archive/2022/b4134811f55d9c1d940d5d13.webp)](https://www.freelug.org/IMG/jpg/09-04_personnalise_.jpg)
 
-[![](/media/archive/f316ad6a87369ad6c73035be.jpg)](https://www.freelug.org/IMG/jpg/09-05_personnalise_.jpg)
+[![](/media/archive/2022/f316ad6a87369ad6c73035be.webp)](https://www.freelug.org/IMG/jpg/09-05_personnalise_.jpg)
 
 * * *
 

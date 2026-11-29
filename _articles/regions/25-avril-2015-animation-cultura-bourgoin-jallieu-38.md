@@ -13,7 +13,7 @@ source_url: "https://www.freelug.org/spip.php?article2057"
 
 A quelques semaines de la mise en pré-vente des entrées chez [Cultura](http://www.cultura.com/les-magasins/cultura-bourgoin-jallieu.html), [Briqu’Expo](http://briquexpodiemoz.com/) continue sa promotion en assurant l’animation dans le magasin à l’occasion du mois des enfants.
 
-![](/media/archive/c114dbfdc9d9c4284fa5a189.jpg)
+![](/media/archive/2015/c114dbfdc9d9c4284fa5a189.webp)
 
 **BRIQU’Expo Diemoz à l’honneur chez Cultura**
 
@@ -21,28 +21,28 @@ A cette occasion, de nombreuses animations étaient proposées :
 
 Dès l’entrée dans le magasin, les visiteurs pouvaient apercevoir un petit diorama mettant en scène Simpsons, Super héros, train, City et une superbe mise en scène Ghostbusters !
 
-[![](/media/archive/9bd9ba0792b6b9b3715d72cb.jpg)](https://www.freelug.org/IMG/jpg/20150425_110454_resized_1-2.jpg)
+[![](/media/archive/2015/9bd9ba0792b6b9b3715d72cb.webp)](https://www.freelug.org/IMG/jpg/20150425_110454_resized_1-2.jpg)
 
 **Les Ghostbusters**
 
-![](/media/archive/e825d353d39a170802bfcc16.jpg)
+![](/media/archive/2015/e825d353d39a170802bfcc16.webp)
 
 **Bibendum version Maxifig**
 
-[![](/media/archive/40c5d6cebff4c8c6a360e1f8.jpg)](https://www.freelug.org/IMG/jpg/20150425_110541_resized.jpg)
+[![](/media/archive/2015/40c5d6cebff4c8c6a360e1f8.webp)](https://www.freelug.org/IMG/jpg/20150425_110541_resized.jpg)
 
 **Les Simpsons**
 
 A l’autre bout du magasin, la vitrine Girly était toujours présente, avec des gammes plutôt destinées à un public féminin : Château de la Reine des Neiges, Friends, Elves, et quelques Mocs bien colorées mis en valeur par un joli fond brickbuildé !
 
-[![](/media/archive/99e371118d73c9fb811f3dbb.jpg)](https://www.freelug.org/IMG/jpg/IMG_6720-2.jpg)
+[![](/media/archive/2015/99e371118d73c9fb811f3dbb.webp)](https://www.freelug.org/IMG/jpg/IMG_6720-2.jpg)
 
 **Vitrine Girly**
 
 Bien sûr, les enfants pouvaient jouer autours des briques, avec :  
 **–** un stand de briques destiné à de la construction libre
 
-[![](/media/archive/9909025fbb5d352dd8e5bc50.jpg)](https://www.freelug.org/IMG/jpg/20150425_115631_resized.jpg)
+[![](/media/archive/2015/9909025fbb5d352dd8e5bc50.webp)](https://www.freelug.org/IMG/jpg/20150425_115631_resized.jpg)
 
 **Atelier construction**
 

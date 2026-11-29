@@ -15,6 +15,6 @@ Après Rennes en 2003, Grenoble en 2004, Reims en 2005, Toulouse en 2006, St Vic
 
 Cette rencontre est ouverte à tous les passionnés de LEGO, c’est l’occasion de se retrouver, de se rencontrer, de partager durant un week-end notre passion.
 
-[![](/media/archive/1284b447d45aa4760ecd01f9.png)](http://ref.freelug.org/)
+[![](/media/archive/2009/1284b447d45aa4760ecd01f9.png)](http://ref.freelug.org/)
 
 Pour de plus amples de détails, consultez le site dédié à la rencontre, [http://ref.freelug.org/](http://ref.freelug.org/). Il sera régulièrement mis à jour en fonction de l’avancement de la préparation.

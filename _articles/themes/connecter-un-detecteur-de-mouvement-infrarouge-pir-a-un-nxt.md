@@ -16,7 +16,7 @@ Principalement utilisés dans les systèmes d’alarme, les capteurs PIR peuvent
 
 ## Le kit parallax "PIR Sensor"
 
-![](/media/archive/e491cd97a7618e6fdc9bacc8.jpg)
+![](/media/archive/2009/e491cd97a7618e6fdc9bacc8.webp)
 
 Le kit **"PIR Sensor (#555-28027)"** de [**Parallax**](http://www.parallax.com/) se présente sous la forme d’un module déjà intégré. Ce module détecte avec une portée de 6 mètres des mouvements d’humains (par extension, d’animaux à sang chaud). Il délivre une information binaire (0 ou 1).
 
@@ -27,13 +27,13 @@ Le kit **"PIR Sensor (#555-28027)"** de [**Parallax**](http://www.parallax.com/)
 
 Voici le manuel :
 
-[![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/PIRsensor.pdf "PDF - 92.4 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/PIRsensor.pdf "PDF - 92.4 kio")
 
 **PIR Sensor (#555-28027)**
 
 ## Schéma de connexion au NXT
 
-![](/media/archive/4bf53e47630c1a344bc1af22.png)
+![](/media/archive/2009/4bf53e47630c1a344bc1af22.png)
 
 **Connexion NXT-PIR**
 
@@ -58,19 +58,19 @@ Les capteurs PIR (Passive Infra-Red) sont aussi appelés pyroélectriques. Ils s
 
 Ainsi, les capteurs sont généralement calibrés pour être sensibles de 8 à 12 µm. Les électrons du substrat capteur sont bombardés par les infrarouges, l’agitation résultante est détectée, amplifiée, puis mise en forme.
 
-![](/media/archive/d64b84864b60c5d454e4248f.gif)
+![](/media/archive/2009/d64b84864b60c5d454e4248f.gif)
 
 Afin d’être sensible au mouvement, et pas à la variation de température du sol entre le jour et la nuit, ou celle de murs réchauffés par le soleil, l’électronique associée cherche les variations rapides de température. Notez que les vitres sont d’excellents isolants aux infrarouges (effet "serre"), et donc on ne peut détecter un mouvement au delà d’une vitre.
 
-![](/media/archive/4405b3448c0c5ce8d24e6d4b.jpg)
+![](/media/archive/2009/4405b3448c0c5ce8d24e6d4b.webp)
 
 Afin d’être sensible sur un angle de détection le plus vaste possible, on utilise une lentille de Fresnel qui permet de focaliser les infrarouges vers le substrat capteur.
 
-![](/media/archive/d79bcc6a85585edc179ee41e.jpg)
+![](/media/archive/2009/d79bcc6a85585edc179ee41e.webp)
 
 En "rayant" différemment certaines zones de la lentille, on peut les discriminer, et donc détecter des variations d’illumination, et donc du mouvement. CQFD.
 
-![](/media/archive/7e80052a2b3e76518c03b9a0.jpg)
+![](/media/archive/2009/7e80052a2b3e76518c03b9a0.webp)
 
 Pour aller plus loin, [des composants afin de régler les temps de réaction du capteur (en anglais).](http://www.neufeld.newton.ks.us/electronics/?p=208)
 

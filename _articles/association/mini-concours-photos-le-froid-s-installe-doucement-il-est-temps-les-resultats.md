@@ -30,74 +30,74 @@ Les participations sont présentées dans l’ordre de réception.
 
 **01 - Carl R. - Il est temps de rentrer**
 
-[![](/media/archive/c16b6835639fd3dea1b83bc7.jpg)](https://www.freelug.org/IMG/jpg/01-01_personnalise_-2.jpg)
+[![](/media/archive/2022/c16b6835639fd3dea1b83bc7.webp)](https://www.freelug.org/IMG/jpg/01-01_personnalise_-2.jpg)
 
 * * *
 
 **02 - Gaultier O.-G. - Rennes à louer !**
 
-[![](/media/archive/88bff3f3ec610dfaf757acdd.jpg)](https://www.freelug.org/IMG/jpg/02-01_personnalise_-3.jpg)
+[![](/media/archive/2022/88bff3f3ec610dfaf757acdd.webp)](https://www.freelug.org/IMG/jpg/02-01_personnalise_-3.jpg)
 
 * * *
 
 **03 - Jean-Michel R. - Décadence Instagramée. #santa #blog #pasdenoel**
 
-[![](/media/archive/0011caea2592c3574afc83c5.jpg)](https://www.freelug.org/IMG/jpg/03-01_personnalise_-2.jpg)
+[![](/media/archive/2022/0011caea2592c3574afc83c5.webp)](https://www.freelug.org/IMG/jpg/03-01_personnalise_-2.jpg)
 
 * * *
 
 **04 - Mathieu W. - J’en ai marre de chercher les droïdes, je change de métier !**
 
-[![](/media/archive/e491b70cfde4e8cdb217d86e.jpg)](https://www.freelug.org/IMG/jpg/04-01_personnalise_.jpg)
+[![](/media/archive/2022/e491b70cfde4e8cdb217d86e.webp)](https://www.freelug.org/IMG/jpg/04-01_personnalise_.jpg)
 
 * * *
 
 **05 - Xavier D. - Le Père Noël va être en retard... il court après son bonnet ! Fichu lutin !**
 
-[![](/media/archive/aa75330bb7ed1aaf2dd06621.jpg)](https://www.freelug.org/IMG/jpg/05-01_personnalise_.jpg)
+[![](/media/archive/2022/aa75330bb7ed1aaf2dd06621.webp)](https://www.freelug.org/IMG/jpg/05-01_personnalise_.jpg)
 
 * * *
 
 **06 - Stéphane B. - Scandale révélé ! Le Pole Dance est la passion secrète du Père Noël !**
 
-[![](/media/archive/71b20357284ed1d220d2422a.jpg)](https://www.freelug.org/IMG/jpg/06-01.jpg)
+[![](/media/archive/2022/71b20357284ed1d220d2422a.webp)](https://www.freelug.org/IMG/jpg/06-01.jpg)
 
 * * *
 
 **07 - Rémi L. - Le Père Noël ne passera pas cette année (Citation de Vil Coyote)**
 
-[![](/media/archive/89010b259d79f3f475bd0994.jpg)](https://www.freelug.org/IMG/jpg/07-01_personnalise_.jpg)
+[![](/media/archive/2022/89010b259d79f3f475bd0994.webp)](https://www.freelug.org/IMG/jpg/07-01_personnalise_.jpg)
 
 * * *
 
 **08 - Céline D. - Entre vieux sages, tu te baladeras**
 
-[![](/media/archive/a470f69d1cce1b5ce241f6ca.jpg)](https://www.freelug.org/IMG/jpg/08-01.jpg)
+[![](/media/archive/2022/a470f69d1cce1b5ce241f6ca.webp)](https://www.freelug.org/IMG/jpg/08-01.jpg)
 
 * * *
 
 **09 - Eric P. - Aujourd’hui, je règle mes comptes avec les Playmobils !**
 
-[![](/media/archive/389b6b1eac170695298adcd1.jpg)](https://www.freelug.org/IMG/jpg/09-01_personnalise_-2.jpg)
+[![](/media/archive/2022/389b6b1eac170695298adcd1.webp)](https://www.freelug.org/IMG/jpg/09-01_personnalise_-2.jpg)
 
 * * *
 
 **10 - Erik A. - Le Père Noël s’offre un nouveau tatouage**
 
-[![](/media/archive/383b908a103fe6e4113f523e.jpg)](https://www.freelug.org/IMG/jpg/10-01.jpg)
+[![](/media/archive/2022/383b908a103fe6e4113f523e.webp)](https://www.freelug.org/IMG/jpg/10-01.jpg)
 
 * * *
 
 **11 - Laurent C. - Le froid s’installe doucement, il est temps... de prendre des forces**
 
-[![](/media/archive/cd4a8084f13f710518d2da90.jpg)](https://www.freelug.org/IMG/jpg/11-01.jpg)
+[![](/media/archive/2022/cd4a8084f13f710518d2da90.webp)](https://www.freelug.org/IMG/jpg/11-01.jpg)
 
 * * *
 
 Hors concours car hors délai :  
 **12 - Duy Hai D. - Ciel, mon pantalon !**
 
-[![](/media/archive/1dcc5f7ac5d8261b687d6ad9.jpg)](https://www.freelug.org/IMG/jpg/12-01_personnalise_.jpg)
+[![](/media/archive/2022/1dcc5f7ac5d8261b687d6ad9.webp)](https://www.freelug.org/IMG/jpg/12-01_personnalise_.jpg)
 
 * * *
 

@@ -25,13 +25,13 @@ En route ! Tchou, Tchou ! Euh... Pardon ! Piiimp, Puuump, Pimp !
 
 Oui, tel est bien le leitmotiv des traineux 9 volts. Les fans de 12 volts qui les ont précédés dans le trépas pourront leur témoigner de la vie quotidienne dans l’au-delà, faite de matériels à bout de souffle et de brocantes laborieuses ;-)
 
-![](/media/archive/e44770d7c470783726e5ad44.jpg)
+![](/media/archive/2008/e44770d7c470783726e5ad44.webp)
 
 **Rest In Peace**
 
 Plutôt que de prendre le maquis et se constituer des stocks faramineux de moteurs et de rails métallisés, ne serait-il pas plus judicieux de commencer à aborder le train LEGO sous un angle nouveau ? Celui d’une technologie certes plus contraignante et moins réaliste, mais toute aussi ludique, dotée d’un très fort potentiel et sensiblement moins chère que les précédentes.
 
-![](/media/archive/b5a857a2a6f2c0b698b8390e.jpg)
+![](/media/archive/2008/b5a857a2a6f2c0b698b8390e.webp)
 
 **Télécommande RC**
 
@@ -41,7 +41,7 @@ Cessons de nous lamenter sur le retour du train à piles ! Approfondissons plut
 
 ## Que faire avec ce &$#% de châssis RC ?!
 
-![](/media/archive/826206146522354382aa3bd1.jpg)
+![](/media/archive/2008/826206146522354382aa3bd1.webp)
 
 **Châssis RC**
 
@@ -51,11 +51,11 @@ Je possède plusieurs exemplaires du train de marchandises 7898, un superbe set 
 
 Alors, que faire avec ce &$#% de châssis RC ?! Personnellement, une...
 
-![](/media/archive/fa4d73dd70e452fb69130366.jpg)
+![](/media/archive/2008/fa4d73dd70e452fb69130366.webp)
 
 **CC 6524 RC - Vue 1**
 
-![](/media/archive/be6f7d6016148ed25fe2e2ac.jpg)
+![](/media/archive/2008/be6f7d6016148ed25fe2e2ac.webp)
 
 **CC 6524 RC - Vue 2**
 
@@ -63,7 +63,7 @@ Alors, que faire avec ce &$#% de châssis RC ?! Personnellement, une...
 
 La CC 6500 est ma locomotive électrique française préférée, celle des voyages en express de mon enfance durant les années 70/80 et des catalogues Jouef de mon Papa :-) J’ai les mirettes encore pleines des images de nos périples vers Panam (ah ! le Capitole) et dans le lyonnais, bien calés dans les fauteuils des voitures Grand Confort que tractait la CC 6500.
 
-![](/media/archive/a65ae87d32eb1ef291a1a522.jpg)
+![](/media/archive/2008/a65ae87d32eb1ef291a1a522.webp)
 
 **CC 6514 (Photo Roland BADOSA)**
 
@@ -77,7 +77,7 @@ Pour de plus amples informations sur cette fabuleuse locomotive, consultez donc 
 
 Domiciliée en Avignon, l’APCC 6570 oeuvre à la conservation de la locomotive n°6570 (troisième sous série, aux persiennes inox caractéristiques), un des derniers exemplaires de CC 6500 existants.
 
-![](/media/archive/f9e1217269264eee5df59ec6.jpg)
+![](/media/archive/2008/f9e1217269264eee5df59ec6.webp)
 
 **La CC 6570 au dépôt d’Avignon, le 03 Septembre 2005 (Photo APCC 6570)**
 
@@ -91,7 +91,7 @@ Je tiens à remercier l’APCC 6570 et son président Roland BADOSA - des passio
 
 [La BB 7200 créée par Alban « Banban » Nanty](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=152867) est à l’origine de mon désir de créer ma propre « locomotive d’exception ».
 
-![](/media/archive/41489e687300634bad696b41.jpg)
+![](/media/archive/2008/41489e687300634bad696b41.webp)
 
 **BB 7200 - Avec l’aimable autorisation d’Alban NANTY**
 
@@ -101,17 +101,17 @@ Je ne saurais vous témoigner ma stupéfaction et mon admiration lorsque j’ai 
 
 Afin de ne pas être trop influencé (on l’est toujours ;-)) par les choix de conception d’Alban, j’ai soigneusement évité de m’attarder sur son travail durant le mien. Et si nos philosophies créatives convergent, ma CC 6500 RC se démarque par des solutions souvent plus différentes qu’il n’y parait.
 
-![](/media/archive/91309173ef39cbf25bbdbd6c.jpg)
+![](/media/archive/2008/91309173ef39cbf25bbdbd6c.webp)
 
 **CC 6524 RC - Vue 3**
 
-![](/media/archive/cd10e9bdd0b862962548f99c.jpg)
+![](/media/archive/2008/cd10e9bdd0b862962548f99c.webp)
 
 **CC 6524 RC - Vue 4**
 
 Ce MOC n’est qu’une vision parmi d’autres de la CC 6500. Il recèle bon nombre d’approximations et de compromis, soit qu’ils furent ma volonté de focaliser tel ou tel détail, soit qu’ils furent imposés par l’architecture du châssis RC. Quant ce n’était pas le fruit de mes lacunes... :-)
 
-![](/media/archive/069729842bb52e865c646b0a.jpg)
+![](/media/archive/2008/069729842bb52e865c646b0a.webp)
 
 **CC 6524 RC - Vue 5**
 
@@ -123,8 +123,8 @@ _D’autres locomotives, voitures et wagons ont déjà fait l’objet de reprodu
 
 [Dans le deuxième volet de cet article, nous découvrirons les différentes étapes de la conception de cette CC 6500 RC](/articles/locomotive-cc-6500-rc-2eme-partie/), du prototype fait de vrac d’après des esquisses MLCAD jusqu’au modèle final ;-)
 
-![](/media/archive/7723c873afff926c82835b62.jpg)
+![](/media/archive/2008/7723c873afff926c82835b62.webp)
 
-![](/media/archive/1e7fb72dd798d83de03ea6f5.jpg)
+![](/media/archive/2008/1e7fb72dd798d83de03ea6f5.webp)
 
 **CC 6524 RC - Vue 6**

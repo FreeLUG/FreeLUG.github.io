@@ -36,21 +36,21 @@ Le salon occupe seulement la grande salle circulaire, qui fait tout de même 700
 
 Grâce à notre entente par internet nous avons encore pu présenter un joli petit réseau qui a beaucoup plu aux nombreux visiteurs. Certains que nous connaissons bien dans le coin nous ont rendu visite d’ailleurs : Patrick Jacob et sa femme, et Sylvain and Family.
 
-![](/media/archive/70bd49bd440fe39353a986cd.jpg)
+![](/media/archive/2011/70bd49bd440fe39353a986cd.webp)
 
 **Le stand avec une vue sur nos voisins.**
 
-![](/media/archive/ce2f4c429b1fe396f439520c.jpg)
+![](/media/archive/2011/ce2f4c429b1fe396f439520c.webp)
 
 **Sylvain’s family...**
 
 Le grand réservoir de Pierrick a fait sensation. J’espère que l’on pourra en présenter deux le prochain coup. Les immeubles de Jean-Yves sont vraiment magnifiques.
 
-![](/media/archive/d60e0644f95a5ab01f88dcc9.jpg)
+![](/media/archive/2011/d60e0644f95a5ab01f88dcc9.webp)
 
 **Le réservoir et sa mosïque OCTAN.**
 
-![](/media/archive/cb1f314b622aa867b2c35058.jpg)
+![](/media/archive/2011/cb1f314b622aa867b2c35058.webp)
 
 **Magnifique petite rue.**
 

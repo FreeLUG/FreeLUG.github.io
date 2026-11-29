@@ -15,7 +15,7 @@ Après avoir annoncé la sortie du livre de Jake McKee "Getting started with LEG
 
 La première impression est mitigée, en effet bien que le livre soit imprimé entièrement en couleur et sur un papier glacé de qualité, il ne fait qu’une centaine de page. On aurait souhaité qu’il soit plus épais. Toutefois cela reste satisfaisant pour un prix de 14$95.
 
-![](/media/archive/b5ac2bde3192ed70699d117f.jpg)
+![](/media/archive/2004/b5ac2bde3192ed70699d117f.webp)
 
 Après une premier "feuilletage", on découvre une grande richesse d’illustration et un texte clair sur 4 colonnes. Notons que le livre est destiné aux adultes mais aussi aux enfants (dès 12ans) et que, par conséquent, l’anglais utilisé reste simple et donc très accessible aux francophones ayant des bonnes notions d’anglais sans être parfaitement bilingues.
 
@@ -39,4 +39,4 @@ création
 
 Etant donné que c’est, à ma connaissance, le premier livre sur le sujet, je vous recommande l’[achat](http://www.amazon.fr/exec/obidos/ASIN/1593270062/qid%3D1081021207/171-0196445-5294604) de ce livre. Il m’a procuré beaucoup de plaisir aussi bien à la lecture que lors de la création du modèle phare :
 
-![](/media/archive/d2f8aec6057326e037e8a60f.jpg)
+![](/media/archive/2004/d2f8aec6057326e037e8a60f.webp)

@@ -14,4 +14,4 @@ source_url: "https://www.freelug.org/spip.php?article94"
 
 Voir l’image ci dessous !
 
-![](/media/archive/30ec521412fb851a08af2f14.gif)
+![](/media/archive/2003/30ec521412fb851a08af2f14.gif)

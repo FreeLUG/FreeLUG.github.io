@@ -29,7 +29,7 @@ Description de la piste :
 **–** la longueur de piste est de 5m  
 **–** les couloirs font environ 40cm de large (équivalent a la largeur d’une plaque 48x48)
 
-[![](/media/archive/434bbab5e5355e0fcdcde43e.jpg)](http://photos.freelug.org/galleries/concours/haies/BM2004.jpg)
+[![](/media/archive/2004/434bbab5e5355e0fcdcde43e.webp)](http://photos.freelug.org/galleries/concours/haies/BM2004.jpg)
 
 **Vue schématique de la piste.**
 

@@ -21,19 +21,19 @@ Commençons d’abord par une présentation de ces trois jeux :
 
 Le jeu Creator, qui contient 72 pièces LEGO®
 
-![](/media/archive/327c30585aacc347033ebe3b.jpg)
+![](/media/archive/2004/327c30585aacc347033ebe3b.webp)
 
 **Boîte Creator**
 
 Le jeu Racer qui lui en contient 100 !
 
-![](/media/archive/d852acbffcf4f516e566e969.jpg)
+![](/media/archive/2004/d852acbffcf4f516e566e969.webp)
 
 **Boîte Racer**
 
 Et le jeu Bionicle, qui lui s’adresse aux plus grands (à partir de 8 ans) et qui hélas ne comporte pas de modèle exclusif ou d’autre brique à ajouter à sa collection.
 
-![](/media/archive/e16e3becaac7bd0bcf5a699b.jpg)
+![](/media/archive/2004/e16e3becaac7bd0bcf5a699b.webp)
 
 **Boîte Bionicle**
 
@@ -41,7 +41,7 @@ Et le jeu Bionicle, qui lui s’adresse aux plus grands (à partir de 8 ans) et 
 
 **Contenu de la boîte**
 
-![](/media/archive/6c3d94d1640f5e09e837f03f.jpg)
+![](/media/archive/2004/6c3d94d1640f5e09e837f03f.webp)
 
 **Contenu de la boîte Creator**
 
@@ -56,13 +56,13 @@ Il comprend :
 
 **But du jeu**
 
-![](/media/archive/bc7e5cb79a33b20739221458.jpg)
+![](/media/archive/2004/bc7e5cb79a33b20739221458.webp)
 
 **But du jeu**
 
 Le but du jeu, vous l’aurez compris est de choisir une carte mission dans la famille sélectionnée par les joueurs pour le déroulement de la partie. Ensuite il faut faire son marché de pièces, en lançant le dé pour qu’il nous conduise vers des cases où l’on peut prendre une ou deux pièces, voir prendre des pièces aux autres joueurs. L’objectif est d’être le premier à terminer le montage de sa carte.
 
-![](/media/archive/43c60a587c3532b7f062a1c7.jpg)
+![](/media/archive/2004/43c60a587c3532b7f062a1c7.webp)
 
 **Construction d’un modèle**
 
@@ -76,7 +76,7 @@ Il constitue, à mon avis, un bon moyen d’intéresser petit à petit les plus 
 
 On pourra si on le souhaite introduire ses propres montages, à condition de disposer des pièces nécessaires et de prévoir que les 4 montages d’une même série de cartes, soient tous possibles sans que des pièces se chevauchent d’un montage à l’autre.
 
-![](/media/archive/23b0ec138c968124a3f8df7e.jpg)
+![](/media/archive/2004/23b0ec138c968124a3f8df7e.webp)
 
 **Fred en train de jouer**
 
@@ -88,7 +88,7 @@ Fred s’est bien amusé, mais en parfait expert d’assemblage de briques, il s
 
 Ce jeu s’adresse également aux enfants à partir de 5 ans et il peut se jouer de 2 à 4 joueurs.
 
-![](/media/archive/7d77edef64b7a6f9d0511d66.jpg)
+![](/media/archive/2004/7d77edef64b7a6f9d0511d66.webp)
 
 **Contenu de la boîte Racer**
 
@@ -104,7 +104,7 @@ Il comprend :
 
 Pour commencer le jeu, il est d’abord nécessaire de construire les voitures et les bonus de piste, ce qui occupe déjà un peu plus de 5 minutes.
 
-![](/media/archive/8d0b87d132fafa9050fcf782.jpg)
+![](/media/archive/2004/8d0b87d132fafa9050fcf782.webp)
 
 **Construction des Racers**
 
@@ -112,7 +112,7 @@ Une petite notice indique comment monter les voitures, même si Fred est obligé
 
 Il est bien sûr possible d’utiliser ses propres créations.
 
-![](/media/archive/237c20cad7afbabb3be57cb8.jpg)
+![](/media/archive/2004/237c20cad7afbabb3be57cb8.webp)
 
 **"Bonus" de piste**
 
@@ -126,7 +126,7 @@ Le cadran à aiguille permet d’indiquer le nombre de cases à parcourir. En ch
 
 La piste des stands comporte également un cadran à aiguille pour pénaliser ou améliorer les performances, en fonction des avaries ou des réparations effectuées.
 
-![](/media/archive/6bf646c5043ebe67b4d74eff.jpg)
+![](/media/archive/2004/6bf646c5043ebe67b4d74eff.webp)
 
 **Un des circuits**
 
@@ -138,7 +138,7 @@ Les joueurs auront également la possibilité d’utiliser leurs propres créati
 
 Si l’on fait abstraction de la séance de montage initiale, ce jeu est en fait plus orienté jeu de société que le jeu Creator. Il est plus ludique et sera un complément à l’univers de construction. Rien n’empèche les plus constructeurs dans l’âme d’utiliser des plaques de route LEGO® et d’élargir le nombre des participants pour le plaisir d’évoluer dans un univers plus détaillé.
 
-![](/media/archive/d5d7926cefc4d56200ed4628.jpg)
+![](/media/archive/2004/d5d7926cefc4d56200ed4628.webp)
 
 **Guest Star**
 
@@ -166,7 +166,7 @@ En détail, la boîte comporte :
 **–** 57 jetons maléfiques Rahi.  
 **–** le fameux "couvercle", temple de Makuta.
 
-![](/media/archive/b9fc48fe8fbebd9459846f90.jpg)
+![](/media/archive/2004/b9fc48fe8fbebd9459846f90.webp)
 
 **Contenu de la boîte Bionicle®**
 
@@ -192,7 +192,7 @@ J’avoue que ce n’est pas un jeu à démarrer tard le soir, après une dure j
 
 Bien sûr être un pro de l’univers Bionicle® est un plus, mais il faut surtout bien aimer les jeux de société pour en apprécier le concept, basé quand même plus sur la chance que sur la stratégie.
 
-![](/media/archive/5e3418acf1331675a54a36e4.jpg)
+![](/media/archive/2004/5e3418acf1331675a54a36e4.webp)
 
 **Fred a du mal avec les Bionicle®**
 

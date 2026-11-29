@@ -19,7 +19,7 @@ Pour pratiquer ce sport réservé à l’élite il faut :
 
 **Le but :** lancer son bolide sur les rails le plus vite possible et faire tomber le maximum de minifigs.
 
-![](/media/archive/1ce6a3fec119b386a7d6ecde.jpg)
+![](/media/archive/2009/1ce6a3fec119b386a7d6ecde.webp)
 
 **Bull-train sauvage**
 
@@ -27,7 +27,7 @@ Exemple de bull train sauvage à Miramas
 
 **Le réseau :**
 
-![](/media/archive/dae12fb8bc8f5f960c0aa78e.png)
+![](/media/archive/2009/dae12fb8bc8f5f960c0aa78e.png)
 
 **Réseau type de Bull-train**
 

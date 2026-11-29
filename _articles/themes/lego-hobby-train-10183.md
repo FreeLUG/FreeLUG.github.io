@@ -14,7 +14,7 @@ source_url: "https://www.freelug.org/spip.php?article582"
 
 Les fans l’attendent avec impatience. C’est avec plaisir que j’ai reçu en avant première le set 10183 - Hobby Train - et je vais vous faire partager mes premières impressions avant sa sortie officielle prévue pour le 19 Mars.
 
-![](/media/archive/d902131f976dcb107aac8745.jpg)
+![](/media/archive/2007/d902131f976dcb107aac8745.webp)
 
 **Introduction**
 
@@ -22,7 +22,7 @@ Vous allez devoir patienter encore quelques jours avant de pouvoir enfin command
 
 Les modèles ont été conçus par 10 fans de trains LEGO sélectionnés par TLC : Pierre Normandin (membre de FreeLUG), Steve Barile, Reinhard "Ben" Beneke, Ben Fleskes, Tim Gould, Chris Masi, James Mathis, Holger "HoMa" Matthes, Jeramy Spurgeon et Mike Walsh.
 
-![](/media/archive/14099eab63b7e3a91df57e4b.jpg)
+![](/media/archive/2007/14099eab63b7e3a91df57e4b.webp)
 
 Ils ont travaillé sur le projet depuis le printemps 2006, pour sélectionner d’abord une palette de pièces et ensuite pour créer un maximum de modèles possibles avec cette palette. Environ 80 modèles ont été créés, et 30 ont été retenus au final.
 
@@ -46,7 +46,7 @@ Vous ne serez pas dépaysés par la sélection de pièces si vous côtoyez LEGOF
 
 On trouve bien sûr des pièces plus spécifiques au train comme les essieux. On se réjouira de la présence des portes (pivotantes et coulissantes). Petite déception, l’absence de minifigs alors que celles-ci sont disponibles sur LEGOFactory !
 
-![](/media/archive/31e6c3e851d0137817d67717.jpg)
+![](/media/archive/2007/31e6c3e851d0137817d67717.webp)
 
 Une grande satisfaction au final pour moi, c’est de voir que dans cet assortiment de 1080 pièces, on ne trouve pas trop de pièces "peu utiles" comme les briques et plaques simples dont nos tiroirs regorgent déjà.
 
@@ -56,7 +56,7 @@ Parmi les petites pièces fortement appréciées des AFOLs, vous trouverez les [
 
 **Les modèles**
 
-![](/media/archive/79898c2694bfe96a05eaab97.jpg)
+![](/media/archive/2007/79898c2694bfe96a05eaab97.webp)
 
 Dans la boîte vous trouverez les instructions imprimées pour construire la locomotive "crocodile" [^1]. Les instructions pour les 29 autres modèles seront à télécharger au format LEGO Digital Designer (le logiciel de montage 3D de LEGO) sur le site LEGOFactory. A noter que LDD fait peau neuve et que vous pourrez télécharger la version 2.0.
 
@@ -64,7 +64,7 @@ Il va sans dire que les 30 modèles ne peuvent pas être construits tous à la f
 
 Pour la construction, je me suis d’abord intéressé à un wagon emportant en guise de fret un petite camionnette, le design me plaisant particulièrement. Les montages utilisés sont ingénieux, rendant la construction palpitante. Un véritable plaisir de voir enfin des sets utilisant des techniques de montage un peu extrêmes qui permettent de mieux détailler les modèles. C’est aussi un modèle complet en lui même comportant deux éléments distincts : wagon + camionnette.
 
-![](/media/archive/6aef4fce972d8ab760dcf935.jpg)
+![](/media/archive/2007/6aef4fce972d8ab760dcf935.webp)
 
 Note : Le set ne comportant pas de pneus, le créateur de ce modèle a joué le coup en utilisant les petites roues de trains qui font office de jantes : la camionnette est transportée dans l’attente de recevoir ses pneus ! Un très bel exemple de créativité qui repousse les limites.
 
@@ -84,7 +84,7 @@ Au point que je me suis dit : allons y, essayons de construire en plus la petit
 
 Maintenant que je m’étais familiarisé avec l’assortiment de pièces, j’ai décidé de construire mon propre modèle. J’ai pris une soirée pour faire une "nez cassé" (ces locos qui ont le pare-brise incliné vers le bas).
 
-![](/media/archive/16e3225dbe8afc738692d327.jpg)
+![](/media/archive/2007/16e3225dbe8afc738692d327.webp)
 
 Je ne suis pas très satisfait de mes dons de créateur :-D.
 
@@ -92,11 +92,11 @@ En tout cas, c’est très plaisant de pouvoir faire quelque chose aussi rapidem
 
 J’ai par la suite construit bien d’autre modèles proposés sans les épuiser tous et j’en suis sûr, vous les trouverez tous intéressants.
 
-![](/media/archive/ebf288e079e565945aef07e0.jpg)
+![](/media/archive/2007/ebf288e079e565945aef07e0.webp)
 
 Les connaisseurs y retrouveront le style des fans de trains LEGO reconnus comme James Mathis ou Reinhard Beneke et c’est déjà une belle promesse de satisfaction. Comme nous l’avons évoqué au début de cet article, ne passez pas à côté de la fabuleuse "crocodile". C’est un superbe modèle aussi bien à construire qu’à faire rouler sur votre réseau avec sa double articulation.
 
-![](/media/archive/7116651eab6efb215c0a6644.jpg)
+![](/media/archive/2007/7116651eab6efb215c0a6644.webp)
 
 **Conclusion**
 

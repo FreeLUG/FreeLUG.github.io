@@ -11,7 +11,7 @@ source_id: 2461
 source_url: "https://www.freelug.org/spip.php?article2461"
 ---
 
-![](/media/archive/36ef2f16c12400e905b716d4.jpg)
+![](/media/archive/2016/36ef2f16c12400e905b716d4.webp)
 
 **Salon International Emmaus**
 
@@ -21,67 +21,67 @@ Suite au partenariat mis en place dans le cadre de la Briqu’Expo Diemoz entre 
 
 Vendredi 14h00, tous les compagnons et bénévoles se donnent RDV à la communauté de Bourgoin Jallieu et montent dans le bus qui va les emmener Porte de la Vilette. Après une pause casse-croute et une longue route, nous arrivons enfin.
 
-[![](/media/archive/8be71ec1aa5707c434c4dec8.jpg)](https://www.freelug.org/IMG/jpg/IMG_8534.jpg)
+[![](/media/archive/2016/8be71ec1aa5707c434c4dec8.webp)](https://www.freelug.org/IMG/jpg/IMG_8534.jpg)
 
 **Petite pause casse-croûte sur l’autoroute**
 
 Bénévoles et compagnons sont prêts à se mettre au travail : il faut décharger les nombreux camions venant de toute l’Europe, installer les stands.
 
-[![](/media/archive/5478e8c3c457b5359c3c1d90.jpg)](https://www.freelug.org/IMG/jpg/IMG_8547.jpg)
+[![](/media/archive/2016/5478e8c3c457b5359c3c1d90.webp)](https://www.freelug.org/IMG/jpg/IMG_8547.jpg)
 
 **De nombreux camions à décharger**
 
 Le stand Lego sera intégré à l’allée des métiers, allée dans laquelle les compagnons feront la démonstration de leurs spécialités : sculpture sur aliments, réparation de téléphone, ébénisterie, valorisation de vieux sets et pièces LEGO, etc.
 
-[![](/media/archive/535320072006628a8f67ac9e.jpg)](https://www.freelug.org/IMG/jpg/IMG_8553.jpg)
+[![](/media/archive/2016/535320072006628a8f67ac9e.webp)](https://www.freelug.org/IMG/jpg/IMG_8553.jpg)
 
 **Chapiteau réservé à l’allée des métiers**
 
 Après plusieurs heures de travail acharné, les stands prennent forme :
 
-[![](/media/archive/6e0474b9461df03b5dbef06e.jpg)](https://www.freelug.org/IMG/jpg/IMG_8596.jpg)
+[![](/media/archive/2016/6e0474b9461df03b5dbef06e.webp)](https://www.freelug.org/IMG/jpg/IMG_8596.jpg)
 
 **Gilles en train de rassembler les sets qui seront à vendre**
 
 Mais aussi les stands de vente dans la grande salle ou dehors :
 
-[![](/media/archive/6ed89b24af5fbcf65d76961a.jpg)](https://www.freelug.org/IMG/jpg/IMG_8549.jpg)
+[![](/media/archive/2016/6ed89b24af5fbcf65d76961a.webp)](https://www.freelug.org/IMG/jpg/IMG_8549.jpg)
 
 **Vélo, produit phare du salon !**
 
-[![](/media/archive/029f9ac935c587c44d264881.jpg)](https://www.freelug.org/IMG/jpg/IMG_8563.jpg)
+[![](/media/archive/2016/029f9ac935c587c44d264881.webp)](https://www.freelug.org/IMG/jpg/IMG_8563.jpg)
 
 **Stand de tasses, beaucoup de tasses !**
 
 Mais ce genre de salon, c’est toujours de grands moments de partage, et le repas en est forcément un. Il fallait d’ailleurs de grandes tables pour accueillir tous les compagnons et bénévoles :
 
-[![](/media/archive/46147d3c9f20e10e0573c5dc.jpg)](https://www.freelug.org/IMG/jpg/IMG_8582.jpg)
+[![](/media/archive/2016/46147d3c9f20e10e0573c5dc.webp)](https://www.freelug.org/IMG/jpg/IMG_8582.jpg)
 
 **Une grande table pour tous les bénévoles et compagnons !**
 
 Enfin, le public arrive, nombreux, et sur notre stand, les animations peuvent commencer à côté de Gilles qui vend des sets reconstitués et du vrac à prix défiant toute concurrence !
 
-[![](/media/archive/e7984c32a76f9a1e9970f251.jpg)](https://www.freelug.org/IMG/jpg/salon_emmaus_2016_011.jpg)
+[![](/media/archive/2016/e7984c32a76f9a1e9970f251.webp)](https://www.freelug.org/IMG/jpg/salon_emmaus_2016_011.jpg)
 
 Une des animations proposées aux visiteurs : le tapis DUPLO
 
-[![](/media/archive/947c98d98bb2292eeea0f336.jpg)](https://www.freelug.org/IMG/jpg/salon_emmaus_2016_010.jpg)
+[![](/media/archive/2016/947c98d98bb2292eeea0f336.webp)](https://www.freelug.org/IMG/jpg/salon_emmaus_2016_010.jpg)
 
 Des officiels (représentants d’Emmaüs et de la Mairie de Paris) heureux de participer à l’[animation mosaïque](http://freelug.org/spip.php?article2235).
 
-[![](/media/archive/51f97de9de1d105e5d2d32ce.jpg)](https://www.freelug.org/IMG/jpg/salon_emmaus_2016_000.jpg)
+[![](/media/archive/2016/51f97de9de1d105e5d2d32ce.webp)](https://www.freelug.org/IMG/jpg/salon_emmaus_2016_000.jpg)
 
 Un visiteur un peu spécial, Thierry Kuhn, Président d’Emmaüs France.
 
 Les premiers losanges de la mosaïque :
 
-[![](/media/archive/2bddfbd8ccb336fa52c6b0bb.jpg)](https://www.freelug.org/IMG/jpg/salon_emmaus_2016_001B.jpg)
+[![](/media/archive/2016/2bddfbd8ccb336fa52c6b0bb.webp)](https://www.freelug.org/IMG/jpg/salon_emmaus_2016_001B.jpg)
 
-[![](/media/archive/39480fb2256a4dba1810f993.jpg)](https://www.freelug.org/IMG/jpg/salon_emmaus_2016_002.jpg)
+[![](/media/archive/2016/39480fb2256a4dba1810f993.webp)](https://www.freelug.org/IMG/jpg/salon_emmaus_2016_002.jpg)
 
 La mosaïque avance bien et vite.
 
-[![](/media/archive/01f7861521f7bb51f90ea56f.jpg)](https://www.freelug.org/IMG/jpg/salon_emmaus_2016_008.jpg)
+[![](/media/archive/2016/01f7861521f7bb51f90ea56f.webp)](https://www.freelug.org/IMG/jpg/salon_emmaus_2016_008.jpg)
 
 La mosaïque avec les participants - entre autres : Gilles (Lapin), Céline, Yannick, Francis
 

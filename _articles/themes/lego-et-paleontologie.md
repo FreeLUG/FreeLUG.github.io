@@ -22,7 +22,7 @@ Cependant le dinosaure est un animal "neuf" chez LEGO. Il apparaît seulement en
 
 **–** le brachiosaure (le lézard à bras - sans doute le plus grand dinosaure herbivore, plus grand encore que le fameux diplodocus),
 
-![](/media/archive/993790d991fdcbcdea78873c.jpg)
+![](/media/archive/2007/993790d991fdcbcdea78873c.webp)
 
 **–** le ptéranodon (aile sans dent - un des plus grands ptérosaures, reptiles volants),  
 **–** le tyrannosaure (T-rex - le lézard tyran étant le plus grand carnivore de son temps)  
@@ -42,7 +42,7 @@ Dans cette série, les dinosaures sont au format "System" et constitués d’une
 **–** un [ptéranodon](http://www.bricklink.com/catalogItem.asp?P=30478)  
 **–** et un [stégosaure](http://www.bricklink.com/catalogItem.asp?P=stegc01).
 
-![](/media/archive/17375c82ed27aeeed806cde9.gif)
+![](/media/archive/2007/17375c82ed27aeeed806cde9.gif)
 
 Ces éléments sont appréciés (ce sont les premiers disponibles en System) mais il faut reconnaître que leur intérêt pédagogique est très réduit. L’échelle avec les minifigs n’est d’ailleurs pas respectée. Heureusement nous n’aurons qu’une année à attendre pour voir apparaître la gamme "Dinosaurs".
 
@@ -54,7 +54,7 @@ Cette gamme se compose de quatre jeux de pièces différents, permettant de cons
 
 Le [6719](http://guide.lugnet.com/set/6719) :
 
-![](/media/archive/6a53253c22fe4a01e0d1af39.jpg)
+![](/media/archive/2007/6a53253c22fe4a01e0d1af39.webp)
 
 **–** Platéosaure (le lézard plat),  
 **–** Diplodocus,  
@@ -63,7 +63,7 @@ Le [6719](http://guide.lugnet.com/set/6719) :
 
 Le [6720](http://guide.lugnet.com/set/6720) :
 
-![](/media/archive/bbc649ddcf842011b413cb51.jpg)
+![](/media/archive/2007/bbc649ddcf842011b413cb51.webp)
 
 **–** Tyrannosaure,  
 **–** Parasaurolophus (typique avec sa crête derrière le crane) ,  
@@ -72,7 +72,7 @@ Le [6720](http://guide.lugnet.com/set/6720) :
 
 Le [6721](http://guide.lugnet.com/set/6721.9) :
 
-![](/media/archive/d77e0847c0e6c0ba81e310e5.jpg)
+![](/media/archive/2007/d77e0847c0e6c0ba81e310e5.webp)
 
 **–** Mosasaurus (lézard de la Meuse, reptile marin),  
 **–** Postosuchus (surnommé "crocodile qui court"),  
@@ -81,7 +81,7 @@ Le [6721](http://guide.lugnet.com/set/6721.9) :
 
 et le [6722](http://guide.lugnet.com/set/6722) (bêtes à cornes) :
 
-![](/media/archive/43cf589bceedd22676fb40ca.jpg)
+![](/media/archive/2007/43cf589bceedd22676fb40ca.webp)
 
 **–** Styracosaurus (avec de nombreuses cornes),  
 **–** Triceratops (bien connu),  
@@ -111,7 +111,7 @@ Ce corps existe en différentes couleurs et différentes décorations (pièces [
 
 Outre la gamme dinosaure, ces pièces servent aussi pour faire des [éléphants](http://www.peeron.com/inv/sets/7414-1?showpic=7050) , des [dewbacks](http://www.peeron.com/inv/sets/4501-1?showpic=6724) et [bogas](http://www.peeron.com/inv/sets/7255-1?showpic=4520) (créatures de l’univers Star Wars) et autres [monstres imaginaires](http://www.peeron.com/inv/sets/4797-1?showpic=585).
 
-![](/media/archive/b7b669b43e100541c66349f9.jpg)
+![](/media/archive/2007/b7b669b43e100541c66349f9.webp)
 
 Les "pattes" sont de deux types (40380c0x et 40382c0x), plus ou moins grandes, appairées.
 
@@ -130,23 +130,23 @@ Les têtes, au nombre de 4, sont les éléments les plus spécifiques de ces din
 
 Celle des grands herbivores est toute petite, c’est nécessaire pour respecter l’échelle avec le corps.
 
-![](/media/archive/9c950832344807c0c608250f.jpg)
+![](/media/archive/2007/9c950832344807c0c608250f.webp)
 
 Celle des bêtes à cornes est plus grande, pleine de trous pour y placer leurs appendices pointues.
 
-![](/media/archive/952027d6135a14c3a38b59ed.jpg)
+![](/media/archive/2007/952027d6135a14c3a38b59ed.webp)
 
 Les méchants carnivores profitent du choix entre deux gueules, dans les deux cas articulées et équipées de dents acérées et d’une langue... qui n’est pas sans rappeler la tête d’un crocodile ! La tête la plus allongée convient mieux aux reptiles, le tyrannosaure appréciant une gueule plus ramassée.
 
-![](/media/archive/bdaa81aed9929bf57ccd1777.jpg)
+![](/media/archive/2007/bdaa81aed9929bf57ccd1777.webp)
 
-![](/media/archive/7ab102d3c20cdc7c1e90b0df.jpg)
+![](/media/archive/2007/7ab102d3c20cdc7c1e90b0df.webp)
 
 En conclusion, cette gamme peut s’avérer être un bon support pour un exposé à l’école.
 
 Par contre, ne vous arrêtez pas sur [les versions "jeunes"](http://guide.lugnet.com/set/?q=7000_1%2C7001%2C7002%2C7003) de ces modèles qui sont pour le moins ratées.
 
-![](/media/archive/fae8361b367fcdb7fe8a7f94.jpg)
+![](/media/archive/2007/fae8361b367fcdb7fe8a7f94.webp)
 
 Comme nous l’avons déjà dit auparavant, LEGO a aussi surfé cette même année 2001, sur le film "Jurassic Park III".
 
@@ -163,7 +163,7 @@ Le ["Dino Head Attack" 1354](http://guide.lugnet.com/set/1354) permettra avec de
 
 C’est [la gamme la plus récente](http://www.peeron.com/inv/theme/LEGO/SYSTEM/Town/Dino_2010) sur le sujet.
 
-![](/media/archive/dad8339943f268010c05a869.jpg)
+![](/media/archive/2007/dad8339943f268010c05a869.webp)
 
 Au programme : velociraptor, tyrannosaure, ptéranodon et beaucoup d’action. Les éléments sont très spécifiques et ne sont pas réutilisés dans d’autres sets hors gamme. L’intérêt pédagogique est réduit à néant, les animaux étant stylisés à l’extrême méritant leur qualificatif de mutant.
 
@@ -171,7 +171,7 @@ Au programme : velociraptor, tyrannosaure, ptéranodon et beaucoup d’action. 
 
 En 1995, le [Control Center II](http://www.bricklink.com/catalogItemPic.asp?S=8485-1) présente en modèle alternatif un tyrannosaure qui n’est pas sans rappeler celui, tout récent (2007), équipé du nouveau système de motorisation "Power Function System" [4958](http://guide.lugnet.com/set/4958). Leur plus se situe bien sûr dans l’animation motorisée des modèles.
 
-![](/media/archive/1081e6689a795c3c8116a51c.jpg)
+![](/media/archive/2007/1081e6689a795c3c8116a51c.webp)
 
 Le set Designer "Prehistoric creatures" [4507](http://www.peeron.com/inv/sets/4507-1) est très intéressant aussi car il vous permet de reconstituer, en plus de l’indétrônable tyrannosaure, un ptéranodon, un diplodocus ou un stégosaure.
 
@@ -190,7 +190,7 @@ Pour être complet rappelons aussi ces produits confidentiels :
 
 Rien de parfait dans toutes ces gammes. Ma préférence va à la plus réaliste et qui offre le plus de possibilité, je veux parler de la gamme "Dinosaurs" qui malheureusement n’a pas rencontré de succès. La solution consiste très certainement à mélanger les éléments disponibles comme dans cette [re-création de l’univers de Jurassic Park](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=264180) par Eccohawk.
 
-[![](/media/archive/a57acf2aaa34dc636184231c.jpg)](https://www.freelug.org/IMG/jpg/bwjurassicpark1426.jpg)
+[![](/media/archive/2007/a57acf2aaa34dc636184231c.webp)](https://www.freelug.org/IMG/jpg/bwjurassicpark1426.jpg)
 
 ## Crédits photographiques
 

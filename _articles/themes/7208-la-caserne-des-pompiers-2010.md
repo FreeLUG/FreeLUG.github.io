@@ -24,13 +24,13 @@ Pour rappel, la première caserne des pompiers date de 1970 ([réf : 347](http:
 
 La face avant représente la caserne vue de face avec les véhicules en intervention et un encart pour montrer le nouvel accessoire : le filet pour amortir les chutes. La face arrière reprend la photo de la face avant et y ajoute des possibilités de jeu et une partie de la gamme pompier (bateau et 3 véhicules)
 
-[![](/media/archive/592c2faf5783d78b23926ffd.jpg)](https://www.freelug.org/IMG/jpg/boite-3.jpg)
+[![](/media/archive/2010/592c2faf5783d78b23926ffd.webp)](https://www.freelug.org/IMG/jpg/boite-3.jpg)
 
 ## Le contenu
 
 La boîte est composée de 9 sachets (dont 8 numérotés) et 4 notices, 2 plaques voie (16x16), 2 plaques de base (8x16) et une planche d’autocollants.
 
-[![](/media/archive/5f4e3b7a167868111603ea10.jpg)](https://www.freelug.org/IMG/jpg/sachet_notice.jpg)
+[![](/media/archive/2010/5f4e3b7a167868111603ea10.webp)](https://www.freelug.org/IMG/jpg/sachet_notice.jpg)
 
 Le montage s’effectue en 3 grandes étapes :  
 **–** La camionnette (1 sachet, notice 1)  
@@ -41,19 +41,19 @@ Le montage s’effectue en 3 grandes étapes :
 
 Le sachet N°1 se compose de 2 sachets : un pour les grosses pièces et un plus petit pour les petites pièces. Il contient aussi 1 minifig, le chat et un arbre.
 
-![](/media/archive/1da77fca51e3b0501461c6f7.jpg)
+![](/media/archive/2010/1da77fca51e3b0501461c6f7.webp)
 
 La camionnette est basée sur un classique châssis de voiture, mais dont le renfoncement habituellement utilisée pour la minifig est ici comblé par une plate de 2x4 bleue.
 
-![](/media/archive/53272dc934416d0d9a823516.jpg)
+![](/media/archive/2010/53272dc934416d0d9a823516.webp)
 
 Le montage se fait rapidement, sans difficulté, la notice étant très (trop) détaillée (22 étapes).
 
-![](/media/archive/ec54dc3eed938adc21b858ce.jpg)
+![](/media/archive/2010/ec54dc3eed938adc21b858ce.webp)
 
 La camionnette est fonctionnelle, pas mal équipée (3 rangements, extincteur, masque, hache, radio, oxygène), mais je ne la trouve pas particulièrement esthétique. A noter la présence d’un aileron qui aurait pu permettre de placer une échelle, mais étant en tile, rien ne peut être fixé dessus.
 
-![](/media/archive/adbfd182d70795432182f930.jpg)
+![](/media/archive/2010/adbfd182d70795432182f930.webp)
 
 ## Montage de la grande échelle
 
@@ -61,7 +61,7 @@ Le montage de la grande échelle se fait sur une notice (la N°2) mais avec 2 sa
 
 Ce modèle contient deux nouvelles pièces : une plate de 2x6 (en haut) qui permet de fixer l’échelle tout en permettant son coulissement et une plate de 2x6 particulière (en bas). Celle du bas est disponible en rouge (2 exemplaires) et en blanc (1 exemplaire).
 
-![](/media/archive/42bf9fc630d5ab6718241891.jpg)
+![](/media/archive/2010/42bf9fc630d5ab6718241891.webp)
 
 Le montage de la grande échelle se fait donc en 2 étapes sur la même notice :
 
@@ -70,17 +70,17 @@ Le montage de la grande échelle se fait donc en 2 étapes sur la même notice 
 
 Le châssis part d’une base symétrique en assemblage de plate puis se construit de l’arrière vers l’avant.
 
-[![](/media/archive/a9777aae87a41699bd456d51.jpg)](https://www.freelug.org/IMG/jpg/gr_echelle.jpg)
+[![](/media/archive/2010/a9777aae87a41699bd456d51.webp)](https://www.freelug.org/IMG/jpg/gr_echelle.jpg)
 
 C’est le sachet qui contient le plus de minifig (2). Le châssis est très robuste de par sa conception (assemblage de 3 niveaux de plate) et permet une cabine plus légère.
 
 L’assemblage se poursuit avec la cabine. La partie basse est rapidement assemblée (grande verrière) et laisse suffisamment de place pour mettre les deux minifigs. Le toit pivotant est astucieux et bien dissimulé une fois fermé. Il permet un accès rapide à l’intérieur sans démontage.
 
-![](/media/archive/beb8d9966c74bcad7dca8bb0.jpg)
+![](/media/archive/2010/beb8d9966c74bcad7dca8bb0.webp)
 
 Le montage se termine par la partie échelle pivotante qui a un aspect assez réaliste, dommage que l’échelle soit si courte, qu’elle pivote si peu (1/4 de tour de chaque coté) et que le camion ne possède pas de béquilles.
 
-![](/media/archive/91afada8f6e4ba2a95934855.jpg)
+![](/media/archive/2010/91afada8f6e4ba2a95934855.webp)
 
 ## Montage de la caserne
 
@@ -90,7 +90,7 @@ Ce modèle contient deux nouvelles pièces : une brique de 2x5x1 rainurée (à 
 
 photo
 
-![](/media/archive/5d23ffd14f9c2e9fe37d72dd.jpg)
+![](/media/archive/2010/5d23ffd14f9c2e9fe37d72dd.webp)
 
 Le montage se décompose en 5 parties (autant que de sachets, c’est bien fait, hein !) :
 
@@ -107,31 +107,31 @@ A noter que toutes les briques 2x2 de cette partie sont spécifiques :
 
 Le montage est simple et accessible au plus jeune. Petite nouveauté : l’utilisation des pare-brises comme verrière de toit. Inconvénient, elles ne sont que posées sur le toit et non pas fixées.
 
-![](/media/archive/3c01abda8796edab8a205c62.jpg)
+![](/media/archive/2010/3c01abda8796edab8a205c62.webp)
 
 Le montage du second garage est similaire au premier, il est simplement plus long et symétriquement opposé au premier.
 
-![](/media/archive/a8415992d4af80613795418c.jpg)
+![](/media/archive/2010/a8415992d4af80613795418c.webp)
 
 La partie centrale est vite montée. Elle est composée d’une porte, une vitre le toit et le filet.
 
-![](/media/archive/10c78a6de97d3d72fa541ba3.jpg)
+![](/media/archive/2010/10c78a6de97d3d72fa541ba3.webp)
 
 Le bâtiment principal est composé de deux niveaux (1 sachet par niveau). Le rez-de-chaussée est aménagé en accueil et le 1er étage en pièce de repos pour les pompiers (lit, TV). L’ensemble du bâtiment est très vitré (panel et portes) et comporte un accès (porte) par étage.
 
-![](/media/archive/bac5b0c30bd2c9ea46ae1c17.jpg)
+![](/media/archive/2010/bac5b0c30bd2c9ea46ae1c17.webp)
 
 Je n’avais jamais remarqué auparavant, la précision de la tile clavier, on peu y lire les lettres dessus.
 
 photo
 
-![](/media/archive/a3f69a7b1a6d5bc62aef9794.jpg)
+![](/media/archive/2010/a3f69a7b1a6d5bc62aef9794.webp)
 
 ## Conclusion
 
 _Nota :_ sur la photo ci-dessous, les autocollants ont été ajoutés par photomontage
 
-![](/media/archive/6737ba3b135666f835b68e65.jpg)
+![](/media/archive/2010/6737ba3b135666f835b68e65.webp)
 
 L’ensemble de la caserne a un design sympa et moderne, beaucoup de détails pour un set destiné aux enfants (écran plat, couchette, ordinateur, cafetière...) et peu d’autocollants. Depuis pas mal de modèles, les casernes possédaient une vigie, celle la n’en a pas, mais ça ne manque pas. A noter, la présence de 4 minifigs et d’un petit chat blanc. Bref, c’est un set que je recommande.
 
@@ -144,7 +144,7 @@ J’ai cependant quelques petites remarques :
 
 Les pièces en plus dans le set :
 
-![](/media/archive/4608c8e2ce01b13c16500a16.jpg)
+![](/media/archive/2010/4608c8e2ce01b13c16500a16.webp)
 
 -   4 slopes tr bleues
 -   4 slopes blanches
@@ -165,7 +165,7 @@ Les pièces en plus dans le set :
 
 La planche d’autocollant :
 
-[![](/media/archive/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/autocollant-3.zip "Zip - 1.2 Mio")
+[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/autocollant-3.zip "Zip - 1.2 Mio")
 
 **La planche d’autocollant**
 

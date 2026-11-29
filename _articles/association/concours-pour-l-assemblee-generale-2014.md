@@ -43,7 +43,7 @@ Pour cette seconde édition, suite à l’expérience de la première, nous intr
 
 Chaque construction sera "jugée" sur l’originalité et la qualité des détails, intérieurs et extérieurs.
 
-[![](/media/archive/802d9d1deecd2bcd734c8e3e.jpg)](https://www.freelug.org/IMG/jpg/IMG_1602.jpg)
+[![](/media/archive/2014/802d9d1deecd2bcd734c8e3e.webp)](https://www.freelug.org/IMG/jpg/IMG_1602.jpg)
 
 **Rue FreeLUG AG2012**
 

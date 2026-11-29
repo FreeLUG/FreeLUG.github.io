@@ -26,7 +26,7 @@ Dans cette optique il nous a paru évident, au sein du CA de FreeLUG, de dévelo
 
 C’est au cours du dernier Mondial de la Maquette et du Modèle Réduit de la porte de Versailles à Paris, que les premiers contacts ont été pris avec la FFMF. D’abord pour présenter notre association et puis ensuite aussi pour partager notre retour d’expérience sur les expositions auxquelles nous avons participé de concert avec d’autres activités de modélistes.
 
-![](/media/archive/ba9a388f8e8fc63da2b887c8.jpg)
+![](/media/archive/2004/ba9a388f8e8fc63da2b887c8.webp)
 
 **Les joyaux du modélisme ferroviaire**
 
@@ -38,7 +38,7 @@ L’idée de départ d’une affiliation de FreeLUG auprès de la FFMF a été d
 
 Je laisse donc la parole à Christian TOURSEL pour vous présenter ce qu’est la FFMF.
 
-![](/media/archive/5f3d916993c9a740c7af6595.jpg)
+![](/media/archive/2004/5f3d916993c9a740c7af6595.webp)
 
 **Christian TOURSEL - Président FFMF**
 
@@ -57,7 +57,7 @@ Le modéliste ferroviaire est aussi le gardien de la culture ferroviaire, et son
 
 Ce monde miniature, recréé sous vos yeux, pour vos yeux, s’anime, vit, se déplace, retrouve les rythmes de la vraie vie. La place de la gare s’emplit des étals du marché du jeudi matin. Le vieil autorail brinquebalant amène son lot de ménagères et de petits producteurs locaux, les bras chargés de sacs et de paquets.
 
-![](/media/archive/01ff098e7668349bd83094c4.jpg)
+![](/media/archive/2004/01ff098e7668349bd83094c4.webp)
 
 **Vue du réseau du GMC**
 
@@ -66,7 +66,7 @@ Ou alors, un tramway brillant vient prendre les passagers de l’étincelant TGV
 Tout est possible, et tout prend vie devant vos yeux : les trains s’animent, la lumière du jour décline, les cloches de l’église sonnent. Les personnages figés racontent mille histoires.  
 Tout cela, ce sont les modélistes ferroviaires qui l’ont créé, pour leur plaisir, mais aussi pour le plaisir de tous. De leurs doigts sort la magie de ce monde recomposé, aux couleurs si vraies, aux mouvements si réalistes, si bien que, spectateur, l’on cherche à retrouver un petit bout de son histoire, de ses souvenirs. Cette magie, ce sont les modélistes ferroviaires qui l’ont créée.
 
-![](/media/archive/17823ce725cf1505301067fb.jpg)
+![](/media/archive/2004/17823ce725cf1505301067fb.webp)
 
 **L’univers des trains LEGO®**
 
@@ -108,7 +108,7 @@ Si vous souhaitez, vous aussi adhérer, contactez moi, je vous expliquerai la ma
 
 N’hésitez pas à aller consulter le site de la [FFMF](http://www.ffmftrain.org/) notamment les pages concernant le calendrier des prochaines expositions et contactez nous si vous souhaitez prendre contact avec les organisateurs pour que nous puissions intervenir en votre faveur.
 
-![](/media/archive/d1f7f189e2f583df35878324.jpg)
+![](/media/archive/2004/d1f7f189e2f583df35878324.webp)
 
 **Expo d’Orléans**
 

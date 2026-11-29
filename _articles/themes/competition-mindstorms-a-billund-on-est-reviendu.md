@@ -18,39 +18,39 @@ Cinq de nos membres se sont rendus à la compétition Mindstorms organisée par 
 Toute aventure commençant par un voyage, nos 5 compères (Philo et Annie, Khan, Manu et JLB) prirent l’avion avec un plaisir évident.  
 En plus, Ô joie, Ô bonheur, c’est un avion Maersk !
 
-![](/media/archive/37e0e3e4ea8196423e363ca4.jpg)
+![](/media/archive/2005/37e0e3e4ea8196423e363ca4.webp)
 
 Après notre arrivée et un voyage en navette du parc LEGOland plus tard ... Là, le rêve commence, une belle navette au couleurs LEGO ! et avec un chauffeur avé la cravate avec des briques dessus.
 
-![](/media/archive/70b0010d8cceacd3efe5d124.jpg)
+![](/media/archive/2005/70b0010d8cceacd3efe5d124.webp)
 
 Il nous a fallu trouver de quoi nous restaurer (les ventres criaient famine \[petite voix dans le fond : FAMINE\] ). C’est là que nous nous sommes aperçus que Billund était une toute petite ville, il n’y avait plus grand chose d’ouvert à 22h. Heureusement, avec l’aide de quelques employées (le charme de Khan a encore fait des ravages :-)), nous avons réussi à trouver des pizzas. Elles furent accueillies comme il se doit (les pizzas, pas les employées :-)).
 
-![](/media/archive/67019e981db016caa79e0850.jpg)
+![](/media/archive/2005/67019e981db016caa79e0850.webp)
 
 Avant d’aller se coucher, certains firent du tourisme dans le village LEGOland et se mirent à rêver de briques géantes.
 
-![](/media/archive/a33d7652f45f3f369e67aa04.jpg)
+![](/media/archive/2005/a33d7652f45f3f369e67aa04.webp)
 
 ## Samedi matin : LEGOLAND
 
 La matinée du samedi étant libre, nous n’avons pu résister à une visite du parc LEGOland (ce fut la première fois pour certains).  
 De plus à cette heure matinale (10h) le parc était plutôt vide, on en a donc bien profité :
 
-![](/media/archive/1b47e356a72b2cfee7b66357.jpg)
+![](/media/archive/2005/1b47e356a72b2cfee7b66357.webp)
 
 Voici donc 5 grands gamins arpentant le parc et s’essayant à toutes les attractions. Certains en gardent des souvenirs renversant ...  
 Tu me fais tourner la tête ...
 
-![](/media/archive/30e57b740326513f43d6a972.jpg)
+![](/media/archive/2005/30e57b740326513f43d6a972.webp)
 
 D’autres des souvenirs humides ... Forcément, z’avait mis le "gros" au milieu, l’entrée dans l’eau a été envahissante, le canoë s’est vite rempli !
 
-[![](/media/archive/7dd75f2f7e324fa724a36f64.jpg)](https://www.freelug.org/IMG/jpg/PH2_Visite_parc_39.jpg)
+[![](/media/archive/2005/7dd75f2f7e324fa724a36f64.jpg)](https://www.freelug.org/IMG/jpg/PH2_Visite_parc_39.jpg)
 
 Mais quoi qu’il en soit, une bonne visite d’un parc LEGO ne peut se terminer sans le passage obligé au shop (et nos aventuriers n’attendaient que cela).
 
-![](/media/archive/c66cf94a2cff84851e93cf17.jpg)
+![](/media/archive/2005/c66cf94a2cff84851e93cf17.jpg)
 
 Vous pouvez suivre les escapades de nos aventuriers dans le parc [ici](http://gallery.freelug.org/Legoland)
 
@@ -78,7 +78,7 @@ Au niveau du temps de construction nous avions du samedi 16h jusqu’à dimanche
 
 Pour nous entraîner nous avions 2 tables d’essai, dont une isolée dans une piece, à se partager avec les autres équipes.
 
-![](/media/archive/c60b68f1ded991b89c044322.jpg)
+![](/media/archive/2005/c60b68f1ded991b89c044322.webp)
 
 **Construction**
 
@@ -88,27 +88,27 @@ Le travail jusque très tard dans la nuit (nous sommes partis nous coucher vers 
 
 Khan essaie de suivre (ou fait semblant) meuh non, je suivais :)
 
-![](/media/archive/2afbd92c092f759ed3f5cc38.jpg)
+![](/media/archive/2005/2afbd92c092f759ed3f5cc38.webp)
 
 Manu essaie de se transformer en cyborg (en s’alimentant de Chouchen)
 
-![](/media/archive/67bace1addb0f2c716bd2901.jpg)
+![](/media/archive/2005/67bace1addb0f2c716bd2901.webp)
 
 Philo cogite à fond en nous lançant des "Mecs" à tout bout de champ ("j’ai trouve Mec !" ou "Ca marche Mec !"). Il a même tenté un discours en allemand, très vite arrété en voyant nos têtes ébahies.
 
-![](/media/archive/88bb9163e857b073ae2fc853.jpg)
+![](/media/archive/2005/88bb9163e857b073ae2fc853.webp)
 
 JLB essaie de coder...
 
-![](/media/archive/8062079f95c1c8d01b08648d.jpg)
+![](/media/archive/2005/8062079f95c1c8d01b08648d.webp)
 
 ...Enfin lorsqu’il arrive à ouvrir les yeux... (notez le tuning de casquette :-))
 
-![](/media/archive/313aa5a8376db0ae8b6d3530.jpg)
+![](/media/archive/2005/313aa5a8376db0ae8b6d3530.webp)
 
 Quoiqu’il en soit, nous avions les plus beaux t-shirts. Merci à Manu pour cette belle réalisation.
 
-![](/media/archive/96de4f2fe2c54730f6e6a7e2.jpg)
+![](/media/archive/2005/96de4f2fe2c54730f6e6a7e2.webp)
 
 Après quelques heures de travail/test, nous arrivons à un résultat où notre robot est capable de rapporter 2 lots de boules. Nous déclarons que c’est suffisant, et nous allons nous coucher aux alentours de 4h du matin.
 
@@ -118,7 +118,7 @@ Quelques autres photos de la nuit de construction et du robot que nous avons fai
 
 si vous etes interessé par les programmes que nous avons ecris, voici les sources de ceux-ci :
 
-[![](/media/archive/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/programmes_billund2005.zip "Zip - 1.9 kio")
+[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/programmes_billund2005.zip "Zip - 1.9 kio")
 
 **Les programmes de notre robot**
 
@@ -132,30 +132,30 @@ Nous nous rendons ensuite de nouveau au parc LEGOland où se déroulera la comp�
 
 Pour faire moins égocentrique, il faut bien admettre que la Team Hassemplug (et Steve en tête) est quand même impressionnante par le fait qu’il arrive à faire des robots simples et efficaces dans un temps limité et avec un nombre de pièces limité. Malgré tout cela ce n’est tout de même pas eux qui ont remporté la coupe, mais l’équipe Italienne (ils avaient mis le paquet : 13 personnes) menée par les frères Ferrari.
 
-![](/media/archive/8c230e0155c54c4567045dde.jpg)
+![](/media/archive/2005/8c230e0155c54c4567045dde.webp)
 
 Heu philo reviens .. on a besoin de toi pour l’an prochain :-)
 
 **Les resultats**
 
-![](/media/archive/7dc2a535cef446e68a67e50b.jpg)
+![](/media/archive/2005/7dc2a535cef446e68a67e50b.webp)
 
 Et la tonne de photo est [ici](http://gallery.freelug.org/Concours01)
 
 En marge de la compétition a eu lieu un vote pour élire l’équipe la plus sympa du concours. FreeLUG n’a toujours pas gagné, mais c’est nos amis hollandais qui ont remporté très justement cette coupe.  
 Le coup des Frikandels a séduit du monde, et notre tactique de saoulage des autres avec le Chouchen a été très vite démasquée :)
 
-![](/media/archive/3bb179e826f42cd96090f42d.jpg)
+![](/media/archive/2005/3bb179e826f42cd96090f42d.webp)
 
 ## Epilogue
 
 Après la compétition Steve Hassemplug nous a sorti son fameux robot joueur de Puissance 4. C’est une construction impressionnante à voir fonctionner, et très difficile à battre. Philo s’y est essayé... sans succès. Le robot calcule près de 100 coups à l’avance !
 
-![](/media/archive/cf7842162e62939d195cc5b7.jpg)
+![](/media/archive/2005/cf7842162e62939d195cc5b7.webp)
 
 Un repas était organisé dans le restaurant du château dans le parc, pour clore ce we AFOLant. Cela nous a permis de faire, comme dans toute bonne compétition, un échange de T-shirt avec nos amis Hollandais (sauf Annie qui n’a pas réussi à faire rentrer un hollandais dans son petit T-shirt ;o). Et hop voilà des ch’tits francais en orange et des ch’tits hollandais en FreeLUG :-)
 
-![](/media/archive/615beb4e24cf1d7b7a0a4889.jpg)
+![](/media/archive/2005/615beb4e24cf1d7b7a0a4889.jpg)
 
 ## Conclusion
 

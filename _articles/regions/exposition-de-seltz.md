@@ -17,26 +17,26 @@ J’étais épaulé par deux nouveaux adhérents : **Philippe Chatin** et **Mar
 
 Voici quelques extraits, mais des [videos](http://sam.rotule.free.fr/seltz2004/page_01.htm) et des photos complémentaires sont disponibles sur [Freelug](http://photos.freelug.org/category.php?cat=43&expand=all) et [Brickshelf](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=70142).
 
-![](/media/archive/866cb4c5bd68f904183828e4.jpg)
+![](/media/archive/2004/866cb4c5bd68f904183828e4.webp)
 
 **Que de monde...**
 
-![](/media/archive/0a20424a004464abcafcb5b7.jpg)
+![](/media/archive/2004/0a20424a004464abcafcb5b7.webp)
 
 **Vue sur la ville...**
 
-![](/media/archive/7b6fc68e848f970aaf5abaa1.jpg)
+![](/media/archive/2004/7b6fc68e848f970aaf5abaa1.webp)
 
 **Démonstration convainquante de MLCAD par Marc Klein, au premier plan le semi-remorque de Philippe.**
 
-![](/media/archive/00a463bf4f44f1369b508446.jpg)
+![](/media/archive/2004/00a463bf4f44f1369b508446.webp)
 
 **Un powerpuller avec un moteur en étoile...Si si ! çà existe !**
 
-![](/media/archive/e1cfd80dff15ff6574970677.jpg)
+![](/media/archive/2004/e1cfd80dff15ff6574970677.webp)
 
 **3...2...1...Vraooouuummmm ! Alexandre (mon fils) surveille la ligne d’arrivée.**
 
-![](/media/archive/7f08682d94f57f23411efa39.jpg)
+![](/media/archive/2004/7f08682d94f57f23411efa39.webp)
 
 **Des modélistes convertis aux Moto-racers**

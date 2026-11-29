@@ -26,7 +26,7 @@ source_url: "https://www.freelug.org/spip.php?article2245"
 
 Les organisateurs de cette bourse aux jouets avaient pris contact avec FreeLUG lors de la dernière exposition à [Bourgoin Jallieu](/articles/exposition-a-bourgoin-jallieu-25-janvier-2015/) en Janvier 2015. Nous avions convenu de venir exposer nos créations et collection sur une journée lors d’une bourse aux jouets.
 
-![](/media/archive/042df24d2128897ccb8cf036.jpg)
+![](/media/archive/2016/042df24d2128897ccb8cf036.webp)
 
 **Bourse aux jouets Fontaines sur Saône**
 
@@ -34,7 +34,7 @@ Après plusieurs mois de préparatif, le grand jour arrive, et pour une modeste 
 
 Nous nous étions donnés rendez-vous le samedi en début d’après-midi, après une rapide visite au LEGO Store de Lyon, afin de préparer les tables.
 
-![](/media/archive/24e693c3adc95b6148e839ef.jpg)
+![](/media/archive/2016/24e693c3adc95b6148e839ef.webp)
 
 **Les tables sont prêtes**
 
@@ -42,27 +42,27 @@ Il faut dire que j’affectionne particulièrement ce genre d’événement. Apr
 
 D’ailleurs pour cette édition, nous avons eu la chance d’accueillir de nombreux nouveaux exposants ! Et les nouveaux ont assuré, avec des dioramas très variés !
 
-![](/media/archive/fc308a00fcf68de0fc1880ca.jpg)
+![](/media/archive/2016/fc308a00fcf68de0fc1880ca.webp)
 
 **La collection Ninjago de Sophie et Johan**
 
-![](/media/archive/71ac355a5cc376ed8f235fa2.jpg)
+![](/media/archive/2016/71ac355a5cc376ed8f235fa2.webp)
 
 **La Rue Jérôme**
 
-![](/media/archive/a96bf06e61e321533e1835b6.jpg)
+![](/media/archive/2016/a96bf06e61e321533e1835b6.webp)
 
 **Les briques à disposition pour construction libre**
 
-![](/media/archive/b768b0fa250dd729c93e2a44.jpg)
+![](/media/archive/2016/b768b0fa250dd729c93e2a44.webp)
 
 **La mosaïque**
 
-![](/media/archive/c5a64444a27d0661bb7f7988.jpg)
+![](/media/archive/2016/c5a64444a27d0661bb7f7988.webp)
 
 **Rollercoaster et Grands Bidules à Balles**
 
-![](/media/archive/41131e7bebedcf25b2554811.jpg)
+![](/media/archive/2016/41131e7bebedcf25b2554811.webp)
 
 **Le village de Noël de Fabrice**
 
@@ -83,7 +83,7 @@ Pour ma part je fus séduit par la qualité des présentations et la bonne ambia
 
 Le patron a manifestement beaucoup apprécié un certain stand... jdcjdr
 
-[![](/media/archive/f480c0857183c328f457cbb7.jpg)](https://www.freelug.org/IMG/jpg/20160207_105444.jpg)
+[![](/media/archive/2016/f480c0857183c328f457cbb7.webp)](https://www.freelug.org/IMG/jpg/20160207_105444.jpg)
 
 Jérôme (jivé69)
 

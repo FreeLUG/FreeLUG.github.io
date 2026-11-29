@@ -34,47 +34,47 @@ Avec plus de 2600 entrées, nous dépassons toutes nos espérances !
 
 Voici quelques photos qui illustrent les différents stands :
 
-[![](/media/archive/b04a8915966410adfeb9cb59.jpg)](https://www.freelug.org/IMG/jpg/028.jpg)
+[![](/media/archive/2012/b04a8915966410adfeb9cb59.webp)](https://www.freelug.org/IMG/jpg/028.jpg)
 
-[![](/media/archive/480371a98ae126cd2463cf16.jpg)](https://www.freelug.org/IMG/jpg/061.jpg)
+[![](/media/archive/2012/480371a98ae126cd2463cf16.webp)](https://www.freelug.org/IMG/jpg/061.jpg)
 
-[![](/media/archive/138c6a36c88a927ba46440cd.jpg)](https://www.freelug.org/IMG/jpg/027.jpg)
+[![](/media/archive/2012/138c6a36c88a927ba46440cd.webp)](https://www.freelug.org/IMG/jpg/027.jpg)
 
-[![](/media/archive/7d68464244f82e3985235041.jpg)](https://www.freelug.org/IMG/jpg/036.jpg)
+[![](/media/archive/2012/7d68464244f82e3985235041.webp)](https://www.freelug.org/IMG/jpg/036.jpg)
 
-[![](/media/archive/2759e08b302cb4a800af073b.jpg)](https://www.freelug.org/IMG/jpg/bionicle.jpg)
+[![](/media/archive/2012/2759e08b302cb4a800af073b.webp)](https://www.freelug.org/IMG/jpg/bionicle.jpg)
 
-[![](/media/archive/6916c4d156465bc19b28c4eb.jpg)](https://www.freelug.org/IMG/jpg/049.jpg)
+[![](/media/archive/2012/6916c4d156465bc19b28c4eb.webp)](https://www.freelug.org/IMG/jpg/049.jpg)
 
-[![](/media/archive/6cda8a8fbf95be68148dc43d.jpg)](https://www.freelug.org/IMG/jpg/040.jpg)
+[![](/media/archive/2012/6cda8a8fbf95be68148dc43d.webp)](https://www.freelug.org/IMG/jpg/040.jpg)
 
-[![](/media/archive/00d34e5adbdddcf6df05ce5c.jpg)](https://www.freelug.org/IMG/jpg/030.jpg)
+[![](/media/archive/2012/00d34e5adbdddcf6df05ce5c.webp)](https://www.freelug.org/IMG/jpg/030.jpg)
 
-[![](/media/archive/b100b29f91347d2103b57d45.jpg)](https://www.freelug.org/IMG/jpg/038.jpg)
+[![](/media/archive/2012/b100b29f91347d2103b57d45.webp)](https://www.freelug.org/IMG/jpg/038.jpg)
 
-[![](/media/archive/501417d88d63df3c66ed0516.jpg)](https://www.freelug.org/IMG/jpg/022.jpg)
+[![](/media/archive/2012/501417d88d63df3c66ed0516.webp)](https://www.freelug.org/IMG/jpg/022.jpg)
 
-[![](/media/archive/6e5f2175c5f056b6f6b1a32e.jpg)](https://www.freelug.org/IMG/jpg/013rognee1.jpg)
+[![](/media/archive/2012/6e5f2175c5f056b6f6b1a32e.webp)](https://www.freelug.org/IMG/jpg/013rognee1.jpg)
 
-[![](/media/archive/746624f3821590f8be3f6d99.jpg)](https://www.freelug.org/IMG/jpg/montagne.jpg)
+[![](/media/archive/2012/746624f3821590f8be3f6d99.webp)](https://www.freelug.org/IMG/jpg/montagne.jpg)
 
-[![](/media/archive/385d24054a23e527afc980ed.jpg)](https://www.freelug.org/IMG/jpg/020.jpg)
+[![](/media/archive/2012/385d24054a23e527afc980ed.webp)](https://www.freelug.org/IMG/jpg/020.jpg)
 
-[![](/media/archive/71c301c5f3f5baccad7a2cd0.jpg)](https://www.freelug.org/IMG/jpg/dio01.jpg)
+[![](/media/archive/2012/71c301c5f3f5baccad7a2cd0.webp)](https://www.freelug.org/IMG/jpg/dio01.jpg)
 
-[![](/media/archive/96b8459ab6108b7d727f1255.jpg)](https://www.freelug.org/IMG/jpg/ville_cyril.jpg)
+[![](/media/archive/2012/96b8459ab6108b7d727f1255.webp)](https://www.freelug.org/IMG/jpg/ville_cyril.jpg)
 
-[![](/media/archive/8b9526966baf7926b31dc594.jpg)](https://www.freelug.org/IMG/jpg/012.jpg)
+[![](/media/archive/2012/8b9526966baf7926b31dc594.webp)](https://www.freelug.org/IMG/jpg/012.jpg)
 
-[![](/media/archive/d27473b8c8bd33e615607358.jpg)](https://www.freelug.org/IMG/jpg/009-3.jpg)
+[![](/media/archive/2012/d27473b8c8bd33e615607358.webp)](https://www.freelug.org/IMG/jpg/009-3.jpg)
 
-[![](/media/archive/01837c5c7c4325b7c695643a.jpg)](https://www.freelug.org/IMG/jpg/002-4.jpg)
+[![](/media/archive/2012/01837c5c7c4325b7c695643a.webp)](https://www.freelug.org/IMG/jpg/002-4.jpg)
 
-[![](/media/archive/504f0cea84ca5ff2d21b62f5.jpg)](https://www.freelug.org/IMG/jpg/006rognee.jpg)
+[![](/media/archive/2012/504f0cea84ca5ff2d21b62f5.webp)](https://www.freelug.org/IMG/jpg/006rognee.jpg)
 
-[![](/media/archive/0b1f43f0aa0cfe53af0ef00c.jpg)](https://www.freelug.org/IMG/jpg/034rognee.jpg)
+[![](/media/archive/2012/0b1f43f0aa0cfe53af0ef00c.webp)](https://www.freelug.org/IMG/jpg/034rognee.jpg)
 
-[![](/media/archive/3566bafff9157da83de9057f.jpg)](https://www.freelug.org/IMG/jpg/005-3.jpg)
+[![](/media/archive/2012/3566bafff9157da83de9057f.webp)](https://www.freelug.org/IMG/jpg/005-3.jpg)
 
 Je remercie tous les exposants qui ont répondu à mon appel et qui ont apporté leur bonne humeur en plus de leurs LEGO.
 
@@ -192,7 +192,7 @@ Une exposition à moins d’une heure de chez moi, et pour une bonne cause, je n
 
 Une fois sur place il fallait commencer le montage mais par quel stand commencer, la ville nécessitant le plus de temps je préfère commencer par elle, mais je ne pouvais pas commencer tant que Laurent n’avait pas poser son stade...
 
-![](/media/archive/24ab664e1351c44ad3ec2cc5.jpg)
+![](/media/archive/2012/24ab664e1351c44ad3ec2cc5.webp)
 
 Mais après, la ville fut vite posée et j’ai pu m’occuper du stand Star Wars avec la tonnelle pour faire "voler" les vaisseaux mais lors de la mise en place du second, il nous a glissé des mains faisant tomber le premier sur un véhicule placer dessous... C’est à ce moment précis qu’a retenti "On ouvre dans 30 minutes !"
 
@@ -200,7 +200,7 @@ Mais tant bien que mal et entre les premiers visiteurs, je suis parvenu à finir
 
 Le soir, un super repas chez Gaelle avec quelques bénévoles nous attendait. Un repas chargé de doubles sens et de bonnes nouvelles.
 
-![](/media/archive/3ed955f9ac883c2f9872d22c.jpg)
+![](/media/archive/2012/3ed955f9ac883c2f9872d22c.webp)
 
 Le dimanche était quant à lui placé sous le signe du jeu avec quelques démonstrations des jeux LEGO, mais aussi nos jouets qui ne peuvent pas servir à la maison (MiniZ, Hélico radio-commandé,...)
 

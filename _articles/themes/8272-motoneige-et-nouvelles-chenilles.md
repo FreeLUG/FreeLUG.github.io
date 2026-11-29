@@ -16,23 +16,23 @@ Nous avions découvert ce modèle en photos avant les fêtes de fin d’année. 
 
 Ne nous attardons pas sur l’emballage en lui même qui ne présente pas de particularité.
 
-![](/media/archive/4f0766107fb94f71c229a102.jpg)
+![](/media/archive/2007/4f0766107fb94f71c229a102.webp)
 
 Une fois la boîte ouverte, là encore, pas de surprise. On retrouve parmi les classiques sachets de pièces les notices de montage et la planche d’autocollants. Une petite surprise, un [tube flexible annelé](http://www.peeron.com/inv/parts/78) rouge [^1] se trimballe tout seul...attention à ne pas l’égarer.
 
-![](/media/archive/aa981eb8cfd93b81429aa69c.jpg)
+![](/media/archive/2007/aa981eb8cfd93b81429aa69c.webp)
 
 Ouvrons les sachets. On trouve uniquement des pièces Technic "studless" [^2], c’est à dire lisses, sans tenons - les photos du modèle d’ailleurs ne laissaient aucun doute à ce sujet. La bonne surprise vient de ce que l’on découvre deux nouveaux types de pièces : des éléments de chenille plus larges que [les anciens](http://www.peeron.com/inv/parts/3873) et des roues d’entraînement adaptées à ceux-ci. Là encore les photos du modèle laissaient entrevoir ces nouvelles pièces.
 
-![](/media/archive/d6dcd1188f80a1702dfae6e6.png)
+![](/media/archive/2007/d6dcd1188f80a1702dfae6e6.png)
 
 * * *
 
-![](/media/archive/4f40dacda3610873f2ba8458.png)
+![](/media/archive/2007/4f40dacda3610873f2ba8458.png)
 
 La construction se passe sans mal. Un constructeur connaisseur des modèles Technic s’acquittera du montage en 1 heure. Il ne vous restera à la fin qu’une dizaine de pièces qui servent lors de la construction du modèle alternatif.
 
-![](/media/archive/91264374c6a4ae42f5861b36.jpg)
+![](/media/archive/2007/91264374c6a4ae42f5861b36.webp)
 
 **Les fonctions mécaniques :**
 
@@ -40,37 +40,27 @@ On retrouve des grands classiques parmi les fonctionnalités mécaniques :
 
 direction par pivotement d’un bras (sans crémaillère),
 
-Video Player
-
-[Vidéo de la publication d’origine](https://www.freelug.org/IMG/mov/P1130029.mov)
+[Voir la vidéo (MP4)](/media/video/P1130029.mp4)
 
 suspension sur le train avant (indépendant droite-gauche),
 
-Video Player
-
-[Vidéo de la publication d’origine](https://www.freelug.org/IMG/mov/P1130028.mov)
+[Voir la vidéo (MP4)](/media/video/P1130028.mp4)
 
 train arrière légèrement orientable pour évoluer sur des surfaces inégales.
 
-Video Player
-
-[Vidéo de la publication d’origine](https://www.freelug.org/IMG/mov/P1130030.mov)
+[Voir la vidéo (MP4)](/media/video/P1130030.mp4)
 
 Mais on retiendra surtout la nouvelle chenille qui circule autour de trois axes. Sur le parquet ou le carrelage aucun espoir d’entrainer la chenille qui glisse sur ces surfaces mais aucun souci sur les moquettes que l’on retrouve dans les chambres d’enfants.
 
-Video Player
+[Voir la vidéo (MP4)](/media/video/P1130031.mp4)
 
-[Vidéo de la publication d’origine](https://www.freelug.org/IMG/mov/P1130031.mov)
-
-Video Player
-
-[Vidéo de la publication d’origine](https://www.freelug.org/IMG/mov/P1130032.mov)
+[Voir la vidéo (MP4)](/media/video/P1130032.mp4)
 
 **Le "look" :**
 
 C’est en grande partie cette nouvelle chenille large qui est responsable du look général du modèle, mais les concepteurs ont aussi employés largement [les éléments de carrosseries](http://www.peeron.com/cgi-bin/invcgis/psearch?query=fairing+panel&limit=parts) et les pièces flexibles pour arrondir les angles. Les patins avant sont un peu simplistes. Quant aux deux autocollants, on pourra facilement s’en passer.
 
-![](/media/archive/80db6ca47519e6cde01d2d78.png)
+![](/media/archive/2007/80db6ca47519e6cde01d2d78.png)
 
 **Plus encore ?**
 
@@ -84,7 +74,7 @@ Les adultes qui créent leurs propres modèles sont sensibles à la sélection d
 
 D’ailleurs le modèle alternatif est ridicule mais c’est uniquement la faute de son chenillage réduit à la plus simple expression [^3]. Il aurait suffit de rajouter une dizaine d’élément de chenilles pour le rendre bien plus attrayant.
 
-![](/media/archive/438e7782398d133b168b5b6f.jpg)
+![](/media/archive/2007/438e7782398d133b168b5b6f.webp)
 
 **Conclusion :**
 
@@ -98,6 +88,6 @@ Pour moi cette motoneige reste un beau modèle de taille intermédiaire qui réj
 
 ## Documents joints
 
--   **[P1130033.mov](https://www.freelug.org/IMG/mov/P1130033.mov "Télécharger QuickTime - 701.5 kio")**
+-   **[P1130033.mp4](/media/video/P1130033.mp4 "Télécharger la vidéo au format MP4")**
     
     13 janvier 2007 \- QuickTime - 701.5 kio

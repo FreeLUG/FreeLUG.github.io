@@ -17,7 +17,7 @@ En plus des personnes citées plus haut, j’ai invité Mickael de Brest, passio
 
 L’ambiance fut excellente et conviviale.
 
-![](/media/archive/8321f7d60669b630cf8aa2ad.jpg)
+![](/media/archive/2009/8321f7d60669b630cf8aa2ad.webp)
 
 Nous avons parlé des projets futurs avec les petites briques...
 

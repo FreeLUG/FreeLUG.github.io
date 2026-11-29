@@ -45,15 +45,15 @@ J’ai cru comprendre que les moteurs PFS étaient également plus performants.
 
 Ensuite, vous enlevez le moteur, c’est le gros truc rond qui est dedans ! On n’en a pas besoin car il nous faut juste le lien électrique entre les roues et la prise de courant qui se trouve au dessus du boggie. Ensuite, il faut remettre en place le couvercle en s’assurant que rien ne bouge dedans et surtout faire en sorte que le dit couvercle tienne bien. Voilà, vous avez entre les mains un simple boggie LEGO tout léger...
 
-![](/media/archive/133d1a9c9d1cedef9f1b2dce.jpg)
+![](/media/archive/2013/133d1a9c9d1cedef9f1b2dce.webp)
 
 **Moteur 9V avec la connexion PFS**
 
-![](/media/archive/9822d73bf66acedc978bb9ba.jpg)
+![](/media/archive/2013/9822d73bf66acedc978bb9ba.webp)
 
 **Rajout de scotch pour maintenir le couvercle.....**
 
-![](/media/archive/a8e4f8cd009a746059265d17.jpg)
+![](/media/archive/2013/a8e4f8cd009a746059265d17.webp)
 
 **On voie l’emplacement du moteur.**
 
@@ -63,7 +63,7 @@ Ensuite, vous enlevez le moteur, c’est le gros truc rond qui est dedans ! On 
 
 -   A l’abandon du moteur 9V on trouvait dans la gamme LEGO un câble qui permettait de relier un élément en 9v et un élément en PFS. Aujourd’hui (à la date de parution de l’article...) il n’est plus en vente sur le [S@H](http://shop.lego.com/fr-FR/) mais on peut toujours raccorder ces deux éléments avec les câbles prolongateurs référence 8871 et 8886 .
 
-![](/media/archive/f878f41325468ff312d75d7b.jpg)
+![](/media/archive/2013/f878f41325468ff312d75d7b.webp)
 
 -   Pour le système d’alimentation, ce n’est pas de mon ressort. On reste maître de la tension envoyée dans son train avec un potentiomètre. Mais le maximum autorisé est donné par le technicien qui s’occupe de l’alimentation. Après c’est à nous d’accepter de faire des runs à plus de 40V !!!
 

@@ -36,33 +36,33 @@ source_url: "https://www.freelug.org/spip.php?article579"
 
 Comme chaque année nous nous sommes réunis à l’occasion de l’Assemblée Générale à Saint-Michel-sur-Orge. Plus de 60 personnes étaient présentes sur le week-end.
 
-![](/media/archive/242b18fd94d00c71c8e5ccc1.jpg)
+![](/media/archive/2007/242b18fd94d00c71c8e5ccc1.webp)
 
 Dès l’entrée de la salle, nous étions accueillis par une joyeuse équipe constituée de Manu et Gaël.
 
-![](/media/archive/bff0e71d192319a4a7e2175b.jpg)
+![](/media/archive/2007/bff0e71d192319a4a7e2175b.webp)
 
 Après avoir montré patte blanche, l’installation des "MOCs" pouvait débuter. Parmi ceux-ci on peux noter :
 
 Ferry boat de Jean Marc
 
-![](/media/archive/ca4b22b6c470be0d20262c42.jpg)
+![](/media/archive/2007/ca4b22b6c470be0d20262c42.webp)
 
 Fusée de Tintin par Erik
 
-![](/media/archive/1147e1fbab935bb796997af5.jpg)
+![](/media/archive/2007/1147e1fbab935bb796997af5.webp)
 
 Bugatti avec pièces "super modifiées" de Nicolas
 
-![](/media/archive/5056c27a4d578a5b691409b4.jpg)
+![](/media/archive/2007/5056c27a4d578a5b691409b4.webp)
 
 Nombreux MOCs qui ont donné l’occasion d’un concours avec son jury...
 
-![](/media/archive/d9bb35e7102976a2c4fd3c33.jpg)
+![](/media/archive/2007/d9bb35e7102976a2c4fd3c33.webp)
 
 ...et ses récompenses le dimanche matin.
 
-![](/media/archive/5b1a817f252d7519b459aeb2.jpg)
+![](/media/archive/2007/5b1a817f252d7519b459aeb2.webp)
 
 Le classement du concours est le suivant :
 
@@ -104,11 +104,11 @@ En début de soirée, les participants ont pu retirer leur lot de briques offert
 
 Sans surprise, nous avons passé un petit moment le dimanche matin au PicWic de Sainte-Geneviève-des-Bois (Partenaire FreeLUG) où certains ont encore fait de grosses dépenses.
 
-![](/media/archive/46061ff7e9fac9e3cb4cd8cf.jpg)
+![](/media/archive/2007/46061ff7e9fac9e3cb4cd8cf.webp)
 
 le dimanche après-midi, alors que les premiers repartaient (il y a de la route pour l’Alsace !), un draft a été organisé.
 
-![](/media/archive/84823bdcc3f1bf353ba08416.jpg)
+![](/media/archive/2007/84823bdcc3f1bf353ba08416.webp)
 
 La fatigue de quelques-uns des participants ayant passé nuit blanche à jouer aux LEGO s’est fait voir :)
 

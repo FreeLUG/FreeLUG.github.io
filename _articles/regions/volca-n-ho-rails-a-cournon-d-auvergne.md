@@ -17,7 +17,7 @@ Pour ma dernière exposition de l’année, rendez-vous était pris à Cournon d
 
 On ne pouvait pas faire la même longueur de rails qu’à [Saint-Rambert](/articles/une-lgv-lego-a-saint-rambert-xve-exposition-adimin/). Du coup, nous avons orienté notre réseau sur l’ancien et la vapeur. Nous en avons profité pour tester les facultés de traction de la nouvelle machine à vapeur LEGO ([10194](http://guide.lugnet.com/set/10194)). Pierre avait pris la sienne, motorisée comme indiqué dans la notice, et j’avais apporté mes deux voitures voyageurs supplémentaires. Ce qui faisait un beau petit train. Tellement que le public ne croyait pas que c’était du LEGO. Il a fallu souvent sortir le catalogue du Shop, seul endroit où ce train est vendu, pour le prouver.
 
-![](/media/archive/9ab5de69a541053bfc2ae687.jpg)
+![](/media/archive/2009/9ab5de69a541053bfc2ae687.webp)
 
 **Le train vapeur sur le viaduc.**
 
@@ -27,7 +27,7 @@ La conception du réseau était amusante : pas de gare, une partie médiévale 
 
 L’espace important m’a permis d’allonger la taille de mon viaduc, ou pont, je ne sais plus ! Il enjambait deux modules et il a supporté toutes les charges, durant ces deux jours. Ca m’a permis de tester la construction de ce type, pour d’éventuelles constructions plus grosses.
 
-![](/media/archive/f2a71e66ed20c0411432b78f.jpg)
+![](/media/archive/2009/f2a71e66ed20c0411432b78f.webp)
 
 **La partie champêtre du réseau.**
 
@@ -46,7 +46,7 @@ Le week-end s’est donc bien passé, une petite exposition comme on les aime, l
 
 Un grand merci à JAC qui nous a encore bien fait rire.
 
-![](/media/archive/2b1c1910ff0f665481332240.jpg)
+![](/media/archive/2009/2b1c1910ff0f665481332240.webp)
 
 **La bataille Star Wars d’Etienne**
 
@@ -54,13 +54,13 @@ _EtienneL/Kit Fisto_
 
 * * *
 
-![](/media/archive/d6891b4a83db478b8f1a1065.jpg)
+![](/media/archive/2009/d6891b4a83db478b8f1a1065.webp)
 
 **Ma partie**
 
 Dernière exposition de l’année pour moi aussi. Cette exposition fut en grande partie improvisée. Jac et moi avions quand même émis les bases du layout. C’est pourquoi je n’avais pas réellement prévu comment j’allais mettre en place ma centrale à béton. Je l’ai donc ramenée telle qu’elle était partie de Saint-Rambert et j’ai improvisé sur place.
 
-![](/media/archive/5777bc56033735ea1dcaad8b.jpg)
+![](/media/archive/2009/5777bc56033735ea1dcaad8b.webp)
 
 **Mon tas !**
 

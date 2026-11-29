@@ -48,7 +48,7 @@ Je vous présente les premiers résultats de mon travail.
 C’est la base du système elle tient dans une brique 2x1 pour un coût de moins de 2.50 Euros.  
 Sa fabrication est à la portée de tous, un parkinsonien peut le faire !
 
-![](/media/archive/3897d4f71b09f6cccc7833da.jpg)
+![](/media/archive/2004/3897d4f71b09f6cccc7833da.webp)
 
 **le materiel de depart.**
 
@@ -106,7 +106,7 @@ _Sur le contacteur :_
 2.  Souder perpendiculairement les 3 fils sur les picots. Souder au plus près du fond du contacteur
 3.  Coupez les pins au ras de la soudure.
 
-![](/media/archive/143ba33ac754910d9889b288.jpg)
+![](/media/archive/2004/143ba33ac754910d9889b288.jpg)
 
 **les soudures**
 
@@ -129,7 +129,7 @@ Enfilez dans l’ordre :
 3.  Le fil central dans le manchon Noir
 4.  Le dernier fil dans le manchon Rouge.
 
-![](/media/archive/e99a63b54a86a03e6f48875a.jpg)
+![](/media/archive/2004/e99a63b54a86a03e6f48875a.webp)
 
 **les finitions**
 
@@ -138,7 +138,7 @@ les gaines
 
 Cet ordre est important, ordre alphabétique, il permet un repérage facile. Toute autre combinaison de couleurs est possible à condition de la respecter _ad vitam_.
 
-![](/media/archive/158a869c0c642087421f6b3a.jpg)
+![](/media/archive/2004/158a869c0c642087421f6b3a.webp)
 
 **les finitions 2**
 
@@ -158,7 +158,7 @@ Positionnez régulièrement les manchons de 3 mm en laissant 3 cm entre les manc
 
 Voilà votre premier contact de touche ( interrupteurs de position est le terme consacré e.a. IdP) est terminé.
 
-![](/media/archive/6cb89c13e4f1c59b2a15bb9d.jpg)
+![](/media/archive/2004/6cb89c13e4f1c59b2a15bb9d.webp)
 
 **les finitions 3**
 
@@ -174,7 +174,7 @@ A l’aide de transfert type Mecanorma je numérote chaque brique sur les quatre
 
 Je pense qu’un AFOL correctement équipé, mini-perceuse étau 3eme main peut construire 3 interrupteurs de position à l’heure
 
-![](/media/archive/50c53ba690e09795fd40a54b.jpg)
+![](/media/archive/2004/50c53ba690e09795fd40a54b.webp)
 
 **les finitions 4**
 
@@ -185,7 +185,7 @@ elle buterais contre le corps.
 ni pas assez :  
 Elle coincerais dans ceratins cas
 
-![](/media/archive/fc73cbc90dfd8eb35309502d.jpg)
+![](/media/archive/2004/fc73cbc90dfd8eb35309502d.webp)
 
 **verifications**
 
@@ -193,13 +193,13 @@ dernieres verifications electriques
 
 ## EN SITUATION
 
-![](/media/archive/2c5dda501ff642aef70e2b20.jpg)
+![](/media/archive/2004/2c5dda501ff642aef70e2b20.webp)
 
 **jambe**
 
 vue d’ensemble de la jambe et du "bronx " de mon espacce de travail. 1m20 x 80cm y compris le PC et son 19".
 
-![](/media/archive/46eeb33957465fefd1ea445e.jpg)
+![](/media/archive/2004/46eeb33957465fefd1ea445e.webp)
 
 **Grogneugneu**
 
@@ -215,7 +215,7 @@ le micromoteur sert a orienté les roues.
 il manque la sonde de rotation.  
 ca fait du monde dans un espace restreint.
 
-![](/media/archive/db00ba3067b5d7c57cddce44.jpg)
+![](/media/archive/2004/db00ba3067b5d7c57cddce44.webp)
 
 **soudure des pins males**
 
@@ -298,7 +298,7 @@ Et là c’est un jeu d’enfant.
 
 **FABRICATION D’UNE JARRETIERE**
 
-![](/media/archive/2f56394a8924472e68a5daa3.jpg)
+![](/media/archive/2004/2f56394a8924472e68a5daa3.webp)
 
 **la jarretiere**
 
@@ -335,7 +335,7 @@ Il faut dénuder une partie au milieu du fil.
 8.  Enfilez le morceau de gaine de 5 mm
 9.  Enfilez les 4 morceaux de gaine de 3 mm
 
-![](/media/archive/3246305716aeb82ef7e0444f.jpg)
+![](/media/archive/2004/3246305716aeb82ef7e0444f.webp)
 
 **zut s’est quoi ?**
 
@@ -345,7 +345,7 @@ that is the question !!!.
 1.  Soudez les 2 pins males du même coté
 2.  Soudez les 2 pins l femelles de l’autre coté
 
-![](/media/archive/47b15b6b0329709136f638ea.jpg)
+![](/media/archive/2004/47b15b6b0329709136f638ea.webp)
 
 **la reponse**
 

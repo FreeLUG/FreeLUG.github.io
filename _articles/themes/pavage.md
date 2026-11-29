@@ -14,11 +14,11 @@ source_url: "https://www.freelug.org/spip.php?article1935"
 
 Il est courant de paver les trottoirs des villes LEGO en recouvrant les plaques de base à l’aide de plaques lisses (tiles), bien souvent de taille 2x2, comme par exemple dans le standard "Modular Buildings" (ci-dessous le Cafe Corner).
 
-![](/media/archive/24c3d2d0f498d9fdf7e2fd0e.jpg)
+![](/media/archive/2014/24c3d2d0f498d9fdf7e2fd0e.webp)
 
 Ces pavages sont extrêmement réguliers, même si on peut par exemple décaler les rangées de tiles et varier leurs tailles et couleurs pour créer des motifs géométriques simples, par exemple ici sur cette terrasse d’un palais indien par Arthur Gugick.
 
-![](/media/archive/9818b298e45ff5e66f1c8ea2.jpg)
+![](/media/archive/2014/9818b298e45ff5e66f1c8ea2.webp)
 
 Mais une technique utilisant intensivement des pièces comme les "jumpers" [^1] permet de créer des pavages encore plus originaux, apportant de la fantaisie.
 
@@ -34,7 +34,7 @@ Voyons en détails ces différentes matrices et le pavage qui en résulte.
 
 _Pavage simple_
 
-![](/media/archive/b6578efdd385fc3ae58cc618.jpg)
+![](/media/archive/2014/b6578efdd385fc3ae58cc618.webp)
 
 **Tessel2-05simple**
 
@@ -46,7 +46,7 @@ Notez que vous pouvez remplacer les jumpers 2x2 (en gris) par des plaques 1x1 ro
 
 Le pavage est aligné sans décalage mais rien n’interdit de tourner les pavés pour obtenir une variante avec décalages et effet de cabochons.
 
-![](/media/archive/4d60da6ee6c9129db4c1e18b.jpg)
+![](/media/archive/2014/4d60da6ee6c9129db4c1e18b.webp)
 
 On obtient alors un pavage parfaitement aligné avec la plaque de base mais avec un décalage d’un demi de tenon.
 
@@ -54,7 +54,7 @@ On obtient alors un pavage parfaitement aligné avec la plaque de base mais avec
 
 _Pavage simple_
 
-![](/media/archive/350519675190cafccbfe9705.jpg)
+![](/media/archive/2014/350519675190cafccbfe9705.webp)
 
 **Tessel2- simple**
 
@@ -70,11 +70,11 @@ A cet angle, l’espacement est fort mais nous allons voir qu’il a du potentie
 
 Notez que de la même façon que ce que nous avons vu précédemment, les pavés peuvent être tournés mais on risque fort de revenir à une solution comme présentée ci-dessous - triviale - qui n’apporte aucune amélioration puisque les pavés se retrouvent à un angle droit avec un décalage entier comme sur une plaque de base.
 
-![](/media/archive/b2ec65888a462fb845076400.jpg)
+![](/media/archive/2014/b2ec65888a462fb845076400.webp)
 
 _Pavage décalé_
 
-![](/media/archive/babcd128763d29f5911fcfcc.jpg)
+![](/media/archive/2014/babcd128763d29f5911fcfcc.webp)
 
 **Tessel2- decalage**
 
@@ -86,7 +86,7 @@ Décalage : 50%
 
 _Pavage composite_
 
-![](/media/archive/47c990d8deb1d5a2bce86c4a.jpg)
+![](/media/archive/2014/47c990d8deb1d5a2bce86c4a.webp)
 
 **Tessel2- decalagedouble**
 
@@ -105,7 +105,7 @@ Le pavage composite est présenté ici avec de tiles 1x1 mais il peut être mis 
 
 _Pavage simple_
 
-![](/media/archive/3d6de4811b73a992f869429c.jpg)
+![](/media/archive/2014/3d6de4811b73a992f869429c.webp)
 
 **Tessel 5- 5simpleA**
 
@@ -117,7 +117,7 @@ Décalage : nul
 
 La matrice peut être créée avec des jumpers 2x2 (décalage d’un demi tenon dans les deux directions) comme montré ci-dessus ou avec des jumpers 1x2 (décalage d’un demi tenon seulement dans une direction) montés alternativement à 90 degrés d’angle comme montré ci-dessous.
 
-![](/media/archive/fe85ec3198c0c9660e36ec1e.jpg)
+![](/media/archive/2014/fe85ec3198c0c9660e36ec1e.webp)
 
 **Tessel 5- 5simpleB**
 
@@ -129,13 +129,13 @@ Espacement : 0.12 tenons
 
 Décalage : 33%
 
-![](/media/archive/ed3492f1208d9aec11e43895.jpg)
+![](/media/archive/2014/ed3492f1208d9aec11e43895.webp)
 
 **Tessel 5- 5decalage**
 
 Ces deux types de pavage (simple et décalé) peuvent être combiné sur un seul plan, permettant de passer sans transition de rangs alignés à des rangs décalés.
 
-![](/media/archive/884db3dc0ca48d032f9edb5d.jpg)
+![](/media/archive/2014/884db3dc0ca48d032f9edb5d.webp)
 
 **Tessel 5- 5composite**
 
@@ -143,7 +143,7 @@ Ces deux types de pavage (simple et décalé) peuvent être combiné sur un seul
 
 _Pavage composite_
 
-![](/media/archive/3a369832dc997ef7885bbfc6.jpg)
+![](/media/archive/2014/3a369832dc997ef7885bbfc6.webp)
 
 Angle : 11.3 et 33.7 degrés
 
@@ -155,7 +155,7 @@ Ce dernier montage composite de tile 2x2 et 1x1 présente des écartements impor
 
 et n’hésitez pas une dernière fois à tourner les pavés pour un effet moins mathématiques et plus aléatoire
 
-![](/media/archive/bc9e1a4113812bf6b14e417b.jpg)
+![](/media/archive/2014/bc9e1a4113812bf6b14e417b.webp)
 
 **Conclusion**
 
@@ -163,7 +163,7 @@ Cette technique de pavage SNIR est très grosse consommatrice de pièces. Elle n
 
 Toutefois, comme vous le voyez ci-dessous sur ce diorama Star Wars de [Markus](https://www.flickr.com/photos/71475401@N07/), cette technique de montage - combinée à d’autres techniques avancées - vous permettra d’améliorer l’effet de vos créations sur le spectateur.
 
-![](/media/archive/64cf0540591e835374c97fcd.jpg)
+![](/media/archive/2014/64cf0540591e835374c97fcd.webp)
 
 N’hésitez pas à expérimenter vous même de nouvelles compositions - je n’ai dans cet article aucune prétention à l’exhaustivité [^3].
 
@@ -177,7 +177,7 @@ Ajout de dernière minute.
 
 Sylvain "wagaboonga" me fait part d’un exemple très intéressant de pavage en arceaux réalisé à l’aide de la technique de pavage SNIR que je viens de vous présenter. Cet exemple nous est proposé par [steve5010](https://www.flickr.com/photos/the_kirschte/).
 
-![](/media/archive/09ad1b43401e573bc9578541.jpg)
+![](/media/archive/2014/09ad1b43401e573bc9578541.webp)
 
 [^1]: Les jumpers sont des plaques de taille 1x2 et 2x2, ne présentant qu’un seul tenon centré - elles permettent ainsi d’effectuer des décalages d’un demi-tenon
 

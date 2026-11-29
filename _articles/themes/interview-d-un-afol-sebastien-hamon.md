@@ -21,7 +21,7 @@ Pour cette première interview d’une série qu’on espérera longue, voici 5 
 
 Sébastien HAMON, 37 ans, finistérien d’origine et expatrié dans l’Orléanais depuis 15 ans maintenant. J’ai suivi la création de FreeLUG en lisant les discussions du groupe "LEGO-construction" sur Yahoo. A ma surprise générale, j’ai appris qu’une équipe serait présente en 2004 au Salon du Train Modélisme d’Orléans... je ne pouvais pas ne pas y aller. Une fois sur place, j’ai pu largement discuter avec Médérick, Alban et Philippe (qui m’a laissé jouer avec sa grue). Après il m’a fallu quelque temps pour rejoindre la grande famille FreeLUG ce que j’ai fait courant 2005. Ma première exposition en tant qu’exposant fut ce même salon en 2006 avec une plaque 32x32 sur laquelle il y avait une caméra sur un bras articulé.
 
-![](/media/archive/6d775f322b5ef86507141328.jpg)
+![](/media/archive/2006/6d775f322b5ef86507141328.webp)
 
 **Caméra type « louma »**
 
@@ -29,7 +29,7 @@ Actuellement, je suis assez investi chez FreeLUG car j’y suis le secrétaire. 
 
 **_Question 2 : Tu vas participer à la prochaine édition du salon international du train miniature à Orléans. Peux-tu nous parler un peu de cet événement ?_**
 
-![](/media/archive/3d6b69506a6e5c6e37035b03.jpg)
+![](/media/archive/2016/3d6b69506a6e5c6e37035b03.webp)
 
 **salon du train miniature d’Orléans**
 
@@ -60,37 +60,37 @@ Pour compléter ce qui a été dit dans les réponses précédentes, voici les a
 
 -   [article de l’édition 2004](/articles/exposition-modelisme-ferroviaire-amfc-orleans-2004/)
 
-![](/media/archive/a19ddda579c10e36890dc2d0.jpg)
+![](/media/archive/2004/a19ddda579c10e36890dc2d0.webp)
 
 **salon du train miniature d’Orléans 2004**
 
 -   [article de l’édition 2006](/articles/compte-rendu-de-l-exposition-de-modelisme-ferroviaire-d-orleans-2006/)
 
-![](/media/archive/b1d050a1bb7e1756a85cbf84.jpg)
+![](/media/archive/2006/b1d050a1bb7e1756a85cbf84.webp)
 
 **salon du train miniature d’Orléans 2006**
 
 -   [article de l’édition 2008](/articles/resume-du-salon-du-modelisme-ferroviaire-d-orleans-2008/)
 
-![](/media/archive/53c3c4ec21f4f132de3defbf.jpg)
+![](/media/archive/2016/53c3c4ec21f4f132de3defbf.webp)
 
 **salon du train miniature d’Orléans 2008**
 
 -   [article de l’édition 2010](/articles/resume-du-salon-du-modelisme-ferroviaire-d-orleans-2010/)
 
-[![](/media/archive/cfc02cac60817f5f603f9bac.jpg)](https://www.freelug.org/IMG/jpg/Orleans_2010.jpg)
+[![](/media/archive/2016/cfc02cac60817f5f603f9bac.webp)](https://www.freelug.org/IMG/jpg/Orleans_2010.jpg)
 
 **salon du train miniature d’Orléans 2010**
 
 -   [article de l’édition 2012](https://www.freelug.org/spip.php?article1574)
 
-[![](/media/archive/09fb23121256dc0f967d7199.jpg)](https://www.freelug.org/IMG/jpg/Orleans_2012.jpg)
+[![](/media/archive/2016/09fb23121256dc0f967d7199.webp)](https://www.freelug.org/IMG/jpg/Orleans_2012.jpg)
 
 **salon du train miniature d’Orléans 2012**
 
 -   [article de l’édition 2014](/articles/resume-de-notre-participation-au-14ieme-salon-du-train-modelisme-d-orleans/)
 
-![](/media/archive/eecdd17f61fd0b90501c7dcd.jpg)
+![](/media/archive/2016/eecdd17f61fd0b90501c7dcd.webp)
 
 **salon du train miniature d’Orléans 2014**
 
@@ -103,7 +103,7 @@ J’affectionne aussi la gamme City, mais pas toutes les boites. Ceci me permet 
 
 Je suis tout de même plus collectionneur et moddeur que mocceur. Mais il m’est arrivé de créer quelques MOCs : une caméra sur grue articulée, la reproduction du Pont de l’Europe d’Orléans (2 mètres de long - quelle idée j’ai eu ce jour-là d’en parler à Philippe), la reproduction de véhicules emblématiques de la marque Citroën (une 2CV, une déesse et un HY). Ces 3 créations sont celles dont je suis assez fier : Voir la photo prise par Pascal ci-dessous.
 
-[![](/media/archive/2fb746d933ab3fda50fa2384.jpg)](https://www.freelug.org/IMG/jpg/DSC_7042.jpg)
+[![](/media/archive/2016/2fb746d933ab3fda50fa2384.webp)](https://www.freelug.org/IMG/jpg/DSC_7042.jpg)
 
 **Reproduction de véhicules emblématiques de la marque Citroën**
 

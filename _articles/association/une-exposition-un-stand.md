@@ -22,7 +22,7 @@ L’organisation d’une exposition passe par la création et l’agencement d�
 Nous sommes nombreux à participer à des événements et différentes expositions. Certaines sont organisées par FreeLUG, d’autres par des Clubs AFOL’s et autres partenaires de l’association. Tout organisateur qui va investir de son temps pour permettre notre présence doit passer par le choix de la taille du stand, sa position dans la salle et son agencement.  
 Je vous propose donc d’examiner ensemble les différentes configurations possibles, afin d’établir un plan qui sera conforme à ceux que nous allons rencontrer une fois sur place ! :)
 
-![](/media/archive/fa34a49dc8bd7b0540d6608b.jpg)
+![](/media/archive/2006/fa34a49dc8bd7b0540d6608b.webp)
 
 **plan\_de\_ stand**
 

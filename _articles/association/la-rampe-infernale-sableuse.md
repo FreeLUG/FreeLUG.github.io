@@ -13,7 +13,7 @@ source_url: "https://www.freelug.org/spip.php?article1358"
 
 Voici une nouvelle édition de la rampe infernale mais avec l’ajout de bancs de sable de la Loire pour l’[édition 2011 de la Rencontre Estivale FreeLUG](/articles/rencontre-estivale-freelug-la-menitre-49-30-et-31-juillet-2011/) !
 
-![](/media/archive/30303ea6186b03e86a01fb7e.jpg)
+![](/media/archive/2011/30303ea6186b03e86a01fb7e.webp)
 
 **Banc de sable**
 

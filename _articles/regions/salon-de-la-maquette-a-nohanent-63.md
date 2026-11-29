@@ -19,7 +19,7 @@ C’est lors de l’assemblée Générale des 17 et 18 février 2007 que nous av
 
 Ce fut donc ce dimanche 28 octobre, que j’arrive comme prévu dans la ville de Nohanent, pour installer un diorama représentant des courses de camions. J’ai garé ma voiture devant un superbe bâtiment "la maison des sources", qui m’inspirera sûrement pour une future construction. Les tables étaient en place, et je pus de suite commencer à installer mon diorama. D’autres maquettes étaient déjà en place, dont de très gros avions radio-commandés et un superbe cirque, entièrement en bois.
 
-![](/media/archive/a47ff01d6f155f90eec43588.jpg)
+![](/media/archive/2007/a47ff01d6f155f90eec43588.webp)
 
 L’accueil du couple organisateur a été remarquable. Nous avons d’abord été conviés à prendre un agréable petit déjeuner, vers 8h00. Puis, l’exposition a été ouverte au public vers 10h00 et ensuite fermées vers 12h30 et nous avons pu prendre un repas chaleureux, entre les exposants et les organisateurs. Ils nous avaient préparé un plat maison délicieux. je les remercie d’ailleurs ici pour toute cette succulente préparation qui a été très appréciée. Nous avons accueilli les visiteurs de l’après midi, difficilement, sur le coup d’une bonne digestion. Mais, tout c’est très bien passé.
 

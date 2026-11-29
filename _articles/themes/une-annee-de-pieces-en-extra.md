@@ -25,7 +25,7 @@ Je précise tout de suite :
 **–** il peut y avoir plusieurs exemplaires de la même boîte ;  
 **–** je ne suis pas Technic, donc la majorité des pièces ici sont issues de la gamme System.
 
-![](/media/archive/9954de6b23d8e29eea0e5fa5.jpg)
+![](/media/archive/2010/9954de6b23d8e29eea0e5fa5.webp)
 
 Alors, que peut-on y trouver ?  
 **–** 80 briques inclinées 1x1 (slope 1x1 ou cheese part) ;  

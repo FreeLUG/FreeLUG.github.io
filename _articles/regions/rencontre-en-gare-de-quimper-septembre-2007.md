@@ -18,7 +18,7 @@ J’avais demandé à Dominick de Brest, et deux autres non adhérents de venir 
 
 Un premier contact a donc eu lieu le 8 septembre dernier, avec Ronan accompagné de son amie et de leur petite fille, à la gare de Quimper.
 
-![](/media/archive/b04bb06f2666e428aedb2c44.jpg)
+![](/media/archive/2007/b04bb06f2666e428aedb2c44.webp)
 
 Avant le repas, je leur ai présenté la panoplie du parfait freelugien (tee shirts, sweet shirt, badge, etc...) parlé des expositions chez nous, en Bretagne, et en France, sans oublier la petite brique.
 

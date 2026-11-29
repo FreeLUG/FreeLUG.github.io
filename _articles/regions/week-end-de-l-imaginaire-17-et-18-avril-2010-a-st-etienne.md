@@ -33,4 +33,4 @@ Donc si vous êtes intéressé par le jeu, venez nous voir !
 [les nocturnes foreziennes](http://www.nocturnes-foreziennes.org/)  
 **–** [Résumé de notre participation en 2009](/articles/36-heures-de-lego-non-stop-a-saint-etienne/)
 
-![](/media/archive/a33baa86255889df05e539ea.jpg)
+![](/media/archive/2010/a33baa86255889df05e539ea.webp)

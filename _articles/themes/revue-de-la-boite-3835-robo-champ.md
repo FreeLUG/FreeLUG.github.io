@@ -15,13 +15,13 @@ Voici finalement le moment de tester Robo Champ, un jeu de société LEGO avec d
 
 A l’ouverture de la boîte, je constate un nombre fourni de pièces, et une notice de montage assez épaisse. Pas de doute, ce jeu laisse une grande part à la construction.
 
-![](/media/archive/0421730907bdfe33ea161fd7.jpg)
+![](/media/archive/2009/0421730907bdfe33ea161fd7.webp)
 
 **Ouverture de la boîte**
 
 En fait si je vous montre la configuration du dé, et que vous faites attention aux couleurs des trois robots, vous allez sans doute devinez le principe du jeu.
 
-![](/media/archive/b03872cadfa8f655480f8ea9.jpg)
+![](/media/archive/2009/b03872cadfa8f655480f8ea9.webp)
 
 **Un dé multicolore**
 
@@ -29,7 +29,7 @@ Robo Champ est calqué sur un vieux jeu pour enfant ou chaque joueur devait asse
 
 Le principe est donc très simple, on désassemble tous les robots et on place tous les éléments au centre dans un pot commun. Chaque joueur garde le corps de son robot. Ensuite on lance le dé, et on peut choisir une pièce de robot de la couleur indiquée par le dé.
 
-![](/media/archive/12b669337ddcbaf2eb4dcbd0.jpg)
+![](/media/archive/2009/12b669337ddcbaf2eb4dcbd0.webp)
 
 **Début de partie**
 
@@ -39,7 +39,7 @@ Je vous passerai les subtilités de règles lorsque la pioche est vide, car cela
 
 Les trois robots sont construits sur un modèle similaire. Les bras et les jambes se clipsent, en revanche la tête tient avec des tenons, ce que je trouve particulièrement décevant. En effet si les designers avait utilisé le même système de clip pour la tête, on aurait pu clipser une jambe sur le cou, ce qui ajoute au caractère comique du robot assemblé. En effet en cours de partie, il n’est pas rare de se retrouver avec un robot à 4 jambes par exemple...
 
-![](/media/archive/c1115a4b934eef37dbf29bc8.jpg)
+![](/media/archive/2009/c1115a4b934eef37dbf29bc8.webp)
 
 **Le robot à 4 jambes !**
 
@@ -49,7 +49,7 @@ En effet ma fille avait tendance à essayer de monter le robot de la couleur de 
 
 En ce qui concerne les règles alternatives suggérées, il n’y a rien de mirobolant. Le livre de règles propose un vol à l’aveuglette en cas de face noire (pour ajouter encore plus de hasard), ou un échange de toutes les pièces en cas de face d’échange (ce qui fait que si vous étiez en train de gagner avec seulement un élément manquant, vous pouvez vous retrouver à perdre... ou inversement). La règle suggère aussi de construire un robot blanc avec vos propres briques, pour pouvoir jouer à quatre joueurs.
 
-![](/media/archive/7f494f9b27b67fe2fdd67e82.jpg)
+![](/media/archive/2009/7f494f9b27b67fe2fdd67e82.webp)
 
 **Le robot champion qui tient sa coupe !**
 

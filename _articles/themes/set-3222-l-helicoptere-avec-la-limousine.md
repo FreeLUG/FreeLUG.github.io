@@ -15,7 +15,7 @@ Avec le retour de la gamme aéroportuaire cette année, LEGO nous propose un set
 
 ## La boîte
 
-![](/media/archive/8783a3c0fcc49d08930971a5.jpg)
+![](/media/archive/2010/8783a3c0fcc49d08930971a5.webp)
 
 **la boîte**
 
@@ -27,7 +27,7 @@ Avec le retour de la gamme aéroportuaire cette année, LEGO nous propose un set
 **–** nombre de minifigs : 4  
 **–** prix moyen constaté : environ 30€
 
-![](/media/archive/55ef8bb514b703f91094cb5d.jpg)
+![](/media/archive/2010/55ef8bb514b703f91094cb5d.webp)
 
 **l’arrière de la boîte**
 
@@ -38,7 +38,7 @@ On voit bien que l’intérieur de l’hélicoptère et de la limousine est acce
 
 On ouvre la boîte...
 
-![](/media/archive/d513ca5f1adf3431db4a9c2d.jpg)
+![](/media/archive/2010/d513ca5f1adf3431db4a9c2d.webp)
 
 **le contenu**
 
@@ -48,55 +48,55 @@ Puis on commence le montage par la limousine.
 
 La base de la limousine est fait de deux châssis de voitures...
 
-![](/media/archive/5406517df918bee3ac2702e1.jpg)
+![](/media/archive/2010/5406517df918bee3ac2702e1.webp)
 
 **le châssis**
 
 Puis après ça se construit tranquillement. Six portes pour la limousine...
 
-![](/media/archive/c8b1e1ae02931497d2b644d5.jpg)
+![](/media/archive/2010/c8b1e1ae02931497d2b644d5.webp)
 
 **en construction...**
 
 Et puis on arrive à la fin quand le moteur démarre et embarque ses passagers...
 
-![](/media/archive/72b61f86cb1918fd0fb70530.jpg)
+![](/media/archive/2010/72b61f86cb1918fd0fb70530.webp)
 
 **limousine finie**
 
 L’intérieur de la limousine est un peu équipé. Il y a deux verres pour le champagne et une télé avec la diffusion des aventures de Clutch Powers ;-)
 
-![](/media/archive/c640400c7fc16534705dad61.jpg)
+![](/media/archive/2010/c640400c7fc16534705dad61.webp)
 
 **intérieur de la limousine**
 
 **–** Après la limousine, on attaque le montage de l’hélicoptère...
 
-![](/media/archive/4cc089a4429bb2377c4473b8.jpg)
+![](/media/archive/2010/4cc089a4429bb2377c4473b8.webp)
 
 **pièces pour l’hélico...**
 
 Rien de particulier pour le montage de l’hélicoptère. Quand on arrive à la fin du sachet numéro 2, on a déjà fait la moitié de l’hélicoptère.
 
-![](/media/archive/6065cc92be62ce7c9b1aa193.jpg)
+![](/media/archive/2010/6065cc92be62ce7c9b1aa193.webp)
 
 **fin du 1er sachet de l’hélico...**
 
 Puis on fini cet hélicoptère privé sans difficulté.
 
-![](/media/archive/b5a9ed3a62ab1a048b2065be.jpg)
+![](/media/archive/2010/b5a9ed3a62ab1a048b2065be.webp)
 
 **hélico fini**
 
 Il ne manque plus que les passagers et c’est parti. Comme dans la limousine, il y a 2 tasses. Là c’est pour prendre de l’aspirine après avoir un peu trop bu de champagne !
 
-![](/media/archive/b5fc3274df5efdb856e9fefe.jpg)
+![](/media/archive/2010/b5fc3274df5efdb856e9fefe.webp)
 
 **intérieur de l’hélico**
 
 ## Conclusion
 
-![](/media/archive/0eb9f92223d44cf85e7c73e2.jpg)
+![](/media/archive/2010/0eb9f92223d44cf85e7c73e2.webp)
 
 **à l’héliport....**
 

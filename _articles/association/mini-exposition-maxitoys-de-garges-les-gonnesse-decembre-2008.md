@@ -14,11 +14,11 @@ Pour la seconde année, le rendez-vous était à nouveau pris pour la période d
 
 Manu est venu équipé du Faucon Millenium UCS, terminé la veille au soir qui a impressionné bon nombre de clients.
 
-![](/media/archive/5df297c7c7b947c43b9e5f10.jpg)
+![](/media/archive/2008/5df297c7c7b947c43b9e5f10.webp)
 
 De mon côté, j’ai apporté la reproduction des fameuses maisons de Lannion déjà présentées à Kidexpo, quelques véhicules Indiana Jones, une petite scène SW (l’attaque des Storm troopers pour envahir le Rebel Blockade Runner) qui mettait en scène les figurines des battle packs récents et une petite scène Castle pour présenter quelques produits de la gamme.
 
-![](/media/archive/13093e456bb6ef201e6511ed.jpg)
+![](/media/archive/2008/13093e456bb6ef201e6511ed.webp)
 
 David, plus connu sous le nom de Guss, venu tout droit de Suisse, a apporté dans ses bagages, en plus de quelques chocolats, un petit MOC à étage sur le thème Castle.
 

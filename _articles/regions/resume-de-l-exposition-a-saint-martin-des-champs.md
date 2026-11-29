@@ -30,7 +30,7 @@ Pour cette cinquième édition de la maquette, la municipalité de Saint-Martin-
 
 Toutes les créations LEGO des 23 participants ont donc pris place sur les 53 mètres de tables dans une belle et lumineuse salle de 300m2 environ.
 
-![](/media/archive/e832aa9cad622ced4ee715bb.jpg)
+![](/media/archive/2010/e832aa9cad622ced4ee715bb.webp)
 
 Après l’installation des tables vendredi matin avec Vincent de BeLUG, arrivé la veille, nous avons commencé le montage de nos dioramas en attendant l’arrivée progressive des adhérents de FreeLUG, Legopirate, SeTechnic.
 
@@ -38,7 +38,7 @@ Vers 16h30, arrivée de la commission de sécurité (pompiers, mairie, police) q
 
 Samedi matin, arrivée des derniers participants, petit discours officiel de bienvenue de votre coordinateur local qui est aussi vice président du club organisateur.
 
-![](/media/archive/687952d06a9fea19fc757d7a.jpg)
+![](/media/archive/2010/687952d06a9fea19fc757d7a.webp)
 
 14 heures, le salon commence, et déjà, le public, malgré la chaleur, est émerveillé par nos créations légotiques.  
 Pour les enfants, un concours a été organisé pour trouver le nombre de briques sur une maxifig de Dominick, une boîte était en jeu, même chose le lendemain.
@@ -68,7 +68,7 @@ PS : mon club de la maquette a reçu une invitation polonaise pour leur salon (
 
 Nous sommes arrivés vendredi soir avec Erik et Daniela à Saint-Martin-des-Champs et c’est avec un vif plaisir que nous avons retrouvé Jean-Marc qui était déjà à pied d’œuvre pour monter son gigantesque diorama. Jusqu’au samedi matin, les arrivées se sont succédées, les tables se sont garnies de Mocs, de sets et de dioramas, tous plus beaux les uns que les autres.
 
-![](/media/archive/8c23d41a312fdcd6a2bb42e6.jpg)
+![](/media/archive/2010/8c23d41a312fdcd6a2bb42e6.webp)
 
 L’accueil par le club de maquettisme local a été très sympathique et les rencontres ont été très enrichissantes.
 
@@ -86,7 +86,7 @@ _Thierry - Mindrunner_
 
 Chose promise, chose due. [Après le château de Tonquédec présenté à Ploulec’h](/articles/resume-de-l-exposition-a-ploulec-h-du-26-au-28-mai-2007/), je suis revenu exposer en Bretagne, cette fois-ci avec une reproduction des trois maisons de Lannion bien connues.
 
-![](/media/archive/413a62f047cf196a751ec00e.jpg)
+![](/media/archive/2010/413a62f047cf196a751ec00e.webp)
 
 Une quinzaine d’exposants LEGO se sont retrouvés sous l’impulsion de Jean-marc, avec pour moi de nouvelles rencontres.
 
@@ -102,7 +102,7 @@ Actualité oblige, nous avons proposé aux visiteurs un stand pour bien se prép
 **–** un [NXTBall](/articles/nxtball/) - sorte de match entre robots,  
 **–** un [stade de foot](http://guide.lugnet.com/set/3569) LEGO, personnalisé par ma fille Corentine.
 
-![](/media/archive/8c5ae4973f73b2431e8add5c.jpg)
+![](/media/archive/2010/8c5ae4973f73b2431e8add5c.webp)
 
 Le NTXBall, déjà présenté à [l’exposition de Cholet](/articles/un-salon-lego-dans-l-ancienne-capitale-de-la-chaussure/), a encore connu le succès auprès des ados, toujours très fiers de gagner contre les parents.  
 Certains, parmi les plus jeunes, ont eu aussi du mal à quitter le terrain de foot de Corentine, et beaucoup ont été surpris de voir que LEGO avait produit ce genre de sets.
@@ -119,7 +119,7 @@ _Corentine & Ghislain (Dagobot)_
 
 Malgré mon emploi du temps plus que chargé, j’ai décidé au dernier moment de participer au salon de la maquette de Saint-Martin. 150 m² rien que pour nous, une belle salle de jeux !
 
-![](/media/archive/e3cd648347635f4ef1c58cb8.jpg)
+![](/media/archive/2010/e3cd648347635f4ef1c58cb8.webp)
 
 Je présentais :  
 **–** le Space Hulk,  
@@ -128,7 +128,7 @@ Je présentais :
 [vidéo](http://www.youtube.com/watch?v=LwswXCSiHh8)  
 **–** et ma collection de plus d’un millier de minifigs qui ne cesse de s’étoffer (Merci Erik, Dominick, Mikebato, Brigitte, Arnaud), il va encore falloir fabriquer des vitrines !
 
-![](/media/archive/1afcbdf0a73659d575f59d99.jpg)
+![](/media/archive/2010/1afcbdf0a73659d575f59d99.webp)
 
 J’ai passé un très bon week-end, d’heureuses rencontres et revoyures.
 
@@ -144,7 +144,7 @@ Cette expo était pour moi l’occasion de passer quelques jours en Bretagne. Et
 
 De mon côté, j’ai participé au grand diorama CITY avec Vincent, Jean-Claude et Erik. J’ai continué à agrandir ma zone commerciale déjà présentée à [Bourgoin-Jallieu en 2009](/articles/resume-de-l-exposition-a-bourgoin-jallieu/) que j’ai complétée avec un garage et concessionnaire automobile ainsi qu’une station service. J’ai aussi ramené quelques bâtiments modulaires.
 
-![](/media/archive/a3e3cf423119cd78c64e23a2.jpg)
+![](/media/archive/2010/a3e3cf423119cd78c64e23a2.webp)
 
 Sinon une superbe exposition, avec de nouvelles connaissances. Il y avait une grande diversité de choses à voir. Merci aux organisateurs pour leur accueil.
 
@@ -166,7 +166,7 @@ Je ne me suis pas couché trop tard, étant fatigué du voyage. 800kms tout de m
 
 Le lendemain, jour de montage, il a fallu monter les tables et les positionner avant de pouvoir y mettre nos maquettes. Dans le courant de l’après midi, plusieurs exposants sont arrivés. Le montage allait bon train.
 
-![](/media/archive/b6db185dc2f23a4165585e11.jpg)
+![](/media/archive/2010/b6db185dc2f23a4165585e11.webp)
 
 Le samedi matin, les derniers exposants sont arrivés, même avant moi, qui en ai bien profité pour dormir un max. Le public est arrivé en nombre, malgré le beau temps et la chaleur qui régnait, surtout dans la salle. Le regard des adultes mais aussi des enfants qu’ils nous ont porté tout au long de l’exposition m’a vraiment agréablement surpris tout autant qu’amusé : voir de grands enfants que nous sommes, des passionnés du LEGO, mais pas comme ils le pensaient aussi. Nous, fans, nous savons de quoi nous parlons.
 
@@ -186,23 +186,23 @@ _Vincent de BELUG_
 
 Mickael présentait une superbe île pirates,
 
-![](/media/archive/065f280213f42d02f123f61e.jpg)
+![](/media/archive/2010/065f280213f42d02f123f61e.webp)
 
 Dominick un diorama StarWars - Hoth ainsi que des maxifigs
 
-![](/media/archive/81469d8db0dd4dc8ec1637e9.jpg)
+![](/media/archive/2010/81469d8db0dd4dc8ec1637e9.webp)
 
-![](/media/archive/32544758db2d78f9ea006909.jpg)
+![](/media/archive/2010/32544758db2d78f9ea006909.webp)
 
 Paul des modèles Technic ainsi qu’un splendide Venator UCS.
 
-![](/media/archive/54b26b2da79ff1d527629ef7.jpg)
+![](/media/archive/2010/54b26b2da79ff1d527629ef7.webp)
 
-![](/media/archive/f4c2ef0820071d0add13364a.jpg)
+![](/media/archive/2010/f4c2ef0820071d0add13364a.webp)
 
 Et enfin Brigitte qui proposait un coin construction
 
-![](/media/archive/dfb2e3d1dd6e0ef3ae1768c3.jpg)
+![](/media/archive/2010/dfb2e3d1dd6e0ef3ae1768c3.webp)
 
 * * *
 

@@ -20,11 +20,11 @@ Randan étant dans le Puy-de-Dôme à quelques kilomètres de Clermont-Ferrand, 
 
 Quelques modèles supplémentaires ont pris place entre les rallyes et la ville de Danielle qui a eu énormément de succès, autant auprès des enfants attirés par des scènes de la vie quotidienne que par les adultes fascinés par la dimension des constructions.
 
-![](/media/archive/60c529d418615cbc61d05896.jpg)
+![](/media/archive/2013/60c529d418615cbc61d05896.webp)
 
 C’était très sympa de présenter nos LEGO au milieu de pièces en bois tournées, mosaïques et autres tableaux. L’exposition avaient des stands magnifiques, d’ailleurs, la visite était très agréable.
 
-![](/media/archive/372cccd4799341f7eaf42d19.jpg)
+![](/media/archive/2013/372cccd4799341f7eaf42d19.webp)
 
 L’expérience est à renouveler car avec la bonne ambiance qui régnait dans la salle, le stand LEGO a apporté du sang neuf. Les montages sur place ont confirmé l’aspect très technique et la difficulté d’assembler certaines constructions.
 

@@ -22,11 +22,11 @@ Voix d’étoiles met en avant les voix du cinéma d’animation, cette année J
 
 Pendant ces quatre jours, j’ai donc animé un atelier de 12 enfants (jusqu’à 15 !), mon comparse Pierrick m’ayant fait faux bon pour la bonne cause : l’anniversaire de sa maman. LEGO France a prêté deux caisses pleines de briques de base, ce qui a permit à une partie du jeune public de réaliser des créations sympa :
 
-![](/media/archive/ed7d960d9b1b4140ad04679e.jpg)
+![](/media/archive/2010/ed7d960d9b1b4140ad04679e.webp)
 
 **des créations suberbes**
 
-![](/media/archive/1ae61a9f12629b4a2c375726.jpg)
+![](/media/archive/2010/1ae61a9f12629b4a2c375726.webp)
 
 **Des milliers de briques !!**
 
@@ -34,11 +34,11 @@ Pendant ces quatre jours, j’ai donc animé un atelier de 12 enfants (jusqu’�
 
 Deux décors étaient disponibles, la ville et le vaisseau dans l’espace :
 
-![](/media/archive/919ac43167f777307db5706d.jpg)
+![](/media/archive/2010/919ac43167f777307db5706d.webp)
 
 **le décor de ville**
 
-![](/media/archive/9a7e79c16e4dfa44ddceae71.jpg)
+![](/media/archive/2010/9a7e79c16e4dfa44ddceae71.webp)
 
 **Dans l’espace**
 

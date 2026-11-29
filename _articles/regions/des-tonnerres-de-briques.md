@@ -22,7 +22,7 @@ Pour ma première exposition en tant qu’organisateur, j’ai fait fort. Deux s
 
 Après acceptation du projet par l’association des commerçants, il a fallu trouver les personnes à exposer avec moi. Je profitais de ma présence à Cholet pour "engager" les derniers récalcitrants.
 
-[![](/media/archive/b3ddf58d3522a7c05c1d0ba3.jpg)](https://www.freelug.org/IMG/jpg/TdB1.jpg)
+[![](/media/archive/2012/b3ddf58d3522a7c05c1d0ba3.webp)](https://www.freelug.org/IMG/jpg/TdB1.jpg)
 
 A l’arrivée pas moins de 5 zones la première semaine et 6 la seconde !  
 **–** une zone portuaire avec JM, fidèle à lui même,  
@@ -33,14 +33,14 @@ A l’arrivée pas moins de 5 zones la première semaine et 6 la seconde !
 
 La seconde semaine, Bordolego aura son espace pompier dans l’entrée du magasin.
 
-![](/media/archive/b0bec2517468e05b91861f72.jpg)
+![](/media/archive/2012/b0bec2517468e05b91861f72.webp)
 
 Le montage s’est déroulé sans encombres, bien qu’il nous ait fallu pas moins de 11 h à 10 le dimanche, et environ 4h le lundi matin pour peaufiner... Peaufiner étant un bien grand mot car j’en ai rajouté jusqu’à la fin...
 
 Nous avions mis sur pied un concours pour faire gagner de nombreuses boîtes de LEGO ; la première semaine 5 lots Ninjago par jour + un lot CITY, la seconde semaine, 1 boite de DUPLO avec l’atelier de Brigitte par jour et du CITY tous le soirs... En point d’orgue les vendredis & samedis où nous faisions gagner des grosses boites.  
 Ainsi le premier week-end, le commissariat et le dernier faucon millénium, le second, un train de marchandise 7939 et l’Unimog Technic.
 
-![](/media/archive/e3aadd7467ac5e1dcdef1ab8.jpg)
+![](/media/archive/2012/e3aadd7467ac5e1dcdef1ab8.webp)
 
 Le dernier jour nous fîmes un jeu spécial pour gagner la gamme fusée, navette en découvrant le nombres de pièces de la deuch à Séb... pas moins de 500 participants pour 7 bonnes réponses. Un tirage et hop, partie avec une mère de famille présent au moment du tirage.  
 Un de ses enfants fit le tirage surprise de cette fin d’exposition : quelques boîtes achetés de ci de là pour l’expo à faire gagner aux exposants. 15 billets dans une boites et GO !
@@ -57,11 +57,11 @@ Un de ses enfants fit le tirage surprise de cette fin d’exposition : quelques
 
 Perdu pour les autres, il faudra revenir !
 
-[![](/media/archive/32b47d5e4b841c05e90c7237.jpg)](https://www.freelug.org/IMG/jpg/TdB4.jpg)
+[![](/media/archive/2012/32b47d5e4b841c05e90c7237.webp)](https://www.freelug.org/IMG/jpg/TdB4.jpg)
 
 L’exposition s’est passée sans réels problèmes - à part le vol du crâne - et le public, très nombreux a été ravi ! Les responsables du magasins nous ont largement félicités et nous offrent la possibilité de réitérer l’expo dès 2014 !
 
-[![](/media/archive/384afb2af69523defe87a7be.jpg)](https://www.freelug.org/IMG/jpg/TdB2.jpg)
+[![](/media/archive/2012/384afb2af69523defe87a7be.webp)](https://www.freelug.org/IMG/jpg/TdB2.jpg)
 
 Donc je tiens à remercier mes exposants : JM, Dom, Ronan, Jac, Damien, Vincent, JF, Séb, Gaëlle, Brigitte, Alain, Christophe, Bruno, Cyril, Roger, et ceux qui m’ont prêté du matériel, Gilles pour les BURP, Pierre pour la tour, et FreeLUG en général pour le prêt de plaques & nappes... Merci au président aussi de s’être déplacé pour le montage !
 
@@ -73,7 +73,7 @@ Bonjour
 
 Suite à l’invitation de Mickaël, j’ai amené, à sa demande, mon célébrissime diorama trains et ferries (bientôt 6 ans d’existence et pas démodé du tout).
 
-[![](/media/archive/408da43450ce89f5fe69a56f.jpg)](https://www.freelug.org/IMG/jpg/TdB3.jpg)
+[![](/media/archive/2012/408da43450ce89f5fe69a56f.webp)](https://www.freelug.org/IMG/jpg/TdB3.jpg)
 
 Le montage (dimanche) s’est passé dans de bonnes conditions, je remercie Damien pour son aide précieuse.
 
@@ -86,7 +86,7 @@ D’une façon générale, hormis les connecteurs cassés, le matériel LEGO 9V 
 
 Comme dans tout salon, il y a une fin, le diorama fut rangé en 3h30, après un coup de main pour déblayer la place sous l’œil d’un vigile de sécurité.
 
-![](/media/archive/a2c375086277cc77d665f959.jpg)
+![](/media/archive/2012/a2c375086277cc77d665f959.webp)
 
 Quant au reste de l’exposition, j’ai vu et revu les différents dioramas sans oublier bien sûr les exposants.
 
@@ -100,7 +100,7 @@ _jean marc_
 
 Partis de Saint Lô, Alain et moi sommes arrivés samedi 18 pour une semaine à Brest. Notre participation à l’espace enfants étant programmée du 20 au 25. Nous avons pu en arrivant voir la foule émerveillée autour des dioramas et constructions déjà exposés depuis une semaine. Aussitôt nos briques DUPLO, Toolo, etc. en sécurité et le tout nouvel espace enfant de la galerie découvert, nous avons participé à la surveillance des dioramas et avons répondu avec plaisir aux multiples questions des visiteurs curieux de voir des adultes s’amuser autant avec leurs briques.
 
-![](/media/archive/9481288101c62854b791c914.jpg)
+![](/media/archive/2012/9481288101c62854b791c914.webp)
 
 Ces expositions assez loin de chez soi ont l’avantages de nous faire rencontrer aussi d’autres exposants, et Brest a été riche de belles rencontres. Rendez-vous a été pris pour août et plus.
 
@@ -112,7 +112,7 @@ S’offrant aussi quelques moments de détente comme pilote de course dans la ga
 
 Je remercie Damien pour son implication avec moi, auprès des enfants et des Toolo.
 
-![](/media/archive/acb35e010a8e6ce34eab6ab4.jpg)
+![](/media/archive/2012/acb35e010a8e6ce34eab6ab4.webp)
 
 Après le dimanche de démontage, nous sommes rentrés certes fatigués. Mais la tête pleine de jolis souvenirs, dans la poche le petit cadeau qu’une petite fille accompagnée de sa maman tenait à m’apporter, tout spécialement.
 
@@ -124,7 +124,7 @@ Mickaël a relevé le défi et la réussite a été au rendez-vous.
 
 _Brigitte et Alain les Normands_
 
-![](/media/archive/825e4165e850ea808f1bee9b.jpg)
+![](/media/archive/2012/825e4165e850ea808f1bee9b.webp)
 
 * * *
 

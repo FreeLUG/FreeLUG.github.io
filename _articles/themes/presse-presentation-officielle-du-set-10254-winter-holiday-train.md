@@ -11,7 +11,7 @@ source_url: "https://www.freelug.org/spip.php?article2439"
 
 ## 10254 Winter Holiday Train
 
-[![](/media/archive/a83fe6057a6e02feaf3eb8d4.jpg)](https://www.freelug.org/IMG/jpg/10254_Box1_v39.jpg)
+[![](/media/archive/2016/a83fe6057a6e02feaf3eb8d4.webp)](https://www.freelug.org/IMG/jpg/10254_Box1_v39.jpg)
 
 Version originale ([lire la traduction française de la rédaction](#traduction))
 
@@ -73,34 +73,34 @@ Dans les éléments spéciaux cités, les roues rouges sont sorties dans le [tra
 
 ## Photos
 
-[![](/media/archive/aa27fbf53f5e8f2ca654794c.jpg)](https://www.freelug.org/IMG/jpg/10254_Back_01.jpg)
+[![](/media/archive/2016/aa27fbf53f5e8f2ca654794c.webp)](https://www.freelug.org/IMG/jpg/10254_Back_01.jpg)
 
-[![](/media/archive/82095912409dcf9aa7d1e386.jpg)](https://www.freelug.org/IMG/jpg/10254_Back_03.jpg)
+[![](/media/archive/2016/82095912409dcf9aa7d1e386.webp)](https://www.freelug.org/IMG/jpg/10254_Back_03.jpg)
 
-[![](/media/archive/01610b52edd16ff3808db68a.jpg)](https://www.freelug.org/IMG/jpg/10254_Back_04.jpg)
+[![](/media/archive/2016/01610b52edd16ff3808db68a.webp)](https://www.freelug.org/IMG/jpg/10254_Back_04.jpg)
 
-[![](/media/archive/1d6f75bcd498731033a8ae2b.jpg)](https://www.freelug.org/IMG/jpg/10254_Back_06.jpg)
+[![](/media/archive/2016/1d6f75bcd498731033a8ae2b.webp)](https://www.freelug.org/IMG/jpg/10254_Back_06.jpg)
 
-[![](/media/archive/ce1672b7b597d68a0f0648ea.jpg)](https://www.freelug.org/IMG/jpg/10254_Back_07.jpg)
+[![](/media/archive/2016/ce1672b7b597d68a0f0648ea.webp)](https://www.freelug.org/IMG/jpg/10254_Back_07.jpg)
 
-[![](/media/archive/bfbbd3e859be9484a4e79eaf.jpg)](https://www.freelug.org/IMG/jpg/10254_Back_08.jpg)
+[![](/media/archive/2016/bfbbd3e859be9484a4e79eaf.webp)](https://www.freelug.org/IMG/jpg/10254_Back_08.jpg)
 
-[![](/media/archive/95a9dd4f3dd54368853ceaec.jpg)](https://www.freelug.org/IMG/jpg/10254_Bottom_01.jpg)
+[![](/media/archive/2016/95a9dd4f3dd54368853ceaec.webp)](https://www.freelug.org/IMG/jpg/10254_Bottom_01.jpg)
 
-[![](/media/archive/5c68da47891b275601062932.jpg)](https://www.freelug.org/IMG/jpg/10254_Bottom_CallOut_01.jpg)
+[![](/media/archive/2016/5c68da47891b275601062932.webp)](https://www.freelug.org/IMG/jpg/10254_Bottom_CallOut_01.jpg)
 
-[![](/media/archive/4a5ecf0a1ff2d13fc1c7a272.jpg)](https://www.freelug.org/IMG/jpg/10254_Bottom_CallOut_02.jpg)
+[![](/media/archive/2016/4a5ecf0a1ff2d13fc1c7a272.webp)](https://www.freelug.org/IMG/jpg/10254_Bottom_CallOut_02.jpg)
 
-[![](/media/archive/a6a57a627d4316acb75971b3.jpg)](https://www.freelug.org/IMG/jpg/10254_Front_01.jpg)
+[![](/media/archive/2016/a6a57a627d4316acb75971b3.webp)](https://www.freelug.org/IMG/jpg/10254_Front_01.jpg)
 
-[![](/media/archive/885f90efdbfa06679b6451fc.jpg)](https://www.freelug.org/IMG/jpg/10254_Front_02.jpg)
+[![](/media/archive/2016/885f90efdbfa06679b6451fc.webp)](https://www.freelug.org/IMG/jpg/10254_Front_02.jpg)
 
-[![](/media/archive/9965ba8abfe3e90772852abc.jpg)](https://www.freelug.org/IMG/jpg/10254_Prod.jpg)
+[![](/media/archive/2016/9965ba8abfe3e90772852abc.webp)](https://www.freelug.org/IMG/jpg/10254_Prod.jpg)
 
-[![](/media/archive/3a25b440f041989e0f5539f2.jpg)](https://www.freelug.org/IMG/jpg/10254_Right_01.jpg)
+[![](/media/archive/2016/3a25b440f041989e0f5539f2.webp)](https://www.freelug.org/IMG/jpg/10254_Right_01.jpg)
 
-[![](/media/archive/ff52677e2557f837c8b05683.jpg)](https://www.freelug.org/IMG/jpg/10254_Right_02.jpg)
+[![](/media/archive/2016/ff52677e2557f837c8b05683.webp)](https://www.freelug.org/IMG/jpg/10254_Right_02.jpg)
 
-[![](/media/archive/e9a940e5058668004ae2c8e3.jpg)](https://www.freelug.org/IMG/jpg/10254_Right_03.jpg)
+[![](/media/archive/2016/e9a940e5058668004ae2c8e3.webp)](https://www.freelug.org/IMG/jpg/10254_Right_03.jpg)
 
-[![](/media/archive/b3b0825eac9f77131cf1459a.jpg)](https://www.freelug.org/IMG/jpg/10254_Right_04.jpg)
+[![](/media/archive/2016/b3b0825eac9f77131cf1459a.webp)](https://www.freelug.org/IMG/jpg/10254_Right_04.jpg)

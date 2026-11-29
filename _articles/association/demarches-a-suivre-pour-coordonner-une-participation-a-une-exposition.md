@@ -5,7 +5,7 @@ source_id: 632
 permalink: "/articles/demarches-a-suivre-pour-coordonner-une-participation-a-un\
   e-exposition/"
 source_url: "https://freelug.org/spip.php?article632"
-published_at: "2010-01-10T09:30:00Z"
+published_at: "2026-11-28T08:23:58Z"
 authors: [ "Erik \"brickerik\" Amzallag" ]
 description: "La participation à des expositions représente une part non
   négligeable de l’activité externe de l’association. Depuis la création de
@@ -18,9 +18,9 @@ La participation à des expositions représente une part non négligeable de l�
 Les étapes :
 
 1.  Validation par le CA
-2.  Diffusion de l’annonce sur la liste de discussion
+2.  Diffusion de l’appel à participation sur le forum
 3.  Inscription auprès de l’organisateur
-4.  Création d’un article pour le calendrier
+4.  Publication de l’annonce de l’exposition sur le forum
 5.  Rappel de l’exposition quelques jours avant
 6.  Rédaction du résumé
 7.  Remerciements auprès de l’organisateur
@@ -49,7 +49,6 @@ Les informations suivantes doivent être apportées :
 **–** le nombre de visiteurs attendus (si connu) ;  
 **–** les demandes de moyens mis à disposition par FreeLUG :
 
--   nouvelle liste de diffusion spécifique,
 -   tables,
 -   banderoles,
 -   budget,
@@ -66,9 +65,9 @@ Ne pas oublier que plus la demande sera faite à l’avance, mieux il sera possi
 Toutes les demandes de budget devront être soumises à accord préalable du CA. Les dépenses devront être justifiées par factures et _le coordinateur_ en sera le responsable.  
 Ces points sont issus du [règlement intérieur, section 1, article 5](/articles/reglement-interieur-de-l-association-freelug/)
 
-## 2) Diffusion de l’annonce sur la liste de discussion
+## 2) Diffusion de l’appel à participation sur le forum
 
-L’approbation du CA obtenue, _le coordinateur_ diffuse l’appel à participation sur la liste de discussion adhérente. Il prend soin de communiquer les informations suivantes :  
+L’approbation du CA obtenue, _le coordinateur_ diffuse l’appel à participation dans la rubrique [Expositions & Rencontres du forum FreeLUG](https://forum.freelug.org/c/communaute/communaute-expo/13). Le sujet permet de centraliser les échanges et les informations de préparation. Il prend soin de communiquer les informations suivantes :  
 **–** lieu de l’exposition ;  
 **–** date de l’exposition, et date de l’installation ;  
 **–** thème général de l’exposition, et éventuellement thème du stand de l’association FreeLUG ;  
@@ -76,9 +75,7 @@ L’approbation du CA obtenue, _le coordinateur_ diffuse l’appel à participat
 **–** nombre de personnes maximum ;  
 **–** surface disponible ;  
 **–** obligation de présence sur l’ensemble des jours, possibilité de roulement, etc. ;  
-**–** les éventuelles prises en charge par _l’organisateur_ : transport, hébergement, repas, etc. ;  
-**–** l’éventuelle liste de discussion dédiée à la préparation (liste régionale) ;  
-**–** l’éventuelle page wiki dédiée à la préparation (pour son contenu, voir aussi [\[WIKI\] Page d’organisation d’une exposition](/articles/wiki-page-d-organisation-d-une-exposition/)).
+**–** les éventuelles prises en charge par _l’organisateur_ : transport, hébergement, repas, etc.
 
 _Le coordinateur_ n’hésite pas à relancer régulièrement, et notamment à l’approche de la date limite d’inscription, si il estime le nombre de participants trop faible. C’est particulièrement vrai si l’annonce initiale a eu lieu plusieurs mois avant la date limite.
 
@@ -88,9 +85,9 @@ Une fois que _le coordinateur_ dispose des informations nécessaires (nombre de 
 
 Dès lors, _les participants_ - en particulier _le coordinateur_ - et donc l’association FreeLUG s’engagent à fournir la prestation annoncée : occupation de la surface demandée et présence du bon nombre de participants sur la durée convenue. En cas de désistement d’un des participants, _le coordinateur_ s’arrange pour trouver un remplaçant et/ou s’assurer de l’occupation de l’espace libéré. Il pense à informer _l’organisateur_ en cas de changement d’effectif.
 
-## 4) Création d’un article pour le calendrier
+## 4) Publication de l’annonce de l’exposition sur le forum
 
-Une fois l’inscription validée, _le coordinateur_ s’empresse de rédiger un petit article pour le calendrier du site, afin de promouvoir l’exposition et annoncer au plus tôt notre présence sur l’évènement. Cet article contient :  
+Une fois l’inscription validée, _le coordinateur_ complète le sujet dans la rubrique [Expositions & Rencontres du forum FreeLUG](https://forum.freelug.org/c/communaute/communaute-expo/13), afin de promouvoir l’exposition et annoncer au plus tôt notre présence sur l’évènement. L’annonce contient :  
 **–** nom de l’exposition ;  
 **–** lieu de l’exposition (ville, ainsi que l’adresse ou le nom du local) ;  
 **–** _organisateur_ de l’exposition ;  
@@ -100,15 +97,13 @@ Une fois l’inscription validée, _le coordinateur_ s’empresse de rédiger un
 **–** tarifs d’entrée (si connus) ;  
 **–** éventuellement thème du stand FreeLUG.
 
-A partir de cet instant, l’évènement est intégré dans le [calendrier papier](http://photos.freelug.org/main.php/v/FreeLUG/Documents/calendrier/) que nos partenaires diffusent, notamment à travers les commandes BrickLink. C’est donc l’assurance d’une plus grande visibilité. Un évènement ne saurait être intégré dans ce calendrier papier si il n’y a pas d’information sur le site Internet.
-
 ## 5) Rappel de l’exposition quelques jours avant
 
-Quelques jours avant l’exposition (une semaine par exemple), _le coordinateur_ fait un rappel de la tenue de l’exposition sur la liste de discussion générale (en donnant le lien vers l’article du calendrier).
+Quelques jours avant l’exposition (une semaine par exemple), _le coordinateur_ fait un rappel de la tenue de l’exposition dans le sujet du forum.
 
 ## 6) Rédaction du résumé
 
-L’évènement passé, _le coordinateur_ s’assure de la rédaction d’un article pour le site résumant l’exposition dans un délai raisonnable.  
+L’évènement passé, _le coordinateur_ s’assure de la publication sur le forum d’un article résumant l’exposition dans un délai raisonnable.  
 Cet article peut être rédigé par _le coordinateur_ et/ou tout autre _participant_. Chaque _participant_ doit avoir la possibilité de s’y exprimer.  
 L’article contient au moins :  
 **–** nom de l’exposition ;  

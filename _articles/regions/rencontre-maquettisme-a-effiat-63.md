@@ -16,7 +16,7 @@ J’exagère un petit peu dans la petite introduction de cet article. Pourtant E
 
 Première étape de la journée, trouver la salle. C’est pas si facile que l’on croit, même dans un petit village. J’ai fini par demander ma route à l’organisateur et enfin, arriver sur place. La deuxième étape fut très marquante pour tous le monde : mes voisins exposants, l’organisateur et moi-même. Un réseau en briques LEGO peut être plus grand que ce que l’on pense, et il était impossible de nous mettre à 3 sur une petite scène. Mais nous nous en sommes rendu compte seulement, en plaçant les tables. Il n’y en avait jamais assez. Et la scène se remplissait, sans que l’on puisse faire le tour du réseau. Jusqu’à ce qu’une idée de génie germe, dans la tête d’une organisatrice : "_Pourquoi vous vous mettez pas là, par terre, sur les planches de la scène ?_". J’ai dis oui ! Et le montage a enfin pu commencer. Ce fut toutefois une remarque récurrente durant ces deux jours, Jac, connu pour remuer les tables !!!
 
-![](/media/archive/98028c752d8dc430abfa3065.jpg)
+![](/media/archive/2007/98028c752d8dc430abfa3065.webp)
 
 **Vue d’ensemble**
 

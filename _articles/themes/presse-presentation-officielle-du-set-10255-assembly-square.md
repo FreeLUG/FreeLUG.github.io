@@ -22,36 +22,36 @@ _\*Le prix en Euro peut varier selon les pays. Visitez shop.LEGO.com pour conna�
 
 **Célebrez dix ans de Modular avec le set Assembly Square !**
 
-[![](/media/archive/f43e381a4fb7d7859551d5e6.jpg)](https://www.freelug.org/IMG/jpg/10255_Prod.jpg)
+[![](/media/archive/2016/f43e381a4fb7d7859551d5e6.webp)](https://www.freelug.org/IMG/jpg/10255_Prod.jpg)
 
 Rendez-vous sur l’extraordinaire Assembly Square, créé pour célébrer dix ans de bâtiments modulaires LEGO®, avec une richesse inégalée de détails complexes et des surprises cachées. La modularité des sections de construction permet d’accéder à un intérieur très détaillé, comprenant au niveau du sol : une boulangerie, un café et un fleuriste ; au premier étage : un magasin de musique, un studio photo et un cabinet dentaire ; le dernier niveau comprend un studio de danse et un appartement qui donne sur un toit-terrasse équipé d’un barbecue. L’extérieur du bâtiment dispose d’un trottoir au pavage détaillé avec mobilier de jardin pour le café, une fontaine, deux réverbères et une façade très élaborée avec des fenêtres et des portes magnifiquement détaillées. Trois enseignes à construire, une tour d’angle et une riche décoration de corniche complètent l’ensemble.  
 Collectionne et construit une ville entière avec la série LEGO® Creator Building Expert Modular, 10243 Le Restaurant Parisien, 10246 Le Bureau du Détective et 10251 La Banque de Briques.
 
-[![](/media/archive/4ec88258ece8ab403685da10.jpg)](https://www.freelug.org/IMG/jpg/10255_Back_23.jpg)
+[![](/media/archive/2016/4ec88258ece8ab403685da10.webp)](https://www.freelug.org/IMG/jpg/10255_Back_23.jpg)
 
 Le set 10255 comprend huit figurines et une figurine de bébé.
 
 **–** Comprend huit figurines : un dentiste, une barista, un boulanger, une fleuriste, un vendeur de musique, une danseuse, un photographe et une fan de LEGO®, ainsi qu’une figurine de bébé.
 
-[![](/media/archive/0082836e6ab26eb9970e5338.jpg)](https://www.freelug.org/IMG/jpg/10255_Top_01.jpg)
+[![](/media/archive/2016/0082836e6ab26eb9970e5338.webp)](https://www.freelug.org/IMG/jpg/10255_Top_01.jpg)
 
-[![](/media/archive/cdda34a22be75ab7244d9801.jpg)](https://www.freelug.org/IMG/jpg/10255_Top_02.jpg)
+[![](/media/archive/2016/cdda34a22be75ab7244d9801.webp)](https://www.freelug.org/IMG/jpg/10255_Top_02.jpg)
 
 **–** Les trois niveaux de l’Assembly Square disposent d’une façade élaborée authentique avec des fenêtres et des portes détaillées, trois enseignes à construire, une tour d’angle, une décoration de corniche élaborée et un toit terrasse. Le trottoir pavé est détaillé, et comprend une fontaine, du mobilier de café en plein air et deux réverbères. L’intérieur est très détaillé, il comprend une boulangerie, un fleuriste, un café, un magasin de musique, un studio photo, un cabinet dentaire, un appartement et un studio de danse.
 
-[![](/media/archive/eda85540695ea51461e8e5c6.jpg)](https://www.freelug.org/IMG/jpg/10255_Back_01.jpg)
+[![](/media/archive/2016/eda85540695ea51461e8e5c6.webp)](https://www.freelug.org/IMG/jpg/10255_Back_01.jpg)
 
 **–** Le rez-de-chaussée dispose d’une boulangerie avec comptoir, une caisse enregistreuse, des étagères, un four qui s’ouvre, un gâteau de mariage et des pâtisseries et des friandises assorties ; la boutique d’un fleuriste avec comptoir, une caisse enregistreuse, des outils de jardin, des arrangements de fleurs, bouquets et un perroquet ara bleu et jaune ; et un café avec machine à expresso, un comptoir, des banquettes et des cookies.
 
-[![](/media/archive/cdda34a22be75ab7244d9801.jpg)](https://www.freelug.org/IMG/jpg/10255_Top_02.jpg)
+[![](/media/archive/2016/cdda34a22be75ab7244d9801.webp)](https://www.freelug.org/IMG/jpg/10255_Top_02.jpg)
 
 **–** Le premier étage dispose d’un magasin de musique avec une batterie, deux guitares et un saxophone ; un studio photo avec un appareil photo classique à construire et son trépied réglable ; et un cabinet dentaire avec sa chaise inclinable, une salle d’attente, un téléphone et un évier.
 
-[![](/media/archive/abbf0c0f4fe7002b9e3bd319.jpg)](https://www.freelug.org/IMG/jpg/10255_Back_02.jpg)
+[![](/media/archive/2016/abbf0c0f4fe7002b9e3bd319.webp)](https://www.freelug.org/IMG/jpg/10255_Back_02.jpg)
 
 **–** Le niveau supérieur met en scène un studio de danse avec un piano à monter et un miroir ; un appartement avec un canapé convertible, une cuisine détaillée, des WC, un train LEGO® ainsi que des petits bâtiments modulaires et une Tour Eiffel miniatures, et un accès au toit avec un barbecue à construire, une table et une plante en piteux état.
 
-[![](/media/archive/2409ae30706d3b4cb94ca043.jpg)](https://www.freelug.org/IMG/jpg/10255_Back_03.jpg)
+[![](/media/archive/2016/2409ae30706d3b4cb94ca043.webp)](https://www.freelug.org/IMG/jpg/10255_Back_03.jpg)
 
 **–** Plusieurs accessoires tels qu’un tutu de ballerine, un Chihuahua, un bretzel, un poulet décoratif et des sucreries. Le set comprend également un téléphone, un grill, une poussette et des lampes à construire.  
 **–** Enlevez les différents étages pour accéder aux intérieurs détaillés.  
@@ -124,7 +124,7 @@ Le set 10255 comprend huit figurines et une figurine de bébé.
 **–**  Portrait du directeur de la banque dans le studio photo,  
 **–**  Les fenêtres en trans-green et trans-clear chez le fleuriste.
 
-[![](/media/archive/922309dd560430f2276d00a2.jpg)](https://www.freelug.org/IMG/jpg/LEGO_Designer_Videos_2017_Jamie_v1__Still.jpg)
+[![](/media/archive/2016/922309dd560430f2276d00a2.webp)](https://www.freelug.org/IMG/jpg/LEGO_Designer_Videos_2017_Jamie_v1__Still.jpg)
 
 Jamie, concepteur de ce set.
 
@@ -137,39 +137,39 @@ Etant fans de la gamme Creator Expert, nous ne sommes pas très objectifs mais t
 
 **Photos**
 
-![](/media/archive/e28f082bb5a985569306c727.jpg)
+![](/media/archive/2016/e28f082bb5a985569306c727.webp)
 
-![](/media/archive/c597fff919f7c30a7637096b.jpg)
+![](/media/archive/2016/c597fff919f7c30a7637096b.webp)
 
-[![](/media/archive/8b5b59f64171c4adf2f7881e.jpg)](https://www.freelug.org/IMG/jpg/10255_Front_01.jpg)
+[![](/media/archive/2016/8b5b59f64171c4adf2f7881e.webp)](https://www.freelug.org/IMG/jpg/10255_Front_01.jpg)
 
-[![](/media/archive/c7c4b58aa1a78e28c7b78fb5.jpg)](https://www.freelug.org/IMG/jpg/10255_Back_05.jpg)
+[![](/media/archive/2016/c7c4b58aa1a78e28c7b78fb5.webp)](https://www.freelug.org/IMG/jpg/10255_Back_05.jpg)
 
-[![](/media/archive/250d70ddb2d1e6f64a482dcd.jpg)](https://www.freelug.org/IMG/jpg/10255_Back_07.jpg)
+[![](/media/archive/2016/250d70ddb2d1e6f64a482dcd.webp)](https://www.freelug.org/IMG/jpg/10255_Back_07.jpg)
 
-[![](/media/archive/cdfe5c79c0608621e1c42572.jpg)](https://www.freelug.org/IMG/jpg/10255_Back_08.jpg)
+[![](/media/archive/2016/cdfe5c79c0608621e1c42572.webp)](https://www.freelug.org/IMG/jpg/10255_Back_08.jpg)
 
-[![](/media/archive/3448d08d5a4859863cb49f52.jpg)](https://www.freelug.org/IMG/jpg/10255_Back_09.jpg)
+[![](/media/archive/2016/3448d08d5a4859863cb49f52.webp)](https://www.freelug.org/IMG/jpg/10255_Back_09.jpg)
 
-[![](/media/archive/521adeacf4e484467f5c11f5.jpg)](https://www.freelug.org/IMG/jpg/10255_Back_11.jpg)
+[![](/media/archive/2016/521adeacf4e484467f5c11f5.webp)](https://www.freelug.org/IMG/jpg/10255_Back_11.jpg)
 
-[![](/media/archive/894fe2fa2e0f9419091cd985.jpg)](https://www.freelug.org/IMG/jpg/10255_Back_12.jpg)
+[![](/media/archive/2016/894fe2fa2e0f9419091cd985.webp)](https://www.freelug.org/IMG/jpg/10255_Back_12.jpg)
 
-[![](/media/archive/965fef5950f38fd2516f9379.jpg)](https://www.freelug.org/IMG/jpg/10255_Back_13.jpg)
+[![](/media/archive/2016/965fef5950f38fd2516f9379.webp)](https://www.freelug.org/IMG/jpg/10255_Back_13.jpg)
 
-[![](/media/archive/31b0d39111dde04952e17bd4.jpg)](https://www.freelug.org/IMG/jpg/10255_Back_14.jpg)
+[![](/media/archive/2016/31b0d39111dde04952e17bd4.webp)](https://www.freelug.org/IMG/jpg/10255_Back_14.jpg)
 
-[![](/media/archive/8bcd64ab7ad1f3636d4445bd.jpg)](https://www.freelug.org/IMG/jpg/10255_Back_15.jpg)
+[![](/media/archive/2016/8bcd64ab7ad1f3636d4445bd.webp)](https://www.freelug.org/IMG/jpg/10255_Back_15.jpg)
 
-[![](/media/archive/9c873b3d529ad98e2fab1417.jpg)](https://www.freelug.org/IMG/jpg/10255_Back_16.jpg)
+[![](/media/archive/2016/9c873b3d529ad98e2fab1417.webp)](https://www.freelug.org/IMG/jpg/10255_Back_16.jpg)
 
-[![](/media/archive/221960c5de3efec0f48e473a.jpg)](https://www.freelug.org/IMG/jpg/10255_Back_17.jpg)
+[![](/media/archive/2016/221960c5de3efec0f48e473a.webp)](https://www.freelug.org/IMG/jpg/10255_Back_17.jpg)
 
-[![](/media/archive/88933f27d315abe383ceefa5.jpg)](https://www.freelug.org/IMG/jpg/10255_Back_18.jpg)
+[![](/media/archive/2016/88933f27d315abe383ceefa5.webp)](https://www.freelug.org/IMG/jpg/10255_Back_18.jpg)
 
-[![](/media/archive/cdfe5c79c0608621e1c42572.jpg)](https://www.freelug.org/IMG/jpg/10255_Back_08.jpg)
+[![](/media/archive/2016/cdfe5c79c0608621e1c42572.webp)](https://www.freelug.org/IMG/jpg/10255_Back_08.jpg)
 
-![](/media/archive/7b84bdf57351ae80a742e156.jpg)
+![](/media/archive/2016/7b84bdf57351ae80a742e156.webp)
 
 ## L’annonce officielle en anglais :
 

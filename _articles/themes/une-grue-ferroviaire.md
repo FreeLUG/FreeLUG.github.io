@@ -18,7 +18,7 @@ Cette Grue ferroviaire est en réalité intégrée dans une rame complète compr
 
 Voilà presque un an que cette construction a germé dans mon esprit. Cette grue ferroviaire est inspirée des grues d’intervention sur voie ferrée qu’on aperçoit de temps à autre lors de reportages sur le déraillement de wagons.
 
-![](/media/archive/11f4696f0feaeb3f6aa7ca12.jpg)
+![](/media/archive/2005/11f4696f0feaeb3f6aa7ca12.webp)
 
 Je suis parti de photos glanées sur le web en faisant des recherches avec les mots clés "[railway, wrecking, crane, grue, ferroviaire](http://www.toytrains.com/catalogues/no6560_1957.html)". Cette grue permet dans la réalité le levage de wagons de 60t et même le levage de motrices de 120t et un peu plus. En Lego, elle a bien du mal à déplacer un wagon plat faute d’une solidité suffisante des bras de stabilisation. Ce n’est jamais que du plastique clippé tout ça :) Mais enfin, ça le fait bien pour jouer sur le réseau. Pour les amateurs de trains, sachez que cette grue est construite en 6 tenons de large.
 

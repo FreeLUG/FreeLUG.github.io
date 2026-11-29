@@ -16,13 +16,13 @@ Cette exposition dans la banlieue clermontoise s’annonçait bien, et ce fut un
 
 Cela commence le vendredi soir par l’accueil des organisateurs qui nous proposaient une pièce de 100 m² pour nous tout seuls ; et un hébergement offert dans un mobilhome à cinq minutes du lieu de l’exposition. Ensuite, le samedi, nous avions la matinée pour finir tranquillement notre installation avant l’inauguration de l’exposition par M. le Maire. Et là, grand succès ! Je cite : "Ah ! des LEGO ! toute ma jeunesse !". Et au discours inaugural, il évoque ses souvenirs de douleurs aux doigts lors de séances mémorables de LEGO. On ne pouvait pas le laisser repartir sans lui offrir un démonte-brique !!
 
-![](/media/archive/73ee9978be74c614c4355588.jpg)
+![](/media/archive/2007/73ee9978be74c614c4355588.webp)
 
 **la salle**
 
 Enfin, le dimanche matin, un bel article de presse dans "La Montagne" est venu couronner ce grand succès. Ils ont tout compris ces journalistes !! :)
 
-[![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Page_5.pdf "PDF - 529.8 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Page_5.pdf "PDF - 529.8 kio")
 
 **Article de presse**
 
@@ -30,19 +30,19 @@ en haut a gauche
 
 Notre table présentait trois facettes : tout de suite en entrant, il y avait le grand aéroport de Jean-Gérald, notre collectionneur de Tradilug, avec entre autres quelques modèles promotionnels assez rares.
 
-![](/media/archive/6ec98ec47f1760f6099ff64a.jpg)
+![](/media/archive/2007/6ec98ec47f1760f6099ff64a.webp)
 
 **L’aéroport**
 
 Sur la partie centrale, il y avait un réseau ville/train, avec un village, une zone artisanale, la gare, les pompiers et une superbe maison de maître. Au niveau des trains, Jac et moi présentions nos locomotives "Made in France". J’avais aussi installé mon système de cantonnement automatisé ; permettant l’alternance des trains conditionnés par des feux rouges ou verts. En ayant eu le temps de bien le régler le samedi matin, le système à très bien fonctionné (vidéo à la fin de l’article).
 
-![](/media/archive/3cbcff8e38d74aedc80893a8.jpg)
+![](/media/archive/2007/3cbcff8e38d74aedc80893a8.webp)
 
 **Maison de maitre**
 
 Enfin, sur la gauche, il y avait le réseau des ferry de Jean-Marc. Il n’a pas arrêté de faire des démonstrations de son réseau durant tout le week-end, captivant l’attention des grands mais surtout des petits...
 
-![](/media/archive/cdb08e10dadfd2e571c7b988.jpg)
+![](/media/archive/2007/cdb08e10dadfd2e571c7b988.webp)
 
 **Jean Marc et son ferry**
 
@@ -63,7 +63,7 @@ Jean-Marc
 Ce petit week-end entre AFOLs fut pour nous rempli d’excitation, de fierté et de sourire.  
 Et c’est avec une grande joie de voir le Tradilug (Traditionnal LEGO Users Group) c’est-à-dire l’exposition (de beaucoup) de sets officiels LEGO se réaliser pleinement en vrai. Pour cette exposition j’ai amené plus de 80 sets officiels de la ville. Les effets ne se sont pas fait attendre puisque que l’on pouvait, entre autres, entendre : « waaaaa cette avion là-bas je l’ai encore chez mes parents » (set 6368)... « Tu vois le camion de pompier à coté de la tour de contrôle et bien les gyrophares s’allument et il y a 2 sirènes dessus... » (set 6480) bref que de souvenirs évoqués mais aussi la démonstration de sets inédits en France comme les sets principalement américains dont notamment les sets 1475, 1687, 1702 6377 et 6391 ou les sets promotionnels AIRLINE dont notamment le 1772-1773-1774-1775-1817-1818-1973.
 
-![](/media/archive/51cc605a3f4587d137e1c0aa.jpg)
+![](/media/archive/2007/51cc605a3f4587d137e1c0aa.webp)
 
 **sets officiels Airline**
 
@@ -73,7 +73,7 @@ Je voudrais mettre en avant le public qui fut nombreux. J’ai été étonné de
 
 J’ai pu noter de façon remarquable un petit nombre de KFOL français s’intéresser à la brique, dont notamment un gentil garçon d’une dizaine d’année prénommé Johan avec qui j’ai pris le temps de discuter et j’ai pu constater avec admiration qu’il maîtrisait Bricklink aussi bien que moi ! Du coup nous avons gardé contact et il vient de m’envoyer un mail me disant qu’il venait de s’inscrire à FreeLUG. Je suis ravi que les enfants soient parmi nous et j’espère qu’ils seront aussi des exposants futurs.
 
-![](/media/archive/66a7314efccf10965c62d80d.jpg)
+![](/media/archive/2007/66a7314efccf10965c62d80d.webp)
 
 Je voudrais remercier Jérôme, Loys, Jean-Marc et mon père pour la bonne humeur que l’on a eu tout le long... les expositions renforcent les liens existants et en créent d’autres... et je suis ravi de la complicité que l’on a eu à 5, et même si tout n’a pas été parfait, ces petites imperfections ont été sources de bonnes rigolades.  
 Je voudrais aussi remercier le président de « Ceyrat Partage » pour son dévouement à faire de cette exposition une réussite mais aussi de nous avoir trouvé un beau logement gratuit. Je remercie par la même occasion son équipe ainsi que tous les exposants dont certains sont souvent venus nous voir (comme l’exposant du seigneur des anneaux).
@@ -92,7 +92,7 @@ L’entente pour le placement des modules s’est faite grâce à internet, comm
 
 Pour l’hébergement, nos avons eu gracieusement, à notre disposition un sympathique petit châlet, avec une belle vue sur le Puy-de-Dôme. Ce n’était pas le but du voyage, mais, c’est quand même à signaler ! Du coup le repos de nos journées bien remplies a été plus agréable.
 
-![](/media/archive/25d7f45cd53b515a1404ba20.jpg)
+![](/media/archive/2007/25d7f45cd53b515a1404ba20.webp)
 
 **Le petit Chalet**
 

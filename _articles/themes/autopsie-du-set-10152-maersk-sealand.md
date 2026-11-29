@@ -17,7 +17,7 @@ Le set [10152](http://guide.lugnet.com/set/10152) est disponible en quantité li
 Le set se compose de 988 éléments, et un poids de près de 2kg (boite comprise).  
 Le modèle construit mesure 69cm sur 15cm.
 
-![](/media/archive/fbf0a824b575ae43ceed7724.jpg)
+![](/media/archive/2004/fbf0a824b575ae43ceed7724.webp)
 
 **Boite 10152**
 
@@ -27,7 +27,7 @@ Boite non ouverte du set Maersk Sealand 10152
 
 Dès l’ouverture, on s’aperçoit que la boite est bien pleine. Une quinzaine de sachets contiennent les briques. Tout de suite, on remarque les rouges et une quantité non négligeable de bleu. Il y a également 6 planches d’autocollants au nom de Maersk.
 
-![](/media/archive/fb35ae31534c24ef669b7848.jpg)
+![](/media/archive/2004/fb35ae31534c24ef669b7848.webp)
 
 **sachets sets 10152**
 
@@ -40,7 +40,7 @@ On distingue tout de suite de très nombreuses tiles (plate lisse) et surtout un
 La base se compose de plate rouge sang (le nouveau rouge apparu avec les StarWars). Cela surprend un peu au départ car c’est une couleur assez crue. Tout de suite, on se rend  
 compte de la taille de la "bête".
 
-![](/media/archive/12a820740f7d9bda85af1f80.jpg)
+![](/media/archive/2004/12a820740f7d9bda85af1f80.webp)
 
 **Base 10152**
 
@@ -49,7 +49,7 @@ Etapes 1 et 2 de la construction du set 10152
 Après 2 couches de rouge, on attaque le bleu. La proue et la poupe se composent de slopes 33 et 45 degrés mais également des nouvelles pièces [ref](http://www.peeron.com/inv/parts/500)  
 en rouge (darkRed) et bleu Maesrk.
 
-![](/media/archive/dcba80b71e67b4d0a428065b.jpg)
+![](/media/archive/2004/dcba80b71e67b4d0a428065b.webp)
 
 **coque**
 
@@ -57,7 +57,7 @@ La coque prend forme, 2 couches de rouge et une de bleu
 
 Peu à peu, le poste de pilotage prend forme avec des escaliers à base de crémaillères blanches montées sur des charnières. De nombreuses petites fenêtres illustrent les cabines.
 
-![](/media/archive/eb113aae6a7708dad3a15f14.jpg)
+![](/media/archive/2004/eb113aae6a7708dad3a15f14.webp)
 
 **Cabine**
 
@@ -65,7 +65,7 @@ la cabine du navire avec ses escaliers
 
 Sous la coque de petites pieces rondes servent de support au bateau lorsqu’il ai posé. Y’en a quand meme 25 à mettre ;)
 
-![](/media/archive/27834fc9a59a484ddc197ffa.jpg)
+![](/media/archive/2004/27834fc9a59a484ddc197ffa.webp)
 
 **dessous de coque**
 
@@ -73,7 +73,7 @@ Vue de dessous, on voit nettement les 25 tile rondes 2\*2
 
 Une fois le bateau fini, on passe au support des containers. A partir de ce moment là, c’est un peu du travail à la chaine, notemment les containers gris au nombre de 30 !
 
-![](/media/archive/0996e2413735c6609ab45d18.jpg)
+![](/media/archive/2004/0996e2413735c6609ab45d18.webp)
 
 **le navire**
 

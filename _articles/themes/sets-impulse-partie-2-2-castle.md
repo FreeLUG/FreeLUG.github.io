@@ -17,44 +17,44 @@ Comme pour la gamme City, les plus jeunes fans de Castle n’ont pas été oubli
 
 Deux sont sortis dès le début de l’année :
 
-[![](/media/archive/614d38bf6946d507a2a1fb69.jpg)](https://www.freelug.org/IMG/jpg/M1-2.jpg)
+[![](/media/archive/2008/614d38bf6946d507a2a1fb69.webp)](https://www.freelug.org/IMG/jpg/M1-2.jpg)
 
 **Impulse Castle de Janvier 2008**
 
 Complétés par une nouvelle boîte cette été :
 
-![](/media/archive/9618179a87116c8b488ea4ee.jpg)
+![](/media/archive/2008/9618179a87116c8b488ea4ee.webp)
 
 **Impulse Castle de Juin 2008**
 
 Les montages de ces sets sont simples et comportent de nombreux accessoires : armes, casques et autres animaux...
 
-![](/media/archive/f77e42744e1b2bb3f18af0c5.jpg)
+![](/media/archive/2008/f77e42744e1b2bb3f18af0c5.webp)
 
 **Un montage simple pour des heures de jeu**
 
 Les sets 5615 et 5618 ne raviront pas les plus vieux mais sont parfaits pour les plus jeunes d’entre nous.
 
-[![](/media/archive/e87a2c3c6932bafa7a9e05a3.jpg)](https://www.freelug.org/IMG/jpg/M4-2.jpg)
+[![](/media/archive/2008/e87a2c3c6932bafa7a9e05a3.webp)](https://www.freelug.org/IMG/jpg/M4-2.jpg)
 
 **Des sets simples parfait pour les plus jeunes**
 
 Mais pour nous les plus vieux le trésor de cette gamme réside en la boîte 5614 :
 
-![](/media/archive/420297aae2858346215d1e3d.jpg)
+![](/media/archive/2008/420297aae2858346215d1e3d.webp)
 
 **Le plus original de cette gamme**
 
 Cette boite contient en effet une minifig exclusive de la gamme Castle : le magicien gris !
 
-![](/media/archive/c7dd305ce2cc29e847a449f6.jpg)
+![](/media/archive/2008/c7dd305ce2cc29e847a449f6.webp)
 
 **Abracadabra !!**
 
 Pour ce qui est de l’avenir des sets Impulse Castle rien n’a encore filtré de la future gamme LEGO 2009.  
 Il est par contre intéressant de noter la présence de sets Impulse parmi les futurs nouveaux sets Pirates 2009.
 
-![](/media/archive/49274c2025db5eb31a1d94ba.jpg)
+![](/media/archive/2008/49274c2025db5eb31a1d94ba.webp)
 
 **A suivre pour 2009**
 

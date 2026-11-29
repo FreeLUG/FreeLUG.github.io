@@ -24,27 +24,27 @@ Parmi d’autres, véhicules à vapeur, dirigeables, engins mécaniques, il exis
 
 Le genre veut que les engins soient plus gros les uns que les autres, équipés d’énormes machineries à vapeur à l’efficacité moyenne si ce n’est faible.
 
-![](/media/archive/42ff3b355361b585ccd8f1bc.jpg)
+![](/media/archive/2008/42ff3b355361b585ccd8f1bc.webp)
 
-![](/media/archive/ac21708bc86c45ecb7ffad0c.jpg)
+![](/media/archive/2008/ac21708bc86c45ecb7ffad0c.webp)
 
-![](/media/archive/28428b74668315ad4bfce480.jpg)
+![](/media/archive/2008/28428b74668315ad4bfce480.webp)
 
-![](/media/archive/d0bb79c65f8b6fbb49ed274e.jpg)
+![](/media/archive/2008/d0bb79c65f8b6fbb49ed274e.webp)
 
 Cela n’empêche pas les petits véhicules plus à la porté du premier bricoleur.
 
-![](/media/archive/80990efead32644f453af38c.jpg)
+![](/media/archive/2008/80990efead32644f453af38c.webp)
 
-![](/media/archive/18d85371602ff40206e42cef.jpg)
+![](/media/archive/2008/18d85371602ff40206e42cef.webp)
 
 ## Habitations
 
 Particularité de ce thème, les habitations prennent place sur de petits rochers volants, en général riche en végétation.
 
-![](/media/archive/2ff598d8a1de4bd5f81d247b.jpg)
+![](/media/archive/2008/2ff598d8a1de4bd5f81d247b.webp)
 
-![](/media/archive/51f2bad875369e8dd589d99d.jpg)
+![](/media/archive/2008/51f2bad875369e8dd589d99d.webp)
 
 ## Comment faire du SteamPunk ?
 
@@ -56,7 +56,7 @@ Les personnes souhaitant s’investir dans ce thème piocheront de nombreuses pi
 
 Le Steampunk trouve son inspiration dans de nombreux domaines, comme les romans de Jules Verne, ou encore en adaptant d’autres fictions. FBTB avait ainsi réalisé un concours [StarWars Steampunk](http://www.fbtbforums.net/viewtopic.php?t=25755).
 
-![](/media/archive/6a0f579e9de3c217c2529164.jpg)
+![](/media/archive/2008/6a0f579e9de3c217c2529164.webp)
 
 ## Webographie
 

@@ -29,13 +29,13 @@ A l’occasion du second salon de _l’Univers du Jeu Réduit_ qui s’est tenu 
 
 Suite au mail de l’organisateur fin janvier, après avoir accepté la prise en charge du stand le plus grand possible, j’ai contacté patiemment mes collègues de FreeLUG, FestiBriques, BeLUG, et enfin à ma grande surprise ceux du forum Legopirates dont c’était la première sortie nationale (Dominick et sa famille , Thierry et sa fille , Jérôme et sa famille , David, Serge, Arnaud)
 
-![](/media/archive/d7934ae8bf3699d139b4be50.jpg)
+![](/media/archive/2009/d7934ae8bf3699d139b4be50.webp)
 
 L’inscription close à plusieurs reprises suite aux défections et arrivées de dernière minute a permis aux exposant(e)s de peaufiner leur projet.
 
 Plusieurs thèmes ont été présentés au public : StarWars avec des créations étonnantes chez Legopirate (lp), LEGO vintage, Technic par Arnaud, Patrick Ménard (qui remplaçait exceptionnellement et à la dernière minute Francois-Xavier et Marc de la Roche-sur-Yon), Techball par Ghislain, partie LEGO pour enfants par Brigitte, collection de 850 minifigs et GBB par Ronan, médiéval par Stéphane, diorama trains et ferries par moi-même et enfin diorama commun de 18mx3m par Jean-Claude, Denis, Daniela et leurs aides.
 
-![](/media/archive/2d0c1c91bf35134fbb17d9a9.jpg)
+![](/media/archive/2009/2d0c1c91bf35134fbb17d9a9.webp)
 
 Sous les deux dioramas, le salon avait prévu une rangée de gros projecteurs multicolores style Olympia pour nous mettre en valeur.
 
@@ -56,7 +56,7 @@ _Jean-Marc coordinateur du grand Ouest_
 
 Arrivée très tardivement comme exposante, je me suis régalée de l’espace disponible pour ajouter ma petite touche au diorama de Jean-Claude et Denis. L’organisation de Jean-Marc était parfaite, les rencontres entre les fans de notre petite brique enrichissantes et les retrouvailles avec les amis sympathiques.
 
-![](/media/archive/21b9d8840eafadf0a5d89d58.jpg)
+![](/media/archive/2009/21b9d8840eafadf0a5d89d58.webp)
 
 Merci aux organisateurs très sympathiques du salon, au responsable de Jouetland et bien sur à Jean-Marc.
 
@@ -70,7 +70,7 @@ Histoire de participer et par amitié pour Jean-Marc, je me suis inscrite dès l
 
 Jusqu’aux jours précédents le jour J, je me sentais un peu hors jeu (classe Duplo) parmi ces ferrys, trains, grande roue, éolienne. Tous d’une grande notoriété. La gentillesse des organisateurs de Cholet, du responsable JOUETLAND et la participation de JCP et de Daniela expert en diorama à ce week-end m’ont permis d’installer mon atelier LEGO/château fort. Donc revenue dans mon élément ce fut un week-end inoubliable. Alain, lui n’a pas décroché des stands LEGO et est prêt à repartir.
 
-![](/media/archive/6474965d4bdd84811d86a925.jpg)
+![](/media/archive/2009/6474965d4bdd84811d86a925.webp)
 
 Pour les Freelugiens, je confirme pour participer juste un tout petit pas à franchir, mais prévoir d’en repartir accros.
 
@@ -85,7 +85,7 @@ Natif de Cholet, c’est avec excitation que j’ai répondu à l’appel de Jea
 Ce fut une expérience très forte qui m’a aussi permis de rencontrer plein de passionnés en tout genre, dont certains font vraiment des choses extraordinaires.  
 Et puis, difficile de résister à tous ces regards d’enfants devant les LEGO !
 
-![](/media/archive/bb96ea67245f161b532a7d33.jpg)
+![](/media/archive/2009/bb96ea67245f161b532a7d33.webp)
 
 Grand merci donc à Jean-Marc, aux Freelugiens, aux LegoPiratiens, et bien sûr à tous les bénévoles Choletais.
 
@@ -101,7 +101,7 @@ Comme d’habitude, nous sommes arrivés à l’heure dite, heu avec 2h00 de ret
 
 Commence le rituel déchargement et mise en place. Et il y avait de quoi faire avec un diorama avoisinant les 13x2,4m. D’abord la réalisation du réseau, merci à [TD](/themes/track-designer/) car on a beau le travailler pendant des semaines, impossible de le connaitre par coeur. Et puis la tuile, le truc qui n’arrive jamais, la malchance, la bérézina, bref tout ce que vous voulez, après 2h00 de construction du réseau (oui il fallait au moins cela), vers 22h00 le PC qui nous lâche. Plus d’accès au fichier TD et autres supports pour réaliser le diorama. Faut dire que huit jours avant, en visite à [KidExpo](/articles/kidexpo-2009/) on lui avait appris à voler sans succès (plusieurs composants endommagés).
 
-![](/media/archive/fe842850359ec0fc8b1c7d64.jpg)
+![](/media/archive/2009/fe842850359ec0fc8b1c7d64.webp)
 
 Le diorama a quand même pu être terminé suivant les plans grâce entre autre aux copies papier (Ah le papier). A 23h00, arrivée de l’équipe de renfort (suite famille Petit en la personne d’Edwige, Julie et Michael) pour la mise en place de la zone agricole et la finalisation de la ville. Tout cela sous les conseils avisés de Daniela et Brigitte jamais loin.
 
@@ -125,7 +125,7 @@ _JCP_
 
 Pour une première exposition, c’était un peu long, mais c’était bien.
 
-![](/media/archive/afffdb7851c3e466772df9e6.jpg)
+![](/media/archive/2009/afffdb7851c3e466772df9e6.webp)
 
 Ce que j’ai préféré le plus, c’est la grand roue et le diorama StarWars de la bataille de Hoth. Il y avait aussi plein de belles choses comme les villes, les pirates, etc. Le samedi soir, il y avait beaucoup de monde (nocturne). Enfin bref, c’était un bon week-end !
 
@@ -137,13 +137,13 @@ _Maxime fils de Boris_
 
 C’est avec un grand respect pour le costume que le public (petits et grands) a lui-même chargé et déchargé les camions à la gare de ferroutage.
 
-![](/media/archive/e27a3a70b6611f08a8391982.jpg)
+![](/media/archive/2009/e27a3a70b6611f08a8391982.webp)
 
 **Le chef de gare surveille les opérations avec son assistant !**
 
 Ce fût un réel grand plaisir de contribuer au succès de cette (grande) constellation LEGO au milieu de l’univers du modèle réduit.
 
-![](/media/archive/251a74d93990a9cad504df67.jpg)
+![](/media/archive/2009/251a74d93990a9cad504df67.webp)
 
 PS :  
 Le couchage sur place a aussi été un grand moment source de souvenirs tenaces.
@@ -156,7 +156,7 @@ _DenisL_
 
 Une bien belle exposition,qui a permis de rassembler des afols d’horizons différents pour de très agréables rencontres au sein de FreeLUG et LegoPirate.
 
-![](/media/archive/8c6f7def1f0462b10b7b868c.jpg)
+![](/media/archive/2009/8c6f7def1f0462b10b7b868c.webp)
 
 Vivement 2011
 
@@ -190,7 +190,7 @@ Dimanche, ouverture de 10h à 18h, mais là, la météo clémente aidant, ça a 
 
 Sinon, on a eu d’excellents rapports avec les autres exposants LEGO et avec les membres de FreeLUG en particulier. On a eu un bon contact avec le public, des gens sympathiques, curieux, intéressés. De fait, le soir, en plus d’en avoir plein les pattes, certains d’entre nous avait la voix un peu fatiguée.
 
-![](/media/archive/14eb242a27ebba50123b631b.jpg)
+![](/media/archive/2009/14eb242a27ebba50123b631b.webp)
 
 J’ai, pour ma part, trouvé peu de temps pour visiter les autres stands mais j’en ai vu pas mal quand même. Les réseaux de trains miniatures étaient très impressionnants. Comme l’était la course des 24h de MINI Z. des bolides R C incroyables. On a pu voir aussi quand même une superbe démonstration en bassin de modélisme naval et bien sur, on a profité à loisirs des stands de Jean-Marc et de FreeLUG, deux dioramas immenses et superbes... Mais, nous n’avons pour autant pas à rougir de la comparaison surtout pour une première. On a eu un joli succès quand même : le diorama d’Hoth d’ar sparfel, le diorama space classic de whiplash, et le UCS Mallory de moi même ont énormément plu au public.
 
@@ -213,7 +213,7 @@ Heureusement, la présence bienveillante de Jean-Marc avec ses conseils et son e
 Le jour J est enfin arrivé ! Première rencontre dans la vraie vie pour les membres du forum. Passés les premières minutes, chacun reprend les habitudes prises sur le net et l’ambiance y est aussi bonne si ce n’est meilleure. Des visages sont enfin mis sur des pseudos.  
 De l’installation au rangement, le temps s’est écoulé rapidement entre les nombreuses et riches discussions à propos de la petite brique, les partages d’expériences, ou encore les échanges teintés d’admiration avec le public. Effacées toutes les craintes et appréhensions du début.
 
-![](/media/archive/1c0f66104d0d047625bd253e.jpg)
+![](/media/archive/2009/1c0f66104d0d047625bd253e.webp)
 
 **L’Empire contre-attaque !**
 
@@ -227,7 +227,7 @@ _Dominick_
 
 * * *
 
-![](/media/archive/16241280ba8612e4a404efe0.jpg)
+![](/media/archive/2009/16241280ba8612e4a404efe0.webp)
 
 **A une prochaine rencontre sur d’autres océans !**
 

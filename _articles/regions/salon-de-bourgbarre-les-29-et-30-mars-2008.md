@@ -16,13 +16,13 @@ A l’occasion de la troisième édition du salon de Bourgbarré (petite ville d
 
 Une question a été posée dans un quizz : Quelle est la particularité du réseau de Jean-Marc Barré ? je vous laisse réfléchir.
 
-![](/media/archive/f5cef1f088b97677de461172.jpg)
+![](/media/archive/2008/f5cef1f088b97677de461172.webp)
 
 Pendant les deux jours, le public a répondu présent (3500 visiteurs environ). Comme toujours, et pour ceux qui me connaissent bien, je travaille seul pour le montage et démontage du réseau (18 m2 et évolutif), ma GOLF est toujours là pour le transport, j’essaie de libérer le siège avant pour un Freelugien.
 
 Je n’ai pas de mal avec l’embauche, avec moi, c’est à prendre ou à laisser. Tous les enfants, par tirage au sort hélas nécessaire pour réguler le monde, ont pu jouer malgré les subtilités du réseau, une fille en CE2 a même "travaillé" comme une cheminote pendant 3 heures d’affilée, tous les parents étaient aux anges, certains envisageaient même d’acheter une boite de trains !!!
 
-![](/media/archive/abb6332be54ecd3888176d2b.jpg)
+![](/media/archive/2008/abb6332be54ecd3888176d2b.webp)
 
 Pour finir, les petits jeunes, malgré mes problèmes d’audition, sont venus me voir et me féliciter discrètement. Ça m’a fait chaud au coeur. Même si on est dans une époque de jeux vidéos, les enfants n’oublient pas le plaisir simple des LEGO. Saluons au passage la présence de Brigitte et Alain EURY de Saint-Lô qui sont venus me voir, merci à Brigitte pour ses qualités de porte-parole de FreeLUG auprès du public.
 

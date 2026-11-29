@@ -23,11 +23,11 @@ Grâce à un site de vente en ligne, j’ai pu acquérir ce set pour compléter 
 
 Présentation du set, classique.
 
-![](/media/archive/141f4c300c80203839fd9224.jpg)
+![](/media/archive/2011/141f4c300c80203839fd9224.webp)
 
 **Face avant**
 
-![](/media/archive/b3a202990eb5d07cb5a51754.jpg)
+![](/media/archive/2011/b3a202990eb5d07cb5a51754.webp)
 
 **Face arrière**
 
@@ -35,7 +35,7 @@ Présentation du set, classique.
 
 Les trois sachets de pièces, prometteurs !
 
-![](/media/archive/30d61bf88c845d4ec0a7a2e5.jpg)
+![](/media/archive/2011/30d61bf88c845d4ec0a7a2e5.webp)
 
 **Désolé, c’est un peu flou...**
 
@@ -43,7 +43,7 @@ Les trois sachets de pièces, prometteurs !
 
 Et voilà la notice, la publicité, les deux pièces qui forment le ballon d’air et le paquet de cartes, véritable innovation de la gamme (détaillé plus tard dans l’article).
 
-![](/media/archive/174d2b0a2974d9eaa6d74c60.jpg)
+![](/media/archive/2011/174d2b0a2974d9eaa6d74c60.webp)
 
 **Le reste de la boîte**
 
@@ -51,23 +51,23 @@ Et voilà la notice, la publicité, les deux pièces qui forment le ballon d’a
 
 On commence, comme pour chaque set Orient Expedition, par une petite bande dessinée mettant en scène le set à construire.
 
-![](/media/archive/30d2357a9bea9919682132c8.jpg)
+![](/media/archive/2011/30d2357a9bea9919682132c8.webp)
 
 Et c’est parti pour le montage avec les minifigs !
 
-![](/media/archive/7503d2dd44dfe012886904ce.jpg)
+![](/media/archive/2011/7503d2dd44dfe012886904ce.webp)
 
 **Johnny Thunder et Docteur Kilroy**
 
-![](/media/archive/2adb82250ce393916cace3c1.jpg)
+![](/media/archive/2011/2adb82250ce393916cace3c1.webp)
 
 **Etape 1**
 
-![](/media/archive/0d2417b49ba0fc760a34c259.jpg)
+![](/media/archive/2011/0d2417b49ba0fc760a34c259.webp)
 
 **Etape 11**
 
-![](/media/archive/62affad17e3741179f9d05eb.jpg)
+![](/media/archive/2011/62affad17e3741179f9d05eb.webp)
 
 **Etape 12-7**
 
@@ -75,7 +75,7 @@ La construction se fait sans problème, excepté la mise en place des élastique
 
 Et voilà le résultat final, nos deux héros vont enfin pouvoir se rendre au Mont Everest !
 
-![](/media/archive/b023358ca54028bba3ef0192.jpg)
+![](/media/archive/2011/b023358ca54028bba3ef0192.webp)
 
 **Etape finale**
 
@@ -83,7 +83,7 @@ Et voilà le résultat final, nos deux héros vont enfin pouvoir se rendre au Mo
 
 4 pièces supplémentaires, dont une qui n’est pas dans la bonne couleur ! Il s’agit de l’axe Technic qui aurait du être beige, si quelqu’un peut résoudre ce mystère...
 
-![](/media/archive/0d8949ecb8e5074d7489af48.jpg)
+![](/media/archive/2011/0d8949ecb8e5074d7489af48.webp)
 
 **Les "extra parts"**
 
@@ -91,7 +91,7 @@ Et voilà le résultat final, nos deux héros vont enfin pouvoir se rendre au Mo
 
 Eh oui, il s’agit d’un "remake" de la mongolfière du set 5988 Le temple d’Anubis de la gamme Egypt !
 
-![](/media/archive/84466f4281aadad3ad06c22f.jpg)
+![](/media/archive/2011/84466f4281aadad3ad06c22f.jpg)
 
 **Le set en question**
 
@@ -103,13 +103,13 @@ Les principales différences :
 **–** la tyrolienne  
 **–** les raquettes (enfin, pas très utile dans le désert ^^)
 
-![](/media/archive/1c202ef5eb849c0416d6d284.jpg)
+![](/media/archive/2011/1c202ef5eb849c0416d6d284.webp)
 
 **Les deux mongolfières**
 
 ## Orient Expedition, un jeu de société !
 
-![](/media/archive/27b7b40508134a53cb8134e6.jpg)
+![](/media/archive/2011/27b7b40508134a53cb8134e6.webp)
 
 **Les 5 cartes**
 
@@ -123,7 +123,7 @@ Dans la lignée des gammes Adventure, ce set respecte très bien l’univers des
 
 Quelques pièces intéressantes et assez peu répandues.
 
-![](/media/archive/d75eb2b4000b4f1054741ffe.jpg)
+![](/media/archive/2011/d75eb2b4000b4f1054741ffe.webp)
 
 **Des pièces intéressantes**
 

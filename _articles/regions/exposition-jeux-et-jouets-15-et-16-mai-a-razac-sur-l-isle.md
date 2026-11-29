@@ -25,7 +25,7 @@ Entrée gratuite
 
 Salle de 1200 m².
 
-[![](/media/archive/f5783c79b4e8610b3be71a4d.jpg)](https://www.freelug.org/IMG/jpg/IMGP0895.jpg)
+[![](/media/archive/2010/f5783c79b4e8610b3be71a4d.webp)](https://www.freelug.org/IMG/jpg/IMGP0895.jpg)
 
 Exposants : toutes collections confondues, LEGO, Playmobil, jouets des années 80, BARBIE, Robots, jeux vidéo, modélisme ferroviaire, miniatures voitures, cosplay...
 

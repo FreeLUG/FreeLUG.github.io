@@ -25,7 +25,7 @@ Deux Freelugiens sudistes, Pierrick et moi-même (JY) ont répondu présent. Hé
 
 Le lundi a été destiné au voyage et au montage du premier décor, un diorama City, suffisant pour réaliser des petites animations, et laisser libre cours à l’imagination des enfants :
 
-![](/media/archive/86a052be4f2d181a64d04bbe.jpg)
+![](/media/archive/2009/86a052be4f2d181a64d04bbe.webp)
 
 **L’imagination au pouvoir**
 
@@ -41,37 +41,37 @@ Du jeudi au dimanche l’atelier était ouvert au public du festival (sur inscri
 
 Le vendredi Pierrick a rejoint l’atelier :
 
-![](/media/archive/c32fda605f2d140c315f63b9.jpg)
+![](/media/archive/2009/c32fda605f2d140c315f63b9.webp)
 
 **Les réalisateurs**
 
 Il n’est pas venu les mains vides, puisque son Taj Mahal et ses jardins mis en valeur comme jamais, ont conquis le public :
 
-![](/media/archive/309b3b6894be6fbd78e528b1.jpg)
+![](/media/archive/2009/309b3b6894be6fbd78e528b1.webp)
 
 **Le TAJ MAHAL à l’honneur**
 
 Durant les 4 jours du festival, les enfants ont répondu présent et se sont lancés à fond dans l’animation, avec une capacité de concentration étonnante :
 
-![](/media/archive/db26eb1673182e4441001a1f.jpg)
+![](/media/archive/2009/db26eb1673182e4441001a1f.webp)
 
 **Concentration**
 
-![](/media/archive/097803824c1c52df02e46d7e.jpg)
+![](/media/archive/2009/097803824c1c52df02e46d7e.webp)
 
 **Artiste en action**
 
-![](/media/archive/63f123f4a2522ccdcb777383.jpg)
+![](/media/archive/2009/63f123f4a2522ccdcb777383.webp)
 
 **LEGO, pour les garçons ?**
 
 Les parents, les grand-parents, et même France 3 ont été de la partie :
 
-![](/media/archive/57f723d8f4895a6732a2d4ff.jpg)
+![](/media/archive/2009/57f723d8f4895a6732a2d4ff.webp)
 
 **Générations LEGO !**
 
-![](/media/archive/c642ecba88ededb5412f37f6.jpg)
+![](/media/archive/2009/c642ecba88ededb5412f37f6.webp)
 
 **Preview**
 

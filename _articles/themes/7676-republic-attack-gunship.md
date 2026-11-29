@@ -45,13 +45,13 @@ Disponible sur le [shop](http://shop.lego.com/ByTheme/Product.aspx?p=7676&cn=520
 **–** Nombre de Minifigs : 5  
 **–** Prix moyen constaté : 130 €uros
 
-![](/media/archive/6ed06c818a61543f36b710b2.jpg)
+![](/media/archive/2009/6ed06c818a61543f36b710b2.webp)
 
 **la boîte**
 
 Le design de la boîte est dans le même style que ceux de la gamme Clone Wars.
 
-![](/media/archive/ef20aec697fd37bfa6cbce70.jpg)
+![](/media/archive/2009/ef20aec697fd37bfa6cbce70.webp)
 
 **l’arrière de la boîte**
 
@@ -59,19 +59,19 @@ L’arrière de la boîte nous montre les différentes fonctions possibles avec 
 
 On ouvre alors la boîte pour y découvrir 2 notices, une planche d’autocollants et 18 sachets de pièces.
 
-![](/media/archive/b5400691c63bc4a5f6241dd4.jpg)
+![](/media/archive/2009/b5400691c63bc4a5f6241dd4.webp)
 
 **le contenu...**
 
 On fait un tri rapide...
 
-![](/media/archive/2e7dd0028a7d9a7803d5c7c9.jpg)
+![](/media/archive/2009/2e7dd0028a7d9a7803d5c7c9.webp)
 
 **un petit tri rapide...**
 
 Et on commence comme toujours par monter les minifigs
 
-![](/media/archive/74f896170d1440ba00ab0341.jpg)
+![](/media/archive/2009/74f896170d1440ba00ab0341.webp)
 
 **les personnages**
 
@@ -83,7 +83,7 @@ La tête de Plo Koon est dans le même composite que la tête de Kit Fisto, sort
 J’aime bien aussi les possibilités de rajouter une visière ou bien une petite antenne sur les casques des clones.  
 Asajj Ventress porte une robe ! LEGO commence à proposer des habits à nos Minifigs...
 
-![](/media/archive/ba6159740c6ca975b788d580.jpg)
+![](/media/archive/2009/ba6159740c6ca975b788d580.webp)
 
 **les sabres lasers**
 
@@ -91,86 +91,86 @@ Un nouveau sabre laser fait son apparition, c’est celui de Asajj Ventress, cel
 
 Après tous ces petits aperçus, on commence à monter la canonnière.
 
-![](/media/archive/ad7477b41c0549b53bd762d6.jpg)
+![](/media/archive/2009/ad7477b41c0549b53bd762d6.webp)
 
 **la base**
 
-![](/media/archive/74377dab2c1ba99a0fa14036.jpg)
+![](/media/archive/2009/74377dab2c1ba99a0fa14036.webp)
 
 **ça monte...**
 
-![](/media/archive/d2f2cc3b3f34e2531fab9e97.jpg)
+![](/media/archive/2009/d2f2cc3b3f34e2531fab9e97.webp)
 
 **ça monte encore...**
 
 Rien de bien particulier lors du montage, tout se passe bien !
 
-![](/media/archive/2759aab37a678e4a3d86d4d3.jpg)
+![](/media/archive/2009/2759aab37a678e4a3d86d4d3.webp)
 
 **ça monte toujours...**
 
-![](/media/archive/77189833e977a7a3e6d2a882.jpg)
+![](/media/archive/2009/77189833e977a7a3e6d2a882.webp)
 
 **ça y est... presque fini...**
 
 Avec la canonnière, on a droit à un speeder Bike.
 
-![](/media/archive/bec4a17d8842a283ddb96430.jpg)
+![](/media/archive/2009/bec4a17d8842a283ddb96430.webp)
 
 **speeder bike**
 
 Ainsi que d’une chambre de guérison pour les clones blessés.
 
-![](/media/archive/1d92a7fb81582123f73a2c87.jpg)
+![](/media/archive/2009/1d92a7fb81582123f73a2c87.webp)
 
 **un caisson médical**
 
 Il y a aussi un petit poste de commandement avancé que l’on peut ranger sur l’avant de la canonnière.
 
-![](/media/archive/5de3266dff1afbd9fb046530.jpg)
+![](/media/archive/2009/5de3266dff1afbd9fb046530.webp)
 
 **un p’tit poste de commandement**
 
 On vient donc de finir le Republic Gunship...  
 C’est un bel engin d’attaque pour nos clones que LEGO nous propose là.
 
-![](/media/archive/4509c0045d7513a29d66dc7d.jpg)
+![](/media/archive/2009/4509c0045d7513a29d66dc7d.webp)
 
 **c’est beau quand c’est fini...!**
 
 Dans la partie centrale de la canonnière, on y retrouve le speeder bike, il peut sortir par l’arrière. Même avec cette moto rangée, il reste de la place pour mettre l’armée de clones...!
 
-![](/media/archive/14b7297c08279ff44ac50f3b.jpg)
+![](/media/archive/2009/14b7297c08279ff44ac50f3b.webp)
 
 **l’intérieur**
 
 Le bloc médical se range entre l’avant de l’appareil et la plate-forme arrière...
 
-![](/media/archive/c989acf550acf9d6b70fb2d0.jpg)
+![](/media/archive/2009/c989acf550acf9d6b70fb2d0.webp)
 
 **rangement du bloc médical**
 
 On retrouve donc la place du petit poste de commandement...
 
-![](/media/archive/c0630456d21e74064292e88c.jpg)
+![](/media/archive/2009/c0630456d21e74064292e88c.webp)
 
 **rangement du p’tit poste de commandement**
 
 Deux robots espions sont rangés sur le dessus de la canonnière...
 
-![](/media/archive/b61a0234dd77ea6e412a7d4a.jpg)
+![](/media/archive/2009/b61a0234dd77ea6e412a7d4a.webp)
 
 **les robots rangés**
 
 Après tout ceci... vient le moment où on doit choisir entre les deux autocollants proposés à mettre sur l’avant.
 
-![](/media/archive/2dda006c78db3f895f71c39b.jpg)
+![](/media/archive/2009/2dda006c78db3f895f71c39b.webp)
 
 **le choix de l’autocollant...??**
 
 On a le choix entre une minifig à la peau bleue (appelée aussi une Twi’Lek...) avec un petit air aguicheur et une belle coiffure... et une sorte de lézard avec un missile dans les mains...!
 
-![](/media/archive/d204bb28dda18d62f6b9ae08.jpg)
+![](/media/archive/2009/d204bb28dda18d62f6b9ae08.webp)
 
 **choisi !**
 
@@ -191,7 +191,7 @@ C’était en 2002 que le set [7163](http://www.peeron.com/inv/sets/7163-1) a fa
 
 On y trouvait donc une Republic Gunship, avec 4 soldats clones, un jedi et 3 droïdes séparatistes.
 
-![](/media/archive/a90b177f1cc852e28cee91b9.jpg)
+![](/media/archive/2009/a90b177f1cc852e28cee91b9.webp)
 
 **avec sa jumelle !**
 
@@ -201,7 +201,7 @@ Tout d’abord les portes qui sont complètes sur la nouvelle édition, et qui n
 
 Il y a aussi les nouvelles options : le speeder bike, le caisson de survie et le petit poste de commandement, tout compris à l’intérieur même de la canonnière.
 
-![](/media/archive/5e1199ab3ee704b1ebf5b60d.jpg)
+![](/media/archive/2009/5e1199ab3ee704b1ebf5b60d.webp)
 
 **la 7163...**
 

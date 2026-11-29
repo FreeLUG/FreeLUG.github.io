@@ -23,7 +23,7 @@ La société LEGO entretient également des relations avec des écoles de commer
 
 C’est dans ce contexte, que Myriam, stagiaire à la boutique d’Ingrid, a eu pour mission d’organiser cette animation.
 
-![](/media/archive/5ea963c5424d1bfd51e3200a.jpg)
+![](/media/archive/2006/5ea963c5424d1bfd51e3200a.webp)
 
 **Myriam**
 
@@ -31,7 +31,7 @@ On peut dire que Myriam a bien fait les choses puisqu’une quarantaine d’enfa
 
 Les enfants devaient donc parcourir les autres boutiques afin de trouver des indices leur permettant de découvrir les mots de la phrase mystère.
 
-![](/media/archive/00868dac2b3a8f0ce8bf6c15.jpg)
+![](/media/archive/2006/00868dac2b3a8f0ce8bf6c15.webp)
 
 **Contrôle de la phrase mystère !**
 
@@ -39,7 +39,7 @@ Tous les participants repartaient ensuite avec un petit cadeau.
 
 En parallèle, un tirage au sort était organisé en soirée, pour permettre de distribuer 10 lots supplémentaires , tous issus de la nouvelle gamme [Exo-force](/articles/set-7701-traqueur-titan/) que Manu a commencé à nous présenter.
 
-![](/media/archive/e5a353f6814262c5c6711b33.jpg)
+![](/media/archive/2006/e5a353f6814262c5c6711b33.webp)
 
 **Remise des prix**
 

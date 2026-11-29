@@ -18,7 +18,7 @@ Prés de 150 exposants étaient là, j’ai noté la présence de Belges, d’An
 Comme pour les autres expositions, le succés a été au rendez vous , le bouche à oreille a fonctionné dés samedi matin, des papys et mamies m’ont promis de revenir avec enfants et petits enfants, ce fut une cohue incroyable le dimanche.  
 J’ai du faire la police un peu car je ne pouvais pas travailler normalement.
 
-![](/media/archive/90bdc66a2828f23eddb147b0.jpg)
+![](/media/archive/2006/90bdc66a2828f23eddb147b0.webp)
 
 Mon club de la maquette, sans me prévenir, m’avait inscrit en concours "Divers", résultat, une distinction du jury.  
 Les organisateurs de Cholet et des clubs bretons sont venus nous voir et ont été impressionnés par notre savoir faire. Surtout, ils voient en LEGO, un nouveau créneau pour leur salon, ils espèrent vivement notre venue dans les deux ans à venir.

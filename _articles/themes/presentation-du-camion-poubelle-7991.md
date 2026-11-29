@@ -16,23 +16,23 @@ Tout comme pour le [camion benne 7998](/articles/montage-commente-du-camion-benn
 
 Complétant sa gamme à succès City, LEGO nous propose dès Juin un nouveau camion-poubelle. Ce véhicule s’inscrit dans la parfaite lignée des précédents véhicules produits depuis deux ans comme [le camion pompier](/articles/le-camion-de-pompiers-ref-7239-une-nouveaute-remarquable/).
 
-![](/media/archive/3fdbdb99792a21ce8d5f8b0f.jpg)
+![](/media/archive/2007/3fdbdb99792a21ce8d5f8b0f.webp)
 
 La boite contient deux sachets dont le contenu orangé excite notre oeil :)
 
-![](/media/archive/942ff65e318ff36e456c9980.jpg)
+![](/media/archive/2007/942ff65e318ff36e456c9980.webp)
 
 Le montage se fait encore une fois sans difficulté et ressemble dans sa base aux autres modèles de la gamme.
 
-![](/media/archive/fd77f817eb3896e610326766.jpg)
+![](/media/archive/2007/fd77f817eb3896e610326766.webp)
 
-![](/media/archive/937d39fe28db15174ed85172.jpg)
+![](/media/archive/2007/937d39fe28db15174ed85172.webp)
 
 **En pleine construction :)**
 
 Le set vient avec de nombreux détritus représentés par des plates rondes 1x1 de couleur marron, sable et gris. Attention à ne pas basculer le camion en arrière, sinon vous êtes bon pour ramasser les petites pièces (entre les nombreuses caisses du Mondial, c’est fort pratique :) )
 
-![](/media/archive/f3f186db543b86426d7ba2e0.jpg)
+![](/media/archive/2007/f3f186db543b86426d7ba2e0.webp)
 
 ## Et 20 ans avant, il y avait quoi ?
 {: id="20ans"}
@@ -41,7 +41,7 @@ Voila, cela faisait 20 ans que l’on avait pas eu de vrais camions poubelle pou
 
 Son véritable ancêtre est le [6693](http://guide.lugnet.com/set/6693) de 1987.
 
-![](/media/archive/7cd2a4df6e655c4ad98bb6a2.jpg)
+![](/media/archive/2007/7cd2a4df6e655c4ad98bb6a2.webp)
 
 **Le 7991 et son grand frère le 6693**
 
@@ -49,17 +49,17 @@ Alors évidemment, le nouveau camion est plus large (6 contre 4), plus long, mai
 
 Côté équipement, les deux sont équipés de balais et pelle, mais le 6693 avait deux minifigs et deux poubelles, contre un dans chaque cas pour le 7991. Le 7991 possède par contre un chariot qui se fixe sur le toit et quelques ordures...
 
-![](/media/archive/ed3751b60a53f1ac4baf6e2c.jpg)
+![](/media/archive/2007/ed3751b60a53f1ac4baf6e2c.webp)
 
 **Je n’ai pas deux poubelles, et en plus je suis seul pour ramasser les détritus !**
 
 Les deux camions ont le même mécanisme d’ouverture.
 
-![](/media/archive/2695981d6bfdc31ba9a7e286.jpg)
+![](/media/archive/2007/2695981d6bfdc31ba9a7e286.webp)
 
 Et voici nos deux camions en situation en train de vider les poubelles du [Corner Café](http://guide.lugnet.com/set/10182).
 
-![](/media/archive/92c37f1892090a89bd1d0986.jpg)
+![](/media/archive/2007/92c37f1892090a89bd1d0986.webp)
 
 **Qui pourra en prendre le plus ?**
 

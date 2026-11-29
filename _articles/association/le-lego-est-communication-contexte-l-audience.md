@@ -11,7 +11,7 @@ source_url: "https://www.freelug.org/spip.php?article759"
 
 Traduction de l’[article de Linus Bohman](hhttp://www.brothers-brick.com/2008/05/12/lego-is-communication-some-more-context/) paru sur [The Brothers Brick (TBB)](http://www.brothers-brick.com/).
 
-![](/media/archive/28e356b2d12c8e856fe21332.jpg)
+![](/media/archive/2008/28e356b2d12c8e856fe21332.webp)
 
 Bonjour. Vous êtes en train de lire une série de textes où nous considérons les créations LEGO comme des messages et non pas seulement comme de jolies petites sculptures. Je vous recommande de lire [l’introduction](/articles/le-lego-est-communication-introduction/) et la [première partie](/articles/le-lego-est-communication-contexte-le-message/) avant de vous lancer dans la lecture de celui-ci. Cela en vaut le coup.
 
@@ -29,7 +29,7 @@ Oui, absolument. Les données socio-démographiques sont importantes, mais il es
 
 Faisons une petite expérience. Regardez cette image du superbe [LL-142](http://www.flickr.com/photos/38509565@N00/sets/72157603399119228/) de [Peter Reid](http://www.flickr.com/photos/38509565@N00/) et écrivez les 5 premières choses qui vous viennent à l’esprit. Si cela vous prend plus de 20 secondes, c’est que vous pensez trop.
 
-![](/media/archive/da20fcf92963484c94d7fdee.jpg)
+![](/media/archive/2008/da20fcf92963484c94d7fdee.webp)
 
 Mes 5 éléments :
 

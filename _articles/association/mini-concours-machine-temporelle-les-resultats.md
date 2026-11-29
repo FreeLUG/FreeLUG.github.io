@@ -28,13 +28,13 @@ Les participations sont présentées dans l’ordre de réception.
 
 **01 - Jérôme A. - Pumpkinmobile**
 
-[![](/media/archive/cbe4100fe575e5377de2d994.jpg)](https://www.freelug.org/IMG/jpg/ja-01_personnalise_.jpg)
+[![](/media/archive/2022/cbe4100fe575e5377de2d994.webp)](https://www.freelug.org/IMG/jpg/ja-01_personnalise_.jpg)
 
-[![](/media/archive/fe32615659d3878f4b260ea7.jpg)](https://www.freelug.org/IMG/jpg/ja-02_personnalise_.jpg)
+[![](/media/archive/2022/fe32615659d3878f4b260ea7.webp)](https://www.freelug.org/IMG/jpg/ja-02_personnalise_.jpg)
 
-[![](/media/archive/4c78c235765090911e8f9e57.jpg)](https://www.freelug.org/IMG/jpg/ja-03_personnalise_.jpg)
+[![](/media/archive/2022/4c78c235765090911e8f9e57.webp)](https://www.freelug.org/IMG/jpg/ja-03_personnalise_.jpg)
 
-[![](/media/archive/c3b56be7de687e5efdb18191.jpg)](https://www.freelug.org/IMG/jpg/ja-04_personnalise_.jpg)
+[![](/media/archive/2022/c3b56be7de687e5efdb18191.webp)](https://www.freelug.org/IMG/jpg/ja-04_personnalise_.jpg)
 
 * * *
 
@@ -42,62 +42,62 @@ Les participations sont présentées dans l’ordre de réception.
 Conçue pour pouvoir se déplacer sur tout terrain avec ses 8 roues motrices indépendantes, l’Arachomobile ne vous laissera jamais prise au piège !  
 Compacte, une fois repliée dans son garage, elle a l’avantage d’être écologique, ne roulant qu’au jus de citrouille !"
 
-[![](/media/archive/4b7157364a95f2c89ba06631.jpg)](https://www.freelug.org/IMG/jpg/wvd-01_personnalise_.jpg)
+[![](/media/archive/2022/4b7157364a95f2c89ba06631.webp)](https://www.freelug.org/IMG/jpg/wvd-01_personnalise_.jpg)
 
-[![](/media/archive/da346aa2bcf8d4d69b3f4442.jpg)](https://www.freelug.org/IMG/jpg/wvd-02_personnalise_.jpg)
+[![](/media/archive/2022/da346aa2bcf8d4d69b3f4442.webp)](https://www.freelug.org/IMG/jpg/wvd-02_personnalise_.jpg)
 
-[![](/media/archive/070d4eb3cfcf08f4269e54ef.jpg)](https://www.freelug.org/IMG/jpg/wvd-03_personnalise_.jpg)
+[![](/media/archive/2022/070d4eb3cfcf08f4269e54ef.webp)](https://www.freelug.org/IMG/jpg/wvd-03_personnalise_.jpg)
 
-[![](/media/archive/b2adf9395848f88870c3a11d.jpg)](https://www.freelug.org/IMG/jpg/wvd-04_personnalise_.jpg)
+[![](/media/archive/2022/b2adf9395848f88870c3a11d.webp)](https://www.freelug.org/IMG/jpg/wvd-04_personnalise_.jpg)
 
 * * *
 
 **03 - Yoann G. - Le char à voile temporelle de Timmy**  
 Voici le char à voile temporelle capable de rouler mais également de voler avec ses ailes
 
-[![](/media/archive/b87199731c7d1c6d485f886f.jpg)](https://www.freelug.org/IMG/jpg/yg-01.jpg)
+[![](/media/archive/2022/b87199731c7d1c6d485f886f.webp)](https://www.freelug.org/IMG/jpg/yg-01.jpg)
 
-[![](/media/archive/d55cc8f3999401f73b1515b6.jpg)](https://www.freelug.org/IMG/jpg/yg-02.jpg)
+[![](/media/archive/2022/d55cc8f3999401f73b1515b6.webp)](https://www.freelug.org/IMG/jpg/yg-02.jpg)
 
-[![](/media/archive/b7b0b34b0a6642215f099fca.jpg)](https://www.freelug.org/IMG/jpg/yg-03.jpg)
+[![](/media/archive/2022/b7b0b34b0a6642215f099fca.webp)](https://www.freelug.org/IMG/jpg/yg-03.jpg)
 
-[![](/media/archive/fabb830ae786bdb0fd3a14ae.jpg)](https://www.freelug.org/IMG/jpg/yg-04.jpg)
+[![](/media/archive/2022/fabb830ae786bdb0fd3a14ae.webp)](https://www.freelug.org/IMG/jpg/yg-04.jpg)
 
 * * *
 
 **04 - Xavier L. - HalloSpeeder de première génération**  
 Il a la particularité de fonctionner à base d’essence d’âmes égarées et permets de voyager dans le temps et dans les univers parallèles.
 
-[![](/media/archive/377ae1032933c72c8d821ebf.jpg)](https://www.freelug.org/IMG/jpg/xl-01_personnalise_.jpg)
+[![](/media/archive/2022/377ae1032933c72c8d821ebf.webp)](https://www.freelug.org/IMG/jpg/xl-01_personnalise_.jpg)
 
-[![](/media/archive/746014e1652c3e5353e8fbd4.jpg)](https://www.freelug.org/IMG/jpg/xl-02_personnalise_.jpg)
+[![](/media/archive/2022/746014e1652c3e5353e8fbd4.webp)](https://www.freelug.org/IMG/jpg/xl-02_personnalise_.jpg)
 
-[![](/media/archive/fdc0b15a2d920a81fa5c2f8a.jpg)](https://www.freelug.org/IMG/jpg/xl-03_personnalise_.jpg)
+[![](/media/archive/2022/fdc0b15a2d920a81fa5c2f8a.webp)](https://www.freelug.org/IMG/jpg/xl-03_personnalise_.jpg)
 
-[![](/media/archive/98f7b70e33ae96e9c3b9f12a.jpg)](https://www.freelug.org/IMG/jpg/xl-04_personnalise_.jpg)
+[![](/media/archive/2022/98f7b70e33ae96e9c3b9f12a.webp)](https://www.freelug.org/IMG/jpg/xl-04_personnalise_.jpg)
 
 * * *
 
 **05 - Jean-Michel R. - Il est temps**
 
-[![](/media/archive/37e558749bf70b0641bbd38a.png)](https://www.freelug.org/IMG/png/jmr-01_personnalise_.png)
+[![](/media/archive/2022/37e558749bf70b0641bbd38a.png)](https://www.freelug.org/IMG/png/jmr-01_personnalise_.png)
 
-[![](/media/archive/b7d406bdf0addc2e01121c21.png)](https://www.freelug.org/IMG/png/jmr-02_personnalise_.png)
+[![](/media/archive/2022/b7d406bdf0addc2e01121c21.png)](https://www.freelug.org/IMG/png/jmr-02_personnalise_.png)
 
-[![](/media/archive/acb2ab356e16193f94d43d63.png)](https://www.freelug.org/IMG/png/jmr-03_personnalise_.png)
+[![](/media/archive/2022/acb2ab356e16193f94d43d63.png)](https://www.freelug.org/IMG/png/jmr-03_personnalise_.png)
 
-[![](/media/archive/7d3d35548d0ab7aec00d2a42.png)](https://www.freelug.org/IMG/png/jmr-04_personnalise_.png)
+[![](/media/archive/2022/7d3d35548d0ab7aec00d2a42.png)](https://www.freelug.org/IMG/png/jmr-04_personnalise_.png)
 
 * * *
 
 **06 - Camille V. - C.I.T.R.O.U.I.L.L.E.**  
 ou Cellule d’Intervention Temporelle Rotative à Observatoire Uniaxial Interne et Lames Latérales en Ecomatériau
 
-[![](/media/archive/134384160edfba7908ca0c8b.jpg)](https://www.freelug.org/IMG/jpg/cv-01_personnalise_.jpg)
+[![](/media/archive/2022/134384160edfba7908ca0c8b.webp)](https://www.freelug.org/IMG/jpg/cv-01_personnalise_.jpg)
 
-[![](/media/archive/74907cbce0218f4fa31c6d3e.jpg)](https://www.freelug.org/IMG/jpg/cv-02_personnalise_.jpg)
+[![](/media/archive/2022/74907cbce0218f4fa31c6d3e.webp)](https://www.freelug.org/IMG/jpg/cv-02_personnalise_.jpg)
 
-[![](/media/archive/5f7dfddc8b6304679badcc1e.jpg)](https://www.freelug.org/IMG/jpg/cv-03_personnalise_.jpg)
+[![](/media/archive/2022/5f7dfddc8b6304679badcc1e.webp)](https://www.freelug.org/IMG/jpg/cv-03_personnalise_.jpg)
 
 * * *
 
@@ -105,13 +105,13 @@ ou Cellule d’Intervention Temporelle Rotative à Observatoire Uniaxial Interne
 Lors de leur retrouvaille sur la Route 66, Timmy avait sollicité l’aide de créatures vertes pour inventer des cristaux temporelles… le carburant de sa machine temporelle.  
 Cette machine se révèle être un engin à l’allure de train d’ Halloween. En dépliant ses ailes, il peut alors s’envoler en faisant des bonds dans le temps.
 
-[![](/media/archive/90907667836b4d69d25f1800.jpg)](https://www.freelug.org/IMG/jpg/cf-01_personnalise_-2.jpg)
+[![](/media/archive/2022/90907667836b4d69d25f1800.webp)](https://www.freelug.org/IMG/jpg/cf-01_personnalise_-2.jpg)
 
-[![](/media/archive/bb15df3a01cdf691d335edcf.jpg)](https://www.freelug.org/IMG/jpg/cf-02_personnalise_-2.jpg)
+[![](/media/archive/2022/bb15df3a01cdf691d335edcf.webp)](https://www.freelug.org/IMG/jpg/cf-02_personnalise_-2.jpg)
 
-[![](/media/archive/456179f9f50e27f0bedd89ba.jpg)](https://www.freelug.org/IMG/jpg/cf-03_personnalise_-2.jpg)
+[![](/media/archive/2022/456179f9f50e27f0bedd89ba.webp)](https://www.freelug.org/IMG/jpg/cf-03_personnalise_-2.jpg)
 
-[![](/media/archive/83255ba9f3cdfd9c3f67d81f.jpg)](https://www.freelug.org/IMG/jpg/cf-04_personnalise_-2.jpg)
+[![](/media/archive/2022/83255ba9f3cdfd9c3f67d81f.webp)](https://www.freelug.org/IMG/jpg/cf-04_personnalise_-2.jpg)
 
 * * *
 

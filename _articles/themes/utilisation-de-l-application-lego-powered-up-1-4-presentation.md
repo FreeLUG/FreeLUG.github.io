@@ -40,7 +40,7 @@ Il existe à ce jour trois types de hub :
 -   Le hub LEGO® boost : alimenté par 6 piles AAA, ce hub possède 2 ports extérieurs, 2 port internes reliés à 2 moteurs sur le même axe (droit/gauche) et un capteur de mouvement interne. ([88006](https://www.bricklink.com/v2/catalog/catalogitem.page?S=88006-1#T=S&O={{ '{%' }}22iconly%22:0}))
 -   Le hub LEGO® Technic : alimenté par 6 piles AA, ce hub possède 4 ports et un capteur de mouvement interne(existe en 2 versions de boitier piles). ([88012](https://www.bricklink.com/v2/catalog/catalogitem.page?S=88012-1#T=S&O={{ '{%' }}22iconly%22:0}))
 
-![](/media/archive/5ec8bb21f67ddee030cb388f.jpg)
+![](/media/archive/2024/5ec8bb21f67ddee030cb388f.webp)
 
 Ces 3 hub peuvent être connectés à des moteurs, des capteurs, des leds…
 
@@ -53,33 +53,33 @@ L’écosystème Powered Up utilise 4 types de moteurs :
 -   les moteurs simples : sur les moteurs simples, la vitesse de rotation est contrôlée par une fréquence envoyée par le hub. il n’y a pas de contrôle interne de vitesse ou position – exemple le [moteur M 45303](https://www.bricklink.com/v2/catalog/catalogitem.page?S=45303-1&name=WeDo%202.0%20Medium%20Motor&category=%5BEducational%20&%20Dacta%5D%5BWeDo%5D#T=S&O={{ '{%' }}22iconly%22:0})
 -   les moteurs tachymétriques : sur le moteur tachymétrique, un encodeur et des capteurs de positions internes permettent de piloter finement la rotation du moteur (en vitesse angulaire ou en degré) – exemple les [moteurs L](https://www.bricklink.com/v2/catalog/catalogitem.page?S=88013-1#T=S&O={{ '{%' }}22iconly%22:0})/[moteurs XL](https://www.bricklink.com/v2/catalog/catalogitem.page?S=88014-1#T=S&O={{ '{%' }}22iconly%22:0}) et le [moteur 88008](https://www.bricklink.com/v2/catalog/catalogitem.page?S=88008-1&name=Medium%20Linear%20Motor&category=%5BPower%20Functions%5D%5BPowered%20Up%5D#T=S&O={{ '{%' }}22iconly%22:0})
 
-[![](/media/archive/bd560e54e7e3ac5fdd64cd30.jpg)](https://www.freelug.org/IMG/jpg/moteur.jpg)
+[![](/media/archive/2024/bd560e54e7e3ac5fdd64cd30.webp)](https://www.freelug.org/IMG/jpg/moteur.jpg)
 
 -   les moteurs angulaires : sur le moteur angulaire, un encodeur et des capteurs de positions interne permettent de piloter finement la rotation du moteur (en vitesse angulaire ou en degré) et de pouvoir l’utiliser en capteur d’angle – exemple les moteur M/L ([88018](https://www.bricklink.com/v2/catalog/catalogitem.page?S=88018-1&name=Medium%20Angular%20Motor&category=%5BPower%20Functions%5D%5BPowered%20Up%5D#T=S&O={{ '{%' }}22iconly%22:0}) et [88017](https://www.bricklink.com/v2/catalog/catalogitem.page?S=88017-1&name=Large%20Angular%20Motor&category=%5BPower%20Functions%5D%5BPowered%20Up%5D#T=S&O={{ '{%' }}22iconly%22:0})
 
-[![](/media/archive/cb8d33da7a36580d6cd2d8e6.jpg)](https://www.freelug.org/IMG/jpg/moteur-2.jpg)
+[![](/media/archive/2024/cb8d33da7a36580d6cd2d8e6.webp)](https://www.freelug.org/IMG/jpg/moteur-2.jpg)
 
 Il existe également un moteur spécifique pour les trains ([88011](https://www.bricklink.com/v2/catalog/catalogitem.page?S=88011-1#T=S&O={{ '{%' }}22iconly%22:0}))
 
-![](/media/archive/24d0fcfad92408e66e3cd0fd.png)
+![](/media/archive/2024/24d0fcfad92408e66e3cd0fd.png)
 
 **Les capteurs**
 
 Il existe une multitude de capteurs (position, mouvement, proximité, couleur, luminosité…). La plupart des capteurs est dans la gamme WeDo. Il existe un capteur dans la gamme Power Up, le capteur couleur et distance (LEGO Boost [88007](https://www.bricklink.com/v2/catalog/catalogitem.page?S=88007-1)). Il est également possible d’utiliser des capteurs non officiel LEGO ou des adaptateurs pour le PowerFonction ou autre, la toile en dispose
 
-![](/media/archive/671c4f6776b942c24f5eb044.jpg)
+![](/media/archive/2024/671c4f6776b942c24f5eb044.webp)
 
 **L’actionneur**
 
 Il n’existe qu’un actionneur en dehors du panel de contrôle : la télécommande de train [88010](https://www.freelug.org/\(https://www.bricklink.com/v2/catalog/catalogitem.page?S=88010-1&name=Remote%20Control&category=%5BPower%20Functions%5D%5BPowered%20Up%5D#T=S&O={{ '{%' }}22iconly%22:0}). Elle peut être inclue comme actionneur dans un programme. Cela peut permettre de limiter la vitesse d’un train ou de lancer / intervenir sur un programme sans toucher au panel de contrôle.
 
-![](/media/archive/f29e66baa7a17f18539d156f.jpg)
+![](/media/archive/2024/f29e66baa7a17f18539d156f.webp)
 
 **Les LED**
 
 Un système d’éclairage via des LED peut être connectés à un hub. Il est composé de 2 LED (ref : [88005](https://www.bricklink.com/v2/catalog/catalogitem.page?S=88005-1&name=Light&category=%5BPower%20Functions%5D%5BPowered%20Up%5D#T=S&O={{ '{%' }}22iconly%22:0}))
 
-![](/media/archive/0997ebdf1ac239b74684e2eb.jpg)
+![](/media/archive/2024/0997ebdf1ac239b74684e2eb.webp)
 
 ## L’application Powered Up
 
@@ -101,17 +101,17 @@ Ensuite l’application va afficher le menu choisi.
 
 Cette partie est destinée à paramétrer l’application.
 
-[![](/media/archive/4f035bbe87c2ac62031c6bea.jpg)](https://www.freelug.org/IMG/jpg/1690186797447.jpg)
+[![](/media/archive/2024/4f035bbe87c2ac62031c6bea.webp)](https://www.freelug.org/IMG/jpg/1690186797447.jpg)
 
 On y retrouve la version de l’application et les menus / sous-menus suivants :
 
-[![](/media/archive/f9de6978d66f261adef80e04.jpg)](https://www.freelug.org/IMG/jpg/parametre.jpg)
+[![](/media/archive/2024/f9de6978d66f261adef80e04.webp)](https://www.freelug.org/IMG/jpg/parametre.jpg)
 
 **Partie _Jouer_**
 
 Cette partie est destinée à faire fonctionner les sets du commerce. Il n’y a pas de paramétrage, l’interface est figée selon le set sélectionné. Elle permet également au panel de contrôle d’émettre certains sons pour augmenter l’immersion.
 
-[![](/media/archive/62059c515555f99d6b9a1ed4.jpg)](https://lh3.googleusercontent.com/Wb5MbmqQcu-Eml1AEe_nunkNM4bKAWZMtjGojT9M3mHTpmxbA6nlkef1otoXmlYMsVtq8AJ5mVi21n0j4hAWUsDCqz0oRuXJ-Q3oyuzMbYY4YpslRQWU8C202TosVjGbE6SD_ITUXg=w800)
+[![](/media/archive/2024/62059c515555f99d6b9a1ed4.webp)](https://lh3.googleusercontent.com/Wb5MbmqQcu-Eml1AEe_nunkNM4bKAWZMtjGojT9M3mHTpmxbA6nlkef1otoXmlYMsVtq8AJ5mVi21n0j4hAWUsDCqz0oRuXJ-Q3oyuzMbYY4YpslRQWU8C202TosVjGbE6SD_ITUXg=w800)
 
 **Partie _Créer_**
 
@@ -121,11 +121,11 @@ Plusieurs hubs peuvent être contrôlés en même temps et avoir des interaction
 
 Exemple : un capteur branché sur un hub Technic peut lancer un moteur sur un hub train puis sur un hub Boost...
 
-![](/media/archive/874d75ff1ffaac8894dcfdde.png)
+![](/media/archive/2024/874d75ff1ffaac8894dcfdde.png)
 
 Voici un exemple de programme :
 
-[![](/media/archive/e480953b3213d2781848a2ab.png)](https://lh3.googleusercontent.com/GwcasWZwNNzj7kwP1mWtU5uFd1Cs6jAV6tsBa7tHK_LShT0he-d5smWQAVWHXMinetLMu5Fl0SPsxXUUuLyqPZzit5fnFUvryc2wZbU7xnUZBJ2p7It1wX90QeDsGT1D47rtlTey4Q=w800)
+[![](/media/archive/2024/e480953b3213d2781848a2ab.png)](https://lh3.googleusercontent.com/GwcasWZwNNzj7kwP1mWtU5uFd1Cs6jAV6tsBa7tHK_LShT0he-d5smWQAVWHXMinetLMu5Fl0SPsxXUUuLyqPZzit5fnFUvryc2wZbU7xnUZBJ2p7It1wX90QeDsGT1D47rtlTey4Q=w800)
 
 Ce programme analyse des couleurs via le capteur de proximité/couleur et agit sur le sens de rotation du moteur selon la couleur visualisée.
 

@@ -21,38 +21,38 @@ J’ai fait exprès de ne pas les mettre en place, de façon à ce que vous puis
 
 Tout d’abord une vue générale depuis tribord.
 
-[![](/media/archive/d78824ee7ce32d4ae00143b6.jpg)](https://www.freelug.org/IMG/jpg/a-2.jpg)
+[![](/media/archive/2011/d78824ee7ce32d4ae00143b6.webp)](https://www.freelug.org/IMG/jpg/a-2.jpg)
 
 De la poupe.
 
-[![](/media/archive/24af58b6aef6c0660bba3435.jpg)](https://www.freelug.org/IMG/jpg/c.jpg)
+[![](/media/archive/2011/24af58b6aef6c0660bba3435.webp)](https://www.freelug.org/IMG/jpg/c.jpg)
 
 De la proue. Notez l’ancre faite en briques.
 
-[![](/media/archive/286bd085db6b4a1844572319.jpg)](https://www.freelug.org/IMG/jpg/d.jpg)
+[![](/media/archive/2011/286bd085db6b4a1844572319.webp)](https://www.freelug.org/IMG/jpg/d.jpg)
 
 La partie du premier pont qui est visible depuis la fosse.
 
-[![](/media/archive/2fff888618d7018cf3e6b392.jpg)](https://www.freelug.org/IMG/jpg/g-2.jpg)
+[![](/media/archive/2011/2fff888618d7018cf3e6b392.webp)](https://www.freelug.org/IMG/jpg/g-2.jpg)
 
 Vue d’oiseau.
 
-[![](/media/archive/9b6d7ce53c1b163ae1b92e17.jpg)](https://www.freelug.org/IMG/jpg/e.jpg)
+[![](/media/archive/2011/9b6d7ce53c1b163ae1b92e17.webp)](https://www.freelug.org/IMG/jpg/e.jpg)
 
 Chaque hauban est constitué d’une seule corde qui sera nouée très fort sous la hune. Vous trouverez la démarche détaillée de la pose des cordages dans [cet article que nous devons également au Captain Blue-Hair](http://www.eurobricks.com/forum/index.php?showtopic=12757).
 
 Et pour finir sur la traduction de cet article, quelques détails.
 
-[![](/media/archive/77c512fe74ea6a88bfd476fd.jpg)](https://www.freelug.org/IMG/jpg/h-2.jpg)
+[![](/media/archive/2011/77c512fe74ea6a88bfd476fd.webp)](https://www.freelug.org/IMG/jpg/h-2.jpg)
 
-[![](/media/archive/2960932af4869a132a7d377b.jpg)](https://www.freelug.org/IMG/jpg/i.jpg)
+[![](/media/archive/2011/2960932af4869a132a7d377b.webp)](https://www.freelug.org/IMG/jpg/i.jpg)
 
-[![](/media/archive/e28ac2c21c10b9b9f9314a30.jpg)](https://www.freelug.org/IMG/jpg/j-2.jpg)
+[![](/media/archive/2011/e28ac2c21c10b9b9f9314a30.webp)](https://www.freelug.org/IMG/jpg/j-2.jpg)
 
-[![](/media/archive/6cd89012a9806b1d8e3cbdfb.jpg)](https://www.freelug.org/IMG/jpg/l.jpg)
+[![](/media/archive/2011/6cd89012a9806b1d8e3cbdfb.webp)](https://www.freelug.org/IMG/jpg/l.jpg)
 
-![](/media/archive/ff72f9da852e4d66c4f2df04.jpg)
+![](/media/archive/2011/ff72f9da852e4d66c4f2df04.webp)
 
-[![](/media/archive/fc2b1e01d2faaa7abf00f3f3.jpg)](https://www.freelug.org/IMG/jpg/n.jpg)
+[![](/media/archive/2011/fc2b1e01d2faaa7abf00f3f3.webp)](https://www.freelug.org/IMG/jpg/n.jpg)
 
 Idées, textes, images et nomenclatures originales de Captain Blue Hair, avec tous mes remerciements.

@@ -18,7 +18,7 @@ Le magasin Maxi Toys de Brétigny fait partie de cette chaine Belge de grandes s
 
 Le magasin Maxi Toys de Brétigny est situé dans la zone d’activité de Maison Neuve dans l’essonne à 30mn au sud de Paris.
 
-![](/media/archive/9e7524b4fc6a412deadc8a2d.jpg)
+![](/media/archive/2003/9e7524b4fc6a412deadc8a2d.webp)
 
 **Vue générale du magasin**
 
@@ -44,13 +44,13 @@ Adresse postale :
 
 Le rayon des jeux LEGO® comporte une bonne partie de la gamme. Les approvisionnements s’effectuent en fonction des mises à disposition des produits en Belgique. Ceci offre comme particularité intéressante de pouvoir bénéficier, parfois, de la sortie des nouveautés, en avance par rapport aux autres chaines de distribution françaises.
 
-![](/media/archive/863d1f937f1419b15a303a35.jpg)
+![](/media/archive/2003/863d1f937f1419b15a303a35.webp)
 
 **Le rayon (vue 1)**
 
 A signaler que ce point de vente offre également quelques opportunités en modèles exclusifs, comme le Sopwith Camel, quelques modèles de la gamme "My own train" et la Forteresse du Faucon noir.
 
-![](/media/archive/4648d201a052287c1adfda4e.jpg)
+![](/media/archive/2003/4648d201a052287c1adfda4e.webp)
 
 **Le rayon (vue 2)**
 
@@ -60,7 +60,7 @@ L’équipe commerciale dirigée par Valérie est une équipe jeune et sympathiq
 
 Certains semblent porter en bonne estime les produits de la concurrence, mais nous savons leur rappeler que seule la qualité nous intéresse ! Si, si, il n’y a pas à discuter, les FreeLUGiens sont animés par une passion exclusive.
 
-![](/media/archive/9704e02e0e6b12b8f8925ca0.jpg)
+![](/media/archive/2003/9704e02e0e6b12b8f8925ca0.webp)
 
 **L’équipe commerciale**
 

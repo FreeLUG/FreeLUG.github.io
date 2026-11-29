@@ -16,22 +16,22 @@ Les constructions qui vous sont proposées ici sont recréés à partir de modè
 
 Après vous avoir présenté [Yoda](http://www.freelug.org/spip.php?article2001) et [C-3PO](http://www.freelug.org/spip.php?article2005), nous vous proposons aujourd’hui de reproduire un officier de l’empire Star Wars.
 
-![](/media/archive/aac3398b6b57fe697e97ef2c.jpg)
+![](/media/archive/2015/aac3398b6b57fe697e97ef2c.webp)
 
 C’est un personnage au costume sombre, le gris foncé et le noir vont être de la partie. A l’image de Tarkin (Grand Moff), Jerjerrod (Moff Impérial) ou de Piett et Motti (Amiraux), c’est un personnage humain, personnage d’environ 1m90. A l’échelle Miniland, 10.6cm pour 11 briques de haut.
 
 Il vous faudra 50 pièces pour un coût d’environ 2.50 euros selon le [Guide des prix BrickLink](http://www.bricklink.com/catalogPG.asp).
 
-[![](/media/archive/6d9dda1dc24a0dfbf4379b27.png)](https://www.freelug.org/IMG/png/ImperialOfficer_bom.png)
+[![](/media/archive/2015/6d9dda1dc24a0dfbf4379b27.png)](https://www.freelug.org/IMG/png/ImperialOfficer_bom.png)
 
 Le montage est classique et modulaire - 2 jambes, 2 bras, 1 tête sur un torse - dans l’univers Star Wars, ce n’est pas toujours évident !
 
-[![](/media/archive/0f45f5d75ca10525cc5606d1.jpg)](https://www.freelug.org/IMG/jpg/OfficierImperialBI.jpg)
+[![](/media/archive/2015/0f45f5d75ca10525cc5606d1.webp)](https://www.freelug.org/IMG/jpg/OfficierImperialBI.jpg)
 
 Je trouve la barrette de grade un peu trop flashy, vous pouvez opter pour du dark red et du dark blue (rouge foncé et bleu foncé).
 
-![](/media/archive/0b0ffe1f70683552fc103492.png)
+![](/media/archive/2015/0b0ffe1f70683552fc103492.png)
 
 Une petite modification d’une jambe, les mains jointes dans le dos, des cheveux grisonnants, une barrette de grade un peu plus garnie et une casquette modifiée et voilà un Amiral de Flotte qui supervise la revue de troupe !
 
-![](/media/archive/ea709f65afa643f54c698f6b.png)
+![](/media/archive/2015/ea709f65afa643f54c698f6b.png)

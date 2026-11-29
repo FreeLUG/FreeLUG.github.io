@@ -27,7 +27,7 @@ Comme les autres années, la grande partie du stand était occupé par un dioram
 
 Plusieurs personnes ont participé au diorama City.
 
-![](/media/archive/c11e4a230e061036f039d52c.jpg)
+![](/media/archive/2012/c11e4a230e061036f039d52c.webp)
 
 Jérémy a réalisé une aire de lancement de fusées, pour présenter les sets officiels LEGO de la gamme.
 
@@ -45,27 +45,27 @@ Le public quant à lui pouvait piloter deux trains grâce au système PFS.
 
 Manu de son côté proposait une partie de la gamme StarWars UCS avec en éléments maîtres le faucon Millenium et le dernier de la gamme, le SSD.
 
-![](/media/archive/7df900236ddda3e6da4c88cb.jpg)
+![](/media/archive/2012/7df900236ddda3e6da4c88cb.webp)
 
 ## Techball
 
 Enfin, nous animions de temps à autres des parties de Techball.
 
-![](/media/archive/20ee4310234975c47b0218b8.jpg)
+![](/media/archive/2012/20ee4310234975c47b0218b8.webp)
 
 ## Animations LEGO
 
 De son côté, LEGO proposait sur son stand de nombreuses tables de construction, des arènes de combats de toupies NinjaGo, ainsi que la construction d’un Kai de deux mètres de haut.
 
-![](/media/archive/447935bcf0890115f193b9d5.jpg)
+![](/media/archive/2012/447935bcf0890115f193b9d5.webp)
 
 Pour celui-ci, il fallut l’aide de nos experts puisque les animateurs LEGO avaient quelques difficultés à le construire.
 
-![](/media/archive/75de074cb9d813e97af650b7.jpg)
+![](/media/archive/2012/75de074cb9d813e97af650b7.webp)
 
 Mais le point d’orgue de cette édition, c’était bien sûr la construction de la tour la plus haute du monde en briques LEGO, réalisée en extérieur, dans le parc des expositions.
 
-![](/media/archive/9993c98150f32b640fdba0bd.jpg)
+![](/media/archive/2012/9993c98150f32b640fdba0bd.webp)
 
 **Le village pour la construction de la tour**
 

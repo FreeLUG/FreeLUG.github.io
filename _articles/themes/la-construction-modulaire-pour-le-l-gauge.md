@@ -44,11 +44,11 @@ Plusieurs sites internet ou groupes Facebook, en anglais, décrivent l’ensembl
 
 L-Gauge est un terme non officiel utilisé pour décrire l’échelle utilisée par les modélistes ferroviaires mettant en scène des trains LEGO sur des voies d’un écartement de 37,5 mm ou de 40 mm d’écartement central à l’axe du rail (5 tenons).
 
-[![](/media/archive/6d7a1af71f421fd7f5c05dae.jpg)](https://www.freelug.org/IMG/jpg/dimensions_rails.jpg)
+[![](/media/archive/2021/6d7a1af71f421fd7f5c05dae.webp)](https://www.freelug.org/IMG/jpg/dimensions_rails.jpg)
 
 La figure ci-dessous permet de comparer et de situer l’échelle **L-Gauge** vis à vis des autres échelles utilisées dans le modélisme ferroviaire.
 
-[![](/media/archive/6e02e719f210023406679cb4.jpg)](https://www.freelug.org/IMG/jpg/echelles.jpg)
+[![](/media/archive/2021/6e02e719f210023406679cb4.webp)](https://www.freelug.org/IMG/jpg/echelles.jpg)
 
 Aujourd’hui, FreeLUG affiliée à la **FFMF** (Fédération Française de Modélisme Ferroviaire) est répertoriée au sein de la fédération avec l’échelle L-Gauge.
 
@@ -60,7 +60,7 @@ Un espacement de 16 tenons entre les axes de deux voies parallèles est très la
 
 Ce pas de 16 tenons est également très courant parmi de nombreuses tailles de plaques de base LEGO, et par conséquent les éléments de rail peuvent souvent être montés sur des plaques de base avec les extrémités des connecteurs affleurant les bords.
 
-[![](/media/archive/98ecb72a0138c686e628264f.jpg)](https://www.freelug.org/IMG/jpg/32x32.jpg)
+[![](/media/archive/2021/98ecb72a0138c686e628264f.webp)](https://www.freelug.org/IMG/jpg/32x32.jpg)
 
 On peut rappeler également le « _4-8-8-8-4_ », c’est-à-dire que sur une plaque de base de 32 tenons, à 4 tenons du bord, un premier rail de 8 tenons de large est disposé, puis 8 tenons de libres avant le second rail et enfin 4 tenons pour arriver aux 32 tenons.
 
@@ -74,21 +74,21 @@ Malheureusement, pour la plupart, les rails proposés sont tout plastique et des
 
 Les schémas ci-dessous montrent un aperçu du système de rails de train LEGO® 9V-RC-PFS (_en rouge sur les deux premiers schémas_) ou compatibles (ME Models®, Trixbrix®, FxTracks®, Bricktracks®).
 
-[![](/media/archive/d53103a598a3889b3167e526.jpg)](https://www.freelug.org/IMG/jpg/system_train_track.jpg)
+[![](/media/archive/2021/d53103a598a3889b3167e526.webp)](https://www.freelug.org/IMG/jpg/system_train_track.jpg)
 
-[![](/media/archive/bf45d4993ecebe4764c81954.jpg)](https://www.freelug.org/IMG/jpg/tracktemplates.jpg)
+[![](/media/archive/2021/bf45d4993ecebe4764c81954.webp)](https://www.freelug.org/IMG/jpg/tracktemplates.jpg)
 
-[![](/media/archive/5e40e5877f2946892a2d9aa0.jpg)](https://www.freelug.org/IMG/jpg/curve_trixbrix.jpg)
+[![](/media/archive/2021/5e40e5877f2946892a2d9aa0.webp)](https://www.freelug.org/IMG/jpg/curve_trixbrix.jpg)
 
-[![](/media/archive/5effd511dea1cb20758185c0.jpg)](https://www.freelug.org/IMG/jpg/trixbrix_track.jpg)
+[![](/media/archive/2021/5effd511dea1cb20758185c0.webp)](https://www.freelug.org/IMG/jpg/trixbrix_track.jpg)
 
 Et [**FxBricks**](https://fxbricks.com/fxtrack/) qui commence à proposer des rails custom 9V, dont beaucoup de personnes, adeptes du 9V, attendent avec impatience ces nouveaux produits. A l’écriture de cet article, les rails droits de 32T de long et les courbes R72 sont déjà sortis, une "[review](/articles/review-rails-fxbricks-pour-trains-9v/)" a été faite par Duy Hai DOAN et publiée, le 7 décembre 2021.
 
-[![](/media/archive/4e288f6c7390e091b96f15f1.png)](https://www.freelug.org/IMG/png/fxbricks.png)
+[![](/media/archive/2021/4e288f6c7390e091b96f15f1.png)](https://www.freelug.org/IMG/png/fxbricks.png)
 
 Enfin, une technique existe pour réaliser une [courbe de **R238**](https://www.holgermatthes.de/bricks/en/smooth-curves.php) faite d’éléments droit de rail 9V LEGO®.
 
-[![](/media/archive/69ef01b40365ec4096c1066a.jpg)](https://www.freelug.org/IMG/jpg/smooth-curve-example.jpg)
+[![](/media/archive/2021/69ef01b40365ec4096c1066a.webp)](https://www.freelug.org/IMG/jpg/smooth-curve-example.jpg)
 
 ## En second lieu, qu’est-ce que le M.I.S.L. ?
 
@@ -96,7 +96,7 @@ Enfin, une technique existe pour réaliser une [courbe de **R238**](https://www.
 
 Cette norme a été développée par des membres de la communauté HispaLUG / HispaBrick pour la réalisation de dioramas collaboratifs. Parmi ses principales caractéristiques, le MILS est simple et flexible et peut être utilisé avec de nombreux thèmes LEGO différents en plus des trains.
 
-![](/media/archive/4e2ddc53d7ab4710cb56297c.jpg)
+![](/media/archive/2021/4e2ddc53d7ab4710cb56297c.webp)
 
 La norme MILS est basée sur une plaque de base 32x32 ; cependant, des modules de taille intermédiaire, de 16x32 ou 16x16 peuvent être utilisés tant que ses caractéristiques de terrain partagent un profil commun avec les modules adjacents.
 
@@ -106,7 +106,7 @@ Les modules MILS s’interconnectent entre eux (comme pour les bâtiments Modula
 
 En règle générale, l’espace d’angle 2x2 est utilisé comme fonction d’identification des modules. Cette identification peut être utilisée par un constructeur pour montrer la propriété ou elle peut être utilisée comme guide pour l’orientation entre les modules adjacents.
 
-[![](/media/archive/e9ec260d04cf785f9b5636ef.jpg)](https://www.freelug.org/IMG/jpg/mils_structure.jpg)
+[![](/media/archive/2021/e9ec260d04cf785f9b5636ef.webp)](https://www.freelug.org/IMG/jpg/mils_structure.jpg)
 
 Les modules MILS constituent une excellente base pour le montage des rails et la construction d’un réseau complet.
 
@@ -114,15 +114,15 @@ Les modules MILS forment une structure en caisson rigide qui fournit une surface
 
 Mais il faut néanmoins être conscient que les modules MILS sont consommateurs de briques et donc ont un coût.
 
-[![](/media/archive/a26b32f1e5fa515228c8b743.jpg)](https://www.freelug.org/IMG/jpg/milswhitepinessmall.jpg)
+[![](/media/archive/2021/a26b32f1e5fa515228c8b743.webp)](https://www.freelug.org/IMG/jpg/milswhitepinessmall.jpg)
 
-[![](/media/archive/7cdad1101c672bbd2ccea1f3.jpg)](https://www.freelug.org/IMG/jpg/milslayoutexample2.jpg)
+[![](/media/archive/2021/7cdad1101c672bbd2ccea1f3.webp)](https://www.freelug.org/IMG/jpg/milslayoutexample2.jpg)
 
-[![](/media/archive/f02ce755ba28899dfe3a164f.jpg)](https://www.freelug.org/IMG/jpg/mils_rail.jpg)
+[![](/media/archive/2021/f02ce755ba28899dfe3a164f.webp)](https://www.freelug.org/IMG/jpg/mils_rail.jpg)
 
 Pour un réseau ferré qui doit passer du MILS à une section à la hauteur dite conventionnelle, c’est-à-dire une construction directement sur une plaque de base, un ensemble de 3 modules peut être construit et qui agit comme une transition à la fois fonctionnelle et esthétique entre un espace en MILS et un espace fait de plaques de base uniquement.
 
-[![](/media/archive/247965916c9a3bf034048bff.jpg)](https://www.freelug.org/IMG/jpg/1400px-milstransitionmodules.jpg)
+[![](/media/archive/2021/247965916c9a3bf034048bff.webp)](https://www.freelug.org/IMG/jpg/1400px-milstransitionmodules.jpg)
 
 _Nota : cette transition est également envisageable et adaptée pour le passage d’une voie ballastée à une voie sans ballast._
 
@@ -130,7 +130,7 @@ Liens MILS : [MILS Standard](http://www.abellon.net/MILS/index.html#tip2) / [MI
 
 L’explication du L-Gauge et du MILS posée, rentrons dans le vif du sujet de la construction modulaire.
 
-![](/media/archive/2ecaaca9263cd19a57398a88.jpg)
+![](/media/archive/2021/2ecaaca9263cd19a57398a88.webp)
 
 ## La « Norme » pour la construction modulaire adaptée au ferroviaire
 
@@ -142,7 +142,7 @@ Les modules doivent répondre aux exigences minimales énoncées dans cette norm
 
 Cette norme permet d’envisager d’assembler des modules dans une configuration "classique", grand ovale ou tout en longueur avec une boucle de retournement de chaque côté ; mais elle peut également permettre une configuration tout autre, comme au [Bauspielbahntreffen 2021](https://www.youtube.com/watch?v=KClEzlMC7r8) - [BSBT 2021](https://www.flickr.com/photos/187797009@N06/albums/72157719689252944) en août 2021 à Schkeuditz, en Allemagne.
 
-[![](/media/archive/acc9ad046ad7a78448eccb05.jpg)](https://www.freelug.org/IMG/jpg/bsbt2021.jpg)
+[![](/media/archive/2021/acc9ad046ad7a78448eccb05.webp)](https://www.freelug.org/IMG/jpg/bsbt2021.jpg)
 
 ## 1.0. Introduction
 
@@ -210,7 +210,7 @@ Pour permettre néanmoins les raccordements et le maintien de la hauteur du rail
 
 C’est-à-dire qu’un élément de 16 tenons de décor est mis au premier plan, permettant ainsi d’avoir un recul des voies par rapport au public (petites mains de spectateurs), mais également d’avoir par exemple un bout de route de l’autre côté d’un passage à niveau pour plus de réalisme.
 
-[![](/media/archive/8e0b4f03a48216b88fa5b5f5.jpg)](https://www.freelug.org/IMG/jpg/module_double_voie.jpg)
+[![](/media/archive/2021/8e0b4f03a48216b88fa5b5f5.webp)](https://www.freelug.org/IMG/jpg/module_double_voie.jpg)
 
 5.4 Les rails placés pour réaliser la double voie ne doivent à aucun moment avoir moins de huit (8) tenons de séparation
 
@@ -278,7 +278,7 @@ Il s’agira de privilégier les grandes courbes en lieu et place de la courbe R
 
 11.1 Toutes les voies doivent être ballastées
 
-[![](/media/archive/eef8a49f25cbfe9fd63d76db.jpg)](https://www.freelug.org/IMG/jpg/ballast_rail.jpg)
+[![](/media/archive/2021/eef8a49f25cbfe9fd63d76db.webp)](https://www.freelug.org/IMG/jpg/ballast_rail.jpg)
 
 Un ballast type « PennLUG », soient 2 plates, puis le rail et des tiles (1x1 et 1x4) qui représentent les traverses
 
@@ -306,7 +306,7 @@ La méthode recommandée pour atteindre cette hauteur consiste à utiliser :
 
 **–** Un module MILS standard dédié aux trains (une plaque de base, une brique, une plaque) avec un rail ballasté type « PennLUG » (soient 2 plaques, puis le rail et des tiles (1x1 et 1x4) pour représenter les traverses)
 
-[![](/media/archive/fda9dcd7865d01cb2b34486c.jpg)](https://www.freelug.org/IMG/jpg/ballast_rail_2.jpg)
+[![](/media/archive/2021/fda9dcd7865d01cb2b34486c.webp)](https://www.freelug.org/IMG/jpg/ballast_rail_2.jpg)
 
 **–** Le tout posé sur une table haute de 31 ” soit 78,74 cm.
 
@@ -354,24 +354,24 @@ La page [Flickr d’Alexender du MTLC](https://www.flickr.com/photos/narrow-gaug
 
 Source : Melbourne LEGO Train Club, Australia
 
-[![](/media/archive/11b8d96adb7b30d1eea85460.jpg)](https://www.freelug.org/IMG/jpg/49421696662_086a7d9234_k.jpg)
+[![](/media/archive/2021/11b8d96adb7b30d1eea85460.webp)](https://www.freelug.org/IMG/jpg/49421696662_086a7d9234_k.jpg)
 
 Source : Mike Pianta
 
-[![](/media/archive/15fbbde13913a419f8384d74.jpg)](https://www.freelug.org/IMG/jpg/50577318453_ae42c8f6cf_k.jpg)
+[![](/media/archive/2021/15fbbde13913a419f8384d74.webp)](https://www.freelug.org/IMG/jpg/50577318453_ae42c8f6cf_k.jpg)
 
 Source : Thomas Reincke
 
-[![](/media/archive/1a76714185ca8ee284e316c8.jpg)](https://www.freelug.org/IMG/jpg/50286762676_fa5e0c02cd_k.jpg)
+[![](/media/archive/2021/1a76714185ca8ee284e316c8.webp)](https://www.freelug.org/IMG/jpg/50286762676_fa5e0c02cd_k.jpg)
 
 Source : Michael Gale
 
-[![](/media/archive/e752c538a0eaf434a3124a68.jpg)](https://www.freelug.org/IMG/jpg/14711327464_b053823513_k.jpg)
+[![](/media/archive/2021/e752c538a0eaf434a3124a68.webp)](https://www.freelug.org/IMG/jpg/14711327464_b053823513_k.jpg)
 
 Source : Mateusz Waldowski
 
-[![](/media/archive/ed8253166a4d987e8f3bf022.jpg)](https://www.freelug.org/IMG/jpg/50965399873_991287b7d6_h.jpg)
+[![](/media/archive/2021/ed8253166a4d987e8f3bf022.webp)](https://www.freelug.org/IMG/jpg/50965399873_991287b7d6_h.jpg)
 
 Source : Alexender
 
-[![](/media/archive/5542639ebcd8a2df03dd4200.jpg)](https://www.freelug.org/IMG/jpg/32949274348_d4c1245657_k.jpg)
+[![](/media/archive/2021/5542639ebcd8a2df03dd4200.webp)](https://www.freelug.org/IMG/jpg/32949274348_d4c1245657_k.jpg)

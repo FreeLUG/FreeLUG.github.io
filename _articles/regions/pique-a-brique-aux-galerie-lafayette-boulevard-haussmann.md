@@ -16,19 +16,19 @@ Souhaitant me détendre ce midi, je suis allé faire un tour a "Pique à brique"
 
 Le "Pique à brique", ça ressemble à ça :
 
-[![](/media/archive/72ed7c75c7289c2d761ea15d.jpg)](https://www.freelug.org/IMG/jpg/pab1.jpg)
+[![](/media/archive/2005/72ed7c75c7289c2d761ea15d.jpg)](https://www.freelug.org/IMG/jpg/pab1.jpg)
 
 Soit 32 bacs contenant des briques assez basiques de différentes couleurs.
 
 Voici quelques gros plans des bacs pour mieux apprécier leur contenu.
 
-[![](/media/archive/af439456b8bd32d4f3bb2e36.jpg)](https://www.freelug.org/IMG/jpg/pab2.jpg)
+[![](/media/archive/2005/af439456b8bd32d4f3bb2e36.jpg)](https://www.freelug.org/IMG/jpg/pab2.jpg)
 
-[![](/media/archive/c8a8039b24d40d033683b6fb.jpg)](https://www.freelug.org/IMG/jpg/pab3.jpg)
+[![](/media/archive/2005/c8a8039b24d40d033683b6fb.jpg)](https://www.freelug.org/IMG/jpg/pab3.jpg)
 
-[![](/media/archive/925b54e9afa02d38c1e6896a.jpg)](https://www.freelug.org/IMG/jpg/pab4.jpg)
+[![](/media/archive/2005/925b54e9afa02d38c1e6896a.jpg)](https://www.freelug.org/IMG/jpg/pab4.jpg)
 
-[![](/media/archive/598d4c33656f31c61e066e63.jpg)](https://www.freelug.org/IMG/jpg/pab5.jpg)
+[![](/media/archive/2005/598d4c33656f31c61e066e63.jpg)](https://www.freelug.org/IMG/jpg/pab5.jpg)
 
 * * *
 
@@ -36,13 +36,13 @@ Deux tailles de gobelets, un petit modèle (environ 0.45l) à 6€ et un à 11�
 
 Une fois rempli, ça donne ça :
 
-![](/media/archive/659db8ea6c3d454384cc8150.jpg)
+![](/media/archive/2005/659db8ea6c3d454384cc8150.webp)
 
 Si si, grace à un minimum de rangement, tout tenait dans le gobelet bien fermé pour passer à la caisse !
 
 Comme vous le voyez, les pièces sont très classiques, à part peut-être les barrières blanches et les barres 1x6 arrondies :
 
-![](/media/archive/bf2b8c6a8ce03b4d34399fd6.jpg)
+![](/media/archive/2005/bf2b8c6a8ce03b4d34399fd6.webp)
 
 * * *
 

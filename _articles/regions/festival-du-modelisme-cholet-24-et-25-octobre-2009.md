@@ -24,6 +24,6 @@ _Tarif :_
 
 L’exposition se déroule au Parc de la Meilleraie, à Cholet (49).
 
-![](/media/archive/2a5b7a3e720f84c2894bdadf.jpg)
+![](/media/archive/2009/2a5b7a3e720f84c2894bdadf.webp)
 
 Retrouvez plus d’informations sur le site de l’évènement : [http://www.modelisme-jeu-cholet.com/](http://www.modelisme-jeu-cholet.com/)

@@ -27,7 +27,7 @@ Le circuit, dont une partie représente de sigle "PNLTC" est partiellement déco
 
 Le train ’du record’ a mis environ 30 minutes pour réaliser le tour complet du circuit.
 
-![](/media/archive/d2f50d45cec8805e605e73ef.jpg)
+![](/media/archive/2012/d2f50d45cec8805e605e73ef.webp)
 
 Les galeries d’images ici :  
 **–** [Chapeau](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=1102)  
@@ -46,7 +46,7 @@ Le circuit est composé de rails LEGO 9V et de rail lego RC (75% de rails 9V ?)
 
 La décoration est plus que minimaliste : une quinzaine de bâtiments et rien d’autre.
 
-![](/media/archive/35c744477dc975cbe0f0bf7d.jpg)
+![](/media/archive/2012/35c744477dc975cbe0f0bf7d.webp)
 
 [Vidéo](http://www.youtube.com/watch?v=2UITKf-u5sU) | [Photos](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=485939)
 
@@ -65,7 +65,7 @@ Pour Henrik, ces 1500 mètres sont juste un test car il voudrait en fait battre 
 
 En effet, le Guinness n’a pas une catégorie LEGO, et il classe les trains et voies LEGO dans la catégorie "plastic toy train track".
 
-![](/media/archive/e20a26c5975fa1e99faab7c6.jpg)
+![](/media/archive/2012/e20a26c5975fa1e99faab7c6.webp)
 
 [Vidéo](http://youtu.be/NitIxL7iLEY) | [Photos](http://www.youbrick.com/v/Trains/Togbane/) | [Photos](http://www.grehan.dk/lego/byggepladen/2012%20rekord%20forsog/lordag/index.html)
 
@@ -81,7 +81,7 @@ Le train a mis 2 heures et 53 minutes pour faire le tour complet du circuit.
 
 Il n’y a aucune décoration le long de la voie. Il est à noter que la voie a été montée sur plusieurs niveaux (5) en hauteur.
 
-![](/media/archive/df1266559daae5ae0286cf9d.jpg)
+![](/media/archive/2012/df1266559daae5ae0286cf9d.webp)
 
 Avant ce record, d’autres records avaient déjà été faits avec les mêmes types de voie et de train Thomas & Friends comme par exemple : [http://www.theworkshops.qm.qld.gov....](http://www.theworkshops.qm.qld.gov.au/Events+and+Exhibitions/Events/2010/11/Thomas+Track+World+Record+Attempt)
 
@@ -91,7 +91,7 @@ Avant ce record, d’autres records avaient déjà été faits avec les mêmes t
 
 La plus longue voie monorail a été construite pas les membres de [NELUG](http://www.nelug.org/) le 11 février 2012 au [Musée de Wenham](http://www.wenhammuseum.org/) (USA)
 
-![](/media/archive/756b2a2afb9c0d5d7ae347dd.jpg)
+![](/media/archive/2012/756b2a2afb9c0d5d7ae347dd.webp)
 
 [Vidéo](http://www.youtube.com/watch?v=6k7iOzm0UWM) |[Photos](http://www.flickr.com/groups/1922421@N21/)
 

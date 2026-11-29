@@ -14,39 +14,39 @@ source_url: "https://www.freelug.org/spip.php?article1945"
 
 Le samedi 08 novembre 2014, toute l’équipe [BRIQU’Expo Diemoz](http://chezyannoch.com/briquexpodiemoz/) s’était donnée rendez vous à St Bonnet de Mûre, à côté de Lyon pour assurer une animation dans le magasin [La Grande Récré](http://www.lagranderecre.fr/magasin-jouets-la-grande-recre/saint-bonnet-de-mure/saint%20bonnet%20de%20mure/69720.html), partenaire de notre exposition pour 2015.
 
-![](/media/archive/743bfa391b1fa0a43ef20d55.jpg)
+![](/media/archive/2015/743bfa391b1fa0a43ef20d55.webp)
 
 **Animation à La Grande Récré**
 
 Les membres de FreeLUG et du Sou des Ecoles de Diemoz ont une fois encore répondu présents. Après avoir présenté une [vitrine](/articles/animation-a-la-grande-recre-de-st-bonnet-de-mure-69/) en août dernier, nous avons été sollicités par le magasin pour organiser une animation construction.
 
-![](/media/archive/315a237689d955d84d8e9da2.jpg)
+![](/media/archive/2015/315a237689d955d84d8e9da2.webp)
 
 **Plein de briques**
 
 A cette occasion, nous avions proposé aux enfants de construire un décor pour la petite ligne de train rapidement improvisée.
 
-![](/media/archive/bf8cd791f823d6ae5f33a3fc.jpg)
+![](/media/archive/2015/bf8cd791f823d6ae5f33a3fc.webp)
 
 **La Maxifig de Jérôme**
 
-![](/media/archive/bfd676d913d2caea058a4e5f.jpg)
+![](/media/archive/2015/bfd676d913d2caea058a4e5f.webp)
 
 **Atelier construction**
 
-![](/media/archive/1abf89cbf182816e1cccae88.jpg)
+![](/media/archive/2015/1abf89cbf182816e1cccae88.webp)
 
 **Constructions des enfants**
 
 Bien sûr, il y avait aussi des Duplo pour les petits :
 
-![](/media/archive/c4a3bd886bde71996af6c972.jpg)
+![](/media/archive/2015/c4a3bd886bde71996af6c972.webp)
 
 **Stand Duplo pour les plus petits**
 
 Notre mascotte MOZ était bien sûr présente :
 
-![](/media/archive/8d41ea548fc7a9605555f0fa.jpg)
+![](/media/archive/2015/8d41ea548fc7a9605555f0fa.webp)
 
 **MOZ à la Grande Récré**
 

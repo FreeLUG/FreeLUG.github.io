@@ -21,21 +21,21 @@ Attention le fichier est assez gros, environ 45 Mo.
 Tout d’abord, il vous faut modéliser votre créations avec [Mlcad](http://www.lm-software.com/mlcad/) [^1], sans oublier d’inclure les étapes de constructions. Pour se faire, 3 boutons à connaitre :  
 **–** Bouton Etape, Permet de séparer les étapes de constructions.
 
-![](/media/archive/200077d61706ae2e1b491e70.jpg)
+![](/media/archive/2004/200077d61706ae2e1b491e70.webp)
 
 **–** Bouton Rotation, pour tourner la vue pendant la construction afin de pouvoir positionner les piéces plus facilement.
 
-![](/media/archive/5cf96c3f52d277d461e52b80.jpg)
+![](/media/archive/2004/5cf96c3f52d277d461e52b80.webp)
 
 **–** Bouton Fin de rotation, pour revenir à la position de départ.
 
-![](/media/archive/9afc2d336119d77c92d46e19.jpg)
+![](/media/archive/2004/9afc2d336119d77c92d46e19.webp)
 
 ## Création d’un fichier de configuration
 
 -   Note : Pour ce tutorial, vous pouvez utiliser le fichier exemple, comprenant un modèle MLcad avec les étapes de constructions et de rotations.
     
-    [![](/media/archive/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/Fichier_exemple.zip "Zip - 583 octets")
+    [![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/Fichier_exemple.zip "Zip - 583 octets")
     
     **Fichier Exemple**
     
@@ -46,7 +46,7 @@ Choisissez ensuite les paramètres suivants :
 **–** Sur l’onglet POV, allez sur "Rendering —> Quality" et sélectionnez "Media and Radiosity (medium)". Si votre plan est long, laissez le paramètre "Media and Radiosity (low)".  
 **–** Sur l’onglet "Building Instructions —> Steps" rentrez les valeurs ci-dessous :
 
-![](/media/archive/86a126811aa2cdebdf46d47e.jpg)
+![](/media/archive/2004/86a126811aa2cdebdf46d47e.webp)
 
 **Réglages**
 

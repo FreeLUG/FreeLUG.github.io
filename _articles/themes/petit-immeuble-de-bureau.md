@@ -14,7 +14,7 @@ Pas beaucoup d’étages, pas très haut, mais un design qui me plaît beaucoup,
 
 ## L’immeuble
 
-![](/media/archive/854b1ae8c647c07d13f5d153.jpg)
+![](/media/archive/2012/854b1ae8c647c07d13f5d153.webp)
 
 **Vue de la façade**
 
@@ -28,7 +28,7 @@ Je n’ai pas pu conserver des photos de la première version, malheureusement. 
 
 Au rez de chaussée, c’est l’accueil de l’entreprise d’informatique. On peut prendre l’ascenseur pour accéder aux différents étages de l’immeuble. Un grand escalier permet de monter au premier étage pour rencontrer le directeur et sa secrétaire. De là, une terrasse surplombe le bas. Le plafond est très haut. Une belle plante a fait sa place sur la hauteur.
 
-![](/media/archive/b3510d95677630e6838fb3d7.jpg)
+![](/media/archive/2012/b3510d95677630e6838fb3d7.webp)
 
 **Vue intérieure des 2 premiers niveaux**
 
@@ -36,7 +36,7 @@ Au rez de chaussée, c’est l’accueil de l’entreprise d’informatique. On 
 
 Comme pour le restant de l’immeuble, on y accède seulement par l’ascenseur. C’est la que l’on trouve les informaticiens de la société. La pièce qui prend tout le bâtiment, comprend 5 postes de travail. Par contre, je ne peux pas vous dire ce qui se fait ici. C’est top secret...
 
-![](/media/archive/af78480e9d71ab8ee0ca078c.jpg)
+![](/media/archive/2012/af78480e9d71ab8ee0ca078c.webp)
 
 **Vue intérieure du deuxième étage**
 
@@ -44,7 +44,7 @@ Comme pour le restant de l’immeuble, on y accède seulement par l’ascenseur.
 
 On y trouve une belle salle de réunion avec une grande table. Tous les membres de la société peuvent prendre place. C’est là que sont décidés les points forts... Au même niveau, une salle de repos permet de se relaxer un peu et de prendre un petit café ou une collation au distributeur.
 
-![](/media/archive/c8ab50ea25beb34e59dc3b87.jpg)
+![](/media/archive/2012/c8ab50ea25beb34e59dc3b87.webp)
 
 **Vue intérieure du troisième étage**
 
@@ -52,7 +52,7 @@ On y trouve une belle salle de réunion avec une grande table. Tous les membres 
 
 L’ascenseur dessert uniquement le quatrième étage, c’est à dire le bas de l’appartement en duplex. Là, c’est un peu un plaisir, avoir cet appartement en hauteur et sur deux niveaux ! La façade change aussi de manière à différencier l’utilité du niveau. En mansarde les fenêtres sont toutes petites mais restent très nombreuses et suffisantes. Du coup, l’appartement est très bien éclairé.
 
-![](/media/archive/773ba707807ae8d255370a50.jpg)
+![](/media/archive/2012/773ba707807ae8d255370a50.webp)
 
 **Vue intérieure de l’habitation**
 

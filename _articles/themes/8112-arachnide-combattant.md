@@ -23,37 +23,37 @@ Prendre un café avec les collègues, discuter avec les secrétaires, il y a tan
 
 Pour ma part, ce sera le montage du 8112 :)
 
-[![](/media/archive/b1bd810622ee51b26ba7172a.jpg)](https://www.freelug.org/IMG/Exo_02.jpg)
+[![](/media/archive/2008/b1bd810622ee51b26ba7172a.webp)](https://www.freelug.org/IMG/Exo_02.jpg)
 
 **La boite**
 
 Voyons le contenu : 2 Sachets de pièces, 2 notices laissant supposées un montage en modules et une planche d’autocollants.
 
-[![](/media/archive/c5cc207e2695fa749d46d762.jpg)](https://www.freelug.org/IMG/Exo_03.jpg)
+[![](/media/archive/2008/c5cc207e2695fa749d46d762.webp)](https://www.freelug.org/IMG/Exo_03.jpg)
 
 **Contenu**
 
 Après un montage rapide des éléments de la première notice, passons à l’assemblage.
 
-[![](/media/archive/94d39de7fdfd9da49ceb1280.jpg)](https://www.freelug.org/IMG/Exo_05.jpg)
+[![](/media/archive/2008/94d39de7fdfd9da49ceb1280.webp)](https://www.freelug.org/IMG/Exo_05.jpg)
 
 **Phase 1**
 
 Et voilà, première partie finie,
 
-[![](/media/archive/4f644b7fcaeed6dfc696ed02.jpg)](https://www.freelug.org/IMG/Exo_06.jpg)
+[![](/media/archive/2008/4f644b7fcaeed6dfc696ed02.webp)](https://www.freelug.org/IMG/Exo_06.jpg)
 
 **Assemblage**
 
 Attaquons de suite la seconde, le poste de pilotage de Devastator qui se transforme en véhicule de combat aérien
 
-[![](/media/archive/a95b0749ae4526f1a0d3a2c1.jpg)](https://www.freelug.org/IMG/Exo_08.jpg)
+[![](/media/archive/2008/a95b0749ae4526f1a0d3a2c1.webp)](https://www.freelug.org/IMG/Exo_08.jpg)
 
 **mini**
 
 c’est maintenant au tour du mini robot, nouveauté de la gamme 2008, chaque véhicule humain ou robot en est doté.
 
-[![](/media/archive/af8a665d8cbc77912aeaf85d.jpg)](https://www.freelug.org/IMG/Exo_10.jpg)
+[![](/media/archive/2008/af8a665d8cbc77912aeaf85d.webp)](https://www.freelug.org/IMG/Exo_10.jpg)
 
 **Robot**
 
@@ -61,7 +61,7 @@ l’assemblage final, nous donne une superbe araignée robot dotés de crochets 
 
 Capable de se faufiler dans les moindres recoins de la jungle du mont Sentaï afin de surprendre les combattants Exoforce.
 
-[![](/media/archive/7095893285376d13047f2cb2.jpg)](https://www.freelug.org/IMG/Exo_14.jpg)
+[![](/media/archive/2008/7095893285376d13047f2cb2.webp)](https://www.freelug.org/IMG/Exo_14.jpg)
 
 **Final**
 

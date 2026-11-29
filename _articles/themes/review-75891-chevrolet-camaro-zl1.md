@@ -26,15 +26,15 @@ Ce modèle est particulier, il comporte de beaux enjoliveurs de roues sérigraph
 
 Sur le devant de la boite, le pilote fait le plein aux stands. Ce n’est pas lui qui le fait normalement, mais ce n’est pas interdit pour nos minifigs.
 
-[![](/media/archive/109933c58ff1b96b5ebcd287.jpg)](https://www.freelug.org/IMG/jpg/photo_1_-5.jpg)
+[![](/media/archive/2019/109933c58ff1b96b5ebcd287.webp)](https://www.freelug.org/IMG/jpg/photo_1_-5.jpg)
 
 Au dos, le modèle est présenté en course. C’est très bien fait. On a aussi une vue sur le principe de l’arceau, puis une belle photo du modèle réel. C’est ce que l’on trouve en général sur les boites de cette collection.
 
-[![](/media/archive/906cdfe81c18538e0631ff03.jpg)](https://www.freelug.org/IMG/jpg/photo_2_-5.jpg)
+[![](/media/archive/2019/906cdfe81c18538e0631ff03.webp)](https://www.freelug.org/IMG/jpg/photo_2_-5.jpg)
 
 A l’ouverture de la boite, on découvre 3 sachets qui se répartissent les pièces suivant leur taille, la notice et deux planches d’autocollants. C’est grâce à ces boites que je me suis mis à les coller. Sans eux, le modèle est franchement fade. Vous trouverez la preuve plus loin. D’ailleurs, pour ce bolide il faut aussi se charger de décorer le pare brise et les vitres des portières. Pas de numéro sur les sachets, mais il n’y en a pas beaucoup.
 
-[![](/media/archive/8b4ba95e7ecdc8fd52db6035.jpg)](https://www.freelug.org/IMG/jpg/photo_3_-4.jpg)
+[![](/media/archive/2019/8b4ba95e7ecdc8fd52db6035.webp)](https://www.freelug.org/IMG/jpg/photo_3_-4.jpg)
 
 On commence le montage par le pilote et sa clef qui permet de démonter les enjoliveurs de roues. Le torse est exclusif à cette boite. Le reste non, les jambes blanches et le casque sont assez courants.
 
@@ -42,33 +42,33 @@ J’ai aussi mis sur cette photo un des superbes enjoliveurs et une pièce que j
 
 Je les appelle enjoliveurs, mais en fait c’est une pièce qui permet de marquer le flan du pneu et en même temps de représenter la jante. Donc, c’est largement plus que ça.
 
-[![](/media/archive/053a8377671febdd8deb2e2c.jpg)](https://www.freelug.org/IMG/jpg/photo_4_-5.jpg)
+[![](/media/archive/2019/053a8377671febdd8deb2e2c.webp)](https://www.freelug.org/IMG/jpg/photo_4_-5.jpg)
 
 On passe au montage de la voiture. C’est un assemblage de pièces parfois un peu (trop) colorées mais bien dissimulées, sauf pour les faces avant, arrières et pour les portes, souvent en SNOT. Le pilote s’impatiente, mais hé ho, une demi heure, ce n’est pas non plus si long que ça !
 
-[![](/media/archive/dc15e0d371ed3383b3cf5c7b.jpg)](https://www.freelug.org/IMG/jpg/photo_5_-2.jpg)
+[![](/media/archive/2019/dc15e0d371ed3383b3cf5c7b.webp)](https://www.freelug.org/IMG/jpg/photo_5_-2.jpg)
 
 Les quelques pièces sérigraphiées, au moins celles-là ne seront pas de travers. Je n’ai pas réussi à mettre tout les autocollants d’aplomb, malheureusement. Mais dans l’ensemble, c’est cohérent. D’ailleurs, c’est pas toujours facile de faire correspondre les dessins qui prennent plusieurs pièces.
 
-[![](/media/archive/ecb689d33688095993559e83.jpg)](https://www.freelug.org/IMG/jpg/photo_7_-4.jpg)
+[![](/media/archive/2019/ecb689d33688095993559e83.webp)](https://www.freelug.org/IMG/jpg/photo_7_-4.jpg)
 
 Mise en place de l’arceau. Notre minifig est bien protégée. Il faudra bien l’aider à s’installer aux commandes du bolide ! Ca passe, mais il n’y a pas la place pour beaucoup d’autres choses. En même temps, c’est une voiture de course.
 
-[![](/media/archive/2fdcc12c0f2cddcdcfcda7b8.jpg)](https://www.freelug.org/IMG/jpg/photo_9_-4.jpg)
+[![](/media/archive/2019/2fdcc12c0f2cddcdcfcda7b8.webp)](https://www.freelug.org/IMG/jpg/photo_9_-4.jpg)
 
 Prochaine étape, mise en place des autocollants. Comme vous le voyez, sans eux, ça manque de ressemblance...
 
-[![](/media/archive/e9b4ff430e965ac8aa4c154e.jpg)](https://www.freelug.org/IMG/jpg/photo_10_-5.jpg)
+[![](/media/archive/2019/e9b4ff430e965ac8aa4c154e.webp)](https://www.freelug.org/IMG/jpg/photo_10_-5.jpg)
 
 Voilà une photo de ma stock car terminée. Elle est prête à prendre sa place dans le peloton. Pour l’instant elle est seule, mais rien n’empêche d’en créer d’autres sur le même principe.
 
 Il reste les quelques petites pièces habituelles, à la fin du montage.
 
-[![](/media/archive/d827edfc8ced657cd702da05.jpg)](https://www.freelug.org/IMG/jpg/photo_14_-4.jpg)
+[![](/media/archive/2019/d827edfc8ced657cd702da05.webp)](https://www.freelug.org/IMG/jpg/photo_14_-4.jpg)
 
 Voilà ma version finale avec les trains de roues élargis. Ca rajoute une stabilité supplémentaire je trouve à la voiture de course et ça me rappelle certains bolides du jeu _Daytona_. Une photo en plein drift juste pour impressionner un peu !
 
-[![](/media/archive/c306a652083894fd6d1e43df.jpg)](https://www.freelug.org/IMG/jpg/photo_18_-2.jpg)
+[![](/media/archive/2019/c306a652083894fd6d1e43df.webp)](https://www.freelug.org/IMG/jpg/photo_18_-2.jpg)
 
 En conclusion, on reste sur une construction Speed Champion, assez vite assemblée et très jouable, comme une vraie voiture. C’est simple et solide. On est encore envahi d’autocollants, il faut s’y coller ! L’arceau est bien prévu, il reste bien en place et se relève pour sortir la minifig. On ne fait pas le plein à chaque instant, si, ah bon.
 

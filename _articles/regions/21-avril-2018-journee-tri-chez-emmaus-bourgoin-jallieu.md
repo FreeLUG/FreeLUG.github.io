@@ -34,11 +34,11 @@ Suite à mon appel sur la liste du comité régional de Rhône-Alpes, une dizain
 
 Pour le tri, et comme à l’habitude, les caisses pleines de vrac étaient au rendez-vous et les membres se sont répartis dans deux salles distinctes.
 
-[![](/media/archive/3188e42bc842889462771584.jpg)](https://www.freelug.org/IMG/jpg/tri1-2.jpg)
+[![](/media/archive/2018/3188e42bc842889462771584.webp)](https://www.freelug.org/IMG/jpg/tri1-2.jpg)
 
 Sébastien, Sandra et Sylvain en plein tri
 
-[![](/media/archive/fda3b03a932a949d33026370.jpg)](https://www.freelug.org/IMG/jpg/tri2-2.jpg)
+[![](/media/archive/2018/fda3b03a932a949d33026370.webp)](https://www.freelug.org/IMG/jpg/tri2-2.jpg)
 
 Lydie et Jérôme
 
@@ -46,7 +46,7 @@ A midi, nous avons pris au réfectoire un repas complet : entrée - lasagnes - 
 
 Après le repas, les visiteurs du jour ont eu le droit à la visite de la communauté : dépôt, atelier, magasin, entrepôts... cette communauté Emmaüs est immense.
 
-[![](/media/archive/0d36dd4d2d95491f1485420c.jpg)](https://www.freelug.org/IMG/jpg/repas-2.jpg)
+[![](/media/archive/2018/0d36dd4d2d95491f1485420c.webp)](https://www.freelug.org/IMG/jpg/repas-2.jpg)
 
 Bonne ambiance lors du repas à la communauté Emmaüs
 

@@ -28,7 +28,7 @@ J’utilise aussi du lave-vitre à l’alcool pour les traces de graisse et les 
 
 Justement le lavage manuel est utile pour les taches qui résisterais ou pour les pièces délicates (décorations). La solution dans ce cas est d’utiliser une brosse à dent électrique (très efficaces entre les tenons) mais aussi le coton-tige (dans les creux) ou tout simplement le chiffon.
 
-![](/media/archive/8c8082dd3bef1bf15026ab0d.jpg)
+![](/media/archive/2004/8c8082dd3bef1bf15026ab0d.webp)
 
 **Les cas extrêmes**
 

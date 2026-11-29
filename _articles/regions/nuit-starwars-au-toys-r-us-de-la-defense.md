@@ -29,23 +29,23 @@ Le But de cette exposition était de créer, pour le magasin Toys’R’Us de la
 
 Nous avions réussi à réunir à peu près tout ce qui s’était fait en LEGO autour de StarWars. Cela nous a fait un belle table d’environ 5 mètres de long. Il a quand même fallut aller glaner des tables supplémentaires dans le magasin !
 
-![](/media/archive/ecf8a7726f4c40f0f6653496.jpg)
+![](/media/archive/2005/ecf8a7726f4c40f0f6653496.webp)
 
 Divers [MOCs](/articles/liste-d-acronymes/) sont venus compléter ces sets officiels (pardonnez moi si j’en oublie certain).
 
-![](/media/archive/7f63f1ace5cc273f79327e06.jpg)
+![](/media/archive/2005/7f63f1ace5cc273f79327e06.webp)
 
 **Jeu d’echec sur le theme StarWars Endor**
 
-![](/media/archive/561484c80224cdeba6e1cbf3.jpg)
+![](/media/archive/2005/561484c80224cdeba6e1cbf3.webp)
 
 **Minifig StarWars**
 
-![](/media/archive/3dabfcb27277f74c33524da4.jpg)
+![](/media/archive/2005/3dabfcb27277f74c33524da4.webp)
 
 **Quelques MOC animés sur le theme endor**
 
-![](/media/archive/54df15b806c10a94f546d6bb.jpg)
+![](/media/archive/2005/54df15b806c10a94f546d6bb.webp)
 
 **Visite Imperiale**
 
@@ -59,14 +59,14 @@ Notre stand n’était pas la seule animation de cette soirée (et de loin). il 
 Nous les plaignions un peu, car sous leur costumes certains avaient vraiment très chaud !  
 Allez, je vous montre quand même le Darth Vader prenant la pose :
 
-![](/media/archive/1eb58e0288f8690edf5a7484.jpg)
+![](/media/archive/2005/1eb58e0288f8690edf5a7484.webp)
 
 **Darth Vader prend la pose :-)**
 
 Il y avait aussi une démonstration et initiation de combat au sabre laser (les sabres étaient en mousse). Le menton de certaine personne se souvient encore de cette initiation.  
 Cette démonstration était l’occasion d’obtenir un beau diplôme "d’élève Jedi".
 
-![](/media/archive/b431a05269576a4269968c21.jpg)
+![](/media/archive/2005/b431a05269576a4269968c21.webp)
 
 **Qui va prendre un mechant coup de sabre ?**
 
@@ -74,7 +74,7 @@ Les clients se sont rués à minuit pile dans les rayons du magasin. Beaucoup se
 
 Même les princesses nous ont honorées de leur visite à notre stand :-)
 
-![](/media/archive/f095295db091b14125ffcc1e.jpg)
+![](/media/archive/2005/f095295db091b14125ffcc1e.webp)
 
 La vague cessa vers les 1h30 du matin, heure à laquelle nous avons pu commencer à ranger notre stand.
 

@@ -22,39 +22,39 @@ Autopsions rapidement ce petit set pour nous faire une idée...
 
 Le relooking des boîtes City est toujours aussi plaisant et dynamique avec sa mise en relief.
 
-[![](/media/archive/985c84fddde22899ddf8212f.jpg)](https://www.freelug.org/IMG/jpg/2017-12-28_-_60170_Poursuite_en_moto_tout-terrain_001.jpg)
+[![](/media/archive/2018/985c84fddde22899ddf8212f.webp)](https://www.freelug.org/IMG/jpg/2017-12-28_-_60170_Poursuite_en_moto_tout-terrain_001.jpg)
 
 Un bandit poursuivi par un policier en moto, voici la promesse de la face avant.
 
-[![](/media/archive/1f8f451044dc6c2f603630f7.jpg)](https://www.freelug.org/IMG/jpg/2017-12-28_-_60170_Poursuite_en_moto_tout-terrain_002.jpg)
+[![](/media/archive/2018/1f8f451044dc6c2f603630f7.webp)](https://www.freelug.org/IMG/jpg/2017-12-28_-_60170_Poursuite_en_moto_tout-terrain_002.jpg)
 
 La face arrière spoile un peu l’histoire ;), mais rien ne vous empêche d’imaginer une fin alternative.
 
-[![](/media/archive/dbc00b4f5c26342c7859ee59.jpg)](https://www.freelug.org/IMG/jpg/2017-12-28_-_60170_Poursuite_en_moto_tout-terrain_003.jpg)
+[![](/media/archive/2018/dbc00b4f5c26342c7859ee59.webp)](https://www.freelug.org/IMG/jpg/2017-12-28_-_60170_Poursuite_en_moto_tout-terrain_003.jpg)
 
 1 sachet de pièces, une notice et une planche de stickers...
 
-[![](/media/archive/bd2b1bf2fc277a192e9ca348.jpg)](https://www.freelug.org/IMG/jpg/2017-12-28_-_60170_Poursuite_en_moto_tout-terrain_004.jpg)
+[![](/media/archive/2018/bd2b1bf2fc277a192e9ca348.webp)](https://www.freelug.org/IMG/jpg/2017-12-28_-_60170_Poursuite_en_moto_tout-terrain_004.jpg)
 
 C’est certain, 37 pièces (planche de sticker incluse) et un livret, ça ne fait pas grand-chose une fois étalés sur la table.
 
-[![](/media/archive/826d8d31a338edcd93b5a374.jpg)](https://www.freelug.org/IMG/jpg/2017-12-28_-_60170_Poursuite_en_moto_tout-terrain_005.jpg)
+[![](/media/archive/2018/826d8d31a338edcd93b5a374.webp)](https://www.freelug.org/IMG/jpg/2017-12-28_-_60170_Poursuite_en_moto_tout-terrain_005.jpg)
 
-![](/media/archive/223bcb3a7b9a98c79ab0a59b.jpg)
+![](/media/archive/2018/223bcb3a7b9a98c79ab0a59b.webp)
 
 Une fois montés les deux personnages et la moto, il ne reste qu’une quinzaine de pièces pour monter le petit bout de rocher dans lequel l’affreux avait caché son magot.
 
 Du côté des figs :  
 _Le bandit_
 
-![](/media/archive/849d70df92f8985b219a746b.jpg)
+![](/media/archive/2018/849d70df92f8985b219a746b.webp)
 
 Une casquette (mais ça peut aussi être un bonnet), mal rasé et avec une dentition mal entretenue, voilà à quoi on reconnait un méchant au Danemark semble t-il ;)  
 Par contre, à l’instar de la chemise à carreau de Madame Bandit dans le [set 60171](/articles/revue-city-60171-l-evasion-des-bandits-en-montagne/), j’aime beaucoup le design de veste trappeur à franges que je trouve vraiment réussi. Comme pour l’autre j’attends une version sans uniforme de prisonnier caché en dessous pour pouvoir en affubler certains personnages.
 
 _Le motard de la police_
 
-[![](/media/archive/6f8abf598bb0179977b9beda.jpg)](https://www.freelug.org/IMG/jpg/2017-12-28_-_60170_Poursuite_en_moto_tout-terrain_009.jpg)
+[![](/media/archive/2018/6f8abf598bb0179977b9beda.webp)](https://www.freelug.org/IMG/jpg/2017-12-28_-_60170_Poursuite_en_moto_tout-terrain_009.jpg)
 
 Ce policier de la brigade des montagnes arbore le nouveau casque Dirt Bike en Dark-Blue (attention, il est référencé en bleu sur Bricklink), avec une visière allongée.  
 Jolie sérigraphie pour le blouson, les jambes en dark tan sont celles que l’on retrouve également dans certains sets du thème des mineurs.
@@ -67,6 +67,6 @@ Pour les adultes, ce set n’apportera pas grand chose, surtout avec son ratio p
 
 Et rappelez-vous ce que disait ce bon Dr Jones : "Un X n’a jamais marqué l’emplacement d’un trésor."
 
-[![](/media/archive/bccc2c439cb868c98fd4bc3c.jpg)](https://www.freelug.org/IMG/jpg/2017-12-28_-_60170_Poursuite_en_moto_tout-terrain_007.jpg)
+[![](/media/archive/2018/bccc2c439cb868c98fd4bc3c.webp)](https://www.freelug.org/IMG/jpg/2017-12-28_-_60170_Poursuite_en_moto_tout-terrain_007.jpg)
 
 Faudra revoir vos fiches professeur ;)

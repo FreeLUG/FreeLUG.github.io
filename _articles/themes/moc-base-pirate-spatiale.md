@@ -18,7 +18,7 @@ En 2010, je présentais une version brouillon de l’ile et le mot n’est pas t
 
 Pour la mise au point de ce montage important, je m’étais donné un ordre de marche. Il fallait que le principal des troupes puisse être abrité dans un village qui pouvait cacher la réelle activité de l’ile. La colline derrière devait abriter un hangar avec quelques vaisseaux de défense. La porte était dissimulée dans la roche, de manière à pouvoir disparaitre lorsqu’elle était fermée. L’ile était du type volcanique, avec des orgues volcaniques sur certaines parties. Le vent passant ayant souvent la même orientation, une plage de sable a pu se former d’un coté.
 
-![](/media/archive/3db892296f15b66b15608a44.jpg)
+![](/media/archive/2021/3db892296f15b66b15608a44.webp)
 
 Depuis j’ai fait beaucoup d’expositions avec, il y a eu [Fanabriques (Rosheim)](/articles/fana-briques-2010/), [WE de l’imaginaire (St Etienne)](/articles/un-week-end-pour-jouer-a-saint-etienne/), [Model show (Avignon)](/articles/24e-model-show-avignon-6-et-7-novembre-2010/), [Génération SW et SF (Cusset)](/articles/17e-convention-star-wars-et-sf/), [Briqu’Expo de Parigné l’Evêque](/articles/briqu-expo-parigne-l-eveque-2011/) et j’en oublie sûrement. Ca a été à chaque fois un réel plaisir de la présenter et d’apprécier les commentaires des visiteurs. C’est aussi seulement en exposition que j’ai pu la prendre en photos car trop grande pour la placer dans mon mini studio.
 
@@ -28,27 +28,27 @@ Puis est venu le moment du démontage de ce diorama imposant. Il y a plus grand 
 
 Une de mes meilleures représentations a été celle de Cusset en 2015.
 
-[![](/media/archive/7feef70889a58cdebf6391eb.jpg)](https://www.freelug.org/IMG/jpg/photo_0_.jpg)
+[![](/media/archive/2021/7feef70889a58cdebf6391eb.webp)](https://www.freelug.org/IMG/jpg/photo_0_.jpg)
 
 Les maisons de devant étaient aménagées, avec une capitainerie, un saloon hôtel et une petite maison qui cachait un accès à l’atelier d’entretien du hangar.
 
-[![](/media/archive/55ebce0e3737bb08f3c5f472.jpg)](https://www.freelug.org/IMG/jpg/photo_1_-7.jpg)
+[![](/media/archive/2021/55ebce0e3737bb08f3c5f472.webp)](https://www.freelug.org/IMG/jpg/photo_1_-7.jpg)
 
-[![](/media/archive/95dc1dfa813c1038ffb4b697.jpg)](https://www.freelug.org/IMG/jpg/photo_3_-7.jpg)
+[![](/media/archive/2021/95dc1dfa813c1038ffb4b697.webp)](https://www.freelug.org/IMG/jpg/photo_3_-7.jpg)
 
 Voilà une vue de la plage déserte, cette fois.
 
-[![](/media/archive/f8da7e90a38c9625ef81a8c9.jpg)](https://www.freelug.org/IMG/jpg/photo_6_-5.jpg)
+[![](/media/archive/2021/f8da7e90a38c9625ef81a8c9.webp)](https://www.freelug.org/IMG/jpg/photo_6_-5.jpg)
 
 Les maisons en arrière plan n’étaient pas aménagées. Elles étaient toutes différentes, tout en gardant le même style.
 
-[![](/media/archive/2dfc9cdba952bb642f6bf321.jpg)](https://www.freelug.org/IMG/jpg/photo_8_-4.jpg)
+[![](/media/archive/2021/2dfc9cdba952bb642f6bf321.webp)](https://www.freelug.org/IMG/jpg/photo_8_-4.jpg)
 
 Toute l’ile était construite sous forme de petits modules emboîtables de 32X32 ou 32X16 tenons suivant les endroits. Ca a grandement facilité le transport mais pour assembler les 2 pans du hangar ce n’était pas toujours évident. Par contre, une fois monté, c’était suffisamment solide. C’est seulement lors du démontage récent de tout l’ensemble que j’ai pu prendre des photos du hangar et des bureaux de contrôle. Certaines briques ont eu le temps de bien jaunir.
 
-[![](/media/archive/d45e6292207662eeadd3eb39.jpg)](https://www.freelug.org/IMG/jpg/photo_12_-3.jpg)
+[![](/media/archive/2021/d45e6292207662eeadd3eb39.webp)](https://www.freelug.org/IMG/jpg/photo_12_-3.jpg)
 
-[![](/media/archive/0283180b49e5ecee4df35a6d.jpg)](https://www.freelug.org/IMG/jpg/photo_13_-5.jpg)
+[![](/media/archive/2021/0283180b49e5ecee4df35a6d.webp)](https://www.freelug.org/IMG/jpg/photo_13_-5.jpg)
 
 Toutes les photos sont visibles dans ma galerie à cette adresse, pour les expositions, il faut chercher suivant les années.  
 [https://photos.freelug.org/main.php...](https://photos.freelug.org/main.php/v/JAC/MOC/Diorama/Basepirate/)

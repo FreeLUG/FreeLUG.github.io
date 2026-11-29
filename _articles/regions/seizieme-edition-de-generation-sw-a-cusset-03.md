@@ -27,9 +27,9 @@ On croirait qu’au bout de 16 années d’existence, l’exposition soit rodée
 
 Générations SW réuni tous les fans de SW bien sûr mais aussi tous les films de SF, les séries, les mangas, les jeux vidéo et tout ce qui peut contenir une part de rêve ou de fantasy. On s’y retrouve très facilement avec nos constructions un peu décalées pour certaines, en briques LEGO.
 
-![](/media/archive/f58cf8780100c113b0861ed3.jpg)
+![](/media/archive/2014/f58cf8780100c113b0861ed3.webp)
 
-![](/media/archive/0d5ef88b72c6649bdc0d87f3.jpg)
+![](/media/archive/2014/0d5ef88b72c6649bdc0d87f3.webp)
 
 Malgré la fatigue de certains, l’ambiance est là...
 
@@ -60,14 +60,14 @@ _PierroLego_
 
 Pour cette édition de Génération Star-Wars et Science-fiction, j’ai voulu me lancer dans le diorama zombies dans le style de "Walking Dead" (pour ceux qui connaissent la série télé ou le comics).
 
-[![](/media/archive/ffcac9513583065f3c9a6c04.jpg)](https://www.freelug.org/IMG/jpg/Cusset_1.jpg)
+[![](/media/archive/2014/ffcac9513583065f3c9a6c04.webp)](https://www.freelug.org/IMG/jpg/Cusset_1.jpg)
 
 **Brains !**
 
 J’ai donc pour l’occasion recyclé mon diorama rallye pour en faire un morceau de campagne infecté par les morts-vivants et ou de braves survivants essayant de s’en sortir comme ils peuvent, quelques militaires et une bande de braconniers venant compléter les figurines.  
 J’y ai aussi intégré la maison hantée LEGO pour ajouter du lugubre au décor.
 
-[![](/media/archive/8b38c8bfa38ce319a53f8a01.jpg)](https://www.freelug.org/IMG/jpg/Cusset_2.jpg)
+[![](/media/archive/2014/8b38c8bfa38ce319a53f8a01.webp)](https://www.freelug.org/IMG/jpg/Cusset_2.jpg)
 
 **Vue d’ensemble de mon diorama**
 
@@ -83,7 +83,7 @@ _TriboLego_
 
 * * *
 
-![](/media/archive/295deb27c63649f27079539c.jpg)
+![](/media/archive/2014/295deb27c63649f27079539c.webp)
 
 Une première convention et une sacrée première convention. Ça fait vachement plaisir de rencontrer autant de personnes passionnées de LEGO, de science-fiction et de Star-Wars. Un grand merci pour votre accueil et votre bonne humeur débordante ;-) A très bientôt ++++++
 

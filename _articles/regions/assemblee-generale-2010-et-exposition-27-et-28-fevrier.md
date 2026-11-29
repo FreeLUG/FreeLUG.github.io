@@ -21,4 +21,4 @@ Pour les adhérents FreeLUG, les festivités commencent dès le samedi 27, à pa
 
 L’assemblée générale à proprement parlé débutera à 15h00 le samedi. Les cotisations pourront être récoltées au plus tard jusqu’à 14h30. [Tous les détails utiles sont précisés dans la convocation](http://www.freelug.org/priv_article.php3?id_article=1059). Consultez aussi [le planning des activités](/articles/activites-durant-le-week-end-de-l-ag/).
 
-![](/media/archive/563ca0ea219bc9ee435eda77.jpg)
+![](/media/archive/2010/563ca0ea219bc9ee435eda77.webp)

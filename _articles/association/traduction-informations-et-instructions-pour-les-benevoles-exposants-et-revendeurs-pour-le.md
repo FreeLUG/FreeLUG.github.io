@@ -17,7 +17,7 @@ Les coordinateurs sont **Paul Koelewijn** et **Paul Wolters**.
 
 **–** Chargé de la communication avec De Bouwsteen _(Note Du Traducteur : le club de nos amis hollandais)_ :
 
-![](/media/archive/1e55ab6e39520ae35ddb5ff2.jpg)
+![](/media/archive/2003/1e55ab6e39520ae35ddb5ff2.webp)
 
 Paul Koelewijn  
 tel +31(0)644 038 897  
@@ -26,7 +26,7 @@ Email : paullego at wanadoo.nl
 
 **–** Chargé de la communication avec LEGO et IJsselhallen _(NDT : vraisemblablement l’administration du salon : hallen = salon, hall)_ :
 
-![](/media/archive/7e10b6a140218f71d89a82d7.jpg)
+![](/media/archive/2003/7e10b6a140218f71d89a82d7.webp)
 
 Paul Wolters  
 tel +31(0)618 885 770  
@@ -79,7 +79,7 @@ Certaines tâches seront réalisées en collaboration avec le personnel de LEGO.
 
 Coordinateur : **Hans Beuze**
 
-![](/media/archive/faefbb4b9445623da874abd2.jpg)
+![](/media/archive/2003/faefbb4b9445623da874abd2.webp)
 
 Hans Beuze  
 tel +31(0)615 340 423  
@@ -110,7 +110,7 @@ La vente de vos propres livres est exempte de paiement supplémentaire.
 
 Coordinateur : **Eric Brok**
 
-![](/media/archive/92c20cd9ddc9a6be6062dbd0.jpg)
+![](/media/archive/2003/92c20cd9ddc9a6be6062dbd0.webp)
 
 Eric Brok  
 tel +31(0)651 684 377  
@@ -133,7 +133,7 @@ Nous souhaiterions que les clubs soient unis et puissent s’aider les uns les a
 
 Coordinateur : **Peter van Es.**
 
-![](/media/archive/41d7318e7b6d661063b26bbf.jpg)
+![](/media/archive/2003/41d7318e7b6d661063b26bbf.webp)
 
 Peter van Es.  
 tel +31(0)641 459 261  
@@ -166,7 +166,7 @@ Si vous n’êtes pas bénévole ou exposant et que nous n’avons pas assez de 
 
 Coordinateur : **Jaco van der Molen**
 
-![](/media/archive/754ec7958562c2400c8c89b7.jpg)
+![](/media/archive/2003/754ec7958562c2400c8c89b7.webp)
 
 Jaco van der Molen  
 tel+31(0)642 202 362  
@@ -196,7 +196,7 @@ Coordinateur : **Hans Beuze**
 
 Coordinateur : **Erwin van Grinsven**
 
-![](/media/archive/48de55ad4d98beefde46068b.jpg)
+![](/media/archive/2003/48de55ad4d98beefde46068b.webp)
 
 Erwin van Grinsven  
 tel +31(0)651 854 444  

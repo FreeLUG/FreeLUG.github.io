@@ -18,7 +18,7 @@ J’ai reproduit les deux, pour varier, et je m’attarderais au passage, sur ce
 
 Quelques exemples pris en photo aujourd’hui. Je les avais repérées, car elles sont situées sur le trajet quotidien de mon travail. Elles m’ont aussi inspiré les deux modèles que je vais vous présenter. Ils sont très simples à reproduire.
 
-![](/media/archive/a3259e1d4c41e80b46b028fd.jpg)
+![](/media/archive/2009/a3259e1d4c41e80b46b028fd.webp)
 
 **Quelques exemples réels**
 
@@ -30,7 +30,7 @@ Au salon du modélisme de Saint-Chély, j’ai entendu dire : "elle est chouett
 
 Construite sur une embase de petite hauteur, elle est entièrement en briques pleines. Elle est composée de 4 plates de hauteur. La brique 1x1 à 3 tenons permet de placer les 3 branches, deux horizontales puis la verticale. J’ai choisi le gris foncé, mais la construction est possible aussi en gris clair, et en "vieilli", avec libre choix de couleurs.
 
-![](/media/archive/92355d56c2cc6a9cc6f826e4.jpg)
+![](/media/archive/2009/92355d56c2cc6a9cc6f826e4.webp)
 
 **La croix en pierres taillées**
 
@@ -38,11 +38,11 @@ Construite sur une embase de petite hauteur, elle est entièrement en briques pl
 
 De construction plus travaillée, la croix en fer forgée est plus compliquée à assembler. Là encore, le choix des couleurs est assez libre. Celle de l’exemple réel est toute récente car restaurée après sa chute dûe aux tempêtes d’hiver. Mais pour mon modèle, j’ai tout de même vieilli l’embase.
 
-![](/media/archive/9ac63f1c1b9f864f7b8748be.jpg)
+![](/media/archive/2009/9ac63f1c1b9f864f7b8748be.webp)
 
 **La croix en fer forgé**
 
-[![](/media/archive/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/Notice-Fer.ldr.zip "Zip - 391 octets")
+[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/Notice-Fer.ldr.zip "Zip - 391 octets")
 
 **Notice "fer forgé"**
 

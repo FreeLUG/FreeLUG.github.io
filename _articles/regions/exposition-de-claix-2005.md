@@ -15,7 +15,7 @@ Les 29 & 30 octobre derniers, FreeLUG et Brique à Brac ont été conviés à pa
 
 C’était notre seconde participation à cette exposition bianuelle. Nous avons d’excellentes relations avec le GMC ; du coup, nous avons pu obtenir l’espace souhaité, à savoir la largeur totale du fond du gymnase. Nous nous sommes finalement étalés sur un stand de 25m de long.
 
-![](/media/archive/6ccfd324ee1e03da0960244e.jpg)
+![](/media/archive/2006/6ccfd324ee1e03da0960244e.webp)
 
 **La table**
 
@@ -25,13 +25,13 @@ Nous étions plus d’une dizaine à s’être rassemblés pour l’occasion, do
 
 Au niveau de l’exposition de notre stand, nous avions privilégié les mocs. Il y a eu quelques morceaux de choix, comme le viaduc construit en "kit démontable", et une reproduction très fidèle de la maison de la culture de Grenoble ; la première du genre qui ait été imaginée en France.
 
-![](/media/archive/eb300ec90a05ee1df98a3bff.jpg)
+![](/media/archive/2006/eb300ec90a05ee1df98a3bff.webp)
 
 **La maison de la culture de Grenoble**
 
 Un des participant nous a présenté une fête forraine. Le public a pu observer son installation, son animation et son démontage tout au long du week end.
 
-![](/media/archive/49cfbb89bf4d1168ca8028f9.jpg)
+![](/media/archive/2006/49cfbb89bf4d1168ca8028f9.webp)
 
 **la fête forraine**
 

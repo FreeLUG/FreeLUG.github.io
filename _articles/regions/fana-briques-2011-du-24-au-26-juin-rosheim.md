@@ -14,7 +14,7 @@ L’association Fanabriques récidive en 2011 pour la sixième édition avec une
 
 L’exposition se déroulera du 24 au 26 juin 2011 à la salle des fêtes de Rosheim (67).
 
-![](/media/archive/ef1b3a66438a7f5be6ef34b8.jpg)
+![](/media/archive/2011/ef1b3a66438a7f5be6ef34b8.webp)
 
 ## Informations pour les visiteurs
 

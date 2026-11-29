@@ -28,7 +28,7 @@ Parmi les personnes, en plus des locaux (moi, Mickael, Ronan, mon prez de la maq
 
 Signalons la présence surprise de Daniela et des 2 Sylvain, saluons au passage Erik, un nouvel adhérent et la famille Duvert.
 
-![](/media/archive/da8a39ebd69b83c99e4af707.jpg)
+![](/media/archive/2010/da8a39ebd69b83c99e4af707.webp)
 
 Ce restolego a eu un petit gout spécial avec la présence d’une caméra de télévision qui n’a absolument pas troublé les invités fort occupés par les futurs projets, les sorties de sets, etc.
 
@@ -57,7 +57,7 @@ _Seb_
 
 Même en vacances, on fait du LEGO ! J’ai donc profité de ce resto pour ramener le bulldozer TECHNIC 8265, le Slave I 8097 ainsi qu’un nouveau jeu de société LEGO Orient Bazaar. Donc il y avait des LEGO sur la table, et ça circulait. Il y avait même du BIONICLE ramené par Erik. Nous avons donc dicuté, parlé LEGO...
 
-![](/media/archive/9013174c0581097df5b0fe29.jpg)
+![](/media/archive/2010/9013174c0581097df5b0fe29.webp)
 
 Sinon, un bien agréable repas passé en compagnie d’AFOLs. Vivement les prochaines vacances !
 

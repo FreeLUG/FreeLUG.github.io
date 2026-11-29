@@ -28,7 +28,7 @@ Pour l’instant deux évènements m’ont obligé à utiliser cette méthode.
 
 Tout d’abord, comme tous les enfants je reste rêveur de pouvoir faire tout ce que j’ai envie avec mes pièces LEGO. Longtemps je me suis toujours sous-estimé dans la réalisation de MOCs et donc je suis resté un grand collectionneur de sets officiels. Et pourtant aujourd’hui je tends à réaliser du MOC et je vous parle de peindre vos pièces. Serait-il devenu fou ? Non, il s’agit simplement grâce notamment à des groupes d’AFOLs comme FreeLUG d’évoluer et de s’ouvrir à tous les horizons.
 
-![](/media/archive/8a1af4fc3b53801340ee982f.jpg)
+![](/media/archive/2008/8a1af4fc3b53801340ee982f.webp)
 
 _1) Combler un rêve de gosse._
 
@@ -55,7 +55,7 @@ Cette réflexion de Pierre m’avait paru bizarre. Mais c’est en pratiquant Br
 
 Que faire alors avec des "mauvaises pièces" ?
 
-![](/media/archive/575641af74dbd003fa590140.jpg)
+![](/media/archive/2008/575641af74dbd003fa590140.webp)
 
 _2) Chaque brique à sa place dans ce monde._
 
@@ -64,7 +64,7 @@ La peinture donne une seconde jeunesse aux briques rejetées faute de belle coul
 
 Mais comment faire pour avoir un très bon résultat ?
 
-![](/media/archive/6a8b4a0d7007a6e9f4ee53bd.jpg)
+![](/media/archive/2008/6a8b4a0d7007a6e9f4ee53bd.webp)
 
 ## II ) Comment bien peindre ses briques ?
 
@@ -78,7 +78,7 @@ Il se trouve que je travaille dans un lycée professionnel de l’automobile et 
 
 _1) Nettoyage des pièces._
 
-![](/media/archive/43b1b6858a1836208e62adf0.jpg)
+![](/media/archive/2008/43b1b6858a1836208e62adf0.webp)
 
 Il n’y a pas de conseil particulier mais toutes les techniques sont bonnes de la machine à laver au lavage avec de l’eau froide avec de la javel avec une brosse à dent.
 
@@ -93,7 +93,7 @@ C’est l’exercice le plus long. L’opération consiste à la finition du net
 Le tampon est une sorte d’éponge plate rugueuse.  
 Il faut appliquer ce tampon partout où la peinture sera mise. Il faut donc micro-rayer les pièces pour faire accrocher les peintures et enlever les résidus gênants.
 
-![](/media/archive/70b00db82a4ce6a670c68378.jpg)
+![](/media/archive/2008/70b00db82a4ce6a670c68378.webp)
 
 _3) Mélange peinture et durcisseur._
 
@@ -103,7 +103,7 @@ Il faut maintenant préparer la peinture. Il s’agit ici d’une peinture voitu
 **–** soit par le système de jeu de couleurs : il y a des couleurs référencées, il suffit de prendre la couleur s’approchant le plus (système du nuancier).  
 **–** soit par spectrographie : un appareil se place sur la surface de la carrosserie et indique avec une grande précision la composition pour réaliser la peinture.
 
-![](/media/archive/8eb195853178ca3b98e5f2d5.jpg)
+![](/media/archive/2008/8eb195853178ca3b98e5f2d5.webp)
 
 _Remarque : pour mon projet Maersk, comme j’ai la peinture bleu Maersk pour intérieur maison, cette base va permettre aux peintres de voiture de réaliser la même couleur mais version voiture._
 
@@ -116,19 +116,19 @@ Je vous conseille à cette étape de travailler dans un endroit sans poussière 
 
 _4) Mise en place de l’apprêt._
 
-![](/media/archive/369f7fe32723e17d5500a062.jpg)
+![](/media/archive/2008/369f7fe32723e17d5500a062.webp)
 
 C’est un liquide permettant une meilleure adhésion de la peinture sur les pièces. Il suffit de prendre de l’apprêt en bombe vaporisant et de l’appliquer sur les pièces LEGO.
 
 _5) Mise en peinture des pièces._
 
-![](/media/archive/915a5773b0ef4df583540fff.jpg)
+![](/media/archive/2008/915a5773b0ef4df583540fff.webp)
 
 Là encore rien ne doit être négligé. Le meilleur procédé (en dehors de l’usage industriel par immersion) consiste à utiliser le plus petit des pistolets à projection. La projection avec pistolet et compresseur doit avoir une projection la plus faible possible pour deux raisons :  
 **–** trop de perte de peinture si trop grosse projection  
 **–** trop de couches de peinture sur les pièces.
 
-![](/media/archive/c3757203a92353eabf7ad593.jpg)
+![](/media/archive/2008/c3757203a92353eabf7ad593.webp)
 
 Le plus fin des pistolets peinture (finition ou petite pièce sur voiture) coûte autour des 400 euros.
 
@@ -137,13 +137,13 @@ deux passages rapides sur la pièce doivent suffire.
 
 _6) Séchage._
 
-![](/media/archive/0e99dcb6cd34b65a2c44ebf6.jpg)
+![](/media/archive/2008/0e99dcb6cd34b65a2c44ebf6.webp)
 
 Une fois la peinture mise, faire sécher dans un environnement chaud (50°) pendant 1h.
 
 _7) Prêtes à l’usage._
 
-![](/media/archive/1ae3c9ce30670088636ea1bc.jpg)
+![](/media/archive/2008/1ae3c9ce30670088636ea1bc.webp)
 
 Vous pouvez maintenant les utiliser en montage.  
 Seule petite remarque, les tenons étant à usage de frottement la peinture risque de partir dès le premier usage. Gardez toujours un fond de peinture et utilisez un pinceau fin pour ce genre de désagrément.

@@ -28,19 +28,19 @@ Une soixantaine de personnes sont déjà entrées, c’est le moment de les suiv
 
 La visite commence par l’entrée où 2 bénévoles nous accueillent, nous présentent rapidement l’exposition et la façon dont elle est organisée. Juste à côté, un premier diorama, celui de Fabien sur le thème Monster Fighters où les chasseurs tentent d’empêcher les monstres (vampires, momies…) de s’emparer du royaume.
 
-[![](/media/archive/5699c9cc635cddb0eee912c7.jpg)](https://www.freelug.org/IMG/jpg/01-3.jpg)
+[![](/media/archive/2015/5699c9cc635cddb0eee912c7.jpg)](https://www.freelug.org/IMG/jpg/01-3.jpg)
 
 La visite se poursuit dans la salle principale où Sylvie nous accueille avec un diorama sur le thème Star Wars. Ici nous sommes sur Endor, au royaume des Ewoks
 
-[![](/media/archive/a7e7f063d3e8d93631f99aec.jpg)](https://www.freelug.org/IMG/jpg/02-3.jpg)
+[![](/media/archive/2015/a7e7f063d3e8d93631f99aec.jpg)](https://www.freelug.org/IMG/jpg/02-3.jpg)
 
 Puis remontons le temps avec Lise pour se plonger en pleine époque médiévale. Un château fort sert de cadre à plusieurs scénettes ; une bataille, un mariage ...
 
-[![](/media/archive/0be420d7f735d68e17435d3a.jpg)](https://www.freelug.org/IMG/jpg/03-2.jpg)
+[![](/media/archive/2015/0be420d7f735d68e17435d3a.jpg)](https://www.freelug.org/IMG/jpg/03-2.jpg)
 
 Changeons d’univers pour la science-fiction avec "El Patron" Exo-6 (Eddy), Shaddow (Thomas) et leurs Bionicles, série mélangeant l’univers des LEGO avec celui des personnages ou des créatures bioniques. Chaque personnage à sa propre histoire.
 
-[![](/media/archive/b31eb730e4a2dca3bf1b1bc7.jpg)](https://www.freelug.org/IMG/jpg/04.jpg)
+[![](/media/archive/2015/b31eb730e4a2dca3bf1b1bc7.jpg)](https://www.freelug.org/IMG/jpg/04.jpg)
 
 Nouvel univers encore une fois, avec Sébastien D qui nous présente un GBB (Grand Bidule à Balles). Le principe est d’automatiser au moyen de différents mécanismes un circuit de billes. Ici le chargement / déchargement d’un train dans tout un circuit interne autonome.
 
@@ -63,25 +63,25 @@ On frappe à la porte ! Ouverture dans 30 min mais quelques personnes sont déj
 Déjà 120 personnes accueillies ce matin ! Profitons de l’accalmie "déjeunatoire" pour visiter la suite de l’exposition.  
 Repartons de la mosaïque découverte hier pour nous diriger vers la partie City. Le premier diorama, celui de Paul qui nous présente plusieurs modèles de motrices et de trains, ainsi qu’une gare de ville avec rue passant en contre bas.
 
-[![](/media/archive/cc34c165e7b4cfb2c065ff56.jpg)](https://www.freelug.org/IMG/jpg/09.jpg)
+[![](/media/archive/2015/cc34c165e7b4cfb2c065ff56.jpg)](https://www.freelug.org/IMG/jpg/09.jpg)
 
 Sa table accueille également quelques autres réalisations, tel que le Taj Mahal et une scène de banquise.
 
 Retrouvons de nouveau Sylvie pour un diorama très "girly" avec le thème Friends, très apprécié par les demoiselles, mais pas seulement ! Les copines ont quitté la ville pour une promenade dans la jungle.
 
-[![](/media/archive/f3fa587e71ac14892e72ff72.jpg)](https://www.freelug.org/IMG/jpg/10-3.jpg)
+[![](/media/archive/2015/f3fa587e71ac14892e72ff72.jpg)](https://www.freelug.org/IMG/jpg/10-3.jpg)
 
 Allons vers un second diorama city, où Jean-Claude nous accueille avec trois éoliennes impressionnantes et deux trains qui nous emmènent vers une grande ville moderne.
 
-[![](/media/archive/f701be0c05de6afd223aec8d.jpg)](https://www.freelug.org/IMG/jpg/11-2.jpg)
+[![](/media/archive/2015/f701be0c05de6afd223aec8d.jpg)](https://www.freelug.org/IMG/jpg/11-2.jpg)
 
 Terminons la visite de la salle principale avec Sébastien H qui nous présente un magnifique panel de la gamme LEGO® Technic®, composé d’engins et de véhicules de toutes sortes. Sébastien avait également sortit "de grange", trois vieilles Citroën : une 2cv, une DS et un Tub.
 
-[![](/media/archive/e15a6356315a349bf6279581.jpg)](https://www.freelug.org/IMG/jpg/12-2.jpg)
+[![](/media/archive/2015/e15a6356315a349bf6279581.jpg)](https://www.freelug.org/IMG/jpg/12-2.jpg)
 
 La fin de la visite approche, voici le dernier diorama, caché dans le noir, la magie opère. Voici la fête foraine selon Denis, qui émerveille petits et grands, tant par les détails que par le décor. Ce diorama est interactif et permet au choix d’actionner le rodéo ou le manège à avion.
 
-[![](/media/archive/f31c242691b99861196e9f2d.jpg)](https://www.freelug.org/IMG/jpg/13.jpg)
+[![](/media/archive/2015/f31c242691b99861196e9f2d.jpg)](https://www.freelug.org/IMG/jpg/13.jpg)
 
 Dimanche 17h30,  
 Fermeture des portes de la grande aventure !  
@@ -90,7 +90,7 @@ Merci pour votre visite
 
 Merci à Simon pour la conception et le prêt des mosaïques.
 
-[![](/media/archive/750ecf5407d6e4af755482f3.jpg)](https://www.freelug.org/IMG/jpg/14.jpg)
+[![](/media/archive/2015/750ecf5407d6e4af755482f3.jpg)](https://www.freelug.org/IMG/jpg/14.jpg)
 
 Un merci particulier au Moulin de Gambais et à Grain de Cel pour avoir permis à Brizy de faire sa première exposition et accueillir exposants et visiteurs dans un cadre magnifique
 

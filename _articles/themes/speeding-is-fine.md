@@ -52,11 +52,11 @@ The gauge of the LEGO track is larger than the one of the motors and trucks. It 
 
 **Lenghth**
 
-![](/media/archive/a84f7f0169814e2bef7f54d1.jpg)
+![](/media/archive/2013/a84f7f0169814e2bef7f54d1.webp)
 
 The first attempts at high speed have been made on 13 and 19 meters long straight lines and the conclusion was obvious. The faster you go, the longer the line had to be. Today, the high speed line is 30 meters long (without curves) but is still too short: the use of a ramp to get help from gravity to slow down the train before the curve or to speed it up in the line entry, is required.
 
-![](/media/archive/0242407a5cd7ebf626551868.jpg)
+![](/media/archive/2013/0242407a5cd7ebf626551868.webp)
 
 **Seams and Splints**
 
@@ -66,7 +66,7 @@ The LEGO straight tracks are 12.8 cm long. As a consequence the train encounter 
 
 The high speed line curve are not only large radius (1.5m) but also features a superelevation (maximum 13°). As in the real world, an Euler spiral is used as a track transition curve in order to limit the consequences of centripetal acceleration.
 
-![](/media/archive/7fc98081aa4cdaba124cca6c.jpg)
+![](/media/archive/2012/7fc98081aa4cdaba124cca6c.webp)
 
 **Powering**
 
@@ -76,7 +76,7 @@ The high speed line is powered with a custom made power supply offering a 60V el
 
 Now you just have to make your train runs. Some IT material and a couple of sensors allow to display statistics on train speed (up to 21 km/h) during events.
 
-![](/media/archive/2c333c3cfbad1e85b11fd275.jpg)
+![](/media/archive/2013/2c333c3cfbad1e85b11fd275.webp)
 
 **Conclusion**
 

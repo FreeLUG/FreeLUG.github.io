@@ -14,7 +14,7 @@ source_url: "https://www.freelug.org/spip.php?article2987"
 
 C’était donc le samedi matin qu’avaient rendez-vous deux adhérents FreeLUG (Franck et Philippe) pour participer au salon du maquettisme organisé par l’[AFMC](https://afmc63.fr/) les 28 et 29 septembre derniers à Cournon d’Auvergne.
 
-[![](/media/archive/12cf0d54b95ec4160f8ea31d.jpg)](https://www.freelug.org/IMG/jpg/resized800x600dsc00580.jpg)
+[![](/media/archive/2019/12cf0d54b95ec4160f8ea31d.webp)](https://www.freelug.org/IMG/jpg/resized800x600dsc00580.jpg)
 
 **La gare rouge de Franck**
 
@@ -22,7 +22,7 @@ Un excellent prétexte pour jouer au LEGO ensemble et déballer les trains et b�
 
 Franck a amené deux magnifiques gares et leurs abords, tandis que Philippe apportait les trains, incluant voies et matériel roulant.
 
-[![](/media/archive/79142de1c3d76e7c5a6481f8.jpg)](https://www.freelug.org/IMG/jpg/resized800x600dsc00588-r90.jpg)
+[![](/media/archive/2019/79142de1c3d76e7c5a6481f8.webp)](https://www.freelug.org/IMG/jpg/resized800x600dsc00588-r90.jpg)
 
 **Les rames au triage**
 
@@ -30,7 +30,7 @@ Nous avons vu défiler environ 900 visiteurs sur la journée et demi d’ouvertu
 
 Des enfants toujours aussi ébahis et scotchés au stand, avec certains parents non moins rêveurs. Sans parler des nostalgiques qui repéraient par endroit un modèle ancien, souvenir de leur enfance.
 
-[![](/media/archive/f340be8d03e13ebf854c5386.jpg)](https://www.freelug.org/IMG/jpg/resized800x600dsc00590-r90.jpg)
+[![](/media/archive/2019/f340be8d03e13ebf854c5386.webp)](https://www.freelug.org/IMG/jpg/resized800x600dsc00590-r90.jpg)
 
 **Une grue de levage lourd**
 

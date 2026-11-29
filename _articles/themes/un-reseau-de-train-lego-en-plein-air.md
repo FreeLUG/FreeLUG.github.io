@@ -17,15 +17,15 @@ J’avais commencé par installer un petit village en extérieur chez mes parent
 
 Plus tard, inspiré par un projet d’architecte qui correspondait bien au terrain que j’habitais, j’ai pu construire une villa, avec de solides fondations. Un pied en brique de 20cm est enfoncé dans le sol. La villa a passé quelques belles années dehors sans bouger. Elle a subi la pluie, le vent et surtout de bonnes couches de neige. Les briques ont très bien résisté. Cela m’a permis de prendre plus confiance dans mes constructions à laisser en extérieur.
 
-![](/media/archive/155d8ac68b0c17bcd9c1bcf9.jpg)
+![](/media/archive/2017/155d8ac68b0c17bcd9c1bcf9.jpg)
 
-[![](/media/archive/c207763f4d0f00ccbf89ae50.jpg)](https://www.freelug.org/IMG/jpg/07.jpg)
+[![](/media/archive/2017/c207763f4d0f00ccbf89ae50.webp)](https://www.freelug.org/IMG/jpg/07.jpg)
 
 Si si elle est là, on voit juste un peu de rouge !!!
 
 Mais toujours dans l’espoir de faire un réseau assez grand pour ne pas avoir trop l’impression que les trains tournent en rond, je rêvais de pouvoir les faire rouler en extérieur. C’est là qu’il y a le plus de place normalement. Il fallait qu’il soit fixe et bien installé pour supporter les intempéries. De plus j’aime prendre des photos de mes MOCs bien insérés en milieu naturel.
 
-[![](/media/archive/d1ef7a8a6ca7bda2b2fc4395.jpg)](https://www.freelug.org/IMG/jpg/04-3.jpg)
+[![](/media/archive/2017/d1ef7a8a6ca7bda2b2fc4395.webp)](https://www.freelug.org/IMG/jpg/04-3.jpg)
 
 A mon sens les rails les plus aboutie et donc les plus beaux sont ceux sortis pour le système "9V". Mais en extérieur, la partie conductrice, en métal, risquait de rouiller et je ne voulait pas faire un nettoyage de tout le réseau avant de jouer. De plus il fallait prévoir une alimentation et tirer un câble électrique à chaque sortie des trains. Ce qui ne me permettait pas d’installer la voie où je le souhaitais sur mon terrain. Le projet était donc encore en réflexion.
 
@@ -35,23 +35,23 @@ Mais attention, placer des rails dehors ce n’est pas si simple et pour les lai
 
 Pour mes premiers tronçons, j’ai assemblé les rails bout à bout, comme on construit nos réseaux habituellement, et fixé par tronçons sur des planches. Là, deux problèmes importants sont apparus. Les planches que j’ai employées provenant de palettes vieillissent mal et les rails se dilatent bien avec les changements de température. Ça fait des bosses !!!
 
-[![](/media/archive/013eb814ab149573661847b1.jpg)](https://www.freelug.org/IMG/jpg/02-5.jpg)
+[![](/media/archive/2017/013eb814ab149573661847b1.webp)](https://www.freelug.org/IMG/jpg/02-5.jpg)
 
 Heureusement, les rails Lego sont bien conçus, on peut les assembler sans les joindre complètement au suivant. L’espace permet à chaque rails de se dilater sans pousser l’autre et sans faire dérailler les trains. De plus, au passage des roues on entend le "clac clac clac" caractéristique.
 
-[![](/media/archive/75a24c39fc38915692fc3e00.jpg)](https://www.freelug.org/IMG/jpg/06-2.jpg)
+[![](/media/archive/2017/75a24c39fc38915692fc3e00.webp)](https://www.freelug.org/IMG/jpg/06-2.jpg)
 
 Les planches se déforment et vrillent ou se plient au fil du temps, ce qui risque de déplacer un peu les rails. Suite à de longues recherches techniques et quelques tests, j’ai pu récupérer des ferrailles à plafond. Cela me permet de faire des tronçons de grande longueur. Grâce à des vis auto foreuses, je peux toujours fixer correctement les tronçons de rails à chaque barre. Les barres ont aussi tendances à se vriller mais beaucoup moins. Je fais des tronçons courts.
 
 Petit à petit le réseau s’intègre dans le décor naturel...
 
-[![](/media/archive/e80dfaeb7edb438d4d852410.jpg)](https://www.freelug.org/IMG/jpg/05.jpg)
+[![](/media/archive/2017/e80dfaeb7edb438d4d852410.webp)](https://www.freelug.org/IMG/jpg/05.jpg)
 
 Cela n’empêche pas de faire une vérification à chaque sortie. Pour cela, je fais circuler une locomotive seule, en "Haut Le Pied". Comme ça s’il y a déraillement à cause d’une quelconque déformation, je ne suis pas obligé de remettre tout une rame sur les rails.
 
 Plutôt dans l’esprit de mes tests de vitesse, le premier tracé du réseau consistait en une simple ligne droite en voie unique, avec des boucles de retournement à chaque extrémité. Puis vint le jeu et le plaisir de faire rouler un train de marchandises plus lentement et plus long. Du coup j’ai du rallonger les boucles pour permettre aux trains plus longs de faire demi tour. Ensuite vint le partage, jouer à plusieurs sur le réseau avec plusieurs trains en même temps. Pour cette deuxième étape, j’ai du prévoir des voies supplémentaires avec aiguillages pour les croisements. Au fur et à mesure, le réseau s’est agrandi. Il mesure aujourd’hui environ 23m de long. Il comporte une gare avec plusieurs voies d’évitement. Cela permet de préparer les trains. Aujourd’hui je peux mieux partager mon réseau avec les invités...
 
-[![](/media/archive/ee0f4ba6a38a74840e391270.jpg)](https://www.freelug.org/IMG/jpg/03-4.jpg)
+[![](/media/archive/2017/ee0f4ba6a38a74840e391270.webp)](https://www.freelug.org/IMG/jpg/03-4.jpg)
 
 Les réseaux en extérieur, ce n’est pas une première, il en existe des tas et à toutes les échelles. Mais le construire en LEGO et le laisser en permanence dehors, ce n’est pas courant. Grâce à lui, aujourd’hui, je peux faire circuler mes trains quand je le souhaite sans rien gêner dans la maison et consacrer la pièce LEGO seulement à la construction.
 

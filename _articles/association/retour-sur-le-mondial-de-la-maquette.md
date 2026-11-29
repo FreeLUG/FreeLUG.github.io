@@ -20,13 +20,13 @@ mais également pour nos hôtes et amis de la FFMF qui nous hébergeaient pour l
 
 La FFMF édite périodiquement un journal, appelé "Plaque Tournante", qu’elle diffuse à ses adhérents.
 
-![](/media/archive/28236ea920a236976185592e.jpg)
+![](/media/archive/2006/28236ea920a236976185592e.webp)
 
 **Journal de la FFMF**
 
 Cela fait quelques mois que j’ai obtenu leur approbation pour reprendre les quelques pages de leur numéro consacré au Mondial 2005, numéro dans lequel nos amis de la FFMF nous ont fait l’honneur de réaliser le compte-rendu de notre participation.
 
-![](/media/archive/7d93ffdd239251175dc7859b.jpg)
+![](/media/archive/2006/7d93ffdd239251175dc7859b.webp)
 
 **Article FFMF**
 
@@ -40,7 +40,7 @@ Au passage, le mot d’ordre des organisateurs pour cette année, c’est "DU SP
 
 Afin que cette occasion puisse également nous servir de vitrine pour faire partager notre passion, j’ai eu l’idée d’organiser un concours pour inviter les autres clubs affiliés à la FFMF à se joindre à nous :
 
-[![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Concours_Mondial.pdf "PDF - 2.1 Mio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Concours_Mondial.pdf "PDF - 2.1 Mio")
 
 **Réglement du concours FFMF Mondial 2006**
 

@@ -11,6 +11,10 @@ dans le navigateur. Sans JavaScript, le thème suit la préférence de l'apparei
 
 ## Modifier les contenus
 
+Le guide public [Publier un article avec Pages CMS](_articles/association/publier-un-article-avec-pages-cms.md)
+présente la connexion, la rédaction, les images, les profils d’auteurs et la
+publication pour les contributeurs.
+
 ### Préparer les adresses descriptives des articles
 
 La migration des adresses descriptives est appliquée. Les rapports
@@ -140,6 +144,34 @@ recadrage ni déformation et chargée à la demande. Aucun champ supplémentaire
 n’est à maintenir dans Pages CMS ; modifier les images du contenu puis
 reconstruire le site suffit.
 
+Les photographies JPEG optimisées utilisent le format WebP, qualité 82, avec
+un côté maximal de 1 600 pixels sans agrandissement ni recadrage. Les profils
+couleur intégrés sont convertis vers sRGB avant le retrait des métadonnées.
+Les références locales des articles, profils et rubriques suivent le fichier
+WebP ; les adresses des sources historiques restent inchangées. Conserver
+les originaux hors du dépôt. Garder le JPEG si la conversion augmente sa taille
+ou nécessite une vérification manuelle des couleurs. Les PNG, SVG et GIF
+ne sont pas concernés par cette optimisation.
+
+Les images archivées sont classées dans `media/archive/AAAA/`, selon la plus
+ancienne année du champ `published_at` parmi les articles qui les référencent.
+Une image partagée entre plusieurs années n’est pas dupliquée. Les images sans
+article daté de référence, notamment celles réservées aux profils ou aux
+rubriques, sont classées dans `media/archive/shared/`. Les noms de fichiers
+restent inchangés. Lors d’un nouvel import, classer les images et ajuster leurs
+références locales ; conserver les adresses des sources historiques.
+
+Les vidéos archivées des articles sont hébergées dans `media/video/` et
+référencées par des liens Markdown locaux vers les fichiers `.mp4`.
+Utiliser le codec vidéo H.264 avec le format de pixels `yuv420p` et le codec
+audio AAC lorsqu’une piste sonore existe. Convertir les anciens formats MOV,
+AVI ou WMV sans changer les dimensions ni la durée ; un fichier déjà compatible
+peut être remis en conteneur MP4 sans réencodage. Placer les métadonnées de lecture
+au début du fichier (`faststart`) et garder chaque fichier sous 50 Mio pour
+faciliter sa publication sur GitHub. Conserver les originaux hors du dépôt.
+Vérifier aussi la taille totale du site généré : GitHub Pages limite le site
+publié à [1 Go](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits).
+
 Les listes d’articles, compteurs, sous-rubriques et fils d’Ariane sont calculés
 à partir des champs **Rubrique** et **Rubrique parente**. Il n’y a aucune liste
 d’identifiants à maintenir. Une nouvelle rubrique apparaît dans son parent ;
@@ -151,6 +183,18 @@ ses articles et ses sous-rubriques et retirer son éventuel lien de navigation.
 Les champs historiques sont en lecture seule et restent vides pour les nouveaux
 contenus. Les gabarits HTML dans [_layouts](_layouts/) sont réservés à la mise
 en page, pas à la rédaction.
+
+### Retirer un contenu obsolète
+
+Le [registre des contenus retirés](archives/contenus-retires.md) conserve le
+titre, la date, la référence historique et le motif du retrait des anciens
+guides. Il est accessible depuis le pied de page. Lors d’un retrait, supprimer
+l’article et ses références dans les profils d’auteurs, puis créer une
+redirection dans `_redirects/` et la déclarer dans
+[_data/url-redirects.json](_data/url-redirects.json). Orienter aussi son
+identifiant SPIP dans [_data/legacy_urls.json](_data/legacy_urls.json) vers le
+registre. Mettre à jour les liens éditoriaux directement concernés ; conserver
+les rapports de migration historiques sans changement.
 
 ### Modifier les auteurs
 

@@ -19,35 +19,35 @@ A Fay-aux-Loges, on retrouve les parties principales, sauf qu’elles sont déta
 
 L’habitation, tout d’abord, avec l’utilisation des plans d’une maison de garde barrière, construite en maçonnerie courante à la SNCF. Assez simple à reproduire en briques LEGO, avec les angles de mur et les bords de fenêtres en blanc. Ici, l’utilisation de la couleur jaune est permise. L’intérieur est aménagé, pour plus de profondeur à la vision des visiteurs.
 
-![](/media/archive/2c8e47eb748d0f3626ca5261.jpg)
+![](/media/archive/2010/2c8e47eb748d0f3626ca5261.webp)
 
 **La partie habitation.**
 
 Ensuite, le bâtiment voyageurs(BV), construit en briques rouges. Il est placé à la perpendiculaire de la partie habitation. Il contient les guichets, la salle d’attente et le bureau du chef de gare. J’ai écrit "Bagages" à sa porte, petite erreur de conception ! Ici, utilisation de briques rouges et bordure des portes en blanc. J’ai fabriqué moi-même les petits autocollants pour nommer "Entrée", et "Sortie". Et puis, j’ai cherché de belles affiches sur internet, à placer sur les murs.
 
-![](/media/archive/9eb74c534ca32f851880717d.jpg)
+![](/media/archive/2010/9eb74c534ca32f851880717d.webp)
 
 **La partie voyageurs (BV)**
 
 La halle à marchandises est très petite et est construite en prolongement des autres bâtiments. Elle devait servir seulement pour de petits objets. J’ai voulu la reproduire, avec portes fonctionnelles. Cela permet de les entrouvrir légèrement, pour y voir l’intérieur. On peut ainsi l’agrémenter de diverses choses pouvant être transportées dans les trains.
 
-![](/media/archive/07718cc829d7a51ace3b7b91.jpg)
+![](/media/archive/2010/07718cc829d7a51ace3b7b91.webp)
 
 **La petite halle à marchandises**
 
 Pour cette deuxième partie, je vous propose de construire la petite halle à marchandises. Ci-dessous, une petite vue virtuelle, suivie plus bas, du fichier MLCad. Le toit est légèrement tronqué, pour pouvoir être placé en continuité du bâtiment voyageurs. Le reste du bâtiment n’étant pas vraiment compliqué à reproduire.
 
-![](/media/archive/aee539346c69b711d24d4405.jpg)
+![](/media/archive/2010/aee539346c69b711d24d4405.webp)
 
 **Vue virtuelle de la petite halle**
 
-[![](/media/archive/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/Lalle.zip "Zip - 1.9 kio")
+[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/Lalle.zip "Zip - 1.9 kio")
 
 **Pour construire la petite halle.**
 
 Les bâtiments SNCF étant très caractéristiques, il est amusant de reconnaître sur le terrain, une maison de garde barrière, une ancienne gare, alors que la voie a totalement disparue.
 
-![](/media/archive/86b281b16263467dd159f608.jpg)
+![](/media/archive/2010/86b281b16263467dd159f608.webp)
 
 **La halte d’Entraigues.**
 

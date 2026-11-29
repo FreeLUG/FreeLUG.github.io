@@ -18,29 +18,29 @@ Pour être sûr de terminer sa mission, il faut forcement être très attentif a
 
 Avant toute chose il faut un bon support...
 
-[![](/media/archive/547fcd5c507c0ccb0e427124.jpg)](https://www.freelug.org/IMG/jpg/prepa05.jpg)
+[![](/media/archive/2013/547fcd5c507c0ccb0e427124.webp)](https://www.freelug.org/IMG/jpg/prepa05.jpg)
 
 Au secours Bab !!
 
-[![](/media/archive/d6678977150b72bf8fa81397.jpg)](https://www.freelug.org/IMG/jpg/prepa06.jpg)
+[![](/media/archive/2013/d6678977150b72bf8fa81397.webp)](https://www.freelug.org/IMG/jpg/prepa06.jpg)
 
 ... bien solide.
 
 Une fois le support terminé, il faut coller les affiches avec soin.
 
-[![](/media/archive/dbaa882154208173272f75e3.jpg)](https://www.freelug.org/IMG/jpg/prepa07.jpg)
+[![](/media/archive/2013/dbaa882154208173272f75e3.webp)](https://www.freelug.org/IMG/jpg/prepa07.jpg)
 
-[![](/media/archive/a3ee7dd914d8c7c10b0b803a.jpg)](https://www.freelug.org/IMG/jpg/prepa08.jpg)
+[![](/media/archive/2013/a3ee7dd914d8c7c10b0b803a.webp)](https://www.freelug.org/IMG/jpg/prepa08.jpg)
 
 Attention Bab ! Il ne faut pas de bulle d’air.
 
 Et pour finir il faut le matériel multimédia pour immortaliser l’instant.
 
-[![](/media/archive/b15ae80d262dcd7a9a131211.jpg)](https://www.freelug.org/IMG/jpg/prepa09.jpg)
+[![](/media/archive/2013/b15ae80d262dcd7a9a131211.webp)](https://www.freelug.org/IMG/jpg/prepa09.jpg)
 
 Tu ne te trompes pas de sens FreeLUG ? Hein, t’es sûr ?
 
-[![](/media/archive/92ce4c0b1c1db1b3ebc0052e.jpg)](https://www.freelug.org/IMG/jpg/prepa14.jpg)
+[![](/media/archive/2013/92ce4c0b1c1db1b3ebc0052e.webp)](https://www.freelug.org/IMG/jpg/prepa14.jpg)
 
 **Mission matériel accomplie !**
 

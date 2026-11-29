@@ -17,27 +17,27 @@ Alors tout d’abord, une petite précision, je me suis un peu emporté et j’a
 
 Pour cette édition, nous étions 3 exposants. Dimitri, Thierry et moi-même, en tant qu’habitué du site et contact avec les "Héritiers de la force" pour la logistique. Notre emplacement n’a pas changé pour cette édition, toujours au fond à gauche et autant facile à trouver.
 
-[![](/media/archive/c03832ece61b0c4616b37266.jpg)](https://www.freelug.org/IMG/jpg/photo_73_.jpg)
+[![](/media/archive/2019/c03832ece61b0c4616b37266.webp)](https://www.freelug.org/IMG/jpg/photo_73_.jpg)
 
 Du nouveau cette année avec un système de "pass" à l’entrée pour limiter le nombre de visiteurs dans la salle de l’espace Chambon. C’était très efficace, moins de chaleur, moins de monde devant les stands et des échanges avec le public plus facile. Par contre, je ne sais pas si la file d’attente à l’extérieur était plus importante. La convention a tout de même accueilli plus de 10000 visiteurs.
 
 Depuis quelques années maintenant, l’exposition se tient aussi dans le parc et à l’espace Tabarly. Beaucoup d’animations se déroulent entre les deux salles, avec des combats aux sabres laser, des défilés de "cosplay" et beaucoup d’autres choses.
 
-[![](/media/archive/31d9b7eccce19f8a62500e32.jpg)](https://www.freelug.org/IMG/jpg/photo_31_.jpg)
+[![](/media/archive/2019/31d9b7eccce19f8a62500e32.webp)](https://www.freelug.org/IMG/jpg/photo_31_.jpg)
 
 Chaque exposition est différente. La convention ne déroge pas à la règle, surtout que je m’efforce à chaque fois de renouveler les stands, même si les exposants sont les mêmes.
 
 Pour cette année, nous avions prévu le Millenium UCS de Dimitri qui présentait aussi des sets Marvel et LEGO Movie.
 
-[![](/media/archive/58345814c45d412a1914f6ff.jpg)](https://www.freelug.org/IMG/jpg/photo_25_-2.jpg)
+[![](/media/archive/2019/58345814c45d412a1914f6ff.webp)](https://www.freelug.org/IMG/jpg/photo_25_-2.jpg)
 
 Un superbe U-wing construit par Thierry d’après la notice de "Star Bricks", il présentait aussi un "speeder bike", un buste de T800 et quelques autres petites choses très belles.
 
-[![](/media/archive/bd2d6db2fac3a3a4d7825d80.jpg)](https://www.freelug.org/IMG/jpg/photo_11_-3.jpg)
+[![](/media/archive/2019/bd2d6db2fac3a3a4d7825d80.webp)](https://www.freelug.org/IMG/jpg/photo_11_-3.jpg)
 
 Pour ma part, j’avais essayé de représenter le parc de l’indominus rex, le grand méchant du film _Jurassic World_, ainsi que vieux vaisseau spatial un peu remis au goût du jour.
 
-[![](/media/archive/969b959925df48b3ae260b8a.jpg)](https://www.freelug.org/IMG/jpg/photo_58_-3.jpg)
+[![](/media/archive/2019/969b959925df48b3ae260b8a.webp)](https://www.freelug.org/IMG/jpg/photo_58_-3.jpg)
 
 Nous avions besoin des nappes Auvergne et de la flamme FreeLUG qui était stockés à Saint-Etienne. Heureusement, Pierre L a fait le trajet le samedi matin pour nous apporter tout ça. Il a beaucoup aidé pour l’installation et surtout le montage du stand. Je le remercie beaucoup ici pour sa participation à l’assemblage du parc du dinosaure. Thierry et Dimitri sont arrivés un peu plus tard avec plein de choses à installer. A l’ouverture de l’exposition, nous n’étions pas vraiment prêts, surtout moi. Mais le public apprécie aussi de nous voir construire. En fait, pour le parc, j’avais fait uniquement les murs. Les arbres étant très compliqués à transporter sans dégâts, j’avais prévu de les monter sur place. Ce qui m’a pris une bonne partie de l’après-midi. Mais le résultat en valait la peine.
 

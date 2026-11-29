@@ -33,17 +33,17 @@ Entre l’arrivée des premiers au matin pour préparer la salle, faire les dern
 
 Et avec tout ces participants, il y avait de quoi discuter !
 
-![](/media/archive/03e1a9e49e3dbc529818dc55.jpg)
+![](/media/archive/2010/03e1a9e49e3dbc529818dc55.webp)
 
 ## L’Assemblée Générale
 
 Avec des gars sérieux comme ça (calvitie, barbe) [^1], je pense que l’association va être bien gérée.
 
-[![](/media/archive/d2a9e663206b28ec58797f03.jpg)](https://www.freelug.org/IMG/jpg/AG_2010_Prez.jpg)
+[![](/media/archive/2010/d2a9e663206b28ec58797f03.webp)](https://www.freelug.org/IMG/jpg/AG_2010_Prez.jpg)
 
 Bon, apparemment, le public (les membres - à jour de cotisation) est tout aussi sérieux (bras croisés).
 
-[![](/media/archive/f392142ca133c82d54de3131.jpg)](https://www.freelug.org/IMG/jpg/AG_2010_AGPublique.jpg)
+[![](/media/archive/2010/f392142ca133c82d54de3131.webp)](https://www.freelug.org/IMG/jpg/AG_2010_AGPublique.jpg)
 
 Bon, le sérieux n’a pas duré, heureusement : nous sommes allés jouer avec nos chères petites briques :-D
 
@@ -55,13 +55,13 @@ Le premier demandait un travail en amont et consistait à présenter un train LE
 
 Vous pouvez voir ci-dessous quelques-unes des créations.
 
-![](/media/archive/c8ca83d0e69d8cd839079372.jpg)
+![](/media/archive/2010/c8ca83d0e69d8cd839079372.webp)
 
 Le second concours eut lieu le dimanche et consistait à manoeuvrer des wagons sur un triage.
 
 Il est apparu que ce genre de concours est très amusant et addictif quand vous mettez en place un triage symétrique et que vous jouez directement contre un adversaire, face-à-face, plutôt que sous la pression du chronomètre.
 
-![](/media/archive/a0a692133b2b559db93baa59.jpg)
+![](/media/archive/2010/a0a692133b2b559db93baa59.webp)
 
 Retrouver d’[autres images et une vidéo](http://photos.freelug.org/main.php/v/6studs/Expos/AG2010/shunters/).
 
@@ -69,7 +69,7 @@ Retrouver d’[autres images et une vidéo](http://photos.freelug.org/main.php/v
 
 Comme chaque année, un petit concours de créations permet de faire travailler l’imagination des adhérents. Cette année, le thème était "SNOT qui peut", où la construction ne devait posséder aucune brique tenon vers le haut.
 
-![](/media/archive/0484512f55b5cca52fb3a9ec.jpg)
+![](/media/archive/2010/0484512f55b5cca52fb3a9ec.webp)
 
 ## L’exposition
 
@@ -79,47 +79,47 @@ Une vingtaine d’adhérents ont donc proposé de multiples thèmes au public ve
 
 Petit tour de salle...
 
-![](/media/archive/b407a9dba2aafbc9c21c7b2a.jpg)
+![](/media/archive/2010/b407a9dba2aafbc9c21c7b2a.webp)
 
 Superbe diorama "city" par les Havrais, et notamment Méderik qui présentait son ensemble de réalisations pour le WarBattleBricks
 
-![](/media/archive/34ebe37ee953615c092982eb.jpg)
+![](/media/archive/2010/34ebe37ee953615c092982eb.webp)
 
 Les plus jeunes de nos visiteurs ont pu s’amuser avec les briques Duplo de Brigitte qui reçut l’aide d’Alain et de Danièle.
 
-[![](/media/archive/c1cffc46ecf07a972291e7c2.jpg)](https://www.freelug.org/IMG/jpg/AG_2010_Duplo_Primo_by_Brigitte.jpg)
+[![](/media/archive/2010/c1cffc46ecf07a972291e7c2.webp)](https://www.freelug.org/IMG/jpg/AG_2010_Duplo_Primo_by_Brigitte.jpg)
 
 Denis exposait sa formidable grande roue
 
-![](/media/archive/a3223ec4d2d1114925d56faf.jpg)
+![](/media/archive/2010/a3223ec4d2d1114925d56faf.webp)
 
 Jean-Claude aidé de sa fille occupait le centre de la salle avec un diorama City, Sylvain proposait ses créations Technic
 
-![](/media/archive/788090135d49d5ddfcbb9a76.jpg)
+![](/media/archive/2010/788090135d49d5ddfcbb9a76.webp)
 
 Manu présentait une nouvelle variante de sa mine Power Miners, et les nouveautés Atlantis. Plus toutes les autres choses apportées par Daniela, Jérémy, Julien, Jac, etc.
 
-![](/media/archive/2b02c702199a7e4070061fe2.jpg)
+![](/media/archive/2010/2b02c702199a7e4070061fe2.webp)
 
-![](/media/archive/7d63b2965260a3a3d00af050.jpg)
+![](/media/archive/2010/7d63b2965260a3a3d00af050.webp)
 
 ## Et les à-côtés
 
 Ce fût également l’occasion pour de nombreuses personnes de récupérer leurs achats issus de la commande groupée.
 
-![](/media/archive/fd75bacea3801474695b5f2d.jpg)
+![](/media/archive/2010/fd75bacea3801474695b5f2d.webp)
 
 Ou de construire un Faucon Millenium UCS, de jouer au Techball
 
-![](/media/archive/97cc1c8cd861fd3458a9c678.jpg)
+![](/media/archive/2010/97cc1c8cd861fd3458a9c678.webp)
 
 d’échanger des tas de notices, de jouer aux jeux de société
 
-![](/media/archive/9693154742be4179833f6342.jpg)
+![](/media/archive/2010/9693154742be4179833f6342.webp)
 
 Et on n’oubliera pas les repas, qui ponctuent le week-end.
 
-[![](/media/archive/42fb646d9beabd134603ea94.jpg)](https://www.freelug.org/IMG/jpg/AG_2010_Repas.jpg)
+[![](/media/archive/2010/42fb646d9beabd134603ea94.webp)](https://www.freelug.org/IMG/jpg/AG_2010_Repas.jpg)
 
 Comme vous pouvez le constater, une grande richesse et grande variété attendaient à la fois les membres présents et les visiteurs.
 

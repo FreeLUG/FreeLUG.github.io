@@ -19,7 +19,7 @@ Quel fan de Moyen Age n’a jamais rêvé d’avoir une belle fenêtre avec des 
 
 Et bien, c’est possible :
 
-![](/media/archive/63e4a163938d18cd60272352.jpg)
+![](/media/archive/2004/63e4a163938d18cd60272352.webp)
 
 **Fenêtre en SNIR**
 
@@ -29,7 +29,7 @@ Et voici l’astuce qui permet de réaliser une telle fenêtre.
 
 En plaçant 2 pièces 1x1 en diagonale et tournées d’un angle de 45° (les 2 pièces sont alors parallèles), l’ecart qui apparaît entre les 2 pièces est exactement l’épaisseur d’un tile (plate sans tenon). Le fait de tourner des briques est la technique SNIR [^1]
 
-![](/media/archive/0d4ef618f9543a69d7115ab4.jpg)
+![](/media/archive/2004/0d4ef618f9543a69d7115ab4.webp)
 
 **Vue des pièces 1x1**
 
@@ -37,7 +37,7 @@ On peut voir ici l’emplacement des pièces 1x1 tournées de 45°
 
 Ainsi, un tile couché sur le côté peut se glisser entre ces 2 pièces. En se rappelant du rapport 5:2 (5 plates - 2 tenons), pour pouvoir encadrer notre fenêtre d’un mur, il faut 5 tiles et donc 4 carreaux sur la largeur. En hauteur, il faut un multiple de 2 carreaux (2 tenons en vertical).
 
-![](/media/archive/ed4c972eb2158c837ffc50d8.jpg)
+![](/media/archive/2004/ed4c972eb2158c837ffc50d8.webp)
 
 **Vue finale**
 

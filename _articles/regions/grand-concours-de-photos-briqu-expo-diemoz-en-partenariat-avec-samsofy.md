@@ -17,7 +17,7 @@ source_url: "https://www.freelug.org/spip.php?article2063"
 À l’occasion de la prochaine [BriquExpo Diemoz](http://briquexpodiemoz.com/) qui aura pour thème « Les bolides », réalises une photo sur ce thème et dans un esprit drôle et décalé comme celui de notre partenaire pour gagner un des nombreux lots .  
 Nous vous invitons à regarder sa page Facebook pour vous inspirer : [https://www.facebook.com/pages/LEGO-by-Samsofy/71463945948?fref=ts](https://www.facebook.com/pages/LEGO-by-Samsofy/71463945948?fref=ts).
 
-![](/media/archive/0c6eac98c06c67a9d88b1bbf.jpg)
+![](/media/archive/2015/0c6eac98c06c67a9d88b1bbf.webp)
 
 **Photo réalisée par Samsofy**
 
@@ -30,7 +30,7 @@ Deux catégories sont accessibles :
 -   moins de 16 ans
 -   16 ans et plus
 
-![](/media/archive/9b85880041c0fb98111d846b.jpg)
+![](/media/archive/2015/9b85880041c0fb98111d846b.webp)
 
 **Concours - Le réglement**
 
@@ -49,7 +49,7 @@ _Catégorie 16 ans et +_
 -   2ème lot : 75912 - La ligne d’arrivée de la Porsche 911 GT
 -   3ème lot : 75909 - McLaren P1™
 
-![](/media/archive/aabd2decf60f282897fd6de8.jpg)
+![](/media/archive/2015/aabd2decf60f282897fd6de8.jpg)
 
 **Concours - Les lots**
 

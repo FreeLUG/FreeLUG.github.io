@@ -22,7 +22,7 @@ Cela a aussi permis de faire tourner de tous petits modèles, comme la fameuse M
 
 Ne vous inquiétez pas, je vais en venir aux briques LEGO. Car de mon côté, j’ai aussi profité de cet espace mis à disposition, en proposant aux organisateurs un réseau en LEGO de 5m de long. Seul, ce n’est pas une mince affaire !! Mais, j’ai pu étaler les voyages, en commençant le Jeudi, et, de ce fait, étaler aussi la construction. Ma "pièce LEGO" fait "seulement" 4m de long. J’ai donc improvisé un module "prêt à emporter", que j’ai rajouté sur place. Le Vendredi soir, le réseau était achevé, ouf !! Le samedi matin, j’avais prévu de fignoler, avec des briques vertes pour bien tout rejoindre, et de placer les minifigs pour animer. Sauf que, dans la précipitation, j’avais oublié les têtes. Un jour, je partirai sans la mienne ! Heureusement, avec les trains qui tournaient, ça ne s’est pas trop vu. Je les ai placées le dimanche matin.....
 
-![](/media/archive/ebe242b7d8f888bb42a9f0f9.jpg)
+![](/media/archive/2006/ebe242b7d8f888bb42a9f0f9.webp)
 
 J’ai vu passer environ 800 personnes, toutes plus étonnées les unes que les autres. Vous me direz que c’est pas énorme, par rapport à un "LEGOWorld", mais je vous répondrais que c’est déjà pas mal. Et que 5m de long, quand il faut faire le tour et surveiller deux pans de barrières, ça suffit. Mais, quel plaisir d’expliquer les choses, de répondre à toutes les questions, même si elle sont récurrentes :  
 **–** Combien de temps pour tout monter ? deux jours,  
@@ -37,7 +37,7 @@ Ce week-end est passé très vite, comme vous devez vous en douter. Tout fut dé
 
 Une superbe bouteille de Muscat de Rivesaltes a été offerte à tous les clubs exposants. Cette bouteille est présentée dans un beau coffret en carton, et de plus, l’affiche de l’exposition prend la place de l’étiquette. C’est à boire avec modération, évidemment !!
 
-![](/media/archive/c85f1346804ed15820a41204.jpg)
+![](/media/archive/2006/c85f1346804ed15820a41204.webp)
 
 **Muscat avec l’affiche de l’expo**
 

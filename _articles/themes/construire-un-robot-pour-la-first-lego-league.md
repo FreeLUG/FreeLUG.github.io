@@ -25,7 +25,7 @@ Les trois premiers chapitres seront très largement utiles pour tout les fans de
 
 C’est donc vraiment une lecture à conseiller à tout ceux qui font du Technic et pas seulement aux fans de Mindstorms !
 
-[![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/FLL.pdf "PDF - 2.6 Mio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/FLL.pdf "PDF - 2.6 Mio")
 
 **Construire un robot pour la First LEGO League**
 

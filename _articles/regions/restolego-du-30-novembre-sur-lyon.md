@@ -29,21 +29,21 @@ Et pourtant la soirée n’avait pas très bien commencée pour moi : retard, g
 
 Je n’ai pas non plus choisi ma place à table, et je dois dire que ce fut une bonne chose, et l’occasion pour moi de me retrouver finalement à côté de personnes que je ne connaissais pas et ainsi faire connaissance, discuter de plein de choses, et notamment pour ma part de l’organisation de la [Briqu’Expo de Diémoz](https://www.freelug.org/spip.php?article1564) et partager sur les problématiques d’organisation avec les autres personnes.
 
-![](/media/archive/0721dd652f320ad5e89f320b.jpg)
+![](/media/archive/2012/0721dd652f320ad5e89f320b.webp)
 
 Le reste de la soirée s’est très bien passé, avec [l’élection de la scenette la plus sympathique suite au petit concours organisé pour l’occasion](https://www.freelug.org/spip.php?article1568).
 
 Et c’est le MOC de Laurent "Superman vs Grand Ma" qui a été élu vainqueur !
 
-![](/media/archive/a0bc8a540b15d57a49afbb0a.jpg)
+![](/media/archive/2012/a0bc8a540b15d57a49afbb0a.webp)
 
 Un MOC bien réalisé et plein d’humour, qui va apparaitre sur une variante de l’affiche de la prochaine Briqu’Expo de la région :
 
-![](/media/archive/1c114a3a45f7c8f459d79341.jpg)
+![](/media/archive/2012/1c114a3a45f7c8f459d79341.webp)
 
 Enfin, la soirée s’est achevée sur le parking, pour la traditionnelle distribution de trucs commandés dernièrement, distribution effectuée par notre cher vice-président, à la lampe frontale !
 
-![](/media/archive/4b69d0d45c56479cf3aae6ea.jpg)
+![](/media/archive/2012/4b69d0d45c56479cf3aae6ea.webp)
 
 Très bonne soirée, à refaire !
 
@@ -55,7 +55,7 @@ Pour ma part la soirée fut excellente de bout en bout. Arrivé le premier, je n
 
 Très rapidement se joignit à nous Daniela - que je retrouvais avec grand plaisir - puis au fur et à mesure la plupart des autres convives. Yannick se faisant attendre :-p
 
-![](/media/archive/f61ff66e4147bf190f240945.jpg)
+![](/media/archive/2012/f61ff66e4147bf190f240945.webp)
 
 Tous, nous discutâmes et mangeâmes de façon roborative - je recommande vivement aux Lyonnais cette adresse à Debourg.
 
@@ -69,11 +69,11 @@ Effectivement une très belle soirée entre AFOLs. Comme il se doit pour un rest
 
 Voici les trois autres scénettes qui ont participé au concours et quelques photos de l’ambiance générale.
 
-[![](/media/archive/bd4a51df117c73162a98fbf0.jpg)](https://www.freelug.org/IMG/jpg/DSC_0208.jpg)
+[![](/media/archive/2012/bd4a51df117c73162a98fbf0.webp)](https://www.freelug.org/IMG/jpg/DSC_0208.jpg)
 
-![](/media/archive/db04fd8b02e53827932b26b0.jpg)
+![](/media/archive/2012/db04fd8b02e53827932b26b0.webp)
 
-![](/media/archive/03847f6325bdc51ca8858a2e.jpg)
+![](/media/archive/2012/03847f6325bdc51ca8858a2e.webp)
 
 Merci pour cette organisation, et à très vite pour une prochaine édition du restolego Lyon.
 
@@ -87,8 +87,8 @@ Super soirée et encore merci aux organisateurs.
 
 _Xavier livreur de LEGO... la nuit_
 
-[![](/media/archive/2b4838b2d05c65ee151c9702.jpg)](https://www.freelug.org/IMG/jpg/DSC_0226.jpg)
+[![](/media/archive/2012/2b4838b2d05c65ee151c9702.webp)](https://www.freelug.org/IMG/jpg/DSC_0226.jpg)
 
-[![](/media/archive/68de8d4768e155795b48a699.jpg)](https://www.freelug.org/IMG/jpg/DSC_0227.jpg)
+[![](/media/archive/2012/68de8d4768e155795b48a699.webp)](https://www.freelug.org/IMG/jpg/DSC_0227.jpg)
 
-[![](/media/archive/6aed5881c702b220cb31ca8a.jpg)](https://www.freelug.org/IMG/jpg/DSC_0224.jpg)
+[![](/media/archive/2012/6aed5881c702b220cb31ca8a.webp)](https://www.freelug.org/IMG/jpg/DSC_0224.jpg)

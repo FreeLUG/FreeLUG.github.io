@@ -36,13 +36,13 @@ La fiche signalétique
 
 La face avant
 
-![](/media/archive/7468d6606ffe61c2285585da.jpg)
+![](/media/archive/2011/7468d6606ffe61c2285585da.webp)
 
 **boite face avant**
 
 La face arrière
 
-![](/media/archive/6d957752568697ad8f411e54.jpg)
+![](/media/archive/2011/6d957752568697ad8f411e54.webp)
 
 **boite face arrière**
 
@@ -54,7 +54,7 @@ D’ailleurs ils ont vraiment la "pêche", ou la "patate" si vous préférez, ce
 
 La boite contient une notice, deux sachets, deux roues 4568006 et deux pneus 4567999.
 
-![](/media/archive/41a2d2ed7954293e244cefd8.jpg)
+![](/media/archive/2011/41a2d2ed7954293e244cefd8.webp)
 
 **Les sachets et la notice**
 
@@ -69,7 +69,7 @@ Alors je suis motard, normalement les pieds ça se posent sur des cales pieds. J
 
 Monsieur Furno
 
-![](/media/archive/f73f88cffad6d56bf980b2f6.jpg)
+![](/media/archive/2011/f73f88cffad6d56bf980b2f6.webp)
 
 **Monsieur FURNO**
 
@@ -90,7 +90,7 @@ Franchement : carton rouge !
 
 Le cadre
 
-![](/media/archive/a6773857f4f64c728ab39518.jpg)
+![](/media/archive/2011/a6773857f4f64c728ab39518.webp)
 
 **Le cadre**
 
@@ -102,7 +102,7 @@ Les disques de frein en poulie orange sont également d’un bel effet.
 
 La cadre et les roues
 
-![](/media/archive/f565d6aeb7ea8e9c3ebfa498.jpg)
+![](/media/archive/2011/f565d6aeb7ea8e9c3ebfa498.webp)
 
 **Le cadre et les roues**
 
@@ -119,11 +119,11 @@ Les deux échappements (réacteurs ?) au dessus de la roue arrière sont très 
 Et voilà le résultat final  
 La moto
 
-![](/media/archive/544d7a598c26229877629246.jpg)
+![](/media/archive/2011/544d7a598c26229877629246.webp)
 
 **La moto habillée côté gauche**
 
-![](/media/archive/032bd16acf4c3c0fff1a7283.jpg)
+![](/media/archive/2011/032bd16acf4c3c0fff1a7283.webp)
 
 **La moto habillée côté droit**
 
@@ -132,15 +132,15 @@ Proposition d’amélioration du modèle : une béquille en plus de l’autre c
 
 La moto avec son pilote
 
-![](/media/archive/96aea5ffea030d430ab5f6bf.jpg)
+![](/media/archive/2011/96aea5ffea030d430ab5f6bf.webp)
 
 **La moto et son pilote de côté**
 
-![](/media/archive/fa7be78d28fe457453064cf8.jpg)
+![](/media/archive/2011/fa7be78d28fe457453064cf8.webp)
 
 **La moto et son pilote.....de presque devant**
 
-![](/media/archive/e8f7f5b6b39ce094b77060f2.jpg)
+![](/media/archive/2011/e8f7f5b6b39ce094b77060f2.webp)
 
 **La moto et son pilote.....de presque derrière**
 

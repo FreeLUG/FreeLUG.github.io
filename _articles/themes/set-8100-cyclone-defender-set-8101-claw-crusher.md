@@ -19,7 +19,7 @@ De part leur architecture et leur vocation, on peut considérer les modèles de 
 
 Il est à noter que ces boîtes à petits prix contiennent plus de pièces et sont donc un peu plus onéreuses que leurs homologues de l’année précédente, les sets [7708](http://www.peeron.com/inv/sets/7708-1) et [7711](http://www.peeron.com/inv/sets/7711-1), toujours au catalogue par ailleurs.
 
-![](/media/archive/51f628624cfaeb954cfb1111.jpg)
+![](/media/archive/2007/51f628624cfaeb954cfb1111.webp)
 
 **Les boîtes**
 
@@ -29,11 +29,11 @@ _92 pièces - 1 Minifig - Année 2007 - 7,99 € (prix moyen constaté)_
 
 **La boîte**
 
-![](/media/archive/a0145d9f738bb54b832df47c.jpg)
+![](/media/archive/2007/a0145d9f738bb54b832df47c.webp)
 
 **Set 8100**
 
-![](/media/archive/fc50a9ea5aa6de64e5a6740e.jpg)
+![](/media/archive/2007/fc50a9ea5aa6de64e5a6740e.webp)
 
 **Le contenu de la boîte 8100**
 
@@ -45,7 +45,7 @@ L’ouverture révèle deux sachets, une planchette d’autocollants et la notic
 
 En examinant les pièces de mon assiette, je constate la présence de métapièces Bionicle (rotules, pieds...).
 
-![](/media/archive/7e4a3b869672f265a721dd25.jpg)
+![](/media/archive/2007/7e4a3b869672f265a721dd25.webp)
 
 **Technologie Made In... Bionicle !**
 
@@ -57,27 +57,27 @@ Le montage est simple, très simple... La notice est clairement destinée à un 
 
 Tout commence par l’assemblage de la minifig dont la chevelure souple tient convenablement en place pour un fois. Je remarque que la tête est un modèle à double expression, très ludique.
 
-![](/media/archive/3e312ae2b0bcb010f944d764.jpg)
+![](/media/archive/2007/3e312ae2b0bcb010f944d764.webp)
 
 **La minifig**
 
-![](/media/archive/e073696f6616e0cab785b978.jpg)
+![](/media/archive/2007/e073696f6616e0cab785b978.webp)
 
 **Une tête à double expression**
 
 Les étapes s’enchaînent, sans surprises.
 
-![](/media/archive/e6f6d4fa0d0ad743bca6b80f.jpg)
+![](/media/archive/2007/e6f6d4fa0d0ad743bca6b80f.webp)
 
 **Set 8100 à l’étape 10**
 
 Progressivement, le modèle prend de l’ampleur et devient réellement impressionnant pour un set de ce prix, avec sa main droite enserrant un énorme pistolet mitrailleur et sa double faux rotative !
 
-![](/media/archive/f1a8c6aa2b0dfe5fbe559f00.jpg)
+![](/media/archive/2007/f1a8c6aa2b0dfe5fbe559f00.webp)
 
 **Cyclone Defender prêt au combat !**
 
-![](/media/archive/467916aa051f12ef928375d6.jpg)
+![](/media/archive/2007/467916aa051f12ef928375d6.webp)
 
 **Détail du mécanisme de la double faux rotative**
 
@@ -89,11 +89,11 @@ A tout gentil, il convient d’opposer un méchant d’envergure, et _vice-versa
 
 **La boîte**
 
-![](/media/archive/6ec703d1875308102f604b3a.jpg)
+![](/media/archive/2007/6ec703d1875308102f604b3a.webp)
 
 **Set 8101**
 
-![](/media/archive/467acfd2fd3c6a51af58f292.jpg)
+![](/media/archive/2007/467acfd2fd3c6a51af58f292.webp)
 
 **Le contenu de la boîte 8101**
 
@@ -103,25 +103,25 @@ Son type et son contenu ne diffèrent pas de la précédente : deux sachets, un
 
 La « minifig droïde » pêche par un manque d’agressivité...
 
-![](/media/archive/d5368e5e742ddacde82022d3.jpg)
+![](/media/archive/2007/d5368e5e742ddacde82022d3.webp)
 
 **La "minifig" robot**
 
 Elle n’inspire ni crainte ni frayeur. Raté ! Je constate surtout que la tolérance de moulage de certaines pièces la composant est approximative...
 
-![](/media/archive/da654ac9aefb45920f83b428.jpg)
+![](/media/archive/2007/da654ac9aefb45920f83b428.webp)
 
 **Grrr... Trop de jeu...**
 
 Jusqu’aux étapes 4/5, les deux modèles ont une structure commune, puis divergent sensiblement. La notice semble moins basique que la précédente. Sensation majorée, lorsqu’à l’étape 10, je m’aperçois que le modèle est plus avancé que son homologue.
 
-![](/media/archive/d33d7f56aaeb4924a1e45918.jpg)
+![](/media/archive/2007/d33d7f56aaeb4924a1e45918.webp)
 
 **Le set 8101 à l’étape 10**
 
 Le modèle achevé est plus impressionnant encore que le précédent avec ses griffes et son méga canon rotatif (technologie très appréciée par LEGO que ce soit au sein de cette gamme ou de Batman !).
 
-![](/media/archive/c09329cf6427ecd9f66d5aee.jpg)
+![](/media/archive/2007/c09329cf6427ecd9f66d5aee.webp)
 
 **Le redoutable Claw Crusher !**
 
@@ -129,23 +129,23 @@ Les couleurs accentuent cette impression de puissance. Le set devient enfin vrai
 
 ## Deux sets indissociables...
 
-![](/media/archive/783834d42a1662c54c5bbcf9.jpg)
+![](/media/archive/2007/783834d42a1662c54c5bbcf9.webp)
 
 **Ca va saigner !!!**
 
 Les deux modèles sont particulièrement réussis à mon goût.
 
-![](/media/archive/52503ae5456a7f59678aee69.jpg)
+![](/media/archive/2007/52503ae5456a7f59678aee69.webp)
 
 **Comparatif**
 
-![](/media/archive/93ab5c715f7a51c955bec973.jpg)
+![](/media/archive/2007/93ab5c715f7a51c955bec973.webp)
 
 **L’exocode...**
 
 Au travers d’une branche de son [site dédiée à la gamme Exoforce](http://www.exo-force.com/), LEGO vous propose de continuer l’aventure sur Internet. Des jeux, du multimédia... Mais la grande originalité réside ailleurs, sur les modèles eux-même ! En effet, après avoir créé un compte, il vous suffira de saisir les codes qui sont imprimés sur la tuile accrochée au cockpit de chaque robot.
 
-![](/media/archive/5b8fc71c1a5715bc79926132.jpg)
+![](/media/archive/2007/5b8fc71c1a5715bc79926132.webp)
 
 **Des codes... déjà actifs !!!**
 

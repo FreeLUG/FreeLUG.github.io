@@ -18,21 +18,21 @@ Ville
 
 [Amado Pinlac](http://news.lugnet.com/starwars/?n=16413) nous propose un MOC original bien que peu coloré. Il s’agit d’un [bâtiment](http://acpinlego.homestead.com/UnderConstruction.html) en cours de construction dont la destination est secrète.
 
-![](/media/archive/c510ba767ae9afe0a212ab18.jpg)
+![](/media/archive/2003/c510ba767ae9afe0a212ab18.webp)
 
 La grue de chantier placée en son sommet est largement inspiré de la boite n°4552.
 
-![](/media/archive/0f3811608cd04a0b896dc233.jpg)
+![](/media/archive/2003/0f3811608cd04a0b896dc233.webp)
 
 Technic et RoboTech
 
 Nathanel Kuipers nous avait déjà gratifié d’un superbe modèle alternatif à la 8458 mais qui plus est il nous proposait aussi la [notice de montage](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=47708).
 
-![](/media/archive/30de51577ee25a542fd3c62e.jpg)
+![](/media/archive/2003/30de51577ee25a542fd3c62e.webp)
 
 [Aujourd’hui](http://news.lugnet.com/announce/?n=2321) il nous annonce un modèle de robot transformer :
 
-![](/media/archive/328a8edcae7617e641e7550b.jpg)
+![](/media/archive/2003/328a8edcae7617e641e7550b.webp)
 
 Vous trouverez non seulement la [notice de montage](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=65487) répartie en sous-répertoires mais aussi les [instructions de transformation](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=61266) du robot en avion (ou plutôt l’inverse d’ailleurs ;-))
 

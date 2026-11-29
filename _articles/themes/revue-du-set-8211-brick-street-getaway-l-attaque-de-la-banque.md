@@ -36,19 +36,19 @@ Tout d’abords la fiche signalétique
 
 Devant
 
-![](/media/archive/1d9ca6e7f38eb81e266f48dc.jpg)
+![](/media/archive/2011/1d9ca6e7f38eb81e266f48dc.webp)
 
 **boite face avant**
 
 Derrière
 
-![](/media/archive/9fbb1e3fbfc54ecd00850ae9.jpg)
+![](/media/archive/2011/9fbb1e3fbfc54ecd00850ae9.webp)
 
 **boite face arrière**
 
 Les sachets, la boîte/plaque et la notice
 
-![](/media/archive/fd2c4a80b4bd356ddecfc428.jpg)
+![](/media/archive/2011/fd2c4a80b4bd356ddecfc428.webp)
 
 **Les sachets, la boîte/plaque et la notice**
 
@@ -62,7 +62,7 @@ Le camion est très... cubique. Oui ça fait un peu brique roulante mais entre l
 
 Je ne m’étendrai pas sur la construction du propulseur elle est identique à tout ceux vues jusqu’ici. Vous mettez le véhicule devant, en l’insérant entre entre les deux barres horizontales, vous tapez dessus (euh les plus de 70 kilos avec modération quand même) et le véhicule part à fond la caisse... et va percuter le premier truc placé devant.
 
-![](/media/archive/462391d6541f2dfa293c225a.jpg)
+![](/media/archive/2011/462391d6541f2dfa293c225a.webp)
 
 **Etape 1 : les véhicules de police et le propulseur**
 
@@ -79,17 +79,17 @@ Par contre dans le cas présent un bon conseil : munissez-vous d’un cuter fin
 
 Mais bon après avoir pris 5 anti-dépresseurs et 2 litres de tisane zen-apaisante made by Katmandou, je suis arrivé au résultat potable que voilà.
 
-![](/media/archive/8af3eb5c24fefd2d4f145761.jpg)
+![](/media/archive/2011/8af3eb5c24fefd2d4f145761.webp)
 
 **Etape 2 : la boîte/plaque avec les autocollants**
 
 Ensuite on passe à la réalisation de la première partie du poste de police. Il comprend l’entrée de la fourrière, surmonté de fil de fer barbelé, et un porche. Nous pouvons y positionner les deux véhicules. Le poste de police est fermé par deux demi barrières.
 
-![](/media/archive/4da28a040c161aa3300458ff.jpg)
+![](/media/archive/2011/4da28a040c161aa3300458ff.webp)
 
 **Etape 2 : le poste de police**
 
-![](/media/archive/9099730fa614ce893ab54583.jpg)
+![](/media/archive/2011/9099730fa614ce893ab54583.webp)
 
 **Etape 2 : le poste de police et ses véhicules**
 
@@ -99,13 +99,13 @@ Cette étape est courte. Elle consiste à construire la fourrière qui est en fa
 
 Voici la fourrière et le 4X4
 
-![](/media/archive/d56f3d0db2cc7df20873036c.jpg)
+![](/media/archive/2011/d56f3d0db2cc7df20873036c.webp)
 
 **Etape 3 : la fourrière et le 4X4 orange**
 
 Et le tout raccroché au poste de police.
 
-![](/media/archive/fb8c08a91fd6a72286bfddfa.jpg)
+![](/media/archive/2011/fb8c08a91fd6a72286bfddfa.webp)
 
 **Etape 3 : la fourrière raccordée au poste de police**
 
@@ -115,7 +115,7 @@ Comme pour la fourrière la banque est équipée de portes fixées sur 4 plates 
 
 Nous commençons par construire la base de la banque que l’on fixe sur la boîte/plaque.
 
-![](/media/archive/0e6a7270a882e79674168c75.jpg)
+![](/media/archive/2011/0e6a7270a882e79674168c75.webp)
 
 **Etape 4 : la base de la banque**
 
@@ -125,13 +125,13 @@ Et enfin on fini par la construction du coffre que l’on positionnera à l’in
 
 La façade de la banque et le coffre
 
-![](/media/archive/439907758becc38fa9051206.jpg)
+![](/media/archive/2011/439907758becc38fa9051206.webp)
 
 **Etape 4 : la banque et le coffre vue avant**
 
 L’arrière de la banque avec le coffre en place.
 
-![](/media/archive/27280a640ba2f57977ef0605.jpg)
+![](/media/archive/2011/27280a640ba2f57977ef0605.webp)
 
 **Etape 4 : la banque et le coffre vue arrière**
 
@@ -142,19 +142,19 @@ Le coffre vient buter contre la base de la banque. Il faut donc qu’il soit tir
 Cette dernière étape consiste en la construction des deux derniers véhicules du set : un pickup et une dépanneuse.  
 La dépanneuse est munie d’un crochet raccordé à un treuil ce qui lui permet d’arracher les portes de la fourrière et d’emporter le coffre qui est muni d’un attache pour le crochet.
 
-![](/media/archive/4342de7c7c44deb49bc6caf8.jpg)
+![](/media/archive/2011/4342de7c7c44deb49bc6caf8.webp)
 
 **Etape 5 : le pickup et la dépanneuse**
 
 Et voilà le set complet
 
-![](/media/archive/93b951470696718ceac22d73.jpg)
+![](/media/archive/2011/93b951470696718ceac22d73.webp)
 
 **Le set complet**
 
 Et les 5 véhicules
 
-![](/media/archive/aa2be718753bcf8b1e9196ed.jpg)
+![](/media/archive/2011/aa2be718753bcf8b1e9196ed.webp)
 
 **Les 5 véhicules**
 

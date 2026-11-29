@@ -52,7 +52,7 @@ Prenons un exemple : nous cherchons la pièce [43710](http://www.bricklink.com/
 
 [http://www.ldraw.org/cgi-bin/ptdeta...](http://www.ldraw.org/cgi-bin/ptdetail.cgi?s=43710)
 
-![](/media/archive/0b17fa08e79d4c8489ad8ed2.png)
+![](/media/archive/2007/0b17fa08e79d4c8489ad8ed2.png)
 
 Quelles sont les informations que nous trouvons sur cette page ?  
 **–** la description de la pièce ;  
@@ -63,7 +63,7 @@ Quelles sont les informations que nous trouvons sur cette page ?
 
 Parmi les informations importantes qui nous intéressent dans cette page, regardons si cette pièce utilise des sous fichiers (subfiles). On découvre que cette pièce nécessite la sous-pièce 43710s01.
 
-![](/media/archive/e4fc787af8b5034377979532.png)
+![](/media/archive/2007/e4fc787af8b5034377979532.png)
 
 Pour le bon fonctionnement, nous avons donc besoin de la pièce et de sa sous-pièce. Téléchargeons les deux éléments (lien Donwload sur le haut de la page pour télécharger le fichier 43710.dat et sur le lien parts/s/43710s01.dat pour télécharger la sous-pièce.
 

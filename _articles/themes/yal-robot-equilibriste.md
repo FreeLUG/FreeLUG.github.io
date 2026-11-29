@@ -11,11 +11,11 @@ source_url: "https://www.freelug.org/spip.php?article211"
 
 (YAL = Yet Another LegWay = Encore un autre LegWay)
 
-![](/media/archive/4a210788fd2cadc742ae293c.jpg)
+![](/media/archive/2004/4a210788fd2cadc742ae293c.webp)
 
 Les messages d’**[Allen Foster](http://news.lugnet.com/robotics/?n=22084)** et **[Harold Jarvie](http://news.lugnet.com/robotics/?n=22121)** m’ont prouvé qu’il était possible de contruire un robot auto-équilibré inspiré du fameux **[LegWay de Steve Hassenplug](http://perso.freelug.org/legway/LegWay.html)**, et ce en utilisant uniquement des pièces LEGO.
 
-[![](/media/archive/e8300e7b410c083970ee2368.jpg)](http://www.philohome.com/yal/yal2.gif)
+[![](/media/archive/2004/e8300e7b410c083970ee2368.jpg)](http://www.philohome.com/yal/yal2.gif)
 
 Le **[programme de YAL](http://www.philohome.com/yal/yal1.c)** utilise un algorithme PID écrit en BrickOS, traduction directe du code d’**[Allen Foster](http://news.lugnet.com/robotics/?n=22084)**. L’entrée est fournie par la différence entre les capteurs de lumière, la sortie est appliquée aux deux moteurs.
 
@@ -34,9 +34,9 @@ Voici quelques vidéos montrant Yal en action (Quick Time, 0.5 to 1Mb)
 
 Frédéric (Légophile Belge qui va peut-être rejoindre les rangs de FreeLUG) a modifié le programme pour que Yal puisse fonctionner avec un seul capteur de lumière : il peut être construit uniquement avec les pièces du Robotics Invention System !
 
-[![](/media/archive/83d56c634a97f42f081ca7a3.jpg)](http://www.philohome.com/yal/yal1s1.jpg)
+[![](/media/archive/2004/83d56c634a97f42f081ca7a3.jpg)](http://www.philohome.com/yal/yal1s1.jpg)
 
-[![](/media/archive/e84f2c6897c8302afc476885.jpg)](http://www.philohome.com/yal/yal1s2.jpg)
+[![](/media/archive/2004/e84f2c6897c8302afc476885.jpg)](http://www.philohome.com/yal/yal1s2.jpg)
 
 Voici le **[programme](http://www.philohome.com/yal/mylegway_fs_single.c)** modifié de Frédéric.
 

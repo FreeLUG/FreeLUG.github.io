@@ -23,7 +23,7 @@ Tout d’abord le lien pour accéder à cette enquête :
 
 Après avoir cliqué sur le lien, vous accédez à cet écran d’accueil, qui vous demande votre appréciation générale sur les produits et les services. En gros il s’agit de préciser si vous recommanderiez les produits et services de chez LEGO à votre famille et à vos amis.
 
-![](/media/archive/10a7cebe5e59b9257a95601c.jpg)
+![](/media/archive/2008/10a7cebe5e59b9257a95601c.webp)
 
 **Ecran 1**
 
@@ -31,7 +31,7 @@ Vous pouvez attribuer une note de 1 à 10, 10 étant la meilleure note. Cliquez 
 
 L’écran suivant vous permet de préciser les axes d’amélioration que vous souhaiteriez voir améliorés.
 
-![](/media/archive/f93fc2bdde9634e2032288fc.jpg)
+![](/media/archive/2008/f93fc2bdde9634e2032288fc.webp)
 
 **Ecran 2**
 
@@ -47,7 +47,7 @@ La liste propose les options suivantes :
 **–** J’aimerais une plus grande variété dans l’offre Pick A Brick [^3]  
 **–** Les trains 9V me manquent fortement
 
-![](/media/archive/737298a3044336acff44c678.jpg)
+![](/media/archive/2008/737298a3044336acff44c678.webp)
 
 **Ecran 3**
 
@@ -55,19 +55,19 @@ Vous pouvez bien évidemment faire plusieurs choix et même ajouter vos propres 
 
 L’écran d’après vous permet de hiérarchiser vos commentaires par ordre du plus important (1) au moins important (n...)
 
-![](/media/archive/b301ef7b2e26c843cfe969ab.jpg)
+![](/media/archive/2008/b301ef7b2e26c843cfe969ab.webp)
 
 **Ecran 4**
 
 L’écran suivant vous permet de donner un ordre de grandeur du montant annuel de vos achats en LEGO (quelque soit le mode d’achat, neuf, S@H, occasion, enchères, brocantes). N’oubliez pas de préciser la monnaie utilisée avant de saisir votre montant d’achat.
 
-![](/media/archive/163174470e1a20e1768e0669.jpg)
+![](/media/archive/2008/163174470e1a20e1768e0669.webp)
 
 **Ecran 5**
 
 LEGO s’intéresse ensuite au volume d’achat que vous réalisez en produit d’occasion. Indiquez par rapport au montant saisie précédemment le pourcentage de ce montant consacré à l’achat de produits d’occasion.
 
-![](/media/archive/3cb42d927e38a446cf788eb6.jpg)
+![](/media/archive/2008/3cb42d927e38a446cf788eb6.webp)
 
 **Ecran 6**
 
@@ -75,37 +75,37 @@ L’autre question de cet écran s’intéresse de savoir si vous faites partie 
 
 Si, comme moi vous avez répondu "Oui", vous passez alors à l’écran suivant, qui vous demande auprès de combien de communautés vous êtes enregistrés.
 
-![](/media/archive/5bf95af3a348a7343f5d23bb.jpg)
+![](/media/archive/2008/5bf95af3a348a7343f5d23bb.webp)
 
 **Ecran 7**
 
 Vous pouvez ensuite préciser quels sont parmi tous les groupes auprès de qui vous êtes inscrits les 5 principaux dans votre ordre de préférence.
 
-![](/media/archive/eb72680d006fb91ac8dae84e.jpg)
+![](/media/archive/2008/eb72680d006fb91ac8dae84e.webp)
 
 **Ecran 8**
 
 Une petite question personnelle vous demandant votre sexe et votre tranche d’age.
 
-![](/media/archive/b69fd0d287d6e82bd195bf02.jpg)
+![](/media/archive/2008/b69fd0d287d6e82bd195bf02.webp)
 
 **Ecran 9**
 
 Avant de vous demander les sites auxquels vous contribuez, soit en participant aux activités du site, chat, forum, listes de discussion soit en contribuant à la vie du site, comme en hébergeant vos photos, articles.
 
-![](/media/archive/10fc999aebd554456515a5b7.jpg)
+![](/media/archive/2008/10fc999aebd554456515a5b7.webp)
 
 **Ecran 10**
 
 Vous pouvez ajouter à la liste, les sites de votre choix.
 
-![](/media/archive/fe58e9bc7f27f9fd4812dedc.jpg)
+![](/media/archive/2008/fe58e9bc7f27f9fd4812dedc.webp)
 
 **Ecran 11**
 
 L’enquête est terminée, la petite barre de progression située en bas à droite de l’écran vous l’indique et la compagnie LEGO vous remercie pour le temps que vous avez consacré à apporter vos réponses.
 
-![](/media/archive/e7286fd24452936ee4cc9589.jpg)
+![](/media/archive/2008/e7286fd24452936ee4cc9589.webp)
 
 **Ecran 12**
 

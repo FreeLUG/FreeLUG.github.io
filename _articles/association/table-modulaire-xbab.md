@@ -32,7 +32,7 @@ Nous sommes partis de ce que d’autres avaient fait, afin d’essayer d’en tr
 **–** Réduire au maximum l’encombrement de stockage : en fait, les tables d’exposition passent plus de temps stockées démontées que montées...  
 **–** Faciliter la logistique du transport (tout le monde n’a pas une remorque de 3m cube) : une voiture doit pouvoir transporter facilement 8 tables de base (ce qui correspond à 1,5 m \* 3 m de surface) en laissant assez de place pour le reste (la Smart ne compte pas...). Si l’on trouve un système peu encombrant, plus de personnes vont pouvoir avoir chez elles quelques tables utilisables en expo.
 
-![](/media/archive/2747dcecaa37b7638e992ae7.jpg)
+![](/media/archive/2007/2747dcecaa37b7638e992ae7.webp)
 
 **En voiture**
 
@@ -53,7 +53,7 @@ sur des pieds lors des expositions. Dit autrement, cela peut permettre :
 -   Dimensions du plateau de la table de référence : l’unité de comptage est la plaque 32\*32 tenons et la table de base fait 3 plaques 32 \* 3 plaques 32 soit une surface de 9 plaques de 32 tenons (ou de 4 plaques de 48 tenons).
 -   Epaisseur du plateau : 10 mm. Cela peut paraître beaucoup mais l’expérience montre que c’est ce qu’il faut si l’on ne veux pas avoir de mauvaises surprises.
     
-    ![](/media/archive/46fdee08ffc240bd0e943e49.jpg)
+    ![](/media/archive/2007/46fdee08ffc240bd0e943e49.webp)
     
     **REF 2007 : prêt à recevoir ITLUG**
     
@@ -74,11 +74,11 @@ Pour assembler le cadre (pieds et montants) :
 **–** Vis (BTR) cylindrique tête creuse six pans Diamètre 8mm, Longueur 60 mm ( La tête ronde des 4 vis BTR sert aussi à positionner précisément le plateau en venant se loger dans les perçages du plateau prévus pour cela)  
 **–** Insert diamètre intérieur 8 mm extérieur 10mm (qui sont collés dans les pieds)
 
-![](/media/archive/a32c68aa4ba868fe99d31527.jpg)
+![](/media/archive/2007/a32c68aa4ba868fe99d31527.webp)
 
 **La visserie d’assemblage**
 
-![](/media/archive/00c6e8fed8837c29ae9cbb66.jpg)
+![](/media/archive/2007/00c6e8fed8837c29ae9cbb66.webp)
 
 **Une table 2\*3**
 
@@ -86,15 +86,15 @@ A gauches, les éléments, et à droite, hop, monté avec 4 vis.
 
 Des boulons peuvent êtres utilisés pour assembler les pieds en utilisant les perçages de pied. Les écrous peuvent êtres remplacés par des écrous papillons (un peu plus chers mais ce qui évite d’avoir une clef plate).
 
-![](/media/archive/b5235dd3226575ffecc7db3a.jpg)
+![](/media/archive/2007/b5235dd3226575ffecc7db3a.webp)
 
 **Boulon de pieds**
 
 **Les plans**
 
-[![](/media/archive/bd67a05a4a6f5e3a77b983ca.jpg)](https://www.freelug.org/IMG/jpg/long.jpg)
+[![](/media/archive/2007/bd67a05a4a6f5e3a77b983ca.webp)](https://www.freelug.org/IMG/jpg/long.jpg)
 
-[![](/media/archive/ba00cbae43de4f692129e233.jpg)](https://www.freelug.org/IMG/jpg/pied.jpg)
+[![](/media/archive/2007/ba00cbae43de4f692129e233.webp)](https://www.freelug.org/IMG/jpg/pied.jpg)
 
 **pied**
 
@@ -109,13 +109,13 @@ Soit pour une table : 14.43 euro
 
 Des montants de différentes longueurs (associés aux plateaux ad-hoc) permettent de faire des tables de 3\*3, 3\*2, 3\*1 très facilement sans changer les pieds eux même ou la visserie.
 
-![](/media/archive/21285e913cf213616fd43532.jpg)
+![](/media/archive/2007/21285e913cf213616fd43532.webp)
 
 **Table de 3\*3 et de 3\*2**
 
 Des perçages (distants de 5 briques) dans les pieds permettent avec les boulons de pieds de faire varier facilement la hauteur.
 
-![](/media/archive/80ee7ac9c6c273a000a73931.jpg)
+![](/media/archive/2007/80ee7ac9c6c273a000a73931.webp)
 
 **Des tables comme des LEGO...**
 

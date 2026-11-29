@@ -38,7 +38,7 @@ Cette année, la REF2010 était organisée par Brigitte qui nous avait trouvé u
 
 La visite du très beau village fleuri de Domjean valait le coup d’oeil. Mais ce n’était pas la seule chose de prévue durant ce week-end de rencontre AFOL : tournoi, concours de construction, crash test, drafts, exposé sur le fonctionnement d’un moulin moderne, mosaïque et excursions touristiques étaient entre autres au programme.
 
-![](/media/archive/345d5ae8faf16a12e7b14556.jpg)
+![](/media/archive/2010/345d5ae8faf16a12e7b14556.webp)
 
 * * *
 
@@ -46,7 +46,7 @@ Salut tout le monde,
 
 Après 3h 20mn 59secondes et des poussières de route, je suis arrivé à la luxueuse salle des fêtes du village bien fleuri de Domjean, mais avant, j’ai croisé une drôle de banderole : "Apéro géant" dans un petit village normand ? Ils ont Facebook ! les villageois font forts...
 
-![](/media/archive/163665a46b03a414804fc5e3.jpg)
+![](/media/archive/2010/163665a46b03a414804fc5e3.webp)
 
 Revenons à la REF, je suis accueilli par Erik le prez flanqué de sa secrétaire du week-end, Daniela et de son sous-secrétaire, Sylvain junior, les parents d’Erik arrivèrent ensuite.
 
@@ -66,7 +66,7 @@ Bonjour tout le monde
 
 C’était notre première REF, donc je ne vais pas comparer par rapport aux autres, mais c’est avec plaisir que nous reviendrons à la prochaine. On a pu rencontrer beaucoup de membres sympathiques, profité d’une très belle organisation (merci aux organisateurs) et on s’est vraiment beaucoup amusé. Mais la prochaine fois, je prends le camping que s’il n’y a pas de soirée dans le coin et de coq pour nous réveiller... L’après-midi de samedi était elle aussi agréable (surtout pour ceux qui sont moins fans de LEGO), mer pas trop froide, glace bien crémeuse et musée sympa.
 
-![](/media/archive/9c0e86635b0bb67c91d58196.jpg)
+![](/media/archive/2010/9c0e86635b0bb67c91d58196.webp)
 
 **Les afols à la mer...**
 
@@ -82,7 +82,7 @@ Première année comme membre de FreeLUG, première REF et des rencontres avec d
 
 Merci à tous ceux qui ont participé pour créer la fresque et surtout à votre aide efficace pour la démonter et la trier. Cette partie du travail est la moins intéressante et j’apprécie donc votre aide.
 
-![](/media/archive/81180510707eb881407d814c.jpg)
+![](/media/archive/2010/81180510707eb881407d814c.webp)
 
 **Simon devant une mosaïque en cours de montage à Domjean en 2010**
 
@@ -102,13 +102,13 @@ Pour cette année, nous avions décidé de faire du co-voiturage depuis Randan. 
 
 Une très bonne ambiance sur cette REF2010. Les activités se sont enchaînées, entre concours, tournoi et visite de la région.
 
-![](/media/archive/d2e6f8ca67a702c4491b8101.jpg)
+![](/media/archive/2010/d2e6f8ca67a702c4491b8101.webp)
 
 **Les moulins pour le concours**
 
 J’ai été le seul à prendre un bain. J’en connais qui l’ont bien regretté. L’eau était à une très bonne température. Par contre, il a fallut que je me déguise pour pouvoir remonter dans la voiture de Daniel... Une bonne partie de rigolade et quelques photos supplémentaires !
 
-![](/media/archive/ab4ff164c4e175eaa102f490.jpg)
+![](/media/archive/2010/ab4ff164c4e175eaa102f490.webp)
 
 **Ma tenue ApocaLego !!!**
 
@@ -122,7 +122,7 @@ Cette première REF a été, pour ma petite famille et moi, une très bonne surp
 
 Il faut dire que l’organisation était de très haut niveau, tant pour la salle et les repas (impeccables), que pour l’hébergement (merci Jeanine !), ou que pour les activités LEGO (comme le draft ou les jeux de société).
 
-![](/media/archive/b078ffeff8037bbbe6067b24.jpg)
+![](/media/archive/2010/b078ffeff8037bbbe6067b24.webp)
 
 **Tournoi du minotaurus**
 
@@ -144,7 +144,7 @@ Pour les briques, il y avait bien plus qualifié que moi. Nous étions nombreux 
 
 J’étais surtout inquiète de savoir qui apporterai des constructions. Cette grande salle ne serait-elle pas trop grande ? Jusqu’au bout ils ont gardé le secret... Donc très bonne surprise, chacun s’est empressé d’investir des tables et voici notre salle toute colorée de multitude de briques.
 
-![](/media/archive/13d6d3bb33beece177d7d863.jpg)
+![](/media/archive/2010/13d6d3bb33beece177d7d863.webp)
 
 **Le coin DUPLO, après le passage des enfants :)**
 
@@ -163,7 +163,7 @@ Et bien ce fut un week-end fort agréable. Encore trop rapide, forcement.
 
 Je faisais parti du covoiturage partant de Randan, un peu serré dans la voiture ;-) mais le voyage a finalement été rapide grâce aux discussions et divers débats.
 
-![](/media/archive/58521e01b27da66ae59dc225.jpg)
+![](/media/archive/2010/58521e01b27da66ae59dc225.webp)
 
 **Draft**
 
@@ -179,7 +179,7 @@ Quelle aventure !
 
 Pour ma première REF (deuxième en fait mais la première était en même temps que Fana’briques donc c’était bien différent) je ne suis vraiment pas déçu du voyage !
 
-![](/media/archive/c801e9fbc572d79d59ba75ac.jpg)
+![](/media/archive/2010/c801e9fbc572d79d59ba75ac.webp)
 
 **Le crash test**
 
@@ -187,7 +187,7 @@ Nous nous sommes retrouvés Emilie et moi avec Pierre L. chez JAC pour "covoitur
 
 Quatre jeunes dans une voiture de sport tirant une remorque pleine de boîtes de LEGO neuves (nous avions la commande groupée à livrer), heureusement que la police ne nous a pas arrêté sinon les agents se seraient posés pleins de questions !
 
-![](/media/archive/dba37ba5438e28070e31753b.jpg)
+![](/media/archive/2010/dba37ba5438e28070e31753b.webp)
 
 **Philo et Pascal à l’excercice de la tour la plus haute**
 

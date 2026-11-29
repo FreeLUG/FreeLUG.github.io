@@ -26,69 +26,69 @@ Le rapport prix des pièces n’est pas au top, mais c’est un modèle particul
 
 Je trouve la boite très belle avec une présentation en quelques photos du modèle fini. Ça donne envie de commencer le montage très vite. Mais je vais quand même m’arrêter aux étapes importantes, ne vous inquiétez pas. Déjà la présentation de la boite en deux photos, recto et verso...
 
-[![](/media/archive/bab6c07e24ed08aff7e0fb33.jpg)](https://www.freelug.org/IMG/jpg/SAM_6195.jpg)
+[![](/media/archive/2016/bab6c07e24ed08aff7e0fb33.webp)](https://www.freelug.org/IMG/jpg/SAM_6195.jpg)
 
-[![](/media/archive/f092f3f441c6e2bdad6cd76d.jpg)](https://www.freelug.org/IMG/jpg/SAM_6196.jpg)
+[![](/media/archive/2016/f092f3f441c6e2bdad6cd76d.webp)](https://www.freelug.org/IMG/jpg/SAM_6196.jpg)
 
 L’ouverture de la boite est très bien pensée. Deux petits scotch à couper pour assurer le maintien et ensuite, même sans, elle reste très facilement refermable. Ce qui incite fortement à la conserver pour pouvoir un jour (lointain...) démonter la maquette. Bin oui il faudra peut-être faire de la place pour d’autres.
 
 Le contenu remplit bien l’espace. On y trouve 7 sachets numérotés de 1 à 5 et la notice.
 
-[![](/media/archive/eb306b82cd3cbb8ea71e2a19.jpg)](https://www.freelug.org/IMG/jpg/SAM_6199.jpg)
+[![](/media/archive/2016/eb306b82cd3cbb8ea71e2a19.webp)](https://www.freelug.org/IMG/jpg/SAM_6199.jpg)
 
 La notice est un très beau livret avec les deux premières pages consacrées au modèle réel. Bon c’est en anglais mais c’est tout de même très intéressant. Elle n’est pas protégée dans un emballage, mais bien disposée au fond de la boite.
 
-[![](/media/archive/913f17c489716315a8ab2615.jpg)](https://www.freelug.org/IMG/jpg/SAM_6200.jpg)
+[![](/media/archive/2016/913f17c489716315a8ab2615.webp)](https://www.freelug.org/IMG/jpg/SAM_6200.jpg)
 
 Ici, pas de minifig, on commence directement le montage par des pièces importantes pour un véhicule : les béquilles. Vous allez me dire que ça sert surtout pour un véhicule en panne et vous n’auriez pas tort. Sauf que là, ces petites trouvailles au nombre de 4 permettent de placer votre Caterham en position éclatée du plus bel effet. On peut ainsi enlever les roues, le capot moteur et les pièces que l’on veut sans gêner la stabilité de la construction finie.
 
-[![](/media/archive/6f0f7ac5822881d81b9b2f24.jpg)](https://www.freelug.org/IMG/jpg/SAM_6203.jpg)
+[![](/media/archive/2016/6f0f7ac5822881d81b9b2f24.webp)](https://www.freelug.org/IMG/jpg/SAM_6203.jpg)
 
 Quelques photos pour vous montrer le premier tas de pièces, les pièces nouvelles, enfin que je n’avais pas vues avant dans d’autres boites et les pièces en extra. Pour ces dernières, je me retrouve avec deux plates de 1X2. En général ça n’arrive pas, mais j’ai repris la notice et je n’ai pas trouvé où j’aurais pu les rater. En tout cas je ne vois pas de manque sur le modèle, donc je passe. On trouve aussi dans ces premiers sachets un démonte briques. On peut se dire que l’on ne va pas démonter notre Caterham tout de suite, enfin, je me disais ça. Puis je me suis trompé sur un emplacement de pièce. Heureusement qu’il était là finalement...
 
-[![](/media/archive/0f5f53dec4b252a0bb66d340.jpg)](https://www.freelug.org/IMG/jpg/SAM_6210.jpg)
+[![](/media/archive/2016/0f5f53dec4b252a0bb66d340.webp)](https://www.freelug.org/IMG/jpg/SAM_6210.jpg)
 
 Des pièces nouvelles, enfin pour moi, le micro et une plate 2X4 avec trou sur le dessous. Si vous avez le nom plus court allez-y !! Pour la "tile" noire 2X3 par contre, j’en suis sûr.
 
-[![](/media/archive/b4d5be368cbc5b736f107777.jpg)](https://www.freelug.org/IMG/jpg/SAM_6213.jpg)
+[![](/media/archive/2016/b4d5be368cbc5b736f107777.webp)](https://www.freelug.org/IMG/jpg/SAM_6213.jpg)
 
 Là on va dire que le châssis est terminé...
 
-[![](/media/archive/55f5eff1710fccfac7cbbb7b.jpg)](https://www.freelug.org/IMG/jpg/SAM_6220.jpg)
+[![](/media/archive/2016/55f5eff1710fccfac7cbbb7b.webp)](https://www.freelug.org/IMG/jpg/SAM_6220.jpg)
 
 Voilà ce que l’on obtient après avoir vidé le premier sachet. Les béquilles sont très bien faites et vont être très pratiques.
 
-[![](/media/archive/be8005a06932093eb51c7760.jpg)](https://www.freelug.org/IMG/jpg/SAM_6223.jpg)
+[![](/media/archive/2016/be8005a06932093eb51c7760.webp)](https://www.freelug.org/IMG/jpg/SAM_6223.jpg)
 
 À nouveau un beau tas de briques pour la deuxième partie du montage. C’est une technique de tout vider sur la table, mais on peut aussi laisser les petites pièces dans les petits sachets. Ça aide pour la recherche, surtout au début.
 
-[![](/media/archive/f7420783126e72935c93fbf7.jpg)](https://www.freelug.org/IMG/jpg/SAM_6232-2.jpg)
+[![](/media/archive/2016/f7420783126e72935c93fbf7.webp)](https://www.freelug.org/IMG/jpg/SAM_6232-2.jpg)
 
 On trouvera dans cette partie de superbe pièces sérigraphiées comme les disques de freins ou simplement les briques marquées "CATERHAM", ainsi que des pièces bizarres. Bin oui, on se demande ce que viennent faire des tubes de rouge à lèvres Friends dans l’inventaire d’une boite qui permet de construire une voiture. Mais je ne vais rien dévoiler sur la technique de montage ici, vous trouverez en montant la maquette..... Il faut bien garder quelques surprises.
 
-[![](/media/archive/7802523507fe568085c42f76.jpg)](https://www.freelug.org/IMG/jpg/SAM_6237.jpg)
+[![](/media/archive/2016/7802523507fe568085c42f76.webp)](https://www.freelug.org/IMG/jpg/SAM_6237.jpg)
 
-[![](/media/archive/ebb70dda2991269317adedf3.jpg)](https://www.freelug.org/IMG/jpg/SAM_6239.jpg)
+[![](/media/archive/2016/ebb70dda2991269317adedf3.webp)](https://www.freelug.org/IMG/jpg/SAM_6239.jpg)
 
 Voilà, on peut attaquer maintenant la troisième partie. Le moteur est très bien représenté, à mon avis. Le montage des gardes boues avant est très ingénieux. J’ai eu un peu de soucis pour le montage du pot d’échappement. Mais la notice est bien faite. Tout se passe très bien et on arrive à un excellent résultat.
 
-[![](/media/archive/080ea3ae12ba0bbe0c54f0c5.jpg)](https://www.freelug.org/IMG/jpg/SAM_6348.jpg)
+[![](/media/archive/2016/080ea3ae12ba0bbe0c54f0c5.webp)](https://www.freelug.org/IMG/jpg/SAM_6348.jpg)
 
 Je vous fait grâce du tas du troisième sachet, par contre, je vais m’attarder sur les pneus que je trouve magnifiques. Je ne pense pas qu’ils existent pour un autre modèle de la gamme LEGO, ils sont vraiment spécifiques à la Caterham, pour l’instant. La sculpture de la bande de roulement, la taille, le montage sur la jante. Tout ça rajoute au modèle fini un plus indéniable.
 
-[![](/media/archive/fb303462e7d06b87da12908a.jpg)](https://www.freelug.org/IMG/jpg/SAM_6355.jpg)
+[![](/media/archive/2016/fb303462e7d06b87da12908a.webp)](https://www.freelug.org/IMG/jpg/SAM_6355.jpg)
 
 On retrouve aussi dans ces derniers sachets une belle palette de pièces sérigraphiées. On peut juste se demander à quoi ça sert de mettre une bande toute noire sur une "tile" jaune, mais pourtant, c’est ce qui correspondra au mieux à un bon rendu final, enfin à mon avis aussi...
 
-[![](/media/archive/dd16073d4c7c484bc8f31fd3.jpg)](https://www.freelug.org/IMG/jpg/SAM_6359.jpg)
+[![](/media/archive/2016/dd16073d4c7c484bc8f31fd3.webp)](https://www.freelug.org/IMG/jpg/SAM_6359.jpg)
 
 Voilà ce que nous avons une fois la construction finie. Des pièces en extra qui viennent grossir le tas existant, les béquilles et une fin de notice qui comporte 2 interviews importantes, mais en anglais...
 
-[![](/media/archive/8e33e649c89d4f99c320f30f.jpg)](https://www.freelug.org/IMG/jpg/SAM_6362.jpg)
+[![](/media/archive/2016/8e33e649c89d4f99c320f30f.webp)](https://www.freelug.org/IMG/jpg/SAM_6362.jpg)
 
 Bien sûr nous avons aussi une très belle reproduction de la Caterham, mais ça vous vous en doutez quand même hein ??? Voilà une de mes meilleures photos.
 
-[![](/media/archive/5f5fe7c1a8ace1dec27ed22d.jpg)](https://www.freelug.org/IMG/jpg/SAM_6389.jpg)
+[![](/media/archive/2016/5f5fe7c1a8ace1dec27ed22d.webp)](https://www.freelug.org/IMG/jpg/SAM_6389.jpg)
 
 C’est vraiment un très beau modèle mais...  
 **–** Les roues ne sont pas directrices. C’est un gros moins, par contre, si on veut faire le montage il y a beaucoup de boulot. Du coup on peut se dire que la boite aurait pu être beaucoup plus chère avec ce détail supplémentaire.  
@@ -103,7 +103,7 @@ Sur le net, on pourra trouver des versions de différentes couleurs. C’est ce 
 
 Justement, on trouve des articles sur cette Caterham. Il y a donc "facilement" de quoi encore améliorer son modèle, surtout pour reproduire encore plus fidèlement le moteur Ford Duratec 2.0, ici associé à un compresseur pour atteindre 315 ch (7 700 tr/min) et 296 Nm (7 350 tr/min). Ou simplement rajouter une capote ce qui change franchement le look et me plaît moins mais ce sont mes goûts personnels...
 
-![](/media/archive/dc052ef0fef0771bb27dd3e9.jpg)
+![](/media/archive/2016/dc052ef0fef0771bb27dd3e9.webp)
 
 **Caterham Seven "Autonews"**
 

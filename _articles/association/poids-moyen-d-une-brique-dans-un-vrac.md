@@ -15,7 +15,7 @@ source_url: "https://www.freelug.org/spip.php?article1423"
 
 L’échantillon de test : une carton rempli exclusivement de briques de base, issues de lots de brocantes, et lavées.
 
-![](/media/archive/448cbd9495c006279f9dacc1.jpg)
+![](/media/archive/2012/448cbd9495c006279f9dacc1.webp)
 
 Poids total du contenu sur balance de cuisine : 6,84 kg
 
@@ -56,4 +56,4 @@ Soit un total de **4832 briques**.
 
 Ceci devrait alors permettre d’évaluer le nombre de briques dans un vrac de briques vendu au poids.
 
-![](/media/archive/c6b2dfb3f74afbbcfdb1e33a.jpg)
+![](/media/archive/2012/c6b2dfb3f74afbbcfdb1e33a.webp)

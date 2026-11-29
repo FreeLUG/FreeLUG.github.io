@@ -21,25 +21,25 @@ Tout d’abord, pas d’erreur, c’est bien un produit LEGO. La couleur rouge e
 
 Il y a des lignes creusées sur le devant de la pièce. C’est pour mesurer la longueur des axes Technic. Inutile me direz vous, mais à certains moments, la confusion peut se faire entre un axe de longueur 5 ou 6. Et puis, on peut se reporter à la notice et vraiment comparer le dessin. La mesure peut aussi se faire avec la partie basse de la pièce, puisque la longueur des axes Technic correspond au nombre de tenons qu’ils couvrent. De la même manière, il est possible de mesurer la longueur des tuyaux.
 
-![](/media/archive/df89af59616955cbf7bff46d.jpg)
+![](/media/archive/2010/df89af59616955cbf7bff46d.webp)
 
 **Mesure des axes.**
 
 La partie basse sert à compter les tenons. On peut en mesurer 20. Cela sera plus simple pour faire les additions, si notre modèle dépasse cette longueur. C’est bien utile, car il n’est pas toujours facile de connaître la longueur en tenons d’un camion, ou d’une locomotive, surtout pour correspondre aux gabarits.
 
-![](/media/archive/dcc67dd3b82f4f79fd03d6fb.jpg)
+![](/media/archive/2010/dcc67dd3b82f4f79fd03d6fb.webp)
 
 **Pile poil 20 tenons de long !!**
 
 La partie verticale permet de mesurer la hauteur de nos constructions. Mais pour cela, il ne faut pas dépasser 10 briques. Sinon, il faudra mesurer en plusieurs fois. De plus, la partie servant à prendre la longueur en tenons gène un peu la mesure de hauteur de briques...
 
-![](/media/archive/3571c5a5116f27e23ecbe2b4.jpg)
+![](/media/archive/2010/3571c5a5116f27e23ecbe2b4.webp)
 
 **Mesure de la hauteur.**
 
 Une partie inclinée rejoint la base de la pièces, avec comme une queue de serpent en bout. Mystère ! Tiens, les barres "studless" se pose très bien sur cette forme. La mesure est idéale et très pratique. On peut aussi comparer avec les notes des notices de montage.
 
-![](/media/archive/4c82f0258b89f7e2afbc1cda.jpg)
+![](/media/archive/2010/4c82f0258b89f7e2afbc1cda.webp)
 
 **Pour les barres sans tenons Technic.**
 

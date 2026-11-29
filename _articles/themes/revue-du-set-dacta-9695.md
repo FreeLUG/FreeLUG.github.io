@@ -18,33 +18,33 @@ Bonne affaire ?
 
 Pour vous en faire un idée, voici quelques éléments de réponse sous forme de photos :
 
-[![](/media/archive/9265efa4495c458950496498.jpg)](https://www.freelug.org/IMG/jpg/Lego_Dacta_9695_-_01_-_Dessus.jpg)
+[![](/media/archive/2010/9265efa4495c458950496498.webp)](https://www.freelug.org/IMG/jpg/Lego_Dacta_9695_-_01_-_Dessus.jpg)
 
-[![](/media/archive/eacab3fd977c5929e114797e.jpg)](https://www.freelug.org/IMG/jpg/Lego_Dacta_9695_-_02_-_Cote.jpg)
+[![](/media/archive/2010/eacab3fd977c5929e114797e.webp)](https://www.freelug.org/IMG/jpg/Lego_Dacta_9695_-_02_-_Cote.jpg)
 
-[![](/media/archive/0bda40a8325c706a07ceafde.jpg)](https://www.freelug.org/IMG/jpg/Lego_Dacta_9695_-_03_-_Dessus_2_.jpg)
+[![](/media/archive/2010/0bda40a8325c706a07ceafde.webp)](https://www.freelug.org/IMG/jpg/Lego_Dacta_9695_-_03_-_Dessus_2_.jpg)
 
 Quand on ouvre la boîte, via un système de fermeture que je trouve astucieux (à base d’ergots), on trouve un riche contenu :
 
-[![](/media/archive/c28cb38ebc27b4fd2373a0c8.jpg)](https://www.freelug.org/IMG/jpg/Lego_Dacta_9695_-_04_-_Contenu_1.jpg)
+[![](/media/archive/2010/c28cb38ebc27b4fd2373a0c8.webp)](https://www.freelug.org/IMG/jpg/Lego_Dacta_9695_-_04_-_Contenu_1.jpg)
 
 La boîte comporte deux étages de rangement :
 
-[![](/media/archive/59ac7b27e08a45441bc1cbe8.jpg)](https://www.freelug.org/IMG/jpg/Lego_Dacta_9695_-_05_-_Rangement_1.jpg)
+[![](/media/archive/2010/59ac7b27e08a45441bc1cbe8.webp)](https://www.freelug.org/IMG/jpg/Lego_Dacta_9695_-_05_-_Rangement_1.jpg)
 
-[![](/media/archive/d0280e00bd50f9eba27f601b.jpg)](https://www.freelug.org/IMG/jpg/Lego_Dacta_9695_-_06_-_Contenu_2.jpg)
+[![](/media/archive/2010/d0280e00bd50f9eba27f601b.webp)](https://www.freelug.org/IMG/jpg/Lego_Dacta_9695_-_06_-_Contenu_2.jpg)
 
 Une fois trié/rangé, ça donne ça :
 
-[![](/media/archive/6f64e754fc26ee699c127c74.jpg)](https://www.freelug.org/IMG/jpg/Lego_Dacta_9695_-_07_-_Contenu_3.jpg)
+[![](/media/archive/2010/6f64e754fc26ee699c127c74.webp)](https://www.freelug.org/IMG/jpg/Lego_Dacta_9695_-_07_-_Contenu_3.jpg)
 
-[![](/media/archive/d5520ddf426dc4487e2af2bd.jpg)](https://www.freelug.org/IMG/jpg/Lego_Dacta_9695_-_08_-_Contenu_4.jpg)
+[![](/media/archive/2010/d5520ddf426dc4487e2af2bd.webp)](https://www.freelug.org/IMG/jpg/Lego_Dacta_9695_-_08_-_Contenu_4.jpg)
 
 L’étage de rangement supérieur est fermé par la plaque cartonnée, en plus du dessus en plastique. Je pense que cette plaque cartonnée est nécessaire car elle doit empêcher les petites pièces de sortir, le plastique de fermeture n’étant pas vraiment totalement étanche.
 
 Au dos de cette plaque cartonnée, il y a la liste des pièces :
 
-[![](/media/archive/b4e625e3fbb574df98260a4d.jpg)](https://www.freelug.org/IMG/jpg/Lego_Dacta_9695_-_09_-_Liste_contenu.jpg)
+[![](/media/archive/2010/b4e625e3fbb574df98260a4d.webp)](https://www.freelug.org/IMG/jpg/Lego_Dacta_9695_-_09_-_Liste_contenu.jpg)
 
 Un set plutôt complet, avec plein de liftarms, des engrenages, des minifigs (sisi, des minifigs, pas de bonhommes Technic...), des courroies, des roues et chenilles, et des connecteurs à foison.
 

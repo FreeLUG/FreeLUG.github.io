@@ -26,66 +26,66 @@ Attention, les fichiers peuvent s’avérer lourds (plusieurs Mo). Voici les lie
 
 [7897-1](http://assets.lego.com/bigdownloads/buildinginstructions/4494781.pdf)
 
-![](/media/archive/4b07c134d0896bdea71bce27.jpg)
+![](/media/archive/2006/4b07c134d0896bdea71bce27.webp)
 
 **[http://assets.lego.com/bigdownloads/buildinginstructions/4494781.pdf](http://assets.lego.com/bigdownloads/buildinginstructions/4494781.pdf)**
 
 [7897-2](http://assets.lego.com/bigdownloads/buildinginstructions/4494782.pdf)
 
-![](/media/archive/55281e82b0fb0ef9a70cd4cf.jpg)
+![](/media/archive/2006/55281e82b0fb0ef9a70cd4cf.webp)
 
 **[http://assets.lego.com/bigdownloads/buildinginstructions/4494782.pdf](http://assets.lego.com/bigdownloads/buildinginstructions/4494782.pdf)**
 
 [7897-3](http://assets.lego.com/bigdownloads/buildinginstructions/4494785.pdf)
 
-![](/media/archive/3f0d98a0fef51491c92c6a91.jpg)
+![](/media/archive/2006/3f0d98a0fef51491c92c6a91.webp)
 
 **[http://assets.lego.com/bigdownloads/buildinginstructions/4494785.pdf](http://assets.lego.com/bigdownloads/buildinginstructions/4494785.pdf)**
 
 [7897-4](http://assets.lego.com/bigdownloads/buildinginstructions/4494787.pdf)
 
-![](/media/archive/0282b6bf29dee1a0af1b909c.jpg)
+![](/media/archive/2006/0282b6bf29dee1a0af1b909c.webp)
 
 **[http://assets.lego.com/bigdownloads/buildinginstructions/4494787.pdf](http://assets.lego.com/bigdownloads/buildinginstructions/4494787.pdf)**
 
 [7898-1](http://assets.lego.com/bigdownloads/buildinginstructions/4494792.pdf)
 
-![](/media/archive/dd448fff61b22eed0f355bff.jpg)
+![](/media/archive/2006/dd448fff61b22eed0f355bff.webp)
 
 **[http://assets.lego.com/bigdownloads/buildinginstructions/4494792.pdf](http://assets.lego.com/bigdownloads/buildinginstructions/4494792.pdf)**
 
 [7898-2](http://assets.lego.com/bigdownloads/buildinginstructions/4494794.pdf)
 
-![](/media/archive/abb23136958f797c47069211.jpg)
+![](/media/archive/2006/abb23136958f797c47069211.webp)
 
 **[http://assets.lego.com/bigdownloads/buildinginstructions/4494794.pdf](http://assets.lego.com/bigdownloads/buildinginstructions/4494794.pdf)**
 
 [7898-3+4](http://assets.lego.com/bigdownloads/buildinginstructions/4494795.pdf)
 
-![](/media/archive/1eb2968a3a0e784ff6eadf7e.jpg)
+![](/media/archive/2006/1eb2968a3a0e784ff6eadf7e.webp)
 
 **[http://assets.lego.com/bigdownloads/buildinginstructions/4494795.pdf](http://assets.lego.com/bigdownloads/buildinginstructions/4494795.pdf)**
 
 [7898-5](http://assets.lego.com/bigdownloads/buildinginstructions/4494797.pdf)
 
-![](/media/archive/7cc44edd38ba1616d818614c.jpg)
+![](/media/archive/2006/7cc44edd38ba1616d818614c.webp)
 
 **[http://assets.lego.com/bigdownloads/buildinginstructions/4494797.pdf](http://assets.lego.com/bigdownloads/buildinginstructions/4494797.pdf)**
 
 [7898-6](http://assets.lego.com/bigdownloads/buildinginstructions/4498844.pdf)
 
-![](/media/archive/c3f8d5656a02be73754cbfb6.jpg)
+![](/media/archive/2006/c3f8d5656a02be73754cbfb6.webp)
 
 **[http://assets.lego.com/bigdownloads/buildinginstructions/4498844.pdf](http://assets.lego.com/bigdownloads/buildinginstructions/4498844.pdf)**
 
 [7898-7](http://assets.lego.com/bigdownloads/buildinginstructions/4497757.pdf)
 
-![](/media/archive/0fa1c73242eccfd3c7a8f5ff.jpg)
+![](/media/archive/2006/0fa1c73242eccfd3c7a8f5ff.webp)
 
 **[http://assets.lego.com/bigdownloads/buildinginstructions/4497757.pdf](http://assets.lego.com/bigdownloads/buildinginstructions/4497757.pdf)**
 
 [7898-8](http://assets.lego.com/bigdownloads/buildinginstructions/4494801.pdf)
 
-![](/media/archive/6b5b090e56dcea686b6fc6c7.jpg)
+![](/media/archive/2006/6b5b090e56dcea686b6fc6c7.webp)
 
 **[http://assets.lego.com/bigdownloads/buildinginstructions/4494801.pdf](http://assets.lego.com/bigdownloads/buildinginstructions/4494801.pdf)**

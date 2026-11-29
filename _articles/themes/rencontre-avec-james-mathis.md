@@ -37,7 +37,7 @@ James : J’ai commencé lorsque j’ai reçu une boîte LEGO® pour mon 10ème
 
 |  |  |
 | --- | --- |
-| ![](/media/archive/5ee10bbb5317105e1193378b.bmp) | Notre ami James à l’âge de 9 ans nous présente sa première création ferroviaire : une loco vapeur à pile |
+| ![](/media/archive/2005/5ee10bbb5317105e1193378b.bmp) | Notre ami James à l’âge de 9 ans nous présente sa première création ferroviaire : une loco vapeur à pile |
 
 Si vous trouvez l’inspiration, vous pouvez construire un train sans avoir besoin d’un grand nombre de pièces spécifiques aux trains.
 
@@ -47,7 +47,7 @@ Ma première création d’un train grande vitesse en LEGO® a été inspirée p
 
 |  |  |
 | --- | --- |
-| ![](/media/archive/80a4bac3397bbeb5ef6b28dd.jpg) | Cette maquette du TGV Français par James comporte des boggies entre voitures, un couplage à l’aide d’élastiques et beaucoup de briques oranges |
+| ![](/media/archive/2005/80a4bac3397bbeb5ef6b28dd.webp) | Cette maquette du TGV Français par James comporte des boggies entre voitures, un couplage à l’aide d’élastiques et beaucoup de briques oranges |
 
 **Max : C’est super, James ! Je suis moi-même fana de trains à grande vitesse ! En parlant des déguisements de Halloween, as-tu une casquette de machiniste ?**
 
@@ -59,7 +59,7 @@ James : Bien sur que oui ! J’aime les trains. J’ai pris le train aux Etats
 
 |  |  |
 | --- | --- |
-| ![](/media/archive/4faa77398aadc76393ed6b0b.jpg) | Les fenêtres de cette maquette du Cisalino italien sont montées à 90° pour ressembler au vrai |
+| ![](/media/archive/2005/4faa77398aadc76393ed6b0b.webp) | Les fenêtres de cette maquette du Cisalino italien sont montées à 90° pour ressembler au vrai |
 
 Je suis aussi monté dans des trains spéciaux de montagne comme celui qui mène au « Pike’s Peak » dans le Colorado ou le « Jungfrau Joch » dans les Alpes suisses.
 

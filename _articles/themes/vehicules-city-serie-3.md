@@ -15,7 +15,7 @@ Après la [série 1 consacrée aux petits véhicules utilitaires](/articles/vehi
 
 ## La voiture des pompiers et sa remorque.
 
-[![](/media/archive/3cc6422d480391f50a5cd01f.jpg)](https://www.freelug.org/IMG/jpg/la_voiture_des_pompiers_et_sa_remorque1.jpg)
+[![](/media/archive/2012/3cc6422d480391f50a5cd01f.webp)](https://www.freelug.org/IMG/jpg/la_voiture_des_pompiers_et_sa_remorque1.jpg)
 
 **la voiture des pompiers et sa remorque**
 
@@ -23,13 +23,13 @@ Cet ensemble comprend un véhicule pompier et sa remorque. La voiture tout-terra
 
 En tout cas, cela faisait des années que j’attendais cette nouvelle pièce adaptable à une plus grande variété de roues. Mais revenons au modèle.
 
-[![](/media/archive/f2583c0a061acaa4d88381fe.jpg)](https://www.freelug.org/IMG/jpg/la_voiture_2.jpg)
+[![](/media/archive/2012/f2583c0a061acaa4d88381fe.webp)](https://www.freelug.org/IMG/jpg/la_voiture_2.jpg)
 
 **La voiture**
 
 Pour accéder à l’intérieur de la voiture, il suffit d’enlever les éléments de toiture. Pour le côté conducteur c’est comme d’habitude, et pour la partie arrière, c’est la même chose, il suffit de glisser ses doigts au niveau des demi vitres pour ouvrir. La mise en place de ces demi-vitres facilite grandement l’ouverture de la partie arrière.
 
-[![](/media/archive/30c78e1d8296134acf3fa7b9.jpg)](https://www.freelug.org/IMG/jpg/la_remorque3.jpg)
+[![](/media/archive/2012/30c78e1d8296134acf3fa7b9.webp)](https://www.freelug.org/IMG/jpg/la_remorque3.jpg)
 
 **La remorque**
 
@@ -37,27 +37,27 @@ La remorque est de taille imposante mais reste dans le même gabarit que la voit
 
 ## Le tout-terrain d’intervention.
 
-[![](/media/archive/2c56dff1377d452aeac8c255.jpg)](https://www.freelug.org/IMG/jpg/le_tout-terrain_1.jpg)
+[![](/media/archive/2012/2c56dff1377d452aeac8c255.webp)](https://www.freelug.org/IMG/jpg/le_tout-terrain_1.jpg)
 
 **Le tout-terrain**
 
 Il reprend le même chassis que le véhicule précédent. La partie supérieure a seulement été changée, ainsi que quelques petits détails ici et là. Le pare-brise est plus incliné et rajoute plus de dynamisme au véhicule. On peut ranger les outils et une barrière à l’arrière du véhicule. La barrière quand elle est fixée sur le véhicule sert également de gyrophare.
 
-[![](/media/archive/a28db55aea592c4b2ae9a490.jpg)](https://www.freelug.org/IMG/jpg/le_tout-terrain_3.jpg)
+[![](/media/archive/2012/a28db55aea592c4b2ae9a490.webp)](https://www.freelug.org/IMG/jpg/le_tout-terrain_3.jpg)
 
 **Le tout-terrain**
 
-[![](/media/archive/3abb0892485209e9d51963ea.jpg)](https://www.freelug.org/IMG/jpg/le_tout-terrain_2.jpg)
+[![](/media/archive/2012/3abb0892485209e9d51963ea.webp)](https://www.freelug.org/IMG/jpg/le_tout-terrain_2.jpg)
 
 **Le tout-terrain**
 
 ## La patrouille forestière.
 
-[![](/media/archive/78b1d0ac5b96c4c200de7e0f.jpg)](https://www.freelug.org/IMG/jpg/fp11-2.jpg)
+[![](/media/archive/2012/78b1d0ac5b96c4c200de7e0f.webp)](https://www.freelug.org/IMG/jpg/fp11-2.jpg)
 
 **La patrouille forestière**
 
-[![](/media/archive/9c6dc851b0ac6f948371dd8c.jpg)](https://www.freelug.org/IMG/jpg/fp44-2.jpg)
+[![](/media/archive/2012/9c6dc851b0ac6f948371dd8c.webp)](https://www.freelug.org/IMG/jpg/fp44-2.jpg)
 
 **La patrouille forestière**
 
@@ -65,27 +65,27 @@ Ce véhicule a déjà été présenté dans la série 1 des véhicules CITY. Je 
 
 Ce patrouilleur forestier comprend tout le nécessaire pour une intervention en milieu difficile. La partie arrière du véhicule est détachable et la petite citerne à eau peut s’ouvrir par le dessus.
 
-[![](/media/archive/f01a57eae5762da1a710a732.jpg)](https://www.freelug.org/IMG/jpg/fp33-2.jpg)
+[![](/media/archive/2012/f01a57eae5762da1a710a732.webp)](https://www.freelug.org/IMG/jpg/fp33-2.jpg)
 
 **La patrouille forestière**
 
-[![](/media/archive/159d5b442887509ce0135661.jpg)](https://www.freelug.org/IMG/jpg/fp22-2.jpg)
+[![](/media/archive/2012/159d5b442887509ce0135661.webp)](https://www.freelug.org/IMG/jpg/fp22-2.jpg)
 
 **La patrouille forestière**
 
 ## Le camion d’intervention en forêt.
 
-[![](/media/archive/345f3828892b3e19625d2af3.jpg)](https://www.freelug.org/IMG/jpg/le_camion_d_intervention_en_foret_11.jpg)
+[![](/media/archive/2012/345f3828892b3e19625d2af3.webp)](https://www.freelug.org/IMG/jpg/le_camion_d_intervention_en_foret_11.jpg)
 
 **Le camion forestier**
 
 On reste dans les bois avec ce camion tout-terrain qui dispose d’une cabine protégée. La barrière fixée à l’avant sert de pare-chocs au camion.
 
-[![](/media/archive/4fce99246a4c45344cca420a.jpg)](https://www.freelug.org/IMG/jpg/le_camion_d_intervention_en_foret_44.jpg)
+[![](/media/archive/2012/4fce99246a4c45344cca420a.webp)](https://www.freelug.org/IMG/jpg/le_camion_d_intervention_en_foret_44.jpg)
 
 **Le camion forestier**
 
-[![](/media/archive/4b346dfe3e420822ce67ce39.jpg)](https://www.freelug.org/IMG/jpg/le_camion_d_intervention_en_foret_22.jpg)
+[![](/media/archive/2012/4b346dfe3e420822ce67ce39.webp)](https://www.freelug.org/IMG/jpg/le_camion_d_intervention_en_foret_22.jpg)
 
 **Le camion forestier**
 
@@ -93,23 +93,23 @@ L’ensemble comprend une fois de plus de nombreux accessoires qui peuvent être
 
 ## L’unité mobile d’intervention des pompiers.
 
-[![](/media/archive/c97928fdff71ac2546cd5eae.jpg)](https://www.freelug.org/IMG/jpg/FT1.jpg)
+[![](/media/archive/2012/c97928fdff71ac2546cd5eae.webp)](https://www.freelug.org/IMG/jpg/FT1.jpg)
 
 **L’unité mobile d’intervention**
 
 Ce camion reprend la technique utilisée par le camion porte container présenté dans la série 2. L’unité mobile d’intervention des pompiers se compose donc d’une camion, de son container avec accessoires et d’une borne à incendie pour le raccordement.
 
-[![](/media/archive/080b6fa095ad5f397190a31a.jpg)](https://www.freelug.org/IMG/jpg/FT2.jpg)
+[![](/media/archive/2012/080b6fa095ad5f397190a31a.webp)](https://www.freelug.org/IMG/jpg/FT2.jpg)
 
 **Le camion porte-container**
 
 Voilà le camion qui pose son container sur le lieu de l’intervention.
 
-[![](/media/archive/8019f225e2a74036d27aa1dc.jpg)](https://www.freelug.org/IMG/jpg/FT4.jpg)
+[![](/media/archive/2012/8019f225e2a74036d27aa1dc.webp)](https://www.freelug.org/IMG/jpg/FT4.jpg)
 
 **Le camion porte-container**
 
-[![](/media/archive/12aa6ce36000010fcc6b436f.jpg)](https://www.freelug.org/IMG/jpg/FT3.jpg)
+[![](/media/archive/2012/12aa6ce36000010fcc6b436f.webp)](https://www.freelug.org/IMG/jpg/FT3.jpg)
 
 **Le camion porte-container**
 

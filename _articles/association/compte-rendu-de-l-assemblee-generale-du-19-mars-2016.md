@@ -141,7 +141,7 @@ Les 3 responsables désignés par les adhérents des dits CoR prennent la parole
 
 Le vote se fait à bulletin secret, dont voici les résultats :
 
-![](/media/archive/67b26e668c8962437e93be68.jpg)
+![](/media/archive/2016/67b26e668c8962437e93be68.webp)
 
 **Les 3 CoRs sont créés.**
 

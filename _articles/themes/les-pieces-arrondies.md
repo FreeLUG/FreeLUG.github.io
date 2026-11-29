@@ -20,43 +20,43 @@ Elles ont eu un développement très important en quelques années dans les mod�
 
 Ces pièces ne sont pas très nombreuses du moins au niveau des formes, car il y a eu beaucoup de pièces imprimées ou avec autocollants. C’est pour cela que la rubrique de classement sur Bricklink est aussi garnie ! 270 références, alors qu’il n’y a que ces design différents :
 
-![](/media/archive/20d38ab8d7996914919abfbb.gif)
+![](/media/archive/2012/20d38ab8d7996914919abfbb.gif)
 
-![](/media/archive/cd90c845d046d233da37f2fc.gif)
+![](/media/archive/2012/cd90c845d046d233da37f2fc.gif)
 
-![](/media/archive/eeb9b529f03e4bfba218c111.gif)
+![](/media/archive/2012/eeb9b529f03e4bfba218c111.gif)
 
-![](/media/archive/d16c5877f3307e1ccdcba333.gif)
+![](/media/archive/2012/d16c5877f3307e1ccdcba333.gif)
 
-![](/media/archive/6e3bfc697dd6d78f264d36ff.gif)
+![](/media/archive/2012/6e3bfc697dd6d78f264d36ff.gif)
 
-![](/media/archive/72fe2f89a9f0d031312e432c.gif)
+![](/media/archive/2012/72fe2f89a9f0d031312e432c.gif)
 
-![](/media/archive/3cad7e100ec87b8dc3a09627.gif)
+![](/media/archive/2012/3cad7e100ec87b8dc3a09627.gif)
 
-![](/media/archive/802fe1f8d37a593c70559bd5.gif)
+![](/media/archive/2012/802fe1f8d37a593c70559bd5.gif)
 
-![](/media/archive/36266d18d829462ce994da24.gif)
+![](/media/archive/2012/36266d18d829462ce994da24.gif)
 
-![](/media/archive/852d25850bbc9ff4b52aab33.gif)
+![](/media/archive/2012/852d25850bbc9ff4b52aab33.gif)
 
-![](/media/archive/6ceed05f838c9218d5d8dd11.gif)
+![](/media/archive/2012/6ceed05f838c9218d5d8dd11.gif)
 
-![](/media/archive/8c075a1a460199b1a5d9f2e1.gif)
+![](/media/archive/2012/8c075a1a460199b1a5d9f2e1.gif)
 
-![](/media/archive/d5d19359785933312e1cf64e.gif)
+![](/media/archive/2012/d5d19359785933312e1cf64e.gif)
 
-![](/media/archive/70517e25da2d868fc617929f.jpg)
+![](/media/archive/2012/70517e25da2d868fc617929f.webp)
 
-![](/media/archive/4f8ed22274900a9db635cde0.gif)
+![](/media/archive/2012/4f8ed22274900a9db635cde0.gif)
 
-![](/media/archive/3e3cc176b97a39ad52575d67.jpg)
+![](/media/archive/2012/3e3cc176b97a39ad52575d67.webp)
 
-![](/media/archive/87c02342a4b3e50d9a6804fa.jpg)
+![](/media/archive/2012/87c02342a4b3e50d9a6804fa.webp)
 
-![](/media/archive/b0228092f5abd2fadb72e50f.jpg)
+![](/media/archive/2012/b0228092f5abd2fadb72e50f.webp)
 
-![](/media/archive/46e582b6b83c72c8613568b8.jpg)
+![](/media/archive/2012/46e582b6b83c72c8613568b8.webp)
 
 La plupart des véhicules en sont pourvus : trains, bateaux, voitures, avions, camions, vaisseaux spatiaux... Et même dans presque tous les thèmes LEGO !
 
@@ -69,16 +69,16 @@ Je ne sais pas si le temps que j’aurais passé à les réaliser sera à la hau
 
 Modèle de wagon :
 
-![](/media/archive/508810de6af28dc905eb83de.jpg)
+![](/media/archive/2012/508810de6af28dc905eb83de.webp)
 
 Voiture de voyageurs en 6 de large :  
 Le toit se retrouve donc entièrement arrondi ! :-)
 
-[![](/media/archive/d8a41869adc224a5b42999a0.jpg)](https://www.freelug.org/IMG/jpg/DSC02941.jpg)
+[![](/media/archive/2012/d8a41869adc224a5b42999a0.webp)](https://www.freelug.org/IMG/jpg/DSC02941.jpg)
 
 Toit de bâtiment, qui utilise les pièces en pente traditionnelles et des courbes 42022 pour la partie haute
 
-![](/media/archive/3b2f0c57d3ea79173a6e3b25.jpg)
+![](/media/archive/2012/3b2f0c57d3ea79173a6e3b25.webp)
 
 **Puits de mine de Charbon**
 

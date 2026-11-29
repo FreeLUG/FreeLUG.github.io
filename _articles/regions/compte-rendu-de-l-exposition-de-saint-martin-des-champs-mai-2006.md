@@ -21,7 +21,7 @@ Pour le public, votre correspondant de FreeLUG avait proposé deux réseaux :
 1.  train + ferry que certains avaient vu à l’AG du club ;
 2.  un panorama de mes locos, wagons, motrice de montagne.
 
-![](/media/archive/769fd3a4aaf0ffafc05891eb.jpg)
+![](/media/archive/2006/769fd3a4aaf0ffafc05891eb.webp)
 
 **Le ferry à quai**
 
@@ -31,7 +31,7 @@ Le jury du salon m’a récompensé (coup de coeur) et j’ai reçu une belle co
 
 Des contacts ont été noués avec Saint Brieuc, Lorient, Quimper, Brest.
 
-![](/media/archive/ba15c4afff435a357e62ff48.jpg)
+![](/media/archive/2006/ba15c4afff435a357e62ff48.webp)
 
 **Vue du port**
 

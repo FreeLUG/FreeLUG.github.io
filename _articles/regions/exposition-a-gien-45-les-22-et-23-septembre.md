@@ -24,4 +24,4 @@ Entrées :
 **–** adulte : 3 euro  
 **–** gratuit pour les moins de 8 ans
 
-![](/media/archive/23f2a57ac45b27e7d918344b.jpg)
+![](/media/archive/2007/23f2a57ac45b27e7d918344b.webp)

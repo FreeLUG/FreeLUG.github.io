@@ -23,7 +23,7 @@ Toujours très intéressé, je lui ai proposé de refaire une deuxième maquette
 
 La construction de la maquette fut très longue à cause des pièces à chercher, du montage (de mémoire), du démontage pour chiffrer le coût final (du dollar en euro) et, enfin, du remontage final.
 
-![](/media/archive/dc75d2f6e15df8b89e491cd3.jpg)
+![](/media/archive/2009/dc75d2f6e15df8b89e491cd3.webp)
 
 Ce genre de travail, je ne le referai pas, c’est trop compliqué.
 

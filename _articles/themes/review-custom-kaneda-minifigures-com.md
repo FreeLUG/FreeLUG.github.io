@@ -13,7 +13,7 @@ source_url: "https://www.freelug.org/spip.php?article2711"
 
 Aujourd’hui, je vous propose la review de la figurine custom **Kaneda**, provenant du site _[minifigures.com](http://www.minifigures.com/)_, site anglais créé en 2004 et spécialisé dans le custom des minifigures _LEGO_.
 
-![](/media/archive/d440bc1497b4549ecfd3934e.png)
+![](/media/archive/2017/d440bc1497b4549ecfd3934e.png)
 
 Le site utilise des pièces _LEGO_ officielles vierges qui ont droit ensuite à une impression digitale (procédé différent de la sérigraphie). Ils ont maintenant une clientèle mondiale avec notamment des entreprises comme _Google_, _Pixar_ ou _Fox Studio_...
 
@@ -41,7 +41,7 @@ Ce custom est inspiré du personnage de _Kaneda_ dans le film _Akira_.
 > 
 > Source : _[Wikipedia](https://fr.wikipedia.org/wiki/Akira_\(film_d%27animation\))_.
 
-![](/media/archive/0dd9a4238577baff0a882a40.jpg)
+![](/media/archive/2017/0dd9a4238577baff0a882a40.webp)
 
 * * *
 
@@ -51,41 +51,41 @@ Ce custom est inspiré du personnage de _Kaneda_ dans le film _Akira_.
 > 
 > Source : _[Wikipedia](https://fr.wikipedia.org/wiki/Personnages_de_Akira)_.
 
-![](/media/archive/38f47d9db27ac4d3abaed4d3.jpg)
+![](/media/archive/2017/38f47d9db27ac4d3abaed4d3.webp)
 
 * * *
 
 L’emballage est soigné et résistant. Il reprend, en arrière-plan, la version 3D de la minifigure présente sur le site. Nouveauté, on peut maintenant ouvrir le blister sans tout déchirer, ce dernier n’étant plus scellé.
 
-[![](/media/archive/c7cf553ac4286db382b3ffbd.jpg)](https://www.freelug.org/IMG/jpg/CustomKaneda_01.jpg)
+[![](/media/archive/2017/c7cf553ac4286db382b3ffbd.webp)](https://www.freelug.org/IMG/jpg/CustomKaneda_01.jpg)
 
 Au dos on retrouve un texte explicatif sur le personnage et diverses informations.
 
-[![](/media/archive/cf63b4eae41d0248d5accba3.jpg)](https://www.freelug.org/IMG/jpg/CustomKaneda_02.jpg)
+[![](/media/archive/2017/cf63b4eae41d0248d5accba3.webp)](https://www.freelug.org/IMG/jpg/CustomKaneda_02.jpg)
 
 De face, _Kaneda_ est une réussite. Malgré le dessin simple, l’impression est belle et précise.
 
 Le visage énervé avec le masque de moto est splendide.
 
-[![](/media/archive/94bbeadd784f73b5e313c875.jpg)](https://www.freelug.org/IMG/jpg/CustomKaneda_03.jpg)
+[![](/media/archive/2017/94bbeadd784f73b5e313c875.webp)](https://www.freelug.org/IMG/jpg/CustomKaneda_03.jpg)
 
 Au dos, même impression qu’à l’avant, c’est beau. Le slogan du blouson pour les pilules d’amphétamine est bien présent. Nous avons droit à un visage alternatif narquois.
 
-[![](/media/archive/f98b14c3293bfbee40c3203b.jpg)](https://www.freelug.org/IMG/jpg/CustomKaneda_04.jpg)
+[![](/media/archive/2017/f98b14c3293bfbee40c3203b.webp)](https://www.freelug.org/IMG/jpg/CustomKaneda_04.jpg)
 
 Sur les côtés on a le droit aux manches de blouson relevées, on colle au film. Petit bémol sur l’impression couleur chair qui n’est pas des plus réussies.
 
-[![](/media/archive/bce9f14dd44694bf001020cd.jpg)](https://www.freelug.org/IMG/jpg/CustomKaneda_05.jpg)
+[![](/media/archive/2017/bce9f14dd44694bf001020cd.webp)](https://www.freelug.org/IMG/jpg/CustomKaneda_05.jpg)
 
-[![](/media/archive/76af083d4ad5cadb27f12c6a.jpg)](https://www.freelug.org/IMG/jpg/CustomKaneda_06.jpg)
+[![](/media/archive/2017/76af083d4ad5cadb27f12c6a.webp)](https://www.freelug.org/IMG/jpg/CustomKaneda_06.jpg)
 
 Impression aussi sur la _Round 1x1 trans-yellow_, qui simule un des bocaux contenant les restes analysés d’_Akira_.
 
-[![](/media/archive/eb81939ff7805cab7fe1381d.jpg)](https://www.freelug.org/IMG/jpg/CustomKaneda_07.jpg)
+[![](/media/archive/2017/eb81939ff7805cab7fe1381d.webp)](https://www.freelug.org/IMG/jpg/CustomKaneda_07.jpg)
 
 _Kaneda_ avec le bocal.
 
-[![](/media/archive/8fff709646a8279d335c5174.jpg)](https://www.freelug.org/IMG/jpg/CustomKaneda_08.jpg)
+[![](/media/archive/2017/8fff709646a8279d335c5174.webp)](https://www.freelug.org/IMG/jpg/CustomKaneda_08.jpg)
 
 **CONCLUSION :**
 

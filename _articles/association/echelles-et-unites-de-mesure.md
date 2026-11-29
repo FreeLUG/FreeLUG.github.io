@@ -19,7 +19,7 @@ Avant de traiter des échelles, il faut connaitre les unités que nous allons em
 
 La plus commune est celle du tenon (stud en anglais). Bien que le tenon à proprement parler représente seulement la partie cylindrique se trouvant sur le haut d’une brique, il s’agit dans notre cas de l’unité de comptage. Une longueur d’un tenon représente en réalité la largeur d’une brique 1x1. C’est d’ailleurs l’unité employée par LEGO pour désigner la longueur des axes Technic dans les notices par exemple.
 
-![](/media/archive/88fcd8650af8d5df81ec0242.jpg)
+![](/media/archive/2006/88fcd8650af8d5df81ec0242.webp)
 
 **Extrait de la notice du 8090**
 
@@ -29,7 +29,7 @@ Pour affiner cette unité, on peut également parler en plates, ces pièces qui 
 
 Les spécialistes des techniques de construction, comme le SNOT, se rappelleront du ratio 5:2, où 2 tenons est équivalent à 5 plates.
 
-![](/media/archive/98aa62c540b78139bd5d17b6.jpg)
+![](/media/archive/2006/98aa62c540b78139bd5d17b6.webp)
 
 Il existe également une autre unité, que les personnes pratiquant la modélisation sur ordinateur à partir de la bibliothèque LDraw doivent connaitre, la LDU (LDraw Unit). Il s’agit de l’unité de mesure de base des pièces LDRAW.
 
@@ -39,7 +39,7 @@ Il existe également une autre unité, que les personnes pratiquant la modélisa
 
 Il en découle que la hauteur d’une plate est égale à 8 LDU.
 
-![](/media/archive/424000d5314cb14e7d42b668.png)
+![](/media/archive/2006/424000d5314cb14e7d42b668.png)
 
 **Unité de mesure LDraw (image LDraw)**
 
@@ -62,7 +62,7 @@ On en retiendra qu’une brique fait 8mm de large et 9,6mm de haut, tandis qu’
 
 David Eaton a réalisé un petit disque en carton, le Legometer, qui permet de faire la conversion tenon vers briques/plates/cm/pouces. Les présents au BrickFest 2006 ont pu en obtenir un :)
 
-![](/media/archive/eba85f2935a3538122d588eb.jpg)
+![](/media/archive/2006/eba85f2935a3538122d588eb.webp)
 
 **Legometer : disque de conversion**
 
@@ -83,7 +83,7 @@ L’avantage réside dans le fait qu’on puisse choisir l’échelle de convers
 
 Avec les bons paramétrages, on calcule rapidement que par exemple une locomotive de 17,50m ferait 54 tenons en considérant qu’un être humain mesure 1,70m. On est bien loin de nos locomotives de 30 à 40 tenons (technique du compressionnisme).
 
-![](/media/archive/66b3b874b58e6154a755787d.jpg)
+![](/media/archive/2006/66b3b874b58e6154a755787d.webp)
 
 **Exemple du formulaire de conversion**
 

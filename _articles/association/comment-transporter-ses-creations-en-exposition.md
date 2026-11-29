@@ -59,11 +59,11 @@ Autant dire qu’un système répondant à ces critères est quasi-introuvable, 
 
 Et bien sûr, il ne reste valable que si toutes les caisses sont compatibles. Les achats successifs au cours des années résultent hélas très souvent en des modèles hétérogènes.
 
-![](/media/archive/ef34541dcdb119ac6f9e5df8.jpg)
+![](/media/archive/2009/ef34541dcdb119ac6f9e5df8.webp)
 
 Cela peut être une vraie problématique lorsque le transport est réalisé de façon groupé. La diversité des caisses mélangées à des cartons de taille variable peut poser des problèmes importants d’agencement dans une camionnette.
 
-![](/media/archive/c5645c6ce63f5bcb18ebe6ed.jpg)
+![](/media/archive/2009/c5645c6ce63f5bcb18ebe6ed.webp)
 
 **Exemple typique de l’hétérogénité**
 
@@ -73,7 +73,7 @@ LEGOWORLD 2005 : des caisses et des cartons variés, un instrument de torture p
 
 Même si les cartons ou les boîtes en plastique répondent à la majorité des besoins, dans certains cas très particuliers, une caisse réalisée sur mesure sera la seule solution.
 
-![](/media/archive/1eb800fb6f8171abad3a1e17.jpg)
+![](/media/archive/2009/1eb800fb6f8171abad3a1e17.webp)
 
 **Malle de transport**
 
@@ -81,7 +81,7 @@ Malle avec poignées, couvercle, et 4 "tiroirs" escamotables tapissés de mousse
 
 On favorisera un bois léger, n’oublions pas que ces caisses seront portées ou du moins soulevées pour être mises dans le coffre du véhicule.
 
-![](/media/archive/5fd778714064e698fa55a0f6.jpg)
+![](/media/archive/2009/5fd778714064e698fa55a0f6.webp)
 
 **Caisses et remorque**
 
@@ -95,7 +95,7 @@ Si la caisse est trop grande pour le modèle et qu’il risque de bouger, on peu
 
 Les grandes structures fragiles peuvent être emballées dans du cellophane pour éviter de trop bouger durant le transport.
 
-![](/media/archive/f7ffc7eb22d8114a57af3093.jpg)
+![](/media/archive/2009/f7ffc7eb22d8114a57af3093.webp)
 
 **Transport de l’ISD UCS**
 
@@ -105,7 +105,7 @@ Lorsqu’on transporte plusieurs petits modèles dans une même caisse, une bonn
 
 Les plus soigneux emballeront leurs modèles dans des bulles ou les sépareront avec des bandes de mousse. On trouve de telles bandes dans les cagettes de raisins par exemple.
 
-![](/media/archive/51949ef4a72294ede2c4f77c.jpg)
+![](/media/archive/2009/51949ef4a72294ede2c4f77c.webp)
 
 _L’identification_
 
@@ -131,7 +131,7 @@ Pour ceux qui voient grand, la méthode la plus courante à appliquer est la con
 
 Pour un bâtiment ou des décors, on favorise donc la découpe selon les plaques de base. N’oubliez pas que plus une plaque est grande, plus elle est souple. On prendra donc un soin particulier à solidifier les plaques 48x48, autrement il y a de fortes chances qu’elle se plie au moment du soulèvement, pouvant entraîner la chute d’éléments du décors.
 
-![](/media/archive/0a0b131c8efa3ca37ac42812.jpg)
+![](/media/archive/2009/0a0b131c8efa3ca37ac42812.webp)
 
 **Modularité des constructions**
 
@@ -143,7 +143,7 @@ Pour des grands vaisseaux ou bâteaux, il faut également prévoir des tronçons
 
 Enfin, dès que vous commencez à scinder un modèle en plus petites unités, pensez systématiquement à placer des repères pour l’assemblage. Des petites plates de couleurs et formes différentes font très bien l’affaire. Pensez aussi à les remettre au moment du démontage à la fin de l’exposition ;)
 
-![](/media/archive/93156af624cfeadfc6513afa.jpg)
+![](/media/archive/2009/93156af624cfeadfc6513afa.webp)
 
 **Repères de montage**
 
@@ -165,7 +165,7 @@ Technique couramment utilisée en modélisme, vous pouvez vous essayer à faire 
 
 Si vous avez des câbles électriques qui parcours votre création, prévoyez un fil par module plutôt qu’un fil unique qui parcourt l’ensemble et qu’il faudra refaire passer à chaque remontage.
 
-![](/media/archive/92c7cbdc0ecab23874a12ebe.jpg)
+![](/media/archive/2009/92c7cbdc0ecab23874a12ebe.webp)
 
 **Boîte pour rails**
 
@@ -201,7 +201,7 @@ Et pourtant, malgré toutes les précautions que vous pourrez prendre, il y aura
 
 De plus, pour ceux qui exposeraient loin de chez eux, vous aurez également à transporter des affaires personnelles, qui sont rarement placées dans une belle caisse. Pensez-y afin de ne pas vous retrouver embêté au moment de mettre le sac de sport dans le coffre de la voiture.
 
-![](/media/archive/5586293f503ad42095a79f37.jpg)
+![](/media/archive/2009/5586293f503ad42095a79f37.webp)
 
 **Un coffre bien chargé**
 

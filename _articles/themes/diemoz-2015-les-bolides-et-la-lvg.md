@@ -34,7 +34,7 @@ Le thème principal de l’exposition est ’’Les bolides’’ . Même s’il
 
 La salle sera mise à disposition dès le vendredi 11 au matin (afin d’installer entre autre la LGV). Toutes les installations doivent être terminées pour l’ouverture au public le Samedi 12 Septembre de 11h00. La LGV elles même fonctionnera à partir de vendredi après midi.
 
-![](/media/archive/f0c8a424b33f9ff86295888e.jpg)
+![](/media/archive/2015/f0c8a424b33f9ff86295888e.webp)
 
 **Exposer sur la LGV ? :**
 
@@ -82,6 +82,6 @@ N’ hésitez pas à poser vos questions si vous en avez.
 
 [Diemoz 2013 - Le Layout](http://youtu.be/TsqM8cv_cYA)
 
-![](/media/archive/da4ca509afe53aadae39481f.jpg)
+![](/media/archive/2015/da4ca509afe53aadae39481f.webp)
 
 [Ajout d’un petit Teaser, pour annoncer l’arrivée des bolides](http://youtu.be/580BaIFJwuQ)

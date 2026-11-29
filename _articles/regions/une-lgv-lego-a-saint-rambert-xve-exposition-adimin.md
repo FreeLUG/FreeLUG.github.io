@@ -34,7 +34,7 @@ Après les 929 Km/h atteints lors de Fana’briques 2008, voici la LGV de retour
 
 Nous voila donc partis pour l’installation de la LGV, avec près de 30 mètres de long. En plus de la LGV sont présents un réseau 4,5V, deux réseaux 12V (rails bleus et rails gris) et plusieurs réseaux 9V.
 
-![](/media/archive/ccc93e710267aa563c5c381a.jpg)
+![](/media/archive/2009/ccc93e710267aa563c5c381a.webp)
 
 **Grande longueur**
 
@@ -42,7 +42,7 @@ On en voit pas le bout
 
 Côté animation, en plus des trains et du funiculaire de Nicolas, Xavier a amené ses camions télécommandés, qui ont fait la joie des jeunes visiteurs, Yannick a agrémenté son diorama avec la barre de coupe de la moissonneuse en mouvement, ainsi qu’un système d’arrosage automatique et une roue à aube. Enfin, Sébastien a motorisé sa grue, pleinement fonctionnelle.
 
-![](/media/archive/9b955d452a72681afc881511.jpg)
+![](/media/archive/2009/9b955d452a72681afc881511.webp)
 
 **Quartier des affaires**
 
@@ -50,7 +50,7 @@ PierroLego a presque atteint les 1100 Km/h samedi avec un TGV issu du set 7897, 
 
 Il y a eu plus de 3700 visiteurs sur ces deux jours, ce qui est très satisfaisant pour les organisateurs. Il faut reconnaître que la publicité pour l’exposition avec l’annonce des records dans la presse écrite et radio a été rondement menée. Bravo l’ADImin !
 
-![](/media/archive/3f46cd535ee8eac79e5da3c8.jpg)
+![](/media/archive/2009/3f46cd535ee8eac79e5da3c8.webp)
 
 **L’affluence**
 
@@ -62,11 +62,11 @@ J’ai passé un week-end assez intense : coordination d’une grosse expositio
 
 Nous avons donc eu deux records de vitesse : Jérôme et son prototype avec 1281,80 km/h ; et Pierre et son 7897 boosté avec 1100,35 km/h.
 
-![](/media/archive/5112496bae0f00f9d9c0a778.jpg)
+![](/media/archive/2009/5112496bae0f00f9d9c0a778.webp)
 
 **Record de Jac**
 
-![](/media/archive/62e7087cd093112ab5a15768.jpg)
+![](/media/archive/2009/62e7087cd093112ab5a15768.webp)
 
 **Record de Pierre**
 
@@ -78,7 +78,7 @@ J’ai beaucoup apprécié ce week-end d’exposition, qui m’a donné envie de
 
 **Laurent**
 
-![](/media/archive/0660fdff731a303e6142dc4e.jpg)
+![](/media/archive/2009/0660fdff731a303e6142dc4e.webp)
 
 **Le prototype de Laurent, construit sur place.....**
 
@@ -97,7 +97,7 @@ Voila un weekend bien réussi et vivement le prochain avec encore quelques mètr
 
 **Xavier**
 
-![](/media/archive/b53155550ee318648c5aa217.jpg)
+![](/media/archive/2009/b53155550ee318648c5aa217.webp)
 
 **Installation.**
 
@@ -133,7 +133,7 @@ Mais l’établissement d’un record n’est pas chose aisée. Il a fallu plusi
 
 Le policier en bout de ligne droite a dû halluciner, avec ses prises de vitesses !
 
-![](/media/archive/e68af68655c915c6301b2574.jpg)
+![](/media/archive/2009/e68af68655c915c6301b2574.webp)
 
 **Test de jumelles anti mur du son !**
 
@@ -160,7 +160,7 @@ Après Fana’briques 2008, cette exposition était la deuxième occasion pour m
 
 Ayant profité d’un contact aux US et d’une promo à 13 USD sur les moteurs 9V, j’ai acquis 10 moteurs neufs spécialement pour l’occasion et assemblé un train officiel 4511 avec 8 véhicules (2 locomotives et 6 wagons). Avec ces deux trains (le 4511 léger et le Shinkansen lourd et trapu) et ces 10 moteurs, je comptais bien faire un maximum d’essais en changeant la configuration des trains, le nombre des moteurs et leur répartition.
 
-[![](/media/archive/2415acf4d3717dfe438fbff8.jpg)](https://www.freelug.org/IMG/jpg/TGV_au_repos.jpg)
+[![](/media/archive/2009/2415acf4d3717dfe438fbff8.jpg)](https://www.freelug.org/IMG/jpg/TGV_au_repos.jpg)
 
 **Les TGV au repos**
 
@@ -169,7 +169,7 @@ Durant l’expo, j’ai ainsi fait rouler mon Shinkansen avec 4, 6, 8 et même 1
 Que faut-il conclure de cette expérience ? Que les moteurs neufs nécessitent un rodage (hypothèse de Denis), que les composants ne sont pas les mêmes d’une année sur l’autre (hypothèse de Philo), que les moteurs les plus récents ont été plus bridés par LEGO pour plus de sécurité (mon hypothèse), que 4 moteurs suffisent pour un TGV léger...  
 En tout cas, j’ai passé un super week-end à voir rouler ces trains, à faire rouler les miens (parfois avec chute de la table pour le plus grand plaisir du public et provoquant l’effarement des modélistes), à discuter avec les autres exposants et le public. J’ai particulièrement apprécié l’ambiance entre AFOLs et la compétition de vitesse qui a plus fait l’objet d’une saine stimulation entre participants pour établir la meilleure marque que d’une rivalité entre concurrents. J’en profite d’ailleurs pour remercier Loys pour le sérieux de son organisation.
 
-[![](/media/archive/bc3044cd41bedad91a4fd8be.jpg)](https://www.freelug.org/IMG/jpg/Record_dans_le_Dauphine.jpg)
+[![](/media/archive/2009/bc3044cd41bedad91a4fd8be.webp)](https://www.freelug.org/IMG/jpg/Record_dans_le_Dauphine.jpg)
 
 **Article paru dans le Dauphiné avec une photo de la fine équipe.**
 
@@ -187,7 +187,7 @@ Une belle édition, avec de nombreux participants, de nouvelles têtes, et beauc
 
 J’ai juste ramené une centrale à béton dans la partie camions PFS avec les routes en snot de Xavier, et j’ai réalisé une tour Ferrari pour le quartier d’affaire de Denis avec un chantier juste à côté.
 
-![](/media/archive/1fd80e8026e49e426c475eca.jpg)
+![](/media/archive/2009/1fd80e8026e49e426c475eca.webp)
 
 **La centrale à béton qui a touné à plein régime durant tout le week end...**
 
@@ -207,7 +207,7 @@ J’ai basé ma participation sur un concept : « Espace de liberté » - j�
 **–** Le premier derrière le stand où une caisse de vrac a permis à certains AFOLs et KFOLs de construire pendant le week-end ;  
 **–** Le second sur le diorama a permis à quelques uns d’entre nous de créer plusieurs scènes ;
 
-![](/media/archive/f19c787e8d8bb94b9c661dd2.jpg)
+![](/media/archive/2009/f19c787e8d8bb94b9c661dd2.webp)
 
 **Le module dimanche après-midi**
 
@@ -215,13 +215,13 @@ En rouge, les éléments qui sont apparu au cours du week-end
 
 **–** Et enfin le troisième en bout de ligne droite, un jardin doux et ombragé permettait aux trains de se détendre paisiblement devant le Taj Mahal.
 
-![](/media/archive/9fdce1e920a8f072940bc74f.jpg)
+![](/media/archive/2009/9fdce1e920a8f072940bc74f.webp)
 
 **Un TGV qui a fait le mur**
 
 Cette exposition a aussi été l’occasion de présenter, pour la seconde fois, la Loco-tonneau au public. Tous le monde a donc pu observer ce magnifique engin aux capacités dynamiques remarquables.
 
-![](/media/archive/b42978a348b110fea705d735.jpg)
+![](/media/archive/2009/b42978a348b110fea705d735.webp)
 
 **La Loco-tonneau dans ce qu’elle sait faire de mieux**
 
@@ -241,13 +241,13 @@ Que dire de plus après tout le monde à part que pour moi aussi cela a été un
 
 J’ai pu exposé pour la troisième fois mon château de Quéribus (après [Montluçon](/articles/montlu-expo-2009/) et le [LEGOWorld](/articles/lego-world-2009-toujours-plus-grand/))
 
-![](/media/archive/b23b097315960a8adc43b339.jpg)
+![](/media/archive/2009/b23b097315960a8adc43b339.webp)
 
 **Quéribus**
 
 J’ai aussi pu, comme mes petits camarades, me tester à la grande vitesse, pour moi dans la catégorie prototype.
 
-[![](/media/archive/d0ee94112c33a26be87dd9de.jpg)](https://www.freelug.org/IMG/jpg/Photo-48.jpg)
+[![](/media/archive/2009/d0ee94112c33a26be87dd9de.webp)](https://www.freelug.org/IMG/jpg/Photo-48.jpg)
 
 **Mon Prototype à Grande Vitesse**
 
@@ -270,7 +270,7 @@ De belles constructions, de nouvelles têtes et un accueil chaleureux de la part
 
 * * *
 
-![](/media/archive/2cbaa2159b43919715ee1c47.jpg)
+![](/media/archive/2009/2cbaa2159b43919715ee1c47.webp)
 
 **The MOC !!!!!**
 
@@ -278,13 +278,13 @@ Bon, tout a déjà été écrit ! Mais j’écris quand même que j’ai moi au
 
 J’ajouterai quand même aussi que je suis très content de ma modification de la motorisation du carroussel lui permettant de tourner des heures sans problèmes ;-)
 
-![](/media/archive/2eaa23127a7d948423918e3d.jpg)
+![](/media/archive/2009/2eaa23127a7d948423918e3d.webp)
 
 Bon, tout y est !
 
 Je ne reviens pas non plus sur la LGV de seulement 27m... mais bon, ca va déjà vite avec 27m. Mais je peux quand même déjà annoncer que je viens de ’lancer la fabrication’ d’une extension à cette LGV (environ au moins 10 m de plus de LGV ’spéciale LGV’ et je réfléchis aussi aux courbes...). A suivre donc pour une troisième sortie de la LGV allongée et modernisée pour la connectique électrique (ceux qui ont fait le montage savent de quoi je parle) dans une prochaine exposition encore à définir.
 
-![](/media/archive/c55ac80d21bba4c4c491b386.jpg)
+![](/media/archive/2009/c55ac80d21bba4c4c491b386.webp)
 
 **Dernière finition**
 
@@ -292,7 +292,7 @@ Je ne reviens pas non plus sur la LGV de seulement 27m... mais bon, ca va déjà
 
 Et j’ai failli l’oublier : la coupe, nous avons même eu une coupe ! Jac, ne la perd pas ;-)
 
-![](/media/archive/1c0716248c929709a69a6905.jpg)
+![](/media/archive/2009/1c0716248c929709a69a6905.webp)
 
 People !
 

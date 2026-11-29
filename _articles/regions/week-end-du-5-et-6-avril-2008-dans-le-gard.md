@@ -12,7 +12,7 @@ source_url: "https://www.freelug.org/spip.php?article740"
 
 Le 5 et 6 avril quelques AFOLs Freelugiens se sont réunis le temps d’un week-end.
 
-![](/media/archive/644d54ca3fa994289270d869.jpg)
+![](/media/archive/2008/644d54ca3fa994289270d869.webp)
 
 Profitant du passage de JAC dans la région de Bagnols-sur-Cèze, nous nous sommes réunis à Vénéjan autour d’un programme simple.
 
@@ -26,25 +26,25 @@ L’ambiance était bonne, la météo aussi, tellement que nous avons joué les 
 
 Jean-Yves (grand BrickFilmer dans l’âme) est venu nous rejoindre en famille et nous avons rallumé le barbecue pour un programme similaire.
 
-![](/media/archive/ce027d6ea6d418afb781e8c7.jpg)
+![](/media/archive/2008/ce027d6ea6d418afb781e8c7.webp)
 
 Parmi les grands moments du week-end certains ont donné lieu à des création assez surprenantes.
 
 Les premières sont survenues lors du Concours de Vitesse de Reproduction de Lapin :
 
-![](/media/archive/36976776d85480d608ec0246.jpg)
+![](/media/archive/2008/36976776d85480d608ec0246.webp)
 
 Un sachet comportant les pièces et les photos nécessaires à la reproduction de l’un des lapins ci-dessus était remis à chacun des participants. Les résultats ont été... assez surprenants :-)
 
-![](/media/archive/a7d8c72f70210f0a4c124822.jpg)
+![](/media/archive/2008/a7d8c72f70210f0a4c124822.webp)
 
 Le dimanche nous avons assisté à la naissance d’un monstre, le BeurkLAPIN :
 
-![](/media/archive/ed7afde8ab7b99d770ffae9b.jpg)
+![](/media/archive/2008/ed7afde8ab7b99d770ffae9b.webp)
 
 Créature effrayante comme vous pouvez le voir :
 
-![](/media/archive/ea064adf0d9fa5f7d45f74a2.jpg)
+![](/media/archive/2008/ea064adf0d9fa5f7d45f74a2.webp)
 
 Ce fût un très bon week-end et je suis prêt à réorganiser une rencontre dés que l’occasion se présentera.  
 Je souhaite remercier toutes les personnes qui ont participé soit :  

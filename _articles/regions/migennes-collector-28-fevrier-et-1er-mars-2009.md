@@ -12,7 +12,7 @@ source_url: "https://www.freelug.org/spip.php?article856"
 
 Les 28 février et 1er mars 2009 aura lieu à Migennes (89), à côté d’Auxerre, le cinquième salon multicollections.
 
-![](/media/archive/1d009f93568245d5abc03dbb.jpg)
+![](/media/archive/2009/1d009f93568245d5abc03dbb.webp)
 
 Nous sommes invités, grâce à [notre prestation à Cusset](/articles/dixieme-edition-de-generation-star-wars-a-cusset-avril-2008/)(03) et à la présence voisine de Fenix, à présenter des dioramas en briques LEGO à cette exposition.
 

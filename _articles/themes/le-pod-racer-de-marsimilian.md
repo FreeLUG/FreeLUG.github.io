@@ -18,13 +18,13 @@ N’ayant jamais pu m’acheter aucune de ces deux boîtes, juste la petite [713
 
 Le pilote fut vite trouvé. J’aimais bien les minifigurines martiennes sorties dans les années 2000. Du coup, j’ai fait un rajout pour avoir aussi le nom du pilote.
 
-![](/media/archive/8750593bc02b85f4029f6f00.jpg)
+![](/media/archive/2010/8750593bc02b85f4029f6f00.webp)
 
 **Marsimilien, pilote de Pod.**
 
 Donc, comme expliqué plus haut, le pod que j’ai créé est construit sur le même principe que ceux du film, c’est à dire que l’on a deux gros réacteurs et une nacelle de commande, tirée par deux câbles. Les deux réacteurs sont reliés entre eux par un arc de canalisation d’énergie, qu’il ne faut pas traverser, au risque d’être paralysé pendant quelques minutes.
 
-![](/media/archive/9ff2e8bb9984d5a13dc73d38.jpg)
+![](/media/archive/2010/9ff2e8bb9984d5a13dc73d38.webp)
 
 **Le Pod de Marsimilien.**
 
@@ -36,27 +36,27 @@ Quelques caractéristiques techniques purement inventées aussi. Mais, ça fait 
 
 Des détails des imposants moteurs :
 
-![](/media/archive/2e03ffac7fc3360ff7c893e6.jpg)
+![](/media/archive/2010/2e03ffac7fc3360ff7c893e6.webp)
 
 **Vue extérieure, avec la griffe de défense.....**
 
-![](/media/archive/895dd104e5d3ed7caa7f7db8.jpg)
+![](/media/archive/2010/895dd104e5d3ed7caa7f7db8.webp)
 
 **Vue intérieure.**
 
 La nacelle a été munie aussi de défenses, grâce à des pièces Bionicle, comme quoi, tout peut servir !
 
-![](/media/archive/e1833b03233506c547aaa6db.jpg)
+![](/media/archive/2010/e1833b03233506c547aaa6db.webp)
 
 **l’intérieur de la nacelle.**
 
-![](/media/archive/41f113e2427af05cddda03f4.jpg)
+![](/media/archive/2010/41f113e2427af05cddda03f4.webp)
 
 **Vue de l’extérieur avec ses protections....**
 
 Une dernière photo, pour voir la course comme si vous y étiez. Il ne manque plus que les concurrents, officiels ou non.
 
-![](/media/archive/206bbe4fce41186c725d1e69.jpg)
+![](/media/archive/2010/206bbe4fce41186c725d1e69.webp)
 
 **Une vue de la course.....**
 

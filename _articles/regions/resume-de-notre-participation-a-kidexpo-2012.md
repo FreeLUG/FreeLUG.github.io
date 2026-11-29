@@ -32,7 +32,7 @@ En contre bas, Jean-Claude exposait sa mairie de Parigné-L’Evêque.
 
 Enfin, Daniela terminait l’ensemble avec son diorama Friends.
 
-![](/media/archive/3dcb62a2d50c5c3261c18ec0.jpg)
+![](/media/archive/2013/3dcb62a2d50c5c3261c18ec0.webp)
 
 Et toujours beaucoup de rencontres, d’amusement à "saboter" les dioramas des copains.
 

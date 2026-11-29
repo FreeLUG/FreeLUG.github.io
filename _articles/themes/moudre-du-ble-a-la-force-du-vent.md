@@ -20,7 +20,7 @@ En Auvergne, du fait de la présence de nombreuses rivières, les moulins sont p
 
 J’ai choisi de reproduire un moulin à vent, peut être à cause des souvenirs que j’ai du moulin de Daudet et plus récemment du moulin de Venéjan. Mais c’est surtout parce que Brigitte m’a cédé une petite brochure sur [le moulin à vent du Cotentin](http://www.cotedesisles.com/site_moulin_communaute_de_communes_de_la_cote_des_Isles.php), qui possède un atelier pédagogique, illustré par une photo de brique LEGO (voir en milieu de la page de présentation).
 
-![](/media/archive/e9608ffc79836973827d580a.jpg)
+![](/media/archive/2010/e9608ffc79836973827d580a.webp)
 
 **Le moulin de Vénéjan avec des afols fous !**
 
@@ -28,7 +28,7 @@ Donc, en réalité et dans le schéma du moulin que j’ai voulu reproduire, on 
 
 Pour le fonctionnement, les palles entraînent directement une roue dentée qui engrène sur une petite roue (la lanterne) placée à l’horizontale sur le haut du moulin. Tout est en bois. Par l’axe central on entraîne une meule de pierre qui va broyer les grains par pression sur une meule fixe. Par un jeu de courroie, le mouvement est transmis à une bluterie qui permettra de séparer la farine du son. Le meunier surveille le débit du moulin, il l’alimente en grain et il ensache la farine.
 
-![](/media/archive/dbb29ce8f7235383e5d13af6.jpg)
+![](/media/archive/2010/dbb29ce8f7235383e5d13af6.webp)
 
 **Schéma fonctionnel d’un moulin a vent.**
 
@@ -38,25 +38,25 @@ L’avènement de l’électricité sonnera la fin de ces moulins, mais ce n’e
 
 C’est donc en haut d’une butte que j’ai construit mon moulin en LEGO. Par une technique simple, j’ai réussi à construire un mur circulaire donnant l’illusion du croisement des pierre. Le plus compliqué a été de placer le toit mobile et de faire une reproduction des meules.
 
-![](/media/archive/6c6b53adf00ec16eabccf3e6.jpg)
+![](/media/archive/2010/6c6b53adf00ec16eabccf3e6.webp)
 
 **Le moulin.**
 
 Les palles sont orientables. J’ai imaginé qu’avec ce système on pouvait régler la vitesse du moulin suivant la force du vent. En fait ça se fait aussi en fonction de la surface de voilure, comme sur un voilier.
 
-![](/media/archive/fbc97f681090c94156ade7bb.jpg)
+![](/media/archive/2010/fbc97f681090c94156ade7bb.webp)
 
 **Détail des palles et de la meule.**
 
 Pour le fonctionnement de la maquette, j’ai dû tricher un peu. C’est un moteur Technic caché sous le décor qui entraîne les palles. Une vieille grande roue dentée Technic permet de faire tourner l’ensemble à vitesse réelle sans que ça soit un ventilateur. Dans l’espace réduit de la tour, j’ai pu simplement placer la meule.
 
-![](/media/archive/9b57e86cccadd72c0c0ecdfd.jpg)
+![](/media/archive/2010/9b57e86cccadd72c0c0ecdfd.webp)
 
 **Le moulin sans le toit....**
 
 Par contre, la minifig-meunier peut faire pivoter le toit comme elle le souhaite pour prendre au mieux le vent. Elle nous présente aussi quelques sacs de farine toute fraîche. Reste plus qu’à confier cela au boulanger pour qu’il nous fasse de bonnes miches !
 
-![](/media/archive/283838f848b9e56f3be05f63.jpg)
+![](/media/archive/2010/283838f848b9e56f3be05f63.webp)
 
 **Sac de farine contre sac de blé !**
 

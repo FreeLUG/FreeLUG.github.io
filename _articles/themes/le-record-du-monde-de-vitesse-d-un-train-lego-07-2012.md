@@ -18,7 +18,7 @@ Pour cette édition de Fana’briques 2012, c’est la première sortie de la LG
 
 Malgré tout le spectacle fut au rendez-vous avec quasiment tous les grands trains roulant entre 17 et 20 Km/h sur les 2 grandes lignes droites plus quelques crashs au bout.
 
-![](/media/archive/9c6d4023a28ed9baee92a9a3.jpg)
+![](/media/archive/2012/9c6d4023a28ed9baee92a9a3.webp)
 
 ## Résultats
 
@@ -32,11 +32,11 @@ _Nota 2 :_ Pour établir les tableaux de résultats, il a été gardé un maxim
 
 ## Récapitulatif catégorie officielle
 
-![](/media/archive/31efbf3115aba5a38dc1fcc1.jpg)
+![](/media/archive/2012/31efbf3115aba5a38dc1fcc1.webp)
 
 ## Récapitulatif catégorie "proto"
 
-![](/media/archive/74ca9cd3ff3991e8aac913c1.jpg)
+![](/media/archive/2012/74ca9cd3ff3991e8aac913c1.webp)
 
 ## La prochaine fois...
 
@@ -45,29 +45,29 @@ Lors de cette manifestation, nous privilégierons les tentatives sérieuses pour
 
 **Et pour finir, quelques trains...**
 
-![](/media/archive/39aa10d0a0bacab87bf13bf9.jpg)
+![](/media/archive/2012/39aa10d0a0bacab87bf13bf9.webp)
 
-![](/media/archive/f2406c668a646a41dee0d832.jpg)
+![](/media/archive/2012/f2406c668a646a41dee0d832.webp)
 
-![](/media/archive/738bf506852674e4af389ad6.jpg)
+![](/media/archive/2012/738bf506852674e4af389ad6.webp)
 
-![](/media/archive/c53ee7e80c95acd46353046f.jpg)
+![](/media/archive/2012/c53ee7e80c95acd46353046f.webp)
 
-![](/media/archive/da4f1674e1193795d249f9c8.jpg)
+![](/media/archive/2012/da4f1674e1193795d249f9c8.webp)
 
-![](/media/archive/a609ee88ed15205402ef03b5.jpg)
+![](/media/archive/2012/a609ee88ed15205402ef03b5.webp)
 
-![](/media/archive/c2a66e170ecc4bad86bc5730.jpg)
+![](/media/archive/2012/c2a66e170ecc4bad86bc5730.webp)
 
-![](/media/archive/1dbb07adbb17dafbc87a971c.jpg)
+![](/media/archive/2012/1dbb07adbb17dafbc87a971c.webp)
 
-![](/media/archive/7ee2615a73e4d32f3d03c458.jpg)
+![](/media/archive/2012/7ee2615a73e4d32f3d03c458.webp)
 
-![](/media/archive/43d03843b6e9b2f08208c1dc.jpg)
+![](/media/archive/2012/43d03843b6e9b2f08208c1dc.webp)
 
-![](/media/archive/768e6a867f3e799d61e90951.jpg)
+![](/media/archive/2012/768e6a867f3e799d61e90951.webp)
 
-![](/media/archive/c37eb49cf7afe3b204aa1baa.jpg)
+![](/media/archive/2012/c37eb49cf7afe3b204aa1baa.webp)
 
 ...... et le votre prochainement ?
 

@@ -29,7 +29,7 @@ Le lendemain matin, j’ai procédé au rodage général du réseau et une heure
 
 A partir de ce moment là, je n’ai pas arrêté de faire la démonstration à des centaines et des centaines d’enfants et d’adultes.
 
-![](/media/archive/675343af032e53de6d19363b.jpg)
+![](/media/archive/2011/675343af032e53de6d19363b.webp)
 
 Le samedi soir, un repas des exposants fut offert par le salon et j’ai dormi dans un vrai lit chez un organisateur.
 

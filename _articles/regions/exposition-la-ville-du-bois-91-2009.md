@@ -35,11 +35,11 @@ Plus de la moitié des 13 heures de montage fut consacrée à l’installation d
 
 Heureusement le "fil de fer en cuivre" de Gilles a été omniprésent, et nous a permis de résoudre les nombreux cas de fixation et accrochages divers ;-))
 
-[![](/media/archive/3da092693db9ce405d98553e.jpg)](https://www.freelug.org/IMG/jpg/Vue_generale.jpg)
+[![](/media/archive/2009/3da092693db9ce405d98553e.webp)](https://www.freelug.org/IMG/jpg/Vue_generale.jpg)
 
 La fête n’aurait pas été complète sans la fanfare qui a accompagné le vin d’honneur de l’inauguration en présence des officiels.
 
-[![](/media/archive/729716b1969edd2d23e792a8.jpg)](https://www.freelug.org/IMG/jpg/La_Fanfare.jpg)
+[![](/media/archive/2009/729716b1969edd2d23e792a8.webp)](https://www.freelug.org/IMG/jpg/La_Fanfare.jpg)
 
 Passons au petit tour du stand en images.
 
@@ -51,7 +51,7 @@ Bonjour tout le monde.
 
 Entre Cholet et La Ville du Bois, avec l’aide de mon collègue de la section trains HO miniatures, nous avons terminé dans les temps la seconde partie illuminée du diorama maritimo-ferroviaire, le résultat général fut à la hauteur de mes attentes, et je pense que le voeu (exigeant) de Denis a été exaucé également. Merci à Gilles et Denis pour la réparation express de 2 leds. En parlant de Fanfare, bonjour mes oreilles pendant mes démonstrations...
 
-![](/media/archive/e237b7ad72bd52b7b4edaffa.jpg)
+![](/media/archive/2009/e237b7ad72bd52b7b4edaffa.webp)
 
 **La jetée de nuit**
 
@@ -63,7 +63,7 @@ _Jean-Marc_
 
 Ma petite brique à cet article pour souligner que Gilles a eu bien raison d’insister pour qu’on le fasse ce triage. On s’est bien amusé et ses lampadaires ont été tout simplement magnifiques dans la pénombre, la classe !
 
-[![](/media/archive/bbf73c86f2790dded796ba86.jpg)](https://www.freelug.org/IMG/jpg/Gilles_Philippe_et_Jeremy_1600x1200_.jpg)
+[![](/media/archive/2009/bbf73c86f2790dded796ba86.webp)](https://www.freelug.org/IMG/jpg/Gilles_Philippe_et_Jeremy_1600x1200_.jpg)
 
 **Gilles et Philippe**
 
@@ -75,11 +75,11 @@ _Philippe_
 
 Le camping a été installé derrière le croisement des rails. Il est vrai que les pauvres vacanciers avaient du mal à rester calmes avec tous ces trains qui déraillaient autour d’eux.
 
-[![](/media/archive/cb4386ce2b6e67f33bd0e75c.jpg)](https://www.freelug.org/IMG/jpg/Daniela_Sylvain_1600x1200_.jpg)
+[![](/media/archive/2009/cb4386ce2b6e67f33bd0e75c.webp)](https://www.freelug.org/IMG/jpg/Daniela_Sylvain_1600x1200_.jpg)
 
 A la ferme, c’était beaucoup plus calme. Les agriculteurs travaillaient au champ, à la tombée de la nuit, sous les yeux presque fermés des vaches et des chevaux.
 
-[![](/media/archive/ddfa1f03ef6ec4cceaf29e17.jpg)](https://www.freelug.org/IMG/jpg/Daniela_et_Sylvain_1600x1200_.jpg)
+[![](/media/archive/2009/ddfa1f03ef6ec4cceaf29e17.webp)](https://www.freelug.org/IMG/jpg/Daniela_et_Sylvain_1600x1200_.jpg)
 
 _Daniela et Sylvain_
 
@@ -91,7 +91,7 @@ La mine est posée sur 2 plaques 48x48 : pas facile à transporter car je n’a
 On peut donc y voir deux galeries de mines, l’intérieur est éclairé avec des guirlandes led à piles, recouvertes de diamants ou de plaques rondes 1x1 transparentes.  
 Les leds permettaient d’avoir suffisamment de lumière tout en gardant la lumière ambiante que l’on peut avoir à l’intérieur d’une vraie mine.
 
-[![](/media/archive/a1626824ad1e05cf03603dcf.jpg)](https://www.freelug.org/IMG/jpg/La_mine.jpg)
+[![](/media/archive/2009/a1626824ad1e05cf03603dcf.webp)](https://www.freelug.org/IMG/jpg/La_mine.jpg)
 
 Le dimanche, Denis a rajouté une lumière noire, ce qui a augmenté la brillance de certaines pièces en avant-plan (rochers, monstres Power Miners, araignées, diamants...).  
 Une arche en premier plan permettait de faire passer une voie de chemin de fer à 60 cm de hauteur sur 96 tenons.  
@@ -103,7 +103,7 @@ _Jérémy_
 
 Les scouts se sont installés au pied d’un château d’eau et d’une petite éolienne. Ils souhaitaient aussi la tranquillité, mais à leur grand surprise, sur la route pas loin de là, il y avait des énormes embouteillages. Afin de trouver la raison de ce vacarme, un éclaireur est parti chercher l’explication. "C’est à cause d’un parc d’attractions pas loin !" dit-il à son retour. "Ne serait-il pas agréable d’aller y faire un tour ?"
 
-[![](/media/archive/8ee442366e91e63180427551.jpg)](https://www.freelug.org/IMG/jpg/Le_camp_scouts.jpg)
+[![](/media/archive/2009/8ee442366e91e63180427551.webp)](https://www.freelug.org/IMG/jpg/Le_camp_scouts.jpg)
 
 **Les Scouts autour du feu de camp**
 
@@ -113,7 +113,7 @@ _Daniela, Denis et Syvain_
 
 Un volcan... J’ai de temps en temps regretté d’avoir eu cette idée ;-), car à la fin, tout n’était pas comme prévu au début. Des idées de départ n’ont pas été réalisées, ou n’étaient pas fonctionnelles... Mais d’autres ont pris leur place.
 
-[![](/media/archive/550da1f1690fb5dcdb821e23.jpg)](https://www.freelug.org/IMG/jpg/Le_volcan2.jpg)
+[![](/media/archive/2009/550da1f1690fb5dcdb821e23.webp)](https://www.freelug.org/IMG/jpg/Le_volcan2.jpg)
 
 L’idée de Denis de faire une exposition dans l’obscurité nous a fait pas mal réfléchir et pour ma part, obligé à ressortir mon fer à souder qui n’avait pas chauffé autant depuis bien longtemps... Mais l’ambiance donnée au "stand" FreeLUG était au rendez-vous.
 
@@ -128,13 +128,13 @@ _Gilles_
 
 Le petit village était paisible et les gens heureux d’être chez eux dans leurs petites maisons chaleureusement illuminées.
 
-[![](/media/archive/df43f5db8654bba7b1cbd41c.jpg)](https://www.freelug.org/IMG/jpg/Daniela_et_Sylvain_detai_1_1600x1200_.jpg)
+[![](/media/archive/2009/df43f5db8654bba7b1cbd41c.webp)](https://www.freelug.org/IMG/jpg/Daniela_et_Sylvain_detai_1_1600x1200_.jpg)
 
 Certains sont tout de même sortis pour se faire un petit restaurant entre amis dans la pizzeria du village, mais ils avaient beaucoup de mal à trouver leur chemin, car par un mystère inexplicable, les lampadaires dans les rues étaient tous en panne.  
 Une équipe d’intervention a été envoyée rapidement sur place, mais, malgré tous leurs efforts, ils n’ont pas réussi à résoudre le problème.  
 Mystère...
 
-[![](/media/archive/5e6f48d59b2cfa8e40535401.jpg)](https://www.freelug.org/IMG/jpg/Daniela_et_Sylvain_detail_1600x1200_.jpg)
+[![](/media/archive/2009/5e6f48d59b2cfa8e40535401.webp)](https://www.freelug.org/IMG/jpg/Daniela_et_Sylvain_detail_1600x1200_.jpg)
 
 _Daniela et Sylvain_
 
@@ -142,7 +142,7 @@ _Daniela et Sylvain_
 
 Pour sa troisième sortie (après [PicWic](/articles/animation-lego-au-picwic-de-sainte-genevieve-des-bois/) et [Cholet](/articles/un-salon-lego-dans-l-ancienne-capitale-de-la-chaussure/)) en exposition, la grande roue avait revêtu sa parure de lumière. En effet, le néon de lumière noire installé juste au-dessus faisait ressortir les nombreux 1x1 fluo implantés sur le pourtour et les bras de la belle.
 
-![](/media/archive/66ddc1797a690533af5c1211.jpg)
+![](/media/archive/2009/66ddc1797a690533af5c1211.webp)
 
 **La Grande Roue étincelante (Photo : P. Nowottnick)**
 
@@ -157,7 +157,7 @@ _Denis_
 
 C’était jour de marché au quartier médiéval. Les curieux venaient photographier l’église romane et les croyants s’y recueillir. Quelques intrus se sont malicieusement introduits dans le bâtiment, les voyez-vous ?
 
-![](/media/archive/c68310e8ed913956c1db90ff.jpg)
+![](/media/archive/2009/c68310e8ed913956c1db90ff.webp)
 
 **Bel ouvrage ! (Photo : P. Novottnick)**
 
@@ -168,11 +168,11 @@ _Didier_
 Mon module est une maison en feu. Les flammes en papier crépon sont actionnées par un ventilateur. Les camions de pompier ont tous des gyrophares qui clignotent et les lampadaires s’allument.  
 "Pas besoin de s’inquiéter, les sapeurs pompiers sont là pour éteindre l’incendie."
 
-![](/media/archive/d4121b304672e3e422644d60.jpg)
+![](/media/archive/2009/d4121b304672e3e422644d60.webp)
 
 **Les pompiers s’affairent (Photo : P. Nowottnick)**
 
-![](/media/archive/4664d3c050462fd496b51584.jpg)
+![](/media/archive/2009/4664d3c050462fd496b51584.webp)
 
 **Vite, noyons l’incendie ! (Photo : P. Novottnick)**
 
@@ -180,7 +180,7 @@ Mon module est une maison en feu. Les flammes en papier crépon sont actionnées
 
 Dernière et ultime sortie de la grue 7905 après quelques modifications (motorisation des mouvements et éclairage) par rapport au modèle original. Elle est mise en scène pour la construction d’un immeuble de type [Brickciel](/articles/projet-brickciel/)
 
-[![](/media/archive/6819af1e63fa772eda7b73c0.jpg)](https://www.freelug.org/IMG/jpg/DSCF5114-philo.jpg)
+[![](/media/archive/2009/6819af1e63fa772eda7b73c0.webp)](https://www.freelug.org/IMG/jpg/DSCF5114-philo.jpg)
 
 **Manifestation d’agriculteur (photo de Philo)**
 
@@ -194,7 +194,7 @@ Le thème de la pénombre de cette année m’a donné l’idée de créer un qu
 En traversant la rue, vous trouverez un célèbre café et une gare à la verrière en forme de vague.  
 Enfin, si vous avez un petit creux, allez donc faire un tour au restaurant, de l’autre côté de la rivière.
 
-![](/media/archive/f56fb14ebcc70b8f10c5a74b.jpg)
+![](/media/archive/2009/f56fb14ebcc70b8f10c5a74b.webp)
 
 **La grande Avenue**
 
@@ -208,7 +208,7 @@ L’idée m’est venue en lisant une revue de train miniature, mais les problè
 
 Après avoir presque tout résolu, raccorder le module au réseau FreeLUG fut pour moi une grande satisfaction.
 
-[![](/media/archive/4526762bbe23de626077250e.jpg)](https://www.freelug.org/IMG/jpg/Rotonde.jpg)
+[![](/media/archive/2009/4526762bbe23de626077250e.webp)](https://www.freelug.org/IMG/jpg/Rotonde.jpg)
 
 **La gare de fret et la rotonde**
 
@@ -232,7 +232,7 @@ D’autres animations ont été proposées au public :
 
 En bonne place, le techball a attiré les curieux. Les plus téméraires s’y sont essayés. Surpris par la maniabilité des engins, le public est resté médusé devant leurs circonvolutions (plus ou moins volontaires !).
 
-![](/media/archive/4967bbae2e264d821a81182c.jpg)
+![](/media/archive/2009/4967bbae2e264d821a81182c.webp)
 
 **Un terrain de jeu**
 
@@ -240,7 +240,7 @@ En bonne place, le techball a attiré les curieux. Les plus téméraires s’y s
 
 Une double table était à la disposition des constructeurs, improvisateurs, designers, architectes, sculpteurs, rêveurs de toutes sortes.
 
-![](/media/archive/72aa049af57e75ff05ad42f9.jpg)
+![](/media/archive/2009/72aa049af57e75ff05ad42f9.webp)
 
 **Le Bull est prêt pour le rangement !**
 
@@ -249,7 +249,7 @@ Une double table était à la disposition des constructeurs, improvisateurs, des
 A la table de jeux, il y avait toujours du monde curieux de voir ce qu’on y faisait. Il y avait un jeu inventé par Florian, un puzzle de LEGO CITY ainsi que les jeux de société qui seront commercialisés prochainement par LEGO.  
 Mon activité de devinette sur le thème du sport, qui avait déjà fait un tour à [Fana’briques 2009](/articles/fanabriques-2009-dunk-reussi/) était présente également et les participants au jeu étaient heureux de repartir avec un petit cheval marron.
 
-[![](/media/archive/2331aeb8c08e95a76de0e357.jpg)](https://www.freelug.org/IMG/jpg/Table_des_jeux_1600x1200_.jpg)
+[![](/media/archive/2009/2331aeb8c08e95a76de0e357.webp)](https://www.freelug.org/IMG/jpg/Table_des_jeux_1600x1200_.jpg)
 
 _Daniela et Sylvain_
 
@@ -260,7 +260,7 @@ Les petites filles ont pu trouver vaches cochons chevaux poules pour construire 
 eux trouvé des véhicules afin d’agrémenter leurs garages.  
 Les négociations entre parents et enfants ont parfois été rudes afin de quitter l’univers DUPLO.
 
-![](/media/archive/dfb56cd3338f8ab863cf59c4.jpg)
+![](/media/archive/2009/dfb56cd3338f8ab863cf59c4.webp)
 
 **Les petits te remercient Nicolas.**
 
@@ -274,11 +274,11 @@ Les 20 réponses les plus proches de cette valeur ont été récompensées par d
 Le gagnant est Antoine, avec une estimation de 306 pièces.  
 Il a remporté le gros lot offert par le Magasin Oxybul de Ballainvilliers : Le camion de Police (Boîte N°7743).
 
-![](/media/archive/8d6a3ce6347e523d80701eec.jpg)
+![](/media/archive/2009/8d6a3ce6347e523d80701eec.webp)
 
 **Antoine et son premier prix - Bravo !**
 
-[![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Liste_des_gagnants_du_concours_LVDB_2009.pdf "PDF - 153.5 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Liste_des_gagnants_du_concours_LVDB_2009.pdf "PDF - 153.5 kio")
 
 **Liste des gagants du concours**
 
@@ -286,7 +286,7 @@ Il a remporté le gros lot offert par le Magasin Oxybul de Ballainvilliers : Le
 
 Enfin, après le démontage du dimanche soir, Pascal, le nouveau venu et primo-exposant a souhaité nous offrir un verre pour arroser son intégration. Belle initiative fort appréciée.
 
-![](/media/archive/6b28db597b6ba2a35a1045c1.jpg)
+![](/media/archive/2009/6b28db597b6ba2a35a1045c1.webp)
 
 * * *
 

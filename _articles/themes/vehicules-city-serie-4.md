@@ -15,21 +15,21 @@ Et c’est finalement les véhicules agricoles qui l’emportent. Les travaux de
 
 ## Le tracteur rouge et la presse.
 
-[![](/media/archive/5e69ce39cb15f4e163771a3b.jpg)](https://www.freelug.org/IMG/jpg/RTBB103-2012.jpg)
+[![](/media/archive/2012/5e69ce39cb15f4e163771a3b.webp)](https://www.freelug.org/IMG/jpg/RTBB103-2012.jpg)
 
 **Le tracteur et la presse**
 
 Le tracteur :
 
-[![](/media/archive/8625938f194740ef6e3955bd.jpg)](https://www.freelug.org/IMG/jpg/RT103-2012.jpg)
+[![](/media/archive/2012/8625938f194740ef6e3955bd.webp)](https://www.freelug.org/IMG/jpg/RT103-2012.jpg)
 
 **Le tracteur rouge / Vue avant**
 
-[![](/media/archive/44c5c557c2e5edfeba6d4d25.jpg)](https://www.freelug.org/IMG/jpg/RT203-2012.jpg)
+[![](/media/archive/2012/44c5c557c2e5edfeba6d4d25.webp)](https://www.freelug.org/IMG/jpg/RT203-2012.jpg)
 
 **Le tracteur rouge / Vue de face**
 
-[![](/media/archive/4fec07b2e131d24809aa6aad.jpg)](https://www.freelug.org/IMG/jpg/RT303-2012.jpg)
+[![](/media/archive/2012/4fec07b2e131d24809aa6aad.webp)](https://www.freelug.org/IMG/jpg/RT303-2012.jpg)
 
 **Le tracteur rouge / Toit amovible**
 
@@ -40,11 +40,11 @@ Si LEGO réalisait des pneus spécial tracteurs et des gardes boues adaptés pou
 
 ## La presse
 
-[![](/media/archive/ecb39e788c89a3bb4af61616.jpg)](https://www.freelug.org/IMG/jpg/BB103-2012.jpg)
+[![](/media/archive/2012/ecb39e788c89a3bb4af61616.webp)](https://www.freelug.org/IMG/jpg/BB103-2012.jpg)
 
 **La presse à ballots / Vue avant**
 
-[![](/media/archive/9c2d70227566909f0cdc4fdf.jpg)](https://www.freelug.org/IMG/jpg/BB203-2012.jpg)
+[![](/media/archive/2012/9c2d70227566909f0cdc4fdf.webp)](https://www.freelug.org/IMG/jpg/BB203-2012.jpg)
 
 **La presse à ballots / Vue arrière**
 
@@ -54,17 +54,17 @@ Une ouverture par le toit permet d’y glisser les petites briques pour qu’ell
 
 ## Le tracteur rouge avec pelle avant et remorque
 
-[![](/media/archive/cefc26a13de362797dfdd32a.jpg)](https://www.freelug.org/IMG/jpg/RTGT103-2012.jpg)
+[![](/media/archive/2012/cefc26a13de362797dfdd32a.webp)](https://www.freelug.org/IMG/jpg/RTGT103-2012.jpg)
 
 **Le tracteur et la remorque verte**
 
 Peu de modifications sont nécessaires pour installer une pelle à l’avant du tracteur.
 
-[![](/media/archive/855f18e0b3ef4a553b579e90.jpg)](https://www.freelug.org/IMG/jpg/RTGT203-2012.jpg)
+[![](/media/archive/2012/855f18e0b3ef4a553b579e90.webp)](https://www.freelug.org/IMG/jpg/RTGT203-2012.jpg)
 
 **La remorque verte / Vue arrière**
 
-[![](/media/archive/9e9e1ac4e3186b4f9a57a888.jpg)](https://www.freelug.org/IMG/jpg/RTGT303-2012.jpg)
+[![](/media/archive/2012/9e9e1ac4e3186b4f9a57a888.webp)](https://www.freelug.org/IMG/jpg/RTGT303-2012.jpg)
 
 **La remorque verte**
 
@@ -72,7 +72,7 @@ La remorque est basculante, les panneaux latéraux le sont aussi, et une grande 
 
 ## Le tracteur vert
 
-[![](/media/archive/88ba321677904b7472222478.jpg)](https://www.freelug.org/IMG/jpg/GT103-2012.jpg)
+[![](/media/archive/2012/88ba321677904b7472222478.webp)](https://www.freelug.org/IMG/jpg/GT103-2012.jpg)
 
 **Le tracteur vert**
 
@@ -80,11 +80,11 @@ C’est le même que précédemment, mais en vert.
 
 ## Le tracteur bleu et la grande remorque
 
-[![](/media/archive/819e951573506ea2ec4d3ec6.jpg)](https://www.freelug.org/IMG/jpg/NH1_07-2011.jpg)
+[![](/media/archive/2012/819e951573506ea2ec4d3ec6.webp)](https://www.freelug.org/IMG/jpg/NH1_07-2011.jpg)
 
-[![](/media/archive/d0f21f9eb63fc2e286830567.jpg)](https://www.freelug.org/IMG/jpg/RT106-2011-2.jpg)
+[![](/media/archive/2012/d0f21f9eb63fc2e286830567.webp)](https://www.freelug.org/IMG/jpg/RT106-2011-2.jpg)
 
-[![](/media/archive/9c1b342d2548229ef2e72c7c.jpg)](https://www.freelug.org/IMG/jpg/RT06-2011-2.jpg)
+[![](/media/archive/2012/9c1b342d2548229ef2e72c7c.webp)](https://www.freelug.org/IMG/jpg/RT06-2011-2.jpg)
 
 **La grande remorque rouge / Basculement et ouverture**
 
@@ -94,15 +94,15 @@ c’est une remorque idéale pour la moisson ou l’ensilage. La totalité de la
 
 ## La presse à balles rondes
 
-[![](/media/archive/c3135de60a3321bf7bdb7d05.jpg)](https://www.freelug.org/IMG/jpg/RB103-2012.jpg)
+[![](/media/archive/2012/c3135de60a3321bf7bdb7d05.webp)](https://www.freelug.org/IMG/jpg/RB103-2012.jpg)
 
 **La presse à balles rondes / 1**
 
-[![](/media/archive/1c930e76e0bc76b1bf2e379e.jpg)](https://www.freelug.org/IMG/jpg/RB203-2012.jpg)
+[![](/media/archive/2012/1c930e76e0bc76b1bf2e379e.webp)](https://www.freelug.org/IMG/jpg/RB203-2012.jpg)
 
 **La presse à balles rondes / 2**
 
-[![](/media/archive/295f7b61ee934ec39439c8e6.jpg)](https://www.freelug.org/IMG/jpg/RB303-2012.jpg)
+[![](/media/archive/2012/295f7b61ee934ec39439c8e6.webp)](https://www.freelug.org/IMG/jpg/RB303-2012.jpg)
 
 **La presse à balles rondes / 3**
 
@@ -110,7 +110,7 @@ Voici un de mes premiers outils agricoles. Il date de 2010. Ici, l’élément a
 
 ## Le petit tracteur vert et sa remorque
 
-[![](/media/archive/0a5c35ded460a15fde316965.jpg)](https://www.freelug.org/IMG/jpg/OGT103-2012.jpg)
+[![](/media/archive/2012/0a5c35ded460a15fde316965.webp)](https://www.freelug.org/IMG/jpg/OGT103-2012.jpg)
 
 **Le vieux tracteur vert et sa remorque**
 
@@ -120,25 +120,25 @@ La remorque rappelle quant à elle, les remorques en bois d’antan. Les panneau
 
 ## Le petit tout-terrain sur les sentiers de campagne
 
-[![](/media/archive/2884cd19ab028ecd223fad23.jpg)](https://www.freelug.org/IMG/jpg/CB104-2012.jpg)
+[![](/media/archive/2012/2884cd19ab028ecd223fad23.webp)](https://www.freelug.org/IMG/jpg/CB104-2012.jpg)
 
 **Le buggy du fermier et le champ avec citerne à eau**
 
 L’ensemble se compose d’un petit buggy, d’une citerne, de deux petits talus, d’un fermier et d’une vache. Le fermier vient apporter de l’eau aux animaux dans le champ. Une corde permet de fermer l’entrée du champ.
 
-[![](/media/archive/502de86a6e0106d8a4c3d81f.jpg)](https://www.freelug.org/IMG/jpg/CB206-2012.jpg)
+[![](/media/archive/2012/502de86a6e0106d8a4c3d81f.webp)](https://www.freelug.org/IMG/jpg/CB206-2012.jpg)
 
 **Le buggy / Vue avant**
 
 Un petit buggy simple mais efficace et peu gourmand en brique.
 
-[![](/media/archive/c636a680b1d09786e46828ae.jpg)](https://www.freelug.org/IMG/jpg/CB406-2012.jpg)
+[![](/media/archive/2012/c636a680b1d09786e46828ae.webp)](https://www.freelug.org/IMG/jpg/CB406-2012.jpg)
 
 **Le buggy sur les chemins de campagne**
 
 Le buggy sur les chemins de campagne.
 
-[![](/media/archive/19bad88c152ee9b378531272.jpg)](https://www.freelug.org/IMG/jpg/CB306-2012.jpg)
+[![](/media/archive/2012/19bad88c152ee9b378531272.webp)](https://www.freelug.org/IMG/jpg/CB306-2012.jpg)
 
 **Un talus**
 

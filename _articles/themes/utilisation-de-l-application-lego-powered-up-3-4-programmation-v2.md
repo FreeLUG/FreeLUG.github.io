@@ -23,11 +23,11 @@ Un quatrième donne l’[équivalence entre les bloc actuels et les anciens bloc
 
 ## Modification du projet
 
-[![](/media/archive/2d1f1cd3a884d3dc930f2a8e.jpg)](https://www.freelug.org/IMG/jpg/20240111_092455-1.jpg)
+[![](/media/archive/2024/2d1f1cd3a884d3dc930f2a8e.webp)](https://www.freelug.org/IMG/jpg/20240111_092455-1.jpg)
 
 ## Présentation de la page
 
-[![](/media/archive/ac76f4fdc8b191edf4dbdf6f.jpg)](https://www.freelug.org/IMG/jpg/20240111_092455.jpg)
+[![](/media/archive/2024/ac76f4fdc8b191edf4dbdf6f.webp)](https://www.freelug.org/IMG/jpg/20240111_092455.jpg)
 
 Sur le haut de l’écran :
 
@@ -44,7 +44,7 @@ Sur le haut de l’écran :
 
 Pour connecter plusieurs hubs / télécommandes, il faut d’abord connecter 1 par 1 les éléments puis les sélectionner :
 
-[![](/media/archive/72fd2a13536fd6011454676d.jpg)](https://www.freelug.org/IMG/jpg/20240111_092517.jpg)
+[![](/media/archive/2024/72fd2a13536fd6011454676d.webp)](https://www.freelug.org/IMG/jpg/20240111_092517.jpg)
 
 Nota : l’icône « crayon » permet de renommer le hub
 
@@ -52,30 +52,30 @@ Nota : l’icône « crayon » permet de renommer le hub
 
 En appuyant sur les 3 points sur la droite de l’écran, un menu supplémentaire apparait. Il permet d’accéder à certaines fonctions :
 
-[![](/media/archive/758c8c2c3d5ef48c55eff8a3.jpg)](https://www.freelug.org/IMG/jpg/20240111_092525.jpg)
+[![](/media/archive/2024/758c8c2c3d5ef48c55eff8a3.webp)](https://www.freelug.org/IMG/jpg/20240111_092525.jpg)
 
-![](/media/archive/3a7e8766b0054bd886344835.jpg)
+![](/media/archive/2024/3a7e8766b0054bd886344835.webp)
 
 ## Liste des palettes
 
 Sur le bas de l’écran, se présente 7 palettes. Chaque palette contient un type de commande
 
-[![](/media/archive/5dd32a12c0c1e7753446ad6d.jpg)](https://www.freelug.org/IMG/jpg/20240111_092540.jpg)
+[![](/media/archive/2024/5dd32a12c0c1e7753446ad6d.webp)](https://www.freelug.org/IMG/jpg/20240111_092540.jpg)
 
-[![](/media/archive/7ee3ac05cc32cdfbb0d3aff9.jpg)](https://www.freelug.org/IMG/jpg/20240111_093932.jpg)
+[![](/media/archive/2024/7ee3ac05cc32cdfbb0d3aff9.webp)](https://www.freelug.org/IMG/jpg/20240111_093932.jpg)
 
 **La palette jaune / bloc d’écoulement**
 
-[![](/media/archive/0e9429566d071479320f5783.jpg)](https://www.freelug.org/IMG/jpg/20240111_093946.jpg)
+[![](/media/archive/2024/0e9429566d071479320f5783.webp)](https://www.freelug.org/IMG/jpg/20240111_093946.jpg)
 
 **La palette orange / bloc capteur**
 
-[![](/media/archive/d577b22867571a0ecc80e096.jpg)](https://www.freelug.org/IMG/jpg/20240111_093955.jpg)
+[![](/media/archive/2024/d577b22867571a0ecc80e096.webp)](https://www.freelug.org/IMG/jpg/20240111_093955.jpg)
 
 **La palette verte / bloc moteur**  
 _Boucle ouverte ou fermée ?_
 
-![](/media/archive/f4d7632458cde49f5610b71f.jpg)
+![](/media/archive/2024/f4d7632458cde49f5610b71f.webp)
 
 Les deux icônes ci-dessus sont semblables : ils actionnent un moteur à une vitesse donnée.
 
@@ -86,21 +86,21 @@ Le système en boucle fermée nécessite un capteur en sortie. Ce capteur est in
 
 L’icône qui accompagne le bloc défini son fonctionnement :
 
-[![](/media/archive/d36a45bea29217d7f84bb695.jpg)](https://www.freelug.org/IMG/jpg/20240111_094007.jpg)
+[![](/media/archive/2024/d36a45bea29217d7f84bb695.webp)](https://www.freelug.org/IMG/jpg/20240111_094007.jpg)
 
 _Liste des blocs « moteur »_
 
-[![](/media/archive/02322591a40ddbcf5ce3541f.jpg)](https://www.freelug.org/IMG/jpg/20240111_094011.jpg)
+[![](/media/archive/2024/02322591a40ddbcf5ce3541f.webp)](https://www.freelug.org/IMG/jpg/20240111_094011.jpg)
 
 **La palette violette / bloc son et lumière**
 
-[![](/media/archive/df7534165d17fa760bcc5f3f.jpg)](https://www.freelug.org/IMG/jpg/20240111_094031.jpg)
+[![](/media/archive/2024/df7534165d17fa760bcc5f3f.webp)](https://www.freelug.org/IMG/jpg/20240111_094031.jpg)
 
 **La palette grise / bloc opération sur les données**
 
 Variable locale ou globale ?
 
-![](/media/archive/6ccc34f7e208836731ab3442.jpg)
+![](/media/archive/2024/6ccc34f7e208836731ab3442.webp)
 
 Les deux icônes ci-dessus sont semblable : ils affichent la variable enregistrée.
 
@@ -109,83 +109,83 @@ Les deux icônes ci-dessus sont semblable : ils affichent la variable enregistr
 
 La variable globale est identifiée par la sphère sur l’icône.
 
-![](/media/archive/f54f6dbc4e33b7fca6704252.jpg)
+![](/media/archive/2024/f54f6dbc4e33b7fca6704252.webp)
 
 Les variables sont stockées dans une lettre. Un choix d’alphabet Grec ou Latin est proposé. Il y a donc 50 lettres possible.
 
 _Liste des blocs « opération sur les données »_
 
-[![](/media/archive/38111227b6c78522fc2d7b49.jpg)](https://www.freelug.org/IMG/jpg/20240111_094042.jpg)
+[![](/media/archive/2024/38111227b6c78522fc2d7b49.webp)](https://www.freelug.org/IMG/jpg/20240111_094042.jpg)
 
 **La palette bleu / bloc personnalisation**
 
-[![](/media/archive/e0168152ca12d52cd552d7ff.jpg)](https://www.freelug.org/IMG/jpg/20240111_094052-1.jpg)
+[![](/media/archive/2024/e0168152ca12d52cd552d7ff.webp)](https://www.freelug.org/IMG/jpg/20240111_094052-1.jpg)
 
 _Paramétrage du sous-programme_  
 La forme du sous-programme est spécifiée dans le haut de l’écran. Exemple :  
 Instruction de couleur verte. Le crayon sur la droite donne accès à la fenêtre de paramétrage.
 
-[![](/media/archive/c5b0085a0ed4f5fc8ee1d287.jpg)](https://www.freelug.org/IMG/jpg/20240111_094052-2.jpg)
+[![](/media/archive/2024/c5b0085a0ed4f5fc8ee1d287.webp)](https://www.freelug.org/IMG/jpg/20240111_094052-2.jpg)
 
 Le sous-programme peut prendre 3 formes :
 
-[![](/media/archive/e06ea84d785494fa1f8a3f4e.jpg)](https://www.freelug.org/IMG/jpg/20240111_094052.jpg)
+[![](/media/archive/2024/e06ea84d785494fa1f8a3f4e.webp)](https://www.freelug.org/IMG/jpg/20240111_094052.jpg)
 
 Une fois sélectionné, il n’est pas possible de changer la forme du sous-programme. Seule la couleur peut être modifiée.  
 Pour plus d’information, consulter les exemples.
 
 **La palette turquoise / bloc widget**
 
-[![](/media/archive/a10b647f5f0721f7e9f615e9.jpg)](https://www.freelug.org/IMG/jpg/20240111_094057.jpg)
+[![](/media/archive/2024/a10b647f5f0721f7e9f615e9.webp)](https://www.freelug.org/IMG/jpg/20240111_094057.jpg)
 
 _Mode pads_  
 Ce mode permet de créer une télécommande à partir de 3 types de boutons et des arrière-plans :
 
-![](/media/archive/e21d14c52c2b9106e214d394.jpg)
+![](/media/archive/2024/e21d14c52c2b9106e214d394.webp)
 
-[![](/media/archive/1eed25cd33c13579efa7e2cc.jpg)](https://www.freelug.org/IMG/jpg/20240111_094107-1.jpg)
+[![](/media/archive/2024/1eed25cd33c13579efa7e2cc.webp)](https://www.freelug.org/IMG/jpg/20240111_094107-1.jpg)
 
-[![](/media/archive/ef2ebfb23c251ad36103fd88.jpg)](https://www.freelug.org/IMG/jpg/20240111_094107.jpg)
+[![](/media/archive/2024/ef2ebfb23c251ad36103fd88.webp)](https://www.freelug.org/IMG/jpg/20240111_094107.jpg)
 
 **Exemple 1**  
 Le programme suivant lance le moteur dans un sens pour un temps donné puis fait une pause et retourne à sa position de départ  
 Ce type de programme a été réalisé pour un train qui fait des aller-retours sur une voie unique et patiente en gare quelques secondes avant de repartir dans l’autre sens.
 
-![](/media/archive/4abc382ce4b5edbcf31ca8ec.jpg)
+![](/media/archive/2024/4abc382ce4b5edbcf31ca8ec.webp)
 
 _Décryptage :_
 
-[![](/media/archive/c782e44d0401f2ef062a753e.jpg)](https://www.freelug.org/IMG/jpg/20240111_094113.jpg)
+[![](/media/archive/2024/c782e44d0401f2ef062a753e.webp)](https://www.freelug.org/IMG/jpg/20240111_094113.jpg)
 
 **Exemple 2**  
 Le programme suivant se lance à l’appuie sur le bouton vert. Ensuite, le moteur est commandé par un variateur si le bouton rouge n’est pas actif.  
 Ce type de programme a été réalisé pour commander un train via un tableau de bord
 
-[![](/media/archive/df4b51df051a119e616d5f53.jpg)](https://www.freelug.org/IMG/jpg/20240111_094115-1.jpg)
+[![](/media/archive/2024/df4b51df051a119e616d5f53.webp)](https://www.freelug.org/IMG/jpg/20240111_094115-1.jpg)
 
 _Décryptage :_
 
-[![](/media/archive/7fa8fa77e7a4728fe7e25176.jpg)](https://www.freelug.org/IMG/jpg/20240111_094115.jpg)
+[![](/media/archive/2024/7fa8fa77e7a4728fe7e25176.webp)](https://www.freelug.org/IMG/jpg/20240111_094115.jpg)
 
 **Exemple 3**  
 Ce programme a été réalisé pour un [GBB](/articles/le-grand-bidule-a-balles/) qui contient un train qui fait des aller-retours sur une voie unique et patiente en gare pour le chargement avant de repartir dans l’autre sens. Il utilise le capteur de couleur / distance pour localiser le train sur la voie.
 
-![](/media/archive/7625005ceba11e5ffd2fa158.jpg)
+![](/media/archive/2024/7625005ceba11e5ffd2fa158.webp)
 
 Le programme contient 2 autres « Contrôle programme principal » pour les couleurs rouge et bleu. Ils ne sont pas détaillés ici, ils sont sur le même principe que le vert.
 
-[![](/media/archive/90ed9bb5a872b205c7d42095.jpg)](https://www.freelug.org/IMG/jpg/20240111_094123-1.jpg)
+[![](/media/archive/2024/90ed9bb5a872b205c7d42095.webp)](https://www.freelug.org/IMG/jpg/20240111_094123-1.jpg)
 
 _Décryptage sous-programme 4 :_
 
-[![](/media/archive/d8802a5ff7ac50d330b34033.jpg)](https://www.freelug.org/IMG/jpg/20240111_094123-2.jpg)
+[![](/media/archive/2024/d8802a5ff7ac50d330b34033.webp)](https://www.freelug.org/IMG/jpg/20240111_094123-2.jpg)
 
 _Décryptage programme principal :_
 
-[![](/media/archive/adc3bee203800fa567c7af70.jpg)](https://www.freelug.org/IMG/jpg/20240111_100432.jpg)
+[![](/media/archive/2024/adc3bee203800fa567c7af70.webp)](https://www.freelug.org/IMG/jpg/20240111_100432.jpg)
 
 L’avantage de mettre la vitesse dans une variable est qu’elle est facile et rapide à changer et sur tout le programme.
 
 _Décryptage Contrôle programme principal « vert » :_
 
-[![](/media/archive/d8802a5ff7ac50d330b34033.jpg)](https://www.freelug.org/IMG/jpg/20240111_094123-2.jpg)
+[![](/media/archive/2024/d8802a5ff7ac50d330b34033.webp)](https://www.freelug.org/IMG/jpg/20240111_094123-2.jpg)

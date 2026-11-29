@@ -24,15 +24,15 @@ Pour arranger nos exposants qui arrivent de loin et pour être plus tôt sur pla
 
 Nous pourrons donc être à la salle vers 10h, ce qui nous donne encore 3h de préparations. Ce qui n’est pas un mal car nous devons tout installer. Seuls les arbres ont été construits chez nous, tout l’aménagement du diorama de la lune d’Endor sera installé sur place. Cette manière de construire nous permet d’improviser de très belles scènes tout en renouvelant nos constructions.
 
-![](/media/archive/c44cb8d185656bc273774ce8.jpg)
+![](/media/archive/2013/c44cb8d185656bc273774ce8.webp)
 
 Nous avons cette année un stand beaucoup plus grand que les fois précédentes. Il y a les habituelles sculptures prêtées par LEGO France, avec cette année un R2D2 et un mini Dark Vador puis des tables pour les exposants avec une représentation de la gamme LEGO SW sortie en 1999, puis la lune d’Endor qui est un diorama commun et quelques scènes de film connues.
 
-![](/media/archive/ba2bda8f9bb6b7ecd5139f87.jpg)
+![](/media/archive/2013/ba2bda8f9bb6b7ecd5139f87.webp)
 
 Mais ce qui nous attendait sur le stand, c’est aussi une grande estrade, juste en face de nos tables qui allait permettre aux enfants de tout âge de construire un Yoda géant, de plus de 24 000 briques. Ce fut une vraie attraction supplémentaire, occupant les adultes et les enfants. Nous avons été mis à contribution pour aider à ce montage hors norme, mais il n’y a pas eu besoin de gros moyens pour nous convaincre ! Le Yoda a été monté deux fois, une fois le samedi et une fois le dimanche. Certains enfants participaient même aux deux, montage et démontage. Ce fut un réel succès, en plus de nos constructions. Le Yoda, une fois assemblé s’est vu affublé de sourcils et cigare pour la première fois, puis de boucles d’oreilles et d’une crête pour la deuxième...
 
-![](/media/archive/0da078684e2637763bdb0356.jpg)
+![](/media/archive/2013/0da078684e2637763bdb0356.webp)
 
 Encore un bon moment de passé pour cette convention, entre les exposants toujours aussi joyeux et tous les visiteurs, Yannick, Jean-Alain et tous ceux que j’oublie.
 
@@ -48,7 +48,7 @@ _Rémi_
 
 Toujours aussi funky de venir exposer à Cusset !
 
-[![](/media/archive/c5c434bb1cf33efe2de29e3d.jpg)](https://www.freelug.org/IMG/jpg/2013-04-27-341.jpg)
+[![](/media/archive/2013/c5c434bb1cf33efe2de29e3d.webp)](https://www.freelug.org/IMG/jpg/2013-04-27-341.jpg)
 
 **Ah ! C’est le rallye d’Endor aujourd’hui !**
 
@@ -68,7 +68,7 @@ Pour ce qui est du reste de l’expo, encore beaucoup de chose à voir... Et le 
 
 Alors oui, je signe pour la 16e édition !!
 
-![](/media/archive/087bba314b747c5d121c3645.jpg)
+![](/media/archive/2013/087bba314b747c5d121c3645.webp)
 
 _Pierre / Pierrolego_
 
@@ -84,7 +84,7 @@ Pour l’installation du diorama, j’ai pu apprendre des techniques de construc
 
 Merci à Séverine et Jérôme pour l’accueil du samedi soir, et les repas à l’expo. Merci à Xavier pour les avant-premières de son film spatial, et Merci à tous pour la bonne humeur, l’ambiance, les connaissances sur les modèles.
 
-![](/media/archive/d7f836920b63269e31a6a994.jpg)
+![](/media/archive/2013/d7f836920b63269e31a6a994.webp)
 
 _Danielle / Mamy Danny_
 
@@ -92,7 +92,7 @@ _Danielle / Mamy Danny_
 
 Deuxième participation à Cusset pour moi. J’aime bien cette exposition car les thèmes représentés ne sont pas ceux que je pratique habituellement (SF). Cette année, nous avons eu l’animation ’construction du Yoda’ avec de jeunes participants très motivés. Sans oublier les statues prêtées par LEGO (Dark Vador et R2-D2 cette année) qui attirent toujours autant... Mais surtout, il y avait notre diorama d’Endor "mémorable" :D, et la collection des premiers modèles Star Wars de Mamy Danny. On fait quoi l’année prochaine ?
 
-![](/media/archive/21a1393086231faf8116a350.jpg)
+![](/media/archive/2013/21a1393086231faf8116a350.webp)
 
 _Laurent_
 

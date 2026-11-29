@@ -19,7 +19,7 @@ source_url: "https://www.freelug.org/spip.php?article1330"
 
 Un bon moment entre AFOLs, avec les fans de StarWars, qui s’est déroulé les 30 avril et 1er mai 2011.
 
-![](/media/archive/dda0d9f0d7ba8e9519eee501.jpg)
+![](/media/archive/2011/dda0d9f0d7ba8e9519eee501.webp)
 
 **Les 6 fans of SW**
 
@@ -27,7 +27,7 @@ Invité par Jérôme, j’ai décidé de participer à l’exposition, après ê
 
 Ayant arrêté de collectionner les LEGO Star Wars depuis plusieurs années, je ne savais pas ce que j’allais exposer et c’est en discutant avec les autres que l’idée est venue de changer de thème. Pourquoi pas du Stargate ? La décision est prise rapidement, avec deux éléments séparés : le SGC d’un côté, une planète visitée de l’autre.
 
-![](/media/archive/889e2d0fd00e7a46ad7e8cd9.jpg)
+![](/media/archive/2011/889e2d0fd00e7a46ad7e8cd9.webp)
 
 C’est ainsi que j’ai amené les deux portes (pour qu’elles soient identiques au moins à l’avant), ainsi que la partie de la planète autour de la porte (ruines antiques) adaptée au dernier moment pour le chemin... Ce thème Stargate m’a beaucoup plu, je le représenterai certainement !
 
@@ -55,7 +55,7 @@ Je commence à être un habitué de Cusset, on retrouve chaque année de nombreu
 
 Personnellement, j’ai exposé avec David pour sa première une petite bataille Clone Wars. Comme d’habitude la seule limite, c’est la place. Avec nos petits délires, on crée nos mini scènes qui plaisent beaucoup.
 
-![](/media/archive/660bd6682042452dbfa6b374.jpg)
+![](/media/archive/2011/660bd6682042452dbfa6b374.webp)
 
 Du coté Stargate, les dioramas étaient très réussis sauf un bémol. Un porte des étoiles a un vortex mais apparemment en LEGO on s’en passe :p.
 
@@ -75,7 +75,7 @@ Encore une "Génération" de passée !
 
 Les héritiers se sont encore une fois mis en 4 pour nous laisser une place d’exposition sur laquelle nous avons pu présenter au public le fruit de notre imagination.
 
-![](/media/archive/9eb608b289f96daaa885507c.jpg)
+![](/media/archive/2011/9eb608b289f96daaa885507c.webp)
 
 Cela faisait plusieurs années (depuis "Génération Star-Wars 2008" si je ne me trompe pas) que nous avions eu l’idée de présenter des créations autour de Stargate.
 
@@ -97,7 +97,7 @@ Encore une édition fort sympathique... Cette année nous avons mis l’univers 
 
 Pour ma part, j’ai essayé de faire une reproduction du SGC, soit la base des unités Stargate. Après plusieurs essais, il en est ressorti que le plus simple était de faire uniquement la salle de la porte avec quelques couloirs et quelques pièces. Laurent les a complétés d’accessoires pour les labos de Carter et Jackson.
 
-![](/media/archive/b23b89e60ac00902b843c22b.jpg)
+![](/media/archive/2011/b23b89e60ac00902b843c22b.webp)
 
 Un bravo à David pour sa première... je crois qu’on a réussi, il reviendra !
 

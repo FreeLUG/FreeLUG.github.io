@@ -30,7 +30,7 @@ Quatorze fans étaient attendus pour déguster un repas délicieux, écouter de 
 
 C’est avec joie et un peu d’angoisse, tout de même, que j’attendais les derniers arrivants à ce grand restaurant indien. C’était facile à trouver, puisque situé en bordure de voie express. De plus, un spot d’une portée d’au moins 500m marque l’endroit. L’Indian Saloon se voit de loin !
 
-![](/media/archive/7c1df558f847d796ab4ceb2d.jpg)
+![](/media/archive/2010/7c1df558f847d796ab4ceb2d.webp)
 
 **Photo de notre "petit" groupe qui attend les plats, sans s’impatienter.**
 
@@ -38,7 +38,7 @@ Une fois que tout le monde a pu être installé autour de la grande table, nous 
 
 Il y avait un petit concours de MOC, sans prétention à lot, mais juste pour s’amuser. Nous avons découvert de très belles réalisations, même si la base était très petite.
 
-![](/media/archive/6fceacbf89f34736b224655d.jpg)
+![](/media/archive/2010/6fceacbf89f34736b224655d.webp)
 
 **Quelques jolies MOC étaient sur la table....**
 
@@ -129,15 +129,15 @@ Pas de long discours pour ce soir.
 
 Une bande de gens "un peu bizarre"
 
-![](/media/archive/3371bfe02aaa8aa0a9ba79dc.jpg)
+![](/media/archive/2010/3371bfe02aaa8aa0a9ba79dc.webp)
 
 Pardon, c’est pas la bonne photo. Je disais donc : une bande de gens "un peu bizarre" se sont donnés rendez-vous à l’Indian Saloon
 
-![](/media/archive/615a1064f7b034565bccbdc7.jpg)
+![](/media/archive/2010/615a1064f7b034565bccbdc7.webp)
 
 même que l’ambassadeur est venu avec sa voiture chargée de Ferrero Rocher
 
-![](/media/archive/db51ffd7786c01910abe096c.jpg)
+![](/media/archive/2010/db51ffd7786c01910abe096c.webp)
 
 Cool.
 

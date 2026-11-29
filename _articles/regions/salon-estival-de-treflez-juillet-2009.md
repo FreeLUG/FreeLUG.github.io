@@ -17,7 +17,7 @@ A cette occasion, des maquettistes indépendants, quelques grands clubs de la ma
 
 Malgré une fréquentation honorable (350 visiteurs), le plateau concocté par les organisateurs était très varié : trains HO, maquettes de bateaux, d’avions, commerçants de l’Aisne, Allemands, et votre dévoué serviteur qui a présenté deux dioramas sur une surface d’1.50m de long : barge animée et un nouveau port qui prendra place dans mon grand réseau.
 
-![](/media/archive/d85965c6712157ef68a4f83c.jpg)
+![](/media/archive/2009/d85965c6712157ef68a4f83c.webp)
 
 Bien évidemment, le public a vivement apprécié mes réalisations surtout le bateau qui bouge. Des questions m’ont été posées au sujet des pièces détachées LEGO en particulier (bricklink).
 

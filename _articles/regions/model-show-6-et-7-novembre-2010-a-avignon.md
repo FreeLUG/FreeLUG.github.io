@@ -30,6 +30,6 @@ Il est possible d’installer dès le vendredi de 10h à 19h. Le rangement se fe
 
 Nous nous ferons un plaisir de présenter notre passion et de discuter avec vous.
 
-![](/media/archive/dc9f2db3b18b2f8b4532b5ce.jpg)
+![](/media/archive/2010/dc9f2db3b18b2f8b4532b5ce.webp)
 
 **Affiche de l’exposition**

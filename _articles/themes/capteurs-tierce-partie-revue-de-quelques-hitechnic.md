@@ -16,7 +16,7 @@ Revue du capteur de proximité à infrarouge, d’un capteur accéléromètre +/
 
 [HiTechnic](http://www.hitechnic.com/) fabrique une gamme de capteurs compatibles avec la gamme LEGO de robotique MINDSTORMS NXT. La majorité des capteurs HiTechnic sont certifiés par LEGO, ce qui assure les standards de qualité et de sécurité.
 
-![](/media/archive/099de30592514480a8c46c8f.gif)
+![](/media/archive/2009/099de30592514480a8c46c8f.gif)
 
 LEGO garantie en les certifiant que les capteurs fabriqués par HiTechnic sont :
 
@@ -27,7 +27,7 @@ LEGO garantie en les certifiant que les capteurs fabriqués par HiTechnic sont 
 
 Les procédures pour accéder aux données de ces capteurs sont directement incluses dans la dernière version de Bricxcc. Pour les utiliser, il vous faudra un PC avec [Brixcc](http://bricxcc.sourceforge.net/), [NBC/NXC](http://bricxcc.sourceforge.net/nbc/), et un NXT avec le « [enhanced firmware by John Hansen](http://bricxcc.sourceforge.net/lms_arm_jch.zip) »
 
-![](/media/archive/37a7dcbe70f9f611601db355.jpg)
+![](/media/archive/2009/37a7dcbe70f9f611601db355.webp)
 
 **Capteurs Mindstorms**
 
@@ -37,7 +37,7 @@ Capteurs hitechnic et LEGO NXT1.0
 
 Ce capteur détecte précisément la proximité d’objets. L’EOPD (ou Electro Optical Proximity Detector) utilise une source lumineuse interne pour détecter la présence d’un objet, et déterminer la distance entre l’objet et le capteur. En générant sa propre source de lumière (et en la modulant), le capteur est capable de filtrer les intensités lumineuses externes. En passant ainsi d’un environnement lumineux à un environnement sombre, ou au travers d’ombres, le capteur EOPD compense automatiquement et ne retourne que la valeur issue de la mesure de sa source propre. Les cibles peuvent être détectées précisément de 2 cm jusqu’à 20cm, et les mesures dépendent essentiellement de la taille et de la forme de l’objet détecté, ainsi que de son état de surface (plus ou moins réfléchissant).
 
-![](/media/archive/5706e509ac674e8e2ba804d8.jpg)
+![](/media/archive/2009/5706e509ac674e8e2ba804d8.webp)
 
 Ce capteur peut être utilisé comme un capteur de lumière standard, dont on peut activer ou désactiver la source de lumière, selon les besoins. Comme pour ce dernier, désactiver la source de lumière interne influe directement sur la distance mesurable. Cela n’a vraiment de sens que lors de mesure de type pourcentage, car même lors de mesures "long range", la résolution est bonne à courte distance.
 
@@ -56,7 +56,7 @@ Le capteur accéléromètre contient un composant capable de mesurer l’accél�
 
 La gamme de mesure de l’accélération est de -2g à +2g, avec une résolution de 200 incréments par g, et un rafraichissement de la mesure de 100 Hz (soit 100 mesures par seconde).
 
-![](/media/archive/2b46246dd5511e7e4012c26a.jpg)
+![](/media/archive/2009/2b46246dd5511e7e4012c26a.webp)
 
 Ce capteur peut aussi être utilisé comme capteur de position, en statique, car alors il mesure l’accélération de la gravité, et donc par déduction, la position du mobile.
 
@@ -88,7 +88,7 @@ Des procédures sont déjà disponibles dans Bricxcc pour utiliser le capteur.
 
 Le capteur Magnétomètre contient un composant capable de mesurer la composante du champ magnétique terrestre, et de calculer l’azimut, où angle entre la direction du capteur, et celle du nord magnétique. Cette mesure est effectuée 100 fois par seconde, et arrondie au degré près.
 
-![](/media/archive/05d79fc5926169d9c0e40b33.jpg)
+![](/media/archive/2009/05d79fc5926169d9c0e40b33.webp)
 
 Ce capteur utilise l’interface I2C du NXT. Pour le tester, Il faut un firmware minimum 1.03, et connectez le capteur sur l’entrée 2, puis sélectionnez dans le menu "View > Ultrasonic cm > Port 2". Tenez le capteur dans votre main, comme un pistolet, puis faites pivoter votre main de gauche à droite, doucement. La valeur devrait passer de 0 à 179, c’est azimut2. Doublez cette valeur, et vous aurez une bonne idée de l’azimut (à + ou - 1, cf infra).
 
@@ -114,7 +114,7 @@ Des procédures sont déjà disponibles dans Bricxcc pour utiliser le capteur.
 
 Le capteur de couleur utilise une led blanche pour illuminer la cible, et analyser les composantes de la lumière reflétée à l’aide d’un phototransistor. Cela lui permet ensuite de calculer l’index de la couleur, selon le diagramme suivant :
 
-![](/media/archive/5d806eec107616ece26433a5.jpg)
+![](/media/archive/2009/5d806eec107616ece26433a5.webp)
 
 Ce capteur utilise l’interface I2C du NXT. Les composantes de la couleur sont calculées 100 fois par secondes.
 

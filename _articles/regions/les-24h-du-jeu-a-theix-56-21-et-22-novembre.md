@@ -24,4 +24,4 @@ Entrée libre,
 
 Alors, de Bretagne ou d’ailleurs, venez nombreux, on compte sur vous.
 
-![](/media/archive/7160d7d6ab47de37c8f47d4e.jpg)
+![](/media/archive/2009/7160d7d6ab47de37c8f47d4e.jpg)

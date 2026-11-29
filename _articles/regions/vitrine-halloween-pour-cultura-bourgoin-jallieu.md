@@ -15,11 +15,11 @@ Dans le cadre du partenariat mis en place pour la [BRIQU’Expo Diemoz](http://c
 
 La réalisation d’une vitrine à la taille standard des vitrines Lego n’est pas un exercice facile lorsqu’on est habitué à construire des dioramas à exposer, pour lesquels la taille est rarement la contrainte principale.
 
-![](/media/archive/80558f94ec0a109289d80746.jpg)
+![](/media/archive/2014/80558f94ec0a109289d80746.webp)
 
 **Construction du diorama**
 
-![](/media/archive/0fd2ce2bbbdab5e4b9caea00.jpg)
+![](/media/archive/2014/0fd2ce2bbbdab5e4b9caea00.webp)
 
 **Construction du diorama**
 
@@ -27,23 +27,23 @@ Il faut réussir à faire une scène assez petite mais suffisamment intéressant
 
 Quelques photos du diorama avant d’être mis en vitrine :
 
-![](/media/archive/d026ffef57b95203223877c3.jpg)
+![](/media/archive/2014/d026ffef57b95203223877c3.webp)
 
 **L’attaque des Zombies**
 
 Pour cette vitrine, je suis parti sur une mise en scène d’une intervention des Ghostbusters, avec fantômes et zombies. Et comme la vitrine était mise en place au moment de la sortie du nouveau film Tortues Ninja, j’ai ajouté le repaire des tortues dans les égouts.
 
-![](/media/archive/e676037679598744b7bee574.jpg)
+![](/media/archive/2014/e676037679598744b7bee574.webp)
 
 **Le Diorama**
 
-![](/media/archive/9f02244fcd45cee6190b6463.jpg)
+![](/media/archive/2014/9f02244fcd45cee6190b6463.webp)
 
 **Le Diorama**
 
 Une fois le diorama terminé, il a fallu le faire rentrer non sans mal dans la vitrine, pour au final donner ceci :
 
-![](/media/archive/4c9a734b569522bc93bc3b88.jpg)
+![](/media/archive/2014/4c9a734b569522bc93bc3b88.webp)
 
 **Vitrine dans le magasin**
 

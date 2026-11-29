@@ -38,7 +38,7 @@ Mes trains ont circulé sur leur réseau, surtout ma locomotive autrichienne.
 
 En conclusion, merci à Vincent, Ludo, Peter, Jean-Marc, Patrick, Serge, Eric de m’avoir reçu chez eux, je reviendrai dans le cadre d’un week-end club BeLUG.
 
-![](/media/archive/3b8eefd31c5e9033fa11346c.jpg)
+![](/media/archive/2009/3b8eefd31c5e9033fa11346c.webp)
 
 Puis vient le retour avec un crochet par Saint-Lô où j’ai revu la famille EURY pour déposer les pièces de FreeLUG et notices.
 

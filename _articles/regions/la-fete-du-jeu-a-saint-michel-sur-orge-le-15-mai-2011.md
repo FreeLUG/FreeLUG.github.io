@@ -26,7 +26,7 @@ C’était une première pour nous la manifestation était totalement en plein a
 
 Arrivés vers 09H00, nous avons commencé le montage, nous étions opérationnels à l’heure prévue 13h30.
 
-![](/media/archive/1253ad508068873b53757f94.jpg)
+![](/media/archive/2011/1253ad508068873b53757f94.webp)
 
 Comme toujours avec ce type d’activité, le démarrage est un peu dur, mais grâce aux bénévoles qui nous ont aidé à aller chercher des enfants et leur expliquer le montage, de temps en temps les 4 places que nous avions prévues étaient insuffisantes, par moment nous avions 7 personnes montant en même temps.
 
@@ -34,7 +34,7 @@ Nous avions aussi la concurrence d’autres activité : murs d’escalade, stru
 
 Les enfants ont réussi à finir la fusée vers 18H15 (fin de la manifestation à 19H00), une adresse internet a été donnée pour pouvoir voir le [résultat final](http://photos.freelug.org/main.php/v/gmifr/FUSEE/STMichel2011/) :
 
-![](/media/archive/9ee592b66198dc0f7ec80e0e.jpg)
+![](/media/archive/2011/9ee592b66198dc0f7ec80e0e.webp)
 
 La tente était juste assez haute ;-)
 

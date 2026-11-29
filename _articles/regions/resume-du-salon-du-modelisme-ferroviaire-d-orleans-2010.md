@@ -44,19 +44,19 @@ Pour cette récente édition nous avons eu le plaisir de voir défiler 10500 vis
 
 Le Corner Café et les blocks de cette série collent parfaitement au thème du film Blade Runner. Donc, après quelques customisations, dont l’ajout de tuyaux, clims, et panneaux publicitaires, ils ont pris place sur une esplanade haute d’une vingtaine de briques.
 
-[![](/media/archive/3658a9ebc977b8ebc208f3f1.jpg)](https://www.freelug.org/IMG/jpg/corner.jpg)
+[![](/media/archive/2011/3658a9ebc977b8ebc208f3f1.webp)](https://www.freelug.org/IMG/jpg/corner.jpg)
 
 **Corner Café**
 
 Un grand écran intégré dans un immeuble de bureaux diffusait des images du film, et des vidéos LEGO.
 
-[![](/media/archive/a74ff4c1062932e1c96b51b9.jpg)](https://www.freelug.org/IMG/jpg/ecran.jpg)
+[![](/media/archive/2011/a74ff4c1062932e1c96b51b9.webp)](https://www.freelug.org/IMG/jpg/ecran.jpg)
 
 **Ecran Géant**
 
 Le Grand Emporium a été transformé en armurerie, car il faut bien se défendre dans ce monde de brutes ! :) L’occasion aussi de présenter les armes fraîchement arrivées de brickarms et brickforge.
 
-[![](/media/archive/bf04aed2b17bd96c3352462c.jpg)](https://www.freelug.org/IMG/jpg/armurerie-2.jpg)
+[![](/media/archive/2011/bf04aed2b17bd96c3352462c.webp)](https://www.freelug.org/IMG/jpg/armurerie-2.jpg)
 
 **Armurerie**
 
@@ -73,7 +73,7 @@ Cette machine a réellement existé, et circulait en Suisse. L’électricité s
 
 L’envie de faire cette loco lui est venue lors de la précédente édition de cette exposition, lorsqu’elle a vu ce modèle réalisé en Meccano...
 
-[![](/media/archive/f5c878eb800932deb241afe7.jpg)](https://www.freelug.org/IMG/jpg/loco-2.jpg)
+[![](/media/archive/2011/f5c878eb800932deb241afe7.webp)](https://www.freelug.org/IMG/jpg/loco-2.jpg)
 
 **Vapeur Electrique**
 
@@ -86,11 +86,11 @@ Malheureusement, elle n’a pas circulé, car elle n’était pas équipée en D
 De mon côté, la vallée engloutie représentait les rues du centre ville du Havre, reconstruit après-guerre par Perret.  
 Un camp de réfugiés a pris place sur les toits, et des épaves de voitures ainsi que des sous-marins et des bestioles de la gamme Atlantis se promenant dans les rues.
 
-[![](/media/archive/06a399a1337a95b20982d922.jpg)](https://www.freelug.org/IMG/jpg/camp.jpg)
+[![](/media/archive/2011/06a399a1337a95b20982d922.webp)](https://www.freelug.org/IMG/jpg/camp.jpg)
 
 **Campement**
 
-[![](/media/archive/8f4d893d3a90b7327d8ff046.jpg)](https://www.freelug.org/IMG/jpg/sousmarin.jpg)
+[![](/media/archive/2011/8f4d893d3a90b7327d8ff046.webp)](https://www.freelug.org/IMG/jpg/sousmarin.jpg)
 
 **Sous-Marin**
 
@@ -108,7 +108,7 @@ _Pont Sébastien_
 Le thème proposé pour le diorama de 2010 est le film "BLADE RUNNER", film assez futuriste pour son époque.  
 A Orléans, le dernier pont construit en 2000 est le [pont de l’Europe](http://fr.wikipedia.org/wiki/Pont_de_l%27Europe_%28Orl%C3%A9ans%29) avec 2 points assez difficiles : l’arche excentrée et inclinée, et le tablier posé sur 2 tripodes dont chacun a un pied dans l’alignement de l’arche. Une fois l’idée lancée, reste de plus difficile : reproduire le pont en LEGO. Le plus compliqué fut de reproduire l’arche pour avoir une bonne forme et une bonne dimension par rapport au reste du pont. Enfin le challenge était assez ambitieux d’autant plus que les rames de trains, le tablier devait être assez rigide pour supporter le poids. Résultat :
 
-![](/media/archive/29b420d53830cc623f1da87c.jpg)
+![](/media/archive/2011/29b420d53830cc623f1da87c.webp)
 
 **Pont de l’Europe**
 
@@ -123,7 +123,7 @@ Pour cette sortie de la Grande roue, il a fallu penser les plaies d’un acciden
 
 Cette expo a aussi mis au monde un ensemble de deux gares aériennes accueillant tour à tour deux vaisseaux navettes.
 
-![](/media/archive/86c43e2e4875840e1d799eff.jpg)
+![](/media/archive/2011/86c43e2e4875840e1d799eff.webp)
 
 **Roue + Gare Aérienne bleue**
 
@@ -137,9 +137,9 @@ A très bientôt !
 
 Comme j’avais dit à Philippe que je n’aurais surement pas beaucoup de temps il ma confié une petite partie... Une façade pour masquer la zone de triage... de plus de 7 mètres de long ! Me serais-je fais avoir ? ;-)
 
-[![](/media/archive/6011459f080382b6714249ee.jpg)](https://www.freelug.org/IMG/jpg/101106-LG-ORLEANS-71.jpg)
+[![](/media/archive/2011/6011459f080382b6714249ee.webp)](https://www.freelug.org/IMG/jpg/101106-LG-ORLEANS-71.jpg)
 
-[![](/media/archive/225d54b15c8167b6b559e283.jpg)](https://www.freelug.org/IMG/jpg/101106-LG-ORLEANS-59.jpg)
+[![](/media/archive/2011/225d54b15c8167b6b559e283.webp)](https://www.freelug.org/IMG/jpg/101106-LG-ORLEANS-59.jpg)
 
 Au moins cela ne prenait pas trop de place dans la voiture et j’ai pu emmener des briques pour essayer de finir. Et du matériel de bricolage pour les ajustements de tables.  
 Merci à Daniel d’avoir réparé un de mes oublis, un plateau de table, pour que le monorail de Denis puisse rouler.
@@ -149,7 +149,7 @@ Exemple : ils sont pas trop mal mes tunnels mais avec une montagne derrière ce
 
 J’ai aussi pris ma nouvelle tour "FreeLUG" reconstruite car l’ancienne avait subit un accident chez mon père.
 
-[![](/media/archive/3f889e6d750f97664ec1ce47.jpg)](https://www.freelug.org/IMG/jpg/101106-LG-ORLEANS-53.jpg)
+[![](/media/archive/2011/3f889e6d750f97664ec1ce47.webp)](https://www.freelug.org/IMG/jpg/101106-LG-ORLEANS-53.jpg)
 
 Maintenant les lettres sont amovibles, ce qui a permis d’écrire Orléans à la place de Kidexpo. Merci à ce qui ont positionné les lettres, presque 2 fois, car j’avais compté une lettre de plus au nom "Orléans" et décalé la position des lettres.
 
@@ -161,7 +161,7 @@ Encore une fois nous nous sommes bien amusés et c’est toujours une admiration
 
 Sans surprise, je me suis chargé de faire rouler les trains pendant le week-end de l’exposition. Tous équipés en [DCC](/articles/integrer-un-module-dcc-dans-un-moteur-9v-lego/) (digital command control), cela permet de faire rouler plusieurs trains sur la même voie, en les pilotant individuellement. Le réseau était équipé de trois boucles indépendantes reconfigurables. Avec l’assistance de l’ordinateur qui [pilotait les aiguillages](/articles/automatiser-les-aiguillages-9v/), ce fut littéralement un jeu d’enfant. Quoi de plus naturel pour du LEGO :) Moyennant seulement un peu d’attention, cela permettait de faire circuler quatre rames simultanément sans collisions.
 
-[![](/media/archive/b2362761ba7d4a5ca2d3cb03.png)](https://www.freelug.org/IMG/png/PlanReseauFreelugAMFC2010.png)
+[![](/media/archive/2011/b2362761ba7d4a5ca2d3cb03.png)](https://www.freelug.org/IMG/png/PlanReseauFreelugAMFC2010.png)
 
 **plan du réseau Orléans 2010**
 
@@ -175,7 +175,7 @@ Merci à tous !
 
 Philippe.
 
-[![](/media/archive/d0a72a6537c1948f1b54c342.jpg)](https://www.freelug.org/IMG/jpg/groupe-2.jpg)
+[![](/media/archive/2011/d0a72a6537c1948f1b54c342.webp)](https://www.freelug.org/IMG/jpg/groupe-2.jpg)
 
 **Une partie des exposants, certains étant en vadrouille...**
 

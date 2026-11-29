@@ -12,7 +12,7 @@ source_url: "https://www.freelug.org/spip.php?article1180"
 
 L’association Festi’briques organise sa troisième exposition **100% LEGO** les samedi 27 et dimanche 28 novembre 2010 à Beaune.
 
-![](/media/archive/e95675bff45a8bcf65fec309.jpg)
+![](/media/archive/2010/e95675bff45a8bcf65fec309.webp)
 
 Vous pourrez y découvrir divers thèmes LEGO.
 
@@ -34,6 +34,6 @@ _Entrée :_
 
 FreeLUG organise une session [Crash Test](/articles/le-crash-test/) le samedi après-midi.
 
-![](/media/archive/a0df538c7b7796eae0723be1.jpg)
+![](/media/archive/2010/a0df538c7b7796eae0723be1.webp)
 
 [Résumé de l’édition janvier 2010](/articles/beaune-2010-deuxieme-festibriques/)

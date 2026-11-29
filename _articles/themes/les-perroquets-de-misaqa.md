@@ -23,23 +23,23 @@ MisaQa, à ma connaissance [^2], ne fournit pas de notice de montage de ses mod
 
 Nous allons donc monter un des aras [^4] de MisaQa. Voici tout d’abord les pièces dont vous aurez besoins :
 
-![](/media/archive/0fca989134bf03f2b716cd12.jpg)
+![](/media/archive/2006/0fca989134bf03f2b716cd12.webp)
 
 Le corps est principalement rouge :
 
-![](/media/archive/a0f2da3fefbe999173ab013e.jpg)
+![](/media/archive/2006/a0f2da3fefbe999173ab013e.webp)
 
 On rajoute le bec et les ailes,
 
-![](/media/archive/cf7c574721a94a559968a0bf.jpg)
+![](/media/archive/2006/cf7c574721a94a559968a0bf.webp)
 
 En même temps que l’on ajoute la queue, on en profite pour remplumer un peu le dos :
 
-![](/media/archive/56853b71cfff83450800e092.jpg)
+![](/media/archive/2006/56853b71cfff83450800e092.webp)
 
 Et voila le perroquet de MisaQa placé sur son perchoir
 
-![](/media/archive/1535df1c95b802bbf4510edc.jpg)
+![](/media/archive/2006/1535df1c95b802bbf4510edc.webp)
 
 Comme vous l’avez vu dans sa galerie, MisaQa à choisi d’autres couleurs et postures. Vous retrouverez les notices de montages pour ces modèles dans la partie adhérent du site FreeLUG.
 

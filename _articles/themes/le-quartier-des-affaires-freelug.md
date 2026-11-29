@@ -18,7 +18,7 @@ Mais _Gelo m’a sauver_ avec plein de briques et autres fenêtres à empiler po
 
 Ainsi au début l’on fait ce que l’on peut en empilant toutes les briques de la boite à chaussures...
 
-![](/media/archive/e1af532fe4b2a0ad718d8de5.jpg)
+![](/media/archive/2012/e1af532fe4b2a0ad718d8de5.webp)
 
 **Ma première tour, en 1998. La j’ai mis toutes mes briques...**
 
@@ -26,7 +26,7 @@ Ma première tour, en 1998. La j’ai mis toutes mes briques...
 
 Quelques années plus tard, le stock grandissant et les rencontres AFOL aidant, les choses progressent :
 
-![](/media/archive/8ad26034253ea89dca03b6cc.jpg)
+![](/media/archive/2012/8ad26034253ea89dca03b6cc.webp)
 
 **Un petit début : St Etienne en 2005.**
 
@@ -34,7 +34,7 @@ Un petit début : St Etienne en 2005.
 
 Pour finir avec le premier quartier des affaires dans le Méga module RA pour [Orléans en 2008](/articles/resume-du-salon-du-modelisme-ferroviaire-d-orleans-2008/).
 
-![](/media/archive/7f998bbee974a4aec88910c9.jpg)
+![](/media/archive/2012/7f998bbee974a4aec88910c9.webp)
 
 Ce quartier est un déclic pour moi : car accueillant un building orphelin (le rouge et noir au premier plan sur la photo) le temps de cette exposition, je me suis dit mais pourquoi ne pas essayer de concevoir un quartier des affaires pour pouvoir y accueillir tout ceux qui veulent y construire.
 
@@ -42,15 +42,15 @@ Trois expositions suivantes permettent de valider l’idée avec à chaque fois 
 
 [Bourgoin 2009](/articles/resume-de-l-exposition-a-bourgoin-jallieu/)
 
-![](/media/archive/a645a167ea4fcd3d1af1c691.jpg)
+![](/media/archive/2012/a645a167ea4fcd3d1af1c691.webp)
 
 [Saint-Rambert 2009](/articles/une-lgv-lego-a-saint-rambert-xve-exposition-adimin/)
 
-![](/media/archive/0d32fecbd42eef6b1c846b94.jpg)
+![](/media/archive/2012/0d32fecbd42eef6b1c846b94.webp)
 
 [Fana’briques 2010](/articles/fana-briques-2010/)
 
-![](/media/archive/6a910b79860bb83beb0ef48d.jpg)
+![](/media/archive/2012/6a910b79860bb83beb0ef48d.webp)
 
 Et cela fonctionne mais pour l’instant nous sommes encore loin du [quartier de La Défense -](http://fr.wikipedia.org/wiki/La_D%C3%A9fense) avec ses 37 tours.
 
@@ -62,7 +62,7 @@ L’environnement général est du type de celui du quartier de La Défense : d
 
 Le principal avantage de ce premier principe est de pouvoir assez facilement rendre homogène l’ensemble via la dalle (non, on ne la cassera pas !).
 
-![](/media/archive/3ac26c86ebf25ed2cfa247ff.jpg)
+![](/media/archive/2012/3ac26c86ebf25ed2cfa247ff.webp)
 
 ## La dalle.
 
@@ -70,11 +70,11 @@ La dalle est plate, mais rien n’interdit quelle soit plate, en pente ou avec d
 
 Le placage en tiles est fait sur chaque module par le constructeur du module.
 
-![](/media/archive/7ba88aaa9c3ae3d13a16b0bd.jpg)
+![](/media/archive/2012/7ba88aaa9c3ae3d13a16b0bd.webp)
 
 Il doit y avoir sous la dalle un espace de 3 briques minimum pour le passage des fils et autres systèmes selon le principe suivant :
 
-![](/media/archive/7d4cd06e46261d353963b452.jpg)
+![](/media/archive/2012/7d4cd06e46261d353963b452.webp)
 
 Ce qui du bas vers le haut donne l’empilage suivant :  
 **–** une plaque de base : typiquement de 48x48 ;  
@@ -106,11 +106,11 @@ En fait le quartier de La Défense n’est pas constitué uniquement de tours. O
 
 On pourra aussi y trouver un petit parc, des fontaines, un skatepark, des vendeurs ambulants, etc.
 
-![](/media/archive/2d89e171032fb16d35ef448f.jpg)
+![](/media/archive/2012/2d89e171032fb16d35ef448f.webp)
 
 **Le bar Loys**
 
-[![](/media/archive/9cb504f1b20fb5bd5e7a50ef.jpg)](https://www.freelug.org/IMG/jpg/L_arche-de-jac.jpg)
+[![](/media/archive/2012/9cb504f1b20fb5bd5e7a50ef.webp)](https://www.freelug.org/IMG/jpg/L_arche-de-jac.jpg)
 
 **L’arche de Jac**
 
@@ -122,14 +122,14 @@ Sous la dalle, il peut y avoir beaucoup de choses : métro, parking, trains, RE
 
 Le quartier des affaires est un concept qui peut être appliqué par tous sur des tables normales, mais avoir des propres tables xBàB facilite bien les choses.
 
-![](/media/archive/c7761601e0cf48e0548cb46c.jpg)
+![](/media/archive/2012/c7761601e0cf48e0548cb46c.webp)
 
-![](/media/archive/e17108c4988b4db543673629.jpg)
+![](/media/archive/2012/e17108c4988b4db543673629.webp)
 
 Cela permet de donner du relief en donnant libre court à son imagination uniquement limitée par le menuisier de service.  
 (Nous avons des tables xBàB et un menuisier pour Fana’briques 2012)
 
-![](/media/archive/6d85adb34a00bbc127ad33f9.jpg)
+![](/media/archive/2012/6d85adb34a00bbc127ad33f9.webp)
 
 ## En guise de conclusion
 
@@ -141,4 +141,4 @@ On peux aussi se souvenir du [concept BrickCiel](/articles/projet-brickciel/) qu
 
 Le concept est de faire un quartier d’affaire d’affaire où la création doit primer sur la copie (à Quand le [Prix Pritzker](http://fr.wikipedia.org/wiki/Prix_Pritzker) ou le [Prix de Rome](http://fr.wikipedia.org/wiki/Prix_de_Rome) pour un Freelugien ?)
 
-![](/media/archive/91b302f3c90f83a00f10fbfb.jpg)
+![](/media/archive/2012/91b302f3c90f83a00f10fbfb.webp)

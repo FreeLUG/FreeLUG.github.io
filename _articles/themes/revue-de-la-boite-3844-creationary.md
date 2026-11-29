@@ -21,7 +21,7 @@ Il est à noter que ce n’est pas la première fois que TLC édite ce genre de 
 
 L’ouverture de la boîte révèle cette fois des casiers réalisés dans un plastique terraformé. J’ai envie de dire enfin ! Je m’attendais à voir un système de rangement similaire dans toutes les boîtes précédentes (du moins les plus grosses) sans succès.
 
-![](/media/archive/20d2918aae7f5de43b821329.jpg)
+![](/media/archive/2009/20d2918aae7f5de43b821329.webp)
 
 **Ouverture de la boîte**
 
@@ -31,7 +31,7 @@ Sous le désormais célèbre dé, vous remarquerez aussi un paquet de cartes sur
 
 A n’en pas douter, ce jeu a de quoi ravir les AFOLs. Néanmoins, j’ai voulu le tester avec des amis absolument pas du tout versés dans la petite brique danoise, même si bien sûr, la plupart ont eu quelques briques en main étant enfant (mais pas tous). Et là surprise ! Comme pour le Pictionary où ce ne sont pas forcément les pros du dessin qui gagnent, au Creationary les MOCeurs invétérés ne sont pas forcément avantagés. En effet la palette de pièces est très réduite, il faut donc être très schématique, et tenter de refouler tous les réflexes de MOCeurs qui vous empêchent d’assembler quoi que ce soit de peur que ce soit moche ou parce que vous voulez absolument utiliser une pièce qui n’est pas dans la boîte. En guise d’exemple je vous livre mon horrible monocle (qui a tout de même été deviné) :
 
-![](/media/archive/352f0381141b0cf18b8462d0.jpg)
+![](/media/archive/2009/352f0381141b0cf18b8462d0.webp)
 
 **Un monocle**
 
@@ -39,13 +39,13 @@ Le rapide coup d’oeil à la notice est une grande déception. En effet les rè
 
 Les règles proposent différents modes de jeu (par équipe, collaboratif, plusieurs constructeurs, ou un seul, etc.). J’opte pour la première variante de jeu, à savoir une seule personne construit, tous les autres tentent de deviner. Si un joueur devine dans le temps imparti il reçoit un point de victoire et le constructeur aussi. Le choix d’avoir un seul constructeur était à mon avis plus raisonnable car on était quand même six joueurs. Autrement il y aurait eu des batailles de pièces phénoménales. L’assortiment de pièces de la boîte n’est pas énorme et plusieurs joueurs ont exprimé le regret de ne pas avoir de pilier (des briques 1x1x5 auraient très bien fait l’affaire). Ce fut le cas par exemple du joueur qui nous a pondu ce magnifique ascenseur :
 
-![](/media/archive/bbc81e2f07972e0de00970f6.jpg)
+![](/media/archive/2009/bbc81e2f07972e0de00970f6.webp)
 
 **Un ascenseur (hum hum)**
 
 Il faut dire que ce joueur était probablement le moins doué d’entre nous. Il nous a aussi construit une magnifique pastèque (qui a quand même été devinée après qu’il ai répondu "oui" à la question "Ca se mange ?") :
 
-![](/media/archive/39062bc52aabb8f64dfe5dce.jpg)
+![](/media/archive/2009/39062bc52aabb8f64dfe5dce.webp)
 
 **Une pastèque (hum hum)**
 
@@ -53,33 +53,33 @@ Vous avez sans doute remarqué qu’il y a 4 dessins sur la carte. La seule rais
 
 Un autre joueur a soigné les couleurs comme pour sa bouée et son barrage, et il est vrai que les couleurs ont beaucoup aidé, surtout pour le barrage :
 
-![](/media/archive/6db4ca3e6e3ef69cd79c220a.jpg)
+![](/media/archive/2009/6db4ca3e6e3ef69cd79c220a.webp)
 
 **Une bouée**
 
-![](/media/archive/d44870378a20122fa7fb60d1.jpg)
+![](/media/archive/2009/d44870378a20122fa7fb60d1.webp)
 
 **Un barrage**
 
 Mais la plupart du temps les couleurs étaient aléatoires. Comme pour ce magnifique casque ou les jumelles de ce troisième joueur :
 
-![](/media/archive/02b7240d2e1639361822f574.jpg)
+![](/media/archive/2009/02b7240d2e1639361822f574.webp)
 
 **Un casque audio**
 
-![](/media/archive/e70ef08568fd79947884fa1d.jpg)
+![](/media/archive/2009/e70ef08568fd79947884fa1d.webp)
 
 **Des jumelles**
 
 Parfois les joueurs ne cherchaient même pas à assembler les briques comme pour cette schématique muraille de Chine d’un quatrième joueur :
 
-![](/media/archive/3eb43a19011e27ee7024bb9b.jpg)
+![](/media/archive/2009/3eb43a19011e27ee7024bb9b.webp)
 
 **La muraille de Chine**
 
 Et pour finir, voici une cheminée qui a donnée beaucoup de difficulté au dernier joueur, pour une raison inconnue les devineurs croyaient y voir une chaine hifi :
 
-![](/media/archive/a871ddc295ae6ade79a23e9c.jpg)
+![](/media/archive/2009/a871ddc295ae6ade79a23e9c.webp)
 
 **Une cheminée**
 

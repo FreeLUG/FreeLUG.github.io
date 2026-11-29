@@ -36,7 +36,7 @@ Modèle de base : Réf 21103
 Année : 2013  
 Nombre de pièces du set d’origine : 401
 
-[![](/media/archive/fa776ac7eac1c0a7609ffa66.jpg)](https://www.freelug.org/IMG/jpg/ct-00_grand_.jpg)
+[![](/media/archive/2021/fa776ac7eac1c0a7609ffa66.webp)](https://www.freelug.org/IMG/jpg/ct-00_grand_.jpg)
 
 **_Description :_**  
 Construit une magnifique réplique détaillée de la Delorean de Retour vers le futur en briques LEGO version traîneau de Noël. Réécrit les différents Noël passés et futurs en voyageant dans le temps avec le père Brown et son acolyte Marty Mac Ylf. Ce set contient de nombreux rennes qui t’aideront à trouver le chemin des différentes maisons.
@@ -54,24 +54,24 @@ La voiture roule également !
 
 Accroche les rennes, incline les roues et envole-toi vers de nouvelles aventures.
 
-[![](/media/archive/31304aa84ba2ad825102435b.jpg)](https://www.freelug.org/IMG/jpg/ct-01_grand_-2.jpg)
+[![](/media/archive/2021/31304aa84ba2ad825102435b.webp)](https://www.freelug.org/IMG/jpg/ct-01_grand_-2.jpg)
 
-[![](/media/archive/8cb012f9b67710ccfa914700.jpg)](https://www.freelug.org/IMG/jpg/ct-02_grand_-2.jpg)
+[![](/media/archive/2021/8cb012f9b67710ccfa914700.webp)](https://www.freelug.org/IMG/jpg/ct-02_grand_-2.jpg)
 
-[![](/media/archive/8005c99b736165b1303aee8c.jpg)](https://www.freelug.org/IMG/jpg/ct-03_grand_-2.jpg)
+[![](/media/archive/2021/8005c99b736165b1303aee8c.webp)](https://www.freelug.org/IMG/jpg/ct-03_grand_-2.jpg)
 
-[![](/media/archive/e49232a2a0298f188ba08371.jpg)](https://www.freelug.org/IMG/jpg/ct-04_grand_-2.jpg)
+[![](/media/archive/2021/e49232a2a0298f188ba08371.webp)](https://www.freelug.org/IMG/jpg/ct-04_grand_-2.jpg)
 
-[![](/media/archive/ee3ab6942e1f743ab0bf6eef.jpg)](https://www.freelug.org/IMG/jpg/ct-06_grand_-r90.jpg)
+[![](/media/archive/2021/ee3ab6942e1f743ab0bf6eef.webp)](https://www.freelug.org/IMG/jpg/ct-06_grand_-r90.jpg)
 
-[![](/media/archive/3bddf26a9c60db95bb9f4f4c.jpg)](https://www.freelug.org/IMG/jpg/ct-07_grand_.jpg)
+[![](/media/archive/2021/3bddf26a9c60db95bb9f4f4c.webp)](https://www.freelug.org/IMG/jpg/ct-07_grand_.jpg)
 
 **02 - Caty et Pierre (Ecrou Papillon) - Le ranch des petits rennes au nez rouge**  
 Modèle de base : Réf 6419  
 Année : 1992  
 Nombre de pièces du set d’origine : 352
 
-[![](/media/archive/02932968ffcd064d22b5d264.jpg)](https://www.freelug.org/IMG/jpg/cp_-_00-2.jpg)
+[![](/media/archive/2021/02932968ffcd064d22b5d264.webp)](https://www.freelug.org/IMG/jpg/cp_-_00-2.jpg)
 
 **_Description :_**  
 Quelques jours avant Noël, c’est l’effervescence dans le ranch. Le père Noël s’active pour préparer sa tournée. Son traîneau est prêt mais il veut s’assurer que ses rennes sont en pleine forme.  
@@ -89,68 +89,68 @@ et bien, sûr, des toits enneigés et des plaques de neige
 Les enfants vont adorer imaginer toutes sortes de jeux avec la famille des rennes et leurs soigneurs, sans oublier le Père Noël lui-même !  
 Les plus grands pourront s’immerger dans un projet créatif pour évacuer le stress accumulé lors des différents confinements. La [bande-son incluse](https://www.youtube.com/watch?v=VJDPeQSqICM), à écouter à plein tube, permettra de compléter la féerie de Noël.
 
-[![](/media/archive/a61743b6e9221235a87ae757.jpg)](https://www.freelug.org/IMG/jpg/cp_-_01-2.jpg)
+[![](/media/archive/2021/a61743b6e9221235a87ae757.webp)](https://www.freelug.org/IMG/jpg/cp_-_01-2.jpg)
 
-[![](/media/archive/900d6447a30eb31d366fd7b9.jpg)](https://www.freelug.org/IMG/jpg/cp_-_02-2.jpg)
+[![](/media/archive/2021/900d6447a30eb31d366fd7b9.webp)](https://www.freelug.org/IMG/jpg/cp_-_02-2.jpg)
 
-[![](/media/archive/23a42a4af4e9ef8324e9dea3.jpg)](https://www.freelug.org/IMG/jpg/cp_-_03-2.jpg)
+[![](/media/archive/2021/23a42a4af4e9ef8324e9dea3.webp)](https://www.freelug.org/IMG/jpg/cp_-_03-2.jpg)
 
-[![](/media/archive/6ef20190c861a2070dfe5f28.jpg)](https://www.freelug.org/IMG/jpg/cp_-_04-2.jpg)
+[![](/media/archive/2021/6ef20190c861a2070dfe5f28.webp)](https://www.freelug.org/IMG/jpg/cp_-_04-2.jpg)
 
 **03 - Nicolas G. - Monorail Traîneau Système**  
 Modèle de base : Ref 6990  
 Année : 1987  
 Nombre de pièces du set d’origine : 691
 
-![](/media/archive/689a66428f7776c7aaa72882.jpg)
+![](/media/archive/2021/689a66428f7776c7aaa72882.webp)
 
 **_Description :_**  
 Retrouve le père Noël de l’espace dans son traîneau monorail avec un coffre rempli de cadeaux à déposer au pied du sapin. N’oublie pas de mettre le petit Jésus dans la crèche aux grandes vitres bleues avec le Roboeuf et Robâne pour veiller sur lui.
 
-[![](/media/archive/b42f4ece1ca4eb30d573bb0f.jpg)](https://www.freelug.org/IMG/jpg/ng_-_01_grand_-2.jpg)
+[![](/media/archive/2021/b42f4ece1ca4eb30d573bb0f.webp)](https://www.freelug.org/IMG/jpg/ng_-_01_grand_-2.jpg)
 
-[![](/media/archive/7df13ba81d27ec6e87aa84a3.jpg)](https://www.freelug.org/IMG/jpg/ng_-_02_grand_-2.jpg)
+[![](/media/archive/2021/7df13ba81d27ec6e87aa84a3.webp)](https://www.freelug.org/IMG/jpg/ng_-_02_grand_-2.jpg)
 
-[![](/media/archive/339192fe968ea8b258b83a47.jpg)](https://www.freelug.org/IMG/jpg/ng_-_03_grand_-2.jpg)
+[![](/media/archive/2021/339192fe968ea8b258b83a47.webp)](https://www.freelug.org/IMG/jpg/ng_-_03_grand_-2.jpg)
 
-[![](/media/archive/4938fb522dc9c467efd96eb4.jpg)](https://www.freelug.org/IMG/jpg/ng_-_04_grand_-2.jpg)
+[![](/media/archive/2021/4938fb522dc9c467efd96eb4.webp)](https://www.freelug.org/IMG/jpg/ng_-_04_grand_-2.jpg)
 
-[![](/media/archive/e753d5461c72e82da95be79d.jpg)](https://www.freelug.org/IMG/jpg/ng_-_05_grand_-2.jpg)
+[![](/media/archive/2021/e753d5461c72e82da95be79d.webp)](https://www.freelug.org/IMG/jpg/ng_-_05_grand_-2.jpg)
 
-[![](/media/archive/1ccac7c6423b910482756fb4.jpg)](https://www.freelug.org/IMG/jpg/ng_-_06_grand_.jpg)
+[![](/media/archive/2021/1ccac7c6423b910482756fb4.webp)](https://www.freelug.org/IMG/jpg/ng_-_06_grand_.jpg)
 
-[![](/media/archive/3dccbf4ebe40cd18fe1c80ff.jpg)](https://www.freelug.org/IMG/jpg/ng_-_07_grand_-r90.jpg)
+[![](/media/archive/2021/3dccbf4ebe40cd18fe1c80ff.webp)](https://www.freelug.org/IMG/jpg/ng_-_07_grand_-r90.jpg)
 
 **04 - Elisabeth L. - Boutique de Noël**  
 Modèle de base : Réf 41344  
 Année : 2018  
 Nombre de pièces du set d’origine : 294
 
-[![](/media/archive/21212b3b8feb9a62ecc5c70f.jpg)](https://www.freelug.org/IMG/jpg/el-00.jpg)
+[![](/media/archive/2021/21212b3b8feb9a62ecc5c70f.webp)](https://www.freelug.org/IMG/jpg/el-00.jpg)
 
 **_Description :_**  
 La boutique parfaite ou Madame Noël a décidé d’amener le Père Noël pour changer son bonnet : Celui-ci n’ayant plus beaucoup de magie, il est important de le changer ! Madame Pain d’Épices les a accompagnés et a trouvé de bien jolies barrettes pour ses cheveux.
 
-[![](/media/archive/4a64dcb2e7b59f55a5dce815.jpg)](https://www.freelug.org/IMG/jpg/el-01_grand_.jpg)
+[![](/media/archive/2021/4a64dcb2e7b59f55a5dce815.webp)](https://www.freelug.org/IMG/jpg/el-01_grand_.jpg)
 
-[![](/media/archive/49c16af7bd3ab7b0eaa5a2a0.jpg)](https://www.freelug.org/IMG/jpg/el-02_grand_.jpg)
+[![](/media/archive/2021/49c16af7bd3ab7b0eaa5a2a0.webp)](https://www.freelug.org/IMG/jpg/el-02_grand_.jpg)
 
-[![](/media/archive/ee3af37bb31001a123ee8b8d.jpg)](https://www.freelug.org/IMG/jpg/el-03_grand_.jpg)
+[![](/media/archive/2021/ee3af37bb31001a123ee8b8d.webp)](https://www.freelug.org/IMG/jpg/el-03_grand_.jpg)
 
-[![](/media/archive/47ae6fed1fcd33a60b18b945.jpg)](https://www.freelug.org/IMG/jpg/el-04_grand_.jpg)
+[![](/media/archive/2021/47ae6fed1fcd33a60b18b945.webp)](https://www.freelug.org/IMG/jpg/el-04_grand_.jpg)
 
-[![](/media/archive/54e284453166205eafde960d.jpg)](https://www.freelug.org/IMG/jpg/el-05_grand_-r90.jpg)
+[![](/media/archive/2021/54e284453166205eafde960d.webp)](https://www.freelug.org/IMG/jpg/el-05_grand_-r90.jpg)
 
-[![](/media/archive/e23400a51cc5df22dfabddc0.jpg)](https://www.freelug.org/IMG/jpg/el-06_grand_.jpg)
+[![](/media/archive/2021/e23400a51cc5df22dfabddc0.webp)](https://www.freelug.org/IMG/jpg/el-06_grand_.jpg)
 
-[![](/media/archive/28a1d31b3afb018d3b1b5882.jpg)](https://www.freelug.org/IMG/jpg/el-07_grand_.jpg)
+[![](/media/archive/2021/28a1d31b3afb018d3b1b5882.webp)](https://www.freelug.org/IMG/jpg/el-07_grand_.jpg)
 
 **05 - Rémi L. - 1989 Batmobile "Rudolphe"**  
 Modèle de base : Réf 40433  
 Année : 2020  
 Nombre de pièces du set d’origine : 366
 
-[![](/media/archive/3bd68c9ffef90ab2fe98a7e3.jpg)](https://www.freelug.org/IMG/jpg/rl_-_00.jpg)
+[![](/media/archive/2021/3bd68c9ffef90ab2fe98a7e3.webp)](https://www.freelug.org/IMG/jpg/rl_-_00.jpg)
 
 **_Description :_**  
 Batman aime le noir ce n’est plus un secret, mais il aime également Noël. Pour défendre Gotham City des attaques du Joker sur son char de carnaval gâteau de Noël, il n’hésite pas à camoufler sa légendaire Batmobile aux couleurs festives des fêtes de fin d’année.  
@@ -163,28 +163,28 @@ Le char du Joker mesure plus de 14 cm de long , 8 cm de large et 15 cm de haut.
 Fournit avec une figurine de Batman exclusive à ce set, la figurine du Joker 1989 avec un bonnet de Noël et un homme de main « lutin de Noël ».  
 Un set a exposé fièrement sous le sapin pour tous les fans du justicier masqué.
 
-[![](/media/archive/5a2aff872560bc53cd5abe26.jpg)](https://www.freelug.org/IMG/jpg/rl_-_01.jpg)
+[![](/media/archive/2021/5a2aff872560bc53cd5abe26.webp)](https://www.freelug.org/IMG/jpg/rl_-_01.jpg)
 
-[![](/media/archive/305b71be9e45bc1aacbe6232.jpg)](https://www.freelug.org/IMG/jpg/rl_-_02.jpg)
+[![](/media/archive/2021/305b71be9e45bc1aacbe6232.webp)](https://www.freelug.org/IMG/jpg/rl_-_02.jpg)
 
-[![](/media/archive/7e82cca5c047527c0ea81cce.jpg)](https://www.freelug.org/IMG/jpg/rl_-_03.jpg)
+[![](/media/archive/2021/7e82cca5c047527c0ea81cce.webp)](https://www.freelug.org/IMG/jpg/rl_-_03.jpg)
 
-[![](/media/archive/8efa0c97d6792e4998ad60cb.jpg)](https://www.freelug.org/IMG/jpg/rl_-_04.jpg)
+[![](/media/archive/2021/8efa0c97d6792e4998ad60cb.webp)](https://www.freelug.org/IMG/jpg/rl_-_04.jpg)
 
-[![](/media/archive/594445191122f1efe5aca642.jpg)](https://www.freelug.org/IMG/jpg/rl_-_05.jpg)
+[![](/media/archive/2021/594445191122f1efe5aca642.webp)](https://www.freelug.org/IMG/jpg/rl_-_05.jpg)
 
-[![](/media/archive/81ebe80e6ef0bb1b486830e2.jpg)](https://www.freelug.org/IMG/jpg/rl_-_06.jpg)
+[![](/media/archive/2021/81ebe80e6ef0bb1b486830e2.webp)](https://www.freelug.org/IMG/jpg/rl_-_06.jpg)
 
-[![](/media/archive/73346bd3f73a183cf998c564.jpg)](https://www.freelug.org/IMG/jpg/rl_-_07.jpg)
+[![](/media/archive/2021/73346bd3f73a183cf998c564.webp)](https://www.freelug.org/IMG/jpg/rl_-_07.jpg)
 
-[![](/media/archive/0ade1d4e445fad19bb2b7a9c.jpg)](https://www.freelug.org/IMG/jpg/rl_-_08.jpg)
+[![](/media/archive/2021/0ade1d4e445fad19bb2b7a9c.webp)](https://www.freelug.org/IMG/jpg/rl_-_08.jpg)
 
 **06 - Laurent T - La cabane dans la neige**  
 Modèle de base : Réf 5766  
 Année : 2011  
 Nombre de pièces du set d’origine : 355
 
-[![](/media/archive/2a25937c4129ee3d72102f67.jpg)](https://www.freelug.org/IMG/jpg/lt_-_00.jpg)
+[![](/media/archive/2021/2a25937c4129ee3d72102f67.webp)](https://www.freelug.org/IMG/jpg/lt_-_00.jpg)
 
 **_Description :_**  
 Rejoins la cabane dans la neige et ouvre le coffre pour découvrir les super activités :  
@@ -195,22 +195,22 @@ Ouvre ensuite l’arrière de la maison grâce au mur à charnières pour profit
 Prépare un bon chocolat chaud dans la cheminée et décore le sapin, c’est bientôt Noël !  
 Ce set contient 470 pièces et un personnage
 
-[![](/media/archive/b0d1098ec3e29d00dd6bd072.jpg)](https://www.freelug.org/IMG/jpg/lt_-_01.jpg)
+[![](/media/archive/2021/b0d1098ec3e29d00dd6bd072.webp)](https://www.freelug.org/IMG/jpg/lt_-_01.jpg)
 
-[![](/media/archive/1940b28390a718b751f1da1a.jpg)](https://www.freelug.org/IMG/jpg/lt_-_02.jpg)
+[![](/media/archive/2021/1940b28390a718b751f1da1a.webp)](https://www.freelug.org/IMG/jpg/lt_-_02.jpg)
 
-[![](/media/archive/72b351e353ff03d19b9e47b7.jpg)](https://www.freelug.org/IMG/jpg/lt_-_03.jpg)
+[![](/media/archive/2021/72b351e353ff03d19b9e47b7.webp)](https://www.freelug.org/IMG/jpg/lt_-_03.jpg)
 
-[![](/media/archive/2d6a8f7dd79cdffccff3b750.jpg)](https://www.freelug.org/IMG/jpg/lt_-_04.jpg)
+[![](/media/archive/2021/2d6a8f7dd79cdffccff3b750.webp)](https://www.freelug.org/IMG/jpg/lt_-_04.jpg)
 
-[![](/media/archive/6a4db5d2146077e1b292b0e4.jpg)](https://www.freelug.org/IMG/jpg/lt_-_05.jpg)
+[![](/media/archive/2021/6a4db5d2146077e1b292b0e4.webp)](https://www.freelug.org/IMG/jpg/lt_-_05.jpg)
 
 **07 - Julien F. - Noël dans la chambre secrète**  
 Modèle de base : Réf 6054  
 Année : 1988  
 Nombre de pièces du set d’origine : 201
 
-[![](/media/archive/90aa6088b13bc39ef4c107e3.jpg)](https://www.freelug.org/IMG/jpg/jf_-_00.jpg)
+[![](/media/archive/2021/90aa6088b13bc39ef4c107e3.webp)](https://www.freelug.org/IMG/jpg/jf_-_00.jpg)
 
 **_Description :_**  
 L’iconique set 6054 « Forestmen’s hideout » sorti en 1988 se met à l’heure d’Hiver. Pour célébrer Noël, voici une joyeuse réinterprétation de cet arbre.  
@@ -228,17 +228,17 @@ Ce set comprend :
 **–** 1 bonhomme de neige constitué de 7 pièces  
 **–** L’arbre inclut 10 éléments de feuillage en une rare couleur blanche
 
-[![](/media/archive/d957d431a324381445cee6ee.jpg)](https://www.freelug.org/IMG/jpg/jf_-_01_grand_.jpg)
+[![](/media/archive/2021/d957d431a324381445cee6ee.webp)](https://www.freelug.org/IMG/jpg/jf_-_01_grand_.jpg)
 
-[![](/media/archive/ca3cba5b39fc7b4522c50ec2.jpg)](https://www.freelug.org/IMG/jpg/jf_-_02_grand_.jpg)
+[![](/media/archive/2021/ca3cba5b39fc7b4522c50ec2.webp)](https://www.freelug.org/IMG/jpg/jf_-_02_grand_.jpg)
 
-[![](/media/archive/686f9c8da1967a267de7f15f.jpg)](https://www.freelug.org/IMG/jpg/jf_-_03_grand_.jpg)
+[![](/media/archive/2021/686f9c8da1967a267de7f15f.webp)](https://www.freelug.org/IMG/jpg/jf_-_03_grand_.jpg)
 
-[![](/media/archive/704b0b73eb5953953b70ce31.jpg)](https://www.freelug.org/IMG/jpg/jf_-_04_grand_.jpg)
+[![](/media/archive/2021/704b0b73eb5953953b70ce31.webp)](https://www.freelug.org/IMG/jpg/jf_-_04_grand_.jpg)
 
-[![](/media/archive/c569338c5559a0a34aa8ef8c.jpg)](https://www.freelug.org/IMG/jpg/jf_-_05_grand_.jpg)
+[![](/media/archive/2021/c569338c5559a0a34aa8ef8c.webp)](https://www.freelug.org/IMG/jpg/jf_-_05_grand_.jpg)
 
-[![](/media/archive/8f2d352b66574ecc2d8f0124.jpg)](https://www.freelug.org/IMG/jpg/jf_-_06_grand_.jpg)
+[![](/media/archive/2021/8f2d352b66574ecc2d8f0124.webp)](https://www.freelug.org/IMG/jpg/jf_-_06_grand_.jpg)
 
 **Les heureux gagnants de ce concours sont :**  
 **1\. Rémi L. avec sa 1989 Batmobile "Rudolphe"** qui remporte le set Lego **Ref 10263 - Creator Expert - Winter Village Fire Stations**  
@@ -261,7 +261,7 @@ Modèle de base : Réf 5541
 Année : 1995  
 Nombre de pièces du set d’origine : 421
 
-[![](/media/archive/778be3b0a3e794a9994bc8dc.jpg)](https://www.freelug.org/IMG/jpg/rl_-_00-2.jpg)
+[![](/media/archive/2021/778be3b0a3e794a9994bc8dc.webp)](https://www.freelug.org/IMG/jpg/rl_-_00-2.jpg)
 
 **_Description :_**  
 Le Père noël a toujours rêvé de posséder le Hot Rod "Blue Fury" de 1995. 25 ans après, son rêve est enfin réalisé. Après quelques modifications par rapport au modèle d’origine, il devient le véhicule idéal pour transporter les jouets de l’usine à l’entrepôt.  
@@ -269,24 +269,24 @@ Prenez du plaisir à construire ce superbe modèle collector pour fêter les 25 
 Cet ensemble mesure plus de 30 cm de long, plus de 12,5 cm de large et plus de 9.5 cm de haut.  
 La construction de ce véhicule du Père Noël aux multiples détails ravira petits et grands pour décorer la maison pour les fêtes de fin d’années.
 
-[![](/media/archive/80d93c29ba8808e581c4ed78.jpg)](https://www.freelug.org/IMG/jpg/rl_-_01-2.jpg)
+[![](/media/archive/2021/80d93c29ba8808e581c4ed78.webp)](https://www.freelug.org/IMG/jpg/rl_-_01-2.jpg)
 
-[![](/media/archive/86fe40342c1eee7b258e0bbd.jpg)](https://www.freelug.org/IMG/jpg/rl_-_02-2.jpg)
+[![](/media/archive/2021/86fe40342c1eee7b258e0bbd.webp)](https://www.freelug.org/IMG/jpg/rl_-_02-2.jpg)
 
-[![](/media/archive/bdbced9f3cc039be21436fd8.jpg)](https://www.freelug.org/IMG/jpg/rl_-_03-2.jpg)
+[![](/media/archive/2021/bdbced9f3cc039be21436fd8.webp)](https://www.freelug.org/IMG/jpg/rl_-_03-2.jpg)
 
-[![](/media/archive/195116c905e7cfc7532428ed.jpg)](https://www.freelug.org/IMG/jpg/rl_-_04-2.jpg)
+[![](/media/archive/2021/195116c905e7cfc7532428ed.webp)](https://www.freelug.org/IMG/jpg/rl_-_04-2.jpg)
 
-[![](/media/archive/ae94372e5f5ae82c3b452335.jpg)](https://www.freelug.org/IMG/jpg/rl_-_05-2.jpg)
+[![](/media/archive/2021/ae94372e5f5ae82c3b452335.webp)](https://www.freelug.org/IMG/jpg/rl_-_05-2.jpg)
 
-[![](/media/archive/749565896711b2da3be245a8.jpg)](https://www.freelug.org/IMG/jpg/rl_-_06-2.jpg)
+[![](/media/archive/2021/749565896711b2da3be245a8.webp)](https://www.freelug.org/IMG/jpg/rl_-_06-2.jpg)
 
 **02 - Wilfried R - La Cadillac MRY-XMAS du Père Noël**  
 Modèle de base : Réf 21108  
 Année : 2014  
 Nombre de pièces du set d’origine : 508
 
-[![](/media/archive/4525fe013a6cfe78117adf42.jpg)](https://www.freelug.org/IMG/jpg/wr_-_00.jpg)
+[![](/media/archive/2021/4525fe013a6cfe78117adf42.webp)](https://www.freelug.org/IMG/jpg/wr_-_00.jpg)
 
 **_Description :_**  
 Suis le Père Noël dans sa tournée nocturne de distribution des cadeaux, alors qu’il parcourt le ciel au volant de sa Cadillac Laponia 1959 intérieur cuir vegan. Eh oui, il a mis des rennes dans le moteur de son bolide MRY-XMAS qui fend les airs, le froid, et la neige !  
@@ -297,24 +297,24 @@ Comprend 4 figurines de l’équipage :
 **–** le lutin Chipebretzel (toujours affamé) est bien outillé pour réparer les soucis mécaniques de la Cadillac.  
 Le véhicule MRY-XMAS est équipé d’appareils de communication radio et satellite pour ne rater aucune cheminée, et de rangements de toit pour la réserve à cadeaux. Le sucre d’orge producteur de froid fait tomber la neige à la demande pour un 24 décembre très gla-glamour. En cas d’embouteillage, les gyrophares et les sirènes hypnotisent les noctambules pour faire place au Père Noël. Pour passer encore plus inaperçu, un feuillage couvrant furtif peut faire passer la Cadillac pour un sapin (sans abus de vin chaud)."
 
-[![](/media/archive/723d0f31eecebb8e9a70b0e0.jpg)](https://www.freelug.org/IMG/jpg/wr_-_01.jpg)
+[![](/media/archive/2021/723d0f31eecebb8e9a70b0e0.jpg)](https://www.freelug.org/IMG/jpg/wr_-_01.jpg)
 
-[![](/media/archive/de2975b5636c451653dee83c.jpg)](https://www.freelug.org/IMG/jpg/wr_-_02.jpg)
+[![](/media/archive/2021/de2975b5636c451653dee83c.jpg)](https://www.freelug.org/IMG/jpg/wr_-_02.jpg)
 
-[![](/media/archive/92874c7e4d91c538c68ca0e0.jpg)](https://www.freelug.org/IMG/jpg/wr_-_03.jpg)
+[![](/media/archive/2021/92874c7e4d91c538c68ca0e0.jpg)](https://www.freelug.org/IMG/jpg/wr_-_03.jpg)
 
-[![](/media/archive/2be274fe3b72bb2a7f514db2.jpg)](https://www.freelug.org/IMG/jpg/wr_-_04.jpg)
+[![](/media/archive/2021/2be274fe3b72bb2a7f514db2.webp)](https://www.freelug.org/IMG/jpg/wr_-_04.jpg)
 
-[![](/media/archive/43612c94a174975a340e7f2d.jpg)](https://www.freelug.org/IMG/jpg/wr_-_05.jpg)
+[![](/media/archive/2021/43612c94a174975a340e7f2d.webp)](https://www.freelug.org/IMG/jpg/wr_-_05.jpg)
 
-[![](/media/archive/d0123274c816fa6276600c93.jpg)](https://www.freelug.org/IMG/jpg/wr_-_06.jpg)
+[![](/media/archive/2021/d0123274c816fa6276600c93.webp)](https://www.freelug.org/IMG/jpg/wr_-_06.jpg)
 
 **3 - Jean-Michel R - Santa Claus’s Boat**  
 Modèle de base : Réf 21317  
 Année : 2019  
 Nombre de pièces du set d’origine : 751
 
-[![](/media/archive/9c94b9d1ac1ec69234864dd8.jpg)](https://www.freelug.org/IMG/jpg/jmr_-_00-2.jpg)
+[![](/media/archive/2021/9c94b9d1ac1ec69234864dd8.webp)](https://www.freelug.org/IMG/jpg/jmr_-_00-2.jpg)
 
 **_Description :_**  
 Noël 2020, le père noël refuse de livrer les cadeaux et file au pays des fées, mais les elfes le cherchent sans relâche !  
@@ -323,26 +323,26 @@ Tom (un elfe), en profite pour fabriquer encore quelques jouets dans l’atelier
 Sur le toit, nous avons Spike, qui emballe les paquets qu’il faudra distribuer aux enfants de 40 ans et plus.  
 Comme tous les cadeaux sont stockés à l’arrière du bateau, les elfes ont eu la bonne idée de mettre des lingots d’or à l’avant du bateau pour faire du contrepoids ! c’est des petits futés...
 
-[![](/media/archive/b8b8214c1cb60be1c504d088.jpg)](https://www.freelug.org/IMG/jpg/jmr_-_01.jpg)
+[![](/media/archive/2021/b8b8214c1cb60be1c504d088.webp)](https://www.freelug.org/IMG/jpg/jmr_-_01.jpg)
 
-[![](/media/archive/d6519a361bebc7da59e256cd.jpg)](https://www.freelug.org/IMG/jpg/jmr_-_02.jpg)
+[![](/media/archive/2021/d6519a361bebc7da59e256cd.webp)](https://www.freelug.org/IMG/jpg/jmr_-_02.jpg)
 
-[![](/media/archive/c1458a07feed2fa7af9986de.jpg)](https://www.freelug.org/IMG/jpg/jmr_-_03.jpg)
+[![](/media/archive/2021/c1458a07feed2fa7af9986de.webp)](https://www.freelug.org/IMG/jpg/jmr_-_03.jpg)
 
-[![](/media/archive/55a0a9183e7f394f187ffd8e.jpg)](https://www.freelug.org/IMG/jpg/jmr_-_04.jpg)
+[![](/media/archive/2021/55a0a9183e7f394f187ffd8e.webp)](https://www.freelug.org/IMG/jpg/jmr_-_04.jpg)
 
-[![](/media/archive/341208a5f05762daab6fc47d.jpg)](https://www.freelug.org/IMG/jpg/jmr_-_05.jpg)
+[![](/media/archive/2021/341208a5f05762daab6fc47d.webp)](https://www.freelug.org/IMG/jpg/jmr_-_05.jpg)
 
-[![](/media/archive/c184bf96a3266c7813da4135.jpg)](https://www.freelug.org/IMG/jpg/jmr_-_06.jpg)
+[![](/media/archive/2021/c184bf96a3266c7813da4135.webp)](https://www.freelug.org/IMG/jpg/jmr_-_06.jpg)
 
-[![](/media/archive/e98c1f7a3aee3b5aeaab3df4.jpg)](https://www.freelug.org/IMG/jpg/jmr_-_07.jpg)
+[![](/media/archive/2021/e98c1f7a3aee3b5aeaab3df4.webp)](https://www.freelug.org/IMG/jpg/jmr_-_07.jpg)
 
 **4 - Laurent C. - Santa’s Hot Christmas Rod**  
 Modèle de base : Réf 70434  
 Année : 2020  
 Nombre de pièces du set d’origine : 244
 
-[![](/media/archive/d4d4b7f958c5d2abcf127e4c.jpg)](https://www.freelug.org/IMG/jpg/lc_-_00.jpg)
+[![](/media/archive/2021/d4d4b7f958c5d2abcf127e4c.webp)](https://www.freelug.org/IMG/jpg/lc_-_00.jpg)
 
 **_Description :_**  
 Les enfants, jeunes et moins jeunes, vont découvrir l’univers méconnu du Père Noël grâce à cet ensemble Lego constitué de 231 pièces. Ce Hot Rod futuriste lui permet d’effectuer les tournées de Noël à une vitesse supérieure à celle de la lumière afin que chacun d’entre nous puisse avoir ses cadeaux.  
@@ -355,21 +355,21 @@ Ce véhicule high-tech a été fabriqué par le Père Noël et ses lutins à par
 -   Un coffre géant en forme de cadeau permet de stocker les présents de tous, que vous ayez été sage ou pas.
 -   Un énorme volant Bretzel, salé ou sucré, permet de reprendre des forces pour les petits creux lors des tournées.
     
-    [![](/media/archive/5dd9f3b0eb3a1ac36a2bc4f1.png)](https://www.freelug.org/IMG/png/lc_-_01_grand_.png)
+    [![](/media/archive/2021/5dd9f3b0eb3a1ac36a2bc4f1.png)](https://www.freelug.org/IMG/png/lc_-_01_grand_.png)
     
-    [![](/media/archive/20fb26af23ac1dd12a3e33a1.png)](https://www.freelug.org/IMG/png/lc_-_02_grand_.png)
+    [![](/media/archive/2021/20fb26af23ac1dd12a3e33a1.png)](https://www.freelug.org/IMG/png/lc_-_02_grand_.png)
     
-    [![](/media/archive/4df4b49962f48ced8a776d97.png)](https://www.freelug.org/IMG/png/lc_-_03_grand_.png)
+    [![](/media/archive/2021/4df4b49962f48ced8a776d97.png)](https://www.freelug.org/IMG/png/lc_-_03_grand_.png)
     
-    [![](/media/archive/5ed807c04b69fef135075c7a.png)](https://www.freelug.org/IMG/png/lc_-_04_grand_.png)
+    [![](/media/archive/2021/5ed807c04b69fef135075c7a.png)](https://www.freelug.org/IMG/png/lc_-_04_grand_.png)
     
-    [![](/media/archive/ddc56deefebc5cf8477d5a39.png)](https://www.freelug.org/IMG/png/lc_-_05_grand_.png)
+    [![](/media/archive/2021/ddc56deefebc5cf8477d5a39.png)](https://www.freelug.org/IMG/png/lc_-_05_grand_.png)
     
-    [![](/media/archive/89069fbec6b63f88f7be5cb1.png)](https://www.freelug.org/IMG/png/lc_-_06_grand_.png)
+    [![](/media/archive/2021/89069fbec6b63f88f7be5cb1.png)](https://www.freelug.org/IMG/png/lc_-_06_grand_.png)
     
-    [![](/media/archive/2593ac00e6aa99063458386b.png)](https://www.freelug.org/IMG/png/lc_-_07_grand_.png)
+    [![](/media/archive/2021/2593ac00e6aa99063458386b.png)](https://www.freelug.org/IMG/png/lc_-_07_grand_.png)
     
-    [![](/media/archive/ba5aa72e859b2f5dcdbae5c8.png)](https://www.freelug.org/IMG/png/lc_-_08_grand_.png)
+    [![](/media/archive/2021/ba5aa72e859b2f5dcdbae5c8.png)](https://www.freelug.org/IMG/png/lc_-_08_grand_.png)
     
 
 **L’heureux gagnant de ce concours est Rémi L. avec son Model Team « Red Fury »** mais comme il n’est pas possible de gagner le concours du réel et du virtuel comme stipulé dans le règlement, c’est donc **Jean Michel R. avec son Santa Claus’s Boat** qui remporte le set Lego **Ref 75259 - Snowspeeder – 20th Anniversary Edition**

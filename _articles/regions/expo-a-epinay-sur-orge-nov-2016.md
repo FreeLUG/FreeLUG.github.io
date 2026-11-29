@@ -25,25 +25,25 @@ Le vendredi 25 novembre 2016, le CME d’Epinay/Orge organisait une réception p
 Le thème de la mosaïque a été donné par le CME et se trouvait tout naturellement être : La façade de l’hôtel de ville.  
 En fin de soirée, environ 20% de l’assemblage était réalisé.
 
-[![](/media/archive/b6e21044183f107a6d362283.jpg)](https://www.freelug.org/IMG/jpg/IMG_3272.jpg)
+[![](/media/archive/2016/b6e21044183f107a6d362283.webp)](https://www.freelug.org/IMG/jpg/IMG_3272.jpg)
 
 Le lendemain, rendez-vous est pris à 7h30 pour l’installation des 5 exposants participants à l’évènement ouvert au public tout le samedi.
 
 Sébastien (assisté d’Amaury - primo-exposant) présentait son usine GBB (Grand Bidule à Balles) animée. Emerveillement assuré !
 
-[![](/media/archive/2c90025f027447fca6c6eba6.jpg)](https://www.freelug.org/IMG/jpg/IMG_3288.jpg)
+[![](/media/archive/2016/2c90025f027447fca6c6eba6.webp)](https://www.freelug.org/IMG/jpg/IMG_3288.jpg)
 
 **Stand de Sébastien et Amory**
 
 Paul est venu avec sa gare de Longjumeau étendue (avec circuit de chargement de wagons et passage à niveau lumineux automatique).
 
-[![](/media/archive/50d2a1e0dad00194411043f2.jpg)](https://www.freelug.org/IMG/jpg/IMG_3287.jpg)
+[![](/media/archive/2016/50d2a1e0dad00194411043f2.webp)](https://www.freelug.org/IMG/jpg/IMG_3287.jpg)
 
 **Stand de Paul**
 
 Stéphane proposait son diorama moyenâgeux bourré de détails croustillants.
 
-[![](/media/archive/51f364b2d7154d8c63cc2907.jpg)](https://www.freelug.org/IMG/jpg/IMG_3278.jpg)
+[![](/media/archive/2016/51f364b2d7154d8c63cc2907.webp)](https://www.freelug.org/IMG/jpg/IMG_3278.jpg)
 
 **Stand de Stéphane**
 
@@ -51,31 +51,31 @@ Stand de Stéphane
 
 L’innovation est arrivée avec le circuit routier d’Alexis. La compétition a fait rage. Les pilotes en herbe s’en sont donné à cœur joie !
 
-[![](/media/archive/23f7dface4c58fa5f7c499f8.jpg)](https://www.freelug.org/IMG/jpg/IMG_3285.jpg)
+[![](/media/archive/2016/23f7dface4c58fa5f7c499f8.webp)](https://www.freelug.org/IMG/jpg/IMG_3285.jpg)
 
 Stand d’Alexis
 
 Le diorama City/Modular de Jérémy a également suscité de nombreux étonnements et l’admiration du public.
 
-[![](/media/archive/a7302e902cc0c2fc2af25b39.jpg)](https://www.freelug.org/IMG/jpg/IMG_3284.jpg)
+[![](/media/archive/2016/a7302e902cc0c2fc2af25b39.webp)](https://www.freelug.org/IMG/jpg/IMG_3284.jpg)
 
 Stand de Thazz
 
 Enfin, deux animations construction libre (briques jaunes et DUPLO) ont fait le plein d’artistes très jeunes et moins jeunes (voire beaucoup moins jeunes).
 
-[![](/media/archive/adde34a3468dbcf89aa583da.jpg)](https://www.freelug.org/IMG/jpg/DSCN3511.jpg)
+[![](/media/archive/2016/adde34a3468dbcf89aa583da.webp)](https://www.freelug.org/IMG/jpg/DSCN3511.jpg)
 
-[![](/media/archive/d91a5380262fcdaeb880ff5a.jpg)](https://www.freelug.org/IMG/jpg/IMG_3283.jpg)
+[![](/media/archive/2016/d91a5380262fcdaeb880ff5a.webp)](https://www.freelug.org/IMG/jpg/IMG_3283.jpg)
 
 Briques jaunes - Construction libre
 
-[![](/media/archive/bdcf992090a710dda5a52058.jpg)](https://www.freelug.org/IMG/jpg/IMG_5009.jpg)
+[![](/media/archive/2016/bdcf992090a710dda5a52058.webp)](https://www.freelug.org/IMG/jpg/IMG_5009.jpg)
 
 **Constructeurs toutes générations**
 
 Enfin un petit tirage au sort a permis de réjouir de nombreux jeunes visiteurs qui sont repartis avec une minifig de collection, ou une boîte CREATOR ou DUPLO.
 
-[![](/media/archive/9e3eb4577d202d0b6bad7601.jpg)](https://www.freelug.org/IMG/jpg/IMG_3294.jpg)
+[![](/media/archive/2016/9e3eb4577d202d0b6bad7601.webp)](https://www.freelug.org/IMG/jpg/IMG_3294.jpg)
 
 Tirage au sort
 
@@ -83,7 +83,7 @@ Le public, d’environ 600 personnes, a bien entendu été fasciné par toutes c
 
 Un grand merci pour l’organisation impeccable du CME.
 
-[![](/media/archive/45a7072baa440464d52673d9.jpg)](https://www.freelug.org/IMG/jpg/IMG_3281-2.jpg)
+[![](/media/archive/2016/45a7072baa440464d52673d9.webp)](https://www.freelug.org/IMG/jpg/IMG_3281-2.jpg)
 
 Mosaïque terminée
 

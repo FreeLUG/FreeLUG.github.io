@@ -22,16 +22,16 @@ Sur l’ensemble de ces deux jours, 489 visiteurs ont franchis les portes de l�
 
 Même si quelques axes d’améliorations ont été évoqués, les organisateurs sont ravis de la qualité des créations et modèles exposés, et souhaitent renouveler cette manifestation pour une 5e édition.
 
-[![](/media/archive/3bcd32b538690d9475c6a153.jpg)](https://www.freelug.org/IMG/jpg/expo_lego_2022_3_.jpg)
+[![](/media/archive/2023/3bcd32b538690d9475c6a153.webp)](https://www.freelug.org/IMG/jpg/expo_lego_2022_3_.jpg)
 
-[![](/media/archive/dd6850c26ae5a3d0012a5b0a.jpg)](https://www.freelug.org/IMG/jpg/expo_lego_2022_11_.jpg)
+[![](/media/archive/2023/dd6850c26ae5a3d0012a5b0a.webp)](https://www.freelug.org/IMG/jpg/expo_lego_2022_11_.jpg)
 
-[![](/media/archive/68905a4f90a43190e4a989f8.jpg)](https://www.freelug.org/IMG/jpg/expo_lego_2022_39_.jpg)
+[![](/media/archive/2023/68905a4f90a43190e4a989f8.webp)](https://www.freelug.org/IMG/jpg/expo_lego_2022_39_.jpg)
 
-[![](/media/archive/b74a5aac3bfb8801bd770c29.jpg)](https://www.freelug.org/IMG/jpg/expo_lego_2022_49_.jpg)
+[![](/media/archive/2023/b74a5aac3bfb8801bd770c29.webp)](https://www.freelug.org/IMG/jpg/expo_lego_2022_49_.jpg)
 
-[![](/media/archive/831d7737c0f464eeb340f7ee.jpg)](https://www.freelug.org/IMG/jpg/expo_lego_2022_66_.jpg)
+[![](/media/archive/2023/831d7737c0f464eeb340f7ee.webp)](https://www.freelug.org/IMG/jpg/expo_lego_2022_66_.jpg)
 
-[![](/media/archive/18e99655172d7b3bf68a4589.jpg)](https://www.freelug.org/IMG/jpg/expo_lego_2022_67_.jpg)
+[![](/media/archive/2023/18e99655172d7b3bf68a4589.webp)](https://www.freelug.org/IMG/jpg/expo_lego_2022_67_.jpg)
 
 Le rendez-vous est pris pour le printemps 2023 !

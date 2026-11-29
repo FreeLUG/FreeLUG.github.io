@@ -18,37 +18,37 @@ Pour la [prochaine exposition de Saint-Rambert](/articles/exposition-saint-rambe
 
 Aussitôt, je passe commande et quelques jours plus tard je reçois le (gros) colis.
 
-![](/media/archive/e8a26e489cdc055099af285b.jpg)
+![](/media/archive/2009/e8a26e489cdc055099af285b.webp)
 
 Puis ouverture et étalage des 28 sachets de pièces et de la notice de montage de 120 pages en deux fascicules. Les sachets sont bien dotés !
 
-![](/media/archive/3ffc6d48f0f33df54c7bf773.jpg)
+![](/media/archive/2009/3ffc6d48f0f33df54c7bf773.webp)
 
 Mais premier problème : la planche d’autocollants est froissée et, pire , 3 autocollants manquent (retrouvé collés dans l’intérieur du carton mais inutilisable). Pour une boîte à 250 euros, je trouve que sur ce point là, LEGO peut mieux faire (il va falloir que j’appelle le service consommateur de LEGO pour avoir une planche propre et complète) ! Mais bon il y a aussi une plaque 48x48 verte !
 
-![](/media/archive/a7d95704936434f01f772f48.jpg)
+![](/media/archive/2009/a7d95704936434f01f772f48.webp)
 
 Après avoir soigneusement trié les pièces, le montage commence : facile on commence par le bas :
 
-![](/media/archive/f17c40904afc02b12d805ed6.jpg)
+![](/media/archive/2009/f17c40904afc02b12d805ed6.webp)
 
 Et après il suffit d’empiler les briques...
 
-![](/media/archive/eedcdc3aa3a50c38de678d86.jpg)
+![](/media/archive/2009/eedcdc3aa3a50c38de678d86.webp)
 
-![](/media/archive/70cef52bd867b5cc6cd4c2f8.jpg)
+![](/media/archive/2009/70cef52bd867b5cc6cd4c2f8.webp)
 
 Jusqu’à la boîte à musique qui joue vraiment une petite musique quand le manège tourne.
 
-![](/media/archive/660f66a5326017b555fbfb22.jpg)
+![](/media/archive/2009/660f66a5326017b555fbfb22.webp)
 
 Enfin un peu de montage en série pour les décorations de la bâche
 
-![](/media/archive/74f56d72a7f1d0d96bc026e4.jpg)
+![](/media/archive/2009/74f56d72a7f1d0d96bc026e4.webp)
 
 Et voila, c’est fini !
 
-![](/media/archive/a8f9f0c9192915872e12fef7.jpg)
+![](/media/archive/2009/a8f9f0c9192915872e12fef7.webp)
 
 Et alors ?
 

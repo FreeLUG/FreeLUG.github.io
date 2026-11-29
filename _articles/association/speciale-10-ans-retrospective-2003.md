@@ -15,13 +15,13 @@ L’année débute avec une première exposition, avant même la création offic
 
 C’est l’occasion d’une première rencontre entre membres de la région Rhône-Alpes.
 
-![](/media/archive/ad9b10e8bb8ae843d24a36c1.jpg)
+![](/media/archive/2003/ad9b10e8bb8ae843d24a36c1.webp)
 
 Le 18 février 2003, l’association est officiellement créée.
 
 En parallèle, de janvier à mars, le logo de l’association est en cours de réalisation. Le logo final retenu est issu d’une proposition d’Eric "Baronsat" Druon.
 
-![](/media/archive/0817fd1f4cc1a6e6af1397a0.png)
+![](/media/archive/2013/0817fd1f4cc1a6e6af1397a0.png)
 
 En mars, Pascal Brugier et Gaël Frazier nouent un premier contact avec LEGO, mais en Angleterre auprès du service commercial.
 
@@ -31,7 +31,7 @@ Le [22 mai, se tient la première assemblée générale](/articles/cr-de-l-assem
 
 Les 19 et 20 juillet, Gaël organise à Rennes la première rencontre de ce qui deviendra la Rencontre Estivale, [la Breizhou LEGO© Fête](http://photos.freelug.org/main.php/v/brickerik/expositions/2003/Breizhou/).
 
-[![](/media/archive/6a61fe49e41a4787253afd6f.jpg)](https://www.freelug.org/IMG/jpg/rennes2003_01.jpg)
+[![](/media/archive/2013/6a61fe49e41a4787253afd6f.webp)](https://www.freelug.org/IMG/jpg/rennes2003_01.jpg)
 
 Les premiers projets collaboratifs apparaissent, comme le [Brickciel](/articles/projet-brickciel/) ou les [concours comme le sumo](/articles/competition-sumo/).
 
@@ -45,7 +45,7 @@ Au cours de l’année, nous avons été présents sur 8 salons différents, de 
 
 Côté Internet, une nouvelle version du site s’ouvre à tous les membres, chacun peut y contribuer en articles concernant nos petites briques : résumé des rencontres ou expositions, revue de modèles, présentation de créations, page de trocs, foire aux questions...
 
-[![](/media/archive/f87964375b4055d667ed564a.jpg)](https://www.freelug.org/IMG/jpg/freelug_org_2003.jpg)
+[![](/media/archive/2013/f87964375b4055d667ed564a.webp)](https://www.freelug.org/IMG/jpg/freelug_org_2003.jpg)
 
 Les discussions ont lieu sur la liste [freelug-generale, ouverte à tous](http://lists.freelug.org/cgi-bin/mailman/listinfo/freelug-general), qui prend alors le relais de la liste lego-construction.
 

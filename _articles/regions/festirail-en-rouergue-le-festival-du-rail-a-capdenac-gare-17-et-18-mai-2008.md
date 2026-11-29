@@ -22,13 +22,13 @@ En plus de ces 3 salles, un réseau de trains de jardin proposait des tours de c
 
 Bruno (de l’organisation de Festirail en Rouergue) a connu l’association FreeLUG à [l’exposition de Quissac](/articles/resume-de-l-exposition-ferroviaire-a-quissac-mai-2007/) en mai 2007. Il nous a donc contacté pour participer au Festirail en Rouergue. Le fait d’exposer près d’une gare m’a tout de suite emballé. PierreC m’a rejoint sur le projet. Et Erik est arrivé plus tard, mais heureusement, car nous avions vu un réseau un peu grand pour deux constructeurs. Par contre, je n’avais rien de vraiment nouveau à exposer. C’est que construire un immeuble tel le rouge qui fait 5 étages n’est pas chose aisée, il faut mûrir quelques aspects architectural avant de se lancer. Les mises en scène et les emplacements des bâtiments changent, c’est aussi pour s’assembler aux modules voisins.
 
-![](/media/archive/e7838fd6a5c7e2663c658140.jpg)
+![](/media/archive/2008/e7838fd6a5c7e2663c658140.webp)
 
 Nous avons eu la bonne surprise d’accueillir Pierrick qui a fait le trajet pour passer du temps avec nous. Il a aussi participé à l’animation des "minifigues" ! Pas qu’elles s’ennuyaient, car PierreC sait y faire, mais c’était un plus indéniable.
 
 Nous avons pu profiter du Festirail tout entier, dans tout le village. Et aussi visiter la gare comme de vrais touristes. Les bâtiments, le matériel roulant, tous ce qui peut être une inspiration pour de futures constructions. Car le Festirail a lieu tous les deux ans, et nous serons prêts à y retourner...
 
-![](/media/archive/df9f8f597f1a72d7ffde69a4.jpg)
+![](/media/archive/2008/df9f8f597f1a72d7ffde69a4.webp)
 
 **Visite de la gare**
 
@@ -42,7 +42,7 @@ Pour cette exposition je décidais de refaire [ma caserne présentée en Novembr
 Comme JAC m’avait aussi demandé de mettre une gare, j’ai donc décidé de faire un quartier avec une gare voyageur et un dépôt ferroviaire.  
 La construction de la caserne me prenant assez de temps, j’ai essayé de composer le reste de mon module avec des sets officiels.
 
-[![](/media/archive/2f928625a60f1a26dc2d2ec9.jpg)](https://www.freelug.org/IMG/jpg/Photo-022.jpg)
+[![](/media/archive/2008/2f928625a60f1a26dc2d2ec9.webp)](https://www.freelug.org/IMG/jpg/Photo-022.jpg)
 
 **Caserne des Pompiers**
 
@@ -50,15 +50,15 @@ Oui, elle va encore grandir, PierreC a encore plein d’idées, et y’a des tra
 
 Après l’installation du réseau, il ne nous restait plus qu’à animer notre petite ville. J’en ai donc profité pour placer des scènes amusantes avec mes minifigs.
 
-![](/media/archive/af0f0d08068fefaf9f3f7e6d.jpg)
+![](/media/archive/2008/af0f0d08068fefaf9f3f7e6d.webp)
 
-![](/media/archive/6b6c781585a645b88d52e03f.jpg)
+![](/media/archive/2008/6b6c781585a645b88d52e03f.webp)
 
 **Mr benoit.....**
 
 J’ai de drôles d’impression sur ce quai de gare !!!!
 
-[![](/media/archive/a8069de61e0164f4bed6cf97.jpg)](https://www.freelug.org/IMG/jpg/Photo-016.jpg)
+[![](/media/archive/2008/a8069de61e0164f4bed6cf97.webp)](https://www.freelug.org/IMG/jpg/Photo-016.jpg)
 
 **Ma "boite-à-minifigs"**
 
@@ -74,13 +74,13 @@ Puis essayant de mettre un peu de côté le train, j’ai donc réalisé 8 remor
 
 Reste encore une grosse surface à couvrir... voyons... Festirail en Rouergue est organisé par Courants d’Art... si je construisais un grand bâtiment architectural... ça a fini en une sorte de musée d’arts modernes et abstraits.
 
-![](/media/archive/6c730cced6f1b8ea36b941a5.jpg)
+![](/media/archive/2008/6c730cced6f1b8ea36b941a5.webp)
 
 Bref, tout cela a été achevé en catastrophe la veille au soir du départ pour l’exposition, mais quel plaisir de montrer de nouvelles choses ! Allez, le musée sera présent à Fana’briques :o)
 
 * * *
 
-![](/media/archive/4bd5fb5eb2104fe0649914f3.jpg)
+![](/media/archive/2008/4bd5fb5eb2104fe0649914f3.webp)
 
 **L’équipe exposante**
 
@@ -88,7 +88,7 @@ PierreC, Jac, Erik
 
 Dimanche matin, nous avons profité d’un peu de temps libre avant l’ouverture pour aller voir les trains, les vrais cette fois-ci...
 
-![](/media/archive/7aa223bfd5df30404df54961.jpg)
+![](/media/archive/2008/7aa223bfd5df30404df54961.webp)
 
 **Je suis le roi du monde !**
 

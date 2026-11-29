@@ -15,7 +15,7 @@ On ne peut pas y échapper, cela vient du système, mais sûrement que certains 
 
 Voilà donc ma méthode de nettoyage, elle vient du modélisme, d’ailleurs ! Il se fait avec un chiffon sec, ou peut être imbibé de produit améliorant les contacts, mais je n’ai pas essayé. Pour se faire, j’ai construit un wagon spécial, que je vous détaille dans ces quelques lignes. Il permet de passer partout, même sous les tunnels ou la caténaire... La configuration n’est pas obligatoire, c’est aussi un essai. Les essieux ne soutiennent pas directement les frotteurs, ils servent seulement à bien les maintenir sur les rails. Si vous optez pour deux roues, ne les éloignez pas trop du centre. Le faux chassis pour les essieux est lesté.
 
-![](/media/archive/445c0fc82a7ac007a97ed106.jpg)
+![](/media/archive/2006/445c0fc82a7ac007a97ed106.webp)
 
 **Vue éclatée**
 
@@ -23,7 +23,7 @@ Les différents éléments de ce wagon spécial.
 
 Ensuite, vient se placer, grâce à un bloc de briques qui fait tiroir, le wagon en lui même, allourdi aussi par 2 lests LEGO, qui permettent aux frotteurs de bien se plaquer sur les rails. Le morceau de chiffon est placé sur une plate de 1X6. Je me sert de pièces usées, mais ce ne sont pas elles qui s’abîment vraiment...
 
-![](/media/archive/166c7fca409d7a7355570cd9.jpg)
+![](/media/archive/2006/166c7fca409d7a7355570cd9.webp)
 
 **Le wagon d’entretien**
 
@@ -31,7 +31,7 @@ Vue générale du wagon de nettoyage des voies
 
 Ils suffit de passer ce wagon de temps en temps sur le réseau. Prenez une loco puissante, car le wagon est lourd. Bin, vous avez mis 3 lests LEGO !! Après le passage du "nettoyeur", je peux me permettre de faire des ralentis comme j’aime...
 
-![](/media/archive/61082cc056a22544678458eb.jpg)
+![](/media/archive/2006/61082cc056a22544678458eb.webp)
 
 **Le train d’entretien**
 
@@ -42,7 +42,7 @@ Il est dans la logique, aussi que, avec des rails propre, les moteurs s’encras
 En fichier joint, la notice MLCad de montage du wagon d’entretien.  
 Si vous avez des commentaires à apporter ou des questions à poser, n’hésitez pas.
 
-[![](/media/archive/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/15-L.ldr.zip "Zip - 607 octets")
+[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/15-L.ldr.zip "Zip - 607 octets")
 
 **Nettoyeur**
 

@@ -11,7 +11,7 @@ source_url: "https://www.freelug.org/spip.php?article752"
 
 Traduction de l’[article de Linus Bohman](http://www.brothers-brick.com/2008/05/04/lego-is-communication/) paru sur [The Brothers Brick (TBB)](http://www.brothers-brick.com/).
 
-![](/media/archive/28e356b2d12c8e856fe21332.jpg)
+![](/media/archive/2008/28e356b2d12c8e856fe21332.webp)
 
 Ce billet fait partie d’une série de six ayant pour but de discuter des modèles LEGO d’un point de vue de la communication. Voici les autres chapitres :
 
@@ -31,7 +31,7 @@ Je sais ce que vous pensez : "Allons Linus ! Le beau est dans l’oeil de l’
 
 On ne comprend pas en soi pourquoi les [noirs cauchemars iniques de Nannan](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=227000) sont tellement attrayants ou pourquoi les [meubles de Michaël Jasper](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=133999) sont si fascinants. Mais on peut analyser nos réflexions un peu plus loin et, au final, arriver à comprendre pourquoi ces créations ont un impact sur nous.
 
-[![](/media/archive/e0fafa1f62847d7992925689.jpg)](http://www.brickshelf.com/cgi-bin/gallery.cgi?m=mijasper)
+[![](/media/archive/2008/e0fafa1f62847d7992925689.webp)](http://www.brickshelf.com/cgi-bin/gallery.cgi?m=mijasper)
 
 Ainsi, au long d’une série de 6 billets, commençant avec le suivant, je soulignerai les éléments constitutifs du message de la construction LEGO. Je débuterai sur une vision globale, discutant des relations contextuelles (soyez rassurés, ce n’est pas aussi barbant que cela en a l’air) puis seulement je détaillerai le design et la construction, la présentation ainsi que d’autres facteurs. Je publierai un nouveau chapitre chaque Lundi (NdT, heure suédoise).
 

@@ -25,31 +25,31 @@ Nous nous sommes donc retrouvés Daniela, la famille Huyard, Denis et moi-même,
 
 Rapidement les tables...
 
-![](/media/archive/4e1ba294856809a2ccf11e19.jpg)
+![](/media/archive/2009/4e1ba294856809a2ccf11e19.webp)
 
 ...et le terrain de Techball ont été mis en place.
 
-![](/media/archive/228d2dbb21a98fcdbd97962b.jpg)
+![](/media/archive/2009/228d2dbb21a98fcdbd97962b.webp)
 
 Il a évidemment fallu ensuite attendre le montage de la grande roue de Denis pour que notre show commence à tourner.
 
-![](/media/archive/9e187d5d4cdcf25a673cc84a.jpg)
+![](/media/archive/2009/9e187d5d4cdcf25a673cc84a.webp)
 
 Nous avons également profité de ce petit diorama pour essayer le nouveau train "Emerald Night" en motorisation PFS, en limitant toutefois ses évolutions dans l’attente du chargeur d’accu.
 
 Cet essai nous a confronté à un petit défaut de conception/réalisation qui occasionnait un blocage des engrenages.
 
-![](/media/archive/e473e1b82dda3e4106d07522.jpg)
+![](/media/archive/2009/e473e1b82dda3e4106d07522.webp)
 
 Un démontage et une remise en place "propre" ont permis de résoudre le problème et "l’Emerald Night" a ensuite pu assurer son service parfaitement.
 
 Du coté de la ferme, nous avons pu mettre en évidence toutes les dernières nouveautés.
 
-![](/media/archive/92ee617d3f38e6dbb3673462.jpg)
+![](/media/archive/2009/92ee617d3f38e6dbb3673462.jpg)
 
 Nous avons même pu présenter une exclusivité, qui n’est pour l’instant disponible que dans un seul magasin Parisien, le nouveau camping car, dont le design nous faisait penser à quelques réalisations d’un designer Québécois bien connu chez FreeLUG.
 
-![](/media/archive/0768ce77c347e6960226c21f.jpg)
+![](/media/archive/2009/0768ce77c347e6960226c21f.jpg)
 
 Côté Techball, le "public", surpris, ne s’est pas fait prié pour prendre les commandes des robots de Gilles, Didier et Daniela. Petits et grands ont tenté de conduire la balle indisciplinée vers les cages, mais, il faut bien l’avouer, les difficultés ont été grandes et le découragement quelquefois précoce. Une amélioration d’ergonomie de pilotage sera peut-être à étudier pour l’accessibilité aux joueurs novices.
 
@@ -58,7 +58,7 @@ Pour moi, ce week-end était surtout le début d’une saison d’expositions et
 
 Il est vrai que je me suis bien amusée durant ce week-end et j’ai bien aimé animer le terrain de Techball. Les gens se sont laisser prendre au jeu et il n’était pas rare de voir des familles entières autour du terrain. A ma grande surprise les filles et les mamans, au début plutôt hésitantes, ont bien apprécié de se mesurer aux garçons et aux papas pendant ces matchs.
 
-![](/media/archive/8371dc568cfb8d0e9f636cfe.jpg)
+![](/media/archive/2009/8371dc568cfb8d0e9f636cfe.webp)
 
 En conclusion, je pense, qu’il faudra un terrain de Techball pour toutes nos expositions ;-)
 

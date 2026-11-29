@@ -210,7 +210,7 @@ Le menu "Help" offre les commandes permettant d’obtenir les conseils d’utili
 La barre d’outils est affichée en haut de la fenêtre du programme, juste sous la barre des menus. La barre d’outils donne accès à des raccourcis vers de nombreux outils de Track Designer. Pour cacher ou afficher la barre d’outils, sélectionnez "Toolbar" dans le menu "View" (ALT,V,T).  
 De gauche à droite, les icônes sont les suivants :
 
-![](/media/archive/72c89ba79c679e5c481da5b5.jpg)
+![](/media/archive/2006/72c89ba79c679e5c481da5b5.jpg)
 
 -   Créer un nouveau document
 -   Ouvrir un document existant. Track Designer ouvre alors une boite de dialogue permettant de localiser le document à ouvrir.
@@ -229,7 +229,7 @@ Pour plus d’informations voir :
 -   **La barre d’outils Edition**  
     Cette barre d’outils est affichée sur la droite de la fenêtre Track Designer. Pour afficher ou cacher cette barre d’outils, utilisez la commande "Toolbox" du menu "View". Elle peut aussi être déplacée n’importe où dans la fenêtre ou sur les bords en cliquant-tirant le fond de la barre d’outils. La barre d’outils Edition comporte les outils suivants de gauche à droite :
     
-    ![](/media/archive/d50743ad6d975d1172bba03f.jpg)
+    ![](/media/archive/2006/d50743ad6d975d1172bba03f.jpg)
     
     -   Rotation de la sélection dans le sens des aiguilles d’une montre,
     -   Rotation de la sélection dans le sens inverse des aiguilles d’une montre,
@@ -245,7 +245,7 @@ Pour plus d’informations voir :
 -   **La barre d’outils Train**  
     La barre d’outils Train est affichée en haut de la fenêtre de Track Designer. Pour afficher ou cacher cette barre d’outils, utilisez la commande "Toolbox" du menu "View". Elle peut aussi être déplacée n’importe où dans la fenêtre ou sur les bords en cliquant-tirant le fond de la barre d’outils. La barre d’outils Train comporte les outils suivants de gauche à droite :
     
-    ![](/media/archive/344d09641741e497d3fc7b8d.jpg)
+    ![](/media/archive/2006/344d09641741e497d3fc7b8d.jpg)
     
     -   Placer un rail droit
     -   Placer un rail courbe à gauche (inverse des aiguilles d’une montre)
@@ -261,7 +261,7 @@ Pour plus d’informations voir :
 -   **La barre d’outils Monorail**  
     La barre d’outils Monorail est affichée en haut de la fenêtre de Track Designer. Pour afficher ou cacher cette barre d’outils, utilisez la commande "Toolbox" du menu "View". Elle peut aussi être déplacée n’importe où dans la fenêtre ou sur les bords en cliquant-tirant le fond de la barre d’outils. La barre d’outils Monorail comporte les outils suivants de gauche à droite :
     
-    ![](/media/archive/c12a0566b0938f558f829947.jpg)
+    ![](/media/archive/2006/c12a0566b0938f558f829947.jpg)
     
     -   Placer un élément de voie droite
     -   Placer un élément court de voie droite
@@ -283,7 +283,7 @@ Pour plus d’informations voir :
 -   **La barre d’outils Route**  
     La barre d’outils Route est affichée en haut de la fenêtre de Track Designer. Pour afficher ou cacher cette barre d’outils, utilisez la commande "Toolbox" du menu "View". Elle peut aussi être déplacée n’importe où dans la fenêtre ou sur les bords en cliquant-tirant le fond de la barre d’outils. La barre d’outils Route comporte les outils suivants de gauche à droite :
     
-    ![](/media/archive/ff8d0a089c29cf98817418d7.jpg)
+    ![](/media/archive/2006/ff8d0a089c29cf98817418d7.jpg)
     
     -   Placer un élément de route droite
     -   Placer un élément de route tournante à gauche (inverse des aiguilles d’une montre)
@@ -297,7 +297,7 @@ Pour plus d’informations voir :
 La barre d’état est affichée en bas de la fenêtre de Track Designer. Pour afficher ou cacher la barre d’état utilisez la commande "Status Bar" du menu "View".  
 La partie gauche de la barre d’état décrit les actions des éléments de menu pendant que vous naviguez dedans avec les flèches du clavier. Elle affiche aussi ce que feront les boutons des barres d’outils au moment où vous cliquez dessus et juste avant de relacher le bouton de la souris. Si après avoir lu le message sur la barre d’état, vous ne souhaitez plus effectuer cette commande, alors relachez le bouton de la souris en dehors de la zone de la barre d’outils.
 
-![](/media/archive/c617c04825062bad561d4ec5.jpg)
+![](/media/archive/2006/c617c04825062bad561d4ec5.jpg)
 
 La partie droite de la barre d’état possède quatre zones. La première montre les coordonnées x,y,z de la position courante du curseur : x et y sont mesurés en tenons et z est mesuré en briques et plates (1/3 de brique). Par exemple, x,y,z 88.00,40.00,2.2 donne 88 et 40 tenons avec une hauteur de 2 briques et 2 tiers de brique. L’origine x,y est un peu arbitraire puisque vous pouvez ajouter des éléments dans n’importe quelle direction y compris à des coordonnées négatives. Mais la position par défaut du curseur est simplement définie à 0,0. L’origine z de 0 est le ras du sol.  
 La seconde zone montre l’angle et la pente. C’est soit l’angle et la pente à laquelle le prochain élément sera placé, ou bien c’est l’angle et la pente de l’élément sélectionné si le curseur se trouve entre deux éléments jointifs. L’angle est mesuré dans le sens des aiguilles d’une montre avec le 0 à droite. La pente est mesurée en briques et plates pour une longueur de 16 tenons.  
@@ -435,7 +435,7 @@ La souris est employée pour sélectionner et déplacer une ou plusieurs pièces
 En guise d’exemple, nous allons ajouter au registre l’élément correspondant au terminal d’aéroport de la boite 6399. C’est un élément complexe, donc si vous réussissez cet exercice, tous les autres vous sembleront faciles.  
 Voici l’image bitmap et regardons comment procéder :
 
-![](/media/archive/c48c751a0bfbfd65e0842b58.jpg)
+![](/media/archive/2006/c48c751a0bfbfd65e0842b58.webp)
 
   
 Basculer dans le mode Registre (CTRL+TAB).  
@@ -456,7 +456,7 @@ Cet élément possède des ports, alors nous devons lui définir une géométrie
 Remplissez les informations pour cet élément comme suit :  
 \- Les limites extérieures incluent les dépassements et les surfaces transparentes.
 
-![](/media/archive/c48c751a0bfbfd65e0842b58.jpg)
+![](/media/archive/2006/c48c751a0bfbfd65e0842b58.webp)
 
   
 \- **Geometry Type** : Choississez "Custom" pour ce champ. Tout élément ne correspondant à un élément des barres d’outils de Track Designer doit être "custom" pour ce champ.  
@@ -481,7 +481,7 @@ Il reste possible de définir manuellement les pentes des voies en utilisant les
 Seuls les voies de train sont concernées par les pentes.  
 L’exemple suivant montre une rampe avec une pente maximale de 3 plates (rappel : 1 plate = 1/3 de brique) par élément de voie et un changement maximum d’une plate par élément de voie.
 
-![](/media/archive/cbf0540c9dcc7fbbe738c003.jpg)
+![](/media/archive/2006/cbf0540c9dcc7fbbe738c003.webp)
 
 * * *
 

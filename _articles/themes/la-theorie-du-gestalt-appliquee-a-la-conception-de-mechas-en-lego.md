@@ -39,11 +39,11 @@ Ce penchant vient probablement de l’urgence à différencier les situations da
 
 Un exemple, sur cette image nous pensons immédiatement voir deux disques superposés, le rouge sur le noir, une solution parfaitement valide mais qui occulte pourtant la forme immédiate qui s’offre à nous : un croissant de lune noir qui embrasse un disque rouge.
 
-![](/media/archive/c652a526b9369bb7d0e34d92.gif)
+![](/media/archive/2006/c652a526b9369bb7d0e34d92.gif)
 
 L’esprit associe à la forme noire ce qu’il sait déjà de la forme rouge et suppose que cette interprétation est plus probable que la présence hétéroclite d’un disque et d’un croissant.
 
-![](/media/archive/9590bd87340ed9d291831a44.gif)
+![](/media/archive/2006/9590bd87340ed9d291831a44.gif)
 
 Comment celà s’applique-t-il à la construction LEGO ? En utilisant le concept de simplicité nous pouvons assembler des pièces qui ne font qu’un. Plusieurs tuiles peuvent faire une jambe ou un pied. En joignant ces éléments nous créons une forme unifiée que l’esprit pourra solidariser comme un tout. L’usage de la notion de simplicité nous aide à identifier le modèle comme un ensemble cohérent.
 
@@ -53,13 +53,13 @@ L’idée étant que l’intention du constructeur doit se refléter dans ses ch
 
 **Clôture**
 
-![](/media/archive/83a717b149f4ca344044705d.jpg)
+![](/media/archive/2006/83a717b149f4ca344044705d.webp)
 
 Un objet complexe comme un modèle de mecha est en réalité un groupe d’éléments plus simples que l’esprit réunit en une seule entité. Un visage est la réunion des yeux, oreilles, nez, bouche... Vous reconnaissez un visage familIer même si une partie vous est cachée (par exemple par un chapeau et des lunettes de soleil). Votre esprit fourni les parties manquantes qui complètent les parties visibles tant qu’elles sont en importance suffisante.
 
 Ceci peut être illustré par la série de cercles qui suit.
 
-![](/media/archive/5008fd206fa9b60d64082ee2.gif)
+![](/media/archive/2006/5008fd206fa9b60d64082ee2.gif)
 
 En lisant de gauche à droite la forme est toujours identifiable comme un cercle alors que l’on en retire de plus en plus jusqu’à ce qu’il manque davantage que ce qu’il reste. Ce phénomène s’appelle la clôture parce que l’esprit "ferme" l’image en fournissant les éléments manquants.
 

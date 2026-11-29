@@ -19,7 +19,7 @@ Un réseau à l’échelle 1/450e dans une Lanterne authentique, de beaux paysag
 
 Notre stand FreeLUG était composé à l’intérieur du circuit TGV de Franck, avec sa ville Legoland, qui cette fois encore a ravivé pleins de souvenirs aux grands et une partie de la ville modular de Mamy Danny avec scénettes Halloween (enfants déguisés et groupe de rock machiavélique). Hors circuit on pouvait contempler la cité médiévale de Franck. Notre stand (un des deux seuls à hauteur d’enfants) a vu défiler tous les jeunes visiteurs, certains sont restés le temps de la visite par leurs parents de l’expo, et comme dit Franck "notre stand FreeLUG fonctionne comme un aspirateur à enfants." Beaucoup d’adultes ont emporté des cartes de l’association.
 
-![](/media/archive/1927f6d397a96c3b603aa3f3.jpg)
+![](/media/archive/2014/1927f6d397a96c3b603aa3f3.webp)
 
 Deux jours sympathiques pendant lesquels notre stand fut une fois de plus une belle vitrine pour cette grande firme aux petites briques.
 

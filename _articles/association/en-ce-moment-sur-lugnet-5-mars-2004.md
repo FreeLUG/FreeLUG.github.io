@@ -22,13 +22,13 @@ Vous retrouverez [la traduction du discours prononcé par Jake McKee](/articles/
 
 BrickFest a été l’occasion de décerner des récompenses : allez donc jeter un coup d’oeil aux meilleurs [MOCs](http://pdx.brickfest.com/mocawards.php) dans chacune des catégories.
 
-![](/media/archive/1fd81b663d27589a4b667d85.jpg)
+![](/media/archive/2004/1fd81b663d27589a4b667d85.webp)
 
 **Robotique**
 
 Nous retrouvons ce mois notre ami [Steve Hassenplug](http://news.lugnet.com/org/us/indylug/?n=937), déjà renommé pour son robot [LegWay](/articles/yal-robot-equilibriste/), pour une création réellement incroyable : Un "Puissance 4" automatisé par deux (?)[RCX](/articles/liste-d-acronymes/).
 
-![](/media/archive/a2e37a2760ddf1ce73ad691a.jpg)
+![](/media/archive/2004/a2e37a2760ddf1ce73ad691a.webp)
 
 Non seulement le RCX est programmé pour jouer la partie mais il est aussi robotisé pour détecter et déplacer physiquement les jetons.
 
@@ -36,10 +36,10 @@ Non seulement le RCX est programmé pour jouer la partie mais il est aussi robot
 
 [John Neal](http://news.lugnet.com/announce/moc/?n=1826) vient de fêter ses 20 ans de mariage ! Quel intérêt me direz-vous ! Et vous auriez raison s’il n’avait offert pour cette occasion à sa femme ce superbe [bouquet de rose](http://www.mocpages.com/moc.php/3257)....en briques LEGO® :-)
 
-![](/media/archive/d2b9a5f8740e8bb6d5e4fde2.jpg)
+![](/media/archive/2004/d2b9a5f8740e8bb6d5e4fde2.webp)
 
 **Train**
 
 Et revoila [James Mathis](http://news.lugnet.com/trains/?n=22500) avec une nouvelle motrice : la db v200 allemande. Le plus incroyable c’est que James continue à fournir les [plans MLCad](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=74502) de ses fabuleux modèles ainsi que des [instructions de montage](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=74593) !
 
-![](/media/archive/1e0fc11492a807a7731ec34d.png)
+![](/media/archive/2004/1e0fc11492a807a7731ec34d.png)

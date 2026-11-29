@@ -31,7 +31,7 @@ A l’issue de Fana’briques 2007 (2ème édition), nous savons maintenant que 
 
 Les parents venus "accompagner" leurs enfants en sont restés bouche bée. Un collègue de boulot m’a glissé à l’oreille "maintenant je comprend pourquoi tu fais du LEGO".
 
-![](/media/archive/4845a7f6affafab6484f0284.jpg)
+![](/media/archive/2007/4845a7f6affafab6484f0284.webp)
 
 Cette exposition, c’est aussi la force de passionnés qui n’hésitent pas à faire des kilomètres pour partager avec le public leur passion. Je leur exprime ici ma gratitude.  
 Ma priorité est que ces exposants soient accueillis du mieux possible. Nous assurons les repas et l’hébergement (dans la limite du possible) afin que notre seule préoccupation soit le partage de notre passion.  
@@ -70,7 +70,7 @@ En effet, le public des deux cotés du Rhin a répondu en masse (le record est b
 Le beau temps fut également de la partie pendant tout le week-end, y compris lors du repas entre exposants et RRR du samedi soir en plein air (tartes flambées et vin du pays).  
 L’organisation fut impeccable.
 
-![](/media/archive/ef4ff2b8425ee189448ed36e.jpg)
+![](/media/archive/2007/ef4ff2b8425ee189448ed36e.webp)
 
 A la demande de Thierry, et pour le bien des petits enfants, les tables métalliques supportant mon réseau ont été posées au plus bas niveau, une première dans ce genre !  
 Tout le monde a pu voir les petits détails de mon réseau.  
@@ -103,7 +103,7 @@ Début après-midi : ouverture !
 Les visiteurs affluent le succès se confirme, les allées de l’exposition se remplissent ! Un public varié : petits enfants, grandes personnes, tous sont émerveillés !  
 La première journée se termine à la belle étoile dans une maison typiquement alsacienne où va se dérouler un repas fait de flammeküeche salées et sucrées, tous ensemble !
 
-![](/media/archive/459d3f8be047adb11f15bcc5.jpg)
+![](/media/archive/2007/459d3f8be047adb11f15bcc5.webp)
 
 Le dimanche va confirmer la première journée, encore plus de monde, que des yeux et des visages émerveillés devant nous, un vrai plaisir !
 
@@ -121,7 +121,7 @@ D’abord dans l’organisation, le fait de s’associer avec une association lo
 
 En second lieu, Thierry a eu l’excellente initiative d’inviter nos collègues Allemands et Belges, ce qui nous permet d’avoir un évènement d’ampleur internationale et non uniquement locale. La proximité de la frontière aide, mais sans l’accueil et la convivialité de nos amis Alsaciens ça n’aurait sans doute pas suffit à inciter nos amis à braver les kilomètres.
 
-![](/media/archive/dd9a9d7e111d5ab9094b91ad.jpg)
+![](/media/archive/2007/dd9a9d7e111d5ab9094b91ad.webp)
 
 Ensuite, il a fallu créer l’évènement, et s’appuyer sur la culture locale pour le faire, ce qui permet de faire retomber la portée de l’évènement sur toute la région. L’idée de la Bugatti, venue en voisine de Molsheim, nous a également permis de rencontrer d’autres passionnés (voir encadré) que nous saluons également à l’occasion.
 
@@ -155,7 +155,7 @@ Beaucoup de nos membres et visiteurs seront curieux, je pense, d’en savoir un 
 
 Tout d’abord un peu d’histoire. La société [BUGATTI](http://fr.wikipedia.org/wiki/Bugatti) installée à Molsheim a cessé son activité de production automobile en 1947. Un atelier a continué à fonctionner jusqu’en 1955 afin d’assurer la maintenance des anciennes voitures. Pour la famille Weiss, l’aventure BUGATTI a commencé avec le grand-père de Germain, suivi par le père et par Germain lui-même qui a débuté sa carrière de tourneur à l’usine BUGATTI.
 
-![](/media/archive/652e6bde138b7ee5c1ed60bf.jpg)
+![](/media/archive/2007/652e6bde138b7ee5c1ed60bf.webp)
 
 **Horloge BUGATTI**
 
@@ -171,7 +171,7 @@ Mais Germain a pour lui le fait d’avoir réalisé sa BUGATTI à Molsheim et il
 
 Germain fait partie de l’association des [Enthousiastes BUGATTI Alsace](http://fr.groups.yahoo.com/group/EBABUGATTIwebclub/), dont les initiales sont EBA, comme celles de l’usine. Elle regroupe environ 230 membres et organise chaque année aux alentours du 15 Septembre (date de naissance d’Ettore BUGATTI), un grand rassemblement de BUGATTI à Molsheim, lieu de leur naissance. Si vous avez l’occasion de passer dans le coin, faites le détour, la BUGATTI en LEGO sera également de la fête m’a-t-on dit.
 
-![](/media/archive/dd51188353207993e4475ee0.jpg)
+![](/media/archive/2007/dd51188353207993e4475ee0.webp)
 
 **Pose du logo**
 
@@ -179,7 +179,7 @@ Germain Weiss en train d’apposer le logo Bugatti sur la T35 LEGO
 
 * * *
 
-![](/media/archive/f7e5b43656195fb9c814adb7.jpg)
+![](/media/archive/2007/f7e5b43656195fb9c814adb7.webp)
 
 ## Galeries de photos
 

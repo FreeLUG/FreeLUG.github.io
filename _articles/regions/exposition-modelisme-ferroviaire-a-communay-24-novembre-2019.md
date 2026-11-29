@@ -18,13 +18,13 @@ En tant que tout nouvel adhérent et ravi de pouvoir participer à ma première 
 
 Notre objectif a été de construire un joli diorama sur le thèmes City/train. Et comme nous étions optimistes et motivés, nous avions réservés un stand de 8.80m de long sur 1.60m de large, soit finalement le plus grand stand de l’exposition.
 
-[![](/media/archive/2f6ddfa4425cab5578d33c43.jpg)](https://www.freelug.org/IMG/jpg/dsc_1135_1_.jpg)
+[![](/media/archive/2020/2f6ddfa4425cab5578d33c43.webp)](https://www.freelug.org/IMG/jpg/dsc_1135_1_.jpg)
 
 Nous avions à la base une idée de plan ferroviaire, mais finalement, nous avons préféré construire notre tracé au gré de nos inspirations et de nos sets, puisque nous ne connaissions pas nos collections respectives.
 
 Au final, après presque 5h d’installation, démontage/remontage, modifications diverses, nous avons réussi à avoir une grande boucle pour les trains à grande vitesse, ainsi que deux petites boucles pour des trains de marchandises et tramways, le tout en trois circuits distincts afin de pouvoir faire tourner trois trains simultanément sans avoir besoin d’un agent de régulation du trafic...
 
-[![](/media/archive/71c1f5c512e198a4e161fcee.jpg)](https://www.freelug.org/IMG/jpg/dsc_1144_1_.jpg)
+[![](/media/archive/2020/71c1f5c512e198a4e161fcee.webp)](https://www.freelug.org/IMG/jpg/dsc_1144_1_.jpg)
 
 Notre diorama a été découpé en plusieurs zones avec, dans l’ordre :
 
@@ -33,26 +33,26 @@ Notre diorama a été découpé en plusieurs zones avec, dans l’ordre :
 -   une zone plutôt campagne avec un moulin à aubes, des maisons, des serres, et les superbes éoliennes de Sylvain D.
 -   une dernière zone avec le fameux monorail ClassicSpace et de très belles gares réalisées par Sylvain D.
 
-[![](/media/archive/23fb728787d96cca0dd7a292.jpg)](https://www.freelug.org/IMG/jpg/dsc_1137_1_.jpg)
+[![](/media/archive/2020/23fb728787d96cca0dd7a292.webp)](https://www.freelug.org/IMG/jpg/dsc_1137_1_.jpg)
 
 Le jour J, nous étions présents à l’aube pour mettre en place les quelques idées nouvelles trouvées pendant la soirée/nuit, et surtout prêts à accueillir le public (avec une certaine fébrilité pour ma part).
 
-[![](/media/archive/44c0e891a6bbb0e468c73490.jpg)](https://www.freelug.org/IMG/jpg/dsc_1139_1_.jpg)
+[![](/media/archive/2020/44c0e891a6bbb0e468c73490.webp)](https://www.freelug.org/IMG/jpg/dsc_1139_1_.jpg)
 
 Au final, nous avons eu des visiteurs en permanence, des adultes et enfants, s’émerveillant devant tous ces LEGO, les petits détails, la possibilité de "conduire" le train avec la télécommande.  
 Nous avons aussi eu le droits aux questions classiques, a priori, d’une exposition (mais nouvelles pour moi), telles que "Combien de temps avez-vous mis pour installer ?", "Est-ce que vous avez une pièces dédiée pour cela chez vous ?", "Est-ce que LEGO vous aide pour avoir tous ces sets ?", etc.
 
-[![](/media/archive/faa7986047c45aa477e34709.jpg)](https://www.freelug.org/IMG/jpg/dsc_1142_1_.jpg)
+[![](/media/archive/2020/faa7986047c45aa477e34709.webp)](https://www.freelug.org/IMG/jpg/dsc_1142_1_.jpg)
 
 Je retiens également les échanges avec des passionnés sur les techniques de construction, les sets, les évolutions, ou encore d’autres organisateurs de manifestations intéressés pour avoir un stand LEGO sur leur prochain évènement.
 
-[![](/media/archive/2866e3e4dacc79867cdb2071.jpg)](https://www.freelug.org/IMG/jpg/dsc_1136_1_.jpg)
+[![](/media/archive/2020/2866e3e4dacc79867cdb2071.webp)](https://www.freelug.org/IMG/jpg/dsc_1136_1_.jpg)
 
 La journée est passée à vitesse grand V et, malgré une gestion à flux tendu des piles pour mes trains, tous ont pu circuler et ainsi proposer un diorama animé sur la journée.
 
-[![](/media/archive/fc413c6c4738fe7c8282c933.jpg)](https://www.freelug.org/IMG/jpg/dsc_1138_1_.jpg)
+[![](/media/archive/2020/fc413c6c4738fe7c8282c933.webp)](https://www.freelug.org/IMG/jpg/dsc_1138_1_.jpg)
 
 Un très grand merci à FreeLUG pour m’avoir permis de faire ma première exposition LEGO, ainsi qu’à l’AMFL pour nous avoir accueillis.  
 J’ai a priori attrapé le virus de l’exposition et suis impatient de pouvoir en refaire une. Merci également à Sylvain pour son aide précieuse, ses conseils et ses MOCs superbes, entre autres choses.
 
-[![](/media/archive/9ab388fc4add6968b1125b08.jpg)](https://www.freelug.org/IMG/jpg/dsc_1149_1_.jpg)
+[![](/media/archive/2020/9ab388fc4add6968b1125b08.webp)](https://www.freelug.org/IMG/jpg/dsc_1149_1_.jpg)

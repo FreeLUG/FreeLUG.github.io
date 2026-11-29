@@ -52,7 +52,7 @@ L’association FreeLUG a été invitée à participer à une petite exposition 
 
 Nous rappelons que le prêt de matériel se fait pour les expositions/animations qui ont été validées par les membres du CA. Les demandes doivent être postées par la personne intéressée, sur la liste CA, suffisamment à l’avance pour que nous puissions en tenir compte et organiser le transfert de matériel. Afin de faciliter le travail des uns et des autres, le CA propose d’utiliser le fichier ci-dessous
 
-[![](/media/archive/dac7a202e962fd183fbc2d21.svg)](https://www.freelug.org/IMG/xlsx/demande_materiel_FreeLUG_V2.xlsx "Excel - 745.8 kio")
+[![](/media/archive/2014/dac7a202e962fd183fbc2d21.svg)](https://www.freelug.org/IMG/xlsx/demande_materiel_FreeLUG_V2.xlsx "Excel - 745.8 kio")
 
 ## Point avancement sur le dépôt des statuts
 

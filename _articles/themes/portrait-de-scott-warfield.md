@@ -17,7 +17,7 @@ Quand le site [LEGOFan](http://www.legofan.org/) a été relancé, un message fu
 
 Ne vous êtes vous jamais demandé ce qu’il se passe quand on plonge en eaux peu profondes ? Je ne l’avais jamais imaginé jusqu’à ce qu’il y a trois ans de cela je plonge au mauvais endroit dans la piscine d’un ami. Il en résulta une fracture de la colonne vertébrale. Pour le dire plus simplement, je me suis brisé le cou.
 
-![](/media/archive/7a8940293d2f3644afecc556.jpg)
+![](/media/archive/2005/7a8940293d2f3644afecc556.webp)
 
 Après quelques mois à l’hôpital, le diagnostic final fut celui d’une paralysie au niveau de la 6ième vertèbre. Une telle blessure implique une paralysie en dessous de la poitrine. Je peux utiliser mes épaules, mes biceps et mes poignets. Les biceps, situés sur le dessus du bras, me permettent de fléchir au niveau des coudes. Je ne peux pas utiliser mes triceps ou mes doigts. Les triceps sont sous les bras. Ils permettent d’étendre les bras. J’utilise un fauteuil roulant électrique, parfois une chaise classique pour muscler mes épaules et mes bras.
 
@@ -37,7 +37,7 @@ Mais comment fait-on pour construire des modèles LEGO® sans utiliser ses doigt
 
 Mon alliée est bien sur cette pince. Je peux facilement prendre les pièces comme vous le voyez sur cette photo.
 
-![](/media/archive/f3e152bbb430b48b42b8183b.jpg)
+![](/media/archive/2005/f3e152bbb430b48b42b8183b.webp)
 
 Elle est vraiment utile à plein d’activités comme par exemple le branchement de mon portable. Les tenons sur les pièces les rendent d’ailleurs particulèrement facile à attraper.
 
@@ -49,7 +49,7 @@ Je me rappelle que j’ai fini par me demander "mais pourquoi donc font ils des 
 
 Grâce à mes connaissances en informatique, j’ai pu utiliser MLCAD et LDraw afin de créer mes propres modèles. J’espère aussi pouvoir acheter les pièces pour les construire. Je travaille en ce moment sur la modélisation du vaisseau de combat de Buck Rogers.
 
-![](/media/archive/328a6bc6796180aa56b4855f.jpg)
+![](/media/archive/2005/328a6bc6796180aa56b4855f.webp)
 
 Une autre facette réjouissante et magnifique que m’a offert LEGO, c’est de pouvoir partager du temps avec mon beau-fils de 11 ans. Tétraplégique, confiné dans une chaise roulante, je ne peux prendre part à des activités telles que le baseball ou simplement donner un coup de pied dans un ballon de foot, activités que pratiquent les garçons de 11 ans. Levin aime les briques LEGO autant que moi, et c’est donc quelquechose que nous pouvons faire ensemble. Cela me redonne le moral de pouvoir passer du temps avec lui à travers un hobby que nous aimons tout les deux autant.
 

@@ -39,7 +39,7 @@ SPA consiste en trois étapes linéaires, répétées indéfiniment :
 
 Toutes les tâches sont connues à chaque niveau, et affectent le résultat à chaque itération.
 
-![](/media/archive/8c4b59b2eb1fba6bb9cf0d29.gif)
+![](/media/archive/2009/8c4b59b2eb1fba6bb9cf0d29.gif)
 
 Les avantages : facilité de compréhension du mode de fonctionnement (qui fait quoi).
 
@@ -54,11 +54,11 @@ Introduit par Brooks (86) dans une série d’articles, elle consiste en un ense
 
 |  |  |
 | --- | --- |
-| [![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/A_Robust_Layered_Control_System_-_Brooks_AI_Memo864.pdf "PDF - 1.6 Mio") **A.I Memo 864, Brooks 86** A Robust Layered Control System | [![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Brooks-86.pdf "PDF - 860.6 kio") **A.I Memo 899, Brooks 86** Achieving A.I through building robots |
+| [![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/A_Robust_Layered_Control_System_-_Brooks_AI_Memo864.pdf "PDF - 1.6 Mio") **A.I Memo 864, Brooks 86** A Robust Layered Control System | [![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Brooks-86.pdf "PDF - 860.6 kio") **A.I Memo 899, Brooks 86** Achieving A.I through building robots |
 
 Chaque couche de comportements à une fonction définie. Les couches basses (de plus haute priorité), sont plus réactives (évitement d’obstacles, recherche de balises...). Les couches hautes sont plus réflexives (modélisation, localisation, planification). Chaque couche peut influer sur les entrées et les sorties des autres couches.
 
-![](/media/archive/43244e4ddd2174fba3f37b41.gif)
+![](/media/archive/2009/43244e4ddd2174fba3f37b41.gif)
 
 Les avantages : de conception modulaire, une couche peut être construite et testée après l’autre, pour progressivement construire un système complexe. Supporte une architecture massivement parallèle de façon intuitive (une couche, un module), ce qui évite un contrôle centralisé, gourmand en ressources. Conduit à des comportements émergents, "des comportements complexes (et utiles) peuvent être simplement le reflet d’un environnement complexe". L’intelligence du système réside entièrement dans le planificateur.
 
@@ -72,7 +72,7 @@ En réponse aux deux architectures proposées ci-dessus, et au vue de leurs limi
 **–** pas de régression infinie de couches ;  
 **–** pas d’influences sur les entrées/sorties des autres couches.
 
-[![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/New_approaches_-_Brooks.pdf "PDF - 175.1 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/New_approaches_-_Brooks.pdf "PDF - 175.1 kio")
 
 **TLA as Subsumption evolution, Brooks 91**
 
@@ -80,7 +80,7 @@ New Approaches to Robotics
 
 Les architectures purement délibératives sont lentes ; les commandes de type boucle ouverte ne peuvent réagir à la dynamique environnementale. Les architectures purement réactives sont rapides et répondent à la dynamique environnementale, mais il est dur de leur faire exécuter des tâches complexes. l’architecture hybride permet que des modules réactifs et délibératifs coopèrent.
 
-![](/media/archive/166bae3bd09bddeb52a02b1f.gif)
+![](/media/archive/2009/166bae3bd09bddeb52a02b1f.gif)
 
 L’architecture TLA consiste en trois couches (on s’en serait douté ;-).
 
@@ -113,7 +113,7 @@ Les comportements concurrents sont hiérarchisés de façon prédéfinie, ainsi 
 Le planificateur configure le contrôleur, répond aux évènements, traite de manière discrète le temps et les états internes, définie et configure les comportements spécifiques actifs du séquenceur, définie la "table d’éventualité" active, et répond aux évènements.  
 Il répond aux éventuels buts assignés par l’utilisateur (possibilité d’en changer en cours de mission). De plus, il maintient et utilise des représentations complexes de l’environnement (planification de la trajectoire d’un point à l’autre, mise à jour du plan en réponse à chaque évènement.
 
-[![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Integrating_Planning_and_Reacting_in_a_Heterogeneous_Asynchronous_Architecture.pdf "PDF - 70.5 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Integrating_Planning_and_Reacting_in_a_Heterogeneous_Asynchronous_Architecture.pdf "PDF - 70.5 kio")
 
 **TLA implementation, Erann Gat 94**
 
@@ -124,7 +124,7 @@ and Reacting in a Heterogeneous Asynchronous Architecture
 
 Voici qui clôt le petit tour d’horizon de l’histoire "classique" des concepts de réalisation des cerveaux de nos robots, reste encore d’autres aspects à aborder, parmi lesquels logique floue, neurones artificiels et sociétés de robots ne sont pas de la science fiction, mais bien des concepts opérationnels, qui guident l’élaboration des robots toujours plus complexes qui nous entourent...
 
-![](/media/archive/8611e18aa41bcd3d2192c893.jpg)
+![](/media/archive/2009/8611e18aa41bcd3d2192c893.webp)
 
 **hal**
 

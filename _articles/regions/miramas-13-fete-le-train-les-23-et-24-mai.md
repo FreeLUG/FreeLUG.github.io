@@ -20,4 +20,4 @@ Pour cela, nous avons un emplacement de 5x2m, et nous serons très heureux de vo
 **–** [A.P.P.A.F.](http://appaf.free.fr/)  
 **–** [Miramas en Provence](http://www.miramas.org/actualites/)
 
-![](/media/archive/b0b32aaafee1eb665fca22b2.jpg)
+![](/media/archive/2009/b0b32aaafee1eb665fca22b2.webp)

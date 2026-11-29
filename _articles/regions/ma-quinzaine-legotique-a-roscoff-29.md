@@ -25,7 +25,7 @@ En échange, j’ai demandé à la Mairie que les écoles soient invitées à ve
 
 Malgré mes efforts et ceux de l’adjointe au maire déléguée à l’Enfance, les directeurs d’école ne m’ont pas donné suite car les classes accusaient un retard dans leur programme scolaire, motif pas partagé par les parents d’élèves lors des journées portes ouvertes.
 
-![](/media/archive/e5bc281d5596c019e0c417b6.jpg)
+![](/media/archive/2011/e5bc281d5596c019e0c417b6.webp)
 
 J’avais aussi précisé aux élus que durant l’exposition, je procéderai à une révision complète du diorama sans gêner la visite.
 
@@ -33,7 +33,7 @@ Au final, sans les classes, j’avais beaucoup avancé dans mon travail et je me
 
 Le BOURBON ENTERPRISE, nouveau bateau de ma collection, a trouvé sa place définitive, je termine son canal.
 
-![](/media/archive/b1ab272cd96a92cc74c2bc89.jpg)
+![](/media/archive/2011/b1ab272cd96a92cc74c2bc89.webp)
 
 J’avais même demandé à la presse et aux élus pour faire deux journées portes-ouvertes avec entrée libre : 19 mars (50 personnes) et 26 mars (plus de 100 personnes). Accord unanime... J’ai amélioré le balisage alors que la presse parlait de jeux de construction, trop vague dans l’esprit des gens.
 

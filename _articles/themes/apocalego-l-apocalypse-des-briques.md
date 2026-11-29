@@ -20,69 +20,69 @@ Guerre, ruines, désolation, absence de végétation, aliens, zombies... voici l
 
 Les constructions favorites sont les dioramas de taille moyenne présentant une scène de désolation (bâtiments en ruine...) et de combat.
 
-![](/media/archive/b1a7fbdc6946bf72c1063835.jpg)
+![](/media/archive/2008/b1a7fbdc6946bf72c1063835.webp)
 
 **Clash (remyth)**
 
-![](/media/archive/c75e2c5485d1f393f3bc1bf7.jpg)
+![](/media/archive/2008/c75e2c5485d1f393f3bc1bf7.webp)
 
 **Downtown Doomsday (Legohaulic)**
 
 Face aux menaces et aux difficultés de s’abriter, la vie s’organise...
 
-![](/media/archive/eb13d1f584ce5ac21c729875.jpg)
+![](/media/archive/2008/eb13d1f584ce5ac21c729875.webp)
 
 **Checkpoint (Nathan Wells)**
 
-![](/media/archive/5f468f39535fef2c8fbf42f6.jpg)
+![](/media/archive/2008/5f468f39535fef2c8fbf42f6.webp)
 
 **Lionsgate Bridge (tiberium\_blue)**
 
 ... et les factions s’équipent
 
-![](/media/archive/abba6ef9e421e30f52bbd59a.jpg)
+![](/media/archive/2008/abba6ef9e421e30f52bbd59a.webp)
 
 **king of the road (mikepsiaki)**
 
 Le retour de quelques ressources végétales au milieu des ruines apporte l’espoir...
 
-![](/media/archive/e0420acee60a122710d6bb50.jpg)
+![](/media/archive/2008/e0420acee60a122710d6bb50.webp)
 
 **Sowing the seed of agriculture (nolnet)**
 
 tandis qu’on s’affère à décontaminer des survivants dans un recoin qui semble paisible en apparence...
 
-![](/media/archive/81b31f686dfa6b65a72bcce2.jpg)
+![](/media/archive/2008/81b31f686dfa6b65a72bcce2.webp)
 
 **Decontamination Site Delta 22 (Legohaulic)**
 
 Et si l’apocalypse nous apportaient de nouvelles créatures malveillantes ?
 
-![](/media/archive/e9897db1ed1859736d6a4579.jpg)
+![](/media/archive/2008/e9897db1ed1859736d6a4579.webp)
 
 **Howl of Lamentations Unending (Xifux)**
 
-![](/media/archive/2010191e98e8e73346665c02.jpg)
+![](/media/archive/2008/2010191e98e8e73346665c02.webp)
 
 **Ephram’s Garden (Brian Kescenovitz)**
 
-![](/media/archive/68109f9ea27610f99a2880db.jpg)
+![](/media/archive/2008/68109f9ea27610f99a2880db.webp)
 
 **Cyclopean Horror (Nannan Z)**
 
 ou plus humainement, quelques zombies...
 
-![](/media/archive/c4998f13527303cdb8bc346f.jpg)
+![](/media/archive/2008/c4998f13527303cdb8bc346f.webp)
 
 **Zombie Hunt (-Mainman-)**
 
-![](/media/archive/16cfa1005a8bfe871ddaf93d.jpg)
+![](/media/archive/2008/16cfa1005a8bfe871ddaf93d.webp)
 
 **Land of the Dead (cbolego)**
 
 ... qui étaient à l’honneur lors de la Zombies Apocafest de BrickCon 2008.
 
-![](/media/archive/5f97731408a5bb2c714aafc0.jpg)
+![](/media/archive/2008/5f97731408a5bb2c714aafc0.webp)
 
 **Zombie Apocafest (Dunechaser)**
 

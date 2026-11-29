@@ -13,7 +13,7 @@ source_url: "https://www.freelug.org/spip.php?article796"
 
 A la demande de la société LEGO France et des organisateurs du salon, FreeLUG prévoit de présenter sur un espace de 20m2 un diorama interactif de trains LEGO®.
 
-[![](/media/archive/a77ad92b77d9b5ba710ec168.jpg)](http://blog.kidexpo.fr/)
+[![](/media/archive/2008/a77ad92b77d9b5ba710ec168.webp)](http://blog.kidexpo.fr/)
 
 Le salon se tient du 31 Octobre au 2 Novembre 2008 au Parc des Expositions de la Porte de Versailles à Paris.
 

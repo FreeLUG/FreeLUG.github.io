@@ -28,6 +28,6 @@ C’est qu’en fait nous oublions que le plaisir de ce jeu vient avant tout du 
 
 Par exemple les modèles de la gamme Technic&reg s’accompagne toujours (presque ?) d’un modèle "bis". C’est toujours très agréable de monter ce second modèle et cela accroit la durée de vie du jeu. Le Technic&reg c’est pour les grands !! mais la gamme Designer&reg propose non pas un mais plusieurs modèles bis. Ce sont donc des sets à priviligier dans vos achats.
 
-[![](/media/archive/b99848c07e4e77a16d000b66.jpg)](http://shop.lego.com/product.asp?p=4100&c=0695C90D-5C0D-49E5-8564-64493BBC0761&d=11&t=5)
+[![](/media/archive/2004/b99848c07e4e77a16d000b66.webp)](http://shop.lego.com/product.asp?p=4100&c=0695C90D-5C0D-49E5-8564-64493BBC0761&d=11&t=5)
 
 Pour aller plus loin vous pourrez même trouver sur le net des notices de montage pour des [modèles officiels](http://www.freelug.org/article.php3?id_article=220) ou des [modèles de fans](http://www.freelug.org/article.php3?id_article=259@). Encore plus d’heures de montages pour occuper les enfants. Dans les cas désespérés faites un tour sur [BrickShelf](http://www.brickshelf.com/cgi-bin/recent.cgi). Vous y trouverez des photos des réalisations des fans, de quoi fournir des idées pour nourrir l’imagination de tous.

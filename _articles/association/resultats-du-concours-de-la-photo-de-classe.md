@@ -56,78 +56,78 @@ La première place revient à **Ronan C**
 
 Photo J, 14 points, Elle met en scène 21 minifigs, à noter la présence de la minifig FreeLUG derrière la fenêtre. Meilleur classement 1, plus mauvais 5.
 
-![](/media/archive/a6ffb58256ff783ab55e747b.jpg)
+![](/media/archive/2010/a6ffb58256ff783ab55e747b.webp)
 
 La seconde place revient à **Pierre C**
 
 Photo G, 21 points, Elle met en scène 12 minifigs. Meilleur classement 2, plus mauvais 7.
 
-![](/media/archive/5a6f0f6211b6b2fb9f2dfab8.jpg)
+![](/media/archive/2010/5a6f0f6211b6b2fb9f2dfab8.webp)
 
 La troisième place revient à **Jérémy R**
 
 Photo D, 26 points, Elle met en scène 12 minifigs, toutes sur le thème Toy’s story.
 
-![](/media/archive/11cbe517a12f3b22711fa4e7.jpg)
+![](/media/archive/2010/11cbe517a12f3b22711fa4e7.webp)
 
 La quatrième place revient à **Danielle Q**
 
 Photo A, 26 points, Elle met en scène 12 figurines Duplo. Meilleur classement 1, plus mauvais 10.
 
-![](/media/archive/036c7a2a10e612b71a08c8f3.jpg)
+![](/media/archive/2010/036c7a2a10e612b71a08c8f3.webp)
 
 La cinquième place revient à **Pierrick D**
 
 Photo H, 30 points, Elle met en scène 23 minifigs (le plus grand nombre). C’est aussi la photo qui a le plus varié dans le classement : elle a ainsi évolué de la première à l’avant-dernière place.
 
-![](/media/archive/943db737c683cc14a5d86989.jpg)
+![](/media/archive/2010/943db737c683cc14a5d86989.webp)
 
 La sixième place revient à **Erik A**
 
 Photo B, 30 points, Elle met en scène 12 minifigs. Meilleur classement 2, plus mauvais 9.
 
-![](/media/archive/4535429d817ed4a749dff9e4.jpg)
+![](/media/archive/2010/4535429d817ed4a749dff9e4.webp)
 
 La septième place revient à **Laurent C**
 
 Photo F, 35 points, Elle met en scène 14 minifigs sur un thème depuis longtemps oublié. Meilleur classement 3, plus mauvais 11.
 
-![](/media/archive/1cb35726695128001302a165.jpg)
+![](/media/archive/2010/1cb35726695128001302a165.webp)
 
 La huitième place revient à **Jonathan V**
 
 Photo E, 35 points, Elle met en scène 16 minifigs. Meilleur classement 3, plus mauvais 11.
 
-![](/media/archive/f906a01ea59f8ea414975d28.jpg)
+![](/media/archive/2010/f906a01ea59f8ea414975d28.webp)
 
 La neuvième place revient à **Pierre L**
 
 Photo I, 37 points, Elle met en scène 12 minifigs visiblement échappées d’un studio de cinéma. Meilleur classement 3, plus mauvais 12.
 
-![](/media/archive/3026c9f6a50bdf728792df26.jpg)
+![](/media/archive/2010/3026c9f6a50bdf728792df26.webp)
 
 La dixième place revient à **Étienne L**
 
 Photo C, 40 points, Elle met en scène 22 minifigs + R2D2 toutes issues de Star Wars. Meilleur classement 5, plus mauvais 10.
 
-![](/media/archive/601b78b0a7ab6513e1867bf5.jpg)
+![](/media/archive/2010/601b78b0a7ab6513e1867bf5.webp)
 
 La onzième place revient à **Frédéric B**
 
 Photo M, 45 points, Elle met en scène 17 minifigs. Meilleur classement 6, plus mauvais 11.
 
-![](/media/archive/2550bf268f3744b3b367f959.jpg)
+![](/media/archive/2010/2550bf268f3744b3b367f959.webp)
 
 La douzième place revient à **Sébastien R**
 
 Photo K, 51 points, Elle met en scène 17 figurines Duplo. Meilleur classement 4, plus mauvais 12.
 
-![](/media/archive/8c013092416f1c0e57dcd0d9.jpg)
+![](/media/archive/2010/8c013092416f1c0e57dcd0d9.webp)
 
 La treizième et dernière place revient à **Stéphane B**
 
 Photo L, 65 points, Elle met en scène 12 minifigs + 1 Maxifig. L’utilisation du filtre a visiblement été mal comprise. Meilleur classement 13, plus mauvais 13.
 
-![](/media/archive/4076ac9b3b52abff79b83079.jpg)
+![](/media/archive/2010/4076ac9b3b52abff79b83079.webp)
 
 Merci à tous les participants.

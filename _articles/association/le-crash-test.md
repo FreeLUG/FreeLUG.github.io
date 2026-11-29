@@ -19,11 +19,11 @@ Les besoins sont simples :
 
 **Le but :** lancer son véhicule contre l’obstacle, et perdre un maximum de pièces (ou d’ensembles de pièces).
 
-![](/media/archive/3154e9bc1f2ee829fe3957f3.jpg)
+![](/media/archive/2010/3154e9bc1f2ee829fe3957f3.webp)
 
 **La piste d’essai :**
 
-![](/media/archive/8ad8b0d3ded7b77f01734d5a.jpg)
+![](/media/archive/2010/8ad8b0d3ded7b77f01734d5a.webp)
 
 **Les contraintes :**  
 **–** le véhicule doit ressembler à un véhicule ;  

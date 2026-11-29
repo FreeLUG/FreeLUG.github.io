@@ -16,7 +16,7 @@ Il y a déjà un petit bout de temps, [Alban Nanty (Banban) nous présentait son
 
 Le chariot élévateur est tiré en parti du set 7992.
 
-![](/media/archive/2b2aa4bbbeb38fe483f861b6.jpg)
+![](/media/archive/2007/2b2aa4bbbeb38fe483f861b6.webp)
 
 **Le nouveau chariot**
 
@@ -31,7 +31,7 @@ Ce nouveau chariot élévateur fait :
 
 Comme je le disais au départ de cet article, l’idée est venue du set [7992 : le chargeur de containers](http://guide.lugnet.com/set/7992). J’ai gardé le châssis, c’est-à-dire les 2 briques Technic de 15 trous et les 2 plates 2x2 rouges, après le montage est venu tout seul.
 
-![](/media/archive/a9914b380ae4810953eaa368.jpg)
+![](/media/archive/2007/a9914b380ae4810953eaa368.webp)
 
 **Vue arrière**
 
@@ -46,7 +46,7 @@ ATTENTION : certaines pièces ne viennent pas du set d’origine.
 
 Certains vont dire que les deux chargeurs n’ont pas la même fonction, mais le but de cette comparaison est de faire une comparaison avec le chariot de Banban.
 
-![](/media/archive/1d5d968df656067333affb32.jpg)
+![](/media/archive/2007/1d5d968df656067333affb32.webp)
 
 **comparaison**
 
@@ -54,7 +54,7 @@ La première comparaison que je vais faire concerne la taille. Le chariot de Ban
 
 La seconde : la hauteur maximale de la fourche de Banban est de 5 briques, le mien est de 12 briques.
 
-![](/media/archive/311f4a678416090a9b7ca8cd.jpg)
+![](/media/archive/2007/311f4a678416090a9b7ca8cd.webp)
 
 **Vue avant**
 

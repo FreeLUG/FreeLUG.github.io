@@ -31,21 +31,21 @@ Plusieurs membres du VoldeCor (le comité régional FreeLUG sur la région Rhôn
 
 Voici quelques photos de l’animation :
 
-[![](/media/archive/fc2fb9ee4584e49f5b870c11.jpg)](https://www.freelug.org/IMG/jpg/IMG_1169.jpg)
+[![](/media/archive/2017/fc2fb9ee4584e49f5b870c11.webp)](https://www.freelug.org/IMG/jpg/IMG_1169.jpg)
 
-[![](/media/archive/09ed75db246cc25414afc59f.jpg)](https://www.freelug.org/IMG/jpg/IMG_1172.jpg)
+[![](/media/archive/2017/09ed75db246cc25414afc59f.webp)](https://www.freelug.org/IMG/jpg/IMG_1172.jpg)
 
-[![](/media/archive/fb63d45064c9199063352241.jpg)](https://www.freelug.org/IMG/jpg/IMG_1168.jpg)
+[![](/media/archive/2017/fb63d45064c9199063352241.webp)](https://www.freelug.org/IMG/jpg/IMG_1168.jpg)
 
-[![](/media/archive/c2d937d9c92681e42dd6fb6c.jpg)](https://www.freelug.org/IMG/jpg/IMG_1166.jpg)
+[![](/media/archive/2017/c2d937d9c92681e42dd6fb6c.webp)](https://www.freelug.org/IMG/jpg/IMG_1166.jpg)
 
-[![](/media/archive/fffcef455e66e99981ce96de.jpg)](https://www.freelug.org/IMG/jpg/IMG_1165.jpg)
+[![](/media/archive/2017/fffcef455e66e99981ce96de.webp)](https://www.freelug.org/IMG/jpg/IMG_1165.jpg)
 
-[![](/media/archive/209de4f98d2db37a5cbd17f9.jpg)](https://www.freelug.org/IMG/jpg/IMG_1171.jpg)
+[![](/media/archive/2017/209de4f98d2db37a5cbd17f9.webp)](https://www.freelug.org/IMG/jpg/IMG_1171.jpg)
 
-[![](/media/archive/e88825b4f2dd5ccae0f77eea.jpg)](https://www.freelug.org/IMG/jpg/IMG_1167.jpg)
+[![](/media/archive/2017/e88825b4f2dd5ccae0f77eea.webp)](https://www.freelug.org/IMG/jpg/IMG_1167.jpg)
 
-[![](/media/archive/66c4e47ec37a6a40e1ff09eb.jpg)](https://www.freelug.org/IMG/jpg/IMG_1175.jpg)
+[![](/media/archive/2017/66c4e47ec37a6a40e1ff09eb.webp)](https://www.freelug.org/IMG/jpg/IMG_1175.jpg)
 
 * * *
 

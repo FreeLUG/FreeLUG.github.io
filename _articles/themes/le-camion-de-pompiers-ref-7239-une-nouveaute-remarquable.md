@@ -18,13 +18,13 @@ Suite à l’achat de ce nouveau modéle que je trouvais attrayant et à la pres
 
 Commençons par une photo :
 
-![](/media/archive/c24d8ae2a4cb37982cb1df05.jpg)
+![](/media/archive/2005/c24d8ae2a4cb37982cb1df05.webp)
 
 **Modéle 7239**
 
 Boite face avant
 
-![](/media/archive/982ca0d15bfa0c031ec4cbc8.jpg)
+![](/media/archive/2005/982ca0d15bfa0c031ec4cbc8.webp)
 
 **Boite face arrière**
 
@@ -34,19 +34,19 @@ Voilà donc ce modéle LEGO référence 7239, nouvauté de cette nouvelle année
 
 A l’ouverture de la boite :
 
-![](/media/archive/6d1b861b840057d38963deff.jpg)
+![](/media/archive/2005/6d1b861b840057d38963deff.webp)
 
 **Contenu**
 
 Contenu de la boite
 
-![](/media/archive/325939e718923a75fec2d5f4.jpg)
+![](/media/archive/2005/325939e718923a75fec2d5f4.webp)
 
 **Plans**
 
 Plans pour la construction du modéle
 
-![](/media/archive/414212655dc91fb1f5e702c5.jpg)
+![](/media/archive/2005/414212655dc91fb1f5e702c5.webp)
 
 **Autocollants**
 
@@ -58,18 +58,18 @@ Autant de sachets, autant de notices ! Voiçi donc un premier point marquant, i
 Le montage s’avère facile, pas à priori d’incompréhension particuliére ( mais il est vrai que je suis rompu à cet exercice depuis longtemps ).  
 Voiçi les 3 parties assemblées :
 
-![](/media/archive/c6c8baadc5fa3349d7cdeed9.jpg)
+![](/media/archive/2005/c6c8baadc5fa3349d7cdeed9.webp)
 
 **Montage des 3 parties**
 
-![](/media/archive/4622a24cbd631ff506a7fc64.jpg)
+![](/media/archive/2005/4622a24cbd631ff506a7fc64.webp)
 
 **Montage final**
 
 Les différentes parties fonctionnels sont faciles à manoeuvrer ( attention à bien fixer l’échelle sur son support ).  
 **2 éme remarque :** L’échelle ne peut pas pivoter, il faut orienté le véhicule dans la bonne direction !
 
-![](/media/archive/f379df80299cbd2d724ac476.jpg)
+![](/media/archive/2005/f379df80299cbd2d724ac476.webp)
 
 **Les accessoires**
 
@@ -78,7 +78,7 @@ Accessoires pour les interventions des pompiers
 Le camion et sa remorque comprennent beaucoup de cases de rangement, c’est appréciable !  
 **3 éme remarque :**C’est là le plus gros reproche ! Il y a trop peu de matériel : pas de pelle, de pioche, de scie à métaux, de marteau, de piolet, de lance à incendie, de clef à molette, etc ... Certaines fixations prévues restent vides !
 
-![](/media/archive/fed32bebe1d074b209e7196d.jpg)
+![](/media/archive/2005/fed32bebe1d074b209e7196d.webp)
 
 **Modéles alternatifs**
 
@@ -89,7 +89,7 @@ Mais heureusement les AFOL’s sont là !
 Je me suis donc inspiré de cette gallerie pour réaliser le mien :  
 [http://brickshelf.com/cgi-bin/galle...](http://brickshelf.com/cgi-bin/gallery.cgi?f=110152)
 
-![](/media/archive/b862e8194fad00e2a37a4805.jpg)
+![](/media/archive/2005/b862e8194fad00e2a37a4805.webp)
 
 **Le modéle alternatif n°2**
 
@@ -97,7 +97,7 @@ Modéle alternatif
 
 Voiçi içi les premiers camions tout neufs de la future Caserne :
 
-![](/media/archive/e899084604cc49057669093a.jpg)
+![](/media/archive/2005/e899084604cc49057669093a.webp)
 
 **les 2 camions**
 

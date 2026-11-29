@@ -20,25 +20,25 @@ Là je n’avais plus le choix. Nous avons donc prévu de reprendre contact pour
 
 Comme le thème est le jeu, avec Thaaz nous avons installé l’atelier « FUSEE ».
 
-![](/media/archive/d5840b80ee49be609311de13.jpg)
+![](/media/archive/2012/d5840b80ee49be609311de13.webp)
 
 Plus un petit diorama dans l’air du temps, un village sous la neige.
 
-![](/media/archive/edddb39df39cb31c29c27928.jpg)
+![](/media/archive/2012/edddb39df39cb31c29c27928.webp)
 
 Avec le nouveau Père Noël (obligé d’anticiper l’ouverture de la dernière case du calendrier de l’avent) :
 
-![](/media/archive/2ae93daa346d999d19bac15b.jpg)
+![](/media/archive/2012/2ae93daa346d999d19bac15b.webp)
 
 La fusée a été montée une fois par jour, un peu plus haut le dimanche, ou une partie m’est tombée sur la tête (désolé il n’y a pas de vidéo).
 
 Samedi :
 
-![](/media/archive/c638bf0733ddedf3104633de.jpg)
+![](/media/archive/2012/c638bf0733ddedf3104633de.webp)
 
 Dimanche :
 
-![](/media/archive/834f414dcf9fb748dde9daef.jpg)
+![](/media/archive/2012/834f414dcf9fb748dde9daef.webp)
 
 Animation agréable avec une très bonne ambiance, heureusement que je n’ai jamais caché que mon hobby était les briques LEGO, car maintenant...
 
@@ -50,7 +50,7 @@ L’association 1,2,3 soleil apporte une collection énorme de jouets en bois et
 
 Il y a aussi beaucoup d’autres jeux fournis par la ludothèque et des associations de la ville.
 
-![](/media/archive/d834c7267e330381c5a04f7f.jpg)
+![](/media/archive/2012/d834c7267e330381c5a04f7f.webp)
 
 Nous n’avons pas eu le temps de jouer à tout, juste 2 ou 3 jeux d’adresse.
 

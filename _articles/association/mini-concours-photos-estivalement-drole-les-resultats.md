@@ -28,61 +28,61 @@ Les participations sont présentées dans l’ordre de réception.
 
 **01 - Duy Hai D. - Bonne trouvaille à la plage**
 
-[![](/media/archive/d0b0a512330c0122473d523d.jpg)](https://www.freelug.org/IMG/jpg/dhd_-_01_grand_.jpg)
+[![](/media/archive/2021/d0b0a512330c0122473d523d.webp)](https://www.freelug.org/IMG/jpg/dhd_-_01_grand_.jpg)
 
 * * *
 
 **02 - Gaultier O.-G. - La Main Verte**
 
-[![](/media/archive/f5e47304e3fb07ac7ea6c04e.jpg)](https://www.freelug.org/IMG/jpg/gog-01_grand_.jpg)
+[![](/media/archive/2021/f5e47304e3fb07ac7ea6c04e.webp)](https://www.freelug.org/IMG/jpg/gog-01_grand_.jpg)
 
 * * *
 
 **03 - Nathan B. (11 ans) - Île du diable perdu**
 
-[![](/media/archive/3f3003d0ece88e8b11d40e21.jpg)](https://www.freelug.org/IMG/jpg/nab-01_grand_.jpg)
+[![](/media/archive/2021/3f3003d0ece88e8b11d40e21.webp)](https://www.freelug.org/IMG/jpg/nab-01_grand_.jpg)
 
 * * *
 
 **04 - Nadège B. - Rencontre avec la baleinicorne**
 
-[![](/media/archive/9b35f576bc8fbf2f281c4273.jpg)](https://www.freelug.org/IMG/jpg/nb-01_grand_-2.jpg)
+[![](/media/archive/2021/9b35f576bc8fbf2f281c4273.webp)](https://www.freelug.org/IMG/jpg/nb-01_grand_-2.jpg)
 
 * * *
 
 **05 - Camille V. - La revanche de la glace à la fig’**
 
-[![](/media/archive/7bf1c7ee7ce3827b1235378d.jpg)](https://www.freelug.org/IMG/jpg/cv-01-2.jpg)
+[![](/media/archive/2021/7bf1c7ee7ce3827b1235378d.webp)](https://www.freelug.org/IMG/jpg/cv-01-2.jpg)
 
 * * *
 
 **06 - Rémi L. - Camping Sauvage**
 
-[![](/media/archive/2aa4b5f869458440ba4c397e.jpg)](https://www.freelug.org/IMG/jpg/rl-01_grand_-5.jpg)
+[![](/media/archive/2021/2aa4b5f869458440ba4c397e.webp)](https://www.freelug.org/IMG/jpg/rl-01_grand_-5.jpg)
 
 * * *
 
 **07 - Maxime D. - Un BBQ sous un soleil Freelugien**
 
-[![](/media/archive/3a6cb40c03a0d4c89047e8cc.jpg)](https://www.freelug.org/IMG/jpg/md-01_grand_.jpg)
+[![](/media/archive/2021/3a6cb40c03a0d4c89047e8cc.webp)](https://www.freelug.org/IMG/jpg/md-01_grand_.jpg)
 
 * * *
 
 **08 - Jean-Michel R - Vraiment l’été ?**
 
-[![](/media/archive/f77c927494138f2f8e60189a.jpg)](https://www.freelug.org/IMG/jpg/jmr-01_grand_-2.jpg)
+[![](/media/archive/2021/f77c927494138f2f8e60189a.webp)](https://www.freelug.org/IMG/jpg/jmr-01_grand_-2.jpg)
 
 * * *
 
 **09 - Julien F. - Tea-Time au sommet**
 
-[![](/media/archive/6a7a40b37fcae5141a1009ec.jpg)](https://www.freelug.org/IMG/jpg/jf-01_grand_-2.jpg)
+[![](/media/archive/2021/6a7a40b37fcae5141a1009ec.webp)](https://www.freelug.org/IMG/jpg/jf-01_grand_-2.jpg)
 
 * * *
 
 **10 - Erik A. - Mouette perchée**
 
-[![](/media/archive/1300ff190b3f92aef3a9b3cb.png)](https://www.freelug.org/IMG/png/ea-01_grand_.png)
+[![](/media/archive/2021/1300ff190b3f92aef3a9b3cb.png)](https://www.freelug.org/IMG/png/ea-01_grand_.png)
 
 * * *
 
@@ -122,7 +122,7 @@ Vous pouvez retrouver la vidéo du tirage [ici](https://www.youtube.com/watch?v=
 
 Pour expliquer le nombre de points plus élevés que d’habitude sur ce concours, ce n’est pas que nous avons eu plus de juges que d’habitude mais juste une nouvelle version de vote par critère. Chaque participant gagnait des points en fonction de critères définis. La méthode est intéressante et sera surement améliorée pour les concours à venir. Ci dessous le bulletin de vote vierge pour les plus curieux.
 
-[![](/media/archive/69eb9cd69c2008e8ded0ceea.jpg)](https://www.freelug.org/IMG/jpg/vote_022.jpg)
+[![](/media/archive/2021/69eb9cd69c2008e8ded0ceea.webp)](https://www.freelug.org/IMG/jpg/vote_022.jpg)
 
 Classement :  
 1\. Camille V. (125 pts)  

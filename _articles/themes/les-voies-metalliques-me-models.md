@@ -24,7 +24,7 @@ Faut-il acheter ces ensembles de voies ou continuer de chercher des ’rails’ 
 
 Donc, curieux, j’achète quelques sets que je reçois assez rapidement. Première bonne surprise, le vendeur m’a mis en plus un set de demi-rails et accompagné d’un petit mot.
 
-![](/media/archive/850b15881d556addb94b3483.jpg)
+![](/media/archive/2011/850b15881d556addb94b3483.webp)
 
 Cela est très commercial... mais fait aussi très plaisir.
 
@@ -47,7 +47,7 @@ Pour l’instant, uniquement des voies droites sont disponibles en deux couleurs
 **–** gris : Gray (suffixe G)  
 **–** marron : Brown (suffixe B)
 
-![](/media/archive/bd6242155f1082d82f7db18a.jpg)
+![](/media/archive/2011/bd6242155f1082d82f7db18a.webp)
 
 ## Le concept de base
 
@@ -55,7 +55,7 @@ L’idée de départ est très simple comme toutes les bonnes idées : pouvoir 
 
 En fait c’est un retour aux sources : les premières voies LEGO 4,5V et 12V étaient sur ce principe et étaient de la même façon commercialisés en différents sets.
 
-![](/media/archive/4d18502b2364837ded0fa331.jpg)
+![](/media/archive/2011/4d18502b2364837ded0fa331.webp)
 
 ## Les rails
 
@@ -63,27 +63,27 @@ Le coupon de rail est à base d’un simple profilé d’aluminium en T. Le socl
 
 Chaque extrémité de rails est usiné à moitié pour permettre l’emboitement longitudinal ainsi que ’si possible’ la continuité électrique (je reviendrai sur ce point).
 
-![](/media/archive/cacbfac33c7af1fe46a291e5.jpg)
+![](/media/archive/2011/cacbfac33c7af1fe46a291e5.webp)
 
 En examinant visuellement de près cet usinage [^1] : il n’est pas de bonne qualité pour ne pas dire plus. Mais la question reste posée de savoir si cette non qualité apparente de la surface pourrait-elle être en fait une tentative de créer de la rugosité pour la continuité électrique ?
 
-![](/media/archive/7fa924f0e9ddcb500e38e762.jpg)
+![](/media/archive/2011/7fa924f0e9ddcb500e38e762.webp)
 
 Car la continuité électrique est un problème.
 
 La rigidité de l’aluminium ne permet pas facilement de donner une légère courbure au bout des rails pour assurer un fort contact de jonction. Donc le contact est approximatif voir aléatoire sans l’usage d’éclisses ou de jonctions vissés comme le font les modélistes.
 
-![](/media/archive/c37ebc9c58da825e09f3b932.jpg)
+![](/media/archive/2011/c37ebc9c58da825e09f3b932.webp)
 
 Pour pallier à ce problème, chaque set et livré avec un jeu de bande autocollante aluminium à mettre sur les embouts de connexion avant le clipsage des rails. Montage à usage unique... (ME Models vend séparément des sachets de ces bandes sur son site !)
 
-![](/media/archive/358368c149355063101158e5.jpg)
+![](/media/archive/2011/358368c149355063101158e5.webp)
 
 Là aussi, leur découpage semble très artisanal.
 
 Dernier point en ce qui concerne la partie électrique : les connecteurs d’alimentation électrique 9V du boitier régulateur LEGO ne se montent pas sur les rails ME Models.
 
-![](/media/archive/82bdd6b0bd0121ced730f1d1.jpg)
+![](/media/archive/2011/82bdd6b0bd0121ced730f1d1.webp)
 
 ## Les jonctions
 
@@ -91,11 +91,11 @@ Elles sont selon le constructeur en ABS. A l’examen visuel on a plus l’impre
 
 Les emboitements entre ces pièces elles-mêmes et entre ces pièces et un embout de voie LEGO sont plutôt bons mais pas finement ajustés.
 
-![](/media/archive/10f1a7ce6c05eae20faff684.jpg)
+![](/media/archive/2011/10f1a7ce6c05eae20faff684.webp)
 
 Longitudinalement, le raccord est bon en terme de niveau vertical y compris avec les voies LEGO.
 
-![](/media/archive/0c4608fd50d5dbb8f72d553b.jpg)
+![](/media/archive/2011/0c4608fd50d5dbb8f72d553b.webp)
 
 Notez qu’en fait, ces jonction ne sont pas indispensables et que le montage d’une voie avec des rails ME Models peut se faire entièrement par exemple sur des plates 2x8 rouges. Votre imagination fera le reste et c’est là où les courbes ME Models manquent.
 

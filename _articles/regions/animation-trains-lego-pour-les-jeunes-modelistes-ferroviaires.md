@@ -26,19 +26,19 @@ Un des objectifs inscrits dans les statuts de notre association FreeLUG est de f
 
 Ici pour la première fois, la FFMF nous a demandé d’animer un atelier, c’est à dire au-delà de la fourniture des briques, nous sommes également intervenus pour aider les enfants à mettre en oeuvre quelques techniques de montage et nous les avons aidé dans la réalisation de leur modèles. C’est un grand moment d’échange, même si nous avons été débordés par l’enthousiasme des jeunes modélistes. Nous n’étions pas de trop avec les deux Ericks, Nicolas et moi-même pour encadrer avec Bruno Saunier tout ce jeune public.
 
-![](/media/archive/8da4a484881cd816ee0824ca.jpg)
+![](/media/archive/2007/8da4a484881cd816ee0824ca.webp)
 
 **Présentation**
 
 L’atelier a commencé par la présentation de quelques techniques de construction, purement AFOLs, réalisée à partir des [articles réalisés par Didier Enjary](/articles/rencontre-avec-james-mathis/), présentant les techniques de construction de James Mathis et par Erik Amzallag.
 
-[![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Atelier_Trains_LEGO_FFMF.pdf "PDF - 6.6 Mio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Atelier_Trains_LEGO_FFMF.pdf "PDF - 6.6 Mio")
 
 **Présentation réalisée aux enfants (6.6 Mo)**
 
 Nous avons également pu présenter quelques logiciels permettant de réaliser des plans de réseaux trains LEGO ou ses propres modèles tels que LDD et MLCAD.
 
-![](/media/archive/1033238a4c594e346d0c5b4c.jpg)
+![](/media/archive/2007/1033238a4c594e346d0c5b4c.webp)
 
 **Eric sur son atelier**
 
@@ -46,7 +46,7 @@ Ensuite nous avons mis à disposition les pièces des 6 sets Hobby Train (dont 2
 
 Un groupe s’est chargé avec l’aide de Nicolas de la réalisation du réseau.
 
-![](/media/archive/1e0d22e48ec9a23cec9edf99.jpg)
+![](/media/archive/2007/1e0d22e48ec9a23cec9edf99.webp)
 
 **Le réseau**
 

@@ -25,17 +25,17 @@ source_url: "https://www.freelug.org/spip.php?article1773"
 
 Dès l’ouverture du LEGO store, à 10h00, Pierre et Jean-Alain attendaient devant les portes. Après avoir traversé "presque" toute la ville, j’arrivais pour distribuer les étiquettes "Community" tant convoitées, puisqu’elles offrent -15% sur tout le magasin le jour de l’AFOL’s day.
 
-[![](/media/archive/ed50bbeb6a1461cf078d25e0.jpg)](https://www.freelug.org/IMG/jpg/Photo16.jpg)
+[![](/media/archive/2014/ed50bbeb6a1461cf078d25e0.webp)](https://www.freelug.org/IMG/jpg/Photo16.jpg)
 
 Dès le départ, il nous a fallu discuter un peu avec la responsable du magasin qui n’avait pas lu les consignes d’achat pour les AFOLs de la même façon que nous. Finalement, après un coup de téléphone salvateur, nous sommes tombés d’accord sur des limites d’achat plus favorables que celles que nous avions compris de notre côté. Tout est bien qui fini bien, dans l’intérêt du commerce :)
 
-[![](/media/archive/5fded729b2e6527b3ba28c40.jpg)](https://www.freelug.org/IMG/jpg/20140201_111539.jpg)
+[![](/media/archive/2014/5fded729b2e6527b3ba28c40.webp)](https://www.freelug.org/IMG/jpg/20140201_111539.jpg)
 
 **Sur la photo : Laurent, Danny, Jean-Alain et Pierre.**
 
 Laurent est arrivé très peu après l’ouverture suivi de Jérôme, Danny et Mathieu, qui a retrouvé un copain de BrickPirate en la personne de Nicolas.
 
-[![](/media/archive/f5a4fcb30e78ba615c911dec.jpg)](https://www.freelug.org/IMG/jpg/20140201_112235.jpg)
+[![](/media/archive/2014/f5a4fcb30e78ba615c911dec.webp)](https://www.freelug.org/IMG/jpg/20140201_112235.jpg)
 
 **Sur la photo : FreeLUGgy, BrickPiratos et FreeLUGguette.**
 
@@ -44,7 +44,7 @@ Après 2 heures de route pluvieuse, Arnaud, venant de la banlieue lyonnaise, nou
 C’est vers 12h30 que nous sommes allés déjeuner rue Lamartine dans un restaurant au buffet à volonté.  
 Nous sommes arrivés au restoLEGO les bras encombrés pour certains, mais heureusement que d’autres avaient pu passer déposer leurs achats dans le coffre de leur voiture.
 
-[![](/media/archive/b9dfddc5fbf815332e36980f.jpg)](https://www.freelug.org/IMG/jpg/20140201_124755.jpg)
+[![](/media/archive/2014/b9dfddc5fbf815332e36980f.webp)](https://www.freelug.org/IMG/jpg/20140201_124755.jpg)
 
 Vous reconnaîtrez sur la photo de gauche à droite, Florian, Mathieu, Pierre, Jérôme, Jean-Alain, Rémy, Clément, Arnaud, Philippe et Danny.
 

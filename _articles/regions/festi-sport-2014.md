@@ -20,7 +20,7 @@ Le dimanche 23 février avait lieu Festi’sport au complexe sportif Jean GUEGUE
 
 Un espace construction avec les briques jaunes, Technic et Mindstorms et du Techball était au patronage laïque du pilier rouge juste à côté du complexe sportif. La journée a commencé par la construction, les parents ont participé avec leurs enfants. Ils ont pu essayer le Techball.
 
-[![](/media/archive/8974720330b8d574e2c2b785.jpg)](https://www.freelug.org/IMG/jpg/DSCN1609.jpg)
+[![](/media/archive/2014/8974720330b8d574e2c2b785.webp)](https://www.freelug.org/IMG/jpg/DSCN1609.jpg)
 
 Il n’y a pas eu de match, ils ont beaucoup apprécié l’activité sur la journée. L’année dernière une mosaïque avait été construite. Il y a eu beaucoup d’enfants, Théo du club de St Martin-des-Champs était avec moi.
 

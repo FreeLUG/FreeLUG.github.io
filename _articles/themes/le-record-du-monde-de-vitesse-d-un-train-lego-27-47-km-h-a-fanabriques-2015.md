@@ -22,28 +22,28 @@ Pour établir les tableaux de résultats, il a été gardé un maximum de 3 chro
 
 Record actuel : 27,47 Km/h - nouveau record établit lors de Fanabriques 2015
 
-![](/media/archive/3eea57896ae1250b9aba61f9.jpg)
+![](/media/archive/2015/3eea57896ae1250b9aba61f9.webp)
 
 **L’AGV Italo - nouveau record à 27,47 Km/h**
 
-[![](/media/archive/adb49924b80fa2afdfcf76ca.jpg)](https://www.freelug.org/IMG/jpg/Image.jpg)
+[![](/media/archive/2015/adb49924b80fa2afdfcf76ca.webp)](https://www.freelug.org/IMG/jpg/Image.jpg)
 
-![](/media/archive/d2e445daae2b037d64018241.jpg)
+![](/media/archive/2015/d2e445daae2b037d64018241.webp)
 
 **Récapitulatif catégorie "proto"**
 
 Record actuel : 29,81 Km/H
 
-[![](/media/archive/db14a31e4209b3dade47c3ac.jpg)](https://www.freelug.org/IMG/jpg/Tab_Proto_Fana2015_A02.jpg)
+[![](/media/archive/2015/db14a31e4209b3dade47c3ac.webp)](https://www.freelug.org/IMG/jpg/Tab_Proto_Fana2015_A02.jpg)
 
 Normalement, la prochaine sortie de la LGV est Diemoz 2015 (septembre).
 
 cdhd.
 
-[![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Tab_Proto_Fana2015_A01.pdf "PDF - 17.8 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Tab_Proto_Fana2015_A01.pdf "PDF - 17.8 kio")
 
 Tab\_Proto
 
-[![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Tab_Officiel_Fana2015_A01.pdf "PDF - 17.3 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Tab_Officiel_Fana2015_A01.pdf "PDF - 17.3 kio")
 
 Tab\_Officiel

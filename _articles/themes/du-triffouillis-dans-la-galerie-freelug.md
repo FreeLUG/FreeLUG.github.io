@@ -19,7 +19,7 @@ Dans cette galerie, vous trouverez toute sorte d’idées pour construire ces pe
 
 A l’heure où je vous présente cette galerie, vous pouvez trouver des bancs, des feux tricolores, des bornes d’incendie, des lampadaires, des bacs à fleurs et j’en passe d’autres. Aucune n’est fermée. C’est à dire que, à tout moment, elles peuvent être complétées par de nouvelles constructions.
 
-![](/media/archive/a90e2c647c235813f5253ef9.jpg)
+![](/media/archive/2010/a90e2c647c235813f5253ef9.webp)
 
 **Quelques exemples.....**
 

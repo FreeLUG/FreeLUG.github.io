@@ -17,13 +17,13 @@ Tard, une nuit où il a fait si chaud, je me suis attaqué à la construction du
 
 Ma femme et ma fille dorment enfin, il est temps d’attaquer le montage du [7344](http://www.lugnet.com/set/7344)
 
-![](/media/archive/8ad0b42c9ea5aba185c0a4ff.jpg)
+![](/media/archive/2005/8ad0b42c9ea5aba185c0a4ff.webp)
 
 **La boite**
 
 ## 22h21 : Ouverture du carton
 
-![](/media/archive/2ec2d678a250831a6c034dec.jpg)
+![](/media/archive/2005/2ec2d678a250831a6c034dec.webp)
 
 **Contenu**
 
@@ -40,7 +40,7 @@ Enfin, la voilà la benne tant désirée, en plastique rigide reprenant le desig
 Commençons le montage.  
 Enfin, on retrouve de vraies briques TECHNIC&reg comme on aime.
 
-![](/media/archive/114bb4b4b7dfbbe31039d8a1.jpg)
+![](/media/archive/2005/114bb4b4b7dfbbe31039d8a1.webp)
 
 **le chassis**
 
@@ -52,7 +52,7 @@ Attaquons la carrosserie maintenant.
 Sans difficulté, le montage se poursuit à un rythme effréné.  
 Tiens, un peu exigüe la cabine et question confort même pas un siège pour le conducteur.
 
-![](/media/archive/19dceeabdc928ed03285c6d7.jpg)
+![](/media/archive/2005/19dceeabdc928ed03285c6d7.webp)
 
 **cabine**
 
@@ -61,7 +61,7 @@ Tiens, un peu exigüe la cabine et question confort même pas un siège pour le 
 Devant mes yeux plein de sommeil, se dresse un magnifique camion de transport lourd.  
 Sa calandre massive est du plus bel effet et le rapport d’échelle entre la minifig et le camion tout simplement convaincant.
 
-![](/media/archive/79c347b14cfa98b04d108ea5.jpg)
+![](/media/archive/2005/79c347b14cfa98b04d108ea5.webp)
 
 **le camion**
 
@@ -69,7 +69,7 @@ Sa calandre massive est du plus bel effet et le rapport d’échelle entre la mi
 
 Je suis un peu déçu par le système de levage de la benne trop simpliste et quelque peu fragile sous la charge.
 
-![](/media/archive/e7d0643a2fbd6632a910cf82.jpg)
+![](/media/archive/2005/e7d0643a2fbd6632a910cf82.webp)
 
 **system de levage**
 

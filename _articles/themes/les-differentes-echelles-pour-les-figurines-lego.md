@@ -29,7 +29,7 @@ Il n’est pas évident d’inclure des figurines dans vos montages à une éche
 **Unités LEGO®**  
 La plus petite dimension commune du système LEGO® est l’épaisseur d’une brique de mur LEGO®. Cette unité sera nommée 1 plastique, ou simplement « 1 p ». (1 p = 1,6 mm ou 0,063 pouces) 1 plastique représente la moitié de la hauteur d’une plate LEGO® (à l’exclusion des tenons), 1/5 de la largeur d’une brique LEGO 1×1, ou 1/6 de la hauteur d’une brique LEGO® (à l’exclusion des tenons).
 
-![](/media/archive/7b96b780eb6c4e7135ca1c46.png)
+![](/media/archive/2023/7b96b780eb6c4e7135ca1c46.png)
 
 Mesures dans une brique LEGO® 1 × 1 de base.
 
@@ -39,7 +39,7 @@ Presque chaque mesure dans les éléments LEGO® est un multiple entier de 1 p. 
 
 La taille moyenne des adultes varie considérablement selon le pays et le sexe. Une bonne approximation de la taille moyenne des deux sexes pour les régions riches où LEGO est populaire est de 170 centimètres (5’7 « / 67 pouces).
 
-![](/media/archive/7e096fd7f139f1f50cabe3e3.png)
+![](/media/archive/2023/7e096fd7f139f1f50cabe3e3.png)
 
 Dimension d’un adulte assez moyen.  
 Pour information, la taille moyenne d’un homme européen ou américain est de 175 cm (5’9″ / 69 pouces) et la taille moyenne d’une femme des mêmes régions est de 165 cm (5’5″ / 65 pouces). (Source : Wikipedia.)
@@ -54,7 +54,7 @@ Malheureusement pour les constructeurs de modèles LEGO®, les proportions de la
 
 La figurine LEGO® classique mesure 4 briques. Si vous incluez le tenon sur le dessus de la tête d’une figurine, il mesure 4 cm de haut. (25 p).
 
-![](/media/archive/23664b26b05408f0d2bab792.png)
+![](/media/archive/2023/23664b26b05408f0d2bab792.png)
 
 Largeur et hauteur de la figurine LEGO classique.
 
@@ -90,7 +90,7 @@ Il serait facile de modifier la hauteur d’une figurine LEGO pour qu’elle soi
 
 Les minidolls LEGO® ont été introduites dans la gamme « Friends », qui s’est agrandie pour inclure la gamme « Disney Princess », et plus récemment « Elves ». Une minidoll LEGO® mesure 4,5 briques de hauteur. En incluant le tenon sur le dessus de la tête d’une figurine, une minidoll mesure 4 2/3 briques (28 p de hauteur).
 
-![](/media/archive/196718c859349d16adff39a1.png)
+![](/media/archive/2023/196718c859349d16adff39a1.png)
 
 Largeur et hauteur d’une Minidoll LEGO®  
 Pour une comparaison humoristique des différences de proportions entre la figurine LEGO® et la minidoll LEGO, regardez cette vidéo YouTube : Dolls vs.Figs : Size Matters – une bataille de comparaison LEGO.
@@ -111,7 +111,7 @@ Lorsque l’on tient compte du fait que la plupart des ensembles Disney / Friend
 
 Les figurines LEGO® du Miniland sont construites à l’aide de briques LEGO® standard. La taille exacte variera en fonction des préférences du constructeur, mais la taille la plus couramment utilisée est d’environ 11 briques de hauteur. (60 p de hauteur) Il est facile de donner à chaque figurine Miniland une hauteur différente, comme dans la vraie vie.
 
-![](/media/archive/81f5a70e1e7239dac7374cdd.png)
+![](/media/archive/2023/81f5a70e1e7239dac7374cdd.png)
 
 Largeur et hauteur d’une figurine LEGO® du Miniland
 
@@ -125,7 +125,7 @@ Les calculs montrent une échelle d’environ 1:17 pour ce type de figurine.
 
 Les figurines LEGO® Technic sont multi articulé et issu de la gamme Technic des années 90
 
-![](/media/archive/55c6494963c129e2102eb89a.png)
+![](/media/archive/2023/55c6494963c129e2102eb89a.png)
 
 Largeur et hauteur d’une figurine LEGO® Technic
 
@@ -139,7 +139,7 @@ Les calculs montrent une échelle d’environ 1:19 pour ce type de figurine.
 
 Une microfig LEGO® mesure 1 brique de large et 2 briques de haut. Si vous incluez le tenon sur le dessus de la tête d’une figurine, il fait 13 p de haut.
 
-![](/media/archive/aa7391b09cae9abcbca753f9.png)
+![](/media/archive/2023/aa7391b09cae9abcbca753f9.png)
 
 Largeur et hauteur de la Microfig LEGO®
 
@@ -155,7 +155,7 @@ Les nano figurines LEGO® ont commencé avec les séries de minifig à collectio
 
 Une nanofig mesure 1 brique de large et environ 5 tenons de haut, mais le chiffre est beaucoup plus petit que cela. Une approximation de 3 p de large et 8 p de haut semble plus proche.
 
-![](/media/archive/38cd4bc0ad3b47b4ffc17be2.png)
+![](/media/archive/2023/38cd4bc0ad3b47b4ffc17be2.png)
 
 Largeur et hauteur d’une nanofig LEGO®
 
@@ -169,7 +169,7 @@ Etant donné les approximations initiales, l’arrondi peut être fait à 1 : 1
 
 Vous pouvez faire une approximation très grossière d’une silhouette en utilisant trois plates rondes 1 × 1. Choisissez différentes couleurs pour représenter différentes personnes et vêtements. Largeur et hauteur de la figure à trois plates.
 
-![](/media/archive/e1c1fea3596576d90cf225f4.png)
+![](/media/archive/2023/e1c1fea3596576d90cf225f4.png)
 
 Largeur et hauteur de la figure à trois plates.
 

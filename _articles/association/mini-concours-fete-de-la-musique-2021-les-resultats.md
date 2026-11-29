@@ -28,57 +28,57 @@ Les participations sont présentées dans l’ordre de réception.
 
 **01 - Caty et Pierre (Ecrou Papillon) - Egaliseur : affichage du spectre**
 
-[![](/media/archive/da9347ff970071c8ab6f0b2c.jpg)](https://www.freelug.org/IMG/jpg/cp-01_grand_-2.jpg)
+[![](/media/archive/2021/da9347ff970071c8ab6f0b2c.webp)](https://www.freelug.org/IMG/jpg/cp-01_grand_-2.jpg)
 
-[![](/media/archive/d6762e970f16d0d7beb7d37b.jpg)](https://www.freelug.org/IMG/jpg/cp-02_grand_-2.jpg)
+[![](/media/archive/2021/d6762e970f16d0d7beb7d37b.webp)](https://www.freelug.org/IMG/jpg/cp-02_grand_-2.jpg)
 
 * * *
 
 **02 - Laurent C. - David Bowie - Aladdin Sane**
 
-[![](/media/archive/8935b9ddfb74ef004a5bec10.jpg)](https://www.freelug.org/IMG/jpg/lc-01_grand_.jpg)
+[![](/media/archive/2021/8935b9ddfb74ef004a5bec10.webp)](https://www.freelug.org/IMG/jpg/lc-01_grand_.jpg)
 
-[![](/media/archive/d0b4f33f936327465780e105.jpg)](https://www.freelug.org/IMG/jpg/lc-02_grand_.jpg)
+[![](/media/archive/2021/d0b4f33f936327465780e105.webp)](https://www.freelug.org/IMG/jpg/lc-02_grand_.jpg)
 
 * * *
 
 **03 - Xavier D. - Tête de Guitare a accorder les yeux dans les yeux**
 
-[![](/media/archive/aabb961b52877389d853f083.jpg)](https://www.freelug.org/IMG/jpg/xd-01-3.jpg)
+[![](/media/archive/2021/aabb961b52877389d853f083.webp)](https://www.freelug.org/IMG/jpg/xd-01-3.jpg)
 
-[![](/media/archive/8bcf84346849f1bfa216e0c4.jpg)](https://www.freelug.org/IMG/jpg/xd-02-2.jpg)
+[![](/media/archive/2021/8bcf84346849f1bfa216e0c4.jpg)](https://www.freelug.org/IMG/jpg/xd-02-2.jpg)
 
 * * *
 
 **04 - Christophe M - Hommage a Nirvana !**
 
-[![](/media/archive/d9c756ecf56ea6b8df6d0543.jpg)](https://www.freelug.org/IMG/jpg/cm-01_grand_.jpg)
+[![](/media/archive/2021/d9c756ecf56ea6b8df6d0543.webp)](https://www.freelug.org/IMG/jpg/cm-01_grand_.jpg)
 
-[![](/media/archive/55f63298f8ee17c6372a0584.jpg)](https://www.freelug.org/IMG/jpg/cm-02_grand_.jpg)
+[![](/media/archive/2021/55f63298f8ee17c6372a0584.webp)](https://www.freelug.org/IMG/jpg/cm-02_grand_.jpg)
 
 * * *
 
 **05 - Landry G - Quatre, trois, deux, un, je joue avec mes briques**
 
-[![](/media/archive/ab517e709de2c8094afd1596.jpg)](https://www.freelug.org/IMG/jpg/lg-01_grand_.jpg)
+[![](/media/archive/2021/ab517e709de2c8094afd1596.webp)](https://www.freelug.org/IMG/jpg/lg-01_grand_.jpg)
 
-[![](/media/archive/c2ec7372b90014a3e0b740ac.jpg)](https://www.freelug.org/IMG/jpg/lg-02_grand_.jpg)
+[![](/media/archive/2021/c2ec7372b90014a3e0b740ac.webp)](https://www.freelug.org/IMG/jpg/lg-02_grand_.jpg)
 
 * * *
 
 **06 - Amine R. - Surfons sur les notes de musique**
 
-[![](/media/archive/179984e0c76ef03e0ab66f7e.jpg)](https://www.freelug.org/IMG/jpg/ar-01-3.jpg)
+[![](/media/archive/2021/179984e0c76ef03e0ab66f7e.jpg)](https://www.freelug.org/IMG/jpg/ar-01-3.jpg)
 
-[![](/media/archive/c3996a7da5bbc710bd81975b.jpg)](https://www.freelug.org/IMG/jpg/ar-02-2.jpg)
+[![](/media/archive/2021/c3996a7da5bbc710bd81975b.webp)](https://www.freelug.org/IMG/jpg/ar-02-2.jpg)
 
 * * *
 
 **07 - Coralie G. - 21 Juin**
 
-[![](/media/archive/9a41669a07d6ec251bcd7bff.jpg)](https://www.freelug.org/IMG/jpg/cg-01_grand_-3.jpg)
+[![](/media/archive/2021/9a41669a07d6ec251bcd7bff.webp)](https://www.freelug.org/IMG/jpg/cg-01_grand_-3.jpg)
 
-[![](/media/archive/e959c505a1188148a41c1143.jpg)](https://www.freelug.org/IMG/jpg/cg-02_grand_-2.jpg)
+[![](/media/archive/2021/e959c505a1188148a41c1143.webp)](https://www.freelug.org/IMG/jpg/cg-02_grand_-2.jpg)
 
 * * *
 
@@ -86,17 +86,17 @@ Et juste parce qu’ils ont pris le temps de participer, même si cela ne rentre
 
 **Charles F. - Lecteur MP4 Friends**
 
-[![](/media/archive/93f7b2ce66927a476a63b6df.jpg)](https://www.freelug.org/IMG/jpg/cf-01.jpg)
+[![](/media/archive/2021/93f7b2ce66927a476a63b6df.webp)](https://www.freelug.org/IMG/jpg/cf-01.jpg)
 
-[![](/media/archive/3cd7c393dcc9302e03c04019.jpg)](https://www.freelug.org/IMG/jpg/cf-02.jpg)
+[![](/media/archive/2021/3cd7c393dcc9302e03c04019.webp)](https://www.freelug.org/IMG/jpg/cf-02.jpg)
 
 * * *
 
 **Camille V. - Pink Floyd - Dark Side of the Moon**
 
-[![](/media/archive/b89bade7bce38d32f19717bd.jpg)](https://www.freelug.org/IMG/jpg/cv-01.jpg)
+[![](/media/archive/2021/b89bade7bce38d32f19717bd.webp)](https://www.freelug.org/IMG/jpg/cv-01.jpg)
 
-[![](/media/archive/d1f4522ae72025a14c5d4f09.jpg)](https://www.freelug.org/IMG/jpg/cv-02.jpg)
+[![](/media/archive/2021/d1f4522ae72025a14c5d4f09.webp)](https://www.freelug.org/IMG/jpg/cv-02.jpg)
 
 * * *
 

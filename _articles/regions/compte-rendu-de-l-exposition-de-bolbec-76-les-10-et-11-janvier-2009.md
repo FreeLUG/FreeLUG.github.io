@@ -20,11 +20,11 @@ Je décide tout de même de ne pas annuler ma participation, et de trouver le mo
 
 Pas besoin de tables, je me suis basé sur le bord de la scène (salle polyvalente). Une grande boucle 12v, quelques voies de garage, le tour est joué. Les immeubles et les maisons placées, quelques routes pour aménager, et hop ! Une ville prend forme en moins d’une heure...
 
-[![](/media/archive/b51df1c458dba530234b55d8.jpg)](https://www.freelug.org/IMG/jpg/DSC_3845.jpg)
+[![](/media/archive/2009/b51df1c458dba530234b55d8.webp)](https://www.freelug.org/IMG/jpg/DSC_3845.jpg)
 
 La deuxième partie est une présentation de divers modèles Technic, StarWars, et sculptures.
 
-[![](/media/archive/2e7bcebe1da89d3ec26be907.jpg)](https://www.freelug.org/IMG/jpg/DSC_3985.jpg)
+[![](/media/archive/2009/2e7bcebe1da89d3ec26be907.webp)](https://www.freelug.org/IMG/jpg/DSC_3985.jpg)
 
 Je suis passé au nouveau PicWic de Barentin avant de venir, pour acheter le Green Grocer. Mon but est de le monter sur place le samedi, et qu’il soit exposé le dimanche. Il y avait tellement de monde (et j’étais seul), que je n’ai réussi à monter que le rez-de-chaussée le samedi au soir. J’ai donc emmené du travail à la maison, et le dimanche matin, il ne restait que le toit à faire.  
 En passant, ce modèle est vraiment superbe.
@@ -32,19 +32,19 @@ En passant, ce modèle est vraiment superbe.
 Par contre, pour le construire, j’étais sur le bord de la scène, et j’ai fait une erreur, celle de laisser ma notice de montage sur le bord. Quelqu’un m’a pris le livret numéro 1 en pensant que c’était un catalogue LEGO...  
 (Si la personne lit cet article, [merci de contacter l’association](/articles/nous-contacter/) pour me le restituer... )
 
-[![](/media/archive/e018526c0099541938aa0004.jpg)](https://www.freelug.org/IMG/jpg/DSC_3844.jpg)
+[![](/media/archive/2009/e018526c0099541938aa0004.webp)](https://www.freelug.org/IMG/jpg/DSC_3844.jpg)
 
 Un magasin de jouets local était présent : Scoubidou.  
 De nombreux sets LEGO étaient à vendre, dont les deux trains RC.
 
-[![](/media/archive/a209eae238d8d90ecfd1a46f.jpg)](https://www.freelug.org/IMG/jpg/DSC_3846.jpg)
+[![](/media/archive/2009/a209eae238d8d90ecfd1a46f.webp)](https://www.freelug.org/IMG/jpg/DSC_3846.jpg)
 
 L’ambiance était décontractée, et les visiteurs nombreux (entrée libre).
 
-[![](/media/archive/015238464357ae0637aee6a3.jpg)](https://www.freelug.org/IMG/jpg/DSC_3994.jpg)
+[![](/media/archive/2009/015238464357ae0637aee6a3.webp)](https://www.freelug.org/IMG/jpg/DSC_3994.jpg)
 
 Le dimanche soir, j’étais encore une fois le dernier à finir de ranger, et les exposants encore présents ne me croyaient pas lorsque je leur disais que tout rentrait dans une ZX... (même pas break). Et pourtant, pas une brique n’est restée sur place !
 
 Comme quoi, on peut faire une exposition sans préparation particulière, et faire sensation...
 
-[![](/media/archive/2e4b7197f4edc093c85d157e.jpg)](https://www.freelug.org/IMG/jpg/DSC_3981.jpg)
+[![](/media/archive/2009/2e4b7197f4edc093c85d157e.webp)](https://www.freelug.org/IMG/jpg/DSC_3981.jpg)

@@ -24,4 +24,4 @@ Comme d’habitude, une très bonne ambiance, notamment lors du repas du samedi 
 
 [Résumé de notre participation 2008](/articles/festirail-en-rouergue-le-festival-du-rail-a-capdenac-gare-17-et-18-mai-2008/)
 
-![](/media/archive/4507f04d58ed6ba1765d0b97.jpg)
+![](/media/archive/2010/4507f04d58ed6ba1765d0b97.webp)

@@ -15,13 +15,13 @@ Le test des jeux de société LEGO se poursuit, et aujourd’hui il s’agit de 
 
 Comme à mon habitude, je commence par vous dévoiler la boîte une fois ouverte.
 
-![](/media/archive/262b5c675b6e0598ff9b30fa.jpg)
+![](/media/archive/2009/262b5c675b6e0598ff9b30fa.webp)
 
 **Ouverture de la boîte**
 
 Et je laisse ma fille se lancer dans le montage pendant que je lis avec avidité le livre de règles.
 
-![](/media/archive/2e0a9124925056c5e145c50a.jpg)
+![](/media/archive/2009/2e0a9124925056c5e145c50a.webp)
 
 **Montage du circuit**
 
@@ -29,13 +29,13 @@ Youpi ! Le système de jeu est similaire à la boîte [Lava Dragon](/articles/r
 
 Et puis aussi les petites voiture sont adorables, je vous laisse en juger par vous-même :
 
-![](/media/archive/ae757e91697cad5553add5db.jpg)
+![](/media/archive/2009/ae757e91697cad5553add5db.webp)
 
 **Les voiture-pions**
 
 Et tout cela astucieusement monté avec des combinés téléphoniques et deux plates 1x1 avec clip rond :
 
-![](/media/archive/0e9c4f464d1db4ab7fc0a396.jpg)
+![](/media/archive/2009/0e9c4f464d1db4ab7fc0a396.webp)
 
 **Une voiture en pièces détachées**
 
@@ -43,7 +43,7 @@ Le circuit se monte très vite et très facilement, et vous vous doutez bien que
 
 Le circuit est composé de deux voix construites avec des briques grises 1x4 et courbes, ainsi que des briques 1x3 oranges. Ces dernières ont une double utilité : d’abord elles permettent aux voitures de changer de voie, ensuite elles servent de borne limite pour le boost des voitures.
 
-![](/media/archive/fa6f48696032120f50b31b1e.jpg)
+![](/media/archive/2009/fa6f48696032120f50b31b1e.webp)
 
 **En pleine course !**
 
@@ -57,7 +57,7 @@ Le circuit possède aussi des briques rondes 1x1 noires qui représentent des fl
 
 Mais vous avez remarqué que les voitures font trois tenons de long, deux voitures ne peuvent donc pas être placées sur deux tenons successifs du circuit. Donc lorsqu’une voiture est bloquée par une autre voiture, elle la dépasse et doit être placée juste devant elle. **Cette règle est à mon avis ce qui anéanti le jeu**. D’une part parce qu’il est toujours discutable de savoir s’il y a la place ou non, et d’autre part parce que cela conduit à mettre trop de distance entre les joueurs. En effet si deux voitures se suivent de près, elles se dépassent et se redépassent continuellement, les faisant progresser très rapidement par rapport aux autres joueurs qui se trainent. Prenez cet exemple :
 
-![](/media/archive/2969e70b9a0f4e5480a26c2f.jpg)
+![](/media/archive/2009/2969e70b9a0f4e5480a26c2f.webp)
 
 **Des voitures sur-vitaminées**
 
@@ -67,7 +67,7 @@ L’idée des flaques d’huile pourrait sembler intéressante, mais en pratique
 
 Bref, pour moi ce jeu n’est pas vraiment jouable et plutôt mal conçu. C’est vraiment dommage vu que je trouvais les voitures super mignonnes et que le principe de construction du dé reste tout de même sympa. Allez pour se consoler, on peut admirer le podium également fourni dans la boîte.
 
-![](/media/archive/6491089084be36f3dad33369.jpg)
+![](/media/archive/2009/6491089084be36f3dad33369.webp)
 
 **Le podium**
 

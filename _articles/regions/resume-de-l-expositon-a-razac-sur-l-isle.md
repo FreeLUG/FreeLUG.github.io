@@ -16,19 +16,19 @@ Ce salon a eu lieu pour la troisième année consécutive et une fois de plus or
 
 Pour cette troisième édition, FreeLUG était représentée par moi même et Pascal (venu d’Angoulème). Nous avons ensemble réalisé un diorama de 8m de long par 1,80 de profondeur ou chacun a laissé place à son imagination.
 
-![](/media/archive/8f736f3ffda036fed0f1abe1.jpg)
+![](/media/archive/2010/8f736f3ffda036fed0f1abe1.webp)
 
 Pascal nous a fait le plaisir d’emmener sa rotonde qui en a bluffé plus d’un (surtout les grands). A chaque fois, il s’est prêté au jeu du chef de gare pour expliquer son fonctionnement tout en faisant des démonstrations.
 
-![](/media/archive/160c4c926b8ae7f028c27a0b.jpg)
+![](/media/archive/2010/160c4c926b8ae7f028c27a0b.webp)
 
 Une petite vue d’ensemble coté Pascal
 
-![](/media/archive/25857b01111450a2994657eb.jpg)
+![](/media/archive/2010/25857b01111450a2994657eb.webp)
 
 Une petite ferme où il fait bon vivre...
 
-![](/media/archive/2418fc152edc026f37c17c53.jpg)
+![](/media/archive/2010/2418fc152edc026f37c17c53.webp)
 
 Ces deux jours sont passés beaucoup trop vite... je remercie Pascal et sa petite femme qui ont tenu le stand durant les deux jours car moi étant organisateur j’ai été trop souvent sollicité à droite et à gauche...
 

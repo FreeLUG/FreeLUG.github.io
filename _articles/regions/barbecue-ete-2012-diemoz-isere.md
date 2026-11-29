@@ -24,11 +24,11 @@ source_url: "https://www.freelug.org/spip.php?article1509"
 
 Voilà, un petit moment que je souhaitais organiser un barbecue à la maison entre Freelugiens de la région. Nous avons régulièrement l’occasion de nous voir lors des expositions, mais les occupations de chacun font qu’on ne trouve pas toujours le temps de discuter. C’est pourquoi j’affectionne particulièrement ce genre de rencontre, et cette fois-ci, c’est à Diémoz que nous nous sommes retrouvés.
 
-[![](/media/archive/717d0ab7892927c288ddfb40.jpg)](https://www.freelug.org/IMG/jpg/Yannick_is_cookin_.jpg)
+[![](/media/archive/2012/717d0ab7892927c288ddfb40.webp)](https://www.freelug.org/IMG/jpg/Yannick_is_cookin_.jpg)
 
 Tout était là, barbecue, apéro, un peu de tri de Minifigs, et un draft pour finir. Les enfants ont pu jouer dehors, jusqu’à ce que la pluie fasse son apparition.
 
-[![](/media/archive/7f0b3c61cb511b8a97a66d54.jpg)](https://www.freelug.org/IMG/jpg/IMG_1082.jpg)
+[![](/media/archive/2012/7f0b3c61cb511b8a97a66d54.webp)](https://www.freelug.org/IMG/jpg/IMG_1082.jpg)
 
 Bien sûr, nous avons pu parler de l’organisation de la future Briqu’Expo Diémoz, qui sera la première pour la région Rhône-Alpes, et qui aura lieu les 14-15 septembre 2013.
 
@@ -38,7 +38,7 @@ _Yannick (Yannoch06)_
 
 * * *
 
-[![](/media/archive/56ab74594d110fb7f3318e74.jpg)](https://www.freelug.org/IMG/jpg/I_m_reading_Friends.jpg)
+[![](/media/archive/2012/56ab74594d110fb7f3318e74.webp)](https://www.freelug.org/IMG/jpg/I_m_reading_Friends.jpg)
 
 Je confirme.
 
@@ -50,11 +50,11 @@ Passer un moment avec des amis - certains très anciens - autour d’une table, 
 
 _Didier_
 
-[![](/media/archive/2d787989a531ac222c1c4f13.jpg)](https://www.freelug.org/IMG/jpg/We_are_sorting.jpg)
+[![](/media/archive/2012/2d787989a531ac222c1c4f13.webp)](https://www.freelug.org/IMG/jpg/We_are_sorting.jpg)
 
-[![](/media/archive/c6d5631748918935a70e91d8.jpg)](https://www.freelug.org/IMG/jpg/IMG_1083.jpg)
+[![](/media/archive/2012/c6d5631748918935a70e91d8.webp)](https://www.freelug.org/IMG/jpg/IMG_1083.jpg)
 
-[![](/media/archive/b7bd0537f395459fc0bcb586.jpg)](https://www.freelug.org/IMG/jpg/You_wanna_draft.jpg)
+[![](/media/archive/2012/b7bd0537f395459fc0bcb586.webp)](https://www.freelug.org/IMG/jpg/You_wanna_draft.jpg)
 
 * * *
 

@@ -16,25 +16,25 @@ En visite pour une journée du coté de la frontière Suisse, j’ai profité d�
 
 A deux pas de la cathédrale de Lausanne, se trouve donc le magasin [Vivishop](http://www.vivishop.ch/) qui a tout de suite attiré mon attention par un petit montage en vitrine sur lequel mes yeux myopes mais néanmoins aguéris à l’identification de nos chères petites pièces d’ABS se sont arrétés.
 
-![](/media/archive/927782478e7ac92491e08724.jpg)
+![](/media/archive/2004/927782478e7ac92491e08724.webp)
 
 **Vue générale**
 
 Un ventilateur, certes l’idée est à la mode, surtout depuis la canicule de l’été 2003, mais alimenté par un capteur solaire estampillé du logo LEGO... Il n’en fallait pas plus pour me motiver à passer la porte, entrainant femme et enfants dans cette caverne aux trésors.
 
-![](/media/archive/02f311fbd4f043e916138e97.jpg)
+![](/media/archive/2004/02f311fbd4f043e916138e97.webp)
 
 **Vitrine**
 
 Et quand je dis trésors, je n’étais pas au bout de mes surprises, car si effectivement le magasin est fortement orienté sur les jouets scientifiques, je ne m’attendais pas à trouver l’origine de cette pièce dans un set Dacta, offert à la vente, quand on sait combien nous sommes frustrés nous pauvres petits français pour trouver quelques set LEGO Technic intéressants.
 
-![](/media/archive/c58114e222a922d0533663ba.jpg)
+![](/media/archive/2004/c58114e222a922d0533663ba.webp)
 
 **Capteur solaire**
 
 Et là le choc, car du Dacta il y a : Des sets complets présentant des montages scientifiques ouvrant sur les techniques de la production d’énergie, de la robotique, de la transformation de mouvements, en plusieurs modèles et plusieurs tailles.
 
-![](/media/archive/aad10d6207b83bebdfe33866.jpg)
+![](/media/archive/2004/aad10d6207b83bebdfe33866.webp)
 
 **Les étagères**
 
@@ -46,7 +46,7 @@ La discussion continue et le vendeur me précise qu’il connaît FreeLUG et que
 
 Je me fends donc pour quelques francs suisses d’un capteur solaire, d’un moteur Technics et de deux petites boîtes de Dacta, me promettant de faire l’article auprès de tous les FreeLUGiens, histoire d’augmenter le trafic transfrontalier, d’autant plus que le taux de change nous est un peu favorable.
 
-![](/media/archive/627a2a30c822e423df44ac6f.jpg)
+![](/media/archive/2004/627a2a30c822e423df44ac6f.webp)
 
 **Dacta, dac ? t’as ?**
 

@@ -23,7 +23,7 @@ Le restaurant choisi est celui-ci :
 
 Tel : 04 78 37 67 95 - Fax : 04 72 41 93 16
 
-![](/media/archive/4cf712d21ba9033ba706fd84.jpg)
+![](/media/archive/2009/4cf712d21ba9033ba706fd84.webp)
 
 Le restaurant nous indique de transmettre avant le 5 janvier ce que nous mangerons, je vous invite donc à remplir le wiki avec le N° d’entrée, de plan et de dessert.
 

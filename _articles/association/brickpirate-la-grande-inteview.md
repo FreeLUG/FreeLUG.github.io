@@ -14,7 +14,7 @@ BrickPirate fête ses 10 ans ! Voilà une belle occasion d’interviewer toute 
 
 [BrickPirate](http://www.brickpirate.net/forum/phpBB3/index.php) est **LE** forum généraliste consacré à la brique danoise. Tout AFOL qui se respecte connait forcément cette mine d’informations : MOCs, techniques de constructions, news, depuis des années, une petite équipe de passionnés (et bénévoles) font vivre ce lieu virtuel de rencontre où chacun vient partager ses créations, avis, et discuter de manière plus générale avec les autres passionnés.
 
-[![](/media/archive/6161866cbd7066a7de759576.jpg)](https://www.freelug.org/IMG/jpg/banniere_Brickpirate.jpg)
+[![](/media/archive/2016/6161866cbd7066a7de759576.webp)](https://www.freelug.org/IMG/jpg/banniere_Brickpirate.jpg)
 
 **Bannière 10 ans BrickPirate**
 
@@ -143,7 +143,7 @@ Note : L’interview a été "enregistrée" sur la période Juin/Juillet 2016.
 -   \[Stephle59\] C’est amusant que vous posiez la question, car justement j’ai mis en avant notre [boutique](http://www.comboutique.com/fr/shop/brickpirate) _via_ cet [article sur la frontpage](http://www.brickpirate.net/site/actualites/la-boutique-en-ligne-brickpirate/).  
     Effectivement, comme tu le dis Gwenju, Ar Sparfel gérait cette partie de main de maître. Maintenant qu’il est parti pour d’autres horizons, c’est plus compliqué à gérer. Néanmoins notre [boutique](http://www.comboutique.com/fr/shop/brickpirate) existe et elle propose de nombreux articles à l’effigie du forum : t-Shirts, sweats, mugs, sacoches, sac à dos, et même des sous-vêtements.
 
-[![](/media/archive/f7027f4478b6f5068fc11cc2.jpg)](https://www.freelug.org/IMG/jpg/Articles_boutique.jpg)
+[![](/media/archive/2016/f7027f4478b6f5068fc11cc2.webp)](https://www.freelug.org/IMG/jpg/Articles_boutique.jpg)
 
 **Quelques articles disponibles sur la boutique**
 
@@ -171,7 +171,7 @@ Note : L’interview a été "enregistrée" sur la période Juin/Juillet 2016.
 
 -   \[Djaur\] Sharky Sam ! Et puis le concours des 10 ans, des interviews, une banderole, ...
 
-![](/media/archive/54e62afe070e6e1467613c13.jpg)
+![](/media/archive/2016/54e62afe070e6e1467613c13.webp)
 
 **Sharky - La figurine des 10 ans**
 
@@ -218,23 +218,23 @@ Si c’est une création, pourriez-vous me faire une photo ?**
 
 -   \[Stephle59\] Avec celle de mon avatar.
 
-![](/media/archive/6c1bd972eaa56deab5690e9a.jpg)
+![](/media/archive/2016/6c1bd972eaa56deab5690e9a.webp)
 
 **Stephle59**
 
 -   \[gwenju\]Le paintballeur bien sur. Il trône fièrement sur mon mur de briques souvenir.
 
-![](/media/archive/3bba3b44e8b569423a59fe64.png)
+![](/media/archive/2016/3bba3b44e8b569423a59fe64.png)
 
 **Gwenju**
 
 -   \[Athanor-paris\] Celle de mon avatar pourrait aller mais je n’ai jamais eu cette fig c’est une photo d’un mélange fait chez un ami avec des éléments de ses figs. Je n’ai ni le torse ni la casquette… pourtant il va falloir que j’en trouve ne serait-ce que pour faire la photo du [dio de Gzu](http://www.brickpirate.net/forum/phpBB3/viewtopic.php?p=467797#p467797) avec nos figurines, (une version comme celle de [l’île de Boudelaine peuplée des avatars de membres du fofo](http://www.brickpirate.net/forum/phpBB3/viewtopic.php?f=33&t=19437)).
 
-![](/media/archive/2b45f4b425d8702f813da38a.jpg)
+![](/media/archive/2016/2b45f4b425d8702f813da38a.webp)
 
 **Athanor-paris**
 
-[![](/media/archive/b3450c4fa5c5d7e089706790.jpg)](https://www.freelug.org/IMG/jpg/Mocs_de_Boudelaine_et_Gzu.jpg)
+[![](/media/archive/2016/b3450c4fa5c5d7e089706790.webp)](https://www.freelug.org/IMG/jpg/Mocs_de_Boudelaine_et_Gzu.jpg)
 
 **Mocs de Boudelaine et Gzu**
 
@@ -242,13 +242,13 @@ Si c’est une création, pourriez-vous me faire une photo ?**
 
 -   \[quentin D\] : une figurine qui me représenterait ? Oui, celle des aliens UFO de 97, la version grise/bleue avec armure noire et casque gris. C’est une figurine que je trouve superbe, et avec laquelle j’ai grandi car les SW n’existaient pas encore (le fan qui est en moi y avait trouvé un substitut). LEGO nous montrait déjà à l’époque que leurs gars maitrisaient très bien les dessins sur les torses et les jambes. Je trouve que même avec les années, les figurines de cette gamme n’ont pas à rougir devant les nouveautés.
 
-![](/media/archive/5067b0dc93e8bd0d76ecc75a.jpg)
+![](/media/archive/2016/5067b0dc93e8bd0d76ecc75a.webp)
 
 **Quentin D**
 
 -   \[Mindrunner\] Un cosmonaute. Celui de la série 15 est superbe. Ou le janitor de cette même série.
 
-![](/media/archive/9f521bf83811a58c6b51577e.jpg)
+![](/media/archive/2016/9f521bf83811a58c6b51577e.webp)
 
 **Mindrunner**
 

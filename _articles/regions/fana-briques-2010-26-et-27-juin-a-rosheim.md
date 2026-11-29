@@ -15,7 +15,7 @@ L’association Fanabriques regroupe les passionnés LEGO en Alsace pour l’org
 
 L’exposition 2010, cinquième édition, se déroulera les 26 et 27 juin 2010 à la salle des fêtes de Rosheim (67).
 
-![](/media/archive/92140ffd6e97d0c851fd999f.jpg)
+![](/media/archive/2010/92140ffd6e97d0c851fd999f.webp)
 
 ## Informations pour les visiteurs
 

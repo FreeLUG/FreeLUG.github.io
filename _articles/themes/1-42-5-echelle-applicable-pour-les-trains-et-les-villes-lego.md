@@ -28,7 +28,7 @@ Nous obtenons **4 x 34 cm = 136 cm** ... donc le rapport d’échelle **1/ 42,5*
 
 Ce qu’induit ce rapport d’échelle **1 / 42,5** ou 1**T** “Tenon” = 34cm :
 
-![](/media/archive/ee7c6db7399e81a7e81bf506.jpg)
+![](/media/archive/2006/ee7c6db7399e81a7e81bf506.webp)
 
 **APPLICATION**
 
@@ -48,13 +48,13 @@ Un train de 2m80 à 3m de large = 8 ou 9**T**
 
 Prenons une célèbre locomotive, une belle américaine, la **141R** pour ne pas la nommer, voici son diagramme « Vue de Face » sur lequel une grille d’un pas de 1 Tenon a été appliquée.
 
-![](/media/archive/947e07f5ec4ea92ef2e79e9d.jpg)
+![](/media/archive/2006/947e07f5ec4ea92ef2e79e9d.webp)
 
 **141R+grille**
 
 Nous obtenons une reproduction LEGO® qui pourrait avoir une largeur de 9 **T**enons, la vapeur avec ses pistons étant un peu plus large 3m 05 que les locomotives modernes 2m80 (8 **T**enons).
 
-[![](/media/archive/6948dd74b23d394e2c7993fe.jpg)](https://www.freelug.org/IMG/jpg/141R_grille2.jpg)
+[![](/media/archive/2006/6948dd74b23d394e2c7993fe.webp)](https://www.freelug.org/IMG/jpg/141R_grille2.jpg)
 
 Et une longueur de 68 **T**enons = Locomotive + Tender
 

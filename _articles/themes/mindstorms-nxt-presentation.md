@@ -19,7 +19,7 @@ Dans le même esprit que l’original MINDSTORMS Robotics Invention System, cré
 
 Les plus jeunes utilisateurs créeront facilement leurs programmes alors que les plus grands apprécieront d’écrire des programmes complexes pour leurs robots. Ce nouveau logiciel sera disponible aussi bien dans la version grand public que dans la version Education. (La version DACTA du logiciel actuel - ROBOLAB, déjà basé sur LabView - est différente de celle que vous avez pu acquérir avec votre kit RIS).
 
-![](/media/archive/cdabe22652a3f5f2c25abe7a.jpg)
+![](/media/archive/2006/cdabe22652a3f5f2c25abe7a.webp)
 
 Comme le dit Søren Lund, directeur de LEGO MINDSTORMS, pour élargir la cible des plus jeunes aux plus expérimentés, il est important d’offrir un logiciel de développement au potentiel non limité. Le moteur de programmation LabView est à la fois simple d’emploi pour un enfant de 10 ans et technique pour susciter créativité et défi aux adultes.
 
@@ -27,7 +27,7 @@ Le NXT en lui même a grossièrement la même taille que le vieux RCX jaune, mai
 
 La couleur blanc cassé et quatre boutons de contrôle (gauche, droite, fonctions de menu "select" et "escape") donne au NXT l’apparence d’un iPod. Sept ports - trois sorties et quatre entrées - permettent de communiquer avec des déctecteurs et d’autres périphériques. Sur le vieux RCX, ces ports se situent sur la face avant, autour de l’écran LCD et sont couverts de tenons. Sur le NXT, les ports sont situés dessous et dessus et ressemblent à des connecteurs de téléphone RJ11 mais sont propriétaires (différents).
 
-![](/media/archive/72f1a9bc7d879128dad0143c.jpg)
+![](/media/archive/2006/72f1a9bc7d879128dad0143c.webp)
 
 A côté des ports de sorties se trouve un prise USB 2.0, mais le NXT propose aussi une compatibilité BlueTooth.
 
@@ -48,7 +48,7 @@ Caracteristiques de MindStorms NXT :
 
 **–** Instructions de montage étape par étape pour 18 défis de construction (robots humanoïdes, mécanismes, animaux, véhicules).
 
-![](/media/archive/8f537601b7901625ad9b9915.jpg)
+![](/media/archive/2006/8f537601b7901625ad9b9915.webp)
 
 **–** Toute une communauté sur [www.mindstorms.com](http://www.mindstorms.com/) pour des développement tiers.
 

@@ -13,7 +13,7 @@ Retour sur les Blockheads présentés lors de la Briqu’Expo Diemoz.
 
 Les Blockheads, présentés par Seb "Toutouille", est un concept de personnages à grosses têtes. Cette esthétique est familière des fans des figurines vinyles Funko POP ! et des mangas japonais présentant des personnages "Chibi" (version enfant de personnages adultes).
 
-[![](/media/archive/824553c7ed783ff67e345b07.jpg)](https://www.freelug.org/IMG/jpg/blockheads1.jpg)
+[![](/media/archive/2015/824553c7ed783ff67e345b07.webp)](https://www.freelug.org/IMG/jpg/blockheads1.jpg)
 
 Les Blockheads StarWars - Yoda , R2-D2, C-3PO, Chewbacca et Han Solo.
 
@@ -23,17 +23,17 @@ L’articulation employée est celle des Mixels, de type "towball and socket" (r
 
 Les articulations "Mixel" ([1](http://alpha.bricklink.com/pages/clone/catalogitem.page?P=14704&idColor=86#T=C&C=86),[2](http://alpha.bricklink.com/pages/clone/catalogitem.page?P=15456&idColor=86#T=C&C=86),[3](http://alpha.bricklink.com/pages/clone/catalogitem.page?P=14417&idColor=85#T=C&C=85)) sont montées au centre du personnage en montage SNOT, laissant entre le corps et la tête un espace d’environ une plaque d’épaisseur. Les techniques et pièces SNOT étant nombreuses il n’y a pas de solution unique pour ce montage. Vous pouvez vous reporter à [ce document](http://freelug.org/IMG/pdf/LivreTechniquesAvancees.pdf) (un peu ancien) pour vous familiariser avec les techniques SNOT.
 
-![](/media/archive/2845f8002ad0264dc3cddebd.jpg)
+![](/media/archive/2015/2845f8002ad0264dc3cddebd.webp)
 
 La famille des Blockheads
 
 Pour le reste, nous vous proposons donc aujourd’hui des lignes directrices pour construire votre propre personnage Blockheads. Ce sont des instructions générales vous permettant de vous rapprocher du "standard" tout en étant libre de l’adapter.
 
-[![](/media/archive/b9e3b3d61eea465b7c89c1f3.jpg)](https://www.freelug.org/IMG/jpg/GuideLine.jpg)
+[![](/media/archive/2015/b9e3b3d61eea465b7c89c1f3.webp)](https://www.freelug.org/IMG/jpg/GuideLine.jpg)
 
 Si vous appréciez ces personnages et ce concept, vous pouvez voter sur [LEGO Ideas](https://ideas.lego.com/) pour découvrir et soutenir ["Blockheads Avengers"](https://ideas.lego.com/projects/102084)
 
-[![](/media/archive/35e8451c89cc31458531eb8c.jpg)](https://www.freelug.org/IMG/jpg/BolckheadsRonaldByDidier.jpg)
+[![](/media/archive/2015/35e8451c89cc31458531eb8c.webp)](https://www.freelug.org/IMG/jpg/BolckheadsRonaldByDidier.jpg)
 
 Un nouveau venu dans la famille des Blockheads : Ronald McDonald
 

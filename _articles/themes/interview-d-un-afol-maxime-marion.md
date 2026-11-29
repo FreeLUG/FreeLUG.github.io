@@ -21,7 +21,7 @@ Maxime Marion, 33 ans, originaire de Strasbourg. Je suis "brickfilmeur" depuis 2
 
 J’étais friand de LEGO® étant enfant, et je suis revenu vers la brique danoise au travers de la création de films d’animation. J’ai du mal à me définir en tant que collectionneur ou moceur. Disons que je m’apparente plutôt aux moceurs, dans le sens où je « construis » du mouvement et mes propres histoires à partir du LEGO®.
 
-![](/media/archive/9259329e994bf59ceea015c7.jpg)
+![](/media/archive/2017/9259329e994bf59ceea015c7.webp)
 
 **Maxime Marion**
 
@@ -33,7 +33,7 @@ Je pense que mon intérêt pour la vidéo a commencé très tôt, je tournais d�
 
 J’ai rapidement trouvé du plaisir à donner vie à ces petites figurines !
 
-![](/media/archive/a0cf916bf75711cb3736db3c.jpg)
+![](/media/archive/2017/a0cf916bf75711cb3736db3c.webp)
 
 **Studio de travail**
 
@@ -47,7 +47,7 @@ Au début je créais les éléments visuels tout seul, en puisant dans mes rése
 
 Quand une histoire est prête, je fais une liste des décors nécessaires, avec des schémas plus ou moins détaillés selon les scènes. Les décorateurs-moceurs me proposent ce qu’ils ont en stock, ou construisent selon les besoins des films. Sur [Plastic Love](https://youtu.be/wwMDmlZWO2I), Marc Schickelé a créé des maquettes numériques des décors sur un logiciel spécialisé, ce qui nous permettait de discuter de chaque aspect avant de passer à la construction.
 
-![](/media/archive/911058532de9d9bf4ea9c01d.jpg)
+![](/media/archive/2017/911058532de9d9bf4ea9c01d.webp)
 
 _**Tes films sont de beaux films, à la réalisation très professionnelle. L’animation est très détaillée. Pour des films de 20min (pour [Plastic Love](https://youtu.be/wwMDmlZWO2I)) ou 36min (pour [Droits d’auteur](https://youtu.be/Hmb0qVSd2rY)), cela doit représenter un travail colossal !  
 Combien de temps t’a-t-il fallu pour réaliser ces deux films ? Les as-tu réalisés seul ou t’es-tu fait aider pour certaines choses ? Quelles difficultés as-tu rencontrées ?**_
@@ -60,7 +60,7 @@ En dehors des décorateurs, j’ai une petite équipe avec qui je travaille rég
 
 La véritable difficulté à tourner un film d’animation, c’est le temps de production. Un court-métrage normal demande quelques jours de tournage, alors qu’un film en stop motion, aussi court soit-il, requiert des semaines voir des mois de travail. Cela peut vite devenir décourageant de ne voir avancer son film que de 10 secondes par jour de boulot !
 
-![](/media/archive/230ba021ef48bf7d4c0256a5.jpg)
+![](/media/archive/2017/230ba021ef48bf7d4c0256a5.webp)
 
 **Moutons, une collaboration avec Kloou**
 

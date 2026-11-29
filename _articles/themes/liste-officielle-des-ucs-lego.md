@@ -15,7 +15,7 @@ Bonjour à tous,
 
 Aujourd’hui je fais une petite news pour vous donner la liste officielle des _UCS_ (_Ultimate Collector Series_). Cette liste nous a été communiquée directement par le SAV _LEGO_.
 
-![](/media/archive/d7fd7fbd0e76d749637b9156.png)
+![](/media/archive/2017/d7fd7fbd0e76d749637b9156.png)
 
 > The Ultimate Collector’s Series, or UCS, is a subtheme of sets. UCS sets are meant to be more detailed and aimed at older builders. These sets do not generally include Minifigures, but since 2007, most have included at least one. Most are also not designed to scale with Minifigures, though there are some cases (such as 75060 Slave 1) where the set is completely to scale. Ultimate Collector’s Series sets tend to be larger, and more expensive than typical sets..  
 > (source lego.wikia.com)
@@ -24,15 +24,15 @@ Aujourd’hui je fais une petite news pour vous donner la liste officielle des _
 
 Même si les _UCS_ sont principalement des sets issus de la gamme _Star Wars_, il existe des exceptions du côté de nos chers super-héros.
 
-[![](/media/archive/86e291316e7a1612ba97f19f.jpg)](https://www.freelug.org/IMG/jpg/UCS_Helicarrier_Box.jpg)
+[![](/media/archive/2017/86e291316e7a1612ba97f19f.webp)](https://www.freelug.org/IMG/jpg/UCS_Helicarrier_Box.jpg)
 
 Pour rappel, certains _UCS_ n’ont pas le logo sur la boite (le 10179 par exemple).
 
-[![](/media/archive/a4855350fedc33ea3190a29e.jpg)](https://www.freelug.org/IMG/jpg/UCS_Millenium_Falcon_Box.jpg)
+[![](/media/archive/2017/a4855350fedc33ea3190a29e.webp)](https://www.freelug.org/IMG/jpg/UCS_Millenium_Falcon_Box.jpg)
 
 D’autres n’ont pas de plaque de présentation.
 
-[![](/media/archive/d2b8d0f805d1c5f4b88100ab.jpg)](https://www.freelug.org/IMG/jpg/UCS_10221_Plate.jpg)
+[![](/media/archive/2017/d2b8d0f805d1c5f4b88100ab.webp)](https://www.freelug.org/IMG/jpg/UCS_10221_Plate.jpg)
 
 * * *
 
@@ -88,4 +88,4 @@ Voici donc la fameuse liste (numéro, nom et année de sortie du set) :
 
 Tout autre set que ceux indiqués au dessus ne sont pas considérés par _LEGO_ comme des _UCS_.
 
-[![](/media/archive/f8f77a5e85528d75d6622f8a.jpg)](https://www.freelug.org/IMG/jpg/UCS_Sandcrawler_Box.jpg)
+[![](/media/archive/2017/f8f77a5e85528d75d6622f8a.webp)](https://www.freelug.org/IMG/jpg/UCS_Sandcrawler_Box.jpg)

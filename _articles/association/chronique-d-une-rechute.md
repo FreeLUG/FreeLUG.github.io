@@ -24,7 +24,7 @@ Je décide donc d’aller fouiller la cave de mes parents à la recherche de mes
 C’est le 22 Septembre que je poste [ma première photo sur Brickshelf](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=206519) et par la même occasion sur HFR.  
 Ce vaisseau, je l’ai fait entre mes 10 ans et mes 15 ans. J’en étais fier, je pensais avoir réalisé un monstre, grand beau et je ne sais quels autres qualificatifs.
 
-![](/media/archive/b0fd6c65e035ab0614795d04.jpg)
+![](/media/archive/2007/b0fd6c65e035ab0614795d04.webp)
 
 **Gros croiseur**
 
@@ -40,7 +40,7 @@ Le lendemain, ce n’était plus qu’un mauvais souvenir, j’avais enfin un bo
 Je découvre LDD et me lance dans la création de plusieurs petits vaisseaux, pensant pouvoir créer du LEGO sans en acheter.  
 Désillusion !!! Voir un engin en représentation 3D donne envie de l’avoir en vrai !
 
-![](/media/archive/4d3c3d4fc6150ee18d87f689.jpg)
+![](/media/archive/2007/4d3c3d4fc6150ee18d87f689.webp)
 
 **Test sous LDD**
 
@@ -59,7 +59,7 @@ Je n’en parlais pas, je ne voulais pas encore lancer de pistes car ne sachant 
 Début novembre, suite à pas mal de travaux de recherche, je plonge donc les mains dans la brique.  
 Le projet commence... et [les premières photos](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=215682) arrivent aux alentours du 15 novembre.
 
-![](/media/archive/48cba8eca36e65606dfcf4d2.jpg)
+![](/media/archive/2007/48cba8eca36e65606dfcf4d2.webp)
 
 **La base du projet**
 
@@ -94,7 +94,7 @@ Finalement, quelques jours avant l’évènement, la boite de transport a été 
 Moi, j’ai pris la route 10 minutes plus tard et autant vous dire que j’en menais pas long. J’imaginais les pires catastrophes. Le flip total !  
 Finalement...
 
-![](/media/archive/bed6f24c1e79e764c27408a2.jpg)
+![](/media/archive/2007/bed6f24c1e79e764c27408a2.webp)
 
 **projet fini**
 

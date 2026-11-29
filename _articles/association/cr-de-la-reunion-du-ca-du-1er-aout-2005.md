@@ -83,15 +83,15 @@ _Devis rapporté par Emmanuel_
 
 Les choix retenus sont disponibles dans la galerie de FreeLUG [http://gallery.freelug.org/Banderole](http://gallery.freelug.org/Banderole).
 
-![](/media/archive/62246dd47b986f05d932b60d.jpg)
+![](/media/archive/2005/62246dd47b986f05d932b60d.webp)
 
 **Affiche**
 
-![](/media/archive/48f8707de31659c5aec18b42.jpg)
+![](/media/archive/2005/48f8707de31659c5aec18b42.webp)
 
 **Banderole 1**
 
-![](/media/archive/e32960a9942bc384388d4e48.jpg)
+![](/media/archive/2005/e32960a9942bc384388d4e48.webp)
 
 **Banderole 2**
 

@@ -15,32 +15,32 @@ J’ai fini de monter le [camion 8436](http://shop.lego.com/product.asp?p=8436&c
 
 Globalement, malgré une petite déception initiale (la maquette n’est pas aussi grosse que j’espérais) j’ai un avis positif sur ce modèle :
 
-![](/media/archive/1b85dbaf16ede29cd9229857.jpg)
+![](/media/archive/2005/1b85dbaf16ede29cd9229857.webp)
 
 **–** L’esthétique globale est très réussie (même si c’est une question de goût), notez par exemple les feux arrière et les proportions générales,
 
-![](/media/archive/6d4239dbcc96d036a3dcae2e.jpg)
+![](/media/archive/2005/6d4239dbcc96d036a3dcae2e.webp)
 
   
 **–** le montage est aisée grâce à la subdivision en 3 modules : châssis, cabine, outils,
 
-![](/media/archive/dfd386e0787b9ef539a0c102.jpg)
+![](/media/archive/2005/dfd386e0787b9ef539a0c102.webp)
 
   
 **–** les modèles alternatifs pour les outils (une grue sur châssis, un support de remorquage, une pince) assureront des heures de montage,  
 **–** la cabine bascule laissant apparaître le moteur factice et
 
-![](/media/archive/b199a889803818c77b5c88b2.jpg)
+![](/media/archive/2005/b199a889803818c77b5c88b2.webp)
 
   
 **–** de nouveaux pneumatiques [^1] (roues) très réalistes réjouiront les fans de Model Team, associés à
 
-![](/media/archive/a68e3c45fda4808d80fc1548.jpg)
+![](/media/archive/2005/a68e3c45fda4808d80fc1548.webp)
 
   
 **–** une grande jouabilité grâce par exemple au classique déport de la direction sur le toit et à une solidité appréciable.
 
-![](/media/archive/2c3c508a8b25910f41ebae95.jpg)
+![](/media/archive/2005/2c3c508a8b25910f41ebae95.webp)
 
 **Les éléments techniques réjouiront les plus grands :**
 

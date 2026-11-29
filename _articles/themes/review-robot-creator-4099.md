@@ -29,43 +29,43 @@ Je vais commencer par le tableau habituel mais vous vous doutez bien que cette b
 
 La boite présente le robot qui est la pièce principale de ce set. Vous pouvez constater par vous même l’état un peu aplati du carton.
 
-[![](/media/archive/f9aff5564a74babb00d4af8a.jpg)](https://www.freelug.org/IMG/jpg/photo_01.jpg)
+[![](/media/archive/2018/f9aff5564a74babb00d4af8a.webp)](https://www.freelug.org/IMG/jpg/photo_01.jpg)
 
 Au dos, des photos de quelques modèles figurants sur la notice. Heureusement que ce n’est pas ceux là qui font vendre. C’est peu quand même par rapport à ce que propose la notice, 49 créations. Je vous rassure, ou pas, je ne vais pas toutes les faire, mais au moins les principales, car à chaque fois il faut tout démonter ! A moins que je fasse avec mon stock.
 
-[![](/media/archive/cd930de571fe80fb775ed6b0.jpg)](https://www.freelug.org/IMG/jpg/photo_02.jpg)
+[![](/media/archive/2018/cd930de571fe80fb775ed6b0.webp)](https://www.freelug.org/IMG/jpg/photo_02.jpg)
 
 A l’ouverture, on découvre un livret de notice bien épais et 5 sachets de pièces non numérotés dont un contenant les plus petites.
 
-[![](/media/archive/ca422e38e23d9dd815746451.jpg)](https://www.freelug.org/IMG/jpg/photo_03.jpg)
+[![](/media/archive/2018/ca422e38e23d9dd815746451.webp)](https://www.freelug.org/IMG/jpg/photo_03.jpg)
 
 Du coup j’ouvre tous les sachets. Je fais quand même un tas un peu à part pour les petites pièces.
 
-[![](/media/archive/26cd6b84f2892c0da5f18787.jpg)](https://www.freelug.org/IMG/jpg/photo_04.jpg)
+[![](/media/archive/2018/26cd6b84f2892c0da5f18787.webp)](https://www.freelug.org/IMG/jpg/photo_04.jpg)
 
 Je découvre les belles antennes chromées, non en fait c’est la couleur argent chez LEGO. Par contre, je retrouve, avec peut-être un peu de nostalgie quand même, des anciennes couleurs. J’ai mis en évidence le gris foncé. Il y a dans cette boite du vieux gris clair aussi. Les "turntable" 2x2 sont assemblées.
 
-[![](/media/archive/998eefb4d7f581df616ba2c2.jpg)](https://www.freelug.org/IMG/jpg/photo_05.jpg)
+[![](/media/archive/2018/998eefb4d7f581df616ba2c2.webp)](https://www.freelug.org/IMG/jpg/photo_05.jpg)
 
 Il faut aller à la page 22 pour commencer la construction du plus gros robot de la boite. Avant on trouve quelques constructions diverses toutes en rapport avec les robots bleu et gris, tout de même.
 
-[![](/media/archive/cdf500e2be47d9eb3b9ea45b.jpg)](https://www.freelug.org/IMG/jpg/photo_06.jpg)
+[![](/media/archive/2018/cdf500e2be47d9eb3b9ea45b.webp)](https://www.freelug.org/IMG/jpg/photo_06.jpg)
 
 On commence par le montage du thorax. Il faut faire très attention au type de pièces utilisés et surtout à leurs couleurs pour ne pas avoir de surprise plus loin. La notice n’est pas très claire à certains endroits et on peut confondre le noir avec le gris foncé, de même pour le blanc avec le gris clair.
 
-[![](/media/archive/07d85690671b42099fcef9e3.jpg)](https://www.freelug.org/IMG/jpg/photo_07.jpg)
+[![](/media/archive/2018/07d85690671b42099fcef9e3.webp)](https://www.freelug.org/IMG/jpg/photo_07.jpg)
 
 Voilà ensuite le bassin terminé. Il y a une articulation entre les deux parties.
 
-[![](/media/archive/0788c38efa752e22915012d1.jpg)](https://www.freelug.org/IMG/jpg/photo_08.jpg)
+[![](/media/archive/2018/0788c38efa752e22915012d1.webp)](https://www.freelug.org/IMG/jpg/photo_08.jpg)
 
 On passe ensuite aux jambes identiques toutes les deux. On est obligé de mettre un peu d’angle entre elles sinon le robot ne tient pas debout. Ca changera peut-être quand il sera fini.
 
-[![](/media/archive/e1268eb3e62d2f312e65fc89.jpg)](https://www.freelug.org/IMG/jpg/photo_10-2.jpg)
+[![](/media/archive/2018/e1268eb3e62d2f312e65fc89.webp)](https://www.freelug.org/IMG/jpg/photo_10-2.jpg)
 
 Les deux bras sont bien différents et ils s’assemblent facilement au reste du corps. Dans certaines positions le robot ne tient pas mieux debout. Le choix des articulations limite certains mouvements et du coup le modèle ne tient pas. Les bras ne restent pas comme on les place non plus. C’est dommage.
 
-[![](/media/archive/78050874d2455a889cd2a95d.jpg)](https://www.freelug.org/IMG/jpg/photo_14.jpg)
+[![](/media/archive/2018/78050874d2455a889cd2a95d.webp)](https://www.freelug.org/IMG/jpg/photo_14.jpg)
 
 Oui c’est dommage parce que je trouve l’allure sympa, mais le choix des pièces qui servent d’articulation ne permettent pas de faire tout ce que l’on voudrait avec ce robot. Du coup il ne tient pas bien debout, seulement dans quelques positions commune. On peut le mettre à plat comme sur la notice et là évidement, pas de soucis.
 

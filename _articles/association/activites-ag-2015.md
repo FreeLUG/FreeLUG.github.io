@@ -36,7 +36,7 @@ Vos créations seront des bâtiments et/ou des parcs, elles doivent s’inscrire
 
 Le gabarit :
 
-![](/media/archive/dc590af17300e36caff0a562.png)
+![](/media/archive/2015/dc590af17300e36caff0a562.png)
 
 [Inscription sur le wiki](http://wiki.freelug.org/animation+extra+A.G.+2015)
 
@@ -46,7 +46,7 @@ _Par Erik_
 
 Lors des soldes, le LEGO Store de SoOuest proposait à prix réduit la boite [Friends 40112](http://brickset.com/sets/40112-1/Model-Catwalk).
 
-![](/media/archive/0768966c8ca83d64b667c08a.jpg)
+![](/media/archive/2015/0768966c8ca83d64b667c08a.webp)
 
 J’ai pris quelques boites en vue d’organiser un [draft](/articles/le-draft/) lors de l’AG.  
 **–** Nombre de boites disponibles : 8  

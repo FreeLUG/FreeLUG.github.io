@@ -22,21 +22,21 @@ Nous sommes donc d’accord, pour être fidèle aux couleurs, il faut des échan
 
 Mais à quoi sert un nuancier ? Pour certains c’est simplement un nuancier _étalon_ qui leur permettra sous n’importe qu’elle source de lumière de déterminer la couleur d’une pièce externe. Pour d’autres, le nuancier à un usage de palette de couleur leur permettant de définir leur _planche de tendance_ (mood board). On peut aussi, pour une pièce spécifique, créer un nuancier à simple fin d’_inventaire_. Enfin, le nuancier peut représenter un _exercice_ de déclinaison de couleur pour un ensemble plus complexe de pièces comme les figurines monochromatiques. Dans tout les cas le caractère esthétique du nuancier est recherché, en particulier dans une recherche d’harmonie et de concordance des couleurs.
 
-![](/media/archive/84aca6f4cb4cc694f60080b9.png)
+![](/media/archive/2017/84aca6f4cb4cc694f60080b9.png)
 
 ## _Ensemble des pièces du Old Fishing Store reflétant la planche de tendance définie par Robert Botenbal, concepteur du modèle._
 
-[![](/media/archive/904dc633f86b6f1f61b051cd.jpg)](https://www.freelug.org/IMG/jpg/Monofig.jpg)
+[![](/media/archive/2017/904dc633f86b6f1f61b051cd.webp)](https://www.freelug.org/IMG/jpg/Monofig.jpg)
 
 ## _Minifigurines monochromatiques parfois dénommées "monofig", en référence au site marchand "monofigs.com"._
 
-[![](/media/archive/688e03cc6187515edab49452.jpg)](https://www.freelug.org/IMG/jpg/NuancierLaurent.jpg)
+[![](/media/archive/2017/688e03cc6187515edab49452.webp)](https://www.freelug.org/IMG/jpg/NuancierLaurent.jpg)
 
 ## _Un beau nuancier sous la forme de façade par Laurent._
 
 Elspeth De Montes a écrit [une série d’article](http://www.newelementary.com/search?q=colourtastic) au sujet des nuanciers inventaires, fascinantes expositions de pièces aux couleurs variées parfois très rares.
 
-![](/media/archive/b0c803192d47ef479238ae32.jpg)
+![](/media/archive/2017/b0c803192d47ef479238ae32.webp)
 
 ## _Exemples de nuanciers par Elspeth De Montes._
 
@@ -48,7 +48,7 @@ On fera aussi attention au fait que les couleurs environnantes et donc en partic
 
 Ensuite, si l’on n’est pas collectionneur pathologique, je déconseille la recherche de l’exhaustivité. Les raisons sont multiples. Tout d’abord aucune pièce n’existe dans toutes les couleurs. Votre nuancier sera donc très hétérogène.
 
-[![](/media/archive/18240e3ab55af0fa8db1aab1.jpg)](https://www.freelug.org/IMG/jpg/NuancierHeterogene.jpg)
+[![](/media/archive/2017/18240e3ab55af0fa8db1aab1.webp)](https://www.freelug.org/IMG/jpg/NuancierHeterogene.jpg)
 
 ## _Un très beau nuancier par Ronan/Yopunk mais aussi très hétérogène._
 
@@ -58,7 +58,7 @@ De plus, dans votre élan, vous avez peut être perdu de vue votre objectif : c
 
 Car de toute façon il est nécessaire d’ordonner les couleurs que vous allez retenir. Très probablement, votre nuancier séparera les couleurs "solides" (opaques et unies, sans effet) des transparentes, elles-mêmes séparées des autres effets (chrome, phosphorescente,...). Les couleurs solides sont, de loin, les plus nombreuses. Nous nous concentrons sur celles-ci.
 
-[![](/media/archive/38c904d12f0f078493afd5e1.jpg)](https://www.freelug.org/IMG/jpg/LEGOCOLORCHARTbyYopunk.jpg)
+[![](/media/archive/2017/38c904d12f0f078493afd5e1.webp)](https://www.freelug.org/IMG/jpg/LEGOCOLORCHARTbyYopunk.jpg)
 
 ## _Zoom sur les couleurs solides du nuancier de Ronan/Yopunk_
 
@@ -66,17 +66,17 @@ Naturellement, les nuanciers sont ordonnés en rassemblant des couleurs similair
 
 Un nuancier de briques LEGO devrait donc comporter 3 dimensions, ce qui n’est, avouons le, pas pratique et dans les faits, les nuanciers comportent deux dimensions. Etudions quelques exemples.
 
-[![](/media/archive/83db21e57b84c64f01ca628e.jpg)](https://www.freelug.org/IMG/jpg/LegoOfficialColorPalette.jpg)
+[![](/media/archive/2017/83db21e57b84c64f01ca628e.webp)](https://www.freelug.org/IMG/jpg/LegoOfficialColorPalette.jpg)
 
 ## _Nuancier LEGO officiel_
 
 Ce nuancier présente un ordre assez sommaire. Les couleurs solides semblent organisées suivant une logique arc-en-ciel mais il n’y a pas de logique suivant les rangées. De plus les couleurs désaturés (beiges) sont mises en dernières colonnes alors qu’elles auraient leur place avec les rouge orangés. Les gris, le noir et le blanc sont placé à part hors de toute logique.
 
-![](/media/archive/3658a81a0a87f5423f060fd6.jpg)
+![](/media/archive/2017/3658a81a0a87f5423f060fd6.webp)
 
 ## _Nuancier par TigrOO de Ch’tiLUG_
 
-[![](/media/archive/ae6b06ace8da23102bdcace3.jpg)](https://www.freelug.org/IMG/jpg/LEGOColorChartLUGNET.jpg)
+[![](/media/archive/2017/ae6b06ace8da23102bdcace3.webp)](https://www.freelug.org/IMG/jpg/LEGOColorChartLUGNET.jpg)
 
 ## _Nuancier LUGNET_
 

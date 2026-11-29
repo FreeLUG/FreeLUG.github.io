@@ -33,7 +33,7 @@ Le nom des champs parlent d’eux mêmes, mais celui qui est obligatoire concern
 
 Si vous utilisez les autres logiciels proposés, vous pouvez les paramétrer.
 
-![](/media/archive/f4043a404eb9a42136664b8c.jpg)
+![](/media/archive/2009/f4043a404eb9a42136664b8c.webp)
 
 ## Enregistrement d’un inventaire Peeron
 
@@ -41,13 +41,13 @@ Depuis votre navigateur Internet préféré (seuls Internet Explorer 7 et Firefo
 
 Enregistrez la page web (Fichier > Enregistrer sous...) directement dans le dossier où se situe _Peeron\_to\_MLCad_.
 
-[![](/media/archive/0c17674c8d81cfa159417bef.jpg)](https://www.freelug.org/IMG/jpg/P2M_peeron.jpg)
+[![](/media/archive/2009/0c17674c8d81cfa159417bef.webp)](https://www.freelug.org/IMG/jpg/P2M_peeron.jpg)
 
 ## Analyse de l’inventaire
 
 La seconde étape est de faire analyser cet inventaire par le logiciel.
 
-![](/media/archive/8c10cc4a37457d95448d0e43.jpg)
+![](/media/archive/2009/8c10cc4a37457d95448d0e43.webp)
 
 En cliquant sur _View \*.htm_, les pages sauvegardées apparaissent dans l’arborescence. Sélectionnez celle qui vous intéresse puis cliquez sur _Select htm_.
 
@@ -59,7 +59,7 @@ La dernière étape consiste à transformer le résultat de l’analyse en un fi
 
 Pour cela, cliquez sur le bouton _Convert htm —> ldr_. Le fichier LDraw est alors généré. Le bouton _Report_ affiche le résultat de la génération (pour les curieux). Cliquez ensuite sur _Reset_ puis sur _View \*.ldr_. Sélectionnez le fichier qui correspond à votre boîte, puis sur _Load ldr_. Le modèle se charge dans MLCad.
 
-[![](/media/archive/ced953b32df81939c1a78b02.jpg)](https://www.freelug.org/IMG/jpg/P2M_mlcad.jpg)
+[![](/media/archive/2009/ced953b32df81939c1a78b02.webp)](https://www.freelug.org/IMG/jpg/P2M_mlcad.jpg)
 
 Plusieurs agencements des pièces sont possibles. Cette opération doit se faire avant la conversion htm -> ldr. Des exemples sont disponibles dans le [tutoriel complet (en anglais) de l’auteur](http://zaxxonit.altervista.org/peeron_to_mlcad_eng.htm).
 

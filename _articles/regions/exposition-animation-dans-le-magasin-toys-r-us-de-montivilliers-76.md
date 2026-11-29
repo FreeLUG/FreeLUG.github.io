@@ -25,35 +25,35 @@ Nous sommes donc arrivés le vendredi soir vers 19H, pour commencer l’implanta
 Petite nuit donc, puis fin du gros-oeuvre. A l’ouverture des portes, un petit imprévu a fait que l’électricité n’était pas là. Rien au bout de la rallonge. Heureusement, il faut toujours prévoir un enrouleur de secours.  
 Les premiers clients entrent donc dans le magasin, et comme le rayon LEGO est situé à l’entrée, ils furent surpris, et stoppés net devant l’exposition.
 
-![](/media/archive/929237a70560f9cf38b68612.jpg)
+![](/media/archive/2009/929237a70560f9cf38b68612.webp)
 
 Une vue d’ensemble
 
-[![](/media/archive/9f73fa45469c03f592193daa.jpg)](https://www.freelug.org/IMG/jpg/mine.jpg)
+[![](/media/archive/2009/9f73fa45469c03f592193daa.webp)](https://www.freelug.org/IMG/jpg/mine.jpg)
 
 Les wagonnets à fond dans les virages relevés.
 
 Celle-ci est composée de quatre modules sur lesquels prennent place une montagne Indiana Jones (les petits wagonnets de la mine ), deux modules pour la zone de hangars de Médérik, avec son pont transbordeur, et deux modules sur lesquels nous avons mis en valeur les boîtes Indiana Jones, et le fameux Town Plan.
 
-![](/media/archive/769c75e4ca75c9014e2e50d3.jpg)
+![](/media/archive/2009/769c75e4ca75c9014e2e50d3.webp)
 
 En panne ?
 
-![](/media/archive/60a3000c81e46342f6ad0205.jpg)
+![](/media/archive/2009/60a3000c81e46342f6ad0205.webp)
 
 C’est quoi le Film ?
 
 Pour un peu plus de relief, trois objets volants identifiés sont suspendus au dessus, l’hélicoptère des gardes-côtes, l’avion d’Indiana Jones qui descend en flammes, et le LL928.
 
-![](/media/archive/db05ed554d9d521acd437efe.jpg)
+![](/media/archive/2009/db05ed554d9d521acd437efe.webp)
 
 Mayday !!!
 
-[![](/media/archive/7202ef1a9e357c9fd1902bb6.jpg)](https://www.freelug.org/IMG/jpg/dsc_3374.jpg)
+[![](/media/archive/2009/7202ef1a9e357c9fd1902bb6.webp)](https://www.freelug.org/IMG/jpg/dsc_3374.jpg)
 
 C’est un grand pas pour le Minifig...
 
-![](/media/archive/798ac9ed91e24e5d61a06231.jpg)
+![](/media/archive/2009/798ac9ed91e24e5d61a06231.webp)
 
 Un peu à gauche... Un peu à droite...
 

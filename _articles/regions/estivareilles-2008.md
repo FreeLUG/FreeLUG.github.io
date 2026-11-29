@@ -22,7 +22,7 @@ Nous avons connu, PierreC, Pierrick et moi même, le cousin de Didier (Michel) �
 
 Je suis arrivé à l’heure, c’est à dire 7h30, et le premier, après une nuit de labeur dans mon moulin. Didier est arrivé de suite après moi, suivi de Pierre et Pierrick. Installations directe après déchargement, nos tables étant correctement en place. Cela nous a occupé toute la matinée, et même une certaine partie de l’après-midi pour certains. Mais, comme cela a été expliqué lors du week-end, le stand n’est jamais complètement fini. Il y a toujours des choses qui se construisent, et d’autres qui se détruisent. Le Taj Mahal de Pierrick en a d’ailleurs fait les frais. Pourtant, malgré nos circulations de trains et décors changeants, il restera le clou de l’exposition, cité mainte fois par l’organisateur, qui comptait 3000 pièces au début pour sa construction, et qui est monté jusqu’à 10 000, dans l’après-midi du dimanche. Les annonces micro allaient bon train.
 
-![](/media/archive/cb431614d82d38273f530409.jpg)
+![](/media/archive/2008/cb431614d82d38273f530409.webp)
 
 **Séance photo des wagons de PierroLego**
 
@@ -30,7 +30,7 @@ Je vous ais bien eu, j’ai pas photografié le train.......
 
 Ce qui me permet de me diriger vers notre ballade du dimanche après-midi, justement. Nous avons honteusement délaissé le stand pour les trains en grandeur nature. Il se trouve qu’Estivareilles est le point de départ du petit train touristique du haut Forez. Et nous avons profité, Didier, Pierrick et moi-même d’un départ de la petite draisine. Ce fut une heure de pur plaisir, dont l’aller dans le petit véhicule de chantier, transformé pour l’occasion en panoramique, et le retour dans des petits wagonnets à l’air libre. Une heure de plaisir et de bonheur, tellement le trajet était sympathique. Nous avons même participé, Pierrick et moi, à la commande manuelle du passage à niveau d’Usson. Un réel plaisir, vous dis-je. Et pour vous en convaincre, je vous laisse contempler les galeries...
 
-![](/media/archive/90fc79d8a0a4c67477aec4eb.jpg)
+![](/media/archive/2008/90fc79d8a0a4c67477aec4eb.webp)
 
 **Petit voyage en train**
 
@@ -49,13 +49,13 @@ Enfin aventure... je m’entends...
 
 Didier nous a donc présenté un layout, et on a chacun choisi son emplacement. Je me suis attelé à la lourde tâche de faire rentrer ma centrale à béton dans la surface qui m’était destinée. Et j’ai réussi !!
 
-![](/media/archive/e853bae800847bea67bc90aa.jpg)
+![](/media/archive/2008/e853bae800847bea67bc90aa.webp)
 
 **la centrale**
 
 Voilà, pour la centrale, et puis la maison qui fait le bout de la ligne de train.
 
-![](/media/archive/2772f9a31c4ff1d0732f2bc2.jpg)
+![](/media/archive/2008/2772f9a31c4ff1d0732f2bc2.webp)
 
 **la maison**
 
@@ -71,7 +71,7 @@ _Pierre L. / Pierrolego_
 
 Après un premier échauffement lors de [l’exposition au Toys’r’us de Dijon le 14 juillet dernier](/articles/exposition-du-14-juillet-une-journee-sympa/) où j’avais amené quatre camions, j’ai réalisé pour cette exposition mon premier module. Le but était de mettre en valeur le Taj Mahal et de garder une circulation de train. J’ai donc fait ceci :
 
-![](/media/archive/9871fec888f2dbc91fceb003.jpg)
+![](/media/archive/2008/9871fec888f2dbc91fceb003.webp)
 
 **Taj Mahal et ses jardins**
 
@@ -87,7 +87,7 @@ Estivareilles est si près de Lyon que je ne pouvais refuser de venir. Ce fut un
 
 Pour cette exposition j’ai choisi d’amener assez peu de choses car j’étais en pleine préparation pour Orléans. Je me suis donc plutôt rabattu sur l’animation de la ville à l’aide de mes minifigs.
 
-![](/media/archive/3524dcb2ea83ed8f954b525c.jpg)
+![](/media/archive/2008/3524dcb2ea83ed8f954b525c.webp)
 
 **CSI : LegoCity - Les Experts : LegoVille**
 
@@ -95,7 +95,7 @@ Inspiré par Pascal "Le Gnome" Breard
 
 Encore une fois mes minifigs ont parfois été incontrôlables. Je leur laisse vraiment trop de liberté !
 
-![](/media/archive/37fc6d65591a04f085310ba5.jpg)
+![](/media/archive/2008/37fc6d65591a04f085310ba5.webp)
 
 **Get out of my field, damn hippies !!!**
 

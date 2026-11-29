@@ -13,7 +13,7 @@ source_url: "https://www.freelug.org/spip.php?article867"
 
 Les Nocturnes Foréziennes organisent le 5ème week-end de l’Imaginaire les 11 et 12 avril 2009 à Saint-Etienne. C’est dans un univers médiéval/fantastique que ce salon a lieu.
 
-![](/media/archive/0175fb9a6d63ef3dc7440758.jpg)
+![](/media/archive/2009/0175fb9a6d63ef3dc7440758.webp)
 
 Cette manifestation se déroule dans le hall A du Parc des Expositions de Saint-Etienne (42, Loire).
 

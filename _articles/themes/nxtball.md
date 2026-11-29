@@ -27,7 +27,7 @@ Sa pratique nécessite :
 
 Les caractéristiques sont les mêmes que celle du TechBall. On y a juste ajouté un peu d’herbe pour faire plus réaliste.
 
-![](/media/archive/667fcc48fb2ebf6dedf823f8.jpg)
+![](/media/archive/2010/667fcc48fb2ebf6dedf823f8.webp)
 
 **Le terrain de foot en bois**
 
@@ -35,21 +35,21 @@ Les caractéristiques sont les mêmes que celle du TechBall. On y a juste ajout�
 
 Les modules sont construits autour du NXT, sans beaucoup se préoccuper des contraintes de taille dans cette première version.
 
-![](/media/archive/39bad4a2f8da37ad6184e5de.jpg)
+![](/media/archive/2010/39bad4a2f8da37ad6184e5de.webp)
 
 **Les 2 footballeurs**
 
 Les deux modules sont construits avec les éléments des boîtes [8527](http://www.peeron.com/inv/sets/8527-1) et [8547](http://www.peeron.com/inv/sets/8547-1), sauf pour les postes de pilotage qui sont des rescapés des boîtes [Space Classic](http://www.peeron.com/inv/theme/LEGO/SYSTEM/Space/Classic) de mon enfance.
 
-[![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/atabot-module.pdf "PDF - 3.7 Mio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/atabot-module.pdf "PDF - 3.7 Mio")
 
 **Instructions - module**
 
-[![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/atabot-cabine.pdf "PDF - 1.4 Mio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/atabot-cabine.pdf "PDF - 1.4 Mio")
 
 **Instructions - cabine de pilotage**
 
-[![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/atabot-buts.pdf "PDF - 631.2 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/atabot-buts.pdf "PDF - 631.2 kio")
 
 **Instructions - montants des buts**
 
@@ -59,7 +59,7 @@ Les robots sont télécommandés, il n’y a pas de programme embarqué. Il faut
 
 La télécommande de la télé n’étant pas disponible, ce sont des [WII-Wheel](http://fr.wikipedia.org/wiki/Mario_Kart_Wii) (Wiimote + volant de Mario Kart) qui sont utilisées :
 
-![](/media/archive/4cf56c2d8891b1af4f7dde55.jpg)
+![](/media/archive/2010/4cf56c2d8891b1af4f7dde55.webp)
 
 **La télécommande Wii**
 
@@ -77,7 +77,7 @@ Avec une petite difficulté pour certains : les modules ne tournent pas sur pla
 
 Un ordinateur équipé de Bluetooth est indispensable. Son rôle est de faire le lien entre les télécommandes et les modules.
 
-![](/media/archive/8f7684580e70ee221ed74605.png)
+![](/media/archive/2010/8f7684580e70ee221ed74605.png)
 
 **Principe de fonctionnement**
 

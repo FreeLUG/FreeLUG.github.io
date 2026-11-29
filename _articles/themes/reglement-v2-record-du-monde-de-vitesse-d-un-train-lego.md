@@ -18,7 +18,7 @@ Dernière version mise à jour : le 15/06/2012
 
 Des barrières efficaces doivent être mises en place afin d’interdire efficacement au public la possibilité de toucher les rails (et en particulier aux enfants).
 
-![](/media/archive/f6cb3ce57275b7b52bdfbb66.jpg)
+![](/media/archive/2012/f6cb3ce57275b7b52bdfbb66.webp)
 
 En dehors des périodes officielles de course, l’alimentation sera bridée à 9V. En cas de manque de barrières, il est possible de compléter par de la rubalise. Les enfants mineurs qui souhaitent concourir doivent obligatoirement être accompagnés d’un parent lors des courses. Dans ce cas, la course se fait sous la responsabilité du(des) parent(s) présent(s).
 
@@ -54,7 +54,7 @@ Les rames LEGO doivent être complètes, c’est à dire sans pièces enlevées 
 
 Le train grande vitesse présenté doit exister dans la réalité. Le constructeur du train devra fournir à la commission technique les photos du train réel ayant servi de modèle.
 
-![](/media/archive/05c53c4bab93581c6afff8c1.jpg)
+![](/media/archive/2012/05c53c4bab93581c6afff8c1.webp)
 
 Une commission technique composée d’experts statuera sur l’éligibilité de chaque rame à participer aux tentatives de record sur les critères suivants :  
 **–** la rame doit être composée d’au minimum 5 éléments correspondant à une composition possible du train réel ;  
@@ -81,7 +81,7 @@ L’organisation ne remboursera aucun moteur.
 
 Tout est libre mais uniquement avec des pièces LEGO. Pas de pièces collées.
 
-![](/media/archive/bd867f8065df31bed478ff97.jpg)
+![](/media/archive/2012/bd867f8065df31bed478ff97.webp)
 
 ## Le chronométrage pour le "record officiel" de vitesse T.G.V.
 
@@ -110,7 +110,7 @@ La distance de mesure de la vitesse moyenne ne peut pas être inférieure à 7m 
 
 Pour que le chrono soit homologué, le train complet doit finir un tour complet c’est à dire revenir au point de départ de la ligne droite chronométré.
 
-![](/media/archive/45560d44d4aa7b8e5fc246f4.jpg)
+![](/media/archive/2012/45560d44d4aa7b8e5fc246f4.webp)
 
 **Vitesse réelle et vitesse LEGO**
 

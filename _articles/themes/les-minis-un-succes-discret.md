@@ -23,7 +23,7 @@ Le terme mini se rapporte à deux caractéristiques :
 
 Tout à vraiment débuté avec les "minis" Star Wars (pas moins de 17 modèles) entre 2003 et 2004
 
-![](/media/archive/99307179b95a39f3ff89e8f1.jpg)
+![](/media/archive/2005/99307179b95a39f3ff89e8f1.webp)
 
 **–** Mini Tie Fighter  
 **–** Mini Tie Advanced  
@@ -45,11 +45,11 @@ Tout à vraiment débuté avec les "minis" Star Wars (pas moins de 17 modèles) 
 
 Harry Potter à suivi en 2004 avec le Magicobus ([Mini Knight Bus](http://guide.lugnet.com/set/4695)).
 
-![](/media/archive/36efe4a6234b1ff4c5809124.jpg)
+![](/media/archive/2005/36efe4a6234b1ff4c5809124.webp)
 
 Aujourd’hui les 4 miniracers ([gamme "Tiny Turbos"](http://guide.lugnet.com/set/?qc=lego/racers/tinyturbos)) rencontrent aussi un beau succès.
 
-![](/media/archive/0c1dc2d36c84bdfd09620ad5.jpg)
+![](/media/archive/2005/0c1dc2d36c84bdfd09620ad5.webp)
 
 **Et les AFOLs ?**
 

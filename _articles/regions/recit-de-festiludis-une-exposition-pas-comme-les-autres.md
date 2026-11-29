@@ -18,7 +18,7 @@ Unique en Bourgogne, Festiludis est une manifestation à destination du grand pu
 
 ## Un festival de briques LEGO !
 
-![](/media/archive/fb251d15a6cfe3e4938dc2e9.jpg)
+![](/media/archive/2008/fb251d15a6cfe3e4938dc2e9.webp)
 
 **l’ensemble**
 
@@ -26,7 +26,7 @@ C’est avec plaisir que je me suis lancé dans la participation à cette exposi
 
 Le thème de cette exposition était axé sur le médiéval, c’est pourquoi j’ai décidé de remonter mon château d’enfance le 6086. Ce fut donc un bonheur d’aller trifouiller dans mes tiroirs pour retrouver toutes les pièces pour remonter ce château. J’ai juste modifié le mécanisme du pont levis et de la herse. Cette dernière, je l’ai bloquée en position haute, puis pour le pont levis, j’ai juste ajouté deux chaines à chaque extrémités.
 
-![](/media/archive/128fe55c4fec8c92946b8b3d.jpg)
+![](/media/archive/2008/128fe55c4fec8c92946b8b3d.webp)
 
 **le château 6086**
 
@@ -34,14 +34,14 @@ C’est tout naturellement que j’ai choisi de mettre le château au milieu de 
 
 Tout autour du château, j’ai mis plein de petites attractions. Rien n’avait été monté et essayé avant pour toutes ces attractions, j’avais tout en tête, le montage s’est effectué à l’improvisation.
 
-![](/media/archive/265d7133a89673ed1a91e208.jpg)
+![](/media/archive/2008/265d7133a89673ed1a91e208.webp)
 
 **animation autour du château**
 
 Enfin pour tout le coin des maisons, j’avais déjà tout monté chez moi, donc il n’y avait plus qu’à mettre en place les minifigs.  
 A noter que les maisons Creator 4886 et 4956 sont en double chacune. Une en version d’origine, et une autre en version inversée. Ce qui peut créer des maisons jumelées.
 
-![](/media/archive/37b26a83bdee4310851c83cc.jpg)
+![](/media/archive/2008/37b26a83bdee4310851c83cc.webp)
 
 **les maisons**
 
@@ -51,13 +51,13 @@ Tout ceci parmi la caserne de Pierre, le port et l’aéroport de David et Jean-
 Il y avait aussi une voie de train 9V qui faisait le tour du layout.  
 Une voie avec jusqu’à quatre ou cinq train en même temps ( 2 ou 3 9V plus 2 RC )... Ce qui a créé quelques embouteillages de temps en temps...
 
-![](/media/archive/819e0f1db123f52b3c16e5c1.jpg)
+![](/media/archive/2008/819e0f1db123f52b3c16e5c1.webp)
 
 **il y a du monde !**
 
 Enfin une maximinifig nous a tenu compagnie pendant tout le week-end. Elle a été bien sage, elle s’est même permise de remettre un peu d’ordre sur le bateau Maersk de JeanG...
 
-![](/media/archive/2d6f6ccec00d7ee8d9a52307.jpg)
+![](/media/archive/2008/2d6f6ccec00d7ee8d9a52307.webp)
 
 **une maximinifig qui s’amuse bien !**
 
@@ -77,7 +77,7 @@ Nouvelle exposition et nouvelle coordination. Une exposition nait toujours par u
 
 David a vécu sa première vraie exposition en tant que qu’exposant. Petit clin d’oeil à lui :)
 
-![](/media/archive/b3e5d531f509c24ef09184c6.jpg)
+![](/media/archive/2008/b3e5d531f509c24ef09184c6.webp)
 
 **PierreC et DavidC**
 
@@ -87,13 +87,13 @@ Je ne pouvais pas écrire ces quelques lignes sans dire toute mon admiration pou
 Tout cela ne s’improvise pas. Alors un grand merci pour tous ces efforts à l’équipe de Festiludis.  
 Merci pour la logistique nourriture et logement gratuits, nous avons été chouchoutés et c’était un vrai plaisir. Merci à Josie et Philippe pour leur écoute, leur disponibilité et leur effort. Je ne peux que vous féliciter pour cette réussite totale. Et vous pouvez compter sur nous pour dans deux ans.
 
-![](/media/archive/f3ad584ceeddf66ae48835c2.jpg)
+![](/media/archive/2008/f3ad584ceeddf66ae48835c2.webp)
 
 **Port JG/DavidC**
 
 **L’aventure du jeu.**
 
-![](/media/archive/53166783918f5d2a04e66959.jpg)
+![](/media/archive/2008/53166783918f5d2a04e66959.webp)
 
 Notre exposition a été sous surveillance d’un observateur.  
 A un moment donné on s’est senti observé. Une sorte de psychologue des joueurs nous a par la suite fait part de son analyse. Nous sommes des constructeurs avant tout et dès la construction finie l’enthousiasme retombe peu à peu. Nous jouons vraiment que lorsque l’on fait les idiots avec nos trains. Cet amusement refait vivre tout le layout et le public adore. L’analyse est simple : notre côté adulte nous a fait perdre cette envie de jouer avec nos LEGO pour faire semblant. L’esthétisme est mis en valeur.  
@@ -106,13 +106,13 @@ Et là choc complet, les autres exposants nous ont redonné le goût d’être d
 La bonne humeur et la rigolade étaient bien présentes tout le week-end... mes chers compères ont corrompu la minifig pour prendre mon bateau Maersk pour un transat... heureusement que j’ai beaucoup d’humour :) du coup, tout le dimanche la minifig sur mon bateau...  
 Ce week-end était pour moi aussi de pouvoir laisser exprimer toute la passion de DavidC nouveau FreeLUGien en Bourgogne (rencontré sur le Toys’R’Us de Dijon fin septembre 2007). C’est donc en priorité que je me suis lancé dans cette aventure pour lui enlever la frustration de St-Rambert où je l’ai inscrit tardivement et donc il n’a pas pu s’exprimer sur la table. C’est donc chose faite avec nos 2 modules il a su démontrer qu’il était un collectionneur de LEGO très passionné... 17 ports... folie du seters... surement puisqu’il en a 22 aujourd’hui... bravo à lui de me relancer dans l’aspect collection et je suis très content de son soutien au niveau local dans mes démarches.
 
-![](/media/archive/71c66394cb306ce313fd0b2b.jpg)
+![](/media/archive/2008/71c66394cb306ce313fd0b2b.webp)
 
 **le regard à la Homère Simpson : "holala mon train il est pété !!!"**
 
 Sinon une animation de ma tour Eiffel a été prévue durant tout le week-end.
 
-![](/media/archive/cb973f88df189a16df0c789a.jpg)
+![](/media/archive/2008/cb973f88df189a16df0c789a.webp)
 
 **animation de la construction de ma tour Eiffel**
 
@@ -126,22 +126,22 @@ JeanG
 
 Voila déjà ma quatrième exposition ! Et toujours autant de plaisir à partager un bon moment avec d’autres FreeLUGiens.
 
-![](/media/archive/76f45136aa96dc5f6eb313ed.jpg)
+![](/media/archive/2008/76f45136aa96dc5f6eb313ed.webp)
 
 **Ma caserne**
 
-![](/media/archive/2262959e6d1193b5d75e3228.jpg)
+![](/media/archive/2008/2262959e6d1193b5d75e3228.webp)
 
 **Le centre ferovière**
 
 Cette exposition ne se trouvait qu’à deux semaines d’intervalle de l’[exposition de Capdenac (Festirail en Rouergue)](/articles/festirail-en-rouergue-le-festival-du-rail-a-capdenac-gare-17-et-18-mai-2008/), il était donc plus simple pour moi de préparer un module pour les deux expositions ce qui m’a permis de ne pas me disperser.  
 Encore une fois je pris un plaisir fou à installer mon module ainsi qu’à l’animer avec mes minifigs (je débordais même parfois un peu chez mon voisin...)
 
-![](/media/archive/75bd650212d5d665eb1e563c.jpg)
+![](/media/archive/2008/75bd650212d5d665eb1e563c.webp)
 
 **Tien, des hommes en sous vetements !**
 
-![](/media/archive/a2086ba887a95f1cdd415352.jpg)
+![](/media/archive/2008/a2086ba887a95f1cdd415352.webp)
 
 **Yo bro’ ! What’s up man ?**
 
@@ -154,7 +154,7 @@ Pour finir je souhaiterais saluer également Justin, jeune membre de FreeLUG, qu
 
 PierreC - Tribolego
 
-![](/media/archive/578d44b20e5c094b20c66a85.jpg)
+![](/media/archive/2008/578d44b20e5c094b20c66a85.webp)
 
 **la joyeuse équipe**
 

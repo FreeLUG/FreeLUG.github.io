@@ -16,11 +16,11 @@ A vrai dire, quand on observe les créations des fans (et des designers LEGO) on
 
 Nous n’allons pas non plus présenter les fameuses "metapièces", ces pièces qui par leur design sont destinées à un emploi précis : souche d’arbre, sapin, feuilles diverses.
 
-[![](/media/archive/a3bf619a984ebfa7ddbf9547.jpg)](https://www.freelug.org/IMG/jpg/metapieceArbre.jpg)
+[![](/media/archive/2017/a3bf619a984ebfa7ddbf9547.webp)](https://www.freelug.org/IMG/jpg/metapieceArbre.jpg)
 
 Pourquoi ne pas utiliser des metapièces ? Parce qu’elles sont contraignantes. Elles imposent la destination de leur usage, elles imposent l’échelle, elles imposent la couleur ; en clair, elles restreignent la créativité...à moins de les employer différemment, de refuser ce qu’elles nous imposent [^1]. De plus elles peuvent être difficile à obtenir (en quantité) et sont souvent coûteuses.
 
-[![](/media/archive/bd2aeaa9ebe0f093e2b4f9ec.jpg)](https://www.freelug.org/IMG/jpg/MicroSeasonsByFullPlate.jpg)
+[![](/media/archive/2017/bd2aeaa9ebe0f093e2b4f9ec.webp)](https://www.freelug.org/IMG/jpg/MicroSeasonsByFullPlate.jpg)
 
 Ci-dessus, bel exemple par "Full Plate" des variations sur le thème des saisons et des couleurs qui n’est pas (encore) accessible avec les feuilles metapièces produites par la société LEGO.
 
@@ -38,17 +38,17 @@ Il est commun d’utiliser les briques (et cônes) et plaques rondes que ce soit
 
 Une des techniques les plus courantes - pour ne pas dire indispensable - consiste à utiliser un axe quand c’est possible (pièces 2x2) ou une barre (pièces 1x1) qui va servir de squelette interne.
 
-[![](/media/archive/8d2cadfa5b113a16e3eedf4a.jpg)](https://www.freelug.org/IMG/jpg/RenfortSquelette.jpg)
+[![](/media/archive/2017/8d2cadfa5b113a16e3eedf4a.webp)](https://www.freelug.org/IMG/jpg/RenfortSquelette.jpg)
 
 Si vous voulez faire "plus gros", il existe des pièces rondes 4x4 mais si gros va de pair avec "grand" vous pouvez utiliser la technique SNOT des colonnes. De formes octogonales, tenons visibles, ces colonnes sont une bonne approximation d’un tronc. Elle a le gros avantage de permettre de créer toute une variété de diamètres. Elle se base sur la brique 1x1 avec des tenons sur les côtés et comme un dessin vaut toujours mieux qu’un long discours :
 
-![](/media/archive/b4e349686cfd5785830da901.png)
+![](/media/archive/2017/b4e349686cfd5785830da901.png)
 
-[![](/media/archive/2ba37efdd4688af44d191c30.png)](https://www.freelug.org/IMG/png/columns4.png)
+[![](/media/archive/2017/2ba37efdd4688af44d191c30.png)](https://www.freelug.org/IMG/png/columns4.png)
 
 Vous voulez faire plus gros encore ? Le technicien laisse la place à l’artiste, au sculpteur. Armez-vous de vos briques pentues (slopes, wedges et curved) et à l’image de la croissance naturelle et anarchique d’un chêne pluri-centenaire, faites croître votre tronc en empilant les pièces hautes et en alternant avec des pièces longues montées en SNOT sur une structure centrale à l’image du fabuleux village Ewok.
 
-[![](/media/archive/82956557a3bcbd852b6dc8e5.jpg)](https://www.freelug.org/IMG/jpg/LEGO-Star-Wars-10236-Ewok-Village-002.jpg)
+[![](/media/archive/2017/82956557a3bcbd852b6dc8e5.webp)](https://www.freelug.org/IMG/jpg/LEGO-Star-Wars-10236-Ewok-Village-002.jpg)
 
 ## Les branches et arbustes
 
@@ -56,29 +56,29 @@ Comme le tronc, les branches sont structurelles, tout en étant moins présentes
 
 Une pièce plébiscitée pour cet usage est l’arche 1x5x4. Abondamment employée par la société LEGO, elle apparait en brun, éventuellement foncé, dans une quarantaine de set à cet effet.
 
-![](/media/archive/bfccce7ccc60f6e3b53528e8.png)
+![](/media/archive/2017/bfccce7ccc60f6e3b53528e8.png)
 
 Pour éviter le stéréotype et créer des structures fines et courbes, il est nécessaire de se rabattre sur d’autres solutions plus créatives.
 
 Nous l’avons vu plus haut, il est possible de glisser un axe ou une barre dans les briques rondes 1x1 pour les renforcer. Mais une technique, que j’appelle le "tubing" et dont je vous avais déjà parlé à la fin de [cet article](/articles/les-techniques-de-montage-avancees-le-snir/), fait usage des tuyaux, plus ou moins rigides, Technic ou pneumatique. Ici un exemple de palmier par Nivremis faisant usage de cônes montés à l’envers pour le stipe. Notez aussi l’usage du buisson, à l’envers, représentant les anciennes feuilles fanées.
 
-![](/media/archive/8cbf3a33bd9992fdb021644e.jpg)
+![](/media/archive/2017/8cbf3a33bd9992fdb021644e.webp)
 
 Un autre exemple pour ces bambous par Renaud "Daftren"
 
-[![](/media/archive/d90c9942b066f38b10ea2359.jpg)](https://www.freelug.org/IMG/jpg/ArbreTubing-Bambou.jpg)
+[![](/media/archive/2017/d90c9942b066f38b10ea2359.webp)](https://www.freelug.org/IMG/jpg/ArbreTubing-Bambou.jpg)
 
 Toujours avec ces fameux tuyaux, il est possible de varier la taille et la rigidité de l’ensemble en les tressant. On se passe alors de les habiller et on les utilise nus. Ici un exemple simple mais efficace par Tirrell Brown
 
-![](/media/archive/067ba8ce27dc0aeb370b2bf2.jpg)
+![](/media/archive/2017/067ba8ce27dc0aeb370b2bf2.webp)
 
 Enfin, une technique "officielle" qui mérite d’être citée est celle employant des connecteurs Technic. Elle est particulièrement stable.
 
-![](/media/archive/8d810a8f9bf174e07d808d1e.jpg)
+![](/media/archive/2017/8d810a8f9bf174e07d808d1e.webp)
 
 Ici, encore par Renaud "Daftren", la technique est employée de façon intensive pour cet arbre extra-terrestre
 
-[![](/media/archive/a8cbc8be4fbef2d38b59b3fa.jpg)](https://www.freelug.org/IMG/jpg/ArbreConnecteur-ExtraTerrestre.jpg)
+[![](/media/archive/2017/a8cbc8be4fbef2d38b59b3fa.webp)](https://www.freelug.org/IMG/jpg/ArbreConnecteur-ExtraTerrestre.jpg)
 
 ## Le feuillage
 
@@ -86,7 +86,7 @@ Pour le feuillage, nous allons utiliser des éléments aussi simples que les pla
 
 En empilant de façon aléatoirement ordonnée des plaques rondes, on obtient des volumes reproduisant assez bien le côté organique tout en pouvant obtenir une grande variété de formes.
 
-[![](/media/archive/982cc9f45545467f4686d71f.jpg)](https://www.freelug.org/IMG/jpg/ArbresBySteffenRau.jpg)
+[![](/media/archive/2017/982cc9f45545467f4686d71f.webp)](https://www.freelug.org/IMG/jpg/ArbresBySteffenRau.jpg)
 
 Cette technique n’est pas l’apanage des feuillages mais est aussi utilisée, par exemple, pour reproduire les nuages (d’eau ou de fumée), des monticules (de neige ou de sable)...
 
@@ -94,15 +94,15 @@ Les techniques de SNIR peuvent aussi nous aider. Plutôt qu’utiliser des plaqu
 
 On peut pour cela utiliser les diagonales opposées, et cela convient particulièrement aux sapins
 
-![](/media/archive/beb68b60a796a11d06809a8f.jpg)
+![](/media/archive/2017/beb68b60a796a11d06809a8f.webp)
 
 ou alors employer des connexions par tenon unique, libre en rotation, pour créer des couronnes de diamètres variés. Le résultat est plus fragile.
 
-[![](/media/archive/972f1eca92faaf73c87a5087.jpg)](https://www.freelug.org/IMG/jpg/PlaqueBuilt3.jpg)
+[![](/media/archive/2017/972f1eca92faaf73c87a5087.webp)](https://www.freelug.org/IMG/jpg/PlaqueBuilt3.jpg)
 
 Bien que cela puisse paraître moins technique, vous pouvez aussi utiliser des briques, normales ou modifiées comme les pentues (slopes) et les courbes (curved). La technique est employée aussi bien officiellement (les sapins de noël LEGO faits de briques pentues vertes sont maintenant un classique - on ne parlera pas des Minecraft qui sont volontairement pixellisé) que par les KFOL et AFOL.
 
-[![](/media/archive/19e09cb723f2e767beeb26b9.jpg)](https://www.freelug.org/IMG/jpg/BrickBuiltTreesByLEGOetSava.jpg)
+[![](/media/archive/2017/19e09cb723f2e767beeb26b9.webp)](https://www.freelug.org/IMG/jpg/BrickBuiltTreesByLEGOetSava.jpg)
 
 Pour conclure, nous allons nous permettre d’utiliser des métapièces, mais avec un peu d’originalité
 
@@ -110,7 +110,7 @@ Pour conclure, nous allons nous permettre d’utiliser des métapièces, mais av
 
 La technique d’intrication, en évitant d’utiliser les éléments de connexions, permet de casser la régularité et de gagner un aspect organique. L’exemple suivant par Katie Walker est à la fois simple et élégant.
 
-[![](/media/archive/420740d6f77202e17f70478d.jpg)](https://www.freelug.org/IMG/jpg/IntricationByKatieWalker.jpg)
+[![](/media/archive/2017/420740d6f77202e17f70478d.webp)](https://www.freelug.org/IMG/jpg/IntricationByKatieWalker.jpg)
 
 **Maillage**
 
@@ -118,13 +118,13 @@ La technique du maillage consiste au contraire à utiliser au maximum les points
 
 Un exemple connu est celui des stems (support de fleurs) combinés avec les fleurs neuves (deux pièces disponibles au pick a brick ou sur Bricklink en très grande quantité). Les fleurs - neuves - sont assemblées par 4. On peut donc combiner ces éléments pour créer des tapis de fleurs de toutes formes.
 
-[![](/media/archive/cdd71424499837db858c5741.jpg)](https://www.freelug.org/IMG/jpg/MatriceCanopeeWithSprue.jpg)
+[![](/media/archive/2017/cdd71424499837db858c5741.webp)](https://www.freelug.org/IMG/jpg/MatriceCanopeeWithSprue.jpg)
 
 **Foisonnement**
 
 La dernière technique consiste à prendre une pièce de petite taille, aux formes courbes, et à les faire foisonner en multipliant les connections (par exemple avec la brique 1x1 avec 4 tenons). Le plus bel exemple sans doute est celui de MarcoVanBesten qui utilise une pièce "Bionicle Spine" en quantité gargantuesque pour créer ses sapins.
 
-[![](/media/archive/89470b087ec6299ac9a2ffa8.jpg)](https://www.freelug.org/IMG/jpg/BioncileSpineTreeByMarcoVanBesten.jpg)
+[![](/media/archive/2017/89470b087ec6299ac9a2ffa8.webp)](https://www.freelug.org/IMG/jpg/BioncileSpineTreeByMarcoVanBesten.jpg)
 
 **Biblio-Webo-graphie**
 

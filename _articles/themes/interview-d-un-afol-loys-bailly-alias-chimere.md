@@ -27,7 +27,7 @@ _**3) Es-tu plutôt collection ou mocceur ? De quelle création ou pièce de ta
 
 J’achète bien de temps en temps une ou deux boites lors des AFOL Day, mais je suis plutôt un mocceur, un petit mocceur. La construction qui m’a le plus marquée, c’est une draisine rouge motorisée en 9v, que j’ai reproduit à partir d’une simple photo.
 
-[![](/media/archive/fa0aa76af08d7185f2d4bda8.jpg)](https://www.freelug.org/IMG/jpg/Draisine-2.jpg)
+[![](/media/archive/2017/fa0aa76af08d7185f2d4bda8.webp)](https://www.freelug.org/IMG/jpg/Draisine-2.jpg)
 
 **Draisine rouge motorisée en 9v**
 
@@ -35,13 +35,13 @@ Un jour, un chemineau retraité est venu me voir lors d’une exposition, parce 
 
 _**4) Parlons maintenant un peu de l’exposition de Bourgoin qui aura lieu à la fin du mois. Elle est organisée par l’association Omnibus. Il s’agit d’une exposition assez historique pour FreeLUG. Peux-tu nous raconter un peu son histoire ?**_
 
-![](/media/archive/232024d62981cb4c7b3e5637.jpg)
+![](/media/archive/2017/232024d62981cb4c7b3e5637.webp)
 
 **Salon du jouet ancien à Bourgoin Jallieu**
 
 Cela a commencé en 2003, nous étions 2 ou 3, et nous avions juste posé quelques sets sur une table, avec entre autres des UCS Star Wars. Mais l’année marquante, c’est 2004. Cette année-là, nous étions 7, avec entre autres Denis Huot, Philippe Label et Didier Enjary. Nous avions présenté pratiquement tout ce qui existait en train LEGO(R) : du 4,5v, du 12v, du 9v et du monorail.
 
-[![](/media/archive/cca2de7019ed6ebecb13d501.jpg)](https://www.freelug.org/IMG/jpg/bj2004.jpg)
+[![](/media/archive/2017/cca2de7019ed6ebecb13d501.webp)](https://www.freelug.org/IMG/jpg/bj2004.jpg)
 
 **Exposition Bourgoin 2003**
 

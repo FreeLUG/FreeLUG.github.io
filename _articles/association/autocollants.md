@@ -28,7 +28,7 @@ On peut les séparer en deux grandes familles : ceux qui ont un support opaque 
 
 Exemple d’un autocollant partiellement décollé et impossible à remettre en place tel quel puisque de la saleté s’est collée sur la partie collante (voir plus loin pour le nettoyage et la remise en place).
 
-![](/media/archive/0b3097f3a1e4948bb9624d8e.jpg)
+![](/media/archive/2009/0b3097f3a1e4948bb9624d8e.webp)
 
 **Sticker de la référence 8480 partiellement décollé et sali.**
 
@@ -36,7 +36,7 @@ Un autre critère pour les distinguer est de savoir s’ils recouvrent plusieurs
 
 Exemple d’autocollants très dégradés par le temps : c’est un des pires cas que l’on puisse rencontrer (la planche de la boîte 8461 est grande comme une feuille A4) puisque des autocollants presque entièrement bleus de grande taille recouvrent des pièces de couleur bleue et la partie blanche s’écaille.
 
-[![](/media/archive/0549771328017bc89eeca21a.jpg)](https://www.freelug.org/IMG/jpg/sticker_williams.jpg)
+[![](/media/archive/2009/0549771328017bc89eeca21a.webp)](https://www.freelug.org/IMG/jpg/sticker_williams.jpg)
 
 **Stickers de la référence 8461 très dégradés.**
 
@@ -89,11 +89,11 @@ Il faut d’abord nettoyer la pièce support et l’autocollant en retirant les 
 
 Exemple avec l’autocollant du sous-marin :
 
-![](/media/archive/9e26ec8885b609c11b241c22.jpg)
+![](/media/archive/2009/9e26ec8885b609c11b241c22.webp)
 
 **Sticker de la référence 8480 après nettoyage.**
 
-![](/media/archive/c02dcbe10945d901697bb48e.jpg)
+![](/media/archive/2009/c02dcbe10945d901697bb48e.webp)
 
 **Sticker de la référence 8480 après recollage.**
 
@@ -122,19 +122,19 @@ Lorsque l’image contient du blanc et doit être imprimée sur support transpar
 
 Comme un exemple vaut mieux qu’un long discours, prenons l’exemple de l’inscription Airport Shuttle sur le coté du véhicule : les lettres sont en rouge sur un fond blanc, le tout sur une planche transparente et à coller sur le coté du véhicule fait de briques rouges.
 
-![](/media/archive/987ad099b1317fae9c953992.jpg)
+![](/media/archive/2009/987ad099b1317fae9c953992.webp)
 
 **Véhicule du montage 6399 avec l’autocollant.**
 
 La planche scannée étant disponible sur Brickfactory, il est facile de découper l’image pour en extraire l’inscription qui nous intéresse.
 
-![](/media/archive/9db724432d8a7e3756c438ad.jpg)
+![](/media/archive/2009/9db724432d8a7e3756c438ad.webp)
 
 **Inscription brute trouvée sur Brickfactory.**
 
 A l’aide d’un logiciel de dessin (OpenOffice Draw par exemple), il est facile d’entourer de rouge le fond blanc de l’inscription en utilisant des formes simples comme des rectangles ou des arcs de cercle épais.
 
-![](/media/archive/b1736c144203806ffd85d24f.jpg)
+![](/media/archive/2009/b1736c144203806ffd85d24f.webp)
 
 **Inscription entourée de rouge.**
 
@@ -168,6 +168,6 @@ Outre les inconvénients déjà présents dans l’impression d’autocollants l
 
 Voilà ce que l’on peut dire dans un premier temps de l’alternative décalcomanie.
 
-![](/media/archive/5558adc6b08e4da40093e123.jpg)
+![](/media/archive/2009/5558adc6b08e4da40093e123.webp)
 
 Quelques [exemples sont visibles dans ma galerie](http://photos.freelug.org/main.php/v/legophil/perso/decals/) avant d’envisager un article plus complet expliquant la mise en oeuvre et les possibilités de la décalcomanie appliquée au LEGO.

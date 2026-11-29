@@ -14,7 +14,7 @@ Nouveau concours de créations pour la [Rencontre Estivale FreeLUG édition 2011
 
 En suivant les sets de la [gamme Architecture](http://www.brickset.com/browse/themes/?theme=Architecture), reproduisez un château réel que l’on trouve dans les Pays de la Loire, à vous de dénicher la perle rare.
 
-![](/media/archive/2c9654be8be72837c4696a0e.jpg)
+![](/media/archive/2011/2c9654be8be72837c4696a0e.webp)
 
 **Château de Chambord**
 
@@ -24,7 +24,7 @@ Pas de limite de pièces ni de taille si ce n’est qu’il doit de rester dans 
 
 Pour exemple, cela varie de 57 à 815 pièces, et il y a principalement que des petites pièces (beaucoup de plates et peu de briques) et dans des couleurs simples (noir, blanc, gris, tan, etc.).
 
-![](/media/archive/be68baad495d9e19abad1b30.jpg)
+![](/media/archive/2011/be68baad495d9e19abad1b30.webp)
 
 **La Maison Blanche**
 

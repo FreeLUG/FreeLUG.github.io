@@ -15,12 +15,12 @@ Récemment Obi nous avais présenté un véhicule utilitaire (petite camionnette
 
 C’est au tour de LeGnome de nous présenter sa version "Kangoo".
 
-[![](/media/archive/46ed0cee5402c0ccceb0db1b.jpg)](https://www.freelug.org/IMG/jpg/bidartykp1.jpg)
+[![](/media/archive/2003/46ed0cee5402c0ccceb0db1b.webp)](https://www.freelug.org/IMG/jpg/bidartykp1.jpg)
 
-[![](/media/archive/f2e7bdaf51a175f9a8c7a40d.jpg)](https://www.freelug.org/IMG/jpg/bidartykp2.jpg)
+[![](/media/archive/2003/f2e7bdaf51a175f9a8c7a40d.webp)](https://www.freelug.org/IMG/jpg/bidartykp2.jpg)
 
 Le fichier CAD correspondant :
 
-[![](/media/archive/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/kangoodarty.zip "Zip - 1 kio")
+[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/kangoodarty.zip "Zip - 1 kio")
 
 P.S Toutes les marques déposées citées sont la propriété de leur(s) détenteur(s) respectif(s). Le logo DARTY est la propriété de la société DARTY qui ne parraine pas ni ce site ni ce document.

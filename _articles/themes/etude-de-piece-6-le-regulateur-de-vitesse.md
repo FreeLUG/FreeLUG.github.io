@@ -14,7 +14,7 @@ Un deux trois.....quatre cinq six...trains sur un même réseau
 Vous l’avez déjà peut-être remarqué quand un circuit de trains est long (supérieur à 20 mètres) ou que l’on décide de faire rouler 5 ou 6 convois, on s’aperçoit que la vitesse des trains diminue.  
 Cet article va vous permettre de comprendre pourquoi les trains ralentissent et va vous apporter la solution pour modifier l’électronique du régulateur.
 
-![](/media/archive/9510ee079930d63f6ecd576d.jpg)
+![](/media/archive/2004/9510ee079930d63f6ecd576d.webp)
 
 **Exemple1**
 
@@ -27,7 +27,7 @@ Le système d’alimentation qui permet de faire circuler les trains sur un rés
 
 La première modification que l’on peut faire c’est de remplacer le transformateur moulé par un modèle plus gros. Il faut bien regarder l’étiquette imprimée sur le transformateur, la tension doit être d’au moins 12V en continue (DC) ou 10V en alternatif (AC) une autre caractéristique est le courant de sortie, préférer un modèle d’au moins 15VA ou 1300mA, plus c’est bien, mais là il va falloir faire un peu de chirurgie,
 
-![](/media/archive/9bf6b86bb92b36fbb3dca278.jpg)
+![](/media/archive/2004/9bf6b86bb92b36fbb3dca278.webp)
 
 **transformateurs**
 
@@ -35,7 +35,7 @@ Plusieurs exemples de transormateurs qui peuvent être utilisés
 
 La deuxième modification est cette fois-ci un peu plus complexe, elle consiste à ouvrir dans un premier temps le bloc à l’aide des 4 vis. Une fois le bloc ouvert on y trouve la carte électronique et le gros commutateur jaune,les 4 diodes qui forment le pont de diodes doivent être remplacées, elles sont en quelque sorte une retenue de courant.
 
-![](/media/archive/97c0e38cc9bb31d4446bc788.jpg)
+![](/media/archive/2004/97c0e38cc9bb31d4446bc788.webp)
 
 **Modification**
 
@@ -45,7 +45,7 @@ Le régulateur utilisé ici est un peu particulier car il est protégé en cas d
 
 Enfin la troisième modification et sans doute la plus simple est de doubler les câbles ou alors de câbler à l’autre point du circuit le connecteur électrique. **Attention à la polarité**. En effet les rails n’étant pas de la meilleure matière qui soit, les chutes de tension sont très fréquentes.
 
-![](/media/archive/92ce59dc674bc3b11f96a312.jpg)
+![](/media/archive/2004/92ce59dc674bc3b11f96a312.webp)
 
 **modification3**
 

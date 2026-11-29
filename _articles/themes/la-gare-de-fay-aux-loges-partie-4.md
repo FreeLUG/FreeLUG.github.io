@@ -23,29 +23,29 @@ On pourrait dire que j’ai gardé le meilleur pour la fin, même si les article
 
 Au début des installation ferroviaires et pour l’aide du trafic grandissant, il a bien fallu penser à la bonne gestion de tout cela. C’est là qu’interviennent les signaux mécaniques, le plus connu d’entre eux étant le sémaphore.
 
-![](/media/archive/c1fe3bb01818fa0616d03cb4.jpg)
+![](/media/archive/2010/c1fe3bb01818fa0616d03cb4.webp)
 
 **Sémaphore SNCF indiquant "Voie libre".**
 
 Aujourd’hui, quasiment disparus, il en reste vraiment très peu, ces signaux étaient implantés le long des voies, comme le sont aujourd’hui les feux de signalisation. Ils étaient commandés par un jeu complexe de leviers et de câbles, suivant que l’on bouge tel ou tel aiguillage, ou que l’opérateur ouvre une voie. L’électricité et la programmation ont remplacé tous cela. Coïncidence, j’ai retrouvé exactement le signal que j’ai reproduit, en rentrant chez moi après une bonne visite chez Fred.
 
-![](/media/archive/9c466f4310638b149d66eab5.jpg)
+![](/media/archive/2010/9c466f4310638b149d66eab5.webp)
 
 **Signal réel, près d’Auxerre, merci Fenix**
 
 Je me suis amusé à reproduire tout cela autour de ma gare. C’est à dire que, du "Poste 1", il est possible de commander deux sémaphores et deux signaux indicateurs à l’aide de cordage, qui représentent les câbles. Dans la réalité, les aiguillages sont aussi commandés mécaniquement par le même système de câbles. Ce qui donnait un réseau de poulies et levier assez important, suivant la taille des gares.
 
-![](/media/archive/5831f058db8e3808ea98115b.jpg)
+![](/media/archive/2010/5831f058db8e3808ea98115b.webp)
 
 **Passage du câble.**
 
 De chaque côté de la gare on trouve un sémaphore (grande barre rouge) qui autorise le conducteur à parcourir la portion de ligne à voie unique jusqu’à la prochaine gare. L’ordre est donné par le chef de gare, il en est le responsable. Plus loin, il faut que le train est le temps de freiner, est implanté un double signal plus compliqué avec un fixe (losange jaune) qui annonce au conducteur qu’il va franchir un aiguillage par la "pointe" à vitesse limitée et un panneau mobile (disque rouge) qui lui indique l’arrêt en gare s’il est présenté face à lui. Je me suis inspiré de livres expliquant tout cela, pour placer mes signaux et tracer les voies de la gare. Les signaux sont aussi flanqués de lumière, que les panneaux viennent cacher ou libérer. C’est à dire que lorsque le sémaphore est ouvert : "voie libre", la grande barre rouge cache le feux rouge et laisse apparaître le feu vert.
 
-![](/media/archive/c2ff4ae0d4db42486eeb4249.jpg)
+![](/media/archive/2010/c2ff4ae0d4db42486eeb4249.webp)
 
 **Sémaphore fermé, voie occupée.**
 
-![](/media/archive/09e9e762fcbe68153fd55de7.jpg)
+![](/media/archive/2010/09e9e762fcbe68153fd55de7.webp)
 
 **Sémaphore ouvert, voie libre.**
 
@@ -53,13 +53,13 @@ Sur les photos, on peut voir en même temps le changement de position du levier 
 
 La notice fournie à cet article est celle du double signal implanté à un peu plus d’un mètre de la gare, à notre échelle. Comme pour le sémaphore il est actionné par les câbles guidés le long de la voie. Le câble passe sur la commande du signal : la barre du sémaphore ou le disque rouge d’arrêt en gare. Il rejoint ensuite un autre portique avec poulie et contre-poids constitué d’aimants de train. Il sert à ramener le signal en position fermé ou passage libre en gare, lorsqu’on lâche le levier. Le passage des câbles n’est pas toujours facile. J’ai toujours une pince à épiler dans mes bagages. Il faut du doigté et prévoir du temps pour la mise en place. Pour ne pas replacer les câbles dans les tambours qui sont sous le poste 1 à chaque fois, je m’arrange pour les bloquer avec une brique en position tendue, avant de démonter les signaux.
 
-![](/media/archive/bf7d0383855e7695cc31b68e.jpg)
+![](/media/archive/2010/bf7d0383855e7695cc31b68e.webp)
 
 **Représentation virtuelle du signal.**
 
 Notice de construction du signal avec MLCad
 
-[![](/media/archive/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/Signal.zip "Zip - 3.4 kio")
+[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/Signal.zip "Zip - 3.4 kio")
 
 **Montage du signal**
 

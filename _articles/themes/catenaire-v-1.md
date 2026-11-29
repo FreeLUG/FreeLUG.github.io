@@ -15,13 +15,13 @@ Après avoir longuement "réfléchi" et travaillé sur [LDD](/articles/lego-fact
 
 Celui-ci peut être simple ou double. Pour être réaliste, les poteaux de caténaire devraient être posés tout les 56 tenons environ.
 
-[![](/media/archive/75721659e73b2df40d39884a.jpg)](https://www.freelug.org/IMG/jpg/DSC02887_editedbis.jpg)
+[![](/media/archive/2007/75721659e73b2df40d39884a.webp)](https://www.freelug.org/IMG/jpg/DSC02887_editedbis.jpg)
 
 **Poteau pour caténaire simple**
 
 Voici le dossier LDD pour le modèle simple : [http://shop.lego.com/Product/Factor...](http://shop.lego.com/Product/Factory/Product.aspx?p=LFH002&mid=c58a6be4-3be9-4e64-8dc6-6d7b19a8d028)
 
-[![](/media/archive/f8008c39986e53b8d5744032.jpg)](https://www.freelug.org/IMG/jpg/DSC02886_editedbis.jpg)
+[![](/media/archive/2007/f8008c39986e53b8d5744032.webp)](https://www.freelug.org/IMG/jpg/DSC02886_editedbis.jpg)
 
 **Poteau pour caténaire double**
 

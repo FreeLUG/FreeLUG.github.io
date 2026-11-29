@@ -23,13 +23,13 @@ La LGV qui ne pouvait pas manquer ce rendez-vous en a profité pour accueillir 2
 
 À cela s’ajoute plusieurs autres villes ou campagne qui ont brillamment habillé les 35 mètres de la LGV
 
-![](/media/archive/2e9435619b6f4d38f98f2fe3.jpg)
+![](/media/archive/2017/2e9435619b6f4d38f98f2fe3.webp)
 
 **La rue FReeLUG**
 
 La rue FReeLUG
 
-![](/media/archive/6d3a065ed2f3b4bbf6d421cc.jpg)
+![](/media/archive/2017/6d3a065ed2f3b4bbf6d421cc.webp)
 
 **Le quartier des affaires FReeLUG.**
 
@@ -39,9 +39,9 @@ Le quartier des affaires FReeLUG.
 
 Sûrement le plus grand et le plus beau quartier des affaires que nous ayons construit.
 
-![](/media/archive/544fcc748b69130b5e78251c.jpg)
+![](/media/archive/2017/544fcc748b69130b5e78251c.webp)
 
-![](/media/archive/67d81473fc0c78ea9bb4b55e.jpg)
+![](/media/archive/2017/67d81473fc0c78ea9bb4b55e.webp)
 
 Quelques chiffres :
 
@@ -49,15 +49,15 @@ Quelques chiffres :
 -   18 tours
 -   plus de 130 000 pièces
 
-![](/media/archive/ffdea01241e8f7e2e119d00e.jpg)
+![](/media/archive/2017/ffdea01241e8f7e2e119d00e.webp)
 
-![](/media/archive/00276fd00c13760dc0f6a4dd.jpg)
+![](/media/archive/2017/00276fd00c13760dc0f6a4dd.webp)
 
-![](/media/archive/32a383b2953932886abdfac0.jpg)
+![](/media/archive/2017/32a383b2953932886abdfac0.webp)
 
-![](/media/archive/f67c913c0f56252a598b49a0.jpg)
+![](/media/archive/2017/f67c913c0f56252a598b49a0.webp)
 
-![](/media/archive/e8cb00f67403c0373280fde4.jpg)
+![](/media/archive/2017/e8cb00f67403c0373280fde4.webp)
 
 * * *
 
@@ -65,7 +65,7 @@ Quelques chiffres :
 
 C’est avec un grand plaisir que j’ai passé ce weekend en compagnie d’autres FreeLUGiens (ou non) passionnés de créations lors de cette exposition organisée de main de maître par Antoine et son équipe. Ma contribution à l’exposition étant finalement modeste (une tour et une grande sculpture), mon objectif était surtout de pouvoir faire circuler mes trains sur la LGV en espérant y mettre de l’animation. Pour l’occasion, j’ai ressorti le Shinkansen de 2008 et le Thalys de 2010, j’ai amélioré l’AGV Italo et le nouvel AGV blanc de 2015. Je considère que j’ai contribué au spectacle sur la LGV avec plus de 20 runs à plus de 25 km/h avec le soutien de l’homme-micro, avec un crash mémorable au bout de la ligne droite et un nouveau record absolu de 30,67 km/h.
 
-![](/media/archive/6c616ddf8b255990e98b326a.gif)
+![](/media/archive/2017/6c616ddf8b255990e98b326a.gif)
 
 **Crash de l’AGV blanc**
 
@@ -81,7 +81,7 @@ C’était ma première participation à une Briqu’Expo et ce ne sera certaine
 
 Étonnamment c’est sans stress que j’ai choisi d’occuper la boucle droite de la LGV. C’est pourtant celle où il y a le plus de crash de train. Mais j’avais un robot protecteur comme barrière de défense de mon astrocochon et d’une version compacte de ma base spatiale "Classic Space". Alors même pas peur !
 
-[![](/media/archive/a788f0b9f6c5ab69f009fee9.jpg)](https://www.freelug.org/IMG/jpg/20170901_182043.jpg)
+[![](/media/archive/2017/a788f0b9f6c5ab69f009fee9.webp)](https://www.freelug.org/IMG/jpg/20170901_182043.jpg)
 
 Je ne garde que de bons souvenirs de cette exposition, appelée à se développer et s’améliorer lors des prochaines éditions. Que ce soit au niveau de la qualité des créations présentées, de l’implication et de l’efficacité de l’équipe organisatrice et des fabuleux bénévoles, ainsi que de la possibilité de rencontrer d’autres AFOL, certains venant de loin, ce fut une belle réussite. J’ai passé un excellent week-end.
 

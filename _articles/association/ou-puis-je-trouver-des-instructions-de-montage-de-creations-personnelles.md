@@ -14,7 +14,7 @@ Où puis-je trouver des instructions de montage de créations personnelles ?
 
 Vous pouviez trouver des instructions de montage de créations personnelles sur un site anglophone : [Building Instructions Portal (BIP)](http://www.bricksonthebrain.com/instructions/index.cfm) :
 
-[![](/media/archive/32637b958e31373181f3e18a.jpg)](http://www.bricksonthebrain.com/instructions/index.cfm)
+[![](/media/archive/2004/32637b958e31373181f3e18a.webp)](http://www.bricksonthebrain.com/instructions/index.cfm)
 
 Il s’agissait d’un site portail qui regroupait non pas les instructions de montage mais des liens pointant vers des sites qui en proposent comme [FreeLUG](http://photos.freelug.org/category.php?cat=26&expand=25,26).
 

@@ -12,13 +12,13 @@ source_url: "https://www.freelug.org/spip.php?article1927"
 
 Un aller-retour en covoiturage sur la journée qui valait le coup, pour voir les copains et s’en faire de nouveaux !
 
-[![](/media/archive/2cdde5867d2d7dbeacbaf182.jpg)](https://www.freelug.org/IMG/jpg/20141018_113604.jpg)
+[![](/media/archive/2015/2cdde5867d2d7dbeacbaf182.webp)](https://www.freelug.org/IMG/jpg/20141018_113604.jpg)
 
 Et puis l’intérêt de ce genre d’expo c’est qu’on peut aussi s’intéresser à autre chose qu’aux briques LEGO... Mais bon : "chassez le naturiste : il revient au bungalow..." ! Je veux dire par là, euh... que... euh... Mais bon, vous aviez compris : c’est nous qu’on est les plus beaux ! ;-)
 
-[![](/media/archive/d8b0e5d72d25a852e4831c87.jpg)](https://www.freelug.org/IMG/jpg/20141018_142250.jpg)
+[![](/media/archive/2015/d8b0e5d72d25a852e4831c87.webp)](https://www.freelug.org/IMG/jpg/20141018_142250.jpg)
 
-[![](/media/archive/dc674c2c8e25cf613db96039.jpg)](https://www.freelug.org/IMG/jpg/20141018_113710.jpg)
+[![](/media/archive/2015/dc674c2c8e25cf613db96039.webp)](https://www.freelug.org/IMG/jpg/20141018_113710.jpg)
 
 La prochaine, c’est quand ?
 
@@ -30,17 +30,17 @@ A la demande de Jean-Yves, je me suis décidé à me joindre à la petite bande 
 
 Et oui, avec Candia, nous avons une fois de plus proposé un diorama collaboratif, avec plein de hobbits, nains et autres joyeuseté chevaleresques :
 
-![](/media/archive/baaa8facf8c53e42c1de7528.jpg)
+![](/media/archive/2015/baaa8facf8c53e42c1de7528.webp)
 
 **Diorama collaboratif**
 
 Une exposition très conviviale, avec une bonne bande de potes.
 
-![](/media/archive/e3b48ec680737873dc915982.jpg)
+![](/media/archive/2015/e3b48ec680737873dc915982.webp)
 
 Ce fut l’occasion de faire plein de nouvelles connaissances, de saboter le Diorama de Jean-Yves, s’amuser. Une exposition qui restera pour moi un excellent souvenir !
 
-![](/media/archive/684e45b7e1113f15d71e982e.jpg)
+![](/media/archive/2015/684e45b7e1113f15d71e982e.webp)
 
 **Un des nombreux sabotages du Dio de Jean-Yves : Zorro en mauvaise posture**
 
@@ -51,15 +51,15 @@ Montélirail c’est tous les 2 ans et on nous attend de pied ferme en 2016, ave
 Alors à très bientôt et encore MERCI à tous !!  
 Pour finir quelques souvenirs :
 
-[![](/media/archive/63ce9f922b91667c15373e9e.jpg)](https://www.freelug.org/IMG/jpg/la_gare_de_montelimar.jpg)
+[![](/media/archive/2015/63ce9f922b91667c15373e9e.webp)](https://www.freelug.org/IMG/jpg/la_gare_de_montelimar.jpg)
 
 **la superbe gare de Montélimar**
 
-[![](/media/archive/fce2f067288c7a25e9f76fe0.jpg)](https://www.freelug.org/IMG/jpg/le_TGV.jpg)
+[![](/media/archive/2015/fce2f067288c7a25e9f76fe0.webp)](https://www.freelug.org/IMG/jpg/le_TGV.jpg)
 
 **Le TGV à fond !**
 
-[![](/media/archive/342f5563b5d99439ba6a4780.jpg)](https://www.freelug.org/IMG/jpg/l_envers_du_decor.jpg)
+[![](/media/archive/2015/342f5563b5d99439ba6a4780.webp)](https://www.freelug.org/IMG/jpg/l_envers_du_decor.jpg)
 
 **L’envers du décor**
 

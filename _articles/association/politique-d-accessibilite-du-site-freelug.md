@@ -4,64 +4,42 @@ title: "Politique d’accessibilité du site FreeLUG"
 source_id: 455
 permalink: "/articles/politique-d-accessibilite-du-site-freelug/"
 source_url: "https://freelug.org/spip.php?article455"
-published_at: "2006-01-28T11:54:50Z"
+published_at: "2026-11-28T15:11:49Z"
 authors: [ "Erik \"brickerik\" Amzallag" ]
-description: "Dans la volonté de rendre accessible à tous l’information contenue
-  en ses pages, FreeLUG s’est efforcée à respecter les normes émises par le
-  W3C."
+description: "Les aides à la navigation du site FreeLUG, leurs limites et la manière de signaler une difficulté d’accès."
 section: "/association/les-outils-informatiques/"
 ---
 
-Dans la volonté de rendre accessible à tous l’information contenue en ses pages, FreeLUG s’est efforcée à respecter les normes émises par le W3C.
+FreeLUG souhaite rendre ses articles accessibles au plus grand nombre. Cette page décrit les aides présentes sur le site actuel ; elle ne constitue pas une déclaration de conformité au RGAA ou aux WCAG.
 
-## Touches d’accès clavier (accesskey)
+Les anciennes indications concernant les raccourcis chiffrés, le XHTML et les validateurs de l’ancien site ne s’appliquent plus.
 
-Touches d’accès rapide :  
-**–** 0 : politique d’accessibilité ;  
-**–** 1 : page d’accueil ;  
-**–** 2 : contenu de la page ;  
-**–** 3 : plan du site ;  
-**–** 4 : champ de saisie du formulaire de recherche ;  
-**–** 5 : foire aux questions ;  
-**–** 7 : contact.
+## Naviguer au clavier
 
-Mode d’emploi :  
-**–** Sous Windows : alt+shift+accesskey ou alt+accesskey (les chiffres du clavier, pas du pavé numérique)  
-**–** Sous Macintosh : ctrl+accesskey ou pomme+accesskey
+Utilisez la touche **Tabulation** pour passer d’un lien ou d’un contrôle au suivant, **Maj + Tabulation** pour revenir en arrière et **Entrée** pour ouvrir un lien.
 
-## Affichage
+Le lien **Aller au contenu**, placé au début de la page, devient visible lorsqu’il reçoit le focus au clavier. Il permet de rejoindre le contenu sans parcourir les liens de l’en-tête. Les liens disposent également d’un indicateur visuel de focus.
 
-Les textes ont une taille de police relative, c’est à dire qui puisse être agrandie ou rétrécie selon les besoins.  
-**–** Dans divers navigateurs : ctrl + molette de la souris ;  
-**–** Dans Mozilla/Firefox et Internet Explorer : _Affichage>Taille du texte_.
+La navigation principale, les titres et le fil d’Ariane des articles et rubriques aident à se repérer. Le site ne propose pas les anciens raccourcis numériques de type « accesskey ».
 
-Une feuille de style minimale permet de pouvoir naviguer sur le site avec ses préférences (police, taille, couleur...) tout en conservant la mise en page en colones.  
-**–** Dans Mozilla/Firefox, allez dans _Affichage>Style de la page_.
+## Adapter l’affichage
 
-Une feuille de style d’impression est associée à chaque page pour permettre l’impression du contenu pertinent.
+Vous pouvez agrandir les textes avec la fonction de zoom de votre navigateur. La mise en page s’adapte à la largeur de l’écran.
 
-## Aide à la navigation
+Le thème clair ou sombre suit la préférence de votre appareil. Lorsque JavaScript est activé, le bouton soleil ou lune du pied de page permet de choisir l’autre thème.
 
-En début et en fin de chaque page, les liens importants sont repris pour permettre une navigation plus aisée.
+## Consulter le site sans JavaScript
 
-Des liens d’évitement sont proposés lors d’une navigation sans la mise en page proposée. En début de page, un lien permet d’accéder directement au contenu de la page, un autre d’accéder au menu. Des liens sont régulièrements proposés dans la page pour revenir à son début.
+Les articles et les liens de navigation restent disponibles sans JavaScript. Dans les listes d’articles, le filtrage par recherche nécessite JavaScript ; sans lui, la liste complète reste affichée.
 
-La désactivation des scripts JavaScript ne nuit pas à l’accès de l’information.
+Les redirections des anciennes adresses SPIP nécessitent JavaScript. Pour consulter un article sans ce mécanisme, utilisez les liens descriptifs des rubriques du site actuel.
 
-Les images possèdent une alternative textuelle.
+## Images et contenus historiques
 
-## Philosophie de conception
+Les images qui apportent une information devraient être accompagnées d’un texte alternatif descriptif. Les vignettes décoratives des listes d’articles ont un texte alternatif vide pour éviter de répéter le titre du lien.
 
-Le contenu des pages est sémantiquement structuré afin de rendre la navigation plus aisée.
+Les articles historiques peuvent encore contenir des images sans description suffisante ou des documents externes difficiles à consulter. L’accessibilité de chaque contenu ancien et des sites externes n’est pas garantie.
 
-La mise en page est réalisée à l’aide feuilles de style et non de tableaux.
+## Signaler une difficulté
 
-## Respect des normes du W3C
-
-Le code XHTML est conforme aux spécifications XHTML 1.0 strict. Les pages sont testées à l’aide du [validateur HTML du W3C](http://validator.w3.org/).
-
-Les feuilles de styles CSS sont conformes aux spécification CSS2. Elles sont testées à l’aide du [validateur CSS du W3C](http://jigsaw.w3.org/css-validator/).
-
-Les règles d’accessibilité émises par le WAI niveau A sont respectées, la majorité des règles de niveau AA également. Les pages sont testées à l’aide des validateurs [webXACT](http://webxact.watchfire.com/), [WAVE](http://www.wave.webaim.org/index.jsp) et [Ocawa](http://www.ocawa.com/)
-
-Pour toute remarque ou commentaires, n’hesitez pas à nous contacter à [contact@freelug.org](mailto:contact@freelug.org "contact@freelug.org").
+Si vous rencontrez un obstacle, écrivez à [contact@freelug.org](mailto:contact@freelug.org). Indiquez l’adresse de la page, l’action que vous tentiez d’effectuer et, si possible, le navigateur ou l’outil d’assistance utilisé. Ces précisions nous aideront à comprendre le problème.

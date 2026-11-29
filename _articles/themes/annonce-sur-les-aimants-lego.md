@@ -18,9 +18,9 @@ Suite à un accident avec un produit d’un autre fabricant de jouets, le groupe
 
 Cela impacte principalement deux produits : les aimants pour réfrigérateur et les éléments de couplage des trains.
 
-![](/media/archive/7cd101a7bb16568b975b2729.jpg)
+![](/media/archive/2008/7cd101a7bb16568b975b2729.webp)
 
-![](/media/archive/814a7ed401c756af905505e0.jpg)
+![](/media/archive/2008/814a7ed401c756af905505e0.webp)
 
 Les aimants de train vont être re-dessinés comme vous pouvez le voir sur les images et nous espérons les introduire dans les boîtes à partir d’août. Les boîtes de trains emballées avant août contiendront toujours le modèle existant des aimants. Le nouvel élément magnétique des trains sera visuellement différent de l’actuel. Toutefois, comme l’aimant peut tourner dans le cache plastique et que la force d’attirance sera aussi forte que les anciens éléments, leur fonctionnalité sera identique et complètement compatible avec le système actuel.
 

@@ -24,7 +24,7 @@ Vous vous retrouvez avec un bac contenant un vrac coloré de pièces. Avant tout
 
 Commencez par mettre de côté les plus grosses pièces. Elles prennent beaucoup d’espace mais sont peu nombreuses : en clair elles gênent le tri.
 
-![](/media/archive/00d6decec6aadbe86263083f.jpg)
+![](/media/archive/2004/00d6decec6aadbe86263083f.webp)
 
 **On poursuit**
 
@@ -37,7 +37,7 @@ Les chose sérieuses commencent : Armez vous de trois ou quatre bacs et commenc
 
 il vous reste un ensemble de pièce globalement de petites tailles : chacun à partir de cette étape trie à sa façon et en fonction du type de brique qu’il possède (System® Technic®...) La tache reste ardue.
 
-![](/media/archive/f0d91481754eba918b681a63.jpg)
+![](/media/archive/2004/f0d91481754eba918b681a63.webp)
 
 Ce tri est rapide et permet rapidement d’avoir cinq lots de taille similaires et plus facilement manipulable.
 
@@ -47,7 +47,7 @@ Chacun des 4 lots peut être trier plus ou moins finement par la suite.
 
 **–** Je trie par couleur les plaques et les briques
 
-![](/media/archive/8623f58a8afabf9676ecbaf2.jpg)
+![](/media/archive/2004/8623f58a8afabf9676ecbaf2.webp)
 
 **–** Je trie par forme les briques pentues, arrondies et les ailes, ainsi que la plupart des autres pièces.  
 **–** Je trie aussi à la fois par forme et par couleur. Je mélangent dans mon tri les couleurs peu courantes.
@@ -58,17 +58,17 @@ Dans ce dernier cas il faut avoir beaucoup de bacs.
 
 Les fans aiment bien acheter des bacs plastiques : bacs à tiroirs,
 
-![](/media/archive/d70fa27840bc6d3e1dfcd0cf.jpg)
+![](/media/archive/2004/d70fa27840bc6d3e1dfcd0cf.webp)
 
 bacs à casiers
 
-![](/media/archive/51379a180934eca6c829afd3.jpg)
+![](/media/archive/2004/51379a180934eca6c829afd3.webp)
 
 que l’on trouve dans les commerces de bricolage.
 
 Toutefois, vous pouvez utilement vous servir des emballages LEGO&reg pour le tri. J’utilise aussi pour les petites pièces des sachets type Ziplock.
 
-![](/media/archive/7eb24288e7ecfded7a867bdd.jpg)
+![](/media/archive/2004/7eb24288e7ecfded7a867bdd.webp)
 
 **Le briques c’est bien , mais le reste comment je le trie ?**
 

@@ -20,7 +20,7 @@ Le classique du genre en cette saison est le père noël. J’en ai trouvé troi
 **–** [Père noël 2](http://library.brickshelf.com/cgi-bin/gallery.cgi?f=482)  
 **–** [Père noël 3](http://library.brickshelf.com/cgi-bin/gallery.cgi?f=452)
 
-![](/media/archive/4dcd6cb5cd9ea985d65d45f4.jpg)
+![](/media/archive/2004/4dcd6cb5cd9ea985d65d45f4.webp)
 
 mais c’est encore mieux si le père noël est accompagné de son rêne :
 
@@ -39,4 +39,4 @@ est un grand classique ainsi que
 
 enfin avec un brin d’imagination vous pouvez créer de jolis petits paquets cadeaux colorés :
 
-![](/media/archive/10f9281ecb584bc2dd60a6c8.jpg)
+![](/media/archive/2004/10f9281ecb584bc2dd60a6c8.webp)

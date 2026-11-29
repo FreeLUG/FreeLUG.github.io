@@ -14,7 +14,7 @@ Cinq membres de FreeLUG seront présents le samedi 21 mai 2005 au Pic Wic de Ren
 
 Le magasin [Pic Wic](http://www.picwic.com/page_plan.asp?magasin_id=9) situé quartier Cleunay, en face du Leclerc, nous a convié à exposer nos modèles/MOC/diorama pour la journée du samedi 21 mai.
 
-![](/media/archive/75d15805ea1c0df6979819f3.jpg)
+![](/media/archive/2005/75d15805ea1c0df6979819f3.webp)
 
 **Magasin Pic Wic Rennes Cleunay**
 

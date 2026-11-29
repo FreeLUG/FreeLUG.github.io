@@ -20,7 +20,7 @@ de modèles de trains plus attirants et réalistes comme l’EMD F7 (Santa Fe S
 
 Qu’en est-il du train "Nuit d’Emeraude" (10194) ? La plupart des fans de trains auront noté de fortes similitudes avec le matériel roulant britannique. FreeLUG et RailBricks ont mené l’enquête.
 
-[![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/FS_A3_Pacific_LNER_fr.pdf "PDF - 407.2 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/FS_A3_Pacific_LNER_fr.pdf "PDF - 407.2 kio")
 
 **Le train "Nuit d’émeraude" mis au jour**
 
