@@ -22,31 +22,31 @@ La Porsche 911 GT3 RSR (996) (de son vrai nom) a été reproduite au 1/8e enviro
 
 Sur le devant de la boite on peut admirer une belle photo du modèle terminé. Ca donne envie de vite commencer.
 
-[![](/media/archive/2021/2e5d452c9ce7a63f437ac5ba.webp)](https://www.freelug.org/IMG/jpg/photo_01-2.jpg)
+[![](/media/archive/2021/2e5d452c9ce7a63f437ac5ba.webp)](/media/archive/2021/original-9760d69aab5c2645a0cbb5f5.webp)
 
 Au dos, quelques zooms sur des détails et aussi une photo de la vraie voiture en course. Cela permet de se faire une idée de la réussite de la reproduction.
 
-[![](/media/archive/2021/b835fd5c26ef90fb34c50983.webp)](https://www.freelug.org/IMG/jpg/photo_02-2.jpg)
+[![](/media/archive/2021/b835fd5c26ef90fb34c50983.webp)](/media/archive/2021/original-91944b4fe3ef1c7bdfbcc241.webp)
 
 A l’ouverture on découvre 6 sachets non numérotés, une belle notice et deux planches d’autocollants. Quelques bonnes minutes de collage précis sont en vue. Heureusement les grandes pièces qui servent à représenter les garde-boues sont tampographiées.
 
-[![](/media/archive/2021/73853b55c17023380c7176f5.webp)](https://www.freelug.org/IMG/jpg/photo_03-2.jpg)
+[![](/media/archive/2021/73853b55c17023380c7176f5.webp)](/media/archive/2021/original-3b5c376cf41cafb2b691d422.webp)
 
 Pour rendre moins difficile la recherche des pièces, je vide les grosses pièces dans un grand bac et les petites dans un petit. Certains sachets sont en double. J’en ouvre qu’un et je garde de côté le deuxième jusqu’à ce que le lot de pièces qu’il contient soit épuisé. Ca sera une technique bien efficace, surtout au début. Les pneus resteront eux aussi dans leur sachet. Cette fois on mettra les roues en dernier, comme sur la notice.
 
-[![](/media/archive/2021/ced07c8b0dc6ee4d37405ea5.webp)](https://www.freelug.org/IMG/jpg/photo_04-2.jpg)
+[![](/media/archive/2021/ced07c8b0dc6ee4d37405ea5.webp)](/media/archive/2021/original-289b8f3e9674ab0bd525caac.webp)
 
 On commence par le châssis, le montage se fait aisément, la notice est très claire. Motivé par le rendu final de cette voiture de course, j’avance très vite et j’oublie même de prendre des photos. L’ensemble est coloré mais cela permet aussi d’établir un code couleur qui aide bien à la construction. Le moteur est en place en avant des roues arrières, contrairement à une Porsche classique. C’est pour équilibrer la voiture. Ici, le montage est simplifié, oubliez la boite de vitesses séquentielle à 6 rapports. Les roues entraînent directement le moteur via un différentiel.
 
-[![](/media/archive/2021/80e0dceaa79ad648f24898af.webp)](https://www.freelug.org/IMG/jpg/photo_05-2.jpg)
+[![](/media/archive/2021/80e0dceaa79ad648f24898af.webp)](/media/archive/2021/original-fb1d046c39bc6245867750fe.webp)
 
 Un peu plus loin dans la construction, quelques pièces de la structure ont été rajoutées. Certaines pièces du châssis semblent monter un peu haut pour soutenir les éléments de carrosserie. Mais c’est nécessaire à sa solidité.
 
-[![](/media/archive/2021/b37044dd43434d9cd530563a.webp)](https://www.freelug.org/IMG/jpg/photo_06-2.jpg)
+[![](/media/archive/2021/b37044dd43434d9cd530563a.webp)](/media/archive/2021/original-7ce19926f85444df03d7c99d.webp)
 
 Enfin le début des pièces de carrosserie et aussi celui des grands autocollants.
 
-[![](/media/archive/2021/d55ecb164627ac2357579019.webp)](https://www.freelug.org/IMG/jpg/photo_07-2.jpg)
+[![](/media/archive/2021/d55ecb164627ac2357579019.webp)](/media/archive/2021/original-ac01b08ed3e290d0e873a306.webp)
 
 Pris dans la construction, je n’ai pas fait plus de photos. Enfin du moins aucune est présentable pour continuer correctement les explications. Je passe donc directement à la conclusion de cette revue. Le montage des éléments de carrosserie ne pose pas de problème particulier. Les éléments Technic habillent bien toutes les parties du châssis.
 
@@ -60,4 +60,4 @@ Cette voiture plait ou ne plait pas. C’est vrai que suivant l’angle de vue, 
 
 J’attends avec impatience de monter la Ferrari 42125.
 
-[![](/media/archive/2021/d18d0fc3fcc91c79d3f1d41f.webp)](https://www.freelug.org/IMG/jpg/photo_11-2.jpg)
+[![](/media/archive/2021/d18d0fc3fcc91c79d3f1d41f.webp)](/media/archive/2021/original-96e9a2cad2569ce7d588b3fa.webp)

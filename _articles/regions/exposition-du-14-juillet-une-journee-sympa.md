@@ -86,19 +86,19 @@ Pour l’occasion j’ai décidé de réaliser des gardes républicains. J’ai 
 
 J’ai aussi fait réaliser des autocollants pour les torses de minifigs, mais ceci sera le sujet d’un autre article.
 
-[![](/media/archive/2008/abf098f8d3b9e34fe85934c1.webp)](https://www.freelug.org/IMG/jpg/IMG_2303.jpg)
+[![](/media/archive/2008/abf098f8d3b9e34fe85934c1.webp)](/media/archive/2008/original-f5b8904d05bf36e1a919544f.webp)
 
 **Planche de stickers**
 
 Voici donc mon modèle de garde :
 
-[![](/media/archive/2008/338d174ee7c7c8cdb2170492.webp)](https://www.freelug.org/IMG/jpg/IMG_2293.jpg)
+[![](/media/archive/2008/338d174ee7c7c8cdb2170492.webp)](/media/archive/2008/original-24c33a5bba400c286c1fb51b.webp)
 
 **Un garde et son cheval**
 
 Voila, mes gardes sont prêts pour circuler sur les Champs-Elysées !
 
-[![](/media/archive/2008/979491040eebca3c228fbdf6.webp)](https://www.freelug.org/IMG/jpg/100_4453.jpg)
+[![](/media/archive/2008/979491040eebca3c228fbdf6.webp)](/media/archive/2008/original-ac47162d0c6280884ef4c653.webp)
 
 **La garde républicaine défille**
 

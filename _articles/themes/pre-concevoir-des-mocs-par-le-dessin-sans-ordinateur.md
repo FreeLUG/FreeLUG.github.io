@@ -40,7 +40,7 @@ Une représentation en plan, une de face et une de côté et voilà les trois vu
 
 **ATAT vue générale**
 
-[![](/media/archive/2007/1bce8bfcaf159c9a19d7d058.webp)](https://www.freelug.org/IMG/jpg/article_cote_ATAT.jpg)
+[![](/media/archive/2007/1bce8bfcaf159c9a19d7d058.webp)](/media/archive/2007/original-5aea0138a6adab52c4e1a960.webp)
 
 **ATAT construction du côté**
 
@@ -50,13 +50,13 @@ Une représentation en plan, une de face et une de côté et voilà les trois vu
 
 **EMD GP7 vue générale**
 
-[![](/media/archive/2007/5d94ef2cee07d18c34141aa0.webp)](https://www.freelug.org/IMG/jpg/article_EMDGP7_avant.jpg)
+[![](/media/archive/2007/5d94ef2cee07d18c34141aa0.webp)](/media/archive/2007/original-592f1d0a17b99acfb622f01a.webp)
 
 **EMD GP7 construction de l’avant**
 
 **Locomotive vapeur en 3 Tenons de large**
 
-[![](/media/archive/2007/b3ac14cd037d919e8ed7cd45.webp)](https://www.freelug.org/IMG/jpg/article_Vapeur3wide_1.jpg)
+[![](/media/archive/2007/b3ac14cd037d919e8ed7cd45.webp)](/media/archive/2007/original-8bec6f7f58d7dc92771a9452.webp)
 
 **Vapeur 3WIDE vue générale**
 

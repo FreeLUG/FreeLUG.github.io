@@ -32,8 +32,8 @@ Que le construction soit avec vous !
 
 Yoda "lime"
 
-[![](/media/archive/2015/e5b03fcbaf4f9f363ce01dab.webp)](https://www.freelug.org/IMG/jpg/yoda1bi.jpg)
+[![](/media/archive/2015/e5b03fcbaf4f9f363ce01dab.webp)](/media/archive/2015/original-3635d83ef0eaa33796790f2e.webp)
 
 Yoda "sand green"
 
-[![](/media/archive/2015/1da8638695db8fb339952007.webp)](https://www.freelug.org/IMG/jpg/yoda2.jpg)
+[![](/media/archive/2015/1da8638695db8fb339952007.webp)](/media/archive/2015/original-dc4f62c76059259b6f5cac91.webp)

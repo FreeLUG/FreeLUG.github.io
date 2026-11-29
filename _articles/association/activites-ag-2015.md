@@ -16,7 +16,7 @@ Outre l’Assemblée Générale, le week-end du 28/29 mars sera l’occasion de 
 **–** Erik vous proposera un draft ;  
 **–** Gzu vous fera construire à l’aveugle ;  
 **–** Waga a sollicité quelques cours de Wiki.  
-**–** Et l’équipe FAA vous présentera sa cérémonie des "Awards" et vous fera danser la samba lors résultats des [concours pour l’AG.](https://www.freelug.org/spip.php?article1993)
+**–** Et l’équipe FAA vous présentera sa cérémonie des "Awards" et vous fera danser la samba lors résultats des [concours pour l’AG.](/articles/faa-concours-pour-l-ag-2015/)
 
 ## Décor du défilé du carnaval
 

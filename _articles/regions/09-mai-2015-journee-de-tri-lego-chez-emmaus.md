@@ -31,6 +31,6 @@ Pour ma deuxième fois (Cf [22 Novembre 2014 : Matinée tri chez Emmaüs Bourgo
 
 Je rajoute qu’on mange bien.
 
-Alors, n’hésitez pas, et venez rencontrer Emmaüs et les autres exposants lors de [Briqu’Epo Diémoz en septembre](https://www.freelug.org/spip.php?article1931).
+Alors, n’hésitez pas, et venez rencontrer Emmaüs et les autres exposants lors de [Briqu’Epo Diémoz en septembre](/articles/briqu-expo-diemoz-2015-12-et-13-septembre-2015/).
 
 Didier

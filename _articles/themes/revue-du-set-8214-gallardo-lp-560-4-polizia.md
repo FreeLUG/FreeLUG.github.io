@@ -58,13 +58,13 @@ Description de la boîte
 
 La face avant
 
-[![](/media/archive/2011/a8ef7a772971be30746d54c7.webp)](https://www.freelug.org/IMG/jpg/DSC00048.jpg)
+[![](/media/archive/2011/a8ef7a772971be30746d54c7.webp)](/media/archive/2011/original-3db8b669fb888c6e8197e00a.webp)
 
 **boite face avant**
 
 La face arrière
 
-[![](/media/archive/2011/55079fd473a0cafda9ca85d6.webp)](https://www.freelug.org/IMG/jpg/DSC00049.jpg)
+[![](/media/archive/2011/55079fd473a0cafda9ca85d6.webp)](/media/archive/2011/original-c6a127bab451ea34b24acf6e.webp)
 
 **boite face arrière**
 
@@ -74,7 +74,7 @@ Elle contient deux notices, une planche d’autocollants et 7 sachets numéroté
 
 Les notices, la planche d’autocollants et les sachets
 
-[![](/media/archive/2011/5f6180561b86ae0becd5f9bb.webp)](https://www.freelug.org/IMG/jpg/DSC00050.jpg)
+[![](/media/archive/2011/5f6180561b86ae0becd5f9bb.webp)](/media/archive/2011/original-58b4c16223a6cd8a7f08f982.webp)
 
 **Les sachets, les notices et les autocollants**
 
@@ -98,27 +98,27 @@ Dès le départ, la construction ne démarre pas de la même manière. Bien sûr
 
 Le châssis
 
-[![](/media/archive/2011/054aa8a597bdaa4131ccc1ef.webp)](https://www.freelug.org/IMG/jpg/DSC00051.jpg)
+[![](/media/archive/2011/054aa8a597bdaa4131ccc1ef.webp)](/media/archive/2011/original-dfc608d8150d87934c223798.webp)
 
-[![](/media/archive/2011/a76e1a17aff15ee2372192e9.webp)](https://www.freelug.org/IMG/jpg/DSC00052.jpg)
+[![](/media/archive/2011/a76e1a17aff15ee2372192e9.webp)](/media/archive/2011/original-d127545b5cfc40ca526abdf2.webp)
 
 Je constate aussi entre les deux modèles une différence fondamentale dans le mode de construction.  
 Pour le 8169 nous sommes sur de la construction horizontale. On empile les briques niveau par niveau sur toute la longueur du modèle. Pour le 8214 nous sommes sur une construction plus modulaire : châssis, bouclier arrière, moteur, carrosserie arrière, intérieur, etc.
 
 Support du bouclier arrière avec extracteur.
 
-[![](/media/archive/2011/0060c509a14e0243ef126768.webp)](https://www.freelug.org/IMG/jpg/DSC00053.jpg)
+[![](/media/archive/2011/0060c509a14e0243ef126768.webp)](/media/archive/2011/original-97ba58fe5609c723ff017fd7.webp)
 
 Je trouve le moteur beaucoup plus réaliste sur le 8214 car la position des cylindres en V est cette fois modélisée.  
 Il est placé plus en arrière et du coup la construction de la partie arrière de la voiture est différente entre les deux sets et les pièces utilisées ne sont plus du tout les mêmes.
 
 Moteur.
 
-[![](/media/archive/2011/b1ac4b3e1c3726d76dcd1d49.webp)](https://www.freelug.org/IMG/jpg/DSC00054.jpg)
+[![](/media/archive/2011/b1ac4b3e1c3726d76dcd1d49.webp)](/media/archive/2011/original-c219c620ef7418aec51f8d00.webp)
 
 Moteur avec sa culasse.
 
-[![](/media/archive/2011/5590abc9b0d90cd71f547a26.webp)](https://www.freelug.org/IMG/jpg/DSC00055.jpg)
+[![](/media/archive/2011/5590abc9b0d90cd71f547a26.webp)](/media/archive/2011/original-0d62aaceae97fdf02434719f.webp)
 
 L’agencement interne des briques est également modifié par l’utilisation de Flat Tile 1\*3, pièce qui n’existait pas en 2009, et qui sont notamment utilisées pour les seuils de porte.
 
@@ -127,20 +127,20 @@ Vous remarquerez sur la photo suivante que les Corner Plate 2x4x4 ne sont pas po
 
 La partie arrière
 
-[![](/media/archive/2011/f563b40f78d45bc39b7c1936.webp)](https://www.freelug.org/IMG/jpg/DSC00056.jpg)
+[![](/media/archive/2011/f563b40f78d45bc39b7c1936.webp)](/media/archive/2011/original-8d455bac5574283d11cec89b.webp)
 
 En revanche le bouclier arrière est strictement identique sur les deux modèles. A part l’intégration de deux Plate 1x1 bleues transparentes pour les feux polices sur le 8214.
 
 Le bouclier arrière
 
-[![](/media/archive/2011/5c1f5596616738e9aadd25c6.webp)](https://www.freelug.org/IMG/jpg/DSC00057.jpg)
+[![](/media/archive/2011/5c1f5596616738e9aadd25c6.webp)](/media/archive/2011/original-97853a08eeb221f5a0afa941.webp)
 
 Pour l’intérieur de la voiture les différences sont nombreuses, pas forcément dans le résultat, mais dans les pièces utilisées pour arriver à ce résultat.  
 Et c’est là qu’on se rend compte que finalement TLC a un peu bossé sur ce modèle. Ils se sont attachés à reproduire un modèle similaire mais avec des techniques et des éléments de construction différents, ce qui explique la l’écart du nombre de pièces entre les deux sets.
 
 Les sièges
 
-[![](/media/archive/2011/a2ec1b4acebbb65733f091dc.webp)](https://www.freelug.org/IMG/jpg/DSC00058.jpg)
+[![](/media/archive/2011/a2ec1b4acebbb65733f091dc.webp)](/media/archive/2011/original-7de5bf07bfecffb19dce0f50.webp)
 
 Bien sûr, au final le visuel est forcément le même puisque nous construisons bien la même voiture.
 
@@ -149,7 +149,7 @@ A noté quand même que sur le 8169 on construit une grande partie de l’avant 
 
 Les portes en place
 
-[![](/media/archive/2011/5a52d20d65bc3a112ed6c80a.webp)](https://www.freelug.org/IMG/jpg/DSC00059.jpg)
+[![](/media/archive/2011/5a52d20d65bc3a112ed6c80a.webp)](/media/archive/2011/original-94dc7c8da300b772e717ab66.webp)
 
 On finalise ensuite la construction du tableau de bord avec là aussi une grosse différence dans les pièces utilisées, mais par contre un gros avantage visuel pour la 8169 qui apparait plus réaliste avec ses compteurs et sa casquette derrière le volant (absent sur le 8214).
 
@@ -158,7 +158,7 @@ Tout d’abord un vrai coffre est aménagé sous le capot pour pouvoir y mettre 
 
 Le coffre avant
 
-[![](/media/archive/2011/9a04e3def4b73fd10135064f.webp)](https://www.freelug.org/IMG/jpg/DSC00060.jpg)
+[![](/media/archive/2011/9a04e3def4b73fd10135064f.webp)](/media/archive/2011/original-60c5e604b13617746d5c1c75.webp)
 
 Le bouclier avant comprend deux différences importantes. La partie central n’est pas creuse mais pleine. Les côtés du bouclier présentent un décrochement au milieu, comme sur la vrai.  
 Ces deux différences renforcent le réalisme du modèle en collant plus à l’original.  
@@ -166,11 +166,11 @@ Autre détail qui rajoute au réalisme, la partie supérieure du bouclier avant,
 
 Le bouclier
 
-[![](/media/archive/2011/39eb9f5b6c335becf770862b.webp)](https://www.freelug.org/IMG/jpg/DSC00061.jpg)
+[![](/media/archive/2011/39eb9f5b6c335becf770862b.webp)](/media/archive/2011/original-eb31316cc6dd448d271d636c.webp)
 
 Une vue d’ensemble du véhicule à ce stade de la construction
 
-[![](/media/archive/2011/7157ba2c8aee87631acc00b0.webp)](https://www.freelug.org/IMG/jpg/DSC00062.jpg)
+[![](/media/archive/2011/7157ba2c8aee87631acc00b0.webp)](/media/archive/2011/original-64c7ed3b0a130e88d3abee11.webp)
 
 Ensuite nous installons les passages de roue avant.  
 Nouvelle différence importante avec le 8169 : ils sont plus fin puisqu’ils font 1 tenon de large au lieu de 3.  
@@ -182,7 +182,7 @@ La modélisation différente des passages de roues permet également une implant
 
 Passages de roues et pare-brise.
 
-[![](/media/archive/2011/492540a387d6f258c204edb6.webp)](https://www.freelug.org/IMG/jpg/DSC00063.jpg)
+[![](/media/archive/2011/492540a387d6f258c204edb6.webp)](/media/archive/2011/original-ac39ed97fac3414928c9b1f7.webp)
 
 Comme vous l’avez certainement constaté sur la photo précédente, nous voyons là une des importantes différences visuelles entre les deux set : les phares.  
 Sur le 8169 les phares sont représentés par des autocollants (beurk), qui plus est en deux parties (rebeurk), et ils recouvraient plusieurs pièces (rerebeurk).
@@ -195,16 +195,16 @@ Le toit du 8214 est forcément différent puisqu’il intègre une rampe de gyro
 
 Le toit
 
-[![](/media/archive/2011/4b7a5befa94792f588e7c467.webp)](https://www.freelug.org/IMG/jpg/DSC00064.jpg)
+[![](/media/archive/2011/4b7a5befa94792f588e7c467.webp)](/media/archive/2011/original-f3112b37141f8d6ce1d2eaba.webp)
 
-[![](/media/archive/2011/e05214aa791527a90d18adc2.webp)](https://www.freelug.org/IMG/jpg/DSC00065.jpg)
+[![](/media/archive/2011/e05214aa791527a90d18adc2.webp)](/media/archive/2011/original-a33e25fdecf7ee9314e57cb2.webp)
 
 Les montants de custodes sont strictement identiques entre les deux modèles, dans leur forme. Mais comme pour beaucoup d’autres parties de la voiture les pièces employées pour les construire ne sont pas les mêmes.  
 Quant au capot moteur et bien là aussi grosse différence entre les deux modèles puisqu’il est plein sur la 8214 alors qu’il était ajouré sur la 8169 (sur la version coupé seulement).
 
 Les montants de custode et le capot moteur
 
-[![](/media/archive/2011/04acf6fac29763fdbf809e94.webp)](https://www.freelug.org/IMG/jpg/DSC00066.jpg)
+[![](/media/archive/2011/04acf6fac29763fdbf809e94.webp)](/media/archive/2011/original-d21fb33636d7b4e5a1052291.webp)
 
 Bon et bien il ne manque plus qu’un morceau à construire pour que notre modèle soit complet : le capot avant.  
 Sur le 8169 le capot avant est quand même très simpliste, rectangulaire et sans les décrochements liés à la forme des phares. Il n’épouse pas les formes de l’original.  
@@ -212,44 +212,44 @@ Par contre sur la 8214 nous avons à faire à un capot beaucoup plus élaboré q
 
 Le capot avant
 
-[![](/media/archive/2011/2af59b70c2da50317fa42df1.webp)](https://www.freelug.org/IMG/jpg/DSC00081.jpg)
+[![](/media/archive/2011/2af59b70c2da50317fa42df1.webp)](/media/archive/2011/original-851e23e81c3289ebcbd5a697.webp)
 
 **capot avant**
 
 Le capot monté sur la voiture.
 
-[![](/media/archive/2011/7388abb3c64d7108a6fe10ef.webp)](https://www.freelug.org/IMG/jpg/DSC00067.jpg)
+[![](/media/archive/2011/7388abb3c64d7108a6fe10ef.webp)](/media/archive/2011/original-8de8365e5c662250bf3c7fea.webp)
 
 Et voilà c’est terminé le modèle est fini avec, en prime, un joli tas de pièces supplémentaires comme vous pouvez le constater sur la photo précédente.
 
 Elle est quand même sacrement jolie cette Gallardo et fidèlement reproduit par TLC. Et oui effectivement comme le 8169 en son temps.  
 Pour vous en convaincre je vous propose de l’observer sous toutes les coutures.
 
-[![](/media/archive/2011/dd14f1facbbf45242c2dd6bb.webp)](https://www.freelug.org/IMG/jpg/DSC00068.jpg)
+[![](/media/archive/2011/dd14f1facbbf45242c2dd6bb.webp)](/media/archive/2011/original-9cd74d7d294698e0e4c0c9a1.webp)
 
-[![](/media/archive/2011/ece5317d7fe52e5c6b1e575e.webp)](https://www.freelug.org/IMG/jpg/DSC00069.jpg)
+[![](/media/archive/2011/ece5317d7fe52e5c6b1e575e.webp)](/media/archive/2011/original-14663cc7247de09f90e83bae.webp)
 
-[![](/media/archive/2011/1d92a397718d7dfd71abfbc4.webp)](https://www.freelug.org/IMG/jpg/DSC00070.jpg)
+[![](/media/archive/2011/1d92a397718d7dfd71abfbc4.webp)](/media/archive/2011/original-249f2688044588266933b1f5.webp)
 
-[![](/media/archive/2011/89d24bb8cd2b510b65acbf98.webp)](https://www.freelug.org/IMG/jpg/DSC00071.jpg)
+[![](/media/archive/2011/89d24bb8cd2b510b65acbf98.webp)](/media/archive/2011/original-6e0ed28bc4be8708325aae64.webp)
 
-[![](/media/archive/2011/4ce81833c5486d74e319babd.webp)](https://www.freelug.org/IMG/jpg/DSC00072.jpg)
+[![](/media/archive/2011/4ce81833c5486d74e319babd.webp)](/media/archive/2011/original-b973169839f85cc4258df561.webp)
 
-[![](/media/archive/2011/0556f59312a6e17571a18031.webp)](https://www.freelug.org/IMG/jpg/DSC00073.jpg)
+[![](/media/archive/2011/0556f59312a6e17571a18031.webp)](/media/archive/2011/original-072c58629fa1be393a55429d.webp)
 
-[![](/media/archive/2011/fa74713bb094ecf62130e5c5.webp)](https://www.freelug.org/IMG/jpg/DSC00074.jpg)
+[![](/media/archive/2011/fa74713bb094ecf62130e5c5.webp)](/media/archive/2011/original-187f5fbfd8264c7d45d021e6.webp)
 
-[![](/media/archive/2011/c9260bcff720bb2da3a405f0.webp)](https://www.freelug.org/IMG/jpg/DSC00075.jpg)
+[![](/media/archive/2011/c9260bcff720bb2da3a405f0.webp)](/media/archive/2011/original-904482b0cdaa487e4812e25d.webp)
 
-[![](/media/archive/2011/67cd744dbcdd56be51779bab.webp)](https://www.freelug.org/IMG/jpg/DSC00076.jpg)
+[![](/media/archive/2011/67cd744dbcdd56be51779bab.webp)](/media/archive/2011/original-e041cc3ee3315b908d32fc6b.webp)
 
-[![](/media/archive/2011/f5322e5628996e9dd5818b96.webp)](https://www.freelug.org/IMG/jpg/DSC00077.jpg)
+[![](/media/archive/2011/f5322e5628996e9dd5818b96.webp)](/media/archive/2011/original-707c33708ea859f4984ba251.webp)
 
-[![](/media/archive/2011/6873b99264598c1acea1e2ff.webp)](https://www.freelug.org/IMG/jpg/DSC00078.jpg)
+[![](/media/archive/2011/6873b99264598c1acea1e2ff.webp)](/media/archive/2011/original-48828db9e472792c04022b56.webp)
 
-[![](/media/archive/2011/e0a1a5b4bb609a44faec07ad.webp)](https://www.freelug.org/IMG/jpg/DSC00079.jpg)
+[![](/media/archive/2011/e0a1a5b4bb609a44faec07ad.webp)](/media/archive/2011/original-1e2987178f03ab6efab97ed1.webp)
 
-[![](/media/archive/2011/0fb67c9e16ca03f85ac4d3e3.webp)](https://www.freelug.org/IMG/jpg/DSC00080.jpg)
+[![](/media/archive/2011/0fb67c9e16ca03f85ac4d3e3.webp)](/media/archive/2011/original-5cff36cea0e0be8f2ed32bb2.webp)
 
 Bon et bien c’est pas tout ça mais il est peut-être temps de conclure maintenant. Parce que ça commence à faire long, surtout pour vous, moi j’adore ;-)
 

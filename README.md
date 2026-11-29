@@ -138,11 +138,10 @@ L’éditeur propose un mode visuel et un mode source Markdown ; les images
 s’insèrent depuis la médiathèque.
 
 Les aperçus des articles dans les rubriques et les profils d’auteurs affichent
-automatiquement la première image du contenu Markdown, ou le logo FreeLUG si
-le contenu ne comporte aucune image. La vignette est redimensionnée sans
-recadrage ni déformation et chargée à la demande. Aucun champ supplémentaire
-n’est à maintenir dans Pages CMS ; modifier les images du contenu puis
-reconstruire le site suffit.
+la vignette facultative choisie dans Pages CMS. À défaut, ils utilisent la
+première image du contenu Markdown, ou le logo FreeLUG si le contenu ne
+comporte aucune image. La vignette est redimensionnée sans recadrage ni
+déformation et chargée à la demande.
 
 Les photographies JPEG optimisées utilisent le format WebP, qualité 82, avec
 un côté maximal de 1 600 pixels sans agrandissement ni recadrage. Les profils
@@ -160,6 +159,16 @@ article daté de référence, notamment celles réservées aux profils ou aux
 rubriques, sont classées dans `media/archive/shared/`. Les noms de fichiers
 restent inchangés. Lors d’un nouvel import, classer les images et ajuster leurs
 références locales ; conserver les adresses des sources historiques.
+
+Les images originales autrefois liées depuis les vignettes FreeLUG ont été
+récupérées dans ces mêmes dossiers, avec le préfixe `original-`. Les vignettes
+restent inchangées ; leurs liens ouvrent désormais la copie locale optimisée,
+et non la petite vignette ou une adresse distante. Les JPEG suivent les réglages
+WebP ci-dessus. Les PNG et GIF gardent leur format et leurs animations ; leurs
+métadonnées sont retirées et leurs dimensions limitées lorsque cela est possible
+sans altérer les couleurs. Un profil couleur invalide impose de conserver
+l'original pour vérification manuelle. Les originaux téléchargés et le manifeste
+de récupération restent hors du dépôt.
 
 Les vidéos archivées des articles sont hébergées dans `media/video/` et
 référencées par des liens Markdown locaux vers les fichiers `.mp4`.
@@ -186,15 +195,16 @@ en page, pas à la rédaction.
 
 ### Retirer un contenu obsolète
 
-Le [registre des contenus retirés](archives/contenus-retires.md) conserve le
-titre, la date, la référence historique et le motif du retrait des anciens
-guides. Il est accessible depuis le pied de page. Lors d’un retrait, supprimer
-l’article et ses références dans les profils d’auteurs, puis créer une
-redirection dans `_redirects/` et la déclarer dans
-[_data/url-redirects.json](_data/url-redirects.json). Orienter aussi son
-identifiant SPIP dans [_data/legacy_urls.json](_data/legacy_urls.json) vers le
-registre. Mettre à jour les liens éditoriaux directement concernés ; conserver
-les rapports de migration historiques sans changement.
+Le [registre des contenus retirés et mis à jour](contenus-retires.md) conserve
+le titre, la date, la référence historique et le motif du retrait des anciens
+guides, ainsi que les actualisations. Ce document à la racine du dépôt est
+exclu du site publié. Lors d’un retrait, supprimer l’article et ses références
+dans les profils d’auteurs, sans créer de redirection. Supprimer aussi ses
+éventuelles redirections dans `_redirects/` et
+[_data/url-redirects.json](_data/url-redirects.json), ainsi que son identifiant
+SPIP dans [_data/legacy_urls.json](_data/legacy_urls.json).
+Mettre à jour les liens éditoriaux directement concernés ; conserver les
+rapports de migration historiques sans changement.
 
 ### Modifier les auteurs
 

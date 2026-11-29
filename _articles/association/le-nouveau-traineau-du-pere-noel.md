@@ -20,7 +20,7 @@ C’est donc tout naturellement que j’ai pensé à une nouvelle version de ce 
 
 Le concours est dont lancé, avec ses délais. On a 4 semaines pour la création et 2 pour le vote, un jugement impartial par les membres de l’association. Chacun choisi 3 des meilleures constructions qu’il poste dans un courriel dans l’ordre de ses préférences. Je les entre dans un tableau en donnant 3 points au premier, 2 au deuxième et 1 au troisième.
 
-[![](/media/archive/2013/a70cf2019dba0cbc163d40d5.webp)](https://www.freelug.org/IMG/jpg/Art-01-45.jpg)
+[![](/media/archive/2013/a70cf2019dba0cbc163d40d5.webp)](/media/archive/2013/original-28e7f9c6cbf3a4418fb8fc98.webp)
 
 Nous inaugurons en même temps une nouvelle façon de procéder pour les concours qui assure une meilleure visibilité à tous et en même temps une motivation à participer. Apparemment, cela a bien porté ses fruits, avec 19 créations, toutes pleine d’ingéniosité. Dans la galerie avec le liens ci-dessous, vous trouverez toutes les entrées au concours ainsi que les explications de leurs créateurs. Je laisse maintenant la place aux gagnants pour un petit résumé de leur participation.
 

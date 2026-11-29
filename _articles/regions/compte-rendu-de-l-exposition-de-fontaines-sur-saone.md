@@ -15,17 +15,17 @@ Cette année encore, nous étions 15 adhérents à avoir répondu présents pour
 
 Comme d’habitude, de sublimes créations étaient présentées, dans plusieurs thèmes, dont une majorité très anciens (certains sets datent de 1979/1980)
 
-[![](/media/archive/2022/f28f2040513410baf9efe888.webp)](https://www.freelug.org/IMG/jpg/retro_espace_classic.jpg)
+[![](/media/archive/2022/f28f2040513410baf9efe888.webp)](/media/archive/2022/original-699d7ac97dde51a1db374cc9.webp)
 
 **rétro espace classic**
 
 Et une fois de plus le public a été au rendez-vous malgré que cela se passe sur une seule journée.
 
-[![](/media/archive/2022/60adecc131a10b1f5ea95a74.webp)](https://www.freelug.org/IMG/jpg/les_dinausaures.jpg)
+[![](/media/archive/2022/60adecc131a10b1f5ea95a74.webp)](/media/archive/2022/original-2c7b1e0f90b0b6b56caa8aea.webp)
 
 **Les dinausaures**
 
-[![](/media/archive/2022/99082cf096dc82016ece42ef.webp)](https://www.freelug.org/IMG/jpg/city_3.jpg)
+[![](/media/archive/2022/99082cf096dc82016ece42ef.webp)](/media/archive/2022/original-42d9c1b5fd5e288ec4611141.webp)
 
 **city 3**
 

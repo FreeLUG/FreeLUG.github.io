@@ -166,6 +166,10 @@ content:
       - name: description
         label: Résumé et description pour les moteurs de recherche
         type: text
+      - name: thumbnail
+        label: Vignette de l’article
+        type: image
+        description: "Facultative. Sinon, la première image du contenu est utilisée."
       - name: body
         label: Contenu
         type: rich-text
@@ -229,6 +233,10 @@ content:
       - name: description
         label: Résumé et description pour les moteurs de recherche
         type: text
+      - name: thumbnail
+        label: Vignette de l’article
+        type: image
+        description: "Facultative. Sinon, la première image du contenu est utilisée."
       - name: body
         label: Contenu
         type: rich-text
@@ -293,6 +301,10 @@ content:
       - name: description
         label: Résumé et description pour les moteurs de recherche
         type: text
+      - name: thumbnail
+        label: Vignette de l’article
+        type: image
+        description: "Facultative. Sinon, la première image du contenu est utilisée."
       - name: body
         label: Contenu
         type: rich-text

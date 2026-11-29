@@ -41,7 +41,7 @@ Depuis votre navigateur Internet préféré (seuls Internet Explorer 7 et Firefo
 
 Enregistrez la page web (Fichier > Enregistrer sous...) directement dans le dossier où se situe _Peeron\_to\_MLCad_.
 
-[![](/media/archive/2009/0c17674c8d81cfa159417bef.webp)](https://www.freelug.org/IMG/jpg/P2M_peeron.jpg)
+[![](/media/archive/2009/0c17674c8d81cfa159417bef.webp)](/media/archive/2009/original-61f340cf8b15be9adba03b77.webp)
 
 ## Analyse de l’inventaire
 
@@ -59,7 +59,7 @@ La dernière étape consiste à transformer le résultat de l’analyse en un fi
 
 Pour cela, cliquez sur le bouton _Convert htm —> ldr_. Le fichier LDraw est alors généré. Le bouton _Report_ affiche le résultat de la génération (pour les curieux). Cliquez ensuite sur _Reset_ puis sur _View \*.ldr_. Sélectionnez le fichier qui correspond à votre boîte, puis sur _Load ldr_. Le modèle se charge dans MLCad.
 
-[![](/media/archive/2009/ced953b32df81939c1a78b02.webp)](https://www.freelug.org/IMG/jpg/P2M_mlcad.jpg)
+[![](/media/archive/2009/ced953b32df81939c1a78b02.webp)](/media/archive/2009/original-028d0db37662635d47a005b8.webp)
 
 Plusieurs agencements des pièces sont possibles. Cette opération doit se faire avant la conversion htm -> ldr. Des exemples sont disponibles dans le [tutoriel complet (en anglais) de l’auteur](http://zaxxonit.altervista.org/peeron_to_mlcad_eng.htm).
 

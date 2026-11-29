@@ -52,7 +52,7 @@ De manière générale, chaque plaque de base est de 32 tenons de profondeur. La
 
 Que votre bâtiment soit de 8 tenons de large ou 64 tenons de large, les dimensions sur la profondeur des fixations sont toujours les mêmes. De cette façon, les briques Technic 2x1 avec 1 trou seront toujours alignées et permettront ainsi aux bâtiments d’être attachés les uns aux autres grâce à l’utilisation de « pins » Technic.
 
-[![](/media/archive/2012/e26916dd66efeb58ed532545.webp)](https://www.freelug.org/IMG/jpg/middle-walls.jpg)
+[![](/media/archive/2012/e26916dd66efeb58ed532545.webp)](/media/archive/2012/original-9381974f30fec83d6b3489a4.webp)
 
 **Fixation des modules de l’animalerie - ©LEGO®**
 
@@ -72,11 +72,11 @@ Dans le cas d’un bâtiment d’angle, vous avez à faire deux points de connex
 
 Le principe adopté est 8 tenons à l’avant et 8 tenons à l’arrière. Comme pour le dernier modèle réalisé par LEGO.
 
-[![](/media/archive/2012/fb7fe809444ebe30e03c2d11.webp)](https://www.freelug.org/IMG/jpg/front-close-up.jpg)
+[![](/media/archive/2012/fb7fe809444ebe30e03c2d11.webp)](/media/archive/2012/original-517e98782e4657b6881e190c.webp)
 
 **Façade avant de l’animalerie - ©LEGO®**
 
-[![](/media/archive/2012/7e4c9ee6c535824e3f107a8b.webp)](https://www.freelug.org/IMG/jpg/back-view.jpg)
+[![](/media/archive/2012/7e4c9ee6c535824e3f107a8b.webp)](/media/archive/2012/original-bb0133f5ded95198eae248f4.webp)
 
 **Façade arrière de l’animalerie - ©LEGO®**
 

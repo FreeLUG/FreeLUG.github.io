@@ -91,7 +91,7 @@ Voiture de mesure et de contrôle qui s’insère dans une rame de TGV, cette M�
 
 Ce bâtiment, reproduction de la gare de triage du dépôt d’Achères (Yvelines) a été grandement conçu sur MLCad. On peut noter l’évolution de la taille entre les différentes versions. La version CAD ne possède aucun aménagement intérieur contrairement à la version en briques.
 
-[![](/media/archive/2007/d86a5c8cd62c6fe38222b0fb.webp)](https://www.freelug.org/IMG/jpg/comparaison_acheres.jpg)
+[![](/media/archive/2007/d86a5c8cd62c6fe38222b0fb.webp)](/media/archive/2007/original-f9f317cfa2632cf20d5265d6.webp)
 
 **Café de la gare**
 

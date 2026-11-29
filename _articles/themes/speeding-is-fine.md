@@ -33,7 +33,7 @@ The powering issue is more technical to work out. At first sight, one might thin
 
 The best solution is rather to power your train by the railtrack and quickly dismiss the Power Function System. With the 9V System you have to use multiple unit of the speed regulator in order to prevent the current from falling down with distance or motors consumption.
 
-Nevertheless, you are powering the layout under 9 volt, whatever current you send into the rails. If you want to increase speed, you have to feed the system with higher voltage. There is a way to do this, [first demonstrated by Daniel Stoeffler](http://freelug.org/spip.php?article1195), which consists in plugging two speed regulators as a serie circuit through an additional piece of track. This way, you are powering your layout under a theoretical 18 volt.
+Nevertheless, you are powering the layout under 9 volt, whatever current you send into the rails. If you want to increase speed, you have to feed the system with higher voltage. There is a way to do this, [first demonstrated by Daniel Stoeffler](/articles/une-ligne-moyenne-vitesse-pour-la-mise-au-point-des-trains-pour-la-lgv2/), which consists in plugging two speed regulators as a serie circuit through an additional piece of track. This way, you are powering your layout under a theoretical 18 volt.
 
 Note that the LEGO electrical components (motors, speed regulators) are not meant to be used that way but it does work. There is however a chance that the lifetime of the components might be shortened. Use these tips at your own risk.
 
@@ -92,12 +92,12 @@ More :
 
 [Le record du monde de vitesse d’un train LEGO - 06/2014](http://railbricks.com/magazine/issue-14/)
 
-[Règlement V3 : record du monde de vitesse d’un train LEGO](http://www.freelug.org/spip.php?article1687)
+[Règlement V3 : record du monde de vitesse d’un train LEGO](/articles/reglement-v3-record-du-monde-de-vitesse-d-un-train-lego/)
 
-[Le record du monde de vitesse d’un train LEGO - 07/2012](http://www.freelug.org/spip.php?article1513)
+[Le record du monde de vitesse d’un train LEGO - 07/2012](/articles/le-record-du-monde-de-vitesse-d-un-train-lego-07-2012/)
 
-[Construction de la LGV V.2](http://www.freelug.org/spip.php?article1220)
+[Construction de la LGV V.2](/articles/construction-de-la-lgv-v-2/)
 
-[Construction de la LGV V.1](http://www.freelug.org/spip.php?article1368)
+[Construction de la LGV V.1](/articles/construction-de-la-lgv-v-1/)
 
-[Fana L.G.V. et record train grande vitesse - le B a BA](http://www.freelug.org/spip.php?article1136)
+[Fana L.G.V. et record train grande vitesse - le B a BA](/articles/fana-l-g-v-et-record-train-grande-vitesse-le-b-a-ba/)

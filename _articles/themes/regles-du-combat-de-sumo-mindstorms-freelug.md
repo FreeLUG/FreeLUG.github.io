@@ -15,7 +15,7 @@ Ce document est inspiré de la traduction de
 [http://www.tcrobots.org/rules.htm#sumo](http://www.tcrobots.org/rules.htm#sumo). Traduction effectuée par  
 [Sébastien Louyot](mailto:seb@louyot.org).
 
-English translation is here : [Mindstorm® Sumo fight rules](https://www.freelug.org/spip.php?article146)
+English translation is here : [Mindstorm® Sumo fight rules](/articles/mindstorm-sumo-fight-rules/)
 
 ## Présentation
 

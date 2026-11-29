@@ -19,33 +19,33 @@ En utilisant cette nouvelle génératrice, nous allons pouvoir reproduire des ob
 
 Je vous propose donc de construire un œuf de 8 tenons de largeur et d’une dizaine de briques de long en combinant un dôme elliptique de base circulaire avec un dôme hémisphérique similaire à celui que nous avons construit dans la partie II. C’est un œuf de belle taille (6,4cm sur 10cm). Plus gros qu’un œuf de poule mais plus petit qu’un œuf d’autruche, il ressemble par sa taille à un œuf de... cygne.
 
-[![](/media/archive/2012/edeb77af4274a6594ca83c87.png)](https://www.freelug.org/IMG/png/Oeuf2_0_00_ci.png)
+[![](/media/archive/2012/edeb77af4274a6594ca83c87.png)](/media/archive/2012/original-6270f4ca1ee839e3c7fd066a.png)
 
-[![](/media/archive/2012/8cdd7a03c616b2605eebf43f.png)](https://www.freelug.org/IMG/png/Oeuf2_0_01_ci.png)
+[![](/media/archive/2012/8cdd7a03c616b2605eebf43f.png)](/media/archive/2012/original-44fcab6b02a4ffd7406e4fea.png)
 
-[![](/media/archive/2012/4df735b60ee8962bd9f04284.png)](https://www.freelug.org/IMG/png/Oeuf2_0_02_ci.png)
+[![](/media/archive/2012/4df735b60ee8962bd9f04284.png)](/media/archive/2012/original-55f7debce76a7ad9a29164a0.png)
 
-[![](/media/archive/2012/7f2d63ac1d5ecbce4fdabc4d.png)](https://www.freelug.org/IMG/png/Oeuf2_0_03_ci.png)
+[![](/media/archive/2012/7f2d63ac1d5ecbce4fdabc4d.png)](/media/archive/2012/original-e40bfc157755ad5d14c3be91.png)
 
-[![](/media/archive/2012/98a6f36f2d3685a3d05043b9.png)](https://www.freelug.org/IMG/png/Oeuf2_0_04_ci.png)
+[![](/media/archive/2012/98a6f36f2d3685a3d05043b9.png)](/media/archive/2012/original-8f2571214e119d35dfcd563c.png)
 
-[![](/media/archive/2012/1dafd13cbec6432ad9b4cc8a.png)](https://www.freelug.org/IMG/png/Oeuf2_0_05_ci.png)
+[![](/media/archive/2012/1dafd13cbec6432ad9b4cc8a.png)](/media/archive/2012/original-89bd501bb2ffcf582028070a.png)
 
-[![](/media/archive/2012/44dbabdbad4c0f4100a7af38.png)](https://www.freelug.org/IMG/png/Oeuf2_0_06_ci.png)
+[![](/media/archive/2012/44dbabdbad4c0f4100a7af38.png)](/media/archive/2012/original-9a55ebf1a3ab50b3b977ceaf.png)
 
-[![](/media/archive/2012/ab3795c6f5785bf92bc8596d.png)](https://www.freelug.org/IMG/png/Oeuf2_0_07_ci.png)
+[![](/media/archive/2012/ab3795c6f5785bf92bc8596d.png)](/media/archive/2012/original-c1d81969c2e93d84bf6611d7.png)
 
-[![](/media/archive/2012/14947044a496e13be6940f52.png)](https://www.freelug.org/IMG/png/Oeuf2_0_08_ci.png)
+[![](/media/archive/2012/14947044a496e13be6940f52.png)](/media/archive/2012/original-110f61e5b78f1d42e69cab13.png)
 
-[![](/media/archive/2012/6178775bdb32c8c065835dfc.png)](https://www.freelug.org/IMG/png/Oeuf2_0_09_ci.png)
+[![](/media/archive/2012/6178775bdb32c8c065835dfc.png)](/media/archive/2012/original-a85c7137338ab76dccc8c47b.png)
 
-[![](/media/archive/2012/8465a85f7cc26f4fd31e1f30.png)](https://www.freelug.org/IMG/png/Oeuf2_0_10_ci.png)
+[![](/media/archive/2012/8465a85f7cc26f4fd31e1f30.png)](/media/archive/2012/original-6eed6c97996a9e72394b8a61.png)
 
-[![](/media/archive/2012/9bae79289f6d7cf1526a460e.png)](https://www.freelug.org/IMG/png/Oeuf2_0_11_ci.png)
+[![](/media/archive/2012/9bae79289f6d7cf1526a460e.png)](/media/archive/2012/original-3653410da4eda48d9854f79f.png)
 
-[![](/media/archive/2012/96db66677c9a5669271bc3e7.png)](https://www.freelug.org/IMG/png/Oeuf2_0_12_ci.png)
+[![](/media/archive/2012/96db66677c9a5669271bc3e7.png)](/media/archive/2012/original-ff8e429d3b2649bdb8322c0b.png)
 
-[![](/media/archive/2012/ac958ba40eaa8b97afaf4cb0.png)](https://www.freelug.org/IMG/png/Oeuf2_0_13_ci.png)
+[![](/media/archive/2012/ac958ba40eaa8b97afaf4cb0.png)](/media/archive/2012/original-1c791346a227d7b49c5f331a.png)
 
 ![](/media/archive/2012/607749992ee481b54fd4a3c9.png)
 

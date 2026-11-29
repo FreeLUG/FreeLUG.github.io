@@ -73,7 +73,7 @@ On peut utiliser cette technique avec des pièces plus courtes mais pour conserv
 
 Le pavage SNIR permet de créer une nouvelle matrice orthogonale à partir de la matrice originale de la plaque de base par rotation et homothétie.
 
-C’est une technique SNIR parce qu’elle apporte la notion d’angle spécial mais elle amène aussi à des espacements de dimensions non entières. Cela permet de créer des joints larges. J’ai repris ici des éléments présentés dans l’article ["Pavage"](http://www.freelug.org/spip.php?article1935), qui illustrent deux angles différents.
+C’est une technique SNIR parce qu’elle apporte la notion d’angle spécial mais elle amène aussi à des espacements de dimensions non entières. Cela permet de créer des joints larges. J’ai repris ici des éléments présentés dans l’article ["Pavage"](/articles/pavage/), qui illustrent deux angles différents.
 
 ![](/media/archive/2014/3d6de4811b73a992f869429c.webp)
 
@@ -175,7 +175,7 @@ Et pour terminer, je vous laisse avec une "FreeLUGographie" (liste d’articles 
 -   [La technique du lettrage : Application aux trains LEGO](/articles/la-technique-du-lettrage-application-au-trains-lego/)
 -   [Trains LEGO et motifs de décoration : Les motifs diagonaux](/articles/trains-lego-et-motifs-de-decoration-les-motifs-diagonaux/)
 -   [Pavage](/articles/pavage/)
--   [Les mosaïques "Cheese Slope"](https://www.freelug.org/spip.php?article1505)
+-   [Les mosaïques "Cheese Slope"](/articles/les-mosaiques-cheese-slope/)
 -   [Techniques de montage utilisées pour la locomotive Climax](/articles/techniques-de-montage-utilisees-pour-la-locomotive-climax/)
 -   [Design éprouvant d’un canon](/articles/design-eprouvant-d-un-canon/)
 -   [Des balles avec des briques. Partie I : les dômes](/articles/des-balles-avec-des-briques-partie-i-les-domes/)

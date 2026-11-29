@@ -26,7 +26,7 @@ Record actuel : 27,47 Km/h - nouveau record établit lors de Fanabriques 2015
 
 **L’AGV Italo - nouveau record à 27,47 Km/h**
 
-[![](/media/archive/2015/adb49924b80fa2afdfcf76ca.webp)](https://www.freelug.org/IMG/jpg/Image.jpg)
+[![](/media/archive/2015/adb49924b80fa2afdfcf76ca.webp)](/media/archive/2015/original-0a15374d4632c34b55036a3a.webp)
 
 ![](/media/archive/2015/d2e445daae2b037d64018241.webp)
 
@@ -34,7 +34,7 @@ Record actuel : 27,47 Km/h - nouveau record établit lors de Fanabriques 2015
 
 Record actuel : 29,81 Km/H
 
-[![](/media/archive/2015/db14a31e4209b3dade47c3ac.webp)](https://www.freelug.org/IMG/jpg/Tab_Proto_Fana2015_A02.jpg)
+[![](/media/archive/2015/db14a31e4209b3dade47c3ac.webp)](/media/archive/2015/original-3c482c77db5124c247e5a46d.webp)
 
 Normalement, la prochaine sortie de la LGV est Diemoz 2015 (septembre).
 

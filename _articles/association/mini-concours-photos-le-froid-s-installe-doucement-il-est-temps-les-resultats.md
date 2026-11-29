@@ -22,7 +22,7 @@ source_url: "https://www.freelug.org/spip.php?article3175"
 
 11 participants ont capturés des photos inédites du Père-Noël qui permettent de nous en apprendre un peu plus sur cette célébrité du mois de décembre.
 
-Vous pouvez retrouver le [règlement de ce concours ici](https://www.freelug.org/spip.php?article3154).
+Vous pouvez retrouver le [règlement de ce concours ici](/articles/le-froid-s-installe-doucement-il-est-temps/).
 
 Tout d’abord, nous tenons à remercier les 11 participants qui nous ont proposé de très belles photos.
 
@@ -30,74 +30,74 @@ Les participations sont présentées dans l’ordre de réception.
 
 **01 - Carl R. - Il est temps de rentrer**
 
-[![](/media/archive/2022/c16b6835639fd3dea1b83bc7.webp)](https://www.freelug.org/IMG/jpg/01-01_personnalise_-2.jpg)
+[![](/media/archive/2022/c16b6835639fd3dea1b83bc7.webp)](/media/archive/2022/original-8c63cef1dc72cf6c9ba8b9b6.webp)
 
 * * *
 
 **02 - Gaultier O.-G. - Rennes à louer !**
 
-[![](/media/archive/2022/88bff3f3ec610dfaf757acdd.webp)](https://www.freelug.org/IMG/jpg/02-01_personnalise_-3.jpg)
+[![](/media/archive/2022/88bff3f3ec610dfaf757acdd.webp)](/media/archive/2022/original-d9c5160d79ead233bcd6d54a.webp)
 
 * * *
 
 **03 - Jean-Michel R. - Décadence Instagramée. #santa #blog #pasdenoel**
 
-[![](/media/archive/2022/0011caea2592c3574afc83c5.webp)](https://www.freelug.org/IMG/jpg/03-01_personnalise_-2.jpg)
+[![](/media/archive/2022/0011caea2592c3574afc83c5.webp)](/media/archive/2022/original-c427afcce77df6e510ab7968.webp)
 
 * * *
 
 **04 - Mathieu W. - J’en ai marre de chercher les droïdes, je change de métier !**
 
-[![](/media/archive/2022/e491b70cfde4e8cdb217d86e.webp)](https://www.freelug.org/IMG/jpg/04-01_personnalise_.jpg)
+[![](/media/archive/2022/e491b70cfde4e8cdb217d86e.webp)](/media/archive/2022/original-58a602cde883675dc1547107.webp)
 
 * * *
 
 **05 - Xavier D. - Le Père Noël va être en retard... il court après son bonnet ! Fichu lutin !**
 
-[![](/media/archive/2022/aa75330bb7ed1aaf2dd06621.webp)](https://www.freelug.org/IMG/jpg/05-01_personnalise_.jpg)
+[![](/media/archive/2022/aa75330bb7ed1aaf2dd06621.webp)](/media/archive/2022/original-b102fac8603ad38d585db3b4.webp)
 
 * * *
 
 **06 - Stéphane B. - Scandale révélé ! Le Pole Dance est la passion secrète du Père Noël !**
 
-[![](/media/archive/2022/71b20357284ed1d220d2422a.webp)](https://www.freelug.org/IMG/jpg/06-01.jpg)
+[![](/media/archive/2022/71b20357284ed1d220d2422a.webp)](/media/archive/2022/original-628e9ab683f557390cc46471.webp)
 
 * * *
 
 **07 - Rémi L. - Le Père Noël ne passera pas cette année (Citation de Vil Coyote)**
 
-[![](/media/archive/2022/89010b259d79f3f475bd0994.webp)](https://www.freelug.org/IMG/jpg/07-01_personnalise_.jpg)
+[![](/media/archive/2022/89010b259d79f3f475bd0994.webp)](/media/archive/2022/original-a9032a6aa33c6edf72fe472c.webp)
 
 * * *
 
 **08 - Céline D. - Entre vieux sages, tu te baladeras**
 
-[![](/media/archive/2022/a470f69d1cce1b5ce241f6ca.webp)](https://www.freelug.org/IMG/jpg/08-01.jpg)
+[![](/media/archive/2022/a470f69d1cce1b5ce241f6ca.webp)](/media/archive/2022/original-688cfad37659cb0dd48313e6.webp)
 
 * * *
 
 **09 - Eric P. - Aujourd’hui, je règle mes comptes avec les Playmobils !**
 
-[![](/media/archive/2022/389b6b1eac170695298adcd1.webp)](https://www.freelug.org/IMG/jpg/09-01_personnalise_-2.jpg)
+[![](/media/archive/2022/389b6b1eac170695298adcd1.webp)](/media/archive/2022/original-ab3bb620224ad0bda4e90e08.webp)
 
 * * *
 
 **10 - Erik A. - Le Père Noël s’offre un nouveau tatouage**
 
-[![](/media/archive/2022/383b908a103fe6e4113f523e.webp)](https://www.freelug.org/IMG/jpg/10-01.jpg)
+[![](/media/archive/2022/383b908a103fe6e4113f523e.webp)](/media/archive/2022/original-4d0eeca636fdce99e1a310ed.webp)
 
 * * *
 
 **11 - Laurent C. - Le froid s’installe doucement, il est temps... de prendre des forces**
 
-[![](/media/archive/2022/cd4a8084f13f710518d2da90.webp)](https://www.freelug.org/IMG/jpg/11-01.jpg)
+[![](/media/archive/2022/cd4a8084f13f710518d2da90.webp)](/media/archive/2022/original-2776e5a2d2270fc02058949b.webp)
 
 * * *
 
 Hors concours car hors délai :  
 **12 - Duy Hai D. - Ciel, mon pantalon !**
 
-[![](/media/archive/2022/1dcc5f7ac5d8261b687d6ad9.webp)](https://www.freelug.org/IMG/jpg/12-01_personnalise_.jpg)
+[![](/media/archive/2022/1dcc5f7ac5d8261b687d6ad9.webp)](/media/archive/2022/original-d4dfbfeea95b418b3b83cac7.webp)
 
 * * *
 

@@ -35,6 +35,8 @@ defaults:
       sitemap: false
 exclude:
   - README.md
+  - contenus-retires.md
+  - articles-migration.md
   - Gemfile
   - Gemfile.lock
   - vendor

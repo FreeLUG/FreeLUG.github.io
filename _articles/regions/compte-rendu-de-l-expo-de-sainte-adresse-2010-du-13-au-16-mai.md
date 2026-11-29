@@ -18,7 +18,7 @@ C’était un peu froid, et ça donnait mal aux yeux. Maintenant, on a récupér
 
 Nous prenons donc place dans le hall d’accueil, ainsi qu’à l’étage, dans le réfectoire. Les modélistes naval ont eux pu installer leur bassin géant en extérieur, car au mois de mai, fais ce qu’il te plait. Ils ont pris le risque d’éventuelles averses, mais au final nous avons eu du beau temps tout le week-end. L’occasion aussi pour les buggys thermiques de s’éclater sur la pelouse avec un circuit et une rampe de saut.
 
-[![](/media/archive/2011/d603fd1eafd9054a58e7d1fa.webp)](https://www.freelug.org/IMG/jpg/z11.jpg)
+[![](/media/archive/2011/d603fd1eafd9054a58e7d1fa.webp)](/media/archive/2011/original-9da5d7fa47547ee1cd8ba5da.webp)
 
 **Tous les matins, démarrez comme une fusée !**
 
@@ -32,13 +32,13 @@ Frédéric qui nous a rejoint pour cette édition a trouvé une étagère qui tr
 
 Médérik nous a présenté sa base militaire du jeu "Warm Battle Bricks", avec son train 9V faisant le tour.
 
-[![](/media/archive/2011/b72e3193665a803065df9053.webp)](https://www.freelug.org/IMG/jpg/dsc_1659.jpg)
+[![](/media/archive/2011/b72e3193665a803065df9053.webp)](/media/archive/2011/original-3fa09d517ad983d83aecdf04.webp)
 
 **La table de Médérik**
 
 Florence et moi avions l’autre partie de tables, avec du Technic, du StarWars, du train 12v bien sûr, et de la ville. Florence a pour sa part présenté son marché médiéval.
 
-[![](/media/archive/2011/1ea8e7415b957eeac2d75a23.webp)](https://www.freelug.org/IMG/jpg/dsc_1366.jpg)
+[![](/media/archive/2011/1ea8e7415b957eeac2d75a23.webp)](/media/archive/2011/original-aa84013c19266d0522b810dd.webp)
 
 **De tout...**
 
@@ -46,7 +46,7 @@ Une étagère murale avec un bateau sous vitrine faisait un peu hors sujet... Pa
 
 Le magasin Toys’r’Us du Havre nous avait prêté pour l’occasion une vitrine Atlantis, et fait don de quelques boites pour notre concours organisé en échange de cette petite pub.
 
-[![](/media/archive/2011/c2e730ab19809998c318cd8f.webp)](https://www.freelug.org/IMG/jpg/dsc_11742.jpg)
+[![](/media/archive/2011/c2e730ab19809998c318cd8f.webp)](/media/archive/2011/original-ef144b83412f0822dd87ed0c.webp)
 
 **Le concours**
 
@@ -56,7 +56,7 @@ On a donc imprimé des petits bulletins de participation, avec tirage au sort le
 
 Une bonne ambiance comme à l’habitude, avec un voisin ayant installé un circuit de voitures "Carrera", immense, avec prêt de manettes pour les visiteurs.
 
-[![](/media/archive/2011/dae10fbb0074ff871881859f.webp)](https://www.freelug.org/IMG/jpg/z14.jpg)
+[![](/media/archive/2011/dae10fbb0074ff871881859f.webp)](/media/archive/2011/original-4d9c935e96f313562d28d61b.webp)
 
 **Circuit Carrera**
 

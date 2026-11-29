@@ -17,7 +17,7 @@ Après un rapide décompte des articles sur le site, il s’avère qu’il y ait
 
 Ce qui nous fait une moyenne de 125 articles par an, soit une dizaine d’articles par mois. Il n’y a pas à dire, le site web de FreeLUG reste relativement prolifique.
 
-Le [premier article](/articles/l-association-freelug/) a été écrit le 30 novembre 2002 par [Jean-Louis](https://freelug.org/spip.php?auteur1) et en fait d’article, il s’agissait du texte d’accueil du site, qui ne contient qu’une seule phrase que je vous recopie ici :
+Le [premier article](/articles/l-association-freelug/) a été écrit le 30 novembre 2002 par [Jean-Louis](/auteurs/1/) et en fait d’article, il s’agissait du texte d’accueil du site, qui ne contient qu’une seule phrase que je vous recopie ici :
 
 _L’association FreeLUG est née de la volonté d’un petit groupe de se doter d’une structure légale permettant le rassemblement de passionnés francophones de la petite brique LEGO._
 
@@ -48,7 +48,7 @@ Nous parlons des auteurs sans plus de précision, car le site est alimenté par 
 
 **Mais comment c’est-y donc qu’on fait ?**
 
-La réponse a déjà été donnée par Erik dans cet article [Comment j’écris ?](/articles/comment-j-ecris/).
+La réponse a déjà été donnée par Erik dans l’ancien article « Comment j’écris ? » (retiré du site).
 
 **Quelques statistiques**
 
@@ -63,15 +63,15 @@ _Articles les plus consultés, dans l’ordre décroissant :_
 **–** [Nous contacter](/articles/nous-contacter/)  
 **–** [Où puis-je me procurer des instructions de montage LEGO® officiels ?](/articles/ou-puis-je-me-procurer-des-instructions-de-montage-lego-officiels/)  
 **–** [Les vaisseaux SW en LEGO®](/articles/les-vaisseaux-sw-en-lego/)  
-**–** [LEGO® trains and decorative purpose design : the lettering](https://freelug.org/spip.php?article391)  
+**–** [LEGO® trains and decorative purpose design : the lettering](/articles/lego-trains-and-decorative-purpose-design-the-lettering/)  
 **–** [Montage commenté du Cloud City (N°10123)](/articles/montage-commente-du-cloud-city-n-10123/)  
 **–** [Le Mondial du Modélisme 2007 au jour le jour](/articles/le-mondial-du-modelisme-2007-au-jour-le-jour/)
 
 _Les auteurs aux 100+ articles :_  
-**–** [Erik](https://freelug.org/spip.php?auteur2), 265 articles (dont une bonne soixantaine de compte rendus de réunion de CA)  
-**–** [Didier E](https://freelug.org/spip.php?auteur24), 168 articles  
-**–** [Jean-Louis](https://freelug.org/spip.php?auteur1), 144 articles  
-**–** [Jac](https://freelug.org/spip.php?auteur16), 125 articles
+**–** [Erik](/auteurs/2/), 265 articles (dont une bonne soixantaine de compte rendus de réunion de CA)  
+**–** [Didier E](/auteurs/24/), 168 articles  
+**–** [Jean-Louis](/auteurs/1/), 144 articles  
+**–** [Jac](/auteurs/16/), 125 articles
 
 Mais la vrai statistique intéressante, c’est celle qui dit que les deux tiers des adhérents sont coauteurs sur au moins un article. Ce qui veut dire que cette très grande majorité a, soit rédigé une fois un article sur le thème de nos petites briques, soit participé à une rencontre/exposition. Des membres actifs donc !
 

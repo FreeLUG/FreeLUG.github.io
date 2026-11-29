@@ -13,7 +13,7 @@ source_url: "https://www.freelug.org/spip.php?article152"
 
 Il s’agit d’un véhicule utilitaire (petite camionnette de livraison) aux couleurs d’une célébre marque de distribution d’électronique et d’électroménager.
 
-[![](/media/archive/2003/99b0d6d5097a13e1239ef6c0.webp)](https://www.freelug.org/IMG/jpg/dartybi.jpg)
+[![](/media/archive/2003/99b0d6d5097a13e1239ef6c0.webp)](/media/archive/2003/original-93a123ea7260bab2da6258fc.webp)
 
 Et désormais vous trouverez aussi le fichier MLCad (zippé) :
 

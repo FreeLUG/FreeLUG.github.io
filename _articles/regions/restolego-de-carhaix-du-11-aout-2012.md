@@ -46,11 +46,11 @@ On a pu discuter des expositions passées et à venir, des créations personnell
 
 Et pour finir : à refaire dès que possible bien sûr !
 
-[![](/media/archive/2013/39b777a8e91851c92c5ff899.webp)](https://www.freelug.org/IMG/jpg/P8110036_gallery_FreeLUG_.jpg)
+[![](/media/archive/2013/39b777a8e91851c92c5ff899.webp)](/media/archive/2013/original-25f414a8257a49960b5a5bea.webp)
 
 La maison champignon de Laurent
 
-[![](/media/archive/2013/84f2d87cae818d4afd47ffbd.webp)](https://www.freelug.org/IMG/jpg/P8110015_gallery_FreeLUG_.jpg)
+[![](/media/archive/2013/84f2d87cae818d4afd47ffbd.webp)](/media/archive/2013/original-496fd8be799ad1666b2aab72.webp)
 
 Une des voitures de Sébastien
 
@@ -68,9 +68,9 @@ _LaurentB & bruno_
 
 Puisque ça nous arrive souvent d’être en Bretagne en été, nous voilà arrivé pour le restolego de Carhaix. Un restaurant avec un patron très sympathique et bien sûr la rencontre des AFOL. Des nouveaux visages et des retrouvailles avec certains, c’est comme toujours un plaisir. Les LEGO sur les tables, ceci est une obligation et les clients de la crêperie nous ont regardés bizarrement, mais ça, on a l’habitude. Bref merci pour l’organisation et à très bientôt pour une prochaine édition.
 
-[![](/media/archive/2013/779a0e561957cebb6a608f3b.webp)](https://www.freelug.org/IMG/jpg/P8110027_gallery_FreeLUG_.jpg)
+[![](/media/archive/2013/779a0e561957cebb6a608f3b.webp)](/media/archive/2013/original-9a747f61111a0bbfdc2feefe.webp)
 
-[![](/media/archive/2013/6a06e5381112ae04ed12e3d6.webp)](https://www.freelug.org/IMG/jpg/P8110021_gallery_FreeLUG_.jpg)
+[![](/media/archive/2013/6a06e5381112ae04ed12e3d6.webp)](/media/archive/2013/original-448a8f917860d25c9268a101.webp)
 
 _Daniela et les 2 Sylvain_
 

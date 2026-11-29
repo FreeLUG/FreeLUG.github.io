@@ -33,7 +33,7 @@ Actuellement, je suis assez investi chez FreeLUG car j’y suis le secrétaire. 
 
 **salon du train miniature d’Orléans**
 
-[Toutes les informations sur cette nouvelle édition](https://www.freelug.org/spip.php?article2431).
+[Toutes les informations sur cette nouvelle édition](/articles/15eme-salon-du-train-modelisme-d-orleans/).
 
 Le Salon du Train Miniature d’Orléans est, comme son nom l’indique, un salon ferroviaire qui a lieu tous les 2 ans. Leur adage est "jamais les mêmes exposants à chaque édition" pour ne pas "ennuyer" les visiteurs avec ce qu’ils ont vu la fois précédente. La participation de FreeLUG a commencé en 2004 grâce au travail de Philippe auprès des organisateurs qui étaient sceptiques vis à vis des LEGO. En 2006 nous avons été réinvité (chose contraire à leur adage), toujours grâce au travail fait par Philippe. Et depuis nous sommes présents à chaque édition et sommes devenus quasi indispensables. Et oui, ils ont appris que nous sommes capables de faire des choses différentes à chaque fois. Dans nos membres exposant à ce salon, il y en a qui sont là à chaque édition car ce salon a un quelque chose de particulier et chaleureux. Hein, n’est-ce pas Pascal and family et bien sûr Daniel et Béatrice ainsi que Philippe.
 
@@ -78,13 +78,13 @@ Pour compléter ce qui a été dit dans les réponses précédentes, voici les a
 
 -   [article de l’édition 2010](/articles/resume-du-salon-du-modelisme-ferroviaire-d-orleans-2010/)
 
-[![](/media/archive/2016/cfc02cac60817f5f603f9bac.webp)](https://www.freelug.org/IMG/jpg/Orleans_2010.jpg)
+[![](/media/archive/2016/cfc02cac60817f5f603f9bac.webp)](/media/archive/2016/original-5cfd1a653a01fabe841a2b51.webp)
 
 **salon du train miniature d’Orléans 2010**
 
--   [article de l’édition 2012](https://www.freelug.org/spip.php?article1574)
+-   [article de l’édition 2012](/articles/resume-de-notre-participation-au-13e-salon-du-train-modelisme-d-orleans/)
 
-[![](/media/archive/2016/09fb23121256dc0f967d7199.webp)](https://www.freelug.org/IMG/jpg/Orleans_2012.jpg)
+[![](/media/archive/2016/09fb23121256dc0f967d7199.webp)](/media/archive/2016/original-ca833021af71461103693e47.webp)
 
 **salon du train miniature d’Orléans 2012**
 
@@ -103,7 +103,7 @@ J’affectionne aussi la gamme City, mais pas toutes les boites. Ceci me permet 
 
 Je suis tout de même plus collectionneur et moddeur que mocceur. Mais il m’est arrivé de créer quelques MOCs : une caméra sur grue articulée, la reproduction du Pont de l’Europe d’Orléans (2 mètres de long - quelle idée j’ai eu ce jour-là d’en parler à Philippe), la reproduction de véhicules emblématiques de la marque Citroën (une 2CV, une déesse et un HY). Ces 3 créations sont celles dont je suis assez fier : Voir la photo prise par Pascal ci-dessous.
 
-[![](/media/archive/2016/2fb746d933ab3fda50fa2384.webp)](https://www.freelug.org/IMG/jpg/DSC_7042.jpg)
+[![](/media/archive/2016/2fb746d933ab3fda50fa2384.webp)](/media/archive/2016/original-43454302cb36c6ca2004d11a.webp)
 
 **Reproduction de véhicules emblématiques de la marque Citroën**
 

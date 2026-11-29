@@ -37,15 +37,15 @@ Fan de Star Wars à mes moments perdus, cela faisait quelques années que j’al
 
 Moi je n’apportais pas grand chose, juste l’UCS du X-Wing et du Y-Wing ainsi que le R2-D2 LEGO Technic.
 
-[![](/media/archive/2012/c028c10efffdfb10a677ac43.webp)](https://www.freelug.org/IMG/jpg/Cusset_2012_5_.jpg)
+[![](/media/archive/2012/c028c10efffdfb10a677ac43.webp)](/media/archive/2012/original-442194105b779525fcd0d64d.webp)
 
 Je n’avais ni le temps, ni les pièces nécessaires pour préparer autre chose en rapport avec le thème du Diorama, l’Heroic Fantasy...
 
-[![](/media/archive/2012/6d030883fc8b12c7247bc046.webp)](https://www.freelug.org/IMG/jpg/Cusset_2012_20_.jpg)
+[![](/media/archive/2012/6d030883fc8b12c7247bc046.webp)](/media/archive/2012/original-f6fdeb8f97b9a4c8a171bd19.webp)
 
 Et l’agriculture ?
 
-[![](/media/archive/2012/69d8e1fbec7eaa8da2684c2a.webp)](https://www.freelug.org/IMG/jpg/Cusset_2012_21_.jpg)
+[![](/media/archive/2012/69d8e1fbec7eaa8da2684c2a.webp)](/media/archive/2012/original-2eea96f9c68cc0c7afff02ab.webp)
 
 Organisation très bien ficelée avec nourriture apportée par un Jawa au sourire étrange mais avec un sac LEGO, l’honneur est sauf.
 
@@ -53,19 +53,19 @@ Organisation très bien ficelée avec nourriture apportée par un Jawa au sourir
 
 L’après midi, digestion dans les taillis (dur le m&m’s)
 
-[![](/media/archive/2012/75ff5082f3a71d0d82475700.webp)](https://www.freelug.org/IMG/jpg/Cusset_2012_22_.jpg)
+[![](/media/archive/2012/75ff5082f3a71d0d82475700.webp)](/media/archive/2012/original-9b3737c9c08ac98be6eb8fe4.webp)
 
 et atelier mécanique suite à un test de vol en marche arrière non concluant.
 
-[![](/media/archive/2012/9aaf132443230656ac2e07ae.webp)](https://www.freelug.org/IMG/jpg/Cusset_2012_8_.jpg)
+[![](/media/archive/2012/9aaf132443230656ac2e07ae.webp)](/media/archive/2012/original-89291b002b50b26268e1b759.webp)
 
 Le dimanche fut beaucoup plus calme, juste un incendie à déclarer.
 
-[![](/media/archive/2012/d526771bb52fedf32ee227e3.webp)](https://www.freelug.org/IMG/jpg/Cusset_2012_18_.jpg)
+[![](/media/archive/2012/d526771bb52fedf32ee227e3.webp)](/media/archive/2012/original-43ea806d06a0100fba5f3d91.webp)
 
 Ah, et j’oubliais le lézard qui s’était perdu dans la salle qu’il a fallu accompagner à la caisse centrale (je m’égare là).
 
-[![](/media/archive/2012/58c52c6def44a90a5b36af45.webp)](https://www.freelug.org/IMG/jpg/Cusset_2012_27_.jpg)
+[![](/media/archive/2012/58c52c6def44a90a5b36af45.webp)](/media/archive/2012/original-bd8c1dfe38cea618610fa9dd.webp)
 
 Bref, pour ma première exposition, bilan très positif, très bon contact avec le public, passionnés de Star Wars, passionnés de LEGO ou passionnés tout court. Passionnés et sympa, les organisateurs le sont également comme dirait notre ami Yoda et puis vivement la prochaine édition !
 

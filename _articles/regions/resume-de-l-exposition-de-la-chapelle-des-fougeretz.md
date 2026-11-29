@@ -104,7 +104,7 @@ Quant à Mickael, il était venu avec une panoplie de tracteurs.
 
 ![](/media/archive/2011/1281637e6cd4daafec752510.webp)
 
-Tout ce petit monde a constitué une équipe fort sympathique qui promet encore de bons moments à [Briqu’Expo Parigné](https://www.freelug.org/spip.php?article1275) !
+Tout ce petit monde a constitué une équipe fort sympathique qui promet encore de bons moments à [Briqu’Expo Parigné](/articles/briqu-expo-parigne-l-eveque-72-7-et-8-mai-2011/) !
 
 _Erik_
 

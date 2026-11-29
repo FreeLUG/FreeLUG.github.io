@@ -77,7 +77,7 @@ A noter que la base est constituée de 2 plaques vissées ensemble par en-dessou
 
 Sous la vitrine, des tasseaux ont été fixés et percés. Les trous permettront de fixer la structure PVC.
 
-[![](/media/archive/2016/b4d5e3bcadc11c4fc484a19f.webp)](https://www.freelug.org/IMG/jpg/Vitrine_07.jpg)
+[![](/media/archive/2016/b4d5e3bcadc11c4fc484a19f.webp)](/media/archive/2016/original-75021cffccbcfc9f4e19ccff.webp)
 
 **Plan et côtes de la vitrine**
 

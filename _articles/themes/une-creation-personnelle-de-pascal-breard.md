@@ -15,9 +15,9 @@ Récemment Obi nous avais présenté un véhicule utilitaire (petite camionnette
 
 C’est au tour de LeGnome de nous présenter sa version "Kangoo".
 
-[![](/media/archive/2003/46ed0cee5402c0ccceb0db1b.webp)](https://www.freelug.org/IMG/jpg/bidartykp1.jpg)
+[![](/media/archive/2003/46ed0cee5402c0ccceb0db1b.webp)](/media/archive/2003/original-df3ccfa665d9422622a7ae97.webp)
 
-[![](/media/archive/2003/f2e7bdaf51a175f9a8c7a40d.webp)](https://www.freelug.org/IMG/jpg/bidartykp2.jpg)
+[![](/media/archive/2003/f2e7bdaf51a175f9a8c7a40d.webp)](/media/archive/2003/original-1825505526445ae9d36be21e.webp)
 
 Le fichier CAD correspondant :
 

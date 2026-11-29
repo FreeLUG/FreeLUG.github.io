@@ -27,7 +27,7 @@ Résumé :
 **–** Nombre de pièces : 1981  
 **–** Prix S@H (01/08) : 139,99€
 
-[![](/media/archive/2008/1f69d18671eb982828f50117.webp)](https://www.freelug.org/IMG/jpg/IMG_0085small.jpg)
+[![](/media/archive/2008/1f69d18671eb982828f50117.webp)](/media/archive/2008/original-e850d81a445576f8695308f7.webp)
 
 **Vue générale**
 
@@ -49,7 +49,7 @@ Revenons maintenant à l’assemblage des différents éléments de ce set.
 
 Nous découvrons rapidement que ce set répond bien aux attentes des fans adultes. Il donne en effet la part belle aux techniques de construction "SNOT" illustrées par le basculement de vitre de la station service, l’enseigne de cette même station service, la façade du cinéma, les colonnes de l’hôtel de ville. Ceci séduira nos habitués du genre (Meuh, de qui veut-il parler ?).
 
-[![](/media/archive/2008/ae07d351b987a4f72b3bb669.webp)](https://www.freelug.org/IMG/jpg/IMG_0088small.jpg)
+[![](/media/archive/2008/ae07d351b987a4f72b3bb669.webp)](/media/archive/2008/original-388affb182436386b67c6a84.webp)
 
 **La station service**
 
@@ -71,29 +71,29 @@ Le cinéma présente quant à lui un aménagement complet pour une surface rédu
 
 On pourrait croire qu’il se limite à la majestueuse façade, mais non, il comprend également un comptoir à pop corn et la salle de projection, avec son écran et ses rideaux.
 
-[![](/media/archive/2008/16a5a7da1fa11d52b70c8637.webp)](https://www.freelug.org/IMG/jpg/IMG_0096small.jpg)
+[![](/media/archive/2008/16a5a7da1fa11d52b70c8637.webp)](/media/archive/2008/original-71755924a843353a7890dcc0.webp)
 
 **Cinéma : Détail 1**
 
-[![](/media/archive/2008/a10f92a1e62b975feeb2e0ee.webp)](https://www.freelug.org/IMG/jpg/IMG_0097small.jpg)
+[![](/media/archive/2008/a10f92a1e62b975feeb2e0ee.webp)](/media/archive/2008/original-ebf5549d3d6e6560109eff9f.webp)
 
 **Cinéma : Détail 2**
 
 L’hôtel de ville donne la part belle à la décoration avec son dallage, ses colonnades et son parterre fleuri.
 
-[![](/media/archive/2008/ead9bbc71352723b5bb4d6a4.webp)](https://www.freelug.org/IMG/jpg/IMG_0093small.jpg)
+[![](/media/archive/2008/ead9bbc71352723b5bb4d6a4.webp)](/media/archive/2008/original-4026af64a59cb598991f3b0b.webp)
 
 **L’hôtel de ville**
 
 La mariée est sympa, quoiqu’un poil plus grande que le marié... y aurait-il là un clin d’oeil de la société LEGO vis-à-vis de notre président actuel ? On pourra toujours traiter ce "petit" détail en rajoutant des talonnettes au marié (je crois que notre président en porte déjà...).
 
-[![](/media/archive/2008/150d7e3645fa6f11176e4753.webp)](https://www.freelug.org/IMG/jpg/IMG_0092small.jpg)
+[![](/media/archive/2008/150d7e3645fa6f11176e4753.webp)](/media/archive/2008/original-a64e70c0a52d639ed7c526f1.webp)
 
 **Mariés**
 
 En conclusion, ce set d’environ 2000 pièces se situe dans la parfaite lignée du [Café Corner](/articles/les-breves-du-cafe-du-coin/), à savoir un set conçu principalement pour les fans et les collectionneurs. Je crois cependant qu’il peut constituer un beau set de départs pour les jeunes passionnés de LEGO, qui veulent commencer à assimiler des techniques d’assemblage adulte, tout en leur offrant un ensemble varié et coloré qui viendra compléter de façon formidable tout autre bâtiment de ville de la gamme grand public. Bref un beau cadeau à offrir à ses neveux, nièces, petits cousins, cousines si on souhaite faire partager la passion.
 
-[![](/media/archive/2008/a426b3f70cd93b2fa866c145.webp)](https://www.freelug.org/IMG/jpg/IMG_0090small.jpg)
+[![](/media/archive/2008/a426b3f70cd93b2fa866c145.webp)](/media/archive/2008/original-64d988b6c5a6867585b85d3a.webp)
 
 **Etat final**
 

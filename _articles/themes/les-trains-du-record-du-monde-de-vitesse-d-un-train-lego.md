@@ -292,6 +292,6 @@ Fanabriques 2010
 
 Articles connexes :
 
-[Le record du monde de vitesse d’un train LEGO : 27,47 Km/h à Fanabriques 2015](http://www.freelug.org/spip.php?article2089)
+[Le record du monde de vitesse d’un train LEGO : 27,47 Km/h à Fanabriques 2015](/articles/le-record-du-monde-de-vitesse-d-un-train-lego-27-47-km-h-a-fanabriques-2015/)
 
-[Règlement V4 : record du monde de vitesse d’un train LEGO](http://www.freelug.org/spip.php?article2091)
+[Règlement V4 : record du monde de vitesse d’un train LEGO](/articles/reglement-v4-record-du-monde-de-vitesse-d-un-train-lego/)

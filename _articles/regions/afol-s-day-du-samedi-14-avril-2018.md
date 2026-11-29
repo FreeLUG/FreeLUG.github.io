@@ -18,26 +18,26 @@ Nous nous sommes ensuite retrouvés dès midi au restaurant Hippopotamus où nou
 
 Un concours avait été organisé par Marie à l’échelle LEGO microscale.
 
-[![](/media/archive/2018/de86eb38c1b2e93e98b834be.webp)](https://www.freelug.org/IMG/jpg/20180414_124243.jpg)
+[![](/media/archive/2018/de86eb38c1b2e93e98b834be.webp)](/media/archive/2018/original-2161a04de96b6953bc0ca04f.webp)
 
 La seule contrainte était de taille : la création devait mesurer (en tenons) 16/16. Il n’y avait aucune autre obligation et le thème était libre.
 
-[![](/media/archive/2018/7c0e5d2a9bddaaa6f04a6b56.webp)](https://www.freelug.org/IMG/jpg/14-2.jpg)
+[![](/media/archive/2018/7c0e5d2a9bddaaa6f04a6b56.webp)](/media/archive/2018/original-27d686fec3301286863c1b2b.webp)
 
 Les membres éminents du jury, après la commande des plats et en attendant ceux-ci, ont ainsi décerné les prix (constitués de sets LEGO) :  
 **–** 3e : Valentin Passot
 
-[![](/media/archive/2018/896cfd8fe96dfb86c7595935.webp)](https://www.freelug.org/IMG/jpg/20180414_124252-r90.jpg)
+[![](/media/archive/2018/896cfd8fe96dfb86c7595935.webp)](/media/archive/2018/original-e37ba48a89c1063559db1352.webp)
 
   
 **–** 2e : Loys Bailly
 
-[![](/media/archive/2018/69356ed2fb87ccf02facc9c3.webp)](https://www.freelug.org/IMG/jpg/20180414_124249-r90.jpg)
+[![](/media/archive/2018/69356ed2fb87ccf02facc9c3.webp)](/media/archive/2018/original-69a074fc522df5d888855da5.webp)
 
   
 **–** 1ère : Marine Bailly (sur le thème d’Harry Potter)
 
-[![](/media/archive/2018/7f57af24d7a09f1456520f35.webp)](https://www.freelug.org/IMG/jpg/20180414_124300-r90.jpg)
+[![](/media/archive/2018/7f57af24d7a09f1456520f35.webp)](/media/archive/2018/original-3c8ff1e3ba86fb8e8910562b.webp)
 
 A noter que lors de cette rencontre, il n’y a eu aucun problème sur le règlement de l’addition à la fin du repas. Cela mérite des applaudissements.
 

@@ -25,7 +25,7 @@ Nous avons passé un excellent moment de convivialité autour de sushis et autre
 
 Quelques animations ont été organisées avec la réalisation flash de MOCs sur la base de consignes de construction posées sur le champ : le MOC le plus haut sachant tenir debout tout seul avec 20 briques tirées au hasard dans un sac de vrac ; le MOC le plus large, toujours avec 20 briques.
 
-[![](/media/archive/2017/99ccd7ad0f6bde0ceeb08bdd.webp)](https://www.freelug.org/IMG/jpg/DSC_0572petite.jpg)
+[![](/media/archive/2017/99ccd7ad0f6bde0ceeb08bdd.webp)](/media/archive/2017/original-af7c40e9fb0c7633eb6e0c1f.webp)
 
 Des boites de LEGO, issues de la dotation support de FreeLUG affectée au CoR Massif-Central, ont été offertes aux gagnants de ces concours et des sachets de vrac furent distribués à tous les participants.
 

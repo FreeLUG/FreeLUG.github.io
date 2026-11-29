@@ -63,7 +63,7 @@ Takeshi et son mini robot
 
 Une fois assemblé, direction la jungle pour sauver Keiken
 
-[![](/media/archive/2008/f2295c90a51048819d804378.webp)](https://www.freelug.org/IMG/jpg/Exo_14.jpg)
+[![](/media/archive/2008/f2295c90a51048819d804378.webp)](/media/archive/2008/original-a4dae40f2de4e7c946f331d7.webp)
 
 ## Conclusion
 

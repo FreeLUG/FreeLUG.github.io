@@ -27,77 +27,77 @@ Prix : de 20 à 30 Euros pour cette boite
 
 Une très belle boite avec sur le devant une photo du modèle en situation, au dos quelques idées de jeu et une aide pour le chargement du bateau de course.
 
-[![](/media/archive/2015/7499b65ce9e32202ba998508.webp)](https://www.freelug.org/IMG/jpg/Art-01-58.jpg)
+[![](/media/archive/2015/7499b65ce9e32202ba998508.webp)](/media/archive/2015/original-75f63b103c9a4799ad1f3e08.webp)
 
 **La boite face principale**
 
-[![](/media/archive/2015/58d71098c271b47241ad4747.webp)](https://www.freelug.org/IMG/jpg/Art-02-55.jpg)
+[![](/media/archive/2015/58d71098c271b47241ad4747.webp)](/media/archive/2015/original-1e52beac376bee57400a8fe1.webp)
 
 **Le dos de la boite**
 
 La boite est bien pleine. A l’ouverture on trouve 3 sachets, qui correspondent chacun à l’un des trois éléments, la coque, 3 notices et une planche d’autocollants. Je vais les coller pour ce modèle car je les trouve chouettes. Ils terminent bien la construction, comme d’habitude mais c’est aussi parce que ça me rappelle la série "sport extrême" que j’aimais bien.
 
-[![](/media/archive/2015/ba025b48d42aa60bd86a1ab1.webp)](https://www.freelug.org/IMG/jpg/Art-03-44.jpg)
+[![](/media/archive/2015/ba025b48d42aa60bd86a1ab1.webp)](/media/archive/2015/original-aeb196e295de29f9cd8ae42c.webp)
 
 **Le contenu**
 
 Bon, coller un autocollant noir sur une brique noire, ce n’est pas facile ! Enfin, le résultat est satisfaisant alors je m’y colle et m’y recolle !
 
-[![](/media/archive/2015/9ec011e9d8925a54e08342f4.webp)](https://www.freelug.org/IMG/jpg/Art-05-23.jpg)
+[![](/media/archive/2015/9ec011e9d8925a54e08342f4.webp)](/media/archive/2015/original-cb846d7320750400f483b1f1.webp)
 
 **Les autocollants noirs, aïe !**
 
 Quelques parties vides sur la construction du "camion", ça fait bizarre car on se dit qu’il manque des choses comme un moteur. Mais ça ne se verra plus une fois fini.
 
-[![](/media/archive/2015/1fb8c38b8f29ea672dd21946.webp)](https://www.freelug.org/IMG/jpg/Art-06-18.jpg)
+[![](/media/archive/2015/1fb8c38b8f29ea672dd21946.webp)](/media/archive/2015/original-8a3e0a77fb56a8411ea96f9f.webp)
 
 **Les parties creuses...**
 
 Superbe construction déjà, peut être une modification à faire pour placer LA conductrice sur un côté. Oui, vous trouverez un couple de minifigs dans cette boite avec la dame qui conduit ou qui pilote.
 
-[![](/media/archive/2015/a793b40f3273523d883f46e2.webp)](https://www.freelug.org/IMG/jpg/Art-07-13.jpg)
+[![](/media/archive/2015/a793b40f3273523d883f46e2.webp)](/media/archive/2015/original-552c90c884a52b7d137a277a.webp)
 
 Quelques pièces en rab pour ce premier sachet.
 
-[![](/media/archive/2015/c17bd120a6f609d9f31cb3b5.webp)](https://www.freelug.org/IMG/jpg/Art-08-8.jpg)
+[![](/media/archive/2015/c17bd120a6f609d9f31cb3b5.webp)](/media/archive/2015/original-5059cc52858435b0e0a446b3.webp)
 
 Le contenu du deuxième sachet.
 
-[![](/media/archive/2015/1b4dac245914c91d2a8b2fe0.webp)](https://www.freelug.org/IMG/jpg/Art-09-9.jpg)
+[![](/media/archive/2015/1b4dac245914c91d2a8b2fe0.webp)](/media/archive/2015/original-825e5d3695c20332c9be18ca.webp)
 
 Toujours les mêmes problèmes avec les autocollants noirs...
 
-[![](/media/archive/2015/127031fcf9bcfb9fe0caa6f0.webp)](https://www.freelug.org/IMG/jpg/Art-10-8.jpg)
+[![](/media/archive/2015/127031fcf9bcfb9fe0caa6f0.webp)](/media/archive/2015/original-c4282168dd8be95ce05a8a04.webp)
 
 La remorque est assez simple en fait, elle n’a pas de béquille. Le système d’attelage semble une usine à gaz mais il fonctionne, même si l’articulation n’est pas possible dans tout les sens, il s’assemble bien.
 
-[![](/media/archive/2015/0b7cba49c094b199dcd409aa.webp)](https://www.freelug.org/IMG/jpg/Art-11b.jpg)
+[![](/media/archive/2015/0b7cba49c094b199dcd409aa.webp)](/media/archive/2015/original-7fd12fcc03250a6d87fed617.webp)
 
 Sur cette partie j’ai oublié de prendre en photos les pièces en rab. Mais il y en avait quelques unes, je vous l’assure. Peut-être un peu pressé de jouer...
 
 Contenu du troisième sachet avec la coque puisqu’il s’agit du montage du bateau.
 
-[![](/media/archive/2015/9f06c6b5ab42e70c3745a99c.webp)](https://www.freelug.org/IMG/jpg/Art-12-5.jpg)
+[![](/media/archive/2015/9f06c6b5ab42e70c3745a99c.webp)](/media/archive/2015/original-d51faeaaafd650382f8ca413.webp)
 
 On commence par la construction de la minifig, l’homme !
 
-[![](/media/archive/2015/79b97e85bbcf299e4db79447.webp)](https://www.freelug.org/IMG/jpg/Art-13-6.jpg)
+[![](/media/archive/2015/79b97e85bbcf299e4db79447.webp)](/media/archive/2015/original-4a36c940865cfff4b8fc2af8.webp)
 
 L’assemblage du moteur, monsieur est pressé ! Rien de particulier sur cette partie. C’est bien vide sous les plaques, mais c’est une coque qui flotte, comme indiqué sur la boite. Si on la charge trop on aura un sous-marin au raz de l’eau...
 
-[![](/media/archive/2015/5fddad4dada9eea3e1ff013a.webp)](https://www.freelug.org/IMG/jpg/Art-14-4.jpg)
+[![](/media/archive/2015/5fddad4dada9eea3e1ff013a.webp)](/media/archive/2015/original-5d3b60b4ad32214e2ecf9281.webp)
 
 Voilà le bateau terminé...
 
-[![](/media/archive/2015/d4505ad4c0c3722ba814f4e1.webp)](https://www.freelug.org/IMG/jpg/Art-15-3.jpg)
+[![](/media/archive/2015/d4505ad4c0c3722ba814f4e1.webp)](/media/archive/2015/original-f265a1be7df97b06a02e5d58.webp)
 
 Et les "extra parts" que j’ai pensé à prendre en photo cette fois. Il y a une grille. J’ai cherché sur la notice je n’ai pas oublié de pièces, c’est bizarre mais ça arrive.
 
-[![](/media/archive/2015/14b7b14d3233565e420985ea.webp)](https://www.freelug.org/IMG/jpg/Art-16-2.jpg)
+[![](/media/archive/2015/14b7b14d3233565e420985ea.webp)](/media/archive/2015/original-3b05d61f5cfed8b8b0651687.webp)
 
 Voilà l’ensemble terminé. Il est très coloré, je trouve avec ces belles bandes orange. On est prêt à aller affronter des vitesses vertigineuses sur des eaux bien trop calmes.
 
-[![](/media/archive/2015/e58fb616cb81790c97b389d1.webp)](https://www.freelug.org/IMG/jpg/Art-17-2.jpg)
+[![](/media/archive/2015/e58fb616cb81790c97b389d1.webp)](/media/archive/2015/original-e6cbfa6bf8e7982291e1e24a.webp)
 
 **L’ensemble au complet.**
 

@@ -114,7 +114,7 @@ Le montage se fait sans aucun soucis majeur. Donc on arrive vite à la fin.
 
 Un slave reste un slave, il ressemble donc beaucoup au précédent comme pour les couleurs.
 
-[![](/media/archive/2011/4338d1c764d48cf327643c4a.webp)](https://www.freelug.org/IMG/jpg/Sans_titre-1_copie.jpg)
+[![](/media/archive/2011/4338d1c764d48cf327643c4a.webp)](/media/archive/2011/original-aa931012498f87d19fe2f9ba.webp)
 
 On retrouve les traditionnels canons et autres missiles...
 

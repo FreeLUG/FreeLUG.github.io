@@ -13,4 +13,4 @@ parent: "/association/"
 
 Pour tout savoir sur la participation, la préparation et la coordination des expositions et autres rencontres.
 
-Vous êtes un club organisant une exposition et vous souhaitez notre présence, [contactez-nous](https://freelug.org/spip.php?article10).
+Vous êtes un club organisant une exposition et vous souhaitez notre présence, [contactez-nous](/articles/nous-contacter/).

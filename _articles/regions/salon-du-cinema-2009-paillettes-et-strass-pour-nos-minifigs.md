@@ -22,13 +22,13 @@ Le Salon du Cinéma se tenait du 16 au 18 janvier 2009 à la Grande Halle de la 
 
 Nous avons participé à ce salon sur le stand que LEGO France a mis notre disposition (car il n’y avait pas de stand gratuit) ainsi que quelques sculptures StarWars.
 
-[![](/media/archive/2009/b81da6038dbc1a5ba4bc7e22.webp)](https://www.freelug.org/IMG/jpg/DSCN0650.jpg)
+[![](/media/archive/2009/b81da6038dbc1a5ba4bc7e22.webp)](/media/archive/2009/original-aa2cecde61d219ea790db8c8.webp)
 
 **Quelques visiteurs sur notre stand.**
 
 Voici d’ailleurs le panoramique du stand :
 
-[![](/media/archive/2009/f95b8562fbd894be9344aac0.webp)](https://www.freelug.org/IMG/jpg/Salon_cinema_2009_Pano.jpg)
+[![](/media/archive/2009/f95b8562fbd894be9344aac0.webp)](/media/archive/2009/original-562e3ca297ac03eb8bda8cc6.webp)
 
 **Le panoramique du stand**
 
@@ -37,13 +37,13 @@ Le but pour nous était de produire des décors sur les thèmes StarWars et vill
 Nous avions donc un petit stand avec deux dioramas :  
 **–** un diorama StarWars autour de thème Hoth (un bout de base et un champ de bataille)
 
-[![](/media/archive/2009/6780d40fc7e766b5bf440dd1.webp)](https://www.freelug.org/IMG/jpg/DSCN0647.jpg)
+[![](/media/archive/2009/6780d40fc7e766b5bf440dd1.webp)](/media/archive/2009/original-f9e1f59dc0a62e094ad8401c.webp)
 
-[![](/media/archive/2009/9b96c4d31c40cb6c77bcce22.webp)](https://www.freelug.org/IMG/jpg/DSCN0648.jpg)
+[![](/media/archive/2009/9b96c4d31c40cb6c77bcce22.webp)](/media/archive/2009/original-8fc0ab043ec3fc224feb53c1.webp)
 
 **–** un diorama ville comprenant une rue en T
 
-[![](/media/archive/2009/a55137ca836f3ad6fbc9fb50.webp)](https://www.freelug.org/IMG/jpg/DSCN0646.jpg)
+[![](/media/archive/2009/a55137ca836f3ad6fbc9fb50.webp)](/media/archive/2009/original-18d848613e42f1b48640bd86.webp)
 
 Il était prévu de faire participer le public à la réalisation de brickfilms. Le diorama ville fut utilisé pour cela, ce qui a fait la joie de nombreux enfants pouvant soit voir comment se fait un brickfilm, soit même participer à sa réalisation.
 

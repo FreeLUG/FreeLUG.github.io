@@ -18,9 +18,9 @@ La première, réalisée par Jérémy, contenait des bâtiments modulaires.
 
 La seconde, réalisée par Erik, portait sur le thème de Noël.
 
-[![](/media/archive/2010/e905c84ac3e769879d867598.webp)](https://www.freelug.org/IMG/jpg/_SCN6266.jpg)
+[![](/media/archive/2010/e905c84ac3e769879d867598.webp)](/media/archive/2010/original-f7f1e9e96d215975afe8bfec.webp)
 
-[![](/media/archive/2010/9b19d9c409c23477bd95a9c0.webp)](https://www.freelug.org/IMG/jpg/PA020292.jpg)
+[![](/media/archive/2010/9b19d9c409c23477bd95a9c0.webp)](/media/archive/2010/original-edf093f58bec484f4a02c44c.webp)
 
 Cet évènement n’a duré que deux semaines parce que l’espace alloué à LEGO est mis à disposition par les Galeries Lafayette, et que cet espace est à partager avec les autres vendeurs. De plus pour des raisons de sécurité à l’approche de Noël, il ne fallait pas encombrer le passage dans les allées.
 
@@ -44,11 +44,11 @@ On prend le couvercle de la vitrine (quand on transporte la vitrine, il y a des 
 
 LEGO proposait également des vitrines sur le thème SW, WorldRacer, ToyStory ou encore Prince of Persia.
 
-[![](/media/archive/2010/4941e447c290e1fbe7ebf0b1.webp)](https://www.freelug.org/IMG/jpg/PA020288.jpg)
+[![](/media/archive/2010/4941e447c290e1fbe7ebf0b1.webp)](/media/archive/2010/original-fc2145fc4e9916b7a60c3aa8.webp)
 
-[![](/media/archive/2010/9d77b60765c1a84ea83a5f22.webp)](https://www.freelug.org/IMG/jpg/PA020289.jpg)
+[![](/media/archive/2010/9d77b60765c1a84ea83a5f22.webp)](/media/archive/2010/original-b8448adaf63a61f3ebf296c5.webp)
 
-[![](/media/archive/2010/c2393b26fef8cad6d89adbbf.webp)](https://www.freelug.org/IMG/jpg/PA020290.jpg)
+[![](/media/archive/2010/c2393b26fef8cad6d89adbbf.webp)](/media/archive/2010/original-383629d7af7a6e92c0fea1fd.webp)
 
 **–** [La galerie d’Erik](http://photos.freelug.org/main.php/v/brickerik/expositions/2010/GaLaf/)  
 **–** [La galerie de Jérémy](http://cid-c7c201d465957006.photos.live.com/browse.aspx/Lego%20-%20Galerie%20Lafayette%202010)

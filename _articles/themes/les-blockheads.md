@@ -13,7 +13,7 @@ Retour sur les Blockheads présentés lors de la Briqu’Expo Diemoz.
 
 Les Blockheads, présentés par Seb "Toutouille", est un concept de personnages à grosses têtes. Cette esthétique est familière des fans des figurines vinyles Funko POP ! et des mangas japonais présentant des personnages "Chibi" (version enfant de personnages adultes).
 
-[![](/media/archive/2015/824553c7ed783ff67e345b07.webp)](https://www.freelug.org/IMG/jpg/blockheads1.jpg)
+[![](/media/archive/2015/824553c7ed783ff67e345b07.webp)](/media/archive/2015/original-edb5a68b5cdaef7645bb9f2f.webp)
 
 Les Blockheads StarWars - Yoda , R2-D2, C-3PO, Chewbacca et Han Solo.
 
@@ -29,11 +29,11 @@ La famille des Blockheads
 
 Pour le reste, nous vous proposons donc aujourd’hui des lignes directrices pour construire votre propre personnage Blockheads. Ce sont des instructions générales vous permettant de vous rapprocher du "standard" tout en étant libre de l’adapter.
 
-[![](/media/archive/2015/b9e3b3d61eea465b7c89c1f3.webp)](https://www.freelug.org/IMG/jpg/GuideLine.jpg)
+[![](/media/archive/2015/b9e3b3d61eea465b7c89c1f3.webp)](/media/archive/2015/original-d868245c7e15920f4de17cc0.webp)
 
 Si vous appréciez ces personnages et ce concept, vous pouvez voter sur [LEGO Ideas](https://ideas.lego.com/) pour découvrir et soutenir ["Blockheads Avengers"](https://ideas.lego.com/projects/102084)
 
-[![](/media/archive/2015/35e8451c89cc31458531eb8c.webp)](https://www.freelug.org/IMG/jpg/BolckheadsRonaldByDidier.jpg)
+[![](/media/archive/2015/35e8451c89cc31458531eb8c.webp)](/media/archive/2015/original-615280cc88b11765e3fce1c3.webp)
 
 Un nouveau venu dans la famille des Blockheads : Ronald McDonald
 

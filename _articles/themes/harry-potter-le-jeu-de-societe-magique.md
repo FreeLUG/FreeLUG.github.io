@@ -16,7 +16,7 @@ Après les premiers jeux de société sans thème particulier, la société LEGO
 
 La boite (référence 3862) annonce la couleur : ce jeu de société se déroule dans l’école de Poudlard de l’univers Harry Potter reproduite sous forme d’un plateau à dominante beige, brune et grise.
 
-[![](/media/archive/2011/4de3b19ae7a7e3394dc5c68d.webp)](https://www.freelug.org/IMG/jpg/boite_AV.jpg)
+[![](/media/archive/2011/4de3b19ae7a7e3394dc5c68d.webp)](/media/archive/2011/original-be293c51a2f817efd5cb65ae.webp)
 
 **Boite coté face.**
 
@@ -50,7 +50,7 @@ Les personnages supplémentaires qui permettent de varier le jeu : Harry, Hermi
 
 Les 12 cases 6x6 qui constituent les escaliers mobiles.
 
-[![](/media/archive/2011/362419ff287a58c707e8fe0b.webp)](https://www.freelug.org/IMG/jpg/escaliers.jpg)
+[![](/media/archive/2011/362419ff287a58c707e8fe0b.webp)](/media/archive/2011/original-e5dfb2a29b652fafed7f6e0e.webp)
 
 **Les escaliers mobiles.**
 
@@ -62,7 +62,7 @@ Les 4 cases 6x6 qui constituent les salles de classe : la tour de divination av
 
 Le plateau de jeu avec les 4 salles communes.
 
-[![](/media/archive/2011/e71d18accb4438fd54c15690.webp)](https://www.freelug.org/IMG/jpg/plateau_nu.jpg)
+[![](/media/archive/2011/e71d18accb4438fd54c15690.webp)](/media/archive/2011/original-3365c462b90c6039df454c31.webp)
 
 **Le plateau nu.**
 
@@ -74,7 +74,7 @@ Les quelques pièces en extra dont 2 faces alternatives pour le dé.
 
 Au début du jeu, le plateau est entièrement rempli avec les salles de classe et les escaliers.
 
-[![](/media/archive/2011/88a0cb2b0cfeb6f86894bfb6.webp)](https://www.freelug.org/IMG/jpg/plateau.jpg)
+[![](/media/archive/2011/88a0cb2b0cfeb6f86894bfb6.webp)](/media/archive/2011/original-4914c389779ae4a7a8bf2e89.webp)
 
 **Le plateau au début du jeu.**
 

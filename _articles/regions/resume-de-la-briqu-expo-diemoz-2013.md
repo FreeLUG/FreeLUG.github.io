@@ -84,7 +84,7 @@ _To be continued_..
 
 **cdhd**
 
-[Article : Le record du monde de vitesse d’un train LEGO - 09/2013](http://www.freelug.org/spip.php?article1709)
+[Article : Le record du monde de vitesse d’un train LEGO - 09/2013](/articles/le-record-du-monde-de-vitesse-d-un-train-lego-09-2013/)
 
 * * *
 
@@ -167,7 +167,7 @@ Tous les visiteurs pouvaient participer. Nous mettions à disposition nos véhic
 
 Au final, nous avons dû faire plus de 800 combats dans le week-end, avec des véhicules parfois très bien conçus.
 
-[![](/media/archive/2013/dc67e6729821f5d08bbcd9b7.webp)](https://www.freelug.org/IMG/jpg/BattletrackCardAbove.jpg)
+[![](/media/archive/2013/dc67e6729821f5d08bbcd9b7.webp)](/media/archive/2013/original-750dc18e20a6c3990de488dd.webp)
 
 Notre tirage au sort afin de faire gagner des boîtes LEGO a connu un gros succès avec près de 300 participations.
 
@@ -175,7 +175,7 @@ Nous avons fini, comme tous, le week-end sur les rotules... Mais notre but a ét
 
 La team Play-Well est donc prête à animer avec entrain toutes les expositions à venir !!
 
-[![](/media/archive/2013/8499dfad85fadf4dd6dc3dc5.webp)](https://www.freelug.org/IMG/jpg/P1010025.jpg)
+[![](/media/archive/2013/8499dfad85fadf4dd6dc3dc5.webp)](/media/archive/2013/original-961c88673cb28e3bb6bcc5c5.webp)
 
 Edward
 
@@ -277,11 +277,11 @@ Ben quoi, depuis Blaye, il y a juste sept heures de route et environ 650 Km !
 
 Ma collection "[Des Pompiers de Briques](http://bordolego.e-monsite.com/)" ne connait pas encore cette région de France.
 
-Plus l’exposition approche, plus la communication entre en action et plus je me dit que notre "record" de 5200 visiteurs sur [Fans de Briques LEGO Talence](http://www.freelug.org/spip.php?article1581) va être battu.
+Plus l’exposition approche, plus la communication entre en action et plus je me dit que notre "record" de 5200 visiteurs sur [Fans de Briques LEGO Talence](/articles/fans-de-briques-lego-talence-33/) va être battu.
 
 Dorénavant mon père fait parti de l’aventure, en même temps vu mon stand ne cessant de s’agrandir, nous ne sommes pas trop de deux pour le surveiller et l’animer. (Faut aussi avouer que sa voiture est plus pratique pour transporter tout çà !).
 
-[![](/media/archive/2013/fd67ea0e03880cfc92fdab68.webp)](https://www.freelug.org/IMG/jpg/20130914_110335.jpg)
+[![](/media/archive/2013/fd67ea0e03880cfc92fdab68.webp)](/media/archive/2013/original-29061239528f19a20ae0dca4.webp)
 
 Quel souvenirs de ce week-end ?  
 **–** un public toujours aussi agréable et curieux de tout.  

@@ -57,7 +57,7 @@ A l’ouverture du deuxième sachet on trouve les pièces pour le Zodiac et pour
 
 On commence par le montage de la remorque qui est toute simple. Il y a même pas une béquille pour la poser sans le véhicule. Mais bon, ça n’enlève rien au jeu.....
 
-[![](/media/archive/2015/336f55a3fc7b7340927b98af.webp)](https://www.freelug.org/IMG/jpg/Photo_8_.jpg)
+[![](/media/archive/2015/336f55a3fc7b7340927b98af.webp)](/media/archive/2015/original-4ec8af6afd84472c981a9953.webp)
 
 Le Zodiac est vraiment sympa avec le petit arceau sur l’arrière. Le moteur "jet" est simple et très bien représenté. Pas beaucoup de pièces à assembler mais bon ce n’est pas un gros bateau. Comme à mon habitude, je n’ai pas collé les autocollants. Mais l’ensemble est bien réussi même sans.
 

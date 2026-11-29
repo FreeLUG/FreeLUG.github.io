@@ -31,7 +31,7 @@ Les nombreux membres qui participaient à l’appel de Didier Malon, coordinateu
 
 Il est vrai qu’au milieu des réseaux traditionnels HO ou N peut-être un peu austères pour les plus jeunes, notre réseau "en LEGO", coloré, attirait l’oeil des enfants. Les plus grands aussi étaient très curieux et n’étaient pas avares de commentaires et de félicitations.
 
-[![](/media/archive/2006/d088a4faaca509ee65bd7de9.webp)](https://www.freelug.org/IMG/jpg/archi2.jpg)
+[![](/media/archive/2006/d088a4faaca509ee65bd7de9.webp)](/media/archive/2006/original-635092e1f14b6c349c5da3c1.webp)
 
 **Immeuble d’Eric - Eric’s building**
 

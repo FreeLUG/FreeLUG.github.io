@@ -21,18 +21,18 @@ L’objectif de notre atelier de construction libre LEGO était d’occuper les 
 
 Nous étions somptueusement installés sur une péniche ancrée sur le canal du midi à Toulouse.
 
-[![](/media/archive/2022/75953cae88042ba1ca2cfe7c.webp)](https://www.freelug.org/IMG/jpg/img_8253.jpg)
+[![](/media/archive/2022/75953cae88042ba1ca2cfe7c.webp)](/media/archive/2022/original-f5d089a4a4c5330e7c896b7b.webp)
 
 Les enfants étaient contents de construire et fiers de leurs créations. Une étape importante était la photo et la remise du diplôme.
 
-[![](/media/archive/2022/021ec39b78686e70e353d2b7.webp)](https://www.freelug.org/IMG/jpg/img_8266.jpg)
+[![](/media/archive/2022/021ec39b78686e70e353d2b7.webp)](/media/archive/2022/original-3761852da150fa994b813dcb.webp)
 
 Les enfants ont appris à se connaître à travers des constructions collaboratives.
 
-[![](/media/archive/2022/60ef7fab00e4b5d2e9760ef0.webp)](https://www.freelug.org/IMG/jpg/img_8278.jpg)
+[![](/media/archive/2022/60ef7fab00e4b5d2e9760ef0.webp)](/media/archive/2022/original-d8a8f06ce73e38d9bb92811f.webp)
 
 Les enfants étaient de tous ages et même les plus petits ont participé.
 
-[![](/media/archive/2022/e36e25f34d828f682a8a6ca3.webp)](https://www.freelug.org/IMG/jpg/img_8275.jpg)
+[![](/media/archive/2022/e36e25f34d828f682a8a6ca3.webp)](/media/archive/2022/original-911350a52f065d097358b483.webp)
 
 L’objectif a été atteint. Les enfants étaient contents. Les parents ont pu largement échanger entre eux. Nous nous sommes promis de nous revoir.

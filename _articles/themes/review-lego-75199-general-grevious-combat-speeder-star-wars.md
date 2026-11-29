@@ -23,15 +23,15 @@ Qu’en est-il de ce véhicule tout droit sorti du dessin animé _Star Wars : T
 
 Le contenu du set est intégré dans le décor de combat ressemblant à _Geonosis_. Le bandeau du haut est constitué des logos _LEGO_ et _Star Wars_ et des trois héros de la nouvelle trilogie, _Poe_, _Rey_ et _Finn_ (comme tous les sets _Star Wars_ fournée 2018).
 
-[![](/media/archive/2018/75221a77fda265534653d48f.webp)](https://www.freelug.org/IMG/jpg/greviouscombatspeeder_01.jpg)
+[![](/media/archive/2018/75221a77fda265534653d48f.webp)](/media/archive/2018/original-af0d6068d71ad5eac565e46c.webp)
 
 Au verso, plusieurs vignettes avec les quelques éléments de jouabilité du set.
 
-[![](/media/archive/2018/0e9a0163d87f51e231fbeb27.webp)](https://www.freelug.org/IMG/jpg/greviouscombatspeeder_02.jpg)
+[![](/media/archive/2018/0e9a0163d87f51e231fbeb27.webp)](/media/archive/2018/original-2d2503b1c3ba31e7cf872316.webp)
 
 Une fois ouvert, le set contient deux sachets numérotés, une planche de stickers (quatre au total) et une notice de construction.
 
-[![](/media/archive/2018/282b020c4e5d8c7825697038.webp)](https://www.freelug.org/IMG/jpg/greviouscombatspeeder_03.jpg)
+[![](/media/archive/2018/282b020c4e5d8c7825697038.webp)](/media/archive/2018/original-0440b51b98e1f2a49383e6ef.webp)
 
 * * *
 
@@ -40,52 +40,52 @@ Le visage n’est pas des plus ressemblant, mais on retrouve tout de même l’a
 
 Il est à noter que cette fig est exclusive à ce set.
 
-[![](/media/archive/2018/1b770685784a1c9f4510210c.webp)](https://www.freelug.org/IMG/jpg/greviouscombatspeeder_04.jpg)
+[![](/media/archive/2018/1b770685784a1c9f4510210c.webp)](/media/archive/2018/original-e96f909f0384ac47b83ba469.webp)
 
 Au verso, là encore c’est plutôt réussi avec les nombreux plis et la ceinture.
 
-[![](/media/archive/2018/7d1636b8147f1c4d2225390a.webp)](https://www.freelug.org/IMG/jpg/greviouscombatspeeder_05.jpg)
+[![](/media/archive/2018/7d1636b8147f1c4d2225390a.webp)](/media/archive/2018/original-34628c9b0e98d070f47efa44.webp)
 
 **[General Grevious (White Armor)](https://brickset.com/minifigs/sw515/general-grievous-bent-legs-white-armor)** est lui aussi une belle figurine vu la difficulté de le représenter à ce format.
 
-[![](/media/archive/2018/a66c7d5b668e00166258f789.webp)](https://www.freelug.org/IMG/jpg/greviouscombatspeeder_06.jpg)
+[![](/media/archive/2018/a66c7d5b668e00166258f789.webp)](/media/archive/2018/original-9d163b35b03a60dbd35ca4ac.webp)
 
 Le dos est loin d’être lisse, _LEGO_ a réussi à retranscrire les multiples aspérités de l’armure.
 
-[![](/media/archive/2018/50f19bb327e21f096317b237.webp)](https://www.freelug.org/IMG/jpg/greviouscombatspeeder_07.jpg)
+[![](/media/archive/2018/50f19bb327e21f096317b237.webp)](/media/archive/2018/original-93051d2a8c084ab2448ff45b.webp)
 
 Avec quatre sabres laser, le _General Grevious_ est tout de même impressionnant.  
 C’est définitivement une figurine réussie.
 
-[![](/media/archive/2018/e64a62e4c89dc7238b841cf3.webp)](https://www.freelug.org/IMG/jpg/greviouscombatspeeder_08.jpg)
+[![](/media/archive/2018/e64a62e4c89dc7238b841cf3.webp)](/media/archive/2018/original-075f1e7166dff7162c4723e2.webp)
 
 * * *
 
 On commence la construction par le poste de pilotage du _Combat Speeder_.
 
-[![](/media/archive/2018/09f80b8f12502287924ada53.webp)](https://www.freelug.org/IMG/jpg/greviouscombatspeeder_09.jpg)
+[![](/media/archive/2018/09f80b8f12502287924ada53.webp)](/media/archive/2018/original-2527e397b73c3f625cc63ec3.webp)
 
 A la fin du sachet 1 on se retrouve avec le poste de pilotage et les ailettes de stabilisation avant.
 
-[![](/media/archive/2018/530f81c31961b7b16fa8f9fe.webp)](https://www.freelug.org/IMG/jpg/greviouscombatspeeder_10.jpg)
+[![](/media/archive/2018/530f81c31961b7b16fa8f9fe.webp)](/media/archive/2018/original-81a052909d3641991614e631.webp)
 
 Début du sachet 2 avec la construction du réacteur.
 
-[![](/media/archive/2018/b996345e4047cf11e15affa6.webp)](https://www.freelug.org/IMG/jpg/greviouscombatspeeder_11.jpg)
+[![](/media/archive/2018/b996345e4047cf11e15affa6.webp)](/media/archive/2018/original-7019328aea6c0d4a874a5a19.webp)
 
 Puis le corps du _Speeder_ avec deux plateformes de part et d’autre du réacteur.
 
-[![](/media/archive/2018/bc00cbbf4541a3b3ef4eddc2.webp)](https://www.freelug.org/IMG/jpg/greviouscombatspeeder_13.jpg)
+[![](/media/archive/2018/bc00cbbf4541a3b3ef4eddc2.webp)](/media/archive/2018/original-bf99560ad23164d78390182c.webp)
 
-[![](/media/archive/2018/243aee51b608a4fbc63907d5.webp)](https://www.freelug.org/IMG/jpg/greviouscombatspeeder_14.jpg)
+[![](/media/archive/2018/243aee51b608a4fbc63907d5.webp)](/media/archive/2018/original-f0bba2a246fd1ac54b3b82c9.webp)
 
 Voici le set terminé (sans les autocollants).
 
-[![](/media/archive/2018/ac4db959969221293aa357db.webp)](https://www.freelug.org/IMG/jpg/greviouscombatspeeder_15.jpg)
+[![](/media/archive/2018/ac4db959969221293aa357db.webp)](/media/archive/2018/original-552033fe036e6a44632c11f3.webp)
 
 Mis en situation avec les minifigs.
 
-[![](/media/archive/2018/d8517969bc1b0234abddf4b5.webp)](https://www.freelug.org/IMG/jpg/greviouscombatspeeder_16.jpg)
+[![](/media/archive/2018/d8517969bc1b0234abddf4b5.webp)](/media/archive/2018/original-35dfcd86d36879f518192888.webp)
 
 * * *
 

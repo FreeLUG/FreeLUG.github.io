@@ -17,7 +17,7 @@ source_id: 3104
 source_url: "https://www.freelug.org/spip.php?article3104"
 ---
 
-Vous pouvez retrouver le [règlement de ce concours ici](https://www.freelug.org/spip.php?article3093).
+Vous pouvez retrouver le [règlement de ce concours ici](/articles/mini-concours-photos-may-the-fourth-be-with-you-que-le-4-mai-soit-avec-vous/).
 
 Tout d’abord, nous tenons à remercier les 15 participants dont 4 enfants qui nous ont proposé de très belles photos de Trooper dans des situations plus ou moins pittoresques.
 
@@ -25,25 +25,25 @@ Au vu du nombre de participations junior, le GFC a décidé de créer une catég
 
 **E01 - Maxence L. - Lego poster**
 
-[![](/media/archive/2021/3be0a721d23da0d067433ced.webp)](https://www.freelug.org/IMG/jpg/ml-01_grand_.jpg)
+[![](/media/archive/2021/3be0a721d23da0d067433ced.webp)](/media/archive/2021/original-19468b4b891022f98093ace7.webp)
 
 * * *
 
 **E02 - Aurélien L. - L’attaque du Falcon**
 
-[![](/media/archive/2021/b11fb89efe02678a324addb2.webp)](https://www.freelug.org/IMG/jpg/al-01_grand_.jpg)
+[![](/media/archive/2021/b11fb89efe02678a324addb2.webp)](/media/archive/2021/original-8797c91ec23cb360e4a475e2.webp)
 
 * * *
 
 **E03 - Issac C. - Stormtrooper dans la ciboulette**
 
-[![](/media/archive/2021/ac8e441f5b3e8b7dd9dabd3d.webp)](https://www.freelug.org/IMG/jpg/ic-01_grand_.jpg)
+[![](/media/archive/2021/ac8e441f5b3e8b7dd9dabd3d.webp)](/media/archive/2021/original-b20aae22effc283874a78baa.webp)
 
 * * *
 
 **E04 - Élie C. - Stormtrooper faisant du toboggan**
 
-[![](/media/archive/2021/bf2eb30040a682b1a533eef2.webp)](https://www.freelug.org/IMG/jpg/ec-01_grand_.jpg)
+[![](/media/archive/2021/bf2eb30040a682b1a533eef2.webp)](/media/archive/2021/original-74edc5d1d25afcb3b10b9215.webp)
 
 * * *
 
@@ -61,67 +61,67 @@ Maintenant place aux adultes. Les 11 photos sont présentées dans l’ordre de 
 **A-01 - Xavier D - Le Denrée passe du côté obscur de la force !**  
 Paroles dans la bulle : « Dans la soupe aux Choux le Jet d’Ail tu balanceras ! »
 
-[![](/media/archive/2021/060fa86d7b953fc79b49ab8b.webp)](https://www.freelug.org/IMG/jpg/xd-01_grand_-2.jpg)
+[![](/media/archive/2021/060fa86d7b953fc79b49ab8b.webp)](/media/archive/2021/original-ebc7824725a060260f8a2b27.webp)
 
 * * *
 
 **A-02 - Stéphane B. - Trooper lost on Mars**
 
-[![](/media/archive/2021/404a4c71191906db5aad8c59.webp)](https://www.freelug.org/IMG/jpg/sb-01_grand_.jpg)
+[![](/media/archive/2021/404a4c71191906db5aad8c59.webp)](/media/archive/2021/original-ea9150aef035e37b276b58e4.webp)
 
 * * *
 
 **A-03 - Rémi L. - Attaque du câlin baveux**
 
-[![](/media/archive/2021/bf9b36e3afd9db37f5033b28.webp)](https://www.freelug.org/IMG/jpg/rl-01_grand_-4.jpg)
+[![](/media/archive/2021/bf9b36e3afd9db37f5033b28.webp)](/media/archive/2021/original-c00cc0d6b73f5a48cbcb3af0.webp)
 
 * * *
 
 **A04 - Mathieu W. - Ils sont où ces droïdes ?**
 
-[![](/media/archive/2021/5db1f63b84daea4682f55493.webp)](https://www.freelug.org/IMG/jpg/mw-01_grand_.jpg)
+[![](/media/archive/2021/5db1f63b84daea4682f55493.webp)](/media/archive/2021/original-57d1b5ab76bd59a40b335010.webp)
 
 * * *
 
 **A05 - Jérôme T. - I’m a poor lomesome stormtrooper....**
 
-[![](/media/archive/2021/3e6e84ebe4b0560e388532ad.webp)](https://www.freelug.org/IMG/jpg/jt-01-3.jpg)
+[![](/media/archive/2021/3e6e84ebe4b0560e388532ad.webp)](/media/archive/2021/original-45ba42b3a1ba2587520cd3e8.webp)
 
 * * *
 
 **A06 - Pierre C. - Un p’tit café pour viser juste !**
 
-[![](/media/archive/2021/c6e0db7981a4829493aa566d.webp)](https://www.freelug.org/IMG/jpg/pc-01_grand_.jpg)
+[![](/media/archive/2021/c6e0db7981a4829493aa566d.webp)](/media/archive/2021/original-d9f9fbf95b691f2de178ab18.webp)
 
 * * *
 
 **A07 - Charles F. - Seul sur le sable...**
 
-[![](/media/archive/2021/aa49e3ff77b8e0ad6fd8f32d.webp)](https://www.freelug.org/IMG/jpg/cf-01_grand_-4.jpg)
+[![](/media/archive/2021/aa49e3ff77b8e0ad6fd8f32d.webp)](/media/archive/2021/original-ba32895363ebc1ae93b8c7a6.webp)
 
 * * *
 
 **A08 - Coralie G. - Lâche-le, ou je tire !**
 
-[![](/media/archive/2021/cf892952625f31d714a2e61c.webp)](https://www.freelug.org/IMG/jpg/cg-01_grand_-2.jpg)
+[![](/media/archive/2021/cf892952625f31d714a2e61c.webp)](/media/archive/2021/original-273d36f893843e98e1382d28.webp)
 
 * * *
 
 **A09 - Emilie G. - En embuscade**
 
-[![](/media/archive/2021/1b91dbe3f6f09384ce3d1224.webp)](https://www.freelug.org/IMG/jpg/eg-01.jpg)
+[![](/media/archive/2021/1b91dbe3f6f09384ce3d1224.webp)](/media/archive/2021/original-13d5ffc94c90ca5fd86a5386.webp)
 
 * * *
 
 **A10 - Amine R. - Lost in the rock**
 
-[![](/media/archive/2021/1b3f860b8fccec607a3e10fa.jpg)](https://www.freelug.org/IMG/jpg/ar-01.jpg)
+[![](/media/archive/2021/1b3f860b8fccec607a3e10fa.jpg)](/media/archive/2021/original-65f65f85ed8a5641e186d152.webp)
 
 * * *
 
 **A11 - Nicolas W. - Un stormtrooper de l’Avent dans un arbre de Noël**
 
-[![](/media/archive/2021/ae7e8fe0b0b47afa1249c00d.webp)](https://www.freelug.org/IMG/jpg/nw-01_grand_-2.jpg)
+[![](/media/archive/2021/ae7e8fe0b0b47afa1249c00d.webp)](/media/archive/2021/original-f752c2f94069e7f64a9a58c1.webp)
 
 * * *
 
@@ -180,7 +180,7 @@ Le premier numéro dans l’ordre d’apparition du tirage qui sera annoncé ser
 
 Edit du 14/05/2021 :
 
-[![](/media/archive/2021/cfb85ea934581743ed9b6793.webp)](https://www.freelug.org/IMG/jpg/resultat_tirage.jpg)
+[![](/media/archive/2021/cfb85ea934581743ed9b6793.webp)](/media/archive/2021/original-2f748c57f597244ed8b0dd13.webp)
 
 C’est donc :  
 **\- A07 - Charles F. qui remporte le set SW Ref 75258 – Anakin’s Podracer – 20th Anniversary Edition  

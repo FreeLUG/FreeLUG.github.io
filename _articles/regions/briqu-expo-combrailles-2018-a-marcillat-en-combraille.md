@@ -36,7 +36,7 @@ Pour la seconde édition de la Briqu’Expo Combrailles ([revoir les photos de l
 
 La salle était disposée de la façon suivante :
 
-[![](/media/archive/2019/1aa1f30ef80ceabfd6cd34d4.png)](https://www.freelug.org/IMG/png/be-combrailles2018v3.png)
+[![](/media/archive/2019/1aa1f30ef80ceabfd6cd34d4.png)](/media/archive/2019/original-5ca91ae0bad9405b5f7f4081.png)
 
 **Plan de la salle BE-Combrailles 2018**
 
@@ -50,7 +50,7 @@ Avec 20 exposant-e-s qui étaient tou-te-s adhérent-e-s FreeLUG.
 
 Nous avons construit un réseau sur place, en apportant chacun sa partie, selon un plan préparé à l’avance.
 
-[![](/media/archive/2019/95a28bfa3be4e1fcd818d76a.png)](https://www.freelug.org/IMG/png/be-combrailles2018-dccv1.png)
+[![](/media/archive/2019/95a28bfa3be4e1fcd818d76a.png)](/media/archive/2019/original-0709ff9bb7727ae7de67451d.png)
 
 **Plan du diorama DCC**
 
@@ -61,7 +61,7 @@ Philippe Label
 Ce plan a été réalisé grâce au super logiciel [BlueBrick](https://bluebrick.lswproject.com/) développé par Alban, un autre adhérent FreeLUG... que des bons, je vous dis !  
 Nous avions une zone de fret, une gare de triage et de voyageurs (Philippe), un quartier d’affaire (Erik et Pierre) avec des gratte-ciels et une zone de ville représentée à l’échelle micro (Daniela et Sylvain).
 
-[![](/media/archive/2019/2c75221eab3c44f6a7b50cdf.png)](https://www.freelug.org/IMG/png/img_1703low.png)
+[![](/media/archive/2019/2c75221eab3c44f6a7b50cdf.png)](/media/archive/2019/original-d1cba5265e798c03dd9de638.png)
 
 **La zone de triage et la gare de voyageurs en pleine action.**
 
@@ -71,7 +71,7 @@ François Svoboda
 
 La zone de triage et la gare de voyageurs en pleine action.
 
-[![](/media/archive/2019/b3a72b9f96e32898ea30bd00.png)](https://www.freelug.org/IMG/png/img_1713low.png)
+[![](/media/archive/2019/b3a72b9f96e32898ea30bd00.png)](/media/archive/2019/original-e2204ca66fdb99f02bca1f0b.png)
 
 **Le quartier d’affaire et ses immeubles imposants.**
 

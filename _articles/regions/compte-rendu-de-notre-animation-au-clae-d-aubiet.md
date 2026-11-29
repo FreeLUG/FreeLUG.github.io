@@ -18,7 +18,7 @@ Notre contact est Joël, le président de l’association "Aubiet Modélisme". C
 A notre arrivée en fin de matinée, nous avons été accueilli par Joël et par l’équipe du CLAE.  
 Nous avons expliqué le matériel et nous avons préparé la salle.
 
-[![](/media/archive/2019/f96e46a84d3a4d468014d2ff.webp)](https://www.freelug.org/IMG/jpg/img_3454.jpg)
+[![](/media/archive/2019/f96e46a84d3a4d468014d2ff.webp)](/media/archive/2019/original-08a7f1599a04ca514d838526.webp)
 
 **Jeunes constructeurs**
 
@@ -28,7 +28,7 @@ A 14h, nous démarrons l’atelier avec comme bâtisseurs 19 enfants entre 7 et 
 
 Les briques "Minecraft" ont toujours autant de succès, en particulier les couleurs trans-blue et trans-green. (ceci est un message subliminal pour que LEGO augmente un peu la dotation de FreeLUG).
 
-[![](/media/archive/2019/bed1c349c9a0cce8a22d500f.webp)](https://www.freelug.org/IMG/jpg/img_3469.jpg)
+[![](/media/archive/2019/bed1c349c9a0cce8a22d500f.webp)](/media/archive/2019/original-69ad3da6ecb661789634b5e5.webp)
 
 **Quelques réalisations**
 

@@ -25,7 +25,7 @@ Voilà tout de même les valeurs principales :
 -   Nombre de minifigs : 2
 -   Temps de montage : un peu plus d’une heure
 
-[![](/media/archive/2020/0a663d9973a9a23350ebb913.webp)](https://www.freelug.org/IMG/jpg/photo_3_-5.jpg)
+[![](/media/archive/2020/0a663d9973a9a23350ebb913.webp)](/media/archive/2020/original-3c7fd569abe430e52009220d.webp)
 
 A la firme LEGO, on aime bien transporter les hélicoptères à toutes les échelles. Cela permet de faire un ensemble un peu exceptionnel très jouable. Je dis un peu car il faut le ramener à la taille LEGO, c’est-à-dire un peu réduite par rapport à ce que devrait réellement être un tel ensemble. Sauf peut-être pour le Model Team 5590.
 
@@ -37,11 +37,11 @@ Ce nouvel ensemble est plus puissant puisque l’hélicoptère à transporter es
 
 Pour se faire on a un tracteur routier de conception différente de ceux que l’on croise régulièrement sur nos routes. Le châssis est une configuration 6X4. La cabine est protégée par un imposant pare-buffle et un grand pare-choc en porte à faux avant. La technique de construction est intéressante. Elle est aussi prolongée d’un bloc moteur imposant muni de deux pots d’échappement vertical. J’en ai juste rajouté 2. Et oui, je ne peux pas m’empêcher de faire des modifications.
 
-[![](/media/archive/2020/88fccdf95d545645f668a522.webp)](https://www.freelug.org/IMG/jpg/photo_7_-5.jpg)
+[![](/media/archive/2020/88fccdf95d545645f668a522.webp)](/media/archive/2020/original-d0041c9978de95cff2f56fd5.webp)
 
 Ce tracteur est magnifique, mais je note tout de même un défaut bizarre. L’arrière est vide. C’est-à-dire que les deux derniers gardes boue ne tiennent rien. Je pense qu’il manque une longueur de pièce, c’est dommage. Les roues sont un peu petites aussi par rapport aux vrais véhicules. Mais c’est une critique habituelle de ma part.
 
-[![](/media/archive/2020/e05767ee439b57175623aa87.webp)](https://www.freelug.org/IMG/jpg/photo_10_-6.jpg)
+[![](/media/archive/2020/e05767ee439b57175623aa87.webp)](/media/archive/2020/original-2cdd6eab2cbfebbf31aef2ef.webp)
 
 Dans cette boîte nous avons un couple de minifigs, avec l’homme aux commande de l’hélicoptère et la dame à la manœuvre du camion. J’aime bien cette mixité des genres que l’on trouve maintenant dans les sets.
 
@@ -51,7 +51,7 @@ L’hélicoptère est très simple de conception, mais sympathique à assembler.
 
 Il se place très bien sur la remorque. C’est très bien prévu.
 
-[![](/media/archive/2020/713063af53704b63e4b51ae4.webp)](https://www.freelug.org/IMG/jpg/photo_16_-2.jpg)
+[![](/media/archive/2020/713063af53704b63e4b51ae4.webp)](/media/archive/2020/original-7fd0c6aabc530487aef19636.webp)
 
 Pour conclusion, c’est vraiment un bel ensemble. Je l’avais mis sur ma liste de souhait dès sa sortie. Tant pis pour tout ce qui ne convient pas. LEGO nous sort tout de même de beaux ensembles avec des parties intéressantes à monter. Par contre, plutôt que de faire des modifications interminables sur le set original, il vaut mieux partir de rien. Mais ce n’est que mon avis.
 

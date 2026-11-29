@@ -22,7 +22,7 @@ Cet article se propose de présenter tous les trains officiels ou proto qui ont 
 
 Chaque train est présenté une seule fois avec son meilleur temps supérieur à 10 Km/h.
 
-Vous pouvez consulter les derniers classements ici : [Le record du monde de vitesse d’un train LEGO : : 29,99 Km/h à Briqu’Expo Diemoz 2015](http://www.freelug.org/spip.php?article2119)
+Vous pouvez consulter les derniers classements ici : [Le record du monde de vitesse d’un train LEGO : : 29,99 Km/h à Briqu’Expo Diemoz 2015](/articles/le-record-du-monde-de-vitesse-d-un-train-lego-29-99-km-h-a-briqu-expo-diemoz-2015/)
 
 ## Les officiels
 
@@ -477,6 +477,6 @@ Fana’briques 2010
 * * *
 
 Articles connexes :  
-[JAC - Trains prototypes pour la LGV](http://www.freelug.org/spip.php?article1232)
+[JAC - Trains prototypes pour la LGV](/articles/trains-prototypes-pour-la-lgv/)
 
-[Règlement V4 : record du monde de vitesse d’un train LEGO](http://www.freelug.org/spip.php?article2091)
+[Règlement V4 : record du monde de vitesse d’un train LEGO](/articles/reglement-v4-record-du-monde-de-vitesse-d-un-train-lego/)

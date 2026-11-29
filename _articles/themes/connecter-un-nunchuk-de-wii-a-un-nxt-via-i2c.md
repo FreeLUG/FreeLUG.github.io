@@ -34,7 +34,7 @@ Suite à une visite sur les forums nxtasy à la recherche d’idées de capteurs
 
 Ouvrir délicatement le nunchuk, puis sortir le noyau (aussi appelé PCB), réserver la coque.
 
-[![](/media/archive/2009/cde38a643cd5d8f0ab9740a9.webp)](https://www.freelug.org/IMG/jpg/Nunchuck_top.jpg)
+[![](/media/archive/2009/cde38a643cd5d8f0ab9740a9.webp)](/media/archive/2009/original-ba96ae107dd38e68095aed23.webp)
 
 Dessouder les résistances sms R1 et R2, délicatement, avec une panne fine, en forçant légèrement sur le coté, une fois la deuxième soudure fondue.
 
@@ -44,7 +44,7 @@ Dessouder les résistances sms R1 et R2, délicatement, avec une panne fine, en 
 
 Si vous avez les ingrédients nécessaires pour faire un câble dédié (pour rappel : 1 connecteur mâle NXT, du câble RJ12 et une pince modifiée), alors dessoudez carrément le connecteur noir et réservez le câble blanc (avec le connecteur de la Wiimote).
 
-[![](/media/archive/2009/b3c40c76dfae95870e33d892.webp)](https://www.freelug.org/IMG/jpg/Nunchuck_btm.jpg)
+[![](/media/archive/2009/b3c40c76dfae95870e33d892.webp)](/media/archive/2009/original-ac93612979a19edbee5a2188.webp)
 
 Effectuez le montage des résistances de 33k et de la diode, puis soudez les brins du câble RJ12.
 

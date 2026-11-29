@@ -4,8 +4,8 @@ title: "Comment adhérer à l’association FreeLUG"
 source_id: 76
 permalink: "/articles/comment-adherer-a-l-association-freelug/"
 source_url: "https://freelug.org/spip.php?article76"
-published_at: "2026-11-28T08:23:58Z"
-authors: [ "Erik \"brickerik\" Amzallag", "Jean-Louis \"JLB\" Bergamo" ]
+published_at: "2026-11-29T11:56:16Z"
+authors: [ "Erik \"brickerik\" Amzallag", "Jean-Louis \"JLB\" Bergamo", "Laurent Ellerbach" ]
 description: "Faire partie de l’association FreeLUG vous intéresse ? Voici la
   manière de nous rejoindre officiellement."
 section: "/association/adhesion/"
@@ -47,7 +47,7 @@ Prévoyez quelques jours pour le traitement de votre cotisation.
 _1\. Pourquoi devenir membre de l’association FreeLUG ?_
 
 Être membre de l’association FreeLUG vous permet de :  
-**–** être inscrit aux listes privées des membres de l’association (annonce de promotions en magasin, vente/échange de sets et discussions diverses) ;  
+**–** accéder aux espaces réservés aux adhérents sur le [forum de l’association](https://forum.freelug.org/) (annonces de promotions, vente/échange de sets et discussions diverses) ;  
 **–** bénéficier des promotions négociées par l’association ;  
 **–** participer à des expositions avec l’association ;  
 **–** participer à des rencontres entre passionnés ;  
@@ -59,7 +59,7 @@ _2\. À quoi sert la cotisation ?_
 Cette cotisation sert à faire vivre l’association. Concrètement, elle permet de financer, par exemple :  
 **–** la location de salle pour la rencontre estivale ;  
 **–** du matériel d’exposition ;  
-**–** l’hébergement du site web et des listes de diffusion ;  
+**–** l’hébergement du site web, du forum et des outils de communication de l’association ;  
 **–** l’assurance ;  
 **–** des frais divers (courriers postaux, etc.).
 

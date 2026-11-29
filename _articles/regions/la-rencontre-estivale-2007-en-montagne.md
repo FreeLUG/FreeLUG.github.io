@@ -29,7 +29,7 @@ Cette année, c’est Jérôme "JAC" et Annie qui avaient pris en main l’organ
 
 Un paysage magnifique (l’Auvergne), un endroit calme et reposant (la forêt d’altitude), de la convivialité (des spécialités locales), du beau temps (mais pas chaud à l’excès non plus) et une organisation de main de maître : tout ce qui fait une REF réussie.
 
-[![](/media/archive/2007/8a3b7b36dc7105c0872c4da6.webp)](https://www.freelug.org/IMG/jpg/P7140017.jpg)
+[![](/media/archive/2007/8a3b7b36dc7105c0872c4da6.webp)](/media/archive/2007/original-bcfcadddcfb0e7b0c70682db.webp)
 
 **Convivialité : A table**
 
@@ -43,7 +43,7 @@ Des rencontres sympas :
 **–** des modifieurs acharnés équipés de cutters et de colles ;  
 **–** et plein d’autres avec leurs petites balles.
 
-[![](/media/archive/2007/75c05cac6a3c681d9981b829.webp)](https://www.freelug.org/IMG/jpg/P7140081.jpg)
+[![](/media/archive/2007/75c05cac6a3c681d9981b829.webp)](/media/archive/2007/original-876518b594cd64bd6b3a5288.webp)
 
 **Philo et le GBB**
 
@@ -53,7 +53,7 @@ Philo concentré sur un spybotics récalcitrant
 
 **–** des MOCs tous plus enthousiasmant les uns que les autres : beaucoup de trains mais aussi de la ville, du GBB, de la mosaïque, j’en oublie...
 
-[![](/media/archive/2007/062b2eeac632bb8b73c64672.webp)](https://www.freelug.org/IMG/jpg/P7140059.jpg)
+[![](/media/archive/2007/062b2eeac632bb8b73c64672.webp)](/media/archive/2007/original-c562db24a73686615c8f9858.webp)
 
 **Diorama par Luca**
 
@@ -85,7 +85,7 @@ Erik a quant à lui proposé un cours de géométrie le dimanche matin pour réa
 
 Le top départ de la REF fut donné dès le vendredi 13 juillet au soir où 13 participants (nous ne sommes pas superstitieux à FreeLUG) se retrouvèrent sur le bord du lac de St Rémy-sur-Durolle pour partager un kebab en attendant le feu d’artifice.
 
-[![](/media/archive/2007/64247c821b1e6b9d949ce974.webp)](https://www.freelug.org/IMG/jpg/KEBAB1.jpg)
+[![](/media/archive/2007/64247c821b1e6b9d949ce974.webp)](/media/archive/2007/original-f5a38a5d51f682f49fb684e6.webp)
 
 Le samedi soir, un barbecue était offert aux participants. Presque tous étaient présents pour cet instant de partage.
 
@@ -97,7 +97,7 @@ Le midi, un buffet froid préparé avec grand soin par Annie nous permettait de 
 
 La rencontre avait été annoncée dans le journal La Montagne, et un petit encart précisait que le public était le bienvenu le dimanche après-midi. Plus de quarante visiteurs se sont déplacés dans la salle des fêtes reculée de Pitelet.
 
-[![](/media/archive/2007/1d6ece31f77fc03bcaebe472.webp)](https://www.freelug.org/IMG/jpg/P7150029.jpg)
+[![](/media/archive/2007/1d6ece31f77fc03bcaebe472.webp)](/media/archive/2007/original-0f59029170edddcdc4771012.webp)
 
 **Jérôme dans le journal !**
 
@@ -124,20 +124,20 @@ Johan remporte le nouveau camion poubelle.
 _Atelier de modification des rails_  
 Samedi matin, Xavier notre bricoleur de LEGO proposait un atelier de modification de rails.
 
-[![](/media/archive/2007/4dcdfd22778ae5ed154df20b.webp)](https://www.freelug.org/IMG/jpg/P7140040.jpg)
+[![](/media/archive/2007/4dcdfd22778ae5ed154df20b.webp)](/media/archive/2007/original-388badda6bf5afb9ff884e86.webp)
 
 **Atelier Mod Rails**
 
 _Illumination de la Tour Eiffel_  
 Luca avait amené sa Tour Eiffel aux couleurs de l’Italie. En ce 14 juillet, quoi de plus normal que de proposer une animation autour de la Tour Eiffel ! Erik équipa la tour de deux douzaines de lampes 9V et programma rapidement sur ordinateur le scintillement de la tour pour quelques secondes de spectacle le samedi soir.
 
-[![](/media/archive/2007/f3ef9bd7f35b0ce04adbbc96.webp)](https://www.freelug.org/IMG/jpg/from_Xavier_124.jpg)
+[![](/media/archive/2007/f3ef9bd7f35b0ce04adbbc96.webp)](/media/archive/2007/original-30d12815360e43672c1c1985.webp)
 
 **La Tour Eiffel illuminée**
 
 Dimanche ce fût le tour de plusieurs personnes de construire la seconde Tour Eiffel.
 
-[![](/media/archive/2007/1f226347b7c9969a8dad6faf.webp)](https://www.freelug.org/IMG/jpg/P7150009.jpg)
+[![](/media/archive/2007/1f226347b7c9969a8dad6faf.webp)](/media/archive/2007/original-052a01788fa8b980eeef7d58.webp)
 
 **Construction de la Tour Eiffel Tower**
 

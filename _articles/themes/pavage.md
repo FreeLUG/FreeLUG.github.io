@@ -181,6 +181,6 @@ Sylvain "wagaboonga" me fait part d’un exemple très intéressant de pavage en
 
 [^1]: Les jumpers sont des plaques de taille 1x2 et 2x2, ne présentant qu’un seul tenon centré - elles permettent ainsi d’effectuer des décalages d’un demi-tenon
 
-[^2]: Pour plus d’information sur le SNIR, consultez [cet article](http://www.freelug.org/spip.php?article1438)
+[^2]: Pour plus d’information sur le SNIR, consultez [cet article](/articles/le-guide-non-officiel-des-techniques-avancees-de-construction-lego/)
 
-[^3]: Je vous encourage aussi à étudier les [pavages mosaïques](http://www.freelug.org/spip.php?article1505) de Katie Walker
+[^3]: Je vous encourage aussi à étudier les [pavages mosaïques](/articles/les-mosaiques-cheese-slope/) de Katie Walker

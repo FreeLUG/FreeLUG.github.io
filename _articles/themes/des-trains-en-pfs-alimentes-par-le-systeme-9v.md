@@ -14,7 +14,7 @@ Voici une des solutions possibles pour continuer à faire rouler nos trains sur 
 
 Pour changer, je ne vais pas exposer ici le moyen de faire fonctionner un train de cette manière. Mais je vais vous présenter cet article sous la forme d’un interview, grâce à la participation de Yann qui s’est trouvé une passion pour tout ce qui peut rouler sur les rails depuis peu. Du coup, lui vient la question de savoir quel système choisir...
 
-**–** Cher tonton Jac63, je t’écris ces quelques mots afin de profiter de ton expérience sur les trains et notamment sur les [prototypes](https://www.freelug.org/spip.php?article1232) pour la [LGV](/articles/construction-de-la-lgv-v-2/).
+**–** Cher tonton Jac63, je t’écris ces quelques mots afin de profiter de ton expérience sur les trains et notamment sur les [prototypes](/articles/trains-prototypes-pour-la-lgv/) pour la [LGV](/articles/construction-de-la-lgv-v-2/).
 
 -   Bon finalement, je vais laisser tonton parce que c’est rigolo. Par contre, je vais écrire la solution pour l’alimentation, mais rien ne filtrera sur les protos, non mais !
 

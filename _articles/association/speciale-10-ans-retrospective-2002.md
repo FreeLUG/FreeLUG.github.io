@@ -23,7 +23,7 @@ Le nom FreeLUG s’inscrit dans la lignée des différents LUGs qui sont alors c
 
 En août 2002, Gilles propose sur la liste lego-construction de se retrouver chez lui pour un barbecue, et surtout pour enfin faire connaissance des personnes avec qui on dialogue depuis, pour certains, plusieurs années sur internet.
 
-[![](/media/archive/2013/c811667a3a3ddce523bc7d1b.webp)](https://www.freelug.org/IMG/jpg/P8250005.jpg)
+[![](/media/archive/2013/c811667a3a3ddce523bc7d1b.webp)](/media/archive/2013/original-6bfb81891251584de1fcf26b.webp)
 
 **Pascal en pleine enchère sur ebay**
 

@@ -13,11 +13,11 @@ source_url: "https://www.freelug.org/spip.php?article163"
 
 Voici une baliste dont se servent les Uruk hai pour attaquer la forteresse du Gouffre de Helm. Elles tirent de gros grappin qui servent ensuite à monter d’immenses échelles pour assaillir le bastion.
 
-[![](/media/archive/2003/862b739d46d03a2828a87306.webp)](https://www.freelug.org/IMG/jpg/baliste01.jpg)
+[![](/media/archive/2003/862b739d46d03a2828a87306.webp)](/media/archive/2003/original-5e9d203d12db3f48b0f67dda.webp)
 
 **Baliste-01**
 
-[![](/media/archive/2003/43f81740cbcf6392645b5e8c.webp)](https://www.freelug.org/IMG/jpg/baliste02.jpg)
+[![](/media/archive/2003/43f81740cbcf6392645b5e8c.webp)](/media/archive/2003/original-b882c82b9f68f05fafb4ba05.webp)
 
 **Baliste-02**
 

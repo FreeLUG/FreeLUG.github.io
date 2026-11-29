@@ -21,7 +21,7 @@ Prenons les problèmes dans l’ordre !
 
 Pour un feu tricolore, il y a... 3 couleurs :-) ; du rouge, du vert et du orange. On a donc le choix de prendre trois leds de couleur différente ou des leds RVB pouvant faire 16 millions de couleurs différentes.
 
-[![](/media/archive/2020/c998f0907b0fa7b94521233c.webp)](https://www.freelug.org/IMG/jpg/led_5mm_2types.jpg)
+[![](/media/archive/2020/c998f0907b0fa7b94521233c.webp)](/media/archive/2020/original-f635c6e5f8c98ec08e6846b5.webp)
 
 Du type de leds choisi va dépendre la commande à mettre en place. Ce choix est donc important car le design du feu peut être assez impacté.
 
@@ -51,7 +51,7 @@ Câblages des leds
 
 Pour le design, c’est très subjectif selon les personnes. Voici quelques premiers essais :
 
-[![](/media/archive/2020/aaa13becfef931124b68e3dc.webp)](https://www.freelug.org/IMG/jpg/refuok.jpg)
+[![](/media/archive/2020/aaa13becfef931124b68e3dc.webp)](/media/archive/2020/original-cf4de666330dc20dcb18715d.webp)
 
 Quelques différentes versions des feux
 
@@ -66,13 +66,13 @@ Ils ont tous été rejetés pour différentes raisons. En vrac :
 -   fixation tête-support pas assez solide ;
 -   et j’en oublie forcement...
 
-[![](/media/archive/2020/d4669e8ff2af2dcd7ff8c271.webp)](https://www.freelug.org/IMG/jpg/refu01.jpg)
+[![](/media/archive/2020/d4669e8ff2af2dcd7ff8c271.webp)](/media/archive/2020/original-7fd2d577fc8dacc89ad089ea.webp)
 
 ## La version retenue
 
 Après tous ces essais, et bien d’autres, j’ai retenu la version ci-dessous pour mes feux.
 
-[![](/media/archive/2020/d7f186e8ead53b1379f96a9f.webp)](https://www.freelug.org/IMG/jpg/rendu01.jpg)
+[![](/media/archive/2020/d7f186e8ead53b1379f96a9f.webp)](/media/archive/2020/original-6ca26597bf1f77847e4da4a9.webp)
 
 Coté fonctionnel : Leds 5mm ; Mini circuit imprimé pour l’alimentation et la mise en série des datas ; Taille de l’ensemble assez modeste (taille d’une plate 1\*3 et c’est important pour la suite).
 
@@ -87,11 +87,11 @@ Les leds rentrent maintenant parfaitement dans les tubes qui servent de support.
 
 Pour gagner l’épaisseur du circuit imprimé, j’ai coupé l’intérieur d’une [plate 2\*4 Technic](https://www.bricklink.com/v2/catalog/catalogitem.page?P=3709b#T=C) en me guidant avec une plate 1\*3 (la taille de mon circuit imprimé vous vous souvenez ?)
 
-[![](/media/archive/2020/a213b752a48111bca04e35ac.webp)](https://www.freelug.org/IMG/jpg/decoupe03.jpg)
+[![](/media/archive/2020/a213b752a48111bca04e35ac.webp)](/media/archive/2020/original-08ef3c5b88bc8c5e1ed1181b.webp)
 
 Pour la fixation avec le support j’ai utilisé une [machine à laver](https://www.freelug.org/IMG/pdf/DicoFranglaisAFOL.pdf) et une [Plate, Modified 2 x 2 with Groove and 1 Stud in Center](https://www.bricklink.com/v2/catalog/catalogitem.page?P=87580#T=C) percée au centre du tenon pour faire passer le fils.
 
-[![](/media/archive/2020/97b5953d27b5f1ef949eee63.webp)](https://www.freelug.org/IMG/jpg/tete02.jpg)
+[![](/media/archive/2020/97b5953d27b5f1ef949eee63.webp)](/media/archive/2020/original-b8e63c65d4bce641297dc7a5.webp)
 
 Une fois l’assemblage terminé, il reste à allumer les leds de la bonne couleur et dans le bon ordre.
 
@@ -99,11 +99,11 @@ Une fois l’assemblage terminé, il reste à allumer les leds de la bonne coule
 
 Pour réaliser l’adressage des leds correctement, j’ai utilisé un microcontrôleur Arduino Uno pour faire la mise au point du programme et j’ai ensuite miniaturisé le tout avec un Attiny 85 (il reste encore un peu du boulot mais le confinement actuel ne me permet pas l’accès à certaines machines :-( )
 
-[![](/media/archive/2020/c2be0477ac6f6fc4974637aa.webp)](https://www.freelug.org/IMG/jpg/arduino01.jpg)
+[![](/media/archive/2020/c2be0477ac6f6fc4974637aa.webp)](/media/archive/2020/original-48ec234c03ca5026d0ee1fcd.webp)
 
 platine de prototypage arduino UNO
 
-[![](/media/archive/2020/8f0a894de00ebfda0cd8c71b.webp)](https://www.freelug.org/IMG/jpg/ci02.jpg)
+[![](/media/archive/2020/8f0a894de00ebfda0cd8c71b.webp)](/media/archive/2020/original-a8be500c0fdfeedf680fb8e7.webp)
 
 En programmant j’étais accompagné par ma fille aînée qui s’entraînait au code sur l’ordinateur à coté du mien et elle ne se gêne pas pour me faire une réflexion quand je lui demande son avis, je cite :  
 \- « Mais papa ! Les feux ! Au carrefour ! Ils peuvent avoir 2 modes de fonctionnements. Soit normal soit orange clignotant ! »  
@@ -115,17 +115,17 @@ Et me voila à modifier mon programme, ajouter un bouton pour passer d’un mode
 
 Lorsque tout est validé on passe à la phase de mise en place. J’ai mes 4 feux, il faut juste réaliser un carrefour (en [snot](https://www.freelug.org/IMG/pdf/DicoFranglaisAFOL.pdf) c’est plus joli)
 
-[![](/media/archive/2020/55cf3bb2f03460881b05882c.webp)](https://www.freelug.org/IMG/jpg/carefour01.jpg)
+[![](/media/archive/2020/55cf3bb2f03460881b05882c.webp)](/media/archive/2020/original-55fdc9818ed55a92d8e692d5.webp)
 
-[![](/media/archive/2020/5417d8cb4bfda7f56eb4ea21.webp)](https://www.freelug.org/IMG/jpg/carefour02.jpg)
+[![](/media/archive/2020/5417d8cb4bfda7f56eb4ea21.webp)](/media/archive/2020/original-19aa0f4348e9cfdab2b831df.webp)
 
 et le résultat final !
 
-[![](/media/archive/2020/e6d70c179786b32c81c1e54f.webp)](https://www.freelug.org/IMG/jpg/final01.jpg)
+[![](/media/archive/2020/e6d70c179786b32c81c1e54f.webp)](/media/archive/2020/original-68785762dca385592ee3d046.webp)
 
-[![](/media/archive/2020/e5891a9dce095a93ff4909e8.webp)](https://www.freelug.org/IMG/jpg/final02.jpg)
+[![](/media/archive/2020/e5891a9dce095a93ff4909e8.webp)](/media/archive/2020/original-c4959835e73d1accf0d01cc3.webp)
 
-[![](/media/archive/2020/f3f2bc750ddfcd50b6f6e041.webp)](https://www.freelug.org/IMG/jpg/final03.jpg)
+[![](/media/archive/2020/f3f2bc750ddfcd50b6f6e041.webp)](/media/archive/2020/original-aab966bdd58dde7567f89808.webp)
 
 Pour finir rien de mieux qu’un petit film pour vraiment apprécier le résultat.
 

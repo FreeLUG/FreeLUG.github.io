@@ -29,7 +29,7 @@ Les premiers clients entrent donc dans le magasin, et comme le rayon LEGO est si
 
 Une vue d’ensemble
 
-[![](/media/archive/2009/9f73fa45469c03f592193daa.webp)](https://www.freelug.org/IMG/jpg/mine.jpg)
+[![](/media/archive/2009/9f73fa45469c03f592193daa.webp)](/media/archive/2009/original-3feceb0d8bba0519097654ac.webp)
 
 Les wagonnets à fond dans les virages relevés.
 
@@ -49,7 +49,7 @@ Pour un peu plus de relief, trois objets volants identifiés sont suspendus au d
 
 Mayday !!!
 
-[![](/media/archive/2009/7202ef1a9e357c9fd1902bb6.webp)](https://www.freelug.org/IMG/jpg/dsc_3374.jpg)
+[![](/media/archive/2009/7202ef1a9e357c9fd1902bb6.webp)](/media/archive/2009/original-183e272345d9c9efcc5290bf.webp)
 
 C’est un grand pas pour le Minifig...
 

@@ -23,23 +23,23 @@ Jetons un œil sur le premier des deux, la référence 75195.
 
 Dans la gamme Star Wars, les sets Microfighters sont les seuls à ne pas arborer de bandeau en haut de la boîte, avec d’un côté le logo LEGO® et celui de STAR WARS et de l’autre le portrait d’un personnage de la saga - en fait 3 pour cette vague 2018 avec Rey, Finn et Poe. Malgré le relooking de certaines gammes, l’emballage ne change pas, même si le volume de la boîte a largement doublé en passant de 1 à 2 vaisseaux à l’intérieur. En même temps, toute en longueur, le visuel aurait certainement été écrasé si un bandeau supplémentaire était venu s’ajouter.
 
-[![](/media/archive/2018/33ca48263fea504a1fab7fa6.webp)](https://www.freelug.org/IMG/jpg/75195_Ski_Speeder_vs_First_Order_Walker_Microfighters_001.jpg)
+[![](/media/archive/2018/33ca48263fea504a1fab7fa6.webp)](/media/archive/2018/original-3fbf4fbf0c8f4ec076f3e381.webp)
 
 La place gagnée permet ainsi de présenter les deux vaisseaux dans une mise en scène dynamique, avec un visuel de fond rappelant forcément la scène finale de l’épisode VIII, la bataille sur la planète de sel, Crait. Les vaisseaux semblent vraiment de belle taille.  
 Les deux minifigs présentes dans le set sont également présentées sur la face avant.
 
-[![](/media/archive/2018/00ea314a2de6513f79b7365c.webp)](https://www.freelug.org/IMG/jpg/75195_Ski_Speeder_vs_First_Order_Walker_Microfighters_002.jpg)
+[![](/media/archive/2018/00ea314a2de6513f79b7365c.webp)](/media/archive/2018/original-5ce0ddfdf49b91965b33a856.webp)
 
 La face arrière nous présente la jouabilité du set, avec les stud shooters intégrés sur chaque vaisseau, mais également un petit (qui a dit ridicule ?) élément de décor censé représenter la ligne de défense de la Résistance.  
 En partie basse, les 4 sets de cette série 5 sont présentés.
 
 A l’intérieur, deux notices et deux sachets.
 
-[![](/media/archive/2018/c7862d6b04edc1cf2edaea9c.webp)](https://www.freelug.org/IMG/jpg/75195_Ski_Speeder_vs_First_Order_Walker_Microfighters_003.jpg)
+[![](/media/archive/2018/c7862d6b04edc1cf2edaea9c.webp)](/media/archive/2018/original-da7d7c588d566547b7b18387.webp)
 
 Pour le coup, c’est plutôt bien pensé, ça permet à deux enfants de monter chacun son vaisseau.
 
-[![](/media/archive/2018/c3cfe5a7d4baa2ca487e113f.webp)](https://www.freelug.org/IMG/jpg/75195_Ski_Speeder_vs_First_Order_Walker_Microfighters_004.jpg)
+[![](/media/archive/2018/c3cfe5a7d4baa2ca487e113f.webp)](/media/archive/2018/original-10cb7f7d6bc7f9269387ac1e.webp)
 
 Le contenu du sachet qui va permettre de monter le Ski Speeder
 
@@ -47,11 +47,11 @@ Le contenu du sachet qui va permettre de monter le Ski Speeder
 
 Et celui qui va permettre de construire le Walker du 1er Ordre
 
-[![](/media/archive/2018/1185563662163c7473caad82.webp)](https://www.freelug.org/IMG/jpg/75195_Ski_Speeder_vs_First_Order_Walker_Microfighters_006.jpg)
+[![](/media/archive/2018/1185563662163c7473caad82.webp)](/media/archive/2018/original-59a99c78351e39b0124c73b1.webp)
 
-[![](/media/archive/2018/38653200985c1241114ab4fa.webp)](https://www.freelug.org/IMG/jpg/75195_Ski_Speeder_vs_First_Order_Walker_Microfighters_009.jpg)
+[![](/media/archive/2018/38653200985c1241114ab4fa.webp)](/media/archive/2018/original-e735e27ceb2e2f42ead1da04.webp)
 
-[![](/media/archive/2018/d8233839be845780e5cffc5b.webp)](https://www.freelug.org/IMG/jpg/75195_Ski_Speeder_vs_First_Order_Walker_Microfighters_007.jpg)
+[![](/media/archive/2018/d8233839be845780e5cffc5b.webp)](/media/archive/2018/original-2d72333e47c29ece0b6e5abc.webp)
 
 ![](/media/archive/2018/b031304618c1d546ac79f623.webp)
 
@@ -76,7 +76,7 @@ Belle sérigraphie sur les écouteurs du casque et sur le dessus.
 
 _Le pilote du walker Texas Rang.... du 1er Ordre_
 
-[![](/media/archive/2018/134a20744bb4ac15fda7eff2.webp)](https://www.freelug.org/IMG/jpg/75195_Ski_Speeder_vs_First_Order_Walker_Microfighters_013.jpg)
+[![](/media/archive/2018/134a20744bb4ac15fda7eff2.webp)](/media/archive/2018/original-8ad43a284de9db0a9331fcff.webp)
 
 **Le pilote du walker Texas Rang.... du 1er Ordre**
 

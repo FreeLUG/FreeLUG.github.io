@@ -71,7 +71,7 @@ En conclusion, un bon week-end marqué par les grands sourires et regards ébahi
 
 Et surtout, un grand merci et bravo à Philippe, pour son accueil, la gestion des exposants, la réalisation du plan...
 
-[![](/media/archive/2014/6d00bc393433be159062e5a7.webp)](https://www.freelug.org/IMG/jpg/IMG_20140830_110732.jpg)
+[![](/media/archive/2014/6d00bc393433be159062e5a7.webp)](/media/archive/2014/original-c9a94abba0bd75b4389ae7f3.webp)
 
 **Timivox**
 

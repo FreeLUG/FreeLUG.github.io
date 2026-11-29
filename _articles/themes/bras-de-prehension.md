@@ -12,7 +12,7 @@ source_url: "https://www.freelug.org/spip.php?article1241"
 
 Le petit compresseur, dont j’ai laissé accès à la notice, est le système qui assure l’arrivée d’air comprimé sur mon engin.
 
-[![](/media/archive/2010/1054d924d83f19873c19d2c7.webp)](https://www.freelug.org/IMG/jpg/01.jpg)
+[![](/media/archive/2010/1054d924d83f19873c19d2c7.webp)](/media/archive/2010/original-5b106a1ea9d2be7d63895b0c.webp)
 
 **bras**
 

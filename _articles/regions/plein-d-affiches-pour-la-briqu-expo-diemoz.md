@@ -12,7 +12,7 @@ source_id: 1691
 source_url: "https://www.freelug.org/spip.php?article1691"
 ---
 
-Il y a plus d’un an, après un petit Barbecue organisé dans la région Lyonnaise, la décision a été prise de choisir le thème des Super Héros pour la première BRIQU’Expo de la région. L’article concernant le Barbecue est accessible [ici](http://freelug.org/spip.php?article1509).
+Il y a plus d’un an, après un petit Barbecue organisé dans la région Lyonnaise, la décision a été prise de choisir le thème des Super Héros pour la première BRIQU’Expo de la région. L’article concernant le Barbecue est accessible [ici](/articles/barbecue-ete-2012-diemoz-isere/).
 
 La première affiche a été rapidement réalisée afin de communiquer au plus tôt. Une affiche qui bien sûr rappelle le thème principal de l’exposition, avec deux héros emblématiques : **Superman** et **Batman**  !
 
@@ -22,7 +22,7 @@ La première affiche a été rapidement réalisée afin de communiquer au plus t
 
 Première affiche officielle
 
-En octobre dernier, lors d’un RestoLEGO organisé à Lyon, nous avions mis en place un petit concours. Il fallait réaliser une petite scène. La plus belle serait récompensée entre autre en apparaissant sur la seconde affiche ! L’aticle consacré à cette soirée est accessible [ici](http://freelug.org/spip.php?article1576).
+En octobre dernier, lors d’un RestoLEGO organisé à Lyon, nous avions mis en place un petit concours. Il fallait réaliser une petite scène. La plus belle serait récompensée entre autre en apparaissant sur la seconde affiche ! L’aticle consacré à cette soirée est accessible [ici](/articles/restolego-du-30-novembre-sur-lyon/).
 
 La première variante de l’affiche a donc été réalisée d’après le MOC de Laurent, mettant en scène une fois encore **Superman**, mais dans une situation pour le moins comique.
 

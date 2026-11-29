@@ -36,7 +36,7 @@ Une très belle automotrice (Denis)
 
 Une grue radiocommandée remarquée (Philippe) :
 
-[![](/media/archive/2004/837a26aa2d804a1ff7c02f5b.webp)](https://www.freelug.org/IMG/jpg/gruefrog.jpg)
+[![](/media/archive/2004/837a26aa2d804a1ff7c02f5b.webp)](/media/archive/2004/original-76f0cd8ec14c7adab9c59399.webp)
 
 Une motrice rutilante par Loys :
 

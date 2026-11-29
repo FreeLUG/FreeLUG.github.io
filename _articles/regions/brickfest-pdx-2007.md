@@ -14,7 +14,7 @@ Quelques 187 Afols se sont réunis à Oregon Convention Center pour participer a
 
 Le Brickfest s’est déroulé du 30 mars 2007 au 1er avril au Oregon Convention Center.
 
-[![](/media/archive/2007/50560474093588245a3906aa.webp)](https://www.freelug.org/IMG/jpg/BF06.jpg)
+[![](/media/archive/2007/50560474093588245a3906aa.webp)](/media/archive/2007/original-7c1b5812ad69db7895eb595b.webp)
 
 **Oregon Convention Center**
 
@@ -23,7 +23,7 @@ Cette année encore, plein de choses au programme, le vendredi matin a été con
 Le premier concours de la matinée était axé robotique.  
 Le but était d’amasser le plus d’oeufs (en chocolat) et de les faire sortir de la zone, les angles étaient plus valorisés que les cotés de la piste puisque plus difficiles à atteindre.
 
-[![](/media/archive/2007/d58255bb469eac56b4082045.webp)](https://www.freelug.org/IMG/jpg/BF01.jpg)
+[![](/media/archive/2007/d58255bb469eac56b4082045.webp)](/media/archive/2007/original-dd07800f44e5829fe4e1c900.webp)
 
 **Coucours de Pâques**
 
@@ -32,21 +32,21 @@ Le robot doit ramasser le plus d’oeufs en chocolat
 Sans même avoir le temps de grignoter quelque chose un autre concours a suivi, il s’agit là de construire un petit modèle Racer sans ouvrir le sac.  
 Les meilleurs ont mis moins de 15 minutes pour parvenir à assembler le modèle.
 
-[![](/media/archive/2007/dc4283e442db96d1425bc4b7.webp)](https://www.freelug.org/IMG/jpg/BF02.jpg)
+[![](/media/archive/2007/dc4283e442db96d1425bc4b7.webp)](/media/archive/2007/original-efb0bd28ff15c701aec628a1.webp)
 
-[![](/media/archive/2007/e081445877caae74b379fdab.webp)](https://www.freelug.org/IMG/jpg/BF03.jpg)
+[![](/media/archive/2007/e081445877caae74b379fdab.webp)](/media/archive/2007/original-0aeefaf03ab90b121eeacccc.webp)
 
 **Le modèle une fois fini**
 
 Pendant ce temps se tenaient des discussions dans les salles de réunions mises à disposition, les sujets toujours aussi intéressants que Ldraw, LPUB, les techniques du SNOT, Mindstorm, l’évolution du gris et bien sûr le Train.
 
-[![](/media/archive/2007/283c486664e0d129ad6e90fe.webp)](https://www.freelug.org/IMG/jpg/BF07.jpg)
+[![](/media/archive/2007/283c486664e0d129ad6e90fe.webp)](/media/archive/2007/original-ae4db319f597036de409b110.webp)
 
 **Une présentation très très trains**
 
 Un peu plus tard dans l’après midi Larry Pieniazek a animé une vente aux enchères, on pouvait y trouver un "Spirit of St Louis" encore dans la boite, des briques couleur Or, des plaques de bases 48x48 jaunes et rouges, les sachets de pièces argentées, et beaucoup d’autres choses exotiques comme les Mini SW vendus exclusivement au Japon.
 
-[![](/media/archive/2007/1185eb4dc20f3d15e3ef3734.webp)](https://www.freelug.org/IMG/jpg/BF05.jpg)
+[![](/media/archive/2007/1185eb4dc20f3d15e3ef3734.webp)](/media/archive/2007/original-27fc5450f80fc47dc9fe624b.webp)
 
 **Des boîtes très rares venues du Japon**
 
@@ -63,25 +63,25 @@ Le magasin offrait des rabais très importants et a ouvert spécialement de 10 h
 
 Le Samedi la journée a commencé par le concours de Mosaïques, 25 plaques 48x48 composaient la mosaïque, les plus rapides ont quand même mis deux bonnes heures pour achever les 2304 tenons, chacun ayant des techniques différentes pour terminer sa plaque.
 
-[![](/media/archive/2007/40333632afae9fb5b46af266.webp)](https://www.freelug.org/IMG/jpg/BF09.jpg)
+[![](/media/archive/2007/40333632afae9fb5b46af266.webp)](/media/archive/2007/original-ce94829f76063a6a7f82bb8c.webp)
 
 **Concours de mosaique**
 
-[![](/media/archive/2007/347047666f71d22622c0e4fc.webp)](https://www.freelug.org/IMG/jpg/BF13.jpg)
+[![](/media/archive/2007/347047666f71d22622c0e4fc.webp)](/media/archive/2007/original-35cf87889955faf10a81bddf.webp)
 
-[![](/media/archive/2007/1dba1ec1de34005233624d87.webp)](https://www.freelug.org/IMG/jpg/BF14.jpg)
+[![](/media/archive/2007/1dba1ec1de34005233624d87.webp)](/media/archive/2007/original-e0100efa2fbad7cb09d40fec.webp)
 
 **La mosaïque une fois terminée**
 
 Un peu après le déjeuner nous avons pu assister à un combat de sumos sur une base NXT. 10 sumos uniquement assemblés avec la boite de NXT s’affrontaient. A noter que ce sont les deux plus jeunes qui ont gagné le concours. A la fin de l’épreuve tous les sumos furent mis sur la piste pour un ultime combat.
 
-[![](/media/archive/2007/662e568b2a49d2548de61ed7.webp)](https://www.freelug.org/IMG/jpg/BF12.jpg)
+[![](/media/archive/2007/662e568b2a49d2548de61ed7.webp)](/media/archive/2007/original-eedd1b4a60da456b605b866e.webp)
 
 Dans l’après midi une réunion très attendue par les fans de trains : la présentation de la boite LEGO Hobby Train, par leur créateurs.  
 Une longue séance de questions réponses s’en est suivie.  
 Les participants se sont vus à la fin de la réunion offrir le poster officiel dédicacé.
 
-[![](/media/archive/2007/93c41e8f30829241cb204e76.webp)](https://www.freelug.org/IMG/jpg/BF10.jpg)
+[![](/media/archive/2007/93c41e8f30829241cb204e76.webp)](/media/archive/2007/original-e83b47721d380bd9a4480ccd.webp)
 
 **Les créateurs du "Hobby Train"**
 
@@ -92,32 +92,32 @@ Tout les candidats disposaient d’un vrac de briques très basique, les constru
 
 La journée de dimanche était consacrée au public. Mille cinq cent visiteurs sont venus admirer les créations, acheter quelques vieux sets ou trouver la brique qui leur manque.
 
-[![](/media/archive/2007/7267bafb71d5b560ffbf9431.webp)](https://www.freelug.org/IMG/jpg/BF16.jpg)
+[![](/media/archive/2007/7267bafb71d5b560ffbf9431.webp)](/media/archive/2007/original-8eee7a6e3d67b6940c244072.webp)
 
 La journée la plus bruyante s’est terminée par (encore) une remise de prix et la cérémonie de clôture.
 
-[![](/media/archive/2007/b87f5a6b3a71a715d298cbf3.webp)](https://www.freelug.org/IMG/jpg/BF15.jpg)
+[![](/media/archive/2007/b87f5a6b3a71a715d298cbf3.webp)](/media/archive/2007/original-e9c00c69ff794901e061b525.webp)
 
 **Une manifestation très écourtée par les forces de l’ordre**
 
 Une manifestation très écourtée par les forces de l’ordre
 
-[![](/media/archive/2007/9c214f23c56dfbd3f3884d8d.webp)](https://www.freelug.org/IMG/jpg/BF18.jpg)
+[![](/media/archive/2007/9c214f23c56dfbd3f3884d8d.webp)](/media/archive/2007/original-587a633db71280eeb00943e8.webp)
 
 **Une table très Space**
 
-[![](/media/archive/2007/16b8fb98679451b21a97cb21.webp)](https://www.freelug.org/IMG/jpg/BF19.jpg)
+[![](/media/archive/2007/16b8fb98679451b21a97cb21.webp)](/media/archive/2007/original-fcbae7349d9bb22d17ee3d77.webp)
 
 **Le café Corneeeeeeeeeeeeeeeeeeeeeeer**
 
 En conclusion, ce sont 3 jours intenses qui ne laissent pas indifférent, c’est l’occasion de discuter, de voir de très près tout les détails des différents MOCs et aussi l’occasion d’apprécier des thèmes variés comme l’espace, les châteaux ou les Bionicles.
 
-[![](/media/archive/2007/b665939ce237ae7741ea8340.webp)](https://www.freelug.org/IMG/jpg/BF04.jpg)
+[![](/media/archive/2007/b665939ce237ae7741ea8340.webp)](/media/archive/2007/original-49ad4fe42f3e6427927868fc.webp)
 
 **Une belle région médiévale**
 
-[![](/media/archive/2007/71b3b5894852a1c575a8e445.webp)](https://www.freelug.org/IMG/jpg/BF11.jpg)
+[![](/media/archive/2007/71b3b5894852a1c575a8e445.webp)](/media/archive/2007/original-0a232089bbbed24e84cbb19e.webp)
 
-[![](/media/archive/2007/325970c797acb55e27cec15e.webp)](https://www.freelug.org/IMG/jpg/BF20.jpg)
+[![](/media/archive/2007/325970c797acb55e27cec15e.webp)](/media/archive/2007/original-d4bef1e7825bc815e7103a5c.webp)
 
 **La journée publique**

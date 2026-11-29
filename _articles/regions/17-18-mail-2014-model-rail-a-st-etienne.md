@@ -128,12 +128,12 @@ Pierre L s’est donc lancé dans la coordination et l’organisation des module
 
 Coté train et record, le WE a été palpitant. Des centaines de run ont été fait et des dizaines de crash (beaucoup pas volontaire) ont animés ces deux jours d’expos.
 
-[![](/media/archive/2014/ab84701ef3f975d6c02ca5e9.webp)](https://www.freelug.org/IMG/jpg/CrFinal_01.jpg)
+[![](/media/archive/2014/ab84701ef3f975d6c02ca5e9.webp)](/media/archive/2014/original-d54afc3628fe6e66a3addd11.webp)
 
 Finalement, aucun record n’a été battu (sauf celui de la bonne humeur) mais il s’en est fallu d’un cheveux. Dans la catégorie officielle cdhd atteint 24,98 Km/h pour un record à battre de 25,59 Km/h. Pour la catégorie proto, cdhd atteint 29,19 Km/h pour un record à battre à 29,81 Km/h.  
 Ce sera donc pour la prochaine fois.
 
-[Tous les résultats ici](http://freelug.org/spip.php?article1885)
+[Tous les résultats ici](/articles/le-record-du-monde-de-vitesse-d-un-train-lego-06-2014/)
 
 cdhd.
 

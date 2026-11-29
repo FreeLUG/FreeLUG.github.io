@@ -14,7 +14,7 @@ BrickPirate fête ses 10 ans ! Voilà une belle occasion d’interviewer toute 
 
 [BrickPirate](http://www.brickpirate.net/forum/phpBB3/index.php) est **LE** forum généraliste consacré à la brique danoise. Tout AFOL qui se respecte connait forcément cette mine d’informations : MOCs, techniques de constructions, news, depuis des années, une petite équipe de passionnés (et bénévoles) font vivre ce lieu virtuel de rencontre où chacun vient partager ses créations, avis, et discuter de manière plus générale avec les autres passionnés.
 
-[![](/media/archive/2016/6161866cbd7066a7de759576.webp)](https://www.freelug.org/IMG/jpg/banniere_Brickpirate.jpg)
+[![](/media/archive/2016/6161866cbd7066a7de759576.webp)](/media/archive/2016/original-1a38a1b9fe10b2452e217b2b.webp)
 
 **Bannière 10 ans BrickPirate**
 
@@ -143,7 +143,7 @@ Note : L’interview a été "enregistrée" sur la période Juin/Juillet 2016.
 -   \[Stephle59\] C’est amusant que vous posiez la question, car justement j’ai mis en avant notre [boutique](http://www.comboutique.com/fr/shop/brickpirate) _via_ cet [article sur la frontpage](http://www.brickpirate.net/site/actualites/la-boutique-en-ligne-brickpirate/).  
     Effectivement, comme tu le dis Gwenju, Ar Sparfel gérait cette partie de main de maître. Maintenant qu’il est parti pour d’autres horizons, c’est plus compliqué à gérer. Néanmoins notre [boutique](http://www.comboutique.com/fr/shop/brickpirate) existe et elle propose de nombreux articles à l’effigie du forum : t-Shirts, sweats, mugs, sacoches, sac à dos, et même des sous-vêtements.
 
-[![](/media/archive/2016/f7027f4478b6f5068fc11cc2.webp)](https://www.freelug.org/IMG/jpg/Articles_boutique.jpg)
+[![](/media/archive/2016/f7027f4478b6f5068fc11cc2.webp)](/media/archive/2016/original-d166b4519b7105b0b4ba9b2a.webp)
 
 **Quelques articles disponibles sur la boutique**
 
@@ -234,7 +234,7 @@ Si c’est une création, pourriez-vous me faire une photo ?**
 
 **Athanor-paris**
 
-[![](/media/archive/2016/b3450c4fa5c5d7e089706790.webp)](https://www.freelug.org/IMG/jpg/Mocs_de_Boudelaine_et_Gzu.jpg)
+[![](/media/archive/2016/b3450c4fa5c5d7e089706790.webp)](/media/archive/2016/original-3776d9e0295c8fe752e11989.webp)
 
 **Mocs de Boudelaine et Gzu**
 

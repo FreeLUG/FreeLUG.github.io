@@ -36,7 +36,7 @@ Le montage de notre diorama s’est déroulé dans le calme comme sait si bien l
 
 Il y avait bien longtemps que je n’avais pas sorti ce matériel (quelques années), et le plaisir fut intact au moment de jouer avec les différentes rames et les aiguillages télécommandés. Le plaisir aussi de ressortir des rames complètes, conçues pour leur homogénéité et le résultat visuel final. Cela m’a donné envie de recommencer, et je pense bien que la prochaine exposition à Orléans en novembre va voir du DCC sur les tables...
 
-[![](/media/archive/2016/f0c2f324567d973b607f533d.webp)](https://www.freelug.org/IMG/jpg/IMG_20160409_175604.jpg)
+[![](/media/archive/2016/f0c2f324567d973b607f533d.webp)](/media/archive/2016/original-1dc0150061ba10999df6ea8c.webp)
 
 Le public s’est montré très respectueux des dioramas et c’est un plaisir de pouvoir exposer avec un minimum de barrières et des visiteurs adultes et surtout enfants qui savent ne pas céder à la tentation de toucher à tout. Rien n’est collé sur les tables et même sans penser à mal, les briques volent facilement en morceaux, sans parler des collisions de trains provoquées par des exposants à l’esprit joueur, n’est-ce pas Jac ? :)
 
@@ -52,16 +52,16 @@ Eh bien, ils étaient déjà là, nos amis bénévoles et passionné(e)s de LEGO
 
 Le Kris m’avait commandé 2 gros paquets (dont un qui commence à être un peu connu), du coup j’en ai amené 4...
 
-[![](/media/archive/2016/4fb29d8386bf4496c956cd93.webp)](https://www.freelug.org/IMG/jpg/20160409_Grodedeu.jpg)
+[![](/media/archive/2016/4fb29d8386bf4496c956cd93.webp)](/media/archive/2016/original-ada36ac53252a4833fe5a38c.webp)
 
-[![](/media/archive/2016/13644fca80ef489f27d3cae6.webp)](https://www.freelug.org/IMG/jpg/20160409_DST_02.jpg)
+[![](/media/archive/2016/13644fca80ef489f27d3cae6.webp)](/media/archive/2016/original-badfedf7157fd7327effd482.webp)
 
 Bah, je suis comme ça : j’ai du mal à choisir entre mes jouets... ;-)  
 Mais alors, du coup : premier arrivé, dernier parti ! Mais ça valait la peine.
 
 J’ai passé un excellent week-end avec toutes et tous. De nouvelles têtes et d’autres, comment dire, moins nouvelles... ;-)
 
-[![](/media/archive/2016/28b8a099d609cfbe08dc2ca8.webp)](https://www.freelug.org/IMG/jpg/20160409_080320.jpg)
+[![](/media/archive/2016/28b8a099d609cfbe08dc2ca8.webp)](/media/archive/2016/original-a43ec1ade3a56fa6a320da39.webp)
 
 Perso, je ne sais pas bien pourquoi précisément, mais j’ai adoré le sol en bois du gymnase. Eh ben voui, ça m’a plu. Idem pour les grandes baies vitrées qui ont permis d’avoir une belle lumière toute la journée.
 
@@ -77,11 +77,11 @@ De fait de mon travail je n’ai pas pu arriver très tôt sur les lieux. Mais j
 
 Ce fut un plaisir de présenter à nouveau mon Millenium modifié. Je me suis rendu compte que ce set reçoit toujours autant de succès. J’ai ressorti aussi de vieilles constructions. Un peu trop vieilles pour certaines mais qui ont tout de même été appréciées. Notez la parabole "New style" du vaisseau !!
 
-[![](/media/archive/2016/5a434e4cd715a77d1f1c91b0.webp)](https://www.freelug.org/IMG/jpg/Photo_37_.jpg)
+[![](/media/archive/2016/5a434e4cd715a77d1f1c91b0.webp)](/media/archive/2016/original-1236cc7edf9c09b9f40d81c6.webp)
 
 Très belle exposition en tout cas avec une bonne ambiance. Merci à tous les organisateurs et un petit plus à Daniela pour la marée de Duplo.
 
-[![](/media/archive/2016/f3e7156604ff6e51b7072055.webp)](https://www.freelug.org/IMG/jpg/Photo_24_.jpg)
+[![](/media/archive/2016/f3e7156604ff6e51b7072055.webp)](/media/archive/2016/original-4359ea8913bd22d2e21faace.webp)
 
 JAC  
 [Ma galerie photos](http://photos.freelug.org/main.php/v/JAC/Exposition/2016/BEMarcillat/)
@@ -91,11 +91,11 @@ JAC
 Pour moi aussi première exposition avec ma fille.  
 Par contre elle aussi a amené ses LEGO :
 
-[![](/media/archive/2016/091026f7226beabd68e183f5.webp)](https://www.freelug.org/IMG/jpg/P1070088.jpg)
+[![](/media/archive/2016/091026f7226beabd68e183f5.webp)](/media/archive/2016/original-ce0246ea4c42555d9484c849.webp)
 
 Le but était de monter vite (et oui on vient de Toulouse). Du coup la partie ville était limitée, en modular il n’y avait que les MOCs.
 
-[![](/media/archive/2016/e18635c8de91dd6c51a66d0f.webp)](https://www.freelug.org/IMG/jpg/20160409_181033.jpg)
+[![](/media/archive/2016/e18635c8de91dd6c51a66d0f.webp)](/media/archive/2016/original-51fbfb1edef3d1957f6857ce.webp)
 
 Pour la grande roue, l’automatisation a eu du mal à démarrer, mais après ça a super bien marché. Au retour j’ai commencé à faire une cabane derrière pour cacher la partie électronique.
 

@@ -80,7 +80,7 @@ Le T-Rex au look de Godzilla vu de face.
 
 Le dinosaure est finalement plus compact qu’attendu : dans le corps de la bête, sont intégrés le boitier à piles, les deux moteurs et le récepteur. La queue n’est pas motorisée et va donc osciller d’un coté à l’autre avec la marche du petit monstre.
 
-[![](/media/archive/2010/ec9bbc7fcc777309bbc5a128.webp)](https://www.freelug.org/IMG/jpg/dino_2.jpg)
+[![](/media/archive/2010/ec9bbc7fcc777309bbc5a128.webp)](/media/archive/2010/original-880674655b28e60ab423dc31.webp)
 
 **Godzilla de profil**
 
@@ -88,7 +88,7 @@ Le T-Rex vu de profil.
 
 Le gros moteur est réservé à la marche qui est reproduite de façon assez réaliste même s’il avance lentement. Afin de le faire marcher, chaque patte est doublée : une à l’intérieur qui s’occupe vraiment de la marche du bipède avec la plante des pieds en caoutchouc et une patte extérieure plus décorative qui suit le mouvement de celle à l’intérieur tout en assurant la stabilité lors de l’avancement avec ses grands pieds.
 
-[![](/media/archive/2010/7591b447e0d91aa028ee987d.webp)](https://www.freelug.org/IMG/jpg/dino_3.jpg)
+[![](/media/archive/2010/7591b447e0d91aa028ee987d.webp)](/media/archive/2010/original-9844d0510d7b2487845a0521.webp)
 
 **Godzilla démembré**
 

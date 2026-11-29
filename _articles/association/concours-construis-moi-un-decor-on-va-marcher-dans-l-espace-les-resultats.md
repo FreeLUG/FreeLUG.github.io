@@ -25,7 +25,7 @@ Il est temps de découvrir les participations du concours "Construis-moi un déc
 
 Bonjour à toutes et à tous,
 
-Vous pouvez retrouver le [règlement de ce concours ici](https://www.freelug.org/spip.php?article3079)
+Vous pouvez retrouver le [règlement de ce concours ici](/articles/construis-moi-un-decor-on-va-marcher-dans-l-espace/)
 
 Tout d’abord, nous tenons à remercier les 9 participants qui nous ont proposé un très joli voyage dans les étoiles.
 
@@ -40,39 +40,39 @@ Sa particularité, offrir une végétation luxuriante dans ses canyons, à l’i
 Fort de cette découverte, une équipe composée de 2 scientifiques, 1 médecin et 1 mécanicienne a été envoyée sur la base Bulka-001 il y a déjà quelques mois. Une nouvelle équipe est en route et prendra la relève prochainement.  
 Il reste encore beaucoup de choses à découvrir sur cette planète...
 
-[![](/media/archive/2021/3d406eb6ce1ff2637115607e.webp)](https://www.freelug.org/IMG/jpg/cl_-_01_grand_.jpg)
+[![](/media/archive/2021/3d406eb6ce1ff2637115607e.webp)](/media/archive/2021/original-5b194420723cb3d6f9215c58.webp)
 
-[![](/media/archive/2021/2de747059cbbc47c66c3f7d3.webp)](https://www.freelug.org/IMG/jpg/cl_-_02_grand_.jpg)
+[![](/media/archive/2021/2de747059cbbc47c66c3f7d3.webp)](/media/archive/2021/original-f040922f317e3382b24924c7.webp)
 
-[![](/media/archive/2021/d543a7be932b560b4da1496b.webp)](https://www.freelug.org/IMG/jpg/cl_-_03_grand_.jpg)
+[![](/media/archive/2021/d543a7be932b560b4da1496b.webp)](/media/archive/2021/original-b7544fbb42d5f93f5d412dfd.webp)
 
-[![](/media/archive/2021/e84112ae10f34104b182e947.webp)](https://www.freelug.org/IMG/jpg/cl_-_04_grand_.jpg)
+[![](/media/archive/2021/e84112ae10f34104b182e947.webp)](/media/archive/2021/original-8f426a983874fb5ca19809af.webp)
 
-[![](/media/archive/2021/e04141c13f70070df1d1c378.webp)](https://www.freelug.org/IMG/jpg/cl_-_05_grand_.jpg)
+[![](/media/archive/2021/e04141c13f70070df1d1c378.webp)](/media/archive/2021/original-9a9d9f3f92fc781d6b4bff07.webp)
 
-[![](/media/archive/2021/1e994501825c9c08d5656d10.webp)](https://www.freelug.org/IMG/jpg/cl_-_06_grand_.jpg)
+[![](/media/archive/2021/1e994501825c9c08d5656d10.webp)](/media/archive/2021/original-3a4ac2b2bc5702e1cac99dee.webp)
 
-[![](/media/archive/2021/7ba9c3a1e8fe7c85e6710ccc.webp)](https://www.freelug.org/IMG/jpg/cl_-_07_grand_.jpg)
+[![](/media/archive/2021/7ba9c3a1e8fe7c85e6710ccc.webp)](/media/archive/2021/original-44474f8c15d7c57511750e03.webp)
 
-[![](/media/archive/2021/64766a8116c9de0e9c5da092.webp)](https://www.freelug.org/IMG/jpg/cl_-_08_grand_.jpg)
+[![](/media/archive/2021/64766a8116c9de0e9c5da092.webp)](/media/archive/2021/original-047c6c2cc5eac810013c2325.webp)
 
 **02 - Jérôme T. - Sous la base le sable et sous le sable....**
 
 L’équipe d’explorateurs est en excursion avec son vaisseau. Elle s’est posée à côté du poste avancé Alpha-33 de la planète Xian-A023, dans le système "Carei". Une fleur a poussé juste devant le laboratoire d’analyse. Il faut absolument prendre quelques photos. C’est vraiment étrange de trouver cela sur cette partie de la planète recouverte de sable très dur et balayée par des vents puissants. Heureusement, aujourd’hui c’est calme, on peut s’amuser avec les Segway, sans faire de dégâts bien sûr. Personne ne se doute de toute la vie qui se trouve dans la grotte, juste en dessous et surtout du puissant arbre qui se permet de traverser la couche de sable...
 
-[![](/media/archive/2021/cb8e340d8ef711eccd830158.webp)](https://www.freelug.org/IMG/jpg/jt-01-2.jpg)
+[![](/media/archive/2021/cb8e340d8ef711eccd830158.webp)](/media/archive/2021/original-f16cc3f1f95488289b6fa768.webp)
 
-[![](/media/archive/2021/4076ee1de7782b7703570b71.webp)](https://www.freelug.org/IMG/jpg/jt-02.jpg)
+[![](/media/archive/2021/4076ee1de7782b7703570b71.webp)](/media/archive/2021/original-6d86f1378b41156313e52096.webp)
 
-[![](/media/archive/2021/aebeabb6a296f0504be2dfdd.webp)](https://www.freelug.org/IMG/jpg/jt-03.jpg)
+[![](/media/archive/2021/aebeabb6a296f0504be2dfdd.webp)](/media/archive/2021/original-30709c43a4ad1056d1832e34.webp)
 
-[![](/media/archive/2021/da09b2487932de9218d7a58c.webp)](https://www.freelug.org/IMG/jpg/jt-04.jpg)
+[![](/media/archive/2021/da09b2487932de9218d7a58c.webp)](/media/archive/2021/original-33e17dfbe3619ec847ef0f4b.webp)
 
-[![](/media/archive/2021/9f191854ab0da5541367477c.webp)](https://www.freelug.org/IMG/jpg/jt-05.jpg)
+[![](/media/archive/2021/9f191854ab0da5541367477c.webp)](/media/archive/2021/original-698858fffc034e503c554f12.webp)
 
-[![](/media/archive/2021/c066cc3e0b4e502c6806c3bb.webp)](https://www.freelug.org/IMG/jpg/jt-06.jpg)
+[![](/media/archive/2021/c066cc3e0b4e502c6806c3bb.webp)](/media/archive/2021/original-f170974df441dace646c6936.webp)
 
-[![](/media/archive/2021/82b2bea75adad1f61dce9862.webp)](https://www.freelug.org/IMG/jpg/jt-07.jpg)
+[![](/media/archive/2021/82b2bea75adad1f61dce9862.webp)](/media/archive/2021/original-66f00def76079e88d5cac8a5.webp)
 
 **03 - Nicolas G. - Space Station-Service**
 
@@ -82,41 +82,41 @@ Le train monorail peut s’arrêter et, à l’aide du pont roulant et son bras 
 N’oubliez pas d’arroser les fleurs dans le bureau... Mais attention, l’accès y est sécurisé par une grande barrière laser et sous surveillance vidéo.  
 Vous ne viendrez plus chez nous par hasard.
 
-[![](/media/archive/2021/c84c681dd54cab441f19ca12.webp)](https://www.freelug.org/IMG/jpg/ng-01_grand_.jpg)
+[![](/media/archive/2021/c84c681dd54cab441f19ca12.webp)](/media/archive/2021/original-c8fc0d0bb18f05fe2d7afd1b.webp)
 
-[![](/media/archive/2021/3e34be67913bfe64a1dac26d.webp)](https://www.freelug.org/IMG/jpg/ng-02_grand_-r90.jpg)
+[![](/media/archive/2021/3e34be67913bfe64a1dac26d.webp)](/media/archive/2021/original-2380a18f31b9c7fc652b1f51.webp)
 
-[![](/media/archive/2021/8d3f27a599df59051b3b356c.webp)](https://www.freelug.org/IMG/jpg/ng-03_grand_.jpg)
+[![](/media/archive/2021/8d3f27a599df59051b3b356c.webp)](/media/archive/2021/original-84fec51575bcddefd5fbea58.webp)
 
-[![](/media/archive/2021/3488130618db25b8d6c80fbe.webp)](https://www.freelug.org/IMG/jpg/ng-04_grand_.jpg)
+[![](/media/archive/2021/3488130618db25b8d6c80fbe.webp)](/media/archive/2021/original-97dde20e0bb2c7053128c971.webp)
 
-[![](/media/archive/2021/d2d397fa08be889e92bd559f.webp)](https://www.freelug.org/IMG/jpg/ng-05_grand_.jpg)
+[![](/media/archive/2021/d2d397fa08be889e92bd559f.webp)](/media/archive/2021/original-53ec6da8648724400aa85fb4.webp)
 
-[![](/media/archive/2021/1406d6fc427dd3136799d0ae.webp)](https://www.freelug.org/IMG/jpg/ng-06_grand_.jpg)
+[![](/media/archive/2021/1406d6fc427dd3136799d0ae.webp)](/media/archive/2021/original-209b65e2b8f55a289d93e1b3.webp)
 
-[![](/media/archive/2021/aa64ddba1194f8412f6d6835.webp)](https://www.freelug.org/IMG/jpg/ng-07_grand_.jpg)
+[![](/media/archive/2021/aa64ddba1194f8412f6d6835.webp)](/media/archive/2021/original-150afd37882ba5cb8f0bb87c.webp)
 
-[![](/media/archive/2021/b2a645292bf052f8c9ef8d57.webp)](https://www.freelug.org/IMG/jpg/ng-8_grand_.jpg)
+[![](/media/archive/2021/b2a645292bf052f8c9ef8d57.webp)](/media/archive/2021/original-6158acae1e26f3abf64f3be7.webp)
 
 **04 - Olivier C. (enfant) - Le laboratoire de la Planète Verte**
 
 Sur la Planète Verte les plantes poussent trèèès vite et une base y a été installée pour étudier la croissance des plantes sur cette planète afin de lutter contre la déforestation sur terre.
 
-[![](/media/archive/2021/a5733c32d723f09425c798ef.webp)](https://www.freelug.org/IMG/jpg/oc-01_grand_.jpg)
+[![](/media/archive/2021/a5733c32d723f09425c798ef.webp)](/media/archive/2021/original-60f88339071a2c30ee442f16.webp)
 
-[![](/media/archive/2021/397b0b0d90453bb752fdd339.webp)](https://www.freelug.org/IMG/jpg/oc-02_grand_.jpg)
+[![](/media/archive/2021/397b0b0d90453bb752fdd339.webp)](/media/archive/2021/original-149cc4715fb269add5abba17.webp)
 
-[![](/media/archive/2021/14d311f380daf1fc4329583b.webp)](https://www.freelug.org/IMG/jpg/oc-03_grand_.jpg)
+[![](/media/archive/2021/14d311f380daf1fc4329583b.webp)](/media/archive/2021/original-d33ea2ca68ecd3c10c49812e.webp)
 
-[![](/media/archive/2021/b539cd8822892f0a9884ab1d.webp)](https://www.freelug.org/IMG/jpg/oc-04_grand_.jpg)
+[![](/media/archive/2021/b539cd8822892f0a9884ab1d.webp)](/media/archive/2021/original-425ba2dc33fd40077273d440.webp)
 
-[![](/media/archive/2021/3294946b57dbb9d12c14e13d.webp)](https://www.freelug.org/IMG/jpg/oc-05_grand_.jpg)
+[![](/media/archive/2021/3294946b57dbb9d12c14e13d.webp)](/media/archive/2021/original-a941fd9750e71bf75a74cf45.webp)
 
-[![](/media/archive/2021/e810cd451347dcb82ab81130.webp)](https://www.freelug.org/IMG/jpg/oc-06_grand_.jpg)
+[![](/media/archive/2021/e810cd451347dcb82ab81130.webp)](/media/archive/2021/original-c347178c519dc0bd8c9962f6.webp)
 
-[![](/media/archive/2021/4e7d9c7ae9a409a65f5d9d3b.webp)](https://www.freelug.org/IMG/jpg/oc-07_grand_.jpg)
+[![](/media/archive/2021/4e7d9c7ae9a409a65f5d9d3b.webp)](/media/archive/2021/original-cb3b532ef727d34c56bdd03b.webp)
 
-[![](/media/archive/2021/53fdb6b2dc001205c28c427b.webp)](https://www.freelug.org/IMG/jpg/oc-08_grand_.jpg)
+[![](/media/archive/2021/53fdb6b2dc001205c28c427b.webp)](/media/archive/2021/original-6624dd78c35276cb13739404.webp)
 
 **05 - Mathieu C. - Green Hope**
 
@@ -126,21 +126,21 @@ Les habitants de cette planète, peu scrupuleux de la nature environnante ont pr
 Le pont de pierre se dirige vers le Futur, les habitants de cette planète ont leur destin en main…  
 Toute ressemblance avec une planète ayant existé est totalement fortuite…
 
-[![](/media/archive/2021/d2997743373966c8be853caf.webp)](https://www.freelug.org/IMG/jpg/mc-01_grand_.jpg)
+[![](/media/archive/2021/d2997743373966c8be853caf.webp)](/media/archive/2021/original-e8dd23e68fc03a52525b5ae0.webp)
 
-[![](/media/archive/2021/b6e14866eac811265940b4b4.webp)](https://www.freelug.org/IMG/jpg/mc-02_grand_.jpg)
+[![](/media/archive/2021/b6e14866eac811265940b4b4.webp)](/media/archive/2021/original-9709c68ab9cfb5345312d5c7.webp)
 
-[![](/media/archive/2021/4b64a76c76f03521eeae9db7.webp)](https://www.freelug.org/IMG/jpg/mc-03_grand_.jpg)
+[![](/media/archive/2021/4b64a76c76f03521eeae9db7.webp)](/media/archive/2021/original-19fb3e41911049ccdf9eb54e.webp)
 
-[![](/media/archive/2021/81d32ccb93f8059a383d40d1.webp)](https://www.freelug.org/IMG/jpg/mc-04_grand_.jpg)
+[![](/media/archive/2021/81d32ccb93f8059a383d40d1.webp)](/media/archive/2021/original-cf7f81e53e53bf1a54b552f1.webp)
 
-[![](/media/archive/2021/3cbee4e7ff15fd6da9cd76f7.webp)](https://www.freelug.org/IMG/jpg/mc-05_grand_.jpg)
+[![](/media/archive/2021/3cbee4e7ff15fd6da9cd76f7.webp)](/media/archive/2021/original-b70d1fb5dd1bd09dbcd6043b.webp)
 
-[![](/media/archive/2021/fa3dad3443ac9630a39e6ef3.webp)](https://www.freelug.org/IMG/jpg/mc-06_grand_.jpg)
+[![](/media/archive/2021/fa3dad3443ac9630a39e6ef3.webp)](/media/archive/2021/original-e3a89d5b6874160e8a68c768.webp)
 
-[![](/media/archive/2021/72b9304830e2a9dea06dec40.webp)](https://www.freelug.org/IMG/jpg/mc-07_grand_.jpg)
+[![](/media/archive/2021/72b9304830e2a9dea06dec40.webp)](/media/archive/2021/original-f3725c33780593d832cae142.webp)
 
-[![](/media/archive/2021/dd0ec5cac2d6e86f7303258d.webp)](https://www.freelug.org/IMG/jpg/mc-08_grand_.jpg)
+[![](/media/archive/2021/dd0ec5cac2d6e86f7303258d.webp)](/media/archive/2021/original-7f72cc8ab2d868becdfdd284.webp)
 
 **06 - Nicolas W. - Planète Océanique Alpison**
 
@@ -152,40 +152,40 @@ Ensuite les matériaux de construction de la base peuvent changer de couleur.
 Ils sont équipés de capteurs reliés à une intelligence artificielle très avancée qui, analysant en temps réel les conditions extérieures, ajuste la couleur des différents éléments afin que la base soit la plus discrète possible (\*toux gênée\* il y a actuellement un dysfonctionnement, ce qui explique les couleurs extravagantes... Le fabricant nous promet une mise à jour rapidement...).  
 Nous espérons, chers investisseurs, vous avoir convaincus de l’intérêt de cette base.
 
-[![](/media/archive/2021/95a7da143bdf633fe09f4a98.webp)](https://www.freelug.org/IMG/jpg/nw-01_grand_.jpg)
+[![](/media/archive/2021/95a7da143bdf633fe09f4a98.webp)](/media/archive/2021/original-e8b8bfdeeb1a108b46b81a45.webp)
 
-[![](/media/archive/2021/232be71f8a70fba8debf42b4.webp)](https://www.freelug.org/IMG/jpg/nw-02_grand_.jpg)
+[![](/media/archive/2021/232be71f8a70fba8debf42b4.webp)](/media/archive/2021/original-3ac6a3a27f2a1635268cc7e5.webp)
 
-[![](/media/archive/2021/5f6e16cbbe36b409eeeb2e2e.webp)](https://www.freelug.org/IMG/jpg/nw-03_grand_.jpg)
+[![](/media/archive/2021/5f6e16cbbe36b409eeeb2e2e.webp)](/media/archive/2021/original-1e29401e7b38f2355ebe8097.webp)
 
-[![](/media/archive/2021/d7142a0c8687be526a9f21cf.webp)](https://www.freelug.org/IMG/jpg/nw-04_grand_.jpg)
+[![](/media/archive/2021/d7142a0c8687be526a9f21cf.webp)](/media/archive/2021/original-4b26b9a0c38a98aab4ffd471.webp)
 
-[![](/media/archive/2021/2c7b8c9a67bdf430ca6f6eeb.webp)](https://www.freelug.org/IMG/jpg/nw-05_grand_.jpg)
+[![](/media/archive/2021/2c7b8c9a67bdf430ca6f6eeb.webp)](/media/archive/2021/original-bf13dc19416807c08cfa4a35.webp)
 
-[![](/media/archive/2021/1c96f39504921697a20d8001.webp)](https://www.freelug.org/IMG/jpg/nw-06_grand_.jpg)
+[![](/media/archive/2021/1c96f39504921697a20d8001.webp)](/media/archive/2021/original-cfc16063fee16fbf6ab8a989.webp)
 
-[![](/media/archive/2021/87cf2826459850463ac80cf7.webp)](https://www.freelug.org/IMG/jpg/nw-07_grand_.jpg)
+[![](/media/archive/2021/87cf2826459850463ac80cf7.webp)](/media/archive/2021/original-955a215d6928fd90e0d2e29a.webp)
 
-[![](/media/archive/2021/a528b16e52c4b0358755a3f9.webp)](https://www.freelug.org/IMG/jpg/nw-08_grand_.jpg)
+[![](/media/archive/2021/a528b16e52c4b0358755a3f9.webp)](/media/archive/2021/original-b259ab67b2343f592bd88d5a.webp)
 
 **07 - Ninon & Ludovic R. - Base ARAMIS - Planète GUILLO 58**
 
 La base de recherche n°2 nommée ARAMIS est implantée sur la planète GUILLO 58.  
 Planète volcanique où quelquefois les coulées de lave viennent lécher les pieds de la base !
 
-[![](/media/archive/2021/cde06daa4cb10df9f57f25e2.webp)](https://www.freelug.org/IMG/jpg/nlr-01_grand_.jpg)
+[![](/media/archive/2021/cde06daa4cb10df9f57f25e2.webp)](/media/archive/2021/original-2e57c1681a1b19984c33e803.webp)
 
-[![](/media/archive/2021/2424d49e0bd0bd6206027f71.webp)](https://www.freelug.org/IMG/jpg/nlr-02_grand_.jpg)
+[![](/media/archive/2021/2424d49e0bd0bd6206027f71.webp)](/media/archive/2021/original-0b09332003a7bb245653ce1d.webp)
 
-[![](/media/archive/2021/9d0137519a519d131bd8d369.webp)](https://www.freelug.org/IMG/jpg/nlr-03_grand_.jpg)
+[![](/media/archive/2021/9d0137519a519d131bd8d369.webp)](/media/archive/2021/original-ee11e58913986effeb9278f0.webp)
 
-[![](/media/archive/2021/54e21679035eb3085fac99fa.webp)](https://www.freelug.org/IMG/jpg/nlr-04_grand_.jpg)
+[![](/media/archive/2021/54e21679035eb3085fac99fa.webp)](/media/archive/2021/original-8bc979a9aa7825c320e5c4b2.webp)
 
-[![](/media/archive/2021/3441884f7aa59bf5a8f374ee.webp)](https://www.freelug.org/IMG/jpg/nlr-05_grand_.jpg)
+[![](/media/archive/2021/3441884f7aa59bf5a8f374ee.webp)](/media/archive/2021/original-efbca4f4029d481977ee5ffa.webp)
 
-[![](/media/archive/2021/e8a3ef1e176bbb27a3d3396c.webp)](https://www.freelug.org/IMG/jpg/nlr-06_grand_.jpg)
+[![](/media/archive/2021/e8a3ef1e176bbb27a3d3396c.webp)](/media/archive/2021/original-ead9b880b096aeb4905f46ef.webp)
 
-[![](/media/archive/2021/f95d52b6aab785ef3fe7d69b.webp)](https://www.freelug.org/IMG/jpg/nlr-07_grand_.jpg)
+[![](/media/archive/2021/f95d52b6aab785ef3fe7d69b.webp)](/media/archive/2021/original-4bc93354f11cbf867bbaa03b.webp)
 
 **Devant la qualité des réalisations proposés, le GFC a décidé également de faire gagner sa navette en plus de sa fusée.**
 
@@ -234,21 +234,21 @@ Vous trouverez sur notre complexe :
 Ce complexe peut accueillir 6 personnes maximum afin de garantir le calme à ses occupants. Chacun aura un lit et 1 tasse assorti à la couleur de son costume.  
 Nous vous souhaitons un excellent séjour !
 
-[![](/media/archive/2021/ace274d70456d1ba369ab57e.webp)](https://www.freelug.org/IMG/jpg/rl-01_grand_-3.jpg)
+[![](/media/archive/2021/ace274d70456d1ba369ab57e.webp)](/media/archive/2021/original-154c0cce8140ed387b7a74ed.webp)
 
-[![](/media/archive/2021/917fb2c5c36c6dfd42696d1b.webp)](https://www.freelug.org/IMG/jpg/rl-02_grand_-2.jpg)
+[![](/media/archive/2021/917fb2c5c36c6dfd42696d1b.webp)](/media/archive/2021/original-e5af1f411d5e75ce63bda046.webp)
 
-[![](/media/archive/2021/4696f5bcb2518cf25fe434e7.webp)](https://www.freelug.org/IMG/jpg/rl-03_grand_.jpg)
+[![](/media/archive/2021/4696f5bcb2518cf25fe434e7.webp)](/media/archive/2021/original-2148009dc7655594ea919e79.webp)
 
-[![](/media/archive/2021/b9900191df7abfc63c0170e9.webp)](https://www.freelug.org/IMG/jpg/rl-04_grand_.jpg)
+[![](/media/archive/2021/b9900191df7abfc63c0170e9.webp)](/media/archive/2021/original-b8aab995c72afbbbaa4d3f88.webp)
 
-[![](/media/archive/2021/f52ccad2b1d485579cfd5069.webp)](https://www.freelug.org/IMG/jpg/rl-05_grand_.jpg)
+[![](/media/archive/2021/f52ccad2b1d485579cfd5069.webp)](/media/archive/2021/original-fa17c3e8e278bb8baff05d03.webp)
 
-[![](/media/archive/2021/1b26868f61e1ffda281586ff.webp)](https://www.freelug.org/IMG/jpg/rl-06_grand_.jpg)
+[![](/media/archive/2021/1b26868f61e1ffda281586ff.webp)](/media/archive/2021/original-6247b0e656bc312589c0776e.webp)
 
-[![](/media/archive/2021/021baa247ffec89f80d8b98c.webp)](https://www.freelug.org/IMG/jpg/rl-07_grand_.jpg)
+[![](/media/archive/2021/021baa247ffec89f80d8b98c.webp)](/media/archive/2021/original-8ec06f5abb5f30db8594e5f3.webp)
 
-[![](/media/archive/2021/764900afb33f52001a4431bd.webp)](https://www.freelug.org/IMG/jpg/rl-08_grand_.jpg)
+[![](/media/archive/2021/764900afb33f52001a4431bd.webp)](/media/archive/2021/original-3dcb321c173feff931d7fe15.webp)
 
 **02 - Julien F - La vie en rose**
 
@@ -265,21 +265,21 @@ La base posée sur pilotis est prévue pour deux agents. Elle se divise en trois
 Bien évidemment, la sortie se fait par un sas, à côté duquel sont rangés les scaphandres.  
 Sur la structure sont disposés les panneaux solaires et les systèmes de télécommunication.
 
-[![](/media/archive/2021/51ccbac4361e55da7052d562.webp)](https://www.freelug.org/IMG/jpg/jf-01_grand_.jpg)
+[![](/media/archive/2021/51ccbac4361e55da7052d562.webp)](/media/archive/2021/original-c5b7f653b83efbb1e81fdd8e.webp)
 
-[![](/media/archive/2021/4c2ef20f6b987aeb9dacc3e6.webp)](https://www.freelug.org/IMG/jpg/jf-02_grand_.jpg)
+[![](/media/archive/2021/4c2ef20f6b987aeb9dacc3e6.webp)](/media/archive/2021/original-8ce072cc0c4f1aadcd52aab7.webp)
 
-[![](/media/archive/2021/4f69e16ca707fd8dc5b534e0.webp)](https://www.freelug.org/IMG/jpg/jf-03_grand_.jpg)
+[![](/media/archive/2021/4f69e16ca707fd8dc5b534e0.webp)](/media/archive/2021/original-530f35ab448c5e6244ebe3df.webp)
 
-[![](/media/archive/2021/46aaa4f5db86592122f63af3.webp)](https://www.freelug.org/IMG/jpg/jf-04_grand_.jpg)
+[![](/media/archive/2021/46aaa4f5db86592122f63af3.webp)](/media/archive/2021/original-fc16a5d54ce3a124d925baba.webp)
 
-[![](/media/archive/2021/08bf1794998b4775913d38d6.webp)](https://www.freelug.org/IMG/jpg/jf-05_grand_.jpg)
+[![](/media/archive/2021/08bf1794998b4775913d38d6.webp)](/media/archive/2021/original-85b9cdaaa5102eb0881fabf8.webp)
 
-[![](/media/archive/2021/fee0fe494e92559110d76937.webp)](https://www.freelug.org/IMG/jpg/jf-06_grand_.jpg)
+[![](/media/archive/2021/fee0fe494e92559110d76937.webp)](/media/archive/2021/original-6a6f52b799c595bdc3b400d8.webp)
 
-[![](/media/archive/2021/2b556b99175f97cab9cd1571.webp)](https://www.freelug.org/IMG/jpg/jf-07_grand_.jpg)
+[![](/media/archive/2021/2b556b99175f97cab9cd1571.webp)](/media/archive/2021/original-04de91f54e1f2339441231a8.webp)
 
-[![](/media/archive/2021/b89866037617d6784c82cc70.webp)](https://www.freelug.org/IMG/jpg/jf-08_grand_.jpg)
+[![](/media/archive/2021/b89866037617d6784c82cc70.webp)](/media/archive/2021/original-8bed22317c83099d0654ea21.webp)
 
 L’heureux gagnant de ce concours est **01 - Rémi L - Classix XXI Exploration Base** qui remporte le set LEGO **Ref 60230 - People Pack - Space Research and Development**
 

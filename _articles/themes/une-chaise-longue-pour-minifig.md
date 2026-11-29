@@ -21,4 +21,4 @@ J’ai donc décidé de réduire la longueur des montants à 6 tenons (au lieu d
 
 Mais trève de bavardage ! voici la notice :
 
-[![](/media/archive/2004/2b6f0cf53da548096da3c676.webp)](https://www.freelug.org/IMG/jpg/deckchair.jpg)
+[![](/media/archive/2004/2b6f0cf53da548096da3c676.webp)](/media/archive/2004/original-afec2411b04daaf3057cdf9a.webp)

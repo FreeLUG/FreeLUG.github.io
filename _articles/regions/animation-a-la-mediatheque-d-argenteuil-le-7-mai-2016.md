@@ -21,13 +21,13 @@ Après installation d’une table, de chaises et d’un tapis, nous avons prépa
 
 Les participants sont arrivés petit à petit, et tous se sont mis à construire l’un des deux projets, ou à faire une construction personnelle sur la table pour certains. Certains adultes ont construit des morceaux pour aider à la pyramide ou la tour.
 
-[![](/media/archive/2016/e43c8a46603965a744b2acc2.webp)](https://www.freelug.org/IMG/jpg/PART_1465041048693_mms_img66954131.jpg)
+[![](/media/archive/2016/e43c8a46603965a744b2acc2.webp)](/media/archive/2016/original-ebd9f7db728b6a17fbf0027f.webp)
 
 Après une heure et demie, la tour était terminée, et une partie de la pyramide bien entamée, mais nous étions à court de briques ! Incroyable comme 10000 pièces disparaissent si facilement !
 
-[![](/media/archive/2016/91d7a7733a7b737566ae36d7.webp)](https://www.freelug.org/IMG/jpg/PART_1465040989368_mms_img351229259.jpg)
+[![](/media/archive/2016/91d7a7733a7b737566ae36d7.webp)](/media/archive/2016/original-8719e78b7fe62ebb1a23614a.webp)
 
-[![](/media/archive/2016/b6a1ea37ffcdc4dcc9ff1c64.webp)](https://www.freelug.org/IMG/jpg/PART_1465040989437_mms_img541807979.jpg)
+[![](/media/archive/2016/b6a1ea37ffcdc4dcc9ff1c64.webp)](/media/archive/2016/original-02dea3077db7f098785bed16.webp)
 
 Après quelques photos nous nous sommes livrés avec délectation aux joies de la destruction des constructions.
 

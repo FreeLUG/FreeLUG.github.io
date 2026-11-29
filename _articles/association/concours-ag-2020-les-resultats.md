@@ -30,7 +30,7 @@ Voici donc les résultats :
 En première position, le jury a plébiscité la création de Gabin qui nous a présenté un théâtre de Guignol de toute beauté avec, petit +, des marionnettes animées.  
 Il remporte donc le set **LEGO Marvel 76129 : Spiderman et l’attaque d’Hydro-Man**.
 
-[![](/media/archive/2020/c151f587600b2016fe4ea7e8.webp)](https://www.freelug.org/IMG/jpg/004-3.jpg)
+[![](/media/archive/2020/c151f587600b2016fe4ea7e8.webp)](/media/archive/2020/original-9ec550fdb844456e44741167.webp)
 
 En deuxième position, nous avons la place Bellecour en version minimaliste de Jules que nous applaudissons également.  
 Il remporte le set **LEGO Creator 31044 : Les animaux du parc**.
@@ -51,13 +51,13 @@ Il gagne donc le set **LEGO Architecture 21029 : Le Palais de Buckingham**.
 
 _Première place :_
 
-[![](/media/archive/2020/77e3de0dab3012d613d0069c.webp)](https://www.freelug.org/IMG/jpg/005-4.jpg)
+[![](/media/archive/2020/77e3de0dab3012d613d0069c.webp)](/media/archive/2020/original-e2201a81c3e0ae5218a357a9.webp)
 
-[![](/media/archive/2020/71aa242f6f7d2fa20101a0d9.webp)](https://www.freelug.org/IMG/jpg/003-3.jpg)
+[![](/media/archive/2020/71aa242f6f7d2fa20101a0d9.webp)](/media/archive/2020/original-c9d343082f5dc55fc32557a6.webp)
 
-[![](/media/archive/2020/9e0908a1172926a7f2c8b4ab.webp)](https://www.freelug.org/IMG/jpg/001-5.jpg)
+[![](/media/archive/2020/9e0908a1172926a7f2c8b4ab.webp)](/media/archive/2020/original-cb921d5b3a8c4ce1982b32b6.webp)
 
-[![](/media/archive/2020/67295180156807d934b03991.webp)](https://www.freelug.org/IMG/jpg/002-5.jpg)
+[![](/media/archive/2020/67295180156807d934b03991.webp)](/media/archive/2020/original-beb03e3949acb895728204fd.webp)
 
 Nous félicitons également Wilfried R. (MoC n°3 sur les photos), Bénédicte G. (MoC n°5), Nicolas G. (MoC n°6), Mathieu C. (MoC n°7) et Didier E. (MoC n°8).
 

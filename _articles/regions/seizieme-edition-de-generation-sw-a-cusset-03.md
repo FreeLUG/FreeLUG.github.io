@@ -60,14 +60,14 @@ _PierroLego_
 
 Pour cette édition de Génération Star-Wars et Science-fiction, j’ai voulu me lancer dans le diorama zombies dans le style de "Walking Dead" (pour ceux qui connaissent la série télé ou le comics).
 
-[![](/media/archive/2014/ffcac9513583065f3c9a6c04.webp)](https://www.freelug.org/IMG/jpg/Cusset_1.jpg)
+[![](/media/archive/2014/ffcac9513583065f3c9a6c04.webp)](/media/archive/2014/original-8d401209ed8f8fffab920315.webp)
 
 **Brains !**
 
 J’ai donc pour l’occasion recyclé mon diorama rallye pour en faire un morceau de campagne infecté par les morts-vivants et ou de braves survivants essayant de s’en sortir comme ils peuvent, quelques militaires et une bande de braconniers venant compléter les figurines.  
 J’y ai aussi intégré la maison hantée LEGO pour ajouter du lugubre au décor.
 
-[![](/media/archive/2014/8b38c8bfa38ce319a53f8a01.webp)](https://www.freelug.org/IMG/jpg/Cusset_2.jpg)
+[![](/media/archive/2014/8b38c8bfa38ce319a53f8a01.webp)](/media/archive/2014/original-f4a938193f7645382da5e64f.webp)
 
 **Vue d’ensemble de mon diorama**
 

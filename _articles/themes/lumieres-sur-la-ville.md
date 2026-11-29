@@ -17,7 +17,7 @@ Pour cet article, je vais d’abord vous lister les fournitures nécessaires et 
 
 _A l’attention de nos plus jeunes lecteurs : faites vous accompagner par un adulte._
 
-[![](/media/archive/2022/3bed65747edb3a1200f859d0.webp)](https://www.freelug.org/IMG/jpg/img_0677.jpg)
+[![](/media/archive/2022/3bed65747edb3a1200f859d0.webp)](/media/archive/2022/original-8cbdb8af9dc032be82cf2315.webp)
 
 ## 1) Les fournitures nécessaires :
 
@@ -35,7 +35,7 @@ Nous aurons donc besoin :
 -   D’un contrôleur universel ou à minima un voltmètre pour mesurer la tension d’alimentation, si comme moi vous décidez d’utiliser un transformateur 9V.
 -   De la colle cyanocrylate pour bien fixer les Leds dans les briques translucides et la tête du lampadaire sur son mat.
 
-[![](/media/archive/2022/a7e3caac2c382cdf6fda9ab9.webp)](https://www.freelug.org/IMG/jpg/img_2719.jpg)
+[![](/media/archive/2022/a7e3caac2c382cdf6fda9ab9.webp)](/media/archive/2022/original-0ca38681d5387ab16cebbade.webp)
 
 Pour les briques, je vous renvoie vers le fichier pdf ci-joint qui liste les références et quantités de briques nécessaires à la réalisation d’un lampadaire.
 
@@ -47,31 +47,31 @@ On peut ajouter si on le souhaite une plaque 4x4 pour améliorer la stabilité d
 
 Ce qui donne ceci une fois le modèle assemblé :
 
-[![](/media/archive/2022/025cc6cc647b787d3e5edfda.webp)](https://www.freelug.org/IMG/jpg/img_2720.jpg)
+[![](/media/archive/2022/025cc6cc647b787d3e5edfda.webp)](/media/archive/2022/original-11fe0f15a6d995ee189f9fba.webp)
 
 ## 2) Les étapes de montage :
 
 Il sera nécessaire de percer la plate en son centre pour pouvoir passer les 2 paires de câbles électriques, ainsi que les deux briques translucides.
 
-[![](/media/archive/2022/dfb0560f9fa1eeb75e4445a3.webp)](https://www.freelug.org/IMG/jpg/img_2721.jpg)
+[![](/media/archive/2022/dfb0560f9fa1eeb75e4445a3.webp)](/media/archive/2022/original-1c544c5308dc53406a2e8250.webp)
 
 Pour les briques translucides, percer 2 trous permettra de protéger les soudures entre les câbles et les Leds et donc vous évitera de devoir rajouter de l’isolant sur les 2 pattes des Leds coupées à bonne longueur.
 
-[![](/media/archive/2022/77652c88861513099e86ad60.webp)](https://www.freelug.org/IMG/jpg/img_2723.jpg)
+[![](/media/archive/2022/77652c88861513099e86ad60.webp)](/media/archive/2022/original-b20d1e67bd5384daf2d7c594.webp)
 
 L’arrivée (+) du courant électrique sera raccordée à l’anode de le Led, à savoir la patte la plus longue. Comme il faudra couper les pattes de la Led pour avoir une longueur de 2/3 mm, il sera judicieux de marquer directement sur le côté de la Led l’anode avec un petit point rouge.
 
-[![](/media/archive/2022/569b43fff285df8c268bab31.webp)](https://www.freelug.org/IMG/jpg/img_2746.jpg)
+[![](/media/archive/2022/569b43fff285df8c268bab31.webp)](/media/archive/2022/original-7d517dd79e9bb94272791f9a.webp)
 
 Le schéma de câblage est donc le suivant, l’alimentation positive est délivrée par le transfo 9V. On prendra soin de mesurer la position permettant de délivrer une tension de +5V et on attaquera ensuite une résistance dont le rôle sert à limiter le courant dans la Led. Un fil sera ensuite relié de la résistance à l’anode de chaque Led et un autre fil bouclera le circuit depuis la cathode de la Led vers la borne (-) du transfo. Le circuit sera répété en parallèle pour chaque lampadaire.
 
 Les pattes des Leds seront soudées ensemble, anode avec anode et cathode avec cathode, le raccordement aux fils d’alimentation sera masqué par le mat du lampadaire. Le mat devra être échancré en son haut pour permettre le passage des pattes des Leds. Une petite pointe de colle cyanocrylate permettra de fixer les Leds dans les briques translucides ainsi que la tête du lampadaire sur le haut du mat.
 
-[![](/media/archive/2022/32c779d0d62d1145a36499f0.webp)](https://www.freelug.org/IMG/jpg/img_2747.jpg)
+[![](/media/archive/2022/32c779d0d62d1145a36499f0.webp)](/media/archive/2022/original-cac304f1c33886576c2874b6.webp)
 
 La résistance sera soudée au fil relié aux anodes en dessous du plateau de présentation.
 
-[![](/media/archive/2022/28fc13822956223d6a08ecbc.webp)](https://www.freelug.org/IMG/jpg/img_2749.jpg)
+[![](/media/archive/2022/28fc13822956223d6a08ecbc.webp)](/media/archive/2022/original-4a1fe6850172c0cbea9d0a2d.webp)
 
 ## 3) En situation :
 
@@ -81,8 +81,8 @@ On pourra ajouter un ou plusieurs interrupteurs dans le circuit pour éclairer o
 
 Vue de jour :
 
-[![](/media/archive/2022/4bd915d126a066ed10e5eb72.webp)](https://www.freelug.org/IMG/jpg/img_0676.jpg)
+[![](/media/archive/2022/4bd915d126a066ed10e5eb72.webp)](/media/archive/2022/original-9f58ff48f03ab540c0b3496f.webp)
 
 Vue de nuit :
 
-[![](/media/archive/2022/6119a449ed591577364d5f6c.webp)](https://www.freelug.org/IMG/jpg/img_0675.jpg)
+[![](/media/archive/2022/6119a449ed591577364d5f6c.webp)](/media/archive/2022/original-2f899e2e470e2a6df8cc48c9.webp)

@@ -45,7 +45,7 @@ L’exposition de cette année verra des constructions très variées telles que
 Rappels sur l’exposition :  
 Exposition 100% LEGO® organisée par CRAZYMOCS à Saint-Lager
 
-[![](/media/archive/2017/579f8611d3453f59b0381c58.png)](https://www.freelug.org/IMG/png/afiche_expo_2017.png)
+[![](/media/archive/2017/579f8611d3453f59b0381c58.png)](/media/archive/2017/original-2ba8c2167378f78a30c600f9.png)
 
 Ouverture au public :
 

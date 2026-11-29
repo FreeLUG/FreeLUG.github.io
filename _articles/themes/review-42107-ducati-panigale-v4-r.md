@@ -27,45 +27,45 @@ Temps de montage environ 3h1/4.
 
 La boite présente bien avec une belle photo de la moto terminée. Ca donne envie de vite commencer.
 
-[![](/media/archive/2026/7bdf529267a800d9dbdcb5a5.webp)](https://www.freelug.org/IMG/jpg/20231101_202950.jpg)
+[![](/media/archive/2026/7bdf529267a800d9dbdcb5a5.webp)](/media/archive/2026/original-40e49bbdffd9d5024fb29473.webp)
 
 Au dos de la boite quelques photos des détails. On comprend que le carénage est amovible pour pouvoir contempler les parties techniques.
 
-[![](/media/archive/2026/e84e1319134711700a65bb4e.webp)](https://www.freelug.org/IMG/jpg/20231101_203011.jpg)
+[![](/media/archive/2026/e84e1319134711700a65bb4e.webp)](/media/archive/2026/original-c835bb8f25db526bf4a431cd.webp)
 
 En détail, une photo de la vraie moto avec quelques caractéristiques impressionnantes de ce bolide. 221Ch pour 172Kg, le rapport poids/puissance est impressionnant !
 
-[![](/media/archive/2026/abddb8111fb041c7c65efed9.webp)](https://www.freelug.org/IMG/jpg/20231101_203019.jpg)
+[![](/media/archive/2026/abddb8111fb041c7c65efed9.webp)](/media/archive/2026/original-166dd178dd76470e85394416.webp)
 
 A l’ouverture, on découvre les 5 sachets, deux pneus bien différents, la notice, une belle planche d’autocollants et le pare brise souple. Un montage passionnant en perspective.
 
-[![](/media/archive/2026/ee1f49196b2fa914ad78c71e.webp)](https://www.freelug.org/IMG/jpg/20231101_203133.jpg)
+[![](/media/archive/2026/ee1f49196b2fa914ad78c71e.webp)](/media/archive/2026/original-66a6af28c794f72c31c4a278.webp)
 
 **Le montage**
 
 Après quelques étapes de montage, on peut admirer le beau moteur V4 qui trône au centre du châssis.
 
-[![](/media/archive/2026/f6fcbd1cf99dea9f4a808e9b.webp)](https://www.freelug.org/IMG/jpg/20231102_190942.jpg)
+[![](/media/archive/2026/f6fcbd1cf99dea9f4a808e9b.webp)](/media/archive/2026/original-2f00521246dff56797493a69.webp)
 
 On enchaine ensuite avec le bras arrière. Le disque de frein est énorme et prend bien sa place. Il manque les étriers de frein, mais tant pis on va faire sans. Ce n’est pas une maquette...
 
-[![](/media/archive/2026/17bf2d6050da18dbd8a73c7a.webp)](https://www.freelug.org/IMG/jpg/20231102_190948.jpg)
+[![](/media/archive/2026/17bf2d6050da18dbd8a73c7a.webp)](/media/archive/2026/original-3f44e9d1efa55bc9b0e3c20d.webp)
 
 Le châssis moteur est terminé. La notice se charge de nous expliquer le fonctionnement du levier de changement de rapport. On a deux vitesses ici, une lente et une rapide. Il faut bien regarder les pistons pour voir la différence de rotation. On peut même scanner un QR code pour voir une vidéo...
 
-[![](/media/archive/2026/4ba48b0c21addd1e6671eb01.webp)](https://www.freelug.org/IMG/jpg/20231102_193405.jpg)
+[![](/media/archive/2026/4ba48b0c21addd1e6671eb01.webp)](/media/archive/2026/original-d263b6a9446214fd61daf964.webp)
 
 La fourche avant est en place. Pratiquement chaque pièce de carrosserie comporte un autocollant. Les tiges de suspension sont très bien faites et donnent un plus à la moto.
 
-[![](/media/archive/2026/20bbc506cd015d7a28951572.webp)](https://www.freelug.org/IMG/jpg/20231110_185424.jpg)
+[![](/media/archive/2026/20bbc506cd015d7a28951572.webp)](/media/archive/2026/original-4443635b5fc7c6fbc05cee61.webp)
 
 Même le dessous de la moto est détaillée ...
 
-[![](/media/archive/2026/7d6a72880788e9af2e60f196.webp)](https://www.freelug.org/IMG/jpg/20231110_191140.jpg)
+[![](/media/archive/2026/7d6a72880788e9af2e60f196.webp)](/media/archive/2026/original-8a16e7062d4746755a6ec826.webp)
 
 Prenez beaucoup de soin à la mise en place des autocollants. C’est long, mais le résultat en vaut la peine.
 
-[![](/media/archive/2026/24addc7466db85f24ef2c424.webp)](https://www.freelug.org/IMG/jpg/20231113_185221.jpg)
+[![](/media/archive/2026/24addc7466db85f24ef2c424.webp)](/media/archive/2026/original-0c9dd479272a023ce04ebc6f.webp)
 
 **La conclusion**
 
@@ -73,4 +73,4 @@ Au final, il faut dire quand même que beaucoup de choses ont été simplifiées
 
 Mais tout de même, cette moto a de l’allure, même en pièces LEGO, on ne peut pas vraiment parler de briques ici. Ce n’est pas une maquette, donc je me doutais que la reproduction serait approximative. Sous certains angles, ça fait bizarre, mais la DUCATI est tout de même bien réussie et c’est un régal à construire.
 
-[![](/media/archive/2026/85431f62768d8b0dad48cced.webp)](https://www.freelug.org/IMG/jpg/20231120_205416.jpg)
+[![](/media/archive/2026/85431f62768d8b0dad48cced.webp)](/media/archive/2026/original-623cd62a5c551d2dddb9749e.webp)

@@ -22,4 +22,4 @@ Confronté au problème pour ma BB 7200, j’ai dû trouver une solution. Je vou
 
 J’espère que cela vous sera utile, et bien sûr n’hésitez pas à modifier, améliorer ou simplifier le modèle selon vos besoins !
 
-[![](/media/archive/2005/6b5b0c2c1006ce760ec472f7.webp)](https://www.freelug.org/IMG/jpg/notice_boggie_9_studs.jpg)
+[![](/media/archive/2005/6b5b0c2c1006ce760ec472f7.webp)](/media/archive/2005/original-cf2cd8613264b1fff6d10e1f.webp)

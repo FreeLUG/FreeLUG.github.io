@@ -30,28 +30,28 @@ Sur le bas de l’écran, se présentent 6 onglets ou 7 palettes. Chaque onglet 
 
 **L’onglet / palette jaune - bloc d’écoulement**
 
-[![](/media/archive/2024/d38d6a66d7dc69ba8a93862d.webp)](https://www.freelug.org/IMG/jpg/jaune-2.jpg)
+[![](/media/archive/2024/d38d6a66d7dc69ba8a93862d.webp)](/media/archive/2024/original-3a8cb3e9b9057dd0e1652fd8.webp)
 
 **L’onglet orange / palette orange - bloc capteur**
 
-[![](/media/archive/2024/a59576b941f6a71010193a62.webp)](https://www.freelug.org/IMG/jpg/orange-2.jpg)
+[![](/media/archive/2024/a59576b941f6a71010193a62.webp)](/media/archive/2024/original-fe44cf9df585eb86ec4caa60.webp)
 
 **L’onglet vert / palette verte - bloc moteur**
 
-[![](/media/archive/2024/c294098d12e22d54965c9b65.webp)](https://www.freelug.org/IMG/jpg/vert-2.jpg)
+[![](/media/archive/2024/c294098d12e22d54965c9b65.webp)](/media/archive/2024/original-777ec5bc9ea8a1faf2ee2214.webp)
 
 **L’onglet violet / palette voilette - bloc son et lumière**
 
-[![](/media/archive/2024/7f035b523cf1270b85f4c471.webp)](https://www.freelug.org/IMG/jpg/violet-2.jpg)
+[![](/media/archive/2024/7f035b523cf1270b85f4c471.webp)](/media/archive/2024/original-ca508340641346fd1371e7ff.webp)
 
 **L’onglet blanc /palette grise - bloc opération sur les données**
 
-[![](/media/archive/2024/cdc0e238e764702f154ff913.webp)](https://www.freelug.org/IMG/jpg/rose.jpg)
+[![](/media/archive/2024/cdc0e238e764702f154ff913.webp)](/media/archive/2024/original-171807f0ac7ad6f3aa038570.webp)
 
 **L’onglet gris-bleu / palette bleu - bloc personnalisation**
 
-[![](/media/archive/2024/fb226c33537eb0f95bca6091.webp)](https://www.freelug.org/IMG/jpg/gris.jpg)
+[![](/media/archive/2024/fb226c33537eb0f95bca6091.webp)](/media/archive/2024/original-de6caa0eb9802e0c3f00aaee.webp)
 
 **L’onglet bleu / palette turquoise - bloc pads**
 
-[![](/media/archive/2024/2e2aff04471e60028ae33bff.webp)](https://www.freelug.org/IMG/jpg/bleu-2.jpg)
+[![](/media/archive/2024/2e2aff04471e60028ae33bff.webp)](/media/archive/2024/original-59558c6a4cc730b753a8c8a6.webp)

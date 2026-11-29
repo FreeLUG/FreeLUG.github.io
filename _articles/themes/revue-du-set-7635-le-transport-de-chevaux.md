@@ -32,7 +32,7 @@ Le premier sachet contient les pièces pour le véhicule et les deux figurines.
 
 Le montage se fait aisément. Le modèle est particulièrement robuste. Cela s’explique par l’absence de toute ouverture (portes, toit ou hayon), ce qui permet l’utilisation de grandes pièces et leur bonne fixation.
 
-[![](/media/archive/2009/11bc8714170a392c9cd37500.webp)](https://www.freelug.org/IMG/jpg/7635_03.jpg)
+[![](/media/archive/2009/11bc8714170a392c9cd37500.webp)](/media/archive/2009/original-e3c923901897a1aab560c2d2.webp)
 
 Malgré ce défaut d’ouverture, le résultat est superbe, la livrée noire nous fait même hésiter à le prendre en main de peur de laisser des traces de doigts dessus :)
 

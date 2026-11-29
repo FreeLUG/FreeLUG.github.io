@@ -21,7 +21,7 @@ A cette occasion, de nombreuses animations étaient proposées :
 
 Dès l’entrée dans le magasin, les visiteurs pouvaient apercevoir un petit diorama mettant en scène Simpsons, Super héros, train, City et une superbe mise en scène Ghostbusters !
 
-[![](/media/archive/2015/9bd9ba0792b6b9b3715d72cb.webp)](https://www.freelug.org/IMG/jpg/20150425_110454_resized_1-2.jpg)
+[![](/media/archive/2015/9bd9ba0792b6b9b3715d72cb.webp)](/media/archive/2015/original-6c4327630e355c020cfbf55f.webp)
 
 **Les Ghostbusters**
 
@@ -29,20 +29,20 @@ Dès l’entrée dans le magasin, les visiteurs pouvaient apercevoir un petit di
 
 **Bibendum version Maxifig**
 
-[![](/media/archive/2015/40c5d6cebff4c8c6a360e1f8.webp)](https://www.freelug.org/IMG/jpg/20150425_110541_resized.jpg)
+[![](/media/archive/2015/40c5d6cebff4c8c6a360e1f8.webp)](/media/archive/2015/original-230eed32ba938c0cce1e27aa.webp)
 
 **Les Simpsons**
 
 A l’autre bout du magasin, la vitrine Girly était toujours présente, avec des gammes plutôt destinées à un public féminin : Château de la Reine des Neiges, Friends, Elves, et quelques Mocs bien colorées mis en valeur par un joli fond brickbuildé !
 
-[![](/media/archive/2015/99e371118d73c9fb811f3dbb.webp)](https://www.freelug.org/IMG/jpg/IMG_6720-2.jpg)
+[![](/media/archive/2015/99e371118d73c9fb811f3dbb.webp)](/media/archive/2015/original-79f20f28dcd38b0eebc1c888.webp)
 
 **Vitrine Girly**
 
 Bien sûr, les enfants pouvaient jouer autours des briques, avec :  
 **–** un stand de briques destiné à de la construction libre
 
-[![](/media/archive/2015/9909025fbb5d352dd8e5bc50.webp)](https://www.freelug.org/IMG/jpg/20150425_115631_resized.jpg)
+[![](/media/archive/2015/9909025fbb5d352dd8e5bc50.webp)](/media/archive/2015/original-d045237dc4bc7c4d25c729c3.webp)
 
 **Atelier construction**
 

@@ -28,27 +28,27 @@ Puis est venu le moment du démontage de ce diorama imposant. Il y a plus grand 
 
 Une de mes meilleures représentations a été celle de Cusset en 2015.
 
-[![](/media/archive/2021/7feef70889a58cdebf6391eb.webp)](https://www.freelug.org/IMG/jpg/photo_0_.jpg)
+[![](/media/archive/2021/7feef70889a58cdebf6391eb.webp)](/media/archive/2021/original-6915d8ea7ec015cc418f3928.webp)
 
 Les maisons de devant étaient aménagées, avec une capitainerie, un saloon hôtel et une petite maison qui cachait un accès à l’atelier d’entretien du hangar.
 
-[![](/media/archive/2021/55ebce0e3737bb08f3c5f472.webp)](https://www.freelug.org/IMG/jpg/photo_1_-7.jpg)
+[![](/media/archive/2021/55ebce0e3737bb08f3c5f472.webp)](/media/archive/2021/original-b4fd51d912c694d80ad01ca1.webp)
 
-[![](/media/archive/2021/95dc1dfa813c1038ffb4b697.webp)](https://www.freelug.org/IMG/jpg/photo_3_-7.jpg)
+[![](/media/archive/2021/95dc1dfa813c1038ffb4b697.webp)](/media/archive/2021/original-4c2df1722d00b1532cb8489b.webp)
 
 Voilà une vue de la plage déserte, cette fois.
 
-[![](/media/archive/2021/f8da7e90a38c9625ef81a8c9.webp)](https://www.freelug.org/IMG/jpg/photo_6_-5.jpg)
+[![](/media/archive/2021/f8da7e90a38c9625ef81a8c9.webp)](/media/archive/2021/original-a2adde2f4808b2d910986f2d.webp)
 
 Les maisons en arrière plan n’étaient pas aménagées. Elles étaient toutes différentes, tout en gardant le même style.
 
-[![](/media/archive/2021/2dfc9cdba952bb642f6bf321.webp)](https://www.freelug.org/IMG/jpg/photo_8_-4.jpg)
+[![](/media/archive/2021/2dfc9cdba952bb642f6bf321.webp)](/media/archive/2021/original-0279a3864a029adb5ab2f1b9.webp)
 
 Toute l’ile était construite sous forme de petits modules emboîtables de 32X32 ou 32X16 tenons suivant les endroits. Ca a grandement facilité le transport mais pour assembler les 2 pans du hangar ce n’était pas toujours évident. Par contre, une fois monté, c’était suffisamment solide. C’est seulement lors du démontage récent de tout l’ensemble que j’ai pu prendre des photos du hangar et des bureaux de contrôle. Certaines briques ont eu le temps de bien jaunir.
 
-[![](/media/archive/2021/d45e6292207662eeadd3eb39.webp)](https://www.freelug.org/IMG/jpg/photo_12_-3.jpg)
+[![](/media/archive/2021/d45e6292207662eeadd3eb39.webp)](/media/archive/2021/original-63d79e27bcf948c52b91f61a.webp)
 
-[![](/media/archive/2021/0283180b49e5ecee4df35a6d.webp)](https://www.freelug.org/IMG/jpg/photo_13_-5.jpg)
+[![](/media/archive/2021/0283180b49e5ecee4df35a6d.webp)](/media/archive/2021/original-a2193abf6ec636da83148fb5.webp)
 
 Toutes les photos sont visibles dans ma galerie à cette adresse, pour les expositions, il faut chercher suivant les années.  
 [https://photos.freelug.org/main.php...](https://photos.freelug.org/main.php/v/JAC/MOC/Diorama/Basepirate/)

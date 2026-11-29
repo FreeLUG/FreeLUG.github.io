@@ -29,15 +29,15 @@ Bravo à tous les deux :)
 
 Dans la catégorie adultes, la troisième place revient à **Marie** qui remporte le set **60149 : 4x4 with catamaran**.
 
-[![](/media/archive/2019/f8c5abf8001f3e3edfdf3dee.webp)](https://www.freelug.org/IMG/jpg/ref3.jpg)
+[![](/media/archive/2019/f8c5abf8001f3e3edfdf3dee.webp)](/media/archive/2019/original-68f5193712418d56e5ff8321.webp)
 
 En deuxième, nous retrouvons **Edward** qui gagne donc le set **60147 : Fishing Boat**.
 
-[![](/media/archive/2019/91d4d7d5d683b398e44de0ef.webp)](https://www.freelug.org/IMG/jpg/ref2.jpg)
+[![](/media/archive/2019/91d4d7d5d683b398e44de0ef.webp)](/media/archive/2019/original-77073f17293bf98209acc1e3.webp)
 
 Et enfin, le grand gagnant est **Nicolas C.** qui remporte la **skyline de New-York 21028** grâce à son lac des quatre saisons :)
 
-[![](/media/archive/2019/725ffe8ea9057ff77d29e10c.webp)](https://www.freelug.org/IMG/jpg/ref1.jpg)
+[![](/media/archive/2019/725ffe8ea9057ff77d29e10c.webp)](/media/archive/2019/original-ecd95c8cbe8a98291002d7a4.webp)
 
 Félicitations à tous les trois !! :)
 

@@ -24,7 +24,7 @@ Ces deux exemples ne sont pas anodins de ma part, puisqu’ils touchent plutôt 
 
 ## Docteur Qui ?
 
-[![](/media/archive/2015/23a52d0c52a0689a24804934.webp)](https://www.freelug.org/IMG/jpg/IMG_20151121_134034.jpg)
+[![](/media/archive/2015/23a52d0c52a0689a24804934.webp)](/media/archive/2015/original-9fd12dfe4c3e1a8178bdba49.webp)
 
 Voici quelques information sur le set :
 
@@ -37,49 +37,49 @@ Voici quelques information sur le set :
 
 Quelques photos de la boite :
 
-[![](/media/archive/2015/b1eb46ae965b88f17f3e2c6e.webp)](https://www.freelug.org/IMG/jpg/IMG_20151121_133959.jpg)
+[![](/media/archive/2015/b1eb46ae965b88f17f3e2c6e.webp)](/media/archive/2015/original-359d0d5ebb692e142493f5ac.webp)
 
 **L’avant de la boite**
 
-[![](/media/archive/2015/27f8483f5475efb81b5747b1.webp)](https://www.freelug.org/IMG/jpg/IMG_20151121_134008.jpg)
+[![](/media/archive/2015/27f8483f5475efb81b5747b1.webp)](/media/archive/2015/original-f93ea6d9676522041d43091b.webp)
 
 **L’arrière de la boite**
 
 A l’intérieur, outre la notice, nous découvrons 6 sachets de pièces.
 
-[![](/media/archive/2015/226266f8d85df263b2a4b6fc.webp)](https://www.freelug.org/IMG/jpg/IMG_20151121_153014.jpg)
+[![](/media/archive/2015/226266f8d85df263b2a4b6fc.webp)](/media/archive/2015/original-7034ce3f0c76459490fd15fa.webp)
 
 **Contenu de la boite**
 
 Ceux-ci sont non numérotés, donc pas de construction par sous-ensembles comme dans d’autres gammes (comme City), ce qui est bien pour un set visant plutôt les adultes.
 
-[![](/media/archive/2015/26da77c5df39d5c2f00794c5.webp)](https://www.freelug.org/IMG/jpg/IMG_20151121_153904.jpg)
+[![](/media/archive/2015/26da77c5df39d5c2f00794c5.webp)](/media/archive/2015/original-2ab8216a7cc97067db7aeba1.webp)
 
 **Après ouverture !**
 
 La notice est de belle facture, comme souvent dans cette gamme LEGO Ideas. Vous trouverez plus de détails sur le contenu informatif de la notice dans ma galerie, en fin d’article.
 
-[![](/media/archive/2015/cbb9a66761ab3d738fb6e5e3.webp)](https://www.freelug.org/IMG/jpg/IMG_20151121_153108.jpg)
+[![](/media/archive/2015/cbb9a66761ab3d738fb6e5e3.webp)](/media/archive/2015/original-276b6b1d685f806d574e1d89.webp)
 
 **Aperçu de la notice**
 
 A noter aussi, ce set ne contient aucun stickers et contient donc de très belles pièces sérigraphiées. Les minifigs sont particulièrement réussies.
 
-[![](/media/archive/2015/0abfdca0a39715a95414423e.webp)](https://www.freelug.org/IMG/jpg/IMG_20151121_154305.jpg)
+[![](/media/archive/2015/0abfdca0a39715a95414423e.webp)](/media/archive/2015/original-6a90a6eb9487a19b56181306.webp)
 
 **Minifigs vue de face**
 
-[![](/media/archive/2015/1321033e1a845c7178eebb50.webp)](https://www.freelug.org/IMG/jpg/IMG_20151121_154430.jpg)
+[![](/media/archive/2015/1321033e1a845c7178eebb50.webp)](/media/archive/2015/original-733d1f9f99a632245ed56e95.webp)
 
 **Minifigs vue de dos**
 
 L’ange ferait une très belle statue gothique ! Par contre, dommage, le 12ème docteur n’a pas deux visages à l’inverse des autres figurines.
 
-[![](/media/archive/2015/3d4058d098d216f774f1aa63.webp)](https://www.freelug.org/IMG/jpg/IMG_20151121_155049.jpg)
+[![](/media/archive/2015/3d4058d098d216f774f1aa63.webp)](/media/archive/2015/original-7971f439e1eaf20ed6cf5ee1.webp)
 
 **Pièces sérigraphiées**
 
-[![](/media/archive/2015/77b982f1d261e05cbb2c248e.webp)](https://www.freelug.org/IMG/jpg/IMG_20151121_200755.jpg)
+[![](/media/archive/2015/77b982f1d261e05cbb2c248e.webp)](/media/archive/2015/original-5993232f30595378477e64f3.webp)
 
 **Ahhhh des Daleks !**
 
@@ -90,39 +90,39 @@ Pour ne pas trop vous en dire sur les techniques de construction ainsi que sur l
 Dans un premier temps il faut construire l’intérieur du Tardis.  
 C’est sans doute celui-ci qui concentre le plus de jus de cerveaux coté idées et détournement de pièces.
 
-[![](/media/archive/2015/0c7d301419fdb628eb823afe.webp)](https://www.freelug.org/IMG/jpg/IMG_20151121_200818.jpg)
+[![](/media/archive/2015/0c7d301419fdb628eb823afe.webp)](/media/archive/2015/original-37aba949b8c64e0754fa937e.webp)
 
 **L’intérieur du Tardis**
 
 Ensuite, il faut monter la cabine téléphonique qui est ce que le vaisseau du docteur semble être vu de l’extérieur.
 
-[![](/media/archive/2015/55359aabcdf7f0e1d169c265.webp)](https://www.freelug.org/IMG/jpg/IMG_20151121_200845.jpg)
+[![](/media/archive/2015/55359aabcdf7f0e1d169c265.webp)](/media/archive/2015/original-cd92e170ca521dc39f66302d.webp)
 
 **Le Tardis refermé**
 
-[![](/media/archive/2015/bc2dc05eb56d264e53e02a6d.webp)](https://www.freelug.org/IMG/jpg/IMG_20151121_200831.jpg)
+[![](/media/archive/2015/bc2dc05eb56d264e53e02a6d.webp)](/media/archive/2015/original-88149c1c67c824c5d429b722.webp)
 
 **Tardis ouvre-toi !**
 
 L’ensemble donne un set sympa à construire et qui semble aussi laisser la possibilité aux plus jeunes de jouer avec.
 
-[![](/media/archive/2015/a5bd112788efd1adc0905b2d.webp)](https://www.freelug.org/IMG/jpg/IMG_20151121_201148.jpg)
+[![](/media/archive/2015/a5bd112788efd1adc0905b2d.webp)](/media/archive/2015/original-893d3221371bc04420cd589a.webp)
 
 **Vue d’emsemble : il est bien plus grand à l’intéireur !**
 
 L’ensemble des extra-parts laisse entrevoir toutes les petites pièces qui sont utilisées dans le set.
 
-[![](/media/archive/2015/e9f30dfd546698968fd77825.webp)](https://www.freelug.org/IMG/jpg/IMG_20151121_194114.jpg)
+[![](/media/archive/2015/e9f30dfd546698968fd77825.webp)](/media/archive/2015/original-d73c13cfaad00cb5225fda4d.webp)
 
 La notice finit sur une publicité pour LEGO Dimension, et surtout sur l’autre version du 12ème docteur qu’il est possible de se procurer avec un des ensembles de ce jeu vidéo.
 
-[![](/media/archive/2015/8b823d2520dd3e78724e4ad8.webp)](https://www.freelug.org/IMG/jpg/IMG_20151121_201244.jpg)
+[![](/media/archive/2015/8b823d2520dd3e78724e4ad8.webp)](/media/archive/2015/original-b01ed02742874bddd1d581e7.webp)
 
 **Le Docteur dans une autre "Dimension"**
 
 Pour finir je tiens à remercier mon fils qui m’a un peu aidé, puisqu’il est resté bien sage en écharpe avec moi pendant une partie du montage !
 
-[![](/media/archive/2015/4ba50cf4a6e12f5d4ccbea33.webp)](https://www.freelug.org/IMG/jpg/IMG_20151121_172603.jpg)
+[![](/media/archive/2015/4ba50cf4a6e12f5d4ccbea33.webp)](/media/archive/2015/original-2599992cf83c1802ca2eea23.webp)
 
 **Les constructeurs :)**
 

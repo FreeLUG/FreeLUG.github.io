@@ -4,6 +4,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import domino from '@mixmark-io/domino';
 import { parse } from 'yaml';
+import { markdownFiles } from './article-collections.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const output = path.join(root, '_site');
@@ -11,6 +12,17 @@ const config = parse(await readFile(path.join(root, '_config.yml'), 'utf8'));
 const baseurl = (config.baseurl || '').replace(/\/$/, '');
 const logo = `${baseurl}/media/freelug-logo.png`;
 const documents = new Map();
+const explicitThumbnails = new Map();
+
+for (const file of await markdownFiles(path.join(root, '_articles'))) {
+  const content = await readFile(file, 'utf8');
+  const metadata = parse(content.match(/^---\r?\n([\s\S]*?)\r?\n---/)[1]);
+  if (metadata.thumbnail) {
+    const thumbnail = /^(?:[a-z][a-z0-9+.-]*:|\/\/)/i.test(metadata.thumbnail)
+      ? metadata.thumbnail : `${baseurl}${metadata.thumbnail}`;
+    explicitThumbnails.set(`${baseurl}${metadata.permalink}`, thumbnail);
+  }
+}
 
 async function htmlFiles(directory) {
   const files = [];
@@ -41,10 +53,10 @@ for (const [file, document] of documents) {
     const article = documents.get(target);
     assert.ok(article, `${file}: article was not built: ${url.pathname}`);
     const image = article.querySelector('.article-body img');
-    const expected = image ? image.getAttribute('src') : logo;
+    const expected = explicitThumbnails.get(url.pathname) || (image ? image.getAttribute('src') : logo);
     const thumbnails = entry.querySelectorAll('img.archive-thumbnail');
     assert.equal(thumbnails.length, 1, `${url.pathname}: missing or duplicate thumbnail`);
-    assert.equal(thumbnails[0].getAttribute('src'), expected, `${url.pathname}: thumbnail must use the first article image or logo`);
+    assert.equal(thumbnails[0].getAttribute('src'), expected, `${url.pathname}: wrong article thumbnail`);
     assert.equal(thumbnails[0].getAttribute('alt'), '', `${url.pathname}: thumbnail duplicates the visible title`);
     assert.equal(thumbnails[0].getAttribute('loading'), 'lazy', `${url.pathname}: thumbnail must load on demand`);
     previews++;

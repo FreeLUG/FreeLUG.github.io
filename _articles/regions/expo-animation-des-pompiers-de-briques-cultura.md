@@ -31,11 +31,11 @@ Rendez-vous est donc pris du jeudi 9 mai au samedi 11 mai. Mon père viendra la 
 Le jour J tout le monde sur le pont ! Mon père et moi déballons mes "Pompiers de Briques" pendant que l’équipe du magasin met à profit les vitrines et kakemono que j’ai amené, pour décorer et ré-agencer leur espace de vente. Je découvre au passage l’animation Legend Of Chima, franchement ça marche bien et c’est bien sympa ces Speedorz.  
 Au final, tout l’espace à disposition est occupé, j’avoue j’avais même vu large et je n’ai pas posé toute ma collection de pompiers.
 
-[![](/media/archive/2013/2eac39cbf19fc1a40d36ee82.webp)](https://www.freelug.org/IMG/jpg/20130509_151114.jpg)
+[![](/media/archive/2013/2eac39cbf19fc1a40d36ee82.webp)](/media/archive/2013/original-465c2ac3c5109ac6efa94050.webp)
 
 Sur les trois jours d’expo/animation peu de temps creux, surtout le jeudi où je me suis presque fait déborder (Cultura a battu des records d’affluence, lié aux jours fériés et à la pluie poussant les touristes à faire du lèche vitrine plutôt que des ballades), le public est venu de manière régulière, les parents découvrant les jeux de société LEGO, pendant que les enfants s’amusaient avec le vrac pour les petits et pour les plus grands, ce sont les Speedorz qui ont eu du succès.
 
-[![](/media/archive/2013/502abd58b59c0b181322707e.webp)](https://www.freelug.org/IMG/jpg/20130510_150808.jpg)
+[![](/media/archive/2013/502abd58b59c0b181322707e.webp)](/media/archive/2013/original-d5464ff95f2dd055d45c038d.webp)
 
 _Non il ne s’agit pas d’une partie de Poker ! Mais une joyeuse bande de potes qui se sont fait un petit retour en enfance !_
 

@@ -46,7 +46,7 @@ Tu me fais tourner la tête ...
 
 D’autres des souvenirs humides ... Forcément, z’avait mis le "gros" au milieu, l’entrée dans l’eau a été envahissante, le canoë s’est vite rempli !
 
-[![](/media/archive/2005/7dd75f2f7e324fa724a36f64.jpg)](https://www.freelug.org/IMG/jpg/PH2_Visite_parc_39.jpg)
+[![](/media/archive/2005/7dd75f2f7e324fa724a36f64.jpg)](/media/archive/2005/original-f19781fb7a1fd607659cac47.webp)
 
 Mais quoi qu’il en soit, une bonne visite d’un parc LEGO ne peut se terminer sans le passage obligé au shop (et nos aventuriers n’attendaient que cela).
 

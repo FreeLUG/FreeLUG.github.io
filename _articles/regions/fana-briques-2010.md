@@ -30,7 +30,7 @@ Résumé de l’édition 2010
 
 Cette cinquième édition a encore été couronnée de succès avec 5150 visiteurs. Elle se démarquait une fois de plus avec ses nombreux magasins, ses stands multiples, buvette, gravure, mais aussi et surtout par le nombre de dioramas exposés par les 85 exposants présents.
 
-[![](/media/archive/2010/46f98d26979eb402c3b46002.webp)](https://www.freelug.org/IMG/jpg/Art-01-28.jpg)
+[![](/media/archive/2010/46f98d26979eb402c3b46002.webp)](/media/archive/2010/original-735f3495e1de9cb30f140a3e.webp)
 
 **Tous les exposants....**
 

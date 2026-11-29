@@ -26,81 +26,81 @@ Le set 10198 contient 5 figurines, 1408 briques et coute 170 €. Ce qui revient
 
 On va commencer rapidement par les photos de la boite et des sachets (qui ne sont pas numérotés).
 
-[![](/media/archive/2011/1295688e7420ef0fc8680c58.webp)](https://www.freelug.org/IMG/jpg/IMG_4055.jpg)
+[![](/media/archive/2011/1295688e7420ef0fc8680c58.webp)](/media/archive/2011/original-22ee948f1fba5c1eb4f445fd.webp)
 
-[![](/media/archive/2011/18545696a6f130e29b3cf7d4.webp)](https://www.freelug.org/IMG/jpg/IMG_4056.jpg)
+[![](/media/archive/2011/18545696a6f130e29b3cf7d4.webp)](/media/archive/2011/original-3afa22a067461a807d9e5b1e.webp)
 
-[![](/media/archive/2011/0dbdf8d2bd7efef07c9a68fc.webp)](https://www.freelug.org/IMG/jpg/IMG_4057.jpg)
+[![](/media/archive/2011/0dbdf8d2bd7efef07c9a68fc.webp)](/media/archive/2011/original-a6e388b13195c310a1be9bf7.webp)
 
 16 sachets en tout (1 petit sachet dans un grand). Les 2 livres sont protégés par un sachet et une plaque cartonnée.
 
 La phase suivante est assez simple. On trie et on monte les minifigs. Ma technique de tri est basée sur des boites de glace... Les Cartes d’Or sont mieux que les Leroy Merlin.... Bon, sur ce coup, je n’ai pas tout trié car j’étais trop impatient de commencer.
 
-[![](/media/archive/2011/f62a393cc088cde836237ee7.webp)](https://www.freelug.org/IMG/jpg/IMG_4067.jpg)
+[![](/media/archive/2011/f62a393cc088cde836237ee7.webp)](/media/archive/2011/original-45599f285fd3c7930921c40b.webp)
 
 **Minifigs**
 
 Allez, c’est parti... Ca ressemble à n’importe quel modèle Technic.
 
-[![](/media/archive/2011/56d73d5b20cc4db8710b1c97.webp)](https://www.freelug.org/IMG/jpg/IMG_4059.jpg)
+[![](/media/archive/2011/56d73d5b20cc4db8710b1c97.webp)](/media/archive/2011/original-6e44ba6d79df5f3d03cd8866.webp)
 
-[![](/media/archive/2011/4f46cefe5d455f9f17631cbc.webp)](https://www.freelug.org/IMG/jpg/IMG_4061.jpg)
+[![](/media/archive/2011/4f46cefe5d455f9f17631cbc.webp)](/media/archive/2011/original-e9f3b3c725dc20dcec3516d0.webp)
 
 Le Tantive IV commence à prendre un peu forme...
 
-[![](/media/archive/2011/29b27d223920785882a8e84f.webp)](https://www.freelug.org/IMG/jpg/IMG_4062.jpg)
+[![](/media/archive/2011/29b27d223920785882a8e84f.webp)](/media/archive/2011/original-ac003fdfda0df058cc4d3a93.webp)
 
-[![](/media/archive/2011/cb1971d840260dd61e52d944.webp)](https://www.freelug.org/IMG/jpg/IMG_4063.jpg)
+[![](/media/archive/2011/cb1971d840260dd61e52d944.webp)](/media/archive/2011/original-76f30dc6587e3c4920f0a63a.webp)
 
-[![](/media/archive/2011/35e3aaaac91c386bb66abce2.webp)](https://www.freelug.org/IMG/jpg/IMG_4064.jpg)
+[![](/media/archive/2011/35e3aaaac91c386bb66abce2.webp)](/media/archive/2011/original-63c8550717b625b9bfd25a13.webp)
 
-[![](/media/archive/2011/9613ce00c321853fcdb59988.webp)](https://www.freelug.org/IMG/jpg/IMG_4065.jpg)
+[![](/media/archive/2011/9613ce00c321853fcdb59988.webp)](/media/archive/2011/original-af05876ec6bd992f2fb30ce2.webp)
 
-[![](/media/archive/2011/17e71c861780cf65db37e7b0.webp)](https://www.freelug.org/IMG/jpg/IMG_4066.jpg)
+[![](/media/archive/2011/17e71c861780cf65db37e7b0.webp)](/media/archive/2011/original-43d4a6202e98d5c2c0896aad.webp)
 
-[![](/media/archive/2011/72aa2e7826c1a846c75652ee.webp)](https://www.freelug.org/IMG/jpg/IMG_4068.jpg)
+[![](/media/archive/2011/72aa2e7826c1a846c75652ee.webp)](/media/archive/2011/original-1778314c2a9a6aa7f6a6a939.webp)
 
-[![](/media/archive/2011/73ca617c75ababe93fdc28bd.webp)](https://www.freelug.org/IMG/jpg/IMG_4069.jpg)
+[![](/media/archive/2011/73ca617c75ababe93fdc28bd.webp)](/media/archive/2011/original-42e39b710feba27d58fc9c66.webp)
 
-[![](/media/archive/2011/d2eb6f58cb9d7fdbcf8c1588.webp)](https://www.freelug.org/IMG/jpg/IMG_4070.jpg)
+[![](/media/archive/2011/d2eb6f58cb9d7fdbcf8c1588.webp)](/media/archive/2011/original-4b5906727bf91b69f44abfaf.webp)
 
 A partir de là, on va construire ce qui servira de support aux nombreux réacteurs.
 
-[![](/media/archive/2011/bba7891d1cd9facb64369ea3.webp)](https://www.freelug.org/IMG/jpg/IMG_4071.jpg)
+[![](/media/archive/2011/bba7891d1cd9facb64369ea3.webp)](/media/archive/2011/original-136dd7f52617eb998b30d130.webp)
 
-[![](/media/archive/2011/1fb1210519fdf78dfea4ac9a.webp)](https://www.freelug.org/IMG/jpg/IMG_4072.jpg)
+[![](/media/archive/2011/1fb1210519fdf78dfea4ac9a.webp)](/media/archive/2011/original-fb7cb55bef112365365c6113.webp)
 
 On branche les moteurs !
 
-[![](/media/archive/2011/fa1074ddc25d8152f1a018c5.webp)](https://www.freelug.org/IMG/jpg/IMG_4073.jpg)
+[![](/media/archive/2011/fa1074ddc25d8152f1a018c5.webp)](/media/archive/2011/original-7655ca658ee0473586800505.webp)
 
 Robert et les ingénieurs vérifient un peu l’électronique. La princesse Leia vérifie le plan de vol. C-3PO (Z-6PO si on veut coller à la VF) vérifie la compatibilité dans son programme de traduction.
 
-[![](/media/archive/2011/b309fc63f5c6adca43559ef3.webp)](https://www.freelug.org/IMG/jpg/IMG_4074.jpg)
+[![](/media/archive/2011/b309fc63f5c6adca43559ef3.webp)](/media/archive/2011/original-d5eb853e473090878cb18dd2.webp)
 
-[![](/media/archive/2011/9ae1e4348298c60c5ab896e9.webp)](https://www.freelug.org/IMG/jpg/IMG_4076.jpg)
+[![](/media/archive/2011/9ae1e4348298c60c5ab896e9.webp)](/media/archive/2011/original-0ddc42fdd46fae9c3c6e60b0.webp)
 
 Installation des tuyères (je me suis trompé dans la disposition sur la première photo. Par contre, celle avec toutes les tuyères est OK. LEGO a choisi volontairement de ne pas tenir compte de la symétrie.
 
-[![](/media/archive/2011/f91943e799dfdd4f010c8cec.webp)](https://www.freelug.org/IMG/jpg/IMG_4077.jpg)
+[![](/media/archive/2011/f91943e799dfdd4f010c8cec.webp)](/media/archive/2011/original-8536e6aaa5f6159343667694.webp)
 
-[![](/media/archive/2011/2fccd458498870196c4fba99.webp)](https://www.freelug.org/IMG/jpg/IMG_4078.jpg)
+[![](/media/archive/2011/2fccd458498870196c4fba99.webp)](/media/archive/2011/original-7be77831711513701f57fcf7.webp)
 
 Et voilà, plus rien à faire en dessous.
 
-[![](/media/archive/2011/2803fd302aa508636e70648e.webp)](https://www.freelug.org/IMG/jpg/IMG_4079.jpg)
+[![](/media/archive/2011/2803fd302aa508636e70648e.webp)](/media/archive/2011/original-fecaa9d911338e0d7d16ea96.webp)
 
 Bon, le reste est assez basique à construire. Il ne faut pas oublier de ranger C-3PO et D2R2 dans leur capsule de secours. Le cockpit avant bascule. Les tourelles et le radar pivotent. La face supérieure qui ouvre accès au vaisseau ne tient sur aucun tenon. Un capot supérieur permet de dévoiler un petit véhicule monoplace utilisé par Robert pour vérifier les moteurs avant le décollage. Le vaisseau étant censé transporter la princesse, il ne faudrait pas qu’il arrive malheur.
 
-[![](/media/archive/2011/bc9f5c6cadd464008ba4f53f.webp)](https://www.freelug.org/IMG/jpg/IMG_4080.jpg)
+[![](/media/archive/2011/bc9f5c6cadd464008ba4f53f.webp)](/media/archive/2011/original-8fd8e48c11b42016eca3c302.webp)
 
-[![](/media/archive/2011/c626828eb7f8df2b7157afc7.webp)](https://www.freelug.org/IMG/jpg/IMG_4081.jpg)
+[![](/media/archive/2011/c626828eb7f8df2b7157afc7.webp)](/media/archive/2011/original-c2e5d1c96bf777e022183fe4.webp)
 
-[![](/media/archive/2011/725fcbafdcaabcae084d6a8e.webp)](https://www.freelug.org/IMG/jpg/IMG_4082.jpg)
+[![](/media/archive/2011/725fcbafdcaabcae084d6a8e.webp)](/media/archive/2011/original-5944a57508cb9edc34587e71.webp)
 
-[![](/media/archive/2011/9affc9631e36aaa9175280da.webp)](https://www.freelug.org/IMG/jpg/IMG_4083.jpg)
+[![](/media/archive/2011/9affc9631e36aaa9175280da.webp)](/media/archive/2011/original-8dd42aa1f5dd36d438bcd675.webp)
 
-[![](/media/archive/2011/0aab77ef86e391751fd4b7c4.webp)](https://www.freelug.org/IMG/jpg/IMG_4084.jpg)
+[![](/media/archive/2011/0aab77ef86e391751fd4b7c4.webp)](/media/archive/2011/original-f367ef1d3c44be6cc66dd22e.webp)
 
 Et c’est fini !
 

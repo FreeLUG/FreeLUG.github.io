@@ -62,7 +62,7 @@ Il est toujours agréable de voir comment l’univers de Star-Wars réunit petit
 
 A l’occasion de cette deuxième participation pour moi à Cusset, j’ai pu présenter deux petites scénettes, une représentant Darth-Vader faisant une revue de ses troupes et une représentant un Jedi essayant de se dépêtrer d’un champ de bataille plein de droïdes après s’être craché avec son Jedi-Starfighter. Gageons que ses deux sabres laser (orange et "glow-in-the-dark"), mais surtout la force lui permettra de s’en tirer !
 
-[![](/media/archive/2010/4af5406e4dc9431ffb9d6445.png)](https://www.freelug.org/IMG/png/Cusset.png)
+[![](/media/archive/2010/4af5406e4dc9431ffb9d6445.png)](/media/archive/2010/original-4966b23e28b27c533b77628a.png)
 
 **Un jedi seul terrasse tous les droides... ! (par Tribolego)**
 

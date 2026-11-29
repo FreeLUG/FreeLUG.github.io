@@ -49,11 +49,11 @@ Un goûter avec un concours et un tri de minifigs (Série 16) ainsi qu’une rem
 
 _Antoine_
 
-[![](/media/archive/2017/9e6e0d3da8991b2b617e1749.webp)](https://www.freelug.org/IMG/jpg/IMG_1047.jpg)
+[![](/media/archive/2017/9e6e0d3da8991b2b617e1749.webp)](/media/archive/2017/original-c7e49fcf366bb5ff1119889c.webp)
 
-[![](/media/archive/2017/e1f4542214b1968de0ccf69d.webp)](https://www.freelug.org/IMG/jpg/IMG_1049.jpg)
+[![](/media/archive/2017/e1f4542214b1968de0ccf69d.webp)](/media/archive/2017/original-cefcadf4cbd760d4a323f9c9.webp)
 
-[![](/media/archive/2017/ed86ccfbf46e89c74746279c.webp)](https://www.freelug.org/IMG/jpg/IMG_1044.jpg)
+[![](/media/archive/2017/ed86ccfbf46e89c74746279c.webp)](/media/archive/2017/original-c0847e10d21880e030c2b1bc.webp)
 
 ## Remarques des Afols présent
 
@@ -78,11 +78,11 @@ _Sandra_
 
 * * *
 
-[![](/media/archive/2017/2478c4f726e239fadaabf1b3.webp)](https://www.freelug.org/IMG/jpg/IMG_1050.jpg)
+[![](/media/archive/2017/2478c4f726e239fadaabf1b3.webp)](/media/archive/2017/original-e4a7453ce436fabbd622eb9b.webp)
 
-[![](/media/archive/2017/933012eaf6c96144b33ec1fa.webp)](https://www.freelug.org/IMG/jpg/IMG_1053.jpg)
+[![](/media/archive/2017/933012eaf6c96144b33ec1fa.webp)](/media/archive/2017/original-2c6cb8ba3e5cbe4b145c5094.webp)
 
-[![](/media/archive/2017/41c8063575b2238e9fb2d537.webp)](https://www.freelug.org/IMG/jpg/IMG_1055.jpg)
+[![](/media/archive/2017/41c8063575b2238e9fb2d537.webp)](/media/archive/2017/original-7594391100089e5a0289ce71.webp)
 
 Excellente journée avec plein d’Afols et plein d’informations. C’est ce genre de réunion qui fait vivre le CoR.
 
@@ -100,11 +100,11 @@ Comme d’habitude, un excellent après-midi à trier les fameuses minifigures q
 
 _Arnaud_
 
-[![](/media/archive/2017/42c054449c6c40e5b1e704c2.webp)](https://www.freelug.org/IMG/jpg/IMG_1051.jpg)
+[![](/media/archive/2017/42c054449c6c40e5b1e704c2.webp)](/media/archive/2017/original-81424356856d324126548825.webp)
 
-[![](/media/archive/2017/1e18d44bc07574b5cecbc380.webp)](https://www.freelug.org/IMG/jpg/IMG_1054.jpg)
+[![](/media/archive/2017/1e18d44bc07574b5cecbc380.webp)](/media/archive/2017/original-73c395c4dcae0e8ce6fd91f8.webp)
 
-[![](/media/archive/2017/4b11d906a62507683e567971.webp)](https://www.freelug.org/IMG/jpg/IMG_1052.jpg)
+[![](/media/archive/2017/4b11d906a62507683e567971.webp)](/media/archive/2017/original-5c1c6daf476c818d69a16c39.webp)
 
 * * *
 

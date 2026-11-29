@@ -16,17 +16,17 @@ Pour sa première édition, nous étions peu nombreux, mais la bonne humeur éta
 
 Faute de temps, nous n’avons pas pu préparer un "layout" complexe. Nous avons donc simplement pris des éléments de réseau précédemment présentés, et nous avons improvisé sur place en fonction des tables disponibles.
 
-[![](/media/archive/2009/41d3a20f4c172e4c241d327f.webp)](https://www.freelug.org/IMG/jpg/dsc_6878.jpg)
+[![](/media/archive/2009/41d3a20f4c172e4c241d327f.webp)](/media/archive/2009/original-202f139fd0b168aecfc895ae.webp)
 
 C’est donc assez rapidement que le réseau a pris forme, et qu’une locomotive 12V a tourné toute seule toute la journée. Les autres exposants trains n’ont pas fait tourner leurs machines, ou très peu, car vu l’échelle, la boucle aurait été trop grande. Ils ont donc du se contenter de faire quelques aller-retours, et de présenter de façon statique leurs machines.
 
 La fille d’une des exposants était venue avec son train DUPLO... Peut-être une adhérente FreeLUG dans quelques années ?
 
-[![](/media/archive/2009/557570d86e3ba81a2795e487.webp)](https://www.freelug.org/IMG/jpg/dsc_6908.jpg)
+[![](/media/archive/2009/557570d86e3ba81a2795e487.webp)](/media/archive/2009/original-7f37570d797bc4aa259928be.webp)
 
 Notre réseau quant à lui était très mélangé, avec une partie ville au milieu, Médérik et sa base militaire sur la gauche. Florence à droite, elle, s’est improvisée une île pirate avec la série de cette année.
 
-[![](/media/archive/2009/eed4dbbeb7e76727b77dc941.webp)](https://www.freelug.org/IMG/jpg/dsc_6909.jpg)
+[![](/media/archive/2009/eed4dbbeb7e76727b77dc941.webp)](/media/archive/2009/original-70a02e46c99f20c857379a74.webp)
 
 Au fond, quelques modèles Technic, Créator, et StarWars ont pris place.
 

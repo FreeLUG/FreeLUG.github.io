@@ -39,6 +39,6 @@ Il fallait pouvoir placer quelques fidèles du village, j’ai donc reproduit su
 
 J’ai pu la mettre en place sur quelques expositions, lors de la reproduction de village. Voici justement une photo. En dessous, le lien vers sa galerie.
 
-[![](/media/archive/2014/f33783693bcb29d507c896a1.webp)](https://www.freelug.org/IMG/jpg/Art-02-45.jpg)
+[![](/media/archive/2014/f33783693bcb29d507c896a1.webp)](/media/archive/2014/original-98fb86dfe3db7f71a710b140.webp)
 
 [Photo de l’église en briques LEGO](http://photos.freelug.org/main.php/v/JAC/MOC/Batiment/Medieval/Eglise2Jussat/)

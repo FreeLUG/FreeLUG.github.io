@@ -74,7 +74,7 @@ Modèle de wagon :
 Voiture de voyageurs en 6 de large :  
 Le toit se retrouve donc entièrement arrondi ! :-)
 
-[![](/media/archive/2012/d8a41869adc224a5b42999a0.webp)](https://www.freelug.org/IMG/jpg/DSC02941.jpg)
+[![](/media/archive/2012/d8a41869adc224a5b42999a0.webp)](/media/archive/2012/original-dca9726dd322d119c8a24821.webp)
 
 Toit de bâtiment, qui utilise les pièces en pente traditionnelles et des courbes 42022 pour la partie haute
 

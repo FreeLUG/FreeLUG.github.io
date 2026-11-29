@@ -33,6 +33,6 @@ Pour l’occasion, un intrus a été caché dans le diorama, et le retrouver vou
 
 **Qui s’est caché dans le Diorama Hoth ?**
 
-La vitrine restera en place jusqu’au samedi 21, journée durant laquelle nous vous donnons rendez-vous (avec plusieurs membres de FreeLUG) pour une [animation](https://www.freelug.org/spip.php?article1983), avec au programme, des dioramas, des ateliers de constructions pour petits et grands, des lots à gagner, des jeux, de la bonne humeur !
+La vitrine restera en place jusqu’au samedi 21, journée durant laquelle nous vous donnons rendez-vous (avec plusieurs membres de FreeLUG) pour une [animation](/articles/animation-star-wars-a-la-grande-recre-st-bonnet-de-mure-le-21-fevrier-2015/), avec au programme, des dioramas, des ateliers de constructions pour petits et grands, des lots à gagner, des jeux, de la bonne humeur !
 
 **Bref, Rdv le 21 Février.**

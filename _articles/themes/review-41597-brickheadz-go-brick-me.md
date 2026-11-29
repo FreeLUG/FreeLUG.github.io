@@ -28,11 +28,11 @@ _Première question : devant ce bon ratio prix/pièce (environ 0.05€/pièce),
 
 **Présentation de la boite :**
 
-[![](/media/archive/2018/9c5b7f2b25e1aeb350db7696.webp)](https://www.freelug.org/IMG/jpg/01-5.jpg)
+[![](/media/archive/2018/9c5b7f2b25e1aeb350db7696.webp)](/media/archive/2018/original-7533189b152f392295bf6d91.webp)
 
 **Face avant**
 
-[![](/media/archive/2018/a58c432d7c74e1af9d1a041f.webp)](https://www.freelug.org/IMG/jpg/02-6.jpg)
+[![](/media/archive/2018/a58c432d7c74e1af9d1a041f.webp)](/media/archive/2018/original-84b14cca63f62e3981082fcf.webp)
 
 **Face arrière**
 
@@ -43,11 +43,11 @@ _Deuxième question : la promesse de création "sans limite", que suggère ce b
 
 **Contenu :**
 
-[![](/media/archive/2018/15c50b920efa2536d80a9ad1.webp)](https://www.freelug.org/IMG/jpg/03-5.jpg)
+[![](/media/archive/2018/15c50b920efa2536d80a9ad1.webp)](/media/archive/2018/original-59776e8e7f6a8f9a8dda6ecb.webp)
 
 **Contenu**
 
-[![](/media/archive/2018/4dfdcd3a12bb63a5802c5167.webp)](https://www.freelug.org/IMG/jpg/04-4.jpg)
+[![](/media/archive/2018/4dfdcd3a12bb63a5802c5167.webp)](/media/archive/2018/original-787763a3d3a8a2f7aa0c4a84.webp)
 
 **Une planche de stickers ? Une 1ère pour un brickheadz !**
 
@@ -55,7 +55,7 @@ Outre la notice, et la planche de stickers, il y a 7 sachets de pièces.
 Un seul est numéroté (1) et correspond au premier montage, qui permet de se faire un peu la main et comprendre comment construire une Brickheadz.  
 Ce sachet correspond tout simplement à la Brickheadz entièrement blanche.
 
-[![](/media/archive/2018/d9995fc9e1048643c54079d1.webp)](https://www.freelug.org/IMG/jpg/05-2.jpg)
+[![](/media/archive/2018/d9995fc9e1048643c54079d1.webp)](/media/archive/2018/original-01b1be9c8f068b5314b3c48c.webp)
 
 **Rapide aperçu du fonctionnement de la notice**
 
@@ -68,7 +68,7 @@ Un bref aperçu des pages résumées permet de voir de nombreuses possibilités 
 
 **Les pièces :**
 
-[![](/media/archive/2018/954eaa46809063cfb88cbae1.webp)](https://www.freelug.org/IMG/jpg/06-3.jpg)
+[![](/media/archive/2018/954eaa46809063cfb88cbae1.webp)](/media/archive/2018/original-2b0ba0dc4c9d7f62e9c811ec.webp)
 
 **Les sachets de pièces pour réaliser son auto-portrait**
 
@@ -80,7 +80,7 @@ Concentrons-nous sur les 6 sachets restants :
 
 Ce découpage par couleurs et utilisation est très pratique, pas besoin de trier, pas besoin de fouiller trop, les pièces se trouvent facilement (à noter, comme c’est de plus en plus le cas dans les set LEGO, les petites pièces sont dans des petits sachets dans les grands sachets).
 
-[![](/media/archive/2018/74049ad9a5c4d490ae972e77.webp)](https://www.freelug.org/IMG/jpg/07-2.jpg)
+[![](/media/archive/2018/74049ad9a5c4d490ae972e77.webp)](/media/archive/2018/original-a0b0bec11c45b60364ee6620.webp)
 
 **Enormément de couleurs pour ce set !**
 
@@ -88,7 +88,7 @@ Ce découpage par couleurs et utilisation est très pratique, pas besoin de trie
 
 Comme les exemples de base ne me correspondaient pas (principalement, les barbes n’étaient pas assez grosses...), je suis parti directement sur de la construction en autonomie.
 
-[![](/media/archive/2018/a2eda87760ee9d934d9c12ae.webp)](https://www.freelug.org/IMG/jpg/08.jpg)
+[![](/media/archive/2018/a2eda87760ee9d934d9c12ae.webp)](/media/archive/2018/original-9db50a875466f4fb242a20af.webp)
 
 **Mr Tribolego en Briques et en tenons !**
 
@@ -96,7 +96,7 @@ Je suis très contant du résultat : j’ai ma grosse barbe rousse, en T-shirt 
 
 **2ème construction : facile pour une novice ?**
 
-[![](/media/archive/2018/8ed3fd28cf63eb565876f71d.webp)](https://www.freelug.org/IMG/jpg/09-2.jpg)
+[![](/media/archive/2018/8ed3fd28cf63eb565876f71d.webp)](/media/archive/2018/original-fb3bf12fdcadc8b22bff7970.webp)
 
 **"Go Brick ME !" au révélateur d’une novice**
 
@@ -108,7 +108,7 @@ Cela nous a permis de faire quelques remarques sur le set :
 -   j’aurais bien aimé plus de pièces [22885](https://www.bricklink.com/v2/catalog/catalogitem.page?P=22885) car il y en a assez que pour 2 Brickheadz, alors que les pièces permettraient d’en faire facilement 6 ! (j’ai heureusement pu profiter d’une disponibilité au Store de SO-Ouest de vracs de pièces pour remplir un demi grand gobelet de ces pièces)
 -   du coup, même remarque pour les yeux qui ne sont que 6 (grâce au deux extra-parts)
 
-[![](/media/archive/2018/a1dc1d9f8a369fc5a94c3d86.webp)](https://www.freelug.org/IMG/jpg/10-4.jpg)
+[![](/media/archive/2018/a1dc1d9f8a369fc5a94c3d86.webp)](/media/archive/2018/original-cc0020b1315b98d4b2aa131c.webp)
 
 **Madame a réussi son auto-portrait (sans trop dériver toutefois de la notice)**
 
@@ -118,7 +118,7 @@ Le résultat pour madame est sympa. Elle s’est permis une ou deux petites modi
 
 ## Conclusion :
 
-[![](/media/archive/2018/01ac1400acfd52434af233db.webp)](https://www.freelug.org/IMG/jpg/11-3.jpg)
+[![](/media/archive/2018/01ac1400acfd52434af233db.webp)](/media/archive/2018/original-12ae6b8079e57b4c5adc57ea.webp)
 
 **Mission réussie !**
 
@@ -126,7 +126,7 @@ Le résultat pour madame est sympa. Elle s’est permis une ou deux petites modi
 Nous avons pu faire trois Brickheadz (la Blanche et nos deux auto-portraits, au bémol près de la pièce [22885](https://www.bricklink.com/v2/catalog/catalogitem.page?P=22885) qui n’est dispo qu’en quantité pour en faire 2).  
 La quantité de pièces restantes me donne l’impression que je dois pouvoir facilement en faire 4 autres (A suivre ?...).
 
-[![](/media/archive/2018/388dd6ea992d995a2be8fce6.webp)](https://www.freelug.org/IMG/jpg/12-4.jpg)
+[![](/media/archive/2018/388dd6ea992d995a2be8fce6.webp)](/media/archive/2018/original-6488c36a31bf3d535c0e3900.webp)
 
 **Quelques accessoires...**
 
@@ -156,11 +156,11 @@ Ce choix s’est fait pour deux raisons :
 -   nous avons utilisé quasi la totalité des pièces Tan pour représenter une peau caucasienne
 -   je suis parti dans une création en 3 de large, pour représenter le gabarit réduit d’un petit bonhomme de 2 ans
 
-[![](/media/archive/2018/9c9e9d8ded935b6d355cc383.webp)](https://www.freelug.org/IMG/jpg/13-2.jpg)
+[![](/media/archive/2018/9c9e9d8ded935b6d355cc383.webp)](/media/archive/2018/original-27c0bd844aeee7c0624cfe5e.webp)
 
 **Enfant Brickheadz vu de face**
 
-[![](/media/archive/2018/e9c69a05b1dfd157550072c1.webp)](https://www.freelug.org/IMG/jpg/14-3.jpg)
+[![](/media/archive/2018/e9c69a05b1dfd157550072c1.webp)](/media/archive/2018/original-8ce50e5e014629de707578e2.webp)
 
 **Enfant Brickheadz vu de 3/4**
 
@@ -168,7 +168,7 @@ Ce choix s’est fait pour deux raisons :
 
 **J’espère que ma Review vous a plu, et nous vous disons à la prochaine !**
 
-[![](/media/archive/2018/5bb109eb26c1ad485e53bca6.webp)](https://www.freelug.org/IMG/jpg/15.jpg)
+[![](/media/archive/2018/5bb109eb26c1ad485e53bca6.webp)](/media/archive/2018/original-024b6188c542ca00af39eb95.webp)
 
 **Photo de famille**
 

@@ -124,7 +124,7 @@ Comme à chaque itération, j’ai vu de bien belles réalisation, que ce soit c
 
 En ce qui me concerne, j’étais un AFOL 100% Technic jusqu’ici, et cette année, avec le concours de ma compagne (que je pourris de LEGO pour qu’elle s’y mette - oui, je sais, c’est fourbe, mais ça a marché), nous avons rempli un petit espace de la LGV avec du City. Un premier jet, fait de maison Creator en majorité, qui nous a donné envie d’aller plus loin.
 
-[![](/media/archive/2012/d64f5bbb5d82efb109e2a389.webp)](https://www.freelug.org/IMG/jpg/BaB_08_FreeLUG_mon_espace_resized.jpg)
+[![](/media/archive/2012/d64f5bbb5d82efb109e2a389.webp)](/media/archive/2012/original-9e887bd993de80e7a9bc3661.webp)
 
 Oui, je n’ai pas résisté, j’ai quand même un peu de Technic recyclé en éolienne :-)
 

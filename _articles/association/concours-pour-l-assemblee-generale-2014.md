@@ -34,7 +34,7 @@ Forte d’un peu plus de 260 adhérents répartis aux six coins de l’hexagone 
 Nos rassemblements, expositions, le décor de la LGV, deviennent ainsi des moments privilégiés pour assembler la "Rue FreeLUG", à chaque fois différente par la présence des régions représentées.
 
 Un petit article sur le site est publié depuis la première édition, reprenant la traduction d’un petit guide de construction modulaire ayant déjà fait ses preuves.  
-[http://www.freelug.org/spip.php?article1445](http://www.freelug.org/spip.php?article1445)
+[/articles/la-rue-freelug-le-guide-de-la-construction-modulaire/](/articles/la-rue-freelug-le-guide-de-la-construction-modulaire/)
 
 Pour cette seconde édition, suite à l’expérience de la première, nous introduisons :
 
@@ -43,7 +43,7 @@ Pour cette seconde édition, suite à l’expérience de la première, nous intr
 
 Chaque construction sera "jugée" sur l’originalité et la qualité des détails, intérieurs et extérieurs.
 
-[![](/media/archive/2014/802d9d1deecd2bcd734c8e3e.webp)](https://www.freelug.org/IMG/jpg/IMG_1602.jpg)
+[![](/media/archive/2014/802d9d1deecd2bcd734c8e3e.webp)](/media/archive/2014/original-2b4391b05283a6f785abd9b6.webp)
 
 **Rue FreeLUG AG2012**
 

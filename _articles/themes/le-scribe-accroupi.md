@@ -21,27 +21,27 @@ Souhaitant être original, j’ai laissé de côté tout les sujets les plus con
 
 Il s’agit d’une sculpture polychrome de l’Égypte antique représentant un scribe assis en tailleur : le scribe accroupi [^1].
 
-[![](/media/archive/2017/461c155fc532a3a0eda29488.webp)](https://www.freelug.org/IMG/jpg/Scribe_Accroupi.jpg)
+[![](/media/archive/2017/461c155fc532a3a0eda29488.webp)](/media/archive/2017/original-ba768072cd26eafc5eacdcce.webp)
 
 La construction en pièces LEGO du personnage nécessite un socle permettant un décalage entre l’arrière en 5 tenons de large et l’avant représentant les jambes, montées en SNOT, en 6 tenons de large.
 
-[![](/media/archive/2017/e925c695799b0234082c1386.png)](https://www.freelug.org/IMG/png/Page_3.png)
+[![](/media/archive/2017/e925c695799b0234082c1386.png)](/media/archive/2017/original-6fb2da61ab8b05fe2c20c418.png)
 
-[![](/media/archive/2017/c4a6012dd7148316a5187a3f.png)](https://www.freelug.org/IMG/png/Page_7.png)
+[![](/media/archive/2017/c4a6012dd7148316a5187a3f.png)](/media/archive/2017/original-2a5d3e005f4f422441538de3.png)
 
 Mis à part ce montage technique, le reste du corps (buste, tête, bras) est classique.
 
 Cela ne se voit pas sur les images, mais notez que le bras droit est fixé plus haut sur le buste que le bras gauche, avec un décalage d’un demi tenon.
 
-[![](/media/archive/2017/07f815d68aef30be4dccb7a9.png)](https://www.freelug.org/IMG/png/Page_12.png)
+[![](/media/archive/2017/07f815d68aef30be4dccb7a9.png)](/media/archive/2017/original-bfb57d035a666d2af4f20fb9.png)
 
 Le papyrus - un rouleau de papier partiellement déroulé - est représenté par une petite porte placée à plat. [^2]
 
-[![](/media/archive/2017/51b0a4b4695f17916948fbd1.png)](https://www.freelug.org/IMG/png/Page_14.png)
+[![](/media/archive/2017/51b0a4b4695f17916948fbd1.png)](/media/archive/2017/original-5df909a0538281e04ad059f9.png)
 
 Voici enfin le modèle "en vrai", placé dans son écrin respectant très largement le règlement du concours d’une création tenant sur une plaque 16x16.
 
-[![](/media/archive/2017/2ff21c4d326c0969886a209b.webp)](https://www.freelug.org/IMG/jpg/photoMOC.jpg)
+[![](/media/archive/2017/2ff21c4d326c0969886a209b.webp)](/media/archive/2017/original-9e559356062ae3875a1fdd9b.webp)
 
 Vous retrouverez la notice détaillée complète ci-dessous sous forme d’un fichier pdf. Je suis d’autant plus content de la partager qu’elle a déjà inspiré un autre constructeur pour la création d’un bouddha.
 

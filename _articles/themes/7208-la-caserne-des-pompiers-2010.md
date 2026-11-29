@@ -24,13 +24,13 @@ Pour rappel, la première caserne des pompiers date de 1970 ([réf : 347](http:
 
 La face avant représente la caserne vue de face avec les véhicules en intervention et un encart pour montrer le nouvel accessoire : le filet pour amortir les chutes. La face arrière reprend la photo de la face avant et y ajoute des possibilités de jeu et une partie de la gamme pompier (bateau et 3 véhicules)
 
-[![](/media/archive/2010/592c2faf5783d78b23926ffd.webp)](https://www.freelug.org/IMG/jpg/boite-3.jpg)
+[![](/media/archive/2010/592c2faf5783d78b23926ffd.webp)](/media/archive/2010/original-d954e4afe175f3f2fa964009.webp)
 
 ## Le contenu
 
 La boîte est composée de 9 sachets (dont 8 numérotés) et 4 notices, 2 plaques voie (16x16), 2 plaques de base (8x16) et une planche d’autocollants.
 
-[![](/media/archive/2010/5f4e3b7a167868111603ea10.webp)](https://www.freelug.org/IMG/jpg/sachet_notice.jpg)
+[![](/media/archive/2010/5f4e3b7a167868111603ea10.webp)](/media/archive/2010/original-6efe83f8e49f5260e640f4ca.webp)
 
 Le montage s’effectue en 3 grandes étapes :  
 **–** La camionnette (1 sachet, notice 1)  
@@ -70,7 +70,7 @@ Le montage de la grande échelle se fait donc en 2 étapes sur la même notice 
 
 Le châssis part d’une base symétrique en assemblage de plate puis se construit de l’arrière vers l’avant.
 
-[![](/media/archive/2010/a9777aae87a41699bd456d51.webp)](https://www.freelug.org/IMG/jpg/gr_echelle.jpg)
+[![](/media/archive/2010/a9777aae87a41699bd456d51.webp)](/media/archive/2010/original-12c29be35a7bd84e8e72d873.webp)
 
 C’est le sachet qui contient le plus de minifig (2). Le châssis est très robuste de par sa conception (assemblage de 3 niveaux de plate) et permet une cabine plus légère.
 

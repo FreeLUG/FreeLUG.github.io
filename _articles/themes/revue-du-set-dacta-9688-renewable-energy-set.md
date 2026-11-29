@@ -19,13 +19,13 @@ Voici le détail de la boîte (dessous et les 4 côtés) :
 
 ![](/media/archive/2010/78430d9ddb034a9924e2739a.webp)
 
-[![](/media/archive/2010/5714b86a3804f107160950ec.webp)](https://www.freelug.org/IMG/jpg/Lego_Dacta_9688_-_03_-_Cote_1.jpg)
+[![](/media/archive/2010/5714b86a3804f107160950ec.webp)](/media/archive/2010/original-54771e6885b40c454ac601b4.webp)
 
-[![](/media/archive/2010/0fa17ef3a95d844594058453.webp)](https://www.freelug.org/IMG/jpg/Lego_Dacta_9688_-_04_-_Cote_2.jpg)
+[![](/media/archive/2010/0fa17ef3a95d844594058453.webp)](/media/archive/2010/original-4485d171a15f8c37f7a82472.webp)
 
-[![](/media/archive/2010/bdecf08dd45c6679d9a8c4f8.webp)](https://www.freelug.org/IMG/jpg/Lego_Dacta_9688_-_05_-_Cote_3.jpg)
+[![](/media/archive/2010/bdecf08dd45c6679d9a8c4f8.webp)](/media/archive/2010/original-6a60ac0f253393de80e1d22e.webp)
 
-[![](/media/archive/2010/5d69511188c1b113b1e76740.webp)](https://www.freelug.org/IMG/jpg/Lego_Dacta_9688_-_06_-_Cote_4.jpg)
+[![](/media/archive/2010/5d69511188c1b113b1e76740.webp)](/media/archive/2010/original-7292d22064fef35a8f45c3ab.webp)
 
 Après l’avoir longuement observée, l’idée de l’ouvrir m’a subitement traversé l’esprit :
 
@@ -33,11 +33,11 @@ Après l’avoir longuement observée, l’idée de l’ouvrir m’a subitement 
 
 J’ai alors aperçu le Graal :
 
-[![](/media/archive/2010/0e0aad4acea463124b18879a.webp)](https://www.freelug.org/IMG/jpg/Lego_Dacta_9688_-_08_-_Contenu_1.jpg)
+[![](/media/archive/2010/0e0aad4acea463124b18879a.webp)](/media/archive/2010/original-e1196b31b456a0f1367bec4c.webp)
 
 Que j’ai déballé avec l’impatience d’un président de FreeLUG attendant l’ouverture d’un Pick-a-Brick :
 
-[![](/media/archive/2010/8b42729d3f959e124b0f52a2.webp)](https://www.freelug.org/IMG/jpg/Lego_Dacta_9688_-_09_-_Contenu_2.jpg)
+[![](/media/archive/2010/8b42729d3f959e124b0f52a2.webp)](/media/archive/2010/original-a54aad8c70c17e773c1c2b68.webp)
 
 Sans les notices :
 
@@ -54,21 +54,21 @@ avec le détail de son accumulateur (de 150 mAh ! Attention les yeux ! Livré 
 Voici les autres pièces composant ce set :  
 **–** La cellule solaire :
 
-[![](/media/archive/2010/48c2bdb3c27e869b2b2403ab.webp)](https://www.freelug.org/IMG/jpg/Lego_Dacta_9688_-_14_-_Cellule_solaire_dessus.jpg)
+[![](/media/archive/2010/48c2bdb3c27e869b2b2403ab.webp)](/media/archive/2010/original-d80c7a0259694ea9e71affae.webp)
 
-[![](/media/archive/2010/49cad85f66bda626df58279c.webp)](https://www.freelug.org/IMG/jpg/Lego_Dacta_9688_-_15_-_Cellule_solaire_cote.jpg)
+[![](/media/archive/2010/49cad85f66bda626df58279c.webp)](/media/archive/2010/original-ba04787a5b7bc8c04e3d7d1f.webp)
 
 **–** Le moteur-générateur (que Philo va certainement tester bientôt pour compléter son comparatif des moteurs LEGO) :
 
 ![](/media/archive/2010/9e6fd8804ae0d7f481caa4df.webp)
 
-[![](/media/archive/2010/2376c3f5936e10e1c6831857.webp)](https://www.freelug.org/IMG/jpg/Lego_Dacta_9688_-_17_-_Moteur_generateur_dessous.jpg)
+[![](/media/archive/2010/2376c3f5936e10e1c6831857.webp)](/media/archive/2010/original-f25b9e5e68006500740e91b9.webp)
 
 **–** Les pales :
 
-[![](/media/archive/2010/414cf900f8378ba7871e263c.webp)](https://www.freelug.org/IMG/jpg/Lego_Dacta_9688_-_18_-_Pale_dessus.jpg)
+[![](/media/archive/2010/414cf900f8378ba7871e263c.webp)](/media/archive/2010/original-21f84ed0dbc2ff0f29273cfc.webp)
 
-[![](/media/archive/2010/9f6547ae128276f73e0d5591.webp)](https://www.freelug.org/IMG/jpg/Lego_Dacta_9688_-_19_-_Pale_profil.jpg)
+[![](/media/archive/2010/9f6547ae128276f73e0d5591.webp)](/media/archive/2010/original-2917730094e2f53a08a4736b.webp)
 
 ![](/media/archive/2010/64b2fdbf7dfab5ea5c5ee8e0.webp)
 
@@ -87,21 +87,21 @@ Je l’ai donc connecté à la batterie PFS, mais ça n’a pas marché non-plus
 Je l’ai donc connecté à un bloc de piles (battery pack). Là, ça a commencé à charger. Voici différentes étapes :  
 **–** vide :
 
-[![](/media/archive/2010/30a032c284560a9b7def3d6b.webp)](https://www.freelug.org/IMG/jpg/Lego_Dacta_9688_-_23_-_En_charge_1.jpg)
+[![](/media/archive/2010/30a032c284560a9b7def3d6b.webp)](/media/archive/2010/original-3afdcc26d7f33c391f76817d.webp)
 
   
 **–** en charge :
 
-[![](/media/archive/2010/25ed68b9d9c41a3bb482bfc9.webp)](https://www.freelug.org/IMG/jpg/Lego_Dacta_9688_-_22_-_Charge_avec_battery_pack.jpg)
+[![](/media/archive/2010/25ed68b9d9c41a3bb482bfc9.webp)](/media/archive/2010/original-7dad331a733fdc9d7d60072f.webp)
 
 Notez le symbole de courant qui clignote.
 
-[![](/media/archive/2010/b1c8e16441eb15442cfeda0f.webp)](https://www.freelug.org/IMG/jpg/Lego_Dacta_9688_-_24_-_En_charge_2.jpg)
+[![](/media/archive/2010/b1c8e16441eb15442cfeda0f.webp)](/media/archive/2010/original-a6abf20c2dedc122a8e403dc.webp)
 
   
 **–** complètement chargé :
 
-[![](/media/archive/2010/9c9f99c3308274e4ca86f859.webp)](https://www.freelug.org/IMG/jpg/Lego_Dacta_9688_-_25_-_En_charge_3.jpg)
+[![](/media/archive/2010/9c9f99c3308274e4ca86f859.webp)](/media/archive/2010/original-4ef731d89d5cd147a30797fb.webp)
 
 Hé oui, l’accu n’accepte que 100 Joules maximum !  
 Cela représente 0,027777778 Watts !  
@@ -111,7 +111,7 @@ A l’heure actuelle, je ne sais pas si on peut utiliser plusieurs energy-meter 
 
 A noter que 5h après, il était toujours plein ; pas trop de fuite de courant donc ! (ajout : il semble quand même qu’il y ait des pertes)
 
-[![](/media/archive/2010/a04996051730f78cdb93d0d0.webp)](https://www.freelug.org/IMG/jpg/Lego_Dacta_9688_-_26_-_Accu_toujours_charge_apres_5h.jpg)
+[![](/media/archive/2010/a04996051730f78cdb93d0d0.webp)](/media/archive/2010/original-b62b17013dfc932dafed0e32.webp)
 
 J’ai repris la batterie PFS pour refaire un essai et m’apercevoir de l’obligation de passer par le dessous de l’appareil.  
 J’ai un peu déchargé l’accu avec le moteur puis branché la batterie.
@@ -120,13 +120,13 @@ J’ai un peu déchargé l’accu avec le moteur puis branché la batterie.
 
 Les clichés suivants ont été pris à quelques secondes d’intervalle :
 
-[![](/media/archive/2010/7b93eeed2cd8b1a8501f0c1d.webp)](https://www.freelug.org/IMG/jpg/Lego_Dacta_9688_-_28_-_Recharge_avec_batterie_PFS_2.jpg)
+[![](/media/archive/2010/7b93eeed2cd8b1a8501f0c1d.webp)](/media/archive/2010/original-77eb055ae34c88be70df3f55.webp)
 
-[![](/media/archive/2010/4b5cbdd7eaabcdf0dd5540e9.webp)](https://www.freelug.org/IMG/jpg/Lego_Dacta_9688_-_29_-_Recharge_avec_batterie_PFS_3.jpg)
+[![](/media/archive/2010/4b5cbdd7eaabcdf0dd5540e9.webp)](/media/archive/2010/original-e3c276d8ee073dcf00b3e228.webp)
 
-[![](/media/archive/2010/3a5dda2369c6eb3d24b9134e.webp)](https://www.freelug.org/IMG/jpg/Lego_Dacta_9688_-_30_-_Recharge_avec_batterie_PFS_4.jpg)
+[![](/media/archive/2010/3a5dda2369c6eb3d24b9134e.webp)](/media/archive/2010/original-06ba59bd82631c4b4c42d7ec.webp)
 
-[![](/media/archive/2010/e574c2d43e3a92c167f94a2f.webp)](https://www.freelug.org/IMG/jpg/Lego_Dacta_9688_-_31_-_Recharge_avec_batterie_PFS_5.jpg)
+[![](/media/archive/2010/e574c2d43e3a92c167f94a2f.webp)](/media/archive/2010/original-e9db3b9c84ce839622624f95.webp)
 
 (à 100%, ça clignote !)
 
@@ -159,7 +159,7 @@ Est-ce que TLC va un jour sortir un set équivalent pour le grand public ? Est-
 
 Voici maintenant quelques photos de l’avertissement, des notices, ainsi que du "mode d’emploi" de l’energy-meter :
 
-[![](/media/archive/2010/654e0ac3a4908dc071dca9d5.webp)](https://www.freelug.org/IMG/jpg/Lego_Dacta_9688_-_32_-_Avertissement.jpg)
+[![](/media/archive/2010/654e0ac3a4908dc071dca9d5.webp)](/media/archive/2010/original-6ccac4694634a49b1adcf036.webp)
 
 ![](/media/archive/2010/d2fc2bce41867b9d88020d68.webp)
 
@@ -169,7 +169,7 @@ Voici maintenant quelques photos de l’avertissement, des notices, ainsi que du
 
 ![](/media/archive/2010/1c6f037153a5fe624e7649ce.webp)
 
-[![](/media/archive/2010/cd09b4c81270dbd5fb948dbb.webp)](https://www.freelug.org/IMG/jpg/Lego_Dacta_9688_-_37_-_Mode_op_dans_3eme_notice_2.jpg)
+[![](/media/archive/2010/cd09b4c81270dbd5fb948dbb.webp)](/media/archive/2010/original-729d0a1c56e44ba4cd707aa2.webp)
 
 ![](/media/archive/2010/3a8b3873f29bfa9986d7acc1.webp)
 
@@ -181,9 +181,9 @@ Petite aparté : le système de connexion PFS est bien, mais pas évident à d�
 
 Ici, sous la cellule solaire comme sous l’energy-meter, la prise PFS est dans un creux plus grand que le volume de la fiche. Du coup, en ce qui me concerne, j’utilise un bout de ficelle :
 
-[![](/media/archive/2010/35592912b1487740c0f71345.webp)](https://www.freelug.org/IMG/jpg/Lego_Dacta_9688_-_41_-_Schuss.jpg)
+[![](/media/archive/2010/35592912b1487740c0f71345.webp)](/media/archive/2010/original-2285eda72a98d930d393ed05.webp)
 
-[![](/media/archive/2010/688d00288128493166933baa.webp)](https://www.freelug.org/IMG/jpg/Lego_Dacta_9688_-_42_-_Schtuss_en_place.jpg)
+[![](/media/archive/2010/688d00288128493166933baa.webp)](/media/archive/2010/original-09f3a413e754e5c8f032f68d.webp)
 
 Il suffit de rentrer la ficelle dans le trou pour qu’elle ne gêne pas la connexion avec d’autres briques. J’ai fait un noeud de chaque côté pour y passer un doigt, mais je pense qu’un simple bout de ficelle suffit (et donc prendra moins de place).
 

@@ -30,7 +30,7 @@ Cet évènement est la plus grande exposition régionale, sur 1500m² dans deux 
 
 Toute l’équipe des Afols de Rhône-Alpes était assez frustrée par l’annulation de l’exposition lyonnaise. Mais ils ont joué le jeu, et ils ont reporté leur énergie sur l’exposition dromoise. Résultat, 9 participants pour monter un réseau de 18m de long sur 3 de large...
 
-[![](/media/archive/2007/b02a6b710499945c3afb2358.webp)](https://www.freelug.org/IMG/jpg/StRambert01.jpg)
+[![](/media/archive/2007/b02a6b710499945c3afb2358.webp)](/media/archive/2007/original-2ade50bd8e73d53662a5c75f.webp)
 
 **Table d’exposition**
 
@@ -66,7 +66,7 @@ Le petit MOC s’est rapidement transformé en module pour des raisons de facili
 
 Puis très vite la contrainte de temps s’est manifestée. En effet, je devais concevoir, construire et modéliser sous [MLCAD](http://www.brickwiki.org/index.php?title=MLCAD) bien avant la date de l’exposition pour laisser le temps à Loys et Denis de construire le module chez eux. Bien sûr, j’ai délivré des versions intermédiaires de la notice de montage afin qu’ils puissent monter leur exemplaire en parallèle ; cela dit les délais étaient quand même assez courts, et j’espère que lors de la prochaine exposition de mon module, ils auront le temps de mettre les minifigs ! :-)
 
-[![](/media/archive/2007/59bd080c0a6a4250b08776c7.webp)](https://www.freelug.org/IMG/jpg/PICT0051.jpg)
+[![](/media/archive/2007/59bd080c0a6a4250b08776c7.webp)](/media/archive/2007/original-990a77ffd1fcec0456859f16.webp)
 
 Il m’arrive de concevoir des MOC uniquement en virtuel, mais pour un module entier, j’ai senti le besoin de le construire en réel chez moi, afin de mieux me rendre compte du résultat. J’essayais d’éviter d’utiliser des pièces trop spécifiques ou rares pour faciliter le travail de mes compères, ce qui m’a apporter de nouveaux challenges. Pourtant il semblerait que certains montages aient été encore trop alambiqués, montages qu’ils ont vite qualifié de "banbanteries"... :-)
 
@@ -165,7 +165,7 @@ _Samedi 10 novembre 2007, St Rambert, 10h_
 L’exposition commence enfin ! Le public est au rendez-vous. Je passe deux jours à discuter LEGO avec tous le monde, que ce soit les autres Afols ou avec le public qui nous aborde, ébahi par la taille de notre décor/réseau.  
 J’en profite pleinement car il faut dire que je rencontre enfin d’autres Afols...
 
-[![](/media/archive/2007/4b890a923baa9b4c3d54e656.webp)](https://www.freelug.org/IMG/jpg/100_3631.jpg)
+[![](/media/archive/2007/4b890a923baa9b4c3d54e656.webp)](/media/archive/2007/original-7d457f4782dce9353dba6774.webp)
 
 **Vue d’ensemble de mon module**
 

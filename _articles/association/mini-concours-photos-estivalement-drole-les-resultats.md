@@ -20,7 +20,7 @@ source_url: "https://www.freelug.org/spip.php?article3126"
 
 10 participants ont sorti leur appareil photo cet été pour immortaliser des figurines LEGO en décor réel mais 9 seulement seront jugés car la dernière participation reçue était hors délai. Il est temps de découvrir l’album photo des vacances.
 
-Vous pouvez retrouver le [règlement de ce concours ici](https://www.freelug.org/spip.php?article3119).
+Vous pouvez retrouver le [règlement de ce concours ici](/articles/mini-concours-photos-estivalement-drole/).
 
 Tout d’abord, nous tenons à remercier les 10 participants qui nous ont proposé de jolies photos où l’humour est omniprésent. Le 10 - Erik A. n’est pas inclus dans le vote car sa participation est arrivée hors délai mais cela n’empêche en aucun cas de présenter sa photo sur cette page.
 
@@ -28,61 +28,61 @@ Les participations sont présentées dans l’ordre de réception.
 
 **01 - Duy Hai D. - Bonne trouvaille à la plage**
 
-[![](/media/archive/2021/d0b0a512330c0122473d523d.webp)](https://www.freelug.org/IMG/jpg/dhd_-_01_grand_.jpg)
+[![](/media/archive/2021/d0b0a512330c0122473d523d.webp)](/media/archive/2021/original-287b5299cdd5e5003036d5c0.webp)
 
 * * *
 
 **02 - Gaultier O.-G. - La Main Verte**
 
-[![](/media/archive/2021/f5e47304e3fb07ac7ea6c04e.webp)](https://www.freelug.org/IMG/jpg/gog-01_grand_.jpg)
+[![](/media/archive/2021/f5e47304e3fb07ac7ea6c04e.webp)](/media/archive/2021/original-b9042340a698b6f8e5adf15f.webp)
 
 * * *
 
 **03 - Nathan B. (11 ans) - Île du diable perdu**
 
-[![](/media/archive/2021/3f3003d0ece88e8b11d40e21.webp)](https://www.freelug.org/IMG/jpg/nab-01_grand_.jpg)
+[![](/media/archive/2021/3f3003d0ece88e8b11d40e21.webp)](/media/archive/2021/original-23f1cd221f780e35a2adae14.webp)
 
 * * *
 
 **04 - Nadège B. - Rencontre avec la baleinicorne**
 
-[![](/media/archive/2021/9b35f576bc8fbf2f281c4273.webp)](https://www.freelug.org/IMG/jpg/nb-01_grand_-2.jpg)
+[![](/media/archive/2021/9b35f576bc8fbf2f281c4273.webp)](/media/archive/2021/original-784b0aea19439ad887bd3a26.webp)
 
 * * *
 
 **05 - Camille V. - La revanche de la glace à la fig’**
 
-[![](/media/archive/2021/7bf1c7ee7ce3827b1235378d.webp)](https://www.freelug.org/IMG/jpg/cv-01-2.jpg)
+[![](/media/archive/2021/7bf1c7ee7ce3827b1235378d.webp)](/media/archive/2021/original-0ba34774011aef5b2722b17e.webp)
 
 * * *
 
 **06 - Rémi L. - Camping Sauvage**
 
-[![](/media/archive/2021/2aa4b5f869458440ba4c397e.webp)](https://www.freelug.org/IMG/jpg/rl-01_grand_-5.jpg)
+[![](/media/archive/2021/2aa4b5f869458440ba4c397e.webp)](/media/archive/2021/original-cc42c8f4c17f52c21de2e734.webp)
 
 * * *
 
 **07 - Maxime D. - Un BBQ sous un soleil Freelugien**
 
-[![](/media/archive/2021/3a6cb40c03a0d4c89047e8cc.webp)](https://www.freelug.org/IMG/jpg/md-01_grand_.jpg)
+[![](/media/archive/2021/3a6cb40c03a0d4c89047e8cc.webp)](/media/archive/2021/original-bc564331b787e72a0c5fc8bb.webp)
 
 * * *
 
 **08 - Jean-Michel R - Vraiment l’été ?**
 
-[![](/media/archive/2021/f77c927494138f2f8e60189a.webp)](https://www.freelug.org/IMG/jpg/jmr-01_grand_-2.jpg)
+[![](/media/archive/2021/f77c927494138f2f8e60189a.webp)](/media/archive/2021/original-d7d576f426294e07100c6d2a.webp)
 
 * * *
 
 **09 - Julien F. - Tea-Time au sommet**
 
-[![](/media/archive/2021/6a7a40b37fcae5141a1009ec.webp)](https://www.freelug.org/IMG/jpg/jf-01_grand_-2.jpg)
+[![](/media/archive/2021/6a7a40b37fcae5141a1009ec.webp)](/media/archive/2021/original-f0a171e623564fb1b541a58c.webp)
 
 * * *
 
 **10 - Erik A. - Mouette perchée**
 
-[![](/media/archive/2021/1300ff190b3f92aef3a9b3cb.png)](https://www.freelug.org/IMG/png/ea-01_grand_.png)
+[![](/media/archive/2021/1300ff190b3f92aef3a9b3cb.png)](/media/archive/2021/original-46a4b6f430472cb11ba98fa9.png)
 
 * * *
 
@@ -122,7 +122,7 @@ Vous pouvez retrouver la vidéo du tirage [ici](https://www.youtube.com/watch?v=
 
 Pour expliquer le nombre de points plus élevés que d’habitude sur ce concours, ce n’est pas que nous avons eu plus de juges que d’habitude mais juste une nouvelle version de vote par critère. Chaque participant gagnait des points en fonction de critères définis. La méthode est intéressante et sera surement améliorée pour les concours à venir. Ci dessous le bulletin de vote vierge pour les plus curieux.
 
-[![](/media/archive/2021/69eb9cd69c2008e8ded0ceea.webp)](https://www.freelug.org/IMG/jpg/vote_022.jpg)
+[![](/media/archive/2021/69eb9cd69c2008e8ded0ceea.webp)](/media/archive/2021/original-cc2d0e17965215768be36bc0.webp)
 
 Classement :  
 1\. Camille V. (125 pts)  

@@ -251,7 +251,7 @@ La nouvelle moto utilise toute la nouveauté LEGO : nouvelle coque moto, moto e
 
 Je n’ai pas pu résister malgré d’être un puriste de sets officiels de tenter une expérience hors du commun. Après avoir longuement réfléchi j’ai décidé de peindre 121 motos au couleur de la gendarmerie nationale française. Face à un tel sacrilège, je devais mettre la barre haute en arrivant à un résultat très réaliste. Pour cela je me suis adressé à des spécialistes qui m’ont donné la meilleure façon pour arriver à la perfection. Le pinceau est à proscrire... il faut travailler avec un pistolet (à projection fine) pour voiture et un apprêt pour faire en sorte que la peinture voiture se fixe bien sur la pièce. Avec les nouvelles technologies des garages, un appareil calcule exactement la couleur désirée. Pour cela un appareil doit être placé sur la surface colorée, l’enregistrement donne les quantités de chaque couleur pour arriver à la couleur voulue. Aujourd’hui mes 121 motos qui ont défilé le 14 juillet 2007 à Toy’s R Us de Dijon ont la couleur véridique des grandes et la couleur se confond avec la pièce.
 
-[![](/media/archive/2007/1a533c455e5e661707d0708a.webp)](https://www.freelug.org/IMG/jpg/0000_les_83_very_next.jpg)
+[![](/media/archive/2007/1a533c455e5e661707d0708a.webp)](/media/archive/2007/original-4bea3c8c863bc8a0e55bd68b.webp)
 
 **défilé du 14 juillet 2007**
 
@@ -264,7 +264,7 @@ _Le prochain objectif : la lumière (voire le son :)_
 J’ai découvert un allemand qui a travaillé sur le principe des diodes incorporées dans différents modèles dont le 7235 [http://www.mnop.de/steinbohrer/](http://www.mnop.de/steinbohrer/)  
 (d’ailleurs si la cellule traduction de FreeLUG pouvait faire un article dessus je pense que cela pourrait être sympa)
 
-[![](/media/archive/2007/d232c3b3b0ba8faac0a64cf8.webp)](https://www.freelug.org/IMG/jpg/alarm0.jpg)
+[![](/media/archive/2007/d232c3b3b0ba8faac0a64cf8.webp)](/media/archive/2007/original-a432db59ddc379656277fc89.webp)
 
 **quand les afols bricolent...**
 

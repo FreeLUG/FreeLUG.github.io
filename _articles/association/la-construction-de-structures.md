@@ -185,7 +185,7 @@ Brique de base 4x16 servant de toit à la structure
 
 Et maintenant un exemple de montage :
 
-[![](/media/archive/2008/b0a8a907956996b648d93405.webp)](https://www.freelug.org/IMG/jpg/recouvrement_module.jpg)
+[![](/media/archive/2008/b0a8a907956996b648d93405.webp)](/media/archive/2008/original-46896e00f179bd615de592a7.webp)
 
 **Toit**
 

@@ -20,27 +20,27 @@ Ah ! les REF, prendre un week-end pour passer un moment entre fans de la brique
 
 Avec Pierre L, nous avons programmé les points clés de ce moment légotique, avec notamment une soirée crêpe le samedi soir. Les crêpes avait été achetées auprès d’une crêperie voisine et chaque participant devait la garnir à son gré. Ce fut un grand succès, à tel point que les garnitures prévues n’ont pas été suffisantes. L’ensemble des participants a trouvé l’idée géniale et cela a donné l’occasion à de bons moments de rigolade.
 
-[![](/media/archive/2014/d540fdb30fca1844cc13f12c.webp)](https://www.freelug.org/IMG/jpg/DSC_7206.jpg)
+[![](/media/archive/2014/d540fdb30fca1844cc13f12c.webp)](/media/archive/2014/original-379117bb0df2520f0858f435.webp)
 
 Avec l’équipe de la FAA, 2 concours ont été proposés aux participants : le premier, "BZH : Bienvenu en Zone Humide", consistait à traduire le fameux dicton disant qu’il pleut tout le temps en Bretagne.
 
-[![](/media/archive/2014/298d7ed7f19d978fa316243e.webp)](https://www.freelug.org/IMG/jpg/DSC_7024.jpg)
+[![](/media/archive/2014/298d7ed7f19d978fa316243e.webp)](/media/archive/2014/original-07dcea031755ff0b70c40255.webp)
 
 5 participants se sont illustrés avec comme gagnant la famille Dallet pour les 2 premiers prix.
 
 L’autre concours consistait à créer un phare avec des thèmes LEGO (Star Wars, Espace, City...)
 
-[![](/media/archive/2014/127e5bf3fd3b52a4ec42fdc6.webp)](https://www.freelug.org/IMG/jpg/DSC_7002-2.jpg)
+[![](/media/archive/2014/127e5bf3fd3b52a4ec42fdc6.webp)](/media/archive/2014/original-4030f4680ece04f8b0fcb1c8.webp)
 
 9 participants ont montré leur talent et à nouveau la famille Dallet s’est fait remarquer en gagnant le deuxième prix.
 
 Les briques jaunes de l’association étaient également mises à disposition, ce qui a permis de belles réalisations :
 
-[![](/media/archive/2014/a1703909372de829768c07a2.webp)](https://www.freelug.org/IMG/jpg/DSC_6996.jpg)
+[![](/media/archive/2014/a1703909372de829768c07a2.webp)](/media/archive/2014/original-46b3e7eb05a1624ff2d239f2.webp)
 
 L’an passé, lors de la REF dans le Cantal, une tour de 7 mètres de haut en LEGO avait été construite. Cette année nous avons eu le droit à un phare, hexagonal, de plus de 3 mètres de haut.
 
-[![](/media/archive/2014/3e160889485c284f4aa4938b.webp)](https://www.freelug.org/IMG/jpg/DSC_7296-2.jpg)
+[![](/media/archive/2014/3e160889485c284f4aa4938b.webp)](/media/archive/2014/original-55c2133595a43d9d64711bea.webp)
 
 Ce moment de rencontre entre passionnés a permis à l’équipe "d’Histoires en Briques" de finaliser une partie de leur travail par le tri d’une partie de la commande de briques pour la réalisation des monuments napoléoniens.
 
@@ -66,9 +66,9 @@ Nous avons visité le domaine de Trévarez le Dimanche matin. Le parc est magnif
 
 Nous profitons souvent de ces rencontres pour préparer des animations. Les drafts en font partie. Pour cette fois, nous avions décidé de le faire avec une boîte de moyenne taille qui contenais plus de 300 pièces. Ce fut une véritable étape de passer par le tri. Le draft a dû être fait en 2 fois, d’abord les grosses pièces et ensuite les petites. Mais ce fut tout de même une bonne partie de jeu entre tous, enfin, je l’espère. Voilà quelques photos souvenirs, merci Virginie.
 
-[![](/media/archive/2014/798ab55823d86455033b04f3.webp)](https://www.freelug.org/IMG/jpg/Art-04-32.jpg)
+[![](/media/archive/2014/798ab55823d86455033b04f3.webp)](/media/archive/2014/original-0a5cdb9468c20b4ac30abc60.webp)
 
-[![](/media/archive/2014/2d583ba86a9aa084bfb7a39c.webp)](https://www.freelug.org/IMG/jpg/Art-05-21.jpg)
+[![](/media/archive/2014/2d583ba86a9aa084bfb7a39c.webp)](/media/archive/2014/original-bce000fa8d0ef47d8c941813.webp)
 
 Nous avons dû partir le Dimanche après-midi pas très tard, mais avec de bons souvenirs. Les crêpes étaient super bonnes !
 

@@ -16,13 +16,13 @@ Contrairement à la [motoneige présentée dans la revue précédente](/articles
 
 Surtout que [l’inventaire](http://www.bricklink.com/catalogItemInv.asp?S=8289-1&v=1&b=0) des pièces (1036 en tout) n’est pas attractif non plus ! Aucune pièce nouvelle, des couleurs plus que courantes (rouge, gris, noir et blanc).
 
-[![](/media/archive/2007/d6528555814267c5c9a70d4b.webp)](https://www.freelug.org/IMG/jpg/im8289-1.jpg)
+[![](/media/archive/2007/d6528555814267c5c9a70d4b.webp)](/media/archive/2007/original-36a32df3c739d2cf65a95f86.webp)
 
 Pourquoi donc en parler aujourd’hui ? Parce qu’un élément nouveau est apparu (et apparaît souvent en cette saison) : les soldes. En effet j’ai trouvé, et vous aurez peut être cette chance aussi, ce modèle à moitié prix dans une grande surface de distribution - dont le nom évoque plus les routes de nos villes que la campagne :-). A ce prix, il est certain que l’intérêt est relancé. Reste à voir ce que la boîte a réellement dans le ventre.
 
 Encore une fois la boîte n’amène aucun commentaire particulier, forme, taille, design : tout est habituel. Une chose cependant, au jugé, le poids semble conséquent et les 1000 pièces se font sentir. Pour une fois la société LEGO n’a pas surdimensionné la taille du contenant pour valoriser le contenu.
 
-[![](/media/archive/2007/27f94bad3904be7d31ad058f.webp)](https://www.freelug.org/IMG/jpg/im8289-7.jpg)
+[![](/media/archive/2007/27f94bad3904be7d31ad058f.webp)](/media/archive/2007/original-32e112a8a0497a0f55ee8e58.webp)
 
 On ouvre fébrilement (eh oui ! c’est l’hiver, on a attrapé une petite grippe) la boîte pour découvrir les sachets habituels auxquels on ne prête même plus attention avant de les ouvrir rageusement... et c’est à tort car ils sont numérotés suivant les trois étapes majeures du montage. Il faut donc les ouvrir les uns après les autres, au fur et à mesure de la construction.
 
@@ -72,13 +72,13 @@ Enfin la troisième et dernière étape est la plus courte (25 minutes pour cons
 
 Je ne suis pas déçu par leur nombre : direction, bêches d’ancrages, rotation et déploiement du bras de nacelle [^2]. De nombreuses fonctions d’accord mais rien qui ne sorte de l’ordinaire : tout est basé sur des principes surexploités et déjà vus et revus en LEGO Technic : engrenages, parallélogramme déformable, tourelle. On ne s’offusquera même pas du manque d’un différentiel qui aurait été, pour le coup, superflu.
 
-[![](/media/archive/2007/37c3a2f0ed0249a15ac0e3d2.webp)](https://www.freelug.org/IMG/jpg/im8289-94.jpg)
+[![](/media/archive/2007/37c3a2f0ed0249a15ac0e3d2.webp)](/media/archive/2007/original-054cc928e9749733ddc0f6e8.webp)
 
 Conclusion : Un set très sympathique pour un débutant [^3] si l’on tient compte du prix soldé. D’ailleurs les plus jeunes apprécieront tout autant le camion de pompier que la voiture qui constitue le modèle alternatif. Par contre les fans adultes de Technic se passeront de cet achat sauf si ils souhaitent compléter leur collection de pièces détachées à moindre frais.
 
 PS : Une petite comparaison de taille avec la motoneige.
 
-[![](/media/archive/2007/fec2da301420b1984ebd39d9.webp)](https://www.freelug.org/IMG/jpg/im8289-95.jpg)
+[![](/media/archive/2007/fec2da301420b1984ebd39d9.webp)](/media/archive/2007/original-f8bb5a14b4c5c7d7bbae8a3c.webp)
 
 [^1]: En anglais (Fire & rescue) et allemand (Feuerwehr) mais pas en français :-(
 

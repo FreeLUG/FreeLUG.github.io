@@ -33,13 +33,13 @@ Le lendemain, découverte du hall d’exposition : deux grands bâtiments accol
 Nous avons présenté quatre dioramas :  
 **–** Pierre avec son immeuble et les Avengers
 
-[![](/media/archive/2013/5d3e4fdbdd2792ef1b1be62f.webp)](https://www.freelug.org/IMG/jpg/skaerbaek_2012_SH07.jpg)
+[![](/media/archive/2013/5d3e4fdbdd2792ef1b1be62f.webp)](/media/archive/2013/original-c436cbd8eef9a3125c5bb9e8.webp)
 
 **Immeuble et les Avengers**
 
 **–** Manu avec la maison hantée
 
-[![](/media/archive/2013/f02cd692e832e3df5fb97550.jpg)](https://www.freelug.org/IMG/jpg/skaerbaek_2012_SH08.jpg)
+[![](/media/archive/2013/f02cd692e832e3df5fb97550.jpg)](/media/archive/2013/original-29cd1e07af022b20e03be950.webp)
 
 **la maison hantée**
 
@@ -47,13 +47,13 @@ Nous avons présenté quatre dioramas :
 
 **–** Et nous les autres un diorama collectif représentant la France des années 60
 
-[![](/media/archive/2013/5ea0873d1806b9d28f724075.webp)](https://www.freelug.org/IMG/jpg/skaerbaek_2012_SH139.jpg)
+[![](/media/archive/2013/5ea0873d1806b9d28f724075.webp)](/media/archive/2013/original-b361a6790817b40c8df664c1.webp)
 
 **diorama frenchie**
 
 Nous y avons inséré le Tour de France d’Eric
 
-[![](/media/archive/2013/8dcf902e54c7251742a3af50.webp)](https://www.freelug.org/IMG/jpg/skaerbaek_2012_SH147.jpg)
+[![](/media/archive/2013/8dcf902e54c7251742a3af50.webp)](/media/archive/2013/original-cff59ebed2476e545701be22.webp)
 
 **tour de france**
 

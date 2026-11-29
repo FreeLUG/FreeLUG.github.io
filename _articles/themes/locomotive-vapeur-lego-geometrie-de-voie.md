@@ -37,13 +37,13 @@ Les modèles LEGO, à cause du faible rayon de courbure, doivent avoir soit des 
 
 Pour réduire l’empattement des locomotives vapeur en LEGO, on utilise des roues sans boudin. Les roues avec boudin permettent de guider l’engin. Les roues sans boudin sont un artifice. Elles peuvent se déporter latéralement de façon libre et ne guident pas le châssis. Elles n’entrent pas en compte dans la taille de l’empattement, et dans les cas extrêmes de déport, elles peuvent même se retrouver suspendues dans les airs (aux dépens du réalisme).
 
-[![](/media/archive/2013/99512d43c15c131913ba04d5.webp)](https://www.freelug.org/IMG/jpg/deport.jpg)
+[![](/media/archive/2013/99512d43c15c131913ba04d5.webp)](/media/archive/2013/original-35fcf46be9067874332113f1.webp)
 
 On ne peux pas non plus utiliser sur un châssis fixe de plus de deux essieux avec boudin. En notant "F" les roues avec boudin et "B" les roues sans, on utilise **généralement** les configurations d’essieux suivantes :
 
 2 roues motrices : FF
 
-[![](/media/archive/2013/16838104fc53dd3e0e6f0937.webp)](https://www.freelug.org/IMG/jpg/FF.jpg)
+[![](/media/archive/2013/16838104fc53dd3e0e6f0937.webp)](/media/archive/2013/original-7792097ffdd524a659892729.webp)
 
 **Une américaine de type 220 (ooOO) par Anthony Sava.**
 
@@ -51,23 +51,23 @@ Notez que le bissel avant n’est pas seulement articulé mais qu’il glisse au
 
 3 roues motrices : FBF
 
-[![](/media/archive/2013/728f2742b247db0c0b5baf16.webp)](https://www.freelug.org/IMG/jpg/FBF.jpg)
+[![](/media/archive/2013/728f2742b247db0c0b5baf16.webp)](/media/archive/2013/original-d68b237ff2593f630486a435.webp)
 
 4 roues motrices : FBFB/BFBF
 
-[![](/media/archive/2013/779d48a966f6757782569775.webp)](https://www.freelug.org/IMG/jpg/FBFB.jpg)
+[![](/media/archive/2013/779d48a966f6757782569775.webp)](/media/archive/2013/original-57363bfe9fb66c937d8d6dd8.webp)
 
 **La GWR de Carl Greatrix avec sa configuration 140 (oOOOO)**
 
 5 roues motrices : BFBFB
 
-[![](/media/archive/2013/d197fdb19dda5d7e62899a1c.webp)](https://www.freelug.org/IMG/jpg/BFBFB.jpg)
+[![](/media/archive/2013/d197fdb19dda5d7e62899a1c.webp)](/media/archive/2013/original-bf5c411997e79635e74ee4f3.webp)
 
 **La Evening Star de Carl Greatrix, une impressionnante 150 (oOOOOO)**
 
 L’alternance des "B" et "F" permet de conserver un écartement réduit au minimum entre les essieux, les boudins de par leur encombrement nécessitant un écartement supérieur des essieux, mais les combinaisons -FF- plus rares sont possibles.
 
-[![](/media/archive/2013/94bfcff965b5a536366c839f.webp)](https://www.freelug.org/IMG/jpg/BFF.jpg)
+[![](/media/archive/2013/94bfcff965b5a536366c839f.webp)](/media/archive/2013/original-240555018604b0ffab8dd915.webp)
 
 **Configuration FFB sur cette 130 (oOOO) de Cal Greatrix**
 
@@ -141,13 +141,13 @@ B) Les moteurs dédiés aux trains.
 
 1) Le moteur dédié peut prendre la place d’un bissel à deux essieux. C’est par exemple très intéressant dans les modèles de configuration d’essieux 220 (ooOO) ou 231 (ooOOOo).
 
-[![](/media/archive/2013/d9293591dbd5e88d3e2fa6c5.webp)](https://www.freelug.org/IMG/jpg/motorisation_bissel_arriere.jpg)
+[![](/media/archive/2013/d9293591dbd5e88d3e2fa6c5.webp)](/media/archive/2013/original-42ac5fb0a54c68158d4d9355.webp)
 
 **La 4MT 132 (oOOOoo) de Carl Greatrix motorisé, avec un moteur 9V dédié, sur le bissel arrière**
 
 2) Le moteur dédié peut aussi prendre place d’un boggie du tender. C’est très intéressant pour les modèles très stables car la "pousse" favorise les déraillements.
 
-[![](/media/archive/2013/0580858566b58dc5de1ace27.webp)](https://www.freelug.org/IMG/jpg/motorisation_tender.jpg)
+[![](/media/archive/2013/0580858566b58dc5de1ace27.webp)](/media/archive/2013/original-f638ca9a24041bda96d7fcbc.webp)
 
 **Vue arrière de la Pacific A4 de Carl Greatrix motorisée par le tender**
 

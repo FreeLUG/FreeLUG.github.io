@@ -28,4 +28,4 @@ Pour ceux qui veulent exposer, il est encore temps (date limite d’inscription 
 
 Tous les détails sur [http://www.saizerais.com/](https://www.saizerais.com/)
 
-[![](/media/archive/2010/9a773f0696aa26a94f473eb8.webp)](https://www.freelug.org/IMG/jpg/saizerais_2010_affiche.jpg)
+[![](/media/archive/2010/9a773f0696aa26a94f473eb8.webp)](/media/archive/2010/original-1f6755aeb2f523a37a83e779.webp)

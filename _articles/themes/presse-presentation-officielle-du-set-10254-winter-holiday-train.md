@@ -11,7 +11,7 @@ source_url: "https://www.freelug.org/spip.php?article2439"
 
 ## 10254 Winter Holiday Train
 
-[![](/media/archive/2016/a83fe6057a6e02feaf3eb8d4.webp)](https://www.freelug.org/IMG/jpg/10254_Box1_v39.jpg)
+[![](/media/archive/2016/a83fe6057a6e02feaf3eb8d4.webp)](/media/archive/2016/original-e036d7857eda554d5dad7f44.webp)
 
 Version originale ([lire la traduction française de la rédaction](#traduction))
 
@@ -73,34 +73,34 @@ Dans les éléments spéciaux cités, les roues rouges sont sorties dans le [tra
 
 ## Photos
 
-[![](/media/archive/2016/aa27fbf53f5e8f2ca654794c.webp)](https://www.freelug.org/IMG/jpg/10254_Back_01.jpg)
+[![](/media/archive/2016/aa27fbf53f5e8f2ca654794c.webp)](/media/archive/2016/original-b9b5ae966f0a56aab09333d9.webp)
 
-[![](/media/archive/2016/82095912409dcf9aa7d1e386.webp)](https://www.freelug.org/IMG/jpg/10254_Back_03.jpg)
+[![](/media/archive/2016/82095912409dcf9aa7d1e386.webp)](/media/archive/2016/original-37a7902e970cc4b20361dcf9.webp)
 
-[![](/media/archive/2016/01610b52edd16ff3808db68a.webp)](https://www.freelug.org/IMG/jpg/10254_Back_04.jpg)
+[![](/media/archive/2016/01610b52edd16ff3808db68a.webp)](/media/archive/2016/original-7691fbf5dadd4f0655b38392.webp)
 
-[![](/media/archive/2016/1d6f75bcd498731033a8ae2b.webp)](https://www.freelug.org/IMG/jpg/10254_Back_06.jpg)
+[![](/media/archive/2016/1d6f75bcd498731033a8ae2b.webp)](/media/archive/2016/original-2c45ee76455118ad3628f8f5.webp)
 
-[![](/media/archive/2016/ce1672b7b597d68a0f0648ea.webp)](https://www.freelug.org/IMG/jpg/10254_Back_07.jpg)
+[![](/media/archive/2016/ce1672b7b597d68a0f0648ea.webp)](/media/archive/2016/original-cc488ecf1b2db4d0ecab3c87.webp)
 
-[![](/media/archive/2016/bfbbd3e859be9484a4e79eaf.webp)](https://www.freelug.org/IMG/jpg/10254_Back_08.jpg)
+[![](/media/archive/2016/bfbbd3e859be9484a4e79eaf.webp)](/media/archive/2016/original-8e1f5e7e35a0731ebba6ba67.webp)
 
-[![](/media/archive/2016/95a9dd4f3dd54368853ceaec.webp)](https://www.freelug.org/IMG/jpg/10254_Bottom_01.jpg)
+[![](/media/archive/2016/95a9dd4f3dd54368853ceaec.webp)](/media/archive/2016/original-6387544bfb3b9b4363538741.webp)
 
-[![](/media/archive/2016/5c68da47891b275601062932.webp)](https://www.freelug.org/IMG/jpg/10254_Bottom_CallOut_01.jpg)
+[![](/media/archive/2016/5c68da47891b275601062932.webp)](/media/archive/2016/original-05bd76a0573004d31fd19e2a.webp)
 
-[![](/media/archive/2016/4a5ecf0a1ff2d13fc1c7a272.webp)](https://www.freelug.org/IMG/jpg/10254_Bottom_CallOut_02.jpg)
+[![](/media/archive/2016/4a5ecf0a1ff2d13fc1c7a272.webp)](/media/archive/2016/original-f803ade9fef83e87b2d8953a.webp)
 
-[![](/media/archive/2016/a6a57a627d4316acb75971b3.webp)](https://www.freelug.org/IMG/jpg/10254_Front_01.jpg)
+[![](/media/archive/2016/a6a57a627d4316acb75971b3.webp)](/media/archive/2016/original-f72bdd6503564d9c4a90e4cb.webp)
 
-[![](/media/archive/2016/885f90efdbfa06679b6451fc.webp)](https://www.freelug.org/IMG/jpg/10254_Front_02.jpg)
+[![](/media/archive/2016/885f90efdbfa06679b6451fc.webp)](/media/archive/2016/original-809025b6f46820e459d9bfa1.webp)
 
-[![](/media/archive/2016/9965ba8abfe3e90772852abc.webp)](https://www.freelug.org/IMG/jpg/10254_Prod.jpg)
+[![](/media/archive/2016/9965ba8abfe3e90772852abc.webp)](/media/archive/2016/original-d3063874e0e053c52261b1ec.webp)
 
-[![](/media/archive/2016/3a25b440f041989e0f5539f2.webp)](https://www.freelug.org/IMG/jpg/10254_Right_01.jpg)
+[![](/media/archive/2016/3a25b440f041989e0f5539f2.webp)](/media/archive/2016/original-8ef1efb2c57d55c13a00e996.webp)
 
-[![](/media/archive/2016/ff52677e2557f837c8b05683.webp)](https://www.freelug.org/IMG/jpg/10254_Right_02.jpg)
+[![](/media/archive/2016/ff52677e2557f837c8b05683.webp)](/media/archive/2016/original-f67baa7b0df6d22196289250.webp)
 
-[![](/media/archive/2016/e9a940e5058668004ae2c8e3.webp)](https://www.freelug.org/IMG/jpg/10254_Right_03.jpg)
+[![](/media/archive/2016/e9a940e5058668004ae2c8e3.webp)](/media/archive/2016/original-a8cfc8e8975c37633830ac4b.webp)
 
-[![](/media/archive/2016/b3b0825eac9f77131cf1459a.webp)](https://www.freelug.org/IMG/jpg/10254_Right_04.jpg)
+[![](/media/archive/2016/b3b0825eac9f77131cf1459a.webp)](/media/archive/2016/original-40fb53704c5f4936cd9b86e6.webp)

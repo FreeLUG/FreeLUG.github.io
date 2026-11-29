@@ -178,7 +178,7 @@ Aucun regret concernant cette manifestation qui a en outre connu un autre évèn
 
 Du coté des réalisations de nos amis, j’ai beaucoup apprécié les nombreux trains originaux réalisés pour l’occasion, le TEE des Allemands, le train chromé des Belges, les réalisations de Steve Barile, l’idée superbe de l’immeuble de rangement, la finesse et le goût du détail de nos amis Italiens, l’excitation de l’autre Didier quand il a vu Kjel Kirk Kristriansen venir nous rendre visite et celle de Pascal quand il a découvert les vitrines historiques de véhicules au 1/87 présentées par la société LEGO.
 
-[![](/media/archive/2003/328340a001d1285cce4b1c51.webp)](https://www.freelug.org/IMG/jpg/LW-2003-DM051.jpg)
+[![](/media/archive/2003/328340a001d1285cce4b1c51.webp)](/media/archive/2003/original-44542a48fb14784aefa481ca.webp)
 
 **L’immeuble de rangement**
 

@@ -55,7 +55,7 @@ Les exposants sont majoritairement [LUG’Est](https://www.facebook.com/lugestfc
 
 Pendant l’exposition, il y aura aussi une tombola, le jeu de la famille [LUG’Est](https://www.facebook.com/lugestfc/?fref=ts) (5 minifigs à rechercher dans l’exposition), des tables de briques pour faire construire les jeunes, et une piscine de Duplo pour les plus petits.
 
-[![](/media/archive/2017/6c67bdd74134cde151296620.webp)](https://www.freelug.org/IMG/jpg/Affiche-nologo.jpg)
+[![](/media/archive/2017/6c67bdd74134cde151296620.webp)](/media/archive/2017/original-08e4e964f909aaef68b57413.webp)
 
 **Brick Haut Doubs**
 

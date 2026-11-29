@@ -27,60 +27,60 @@ Temps de montage environ 1h.
 
 On est au format Speed Champion avec une vue principale de la voiture en pleine action. Son nom est bien visible sur cette face.
 
-[![](/media/archive/2023/02ac519316e32996082fc90c.webp)](https://www.freelug.org/IMG/jpg/20230105_143611.jpg)
+[![](/media/archive/2023/02ac519316e32996082fc90c.webp)](/media/archive/2023/original-443af6e78abf06c72a12fef3.webp)
 
 Au dos de la boite, quelques photos version LEGO pour se donner une idée et toujours une vue de la vrai voiture. Car elle existe vraiment et elle a servie de modèle.
 
-[![](/media/archive/2023/e425f3a7dba8814b3a8f01ed.webp)](https://www.freelug.org/IMG/jpg/20230105_143623.jpg)
+[![](/media/archive/2023/e425f3a7dba8814b3a8f01ed.webp)](/media/archive/2023/original-f8ddcf87ab6a86801824c134.webp)
 
 J’aime bien les détails avec le logo de la marque.
 
-[![](/media/archive/2023/c524edfe2c04b85d23af6390.webp)](https://www.freelug.org/IMG/jpg/20230105_143631.jpg)
+[![](/media/archive/2023/c524edfe2c04b85d23af6390.webp)](/media/archive/2023/original-348740b37791fa249e055c75.webp)
 
 Dans la boite, on a nos 2 sachets habituel, plus un pour les enjoliveurs. Le châssis est libre dans la boite avec la notice et une belle planche d’autocollants. Il y a du travail de précision en vue.
 
-[![](/media/archive/2023/53373e13a21171d943fa4d5e.webp)](https://www.freelug.org/IMG/jpg/20230105_144234.jpg)
+[![](/media/archive/2023/53373e13a21171d943fa4d5e.webp)](/media/archive/2023/original-d4aecdbf77e77ac7e1089760.webp)
 
 **Le montage**
 
 Dans les grands sachets on trouve d’autres plus petits contenant les petites pièces. C’est pratique, ça permet de séparer un peu. On découvre en même temps les nouvelles pièces et un cockpit tampographié magnifique. Enfin, de mon point de vue.
 
-[![](/media/archive/2023/cc3e8a170a067c5be8f549ce.webp)](https://www.freelug.org/IMG/jpg/20230105_144459_0_.jpg)
+[![](/media/archive/2023/cc3e8a170a067c5be8f549ce.webp)](/media/archive/2023/original-2aeb966b063c5d0f1a9cc4c1.webp)
 
 On commence par assembler le pilote, c’est bien utile.
 
-[![](/media/archive/2023/55da80fb4c0318f6e9c683c6.webp)](https://www.freelug.org/IMG/jpg/20230105_144647.jpg)
+[![](/media/archive/2023/55da80fb4c0318f6e9c683c6.webp)](/media/archive/2023/original-cf13573d3bff7a16905ffe74.webp)
 
 Mince, je n’avais pas repéré toutes les nouvelles pièces...
 
-[![](/media/archive/2023/4ae7f0184d605370290b919e.webp)](https://www.freelug.org/IMG/jpg/20230105_144914.jpg)
+[![](/media/archive/2023/4ae7f0184d605370290b919e.webp)](/media/archive/2023/original-bea78ba1b7ea2fe3ba763014.webp)
 
 Première pose d’autocollant réussie.
 
-[![](/media/archive/2023/2fb520ef7c1471a25af26f3d.webp)](https://www.freelug.org/IMG/jpg/20230105_150109.jpg)
+[![](/media/archive/2023/2fb520ef7c1471a25af26f3d.webp)](/media/archive/2023/original-d1b50063bf19231da99f0727.webp)
 
 Là, il y en a beaucoup plus. Mais la notice est très claire, ça évite les erreurs.
 
-[![](/media/archive/2023/f307a528350dcb3188facebb.webp)](https://www.freelug.org/IMG/jpg/20230105_151608.jpg)
+[![](/media/archive/2023/f307a528350dcb3188facebb.webp)](/media/archive/2023/original-7ea441e4867b6547cef9bbcd.webp)
 
 Fin de la première partie. Voilà l’inconvénient de monter la minifig du pilote en premier, il est pressé de s’installer au commande. Même s’il n’y a pas de siège ! Quelques petites pièces en plus au cas où on les perd.
 
-[![](/media/archive/2023/b2cdc53b7d239b099c6cc5fc.webp)](https://www.freelug.org/IMG/jpg/20230105_152001.jpg)
+[![](/media/archive/2023/b2cdc53b7d239b099c6cc5fc.webp)](/media/archive/2023/original-a599fe1d079e092030901a16.webp)
 
 Le deuxième sachet est ouvert. On est prêt pour la partie finale du montage.
 
-[![](/media/archive/2023/4454c646d23835b2e65ee196.webp)](https://www.freelug.org/IMG/jpg/20230105_152306.jpg)
+[![](/media/archive/2023/4454c646d23835b2e65ee196.webp)](/media/archive/2023/original-73b398e05ddc9be3b0f922cf.webp)
 
 Le montage du capot avant est bien pensé. On a l’effet plongeant très réussi.
 
-[![](/media/archive/2023/85d4162301406f8a2ac88cf0.webp)](https://www.freelug.org/IMG/jpg/20230105_154604.jpg)
+[![](/media/archive/2023/85d4162301406f8a2ac88cf0.webp)](/media/archive/2023/original-e561379873bd72e262d9abe3.webp)
 
 Avec la vitre du cockpit imprimée on a vraiment un super effet.
 
-[![](/media/archive/2023/aca7fa68ea6767547cb46fb2.webp)](https://www.freelug.org/IMG/jpg/20230105_154614.jpg)
+[![](/media/archive/2023/aca7fa68ea6767547cb46fb2.webp)](/media/archive/2023/original-c33eb2153ddaa1f59ec88d11.webp)
 
 **La conclusion**
 
 La ligne de cette nouvelle Lotus est vraiment réussi, même en brique LEGO. Mais comment parler de briques avec toutes ces pièces arrondie ? En tout cas, ces montages avec des pièces dans tout les sens permettent de vraiment s’approcher des courbes réelles. La construction finale est magnifique. Il faut juste s’habituer aux nouvelles roues toutes montées, dommage !
 
-[![](/media/archive/2023/c00b677c334e2bb2b1e6002d.webp)](https://www.freelug.org/IMG/jpg/20230119_073514.jpg)
+[![](/media/archive/2023/c00b677c334e2bb2b1e6002d.webp)](/media/archive/2023/original-f61d01f54c837826a790bbb7.webp)

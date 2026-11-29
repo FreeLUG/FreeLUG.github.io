@@ -21,7 +21,7 @@ A cette occasion, toute l’équipe a mis en place les ateliers habituels :
 
 **–** Stand de briques. Pour l’occasion, les enfants pouvaient proposer des constructions pour un grand concours. En fin de journée, un jury allait élire et récompenser les plus belles constructions par tranche d’âge.
 
-[![](/media/archive/2015/6a7569042cdb0626a634822b.webp)](https://www.freelug.org/IMG/jpg/participations_au_concours.jpg)
+[![](/media/archive/2015/6a7569042cdb0626a634822b.webp)](/media/archive/2015/original-8692a9bf417b27c67657871e.webp)
 
 **Construction des enfants**
 
@@ -41,7 +41,7 @@ Yannoch
 
 L’équipe au grand complet était là !
 
-[![](/media/archive/2015/1976101033d40333bd980a47.webp)](https://www.freelug.org/IMG/jpg/20141207_154604.jpg)
+[![](/media/archive/2015/1976101033d40333bd980a47.webp)](/media/archive/2015/original-03dfcfe4a8c347d00bd9336b.webp)
 
 Ça créait, ça jouait : le bonheur, quoi...
 

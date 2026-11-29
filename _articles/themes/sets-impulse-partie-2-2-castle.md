@@ -17,7 +17,7 @@ Comme pour la gamme City, les plus jeunes fans de Castle n’ont pas été oubli
 
 Deux sont sortis dès le début de l’année :
 
-[![](/media/archive/2008/614d38bf6946d507a2a1fb69.webp)](https://www.freelug.org/IMG/jpg/M1-2.jpg)
+[![](/media/archive/2008/614d38bf6946d507a2a1fb69.webp)](/media/archive/2008/original-309876d196932d8d1da4f0f4.webp)
 
 **Impulse Castle de Janvier 2008**
 
@@ -35,7 +35,7 @@ Les montages de ces sets sont simples et comportent de nombreux accessoires : a
 
 Les sets 5615 et 5618 ne raviront pas les plus vieux mais sont parfaits pour les plus jeunes d’entre nous.
 
-[![](/media/archive/2008/e87a2c3c6932bafa7a9e05a3.webp)](https://www.freelug.org/IMG/jpg/M4-2.jpg)
+[![](/media/archive/2008/e87a2c3c6932bafa7a9e05a3.webp)](/media/archive/2008/original-11e218defbceb498e5dc1775.webp)
 
 **Des sets simples parfait pour les plus jeunes**
 

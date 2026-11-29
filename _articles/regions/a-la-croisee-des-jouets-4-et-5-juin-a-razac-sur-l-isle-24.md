@@ -23,7 +23,7 @@ Vide grenier le dimanche
 
 Salle de 1200 m²
 
-[![](/media/archive/2011/8971a96886f132741141d60a.webp)](https://www.freelug.org/IMG/jpg/affiche_razac2011.jpg)
+[![](/media/archive/2011/8971a96886f132741141d60a.webp)](/media/archive/2011/original-ea4a2f899374dcc8f36b928e.webp)
 
 Cette année notre association sera représentée par Erik, Pascal et moi-même sur une surface d’environ 16 m par 2m de profondeur
 

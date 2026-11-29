@@ -13,7 +13,7 @@ source_url: "https://www.freelug.org/spip.php?article822"
 
 Comme l’année précédente, Médérik, Florence et moi-même avons exposé du LEGO, à la surprise générale des visiteurs. Nous avons été rejoints le vendredi soir par Pierre, venu avec sa centrale à béton.
 
-[![](/media/archive/2008/d3d77db694302f742317c97d.webp)](https://www.freelug.org/IMG/jpg/0-2.jpg)
+[![](/media/archive/2008/d3d77db694302f742317c97d.webp)](/media/archive/2009/original-3d4d48b716ba52473e4446a4.webp)
 
 ## 700 km pour une exposition...
 
@@ -64,26 +64,26 @@ A l’ouverture au public, presque tout fonctionne, et sur la moitié gauche du 
 
 La première journée m’a permis de construire une dernière maison, manquante, ce qui a permis au public de voir un adulte jouer aux LEGO, et créer sur place. Expérience vraiment sympa ! Médérik, qui travaillait malheureusement, est passé voir le soir, pour fignoler l’installation de ses modules.
 
-[![](/media/archive/2009/aba34bc207b57e421300c929.webp)](https://www.freelug.org/IMG/jpg/dsc_1680.jpg)
+[![](/media/archive/2009/aba34bc207b57e421300c929.webp)](/media/archive/2009/original-82eebca1a14104fec827ce02.webp)
 
 Pierre est arrivé plus tard dans la soirée avec tout plein de petits morceaux imbriqués dans des boites. Il est clair qu’il n’y a que le créateur d’un MOC qui est capable de le remonter :)
 
 Le samedi soir, nous étions tellement absorbés par le montage de nos briques, que nous ne regardions pas l’heure. Cette exposition est organisée chaque année par le club de modélisme naval local. Un bassin géant nous tendait les bras. L’occasion était trop belle, nous avons commencé à faire naviguer tous les bateaux LEGO qui nous sont passés sous la main...
 
-[![](/media/archive/2009/f9af6a630aa4d0cad3a879bf.webp)](https://www.freelug.org/IMG/jpg/dsc_1699.jpg)
+[![](/media/archive/2009/f9af6a630aa4d0cad3a879bf.webp)](/media/archive/2009/original-9176c1eecf60ecc0a05dcb39.webp)
 
 Une fois le tour des modèles fait, nous avons cherché quoi faire naviguer, ou couler.  
 Les moteurs immergés s’adaptent à tout. Même aux modèles Technic. Un buggy fut le premier à tester les fonds marins, avec succès. ( Penser à monter les pneus sous l’eau pour les remplir d’eau... Sinon, ça flotte ).
 
-[![](/media/archive/2009/e03dccc678b5b60d9baaf795.webp)](https://www.freelug.org/IMG/jpg/dsc_1419.jpg)
+[![](/media/archive/2009/e03dccc678b5b60d9baaf795.webp)](/media/archive/2009/original-986cc8a4f2dbb29622f2b02b.webp)
 
 Génial... Du coup, le tracteur suivit, puis, constatant que toutes les briques LEGO flottent, le logo FreeLUG y eu droit, puis le bateau de pêche de Médérik, pas vraiment prévu pour cela à la base.
 
-[![](/media/archive/2009/398aa4ee091ed5588f6e8cfd.webp)](https://www.freelug.org/IMG/jpg/dsc_1492.jpg)
+[![](/media/archive/2009/398aa4ee091ed5588f6e8cfd.webp)](/media/archive/2009/original-97ec7d1781bd9fda5f1ab8bf.webp)
 
 Quelques modélistes restés là nous ont regardés, intrigués, mais amusés. Le lendemain matin, ils ont eu la surprise de retrouver un crabe Creator au milieu du bassin, près des récifs.
 
-[![](/media/archive/2009/72dafa8de956462ce431311e.webp)](https://www.freelug.org/IMG/jpg/dsc_1496.jpg)
+[![](/media/archive/2009/72dafa8de956462ce431311e.webp)](/media/archive/2009/original-e9d44c3452ab09fc7352d7fd.webp)
 
 L’heure du démontage arrivée, il fallait replier tout cela. Décidément, une exposition, c’est toujours trop court !
 
