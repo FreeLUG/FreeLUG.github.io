@@ -36,31 +36,31 @@ Une représentation en plan, une de face et une de côté et voilà les trois vu
 
 **ATAT de 20 cm de haut - Largeur du pied = 4tenons**
 
-![](/media/archive/c2d2b69e2b4af7a0e2931918.jpg)
+![](/media/archive/2007/c2d2b69e2b4af7a0e2931918.webp)
 
 **ATAT vue générale**
 
-[![](/media/archive/1bce8bfcaf159c9a19d7d058.jpg)](https://www.freelug.org/IMG/jpg/article_cote_ATAT.jpg)
+[![](/media/archive/2007/1bce8bfcaf159c9a19d7d058.webp)](https://www.freelug.org/IMG/jpg/article_cote_ATAT.jpg)
 
 **ATAT construction du côté**
 
 **EMD GP7 lors de l’AG FreeLUG 2007**
 
-![](/media/archive/c8f0aaaff759e742c2c01df0.jpg)
+![](/media/archive/2007/c8f0aaaff759e742c2c01df0.webp)
 
 **EMD GP7 vue générale**
 
-[![](/media/archive/5d94ef2cee07d18c34141aa0.jpg)](https://www.freelug.org/IMG/jpg/article_EMDGP7_avant.jpg)
+[![](/media/archive/2007/5d94ef2cee07d18c34141aa0.webp)](https://www.freelug.org/IMG/jpg/article_EMDGP7_avant.jpg)
 
 **EMD GP7 construction de l’avant**
 
 **Locomotive vapeur en 3 Tenons de large**
 
-[![](/media/archive/b3ac14cd037d919e8ed7cd45.jpg)](https://www.freelug.org/IMG/jpg/article_Vapeur3wide_1.jpg)
+[![](/media/archive/2007/b3ac14cd037d919e8ed7cd45.webp)](https://www.freelug.org/IMG/jpg/article_Vapeur3wide_1.jpg)
 
 **Vapeur 3WIDE vue générale**
 
-![](/media/archive/de43639558068d22845c3b94.jpg)
+![](/media/archive/2007/de43639558068d22845c3b94.webp)
 
 **Vapeur 3WIDE notice de montage**
 

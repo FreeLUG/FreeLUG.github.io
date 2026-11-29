@@ -35,13 +35,13 @@ Exit le montage modulaire d’autres gammes qui vous mâche le travail et vous p
 
 Nous retrouvons le traditionnel graphisme de la gamme, de jaune et de bleu mêlés, avec toujours autant de peps. D’emblée, on comprend que l’attention des Masterbuilders s’est focalisée sur le design de l’araignée, qui monopolise l’essentiel du recto de la boîte.
 
-![](/media/archive/d883529424d4a0a50b2c2ce1.jpg)
+![](/media/archive/2008/d883529424d4a0a50b2c2ce1.webp)
 
 **Le recto de la boîte**
 
 Les choses ne s’équilibrent que sur le verso, comme toujours ;-)
 
-![](/media/archive/ce125392604f28dd11185202.jpg)
+![](/media/archive/2008/ce125392604f28dd11185202.webp)
 
 **Le verso de la boîte**
 
@@ -49,13 +49,13 @@ Les choses ne s’équilibrent que sur le verso, comme toujours ;-)
 
 Il se répartit en trois sachets non numérotés et la notice, instituant l’ordre de montage suivant : araignée, cobra et insecte.
 
-![](/media/archive/385ccba1b2435d4b8a67e7af.jpg)
+![](/media/archive/2008/385ccba1b2435d4b8a67e7af.webp)
 
 **Le contenu de la boîte**
 
 Un coup d’œil rapide sur la palette de briques confirme la dominance des teintes rouges et noires, tout comme l’abondance de charnières crantées et de petites pièces à fort potentiel combinatoire : jumpers, briques à tenons déportés...
 
-![](/media/archive/9d7821c7393aa692457088d8.jpg)
+![](/media/archive/2008/9d7821c7393aa692457088d8.webp)
 
 **Une des deux assiettes de pièces**
 
@@ -63,25 +63,25 @@ Un coup d’œil rapide sur la palette de briques confirme la dominance des tein
 
 L’araignée peut se décomposer en trois étapes fondamentales : le corps principal où viendront se greffer huit longues pattes puis un volumineux abdomen.
 
-![](/media/archive/21dc61bba6d7bdf146e1cb45.jpg)
+![](/media/archive/2008/21dc61bba6d7bdf146e1cb45.webp)
 
 **L’araignée en cours de montage**
 
 Le montage tient tout aussi compte de la finesse induite par certaines parties de l’animal que du peu de briques disponibles.
 
-![](/media/archive/6fc441cad5c15d94bfbee7c7.jpg)
+![](/media/archive/2008/6fc441cad5c15d94bfbee7c7.webp)
 
 **L’araignée en cours de montage 2**
 
 L’abdomen fait largement appel aux nouvelles générations de briques biseautées.
 
-![](/media/archive/7c6b9ba7aa2c650b725824ed.jpg)
+![](/media/archive/2008/7c6b9ba7aa2c650b725824ed.webp)
 
 **L’araignée en cours de montage 3**
 
 Remarquons qu’il ne reste plus aucune brique dans les assiettes, exception faites des pièces de rechange et de deux petites plaques, dont on se doute qu’elles auront leur utilité dans la construction des autres modèles.
 
-![](/media/archive/117077f7df9eb5194d4387a8.jpg)
+![](/media/archive/2008/117077f7df9eb5194d4387a8.webp)
 
 **Il ne reste plus de pièces...**
 
@@ -89,19 +89,19 @@ Comme je le faisais remarquer lors de la revue du [set 4955](/articles/set-4955-
 
 L’araignée achevée, d’une réalisme stupéfiant, est très impressionnante. Elle est énorme, formidablement monstrueuse !
 
-![](/media/archive/1b29b6f20a81cdeaf27af7aa.jpg)
+![](/media/archive/2008/1b29b6f20a81cdeaf27af7aa.webp)
 
 **L’araignée - Vue 1**
 
 Le volume de son corps, l’ampleur de ses pattes et les teintes judicieuses sont pour beaucoup dans cette réussite.
 
-![](/media/archive/270f046beaf0189e55a67522.jpg)
+![](/media/archive/2008/270f046beaf0189e55a67522.webp)
 
 **L’araignée - Vue 2**
 
 Vue de face ou de dos, elle vous donne la chair de poule !
 
-![](/media/archive/410f9aa99319cd73c3f7f148.jpg)
+![](/media/archive/2008/410f9aa99319cd73c3f7f148.webp)
 
 **L’araignée - Vue 3**
 
@@ -109,43 +109,43 @@ Vue de face ou de dos, elle vous donne la chair de poule !
 
 Tout comme l’araignée, le cobra n’échappe pas à la sous-structuration, toujours très pédagogique. Dans le cas de notre reptile, nous pourrons réduire celle-ci à deux étapes : la tête et le corps-queue.
 
-![](/media/archive/43d7cb21faf51280e0885d4a.jpg)
+![](/media/archive/2008/43d7cb21faf51280e0885d4a.webp)
 
 **Le cobra en cours de montage**
 
 La tête du cobra fait l’objet d’un design assez élaboré pour un set de cette envergure. Hélas, les coloris, si pertinents pour l’araignée, rendent difficilement lisibles ce travail savant...
 
-![](/media/archive/12b4c6acef1881e94206d8e0.jpg)
+![](/media/archive/2008/12b4c6acef1881e94206d8e0.webp)
 
 **Le cobra en cours de montage 2**
 
 Le corps-queue du venimeux reptile, assez basique, tranche avec les efforts déployés précédemment.
 
-![](/media/archive/c5456d4ea4a4b98b39f31f0e.jpg)
+![](/media/archive/2008/c5456d4ea4a4b98b39f31f0e.webp)
 
 **Le cobra en cours de montage 3**
 
 Ah ! Il en reste.
 
-![](/media/archive/edcd1bafed875ba35228167e.jpg)
+![](/media/archive/2008/edcd1bafed875ba35228167e.webp)
 
 **Il y a plus de restes cette fois-ci**
 
 Quel dommâge ! Comme quoi la couleur a une incidence considérable sur l’impact d’une création. Ce modèle ne dégage pas la dynamique et l’agressivité que devait lui conférer la conception léchée de sa tête.
 
-![](/media/archive/6b218123f6892a6ae958bf37.jpg)
+![](/media/archive/2008/6b218123f6892a6ae958bf37.webp)
 
 **Le cobra - Vue 1**
 
 Je suis un piètre photographe (ah ! la capture de la lumière...), mais quel que soit l’angle de prise de vue, le faciès du cobra semble obscurci, éteint...
 
-![](/media/archive/c35a64d441c83bbf07722d2d.jpg)
+![](/media/archive/2008/c35a64d441c83bbf07722d2d.webp)
 
 **Le cobra - Vue 2**
 
 Ce modèle est une vraie déception. Tout les ingrédients pour en faire une belle création étaient réunis. Mais c’est râté, parce qu’illisible. Le mieux est l’ennemi du bien...
 
-![](/media/archive/fdf045f8e227700b56af62c6.jpg)
+![](/media/archive/2008/fdf045f8e227700b56af62c6.webp)
 
 **Le cobra - Vue 3**
 
@@ -153,43 +153,43 @@ Ce modèle est une vraie déception. Tout les ingrédients pour en faire une bel
 
 On ne change pas une équipe qui gagne ; le dernier modèle se décompose également en sous-ensembles fondamentaux.
 
-![](/media/archive/f87a6e47210228fb21744aac.jpg)
+![](/media/archive/2008/f87a6e47210228fb21744aac.webp)
 
 **L’insecte en cours de montage**
 
 L’insecte prend, tout comme l’araignée, rapidement de l’ampleur. Mais l’impact n’est pas aussi intense que pour l’araignée.
 
-![](/media/archive/bc8254f8ae1a0050f2ebe11f.jpg)
+![](/media/archive/2008/bc8254f8ae1a0050f2ebe11f.webp)
 
 **L’insecte en cours de montage 2**
 
 Attardons-nous sur cette technique de montage (que j’utilisais très souvent enfant) permettant de réaliser des charnières à l’aide d’un sandwich de plaques fines. Il est rare de voir ce type d’astuce dans un set officiel, LEGO préférant céder à la facilité en optant pour des pièces spécifiques. C’est un détournement de pièces simple et très efficace pour pallier un manque de pièces dédiées. Un très bon point.
 
-![](/media/archive/0c4d7b2487d1e2f184eefc38.jpg)
+![](/media/archive/2008/0c4d7b2487d1e2f184eefc38.webp)
 
 **Une astuce de montage très utilisée dans ce set**
 
 On se rend compte à quel point l’araignée était gourmande en briques ;-)
 
-![](/media/archive/608fd8af2cbea31c2bc2e089.jpg)
+![](/media/archive/2008/608fd8af2cbea31c2bc2e089.webp)
 
 **Il reste à peine plus de pièces qu’après le montage du cobra**
 
 Cet insecte monstrueux me fait penser à ceux qui évoluent dans les films de série B de la TOHO, notamment les innombrables Godzilla et consorts. Bzzz !
 
-![](/media/archive/72b2a4d8bd534189db88fff2.jpg)
+![](/media/archive/2008/72b2a4d8bd534189db88fff2.webp)
 
 **L’insecte - Vue 1**
 
 Le modèle - quoique un cran en-dessous de l’araignée - est digne de figurer aux palmarès des créatures monstrueuses. Revers de l’astuce des charnières en plaque, les ailes sont un poil épaisses.
 
-![](/media/archive/d14b2ff6766aee92d66db2fc.jpg)
+![](/media/archive/2008/d14b2ff6766aee92d66db2fc.webp)
 
 **L’insecte - Vue 2**
 
 L’insecte, d’une conception moins complexe et originale que celle du cobra, est cependant bien mieux rendu que lui.
 
-![](/media/archive/dbee4d31b6e1fdedf49ddb83.jpg)
+![](/media/archive/2008/dbee4d31b6e1fdedf49ddb83.webp)
 
 **L’insecte - Vue 3**
 
@@ -217,19 +217,19 @@ La thématique du set a déteint sur les premières idées de constructions qui 
 
 Je n’y ai consacré qu’un quart d’heure montre en main. C’est un petit jeu assez sympa qui gagnerait à se généraliser lors des réunions d’AFOLs :-)
 
-![](/media/archive/4ecca12d0b911777e7492768.jpg)
+![](/media/archive/2008/4ecca12d0b911777e7492768.webp)
 
 **MOC Scorpion - Vue 1**
 
 Affamé, il vient de capturer une proie.
 
-![](/media/archive/3065c9e5a7bf1a678d21b00a.jpg)
+![](/media/archive/2008/3065c9e5a7bf1a678d21b00a.webp)
 
 **MOC Scorpion - Vue 2**
 
 Les dessous de la bête.
 
-![](/media/archive/6c0455ef19e2d0c1af52c144.jpg)
+![](/media/archive/2008/6c0455ef19e2d0c1af52c144.webp)
 
 **MOC Scorpion - Vue 3**
 

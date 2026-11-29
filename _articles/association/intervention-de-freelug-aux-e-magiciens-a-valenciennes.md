@@ -25,7 +25,7 @@ Après un bon petit déjeuner, nous nous dirigeons vers le centre de Valencienne
 
 Notre action se situe dans la zone LAB, qui regroupe France-Telecom Recherche & Developpement (maison du futur - vêtements communiquants), Nvidia et LightWave 3D (animations videos en calcul direct), le pôle "logiciel libre" représenté par des Linux Users Group locaux (CLX et Val-libre), et une entreprise faisant de l’impression en 3D.
 
-![](/media/archive/365e489359db8dcc543f97f4.jpg)
+![](/media/archive/2004/365e489359db8dcc543f97f4.webp)
 
 Les PCs étaient en place, mais avec Windows XP. Bon pas grave, on a prévu [BrickCC](http://bricxcc.sourceforge.net/) aussi. On se met donc rapidement en place. Et là, première surprise, les tours USB du RIS font planter les Windows .. Ca commence bien. Jean-Louis sort une tour série (Note pour plus tard : avoir toujours une tour série sous la main :-)).
 
@@ -33,7 +33,7 @@ Les étudiants arrivent pour la premiere session. Ils commencent par construire 
 
 On avise d’annuler la session de 11h30 à la recherche d’un patch sur le Net. Hourra, il existe, on l’applique et tout fonctionne bien ! Ouf ... on se voyait mal continuer avec la tour série ! On a aussi profiter pour construire les modèles, car les groupes y passaient trop de temps. Pour info, il y a un problème entre les tours USB et les processeurs en HyperThreading.
 
-![](/media/archive/2462e1b4468f5b7ada8b1c7d.jpg)
+![](/media/archive/2004/2462e1b4468f5b7ada8b1c7d.webp)
 
 Apres un copieux déjeuner, les groupes de l’après-midi arrivent. Richard nous a également rejoint et l’équipe de FreeLUG est au grand complet.
 
@@ -75,4 +75,4 @@ Documents :
 
 |  |  |  |
 | --- | --- | --- |
-| [![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Initiation_a_la_robotique.pdf "PDF - 327.4 kio") **Initiation a la robotique** apprentissage pas a pas de la programmation des RCX via NQC. | [![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/corrections.pdf "PDF - 12.1 kio") **Corrections des programmes** Une facon de faire les programmations demander dans le document d’initiation. | [![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Liste_de_liens.pdf "PDF - 76.6 kio") **Liste de liens relatifs a la robotique Mindstorms** Liens sur les LEGO et sur la robotique |
+| [![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Initiation_a_la_robotique.pdf "PDF - 327.4 kio") **Initiation a la robotique** apprentissage pas a pas de la programmation des RCX via NQC. | [![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/corrections.pdf "PDF - 12.1 kio") **Corrections des programmes** Une facon de faire les programmations demander dans le document d’initiation. | [![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Liste_de_liens.pdf "PDF - 76.6 kio") **Liste de liens relatifs a la robotique Mindstorms** Liens sur les LEGO et sur la robotique |

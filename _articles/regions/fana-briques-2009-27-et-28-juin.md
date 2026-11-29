@@ -11,7 +11,7 @@ source_url: "https://www.freelug.org/spip.php?article887"
 
 C’est parti pour une 4ème édition les 27 et 28 juin !
 
-[![](/media/archive/68c2eff9043896939a359774.jpg)](http://fanabriques.freelug.org/)
+[![](/media/archive/2009/68c2eff9043896939a359774.webp)](http://fanabriques.freelug.org/)
 
 **–** **Lieu :** Salle des fêtes - 10 , Rue de l’Eglise - 67560 ROSHEIM  
 **–** **Horaires :**

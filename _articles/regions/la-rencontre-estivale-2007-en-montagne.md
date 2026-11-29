@@ -29,7 +29,7 @@ Cette année, c’est Jérôme "JAC" et Annie qui avaient pris en main l’organ
 
 Un paysage magnifique (l’Auvergne), un endroit calme et reposant (la forêt d’altitude), de la convivialité (des spécialités locales), du beau temps (mais pas chaud à l’excès non plus) et une organisation de main de maître : tout ce qui fait une REF réussie.
 
-[![](/media/archive/8a3b7b36dc7105c0872c4da6.jpg)](https://www.freelug.org/IMG/jpg/P7140017.jpg)
+[![](/media/archive/2007/8a3b7b36dc7105c0872c4da6.webp)](https://www.freelug.org/IMG/jpg/P7140017.jpg)
 
 **Convivialité : A table**
 
@@ -43,7 +43,7 @@ Des rencontres sympas :
 **–** des modifieurs acharnés équipés de cutters et de colles ;  
 **–** et plein d’autres avec leurs petites balles.
 
-[![](/media/archive/75c05cac6a3c681d9981b829.jpg)](https://www.freelug.org/IMG/jpg/P7140081.jpg)
+[![](/media/archive/2007/75c05cac6a3c681d9981b829.webp)](https://www.freelug.org/IMG/jpg/P7140081.jpg)
 
 **Philo et le GBB**
 
@@ -53,13 +53,13 @@ Philo concentré sur un spybotics récalcitrant
 
 **–** des MOCs tous plus enthousiasmant les uns que les autres : beaucoup de trains mais aussi de la ville, du GBB, de la mosaïque, j’en oublie...
 
-[![](/media/archive/062b2eeac632bb8b73c64672.jpg)](https://www.freelug.org/IMG/jpg/P7140059.jpg)
+[![](/media/archive/2007/062b2eeac632bb8b73c64672.webp)](https://www.freelug.org/IMG/jpg/P7140059.jpg)
 
 **Diorama par Luca**
 
 **–** des sets officiels (Tour Eiffel) offerts par LEGO dont un en avant première (le bulldozer Technic motorisé Power Functions).
 
-![](/media/archive/3582afd05a5bd3bcc0839c46.jpg)
+![](/media/archive/2007/3582afd05a5bd3bcc0839c46.webp)
 
 ## Les drafts
 
@@ -67,7 +67,7 @@ Des drafts, des drafts et un p’tit dernier draft pour la route (que ceux qui n
 
 Les premiers drafts du samedi ont portés sur des boites Exo-Force. Le second a eu lieu dimanche et a fédéré des débutants du draft autour du poisson Creator.
 
-![](/media/archive/b585434f3185e2d199d394ef.jpg)
+![](/media/archive/2007/b585434f3185e2d199d394ef.webp)
 
 **Draft**
 
@@ -85,7 +85,7 @@ Erik a quant à lui proposé un cours de géométrie le dimanche matin pour réa
 
 Le top départ de la REF fut donné dès le vendredi 13 juillet au soir où 13 participants (nous ne sommes pas superstitieux à FreeLUG) se retrouvèrent sur le bord du lac de St Rémy-sur-Durolle pour partager un kebab en attendant le feu d’artifice.
 
-[![](/media/archive/64247c821b1e6b9d949ce974.jpg)](https://www.freelug.org/IMG/jpg/KEBAB1.jpg)
+[![](/media/archive/2007/64247c821b1e6b9d949ce974.webp)](https://www.freelug.org/IMG/jpg/KEBAB1.jpg)
 
 Le samedi soir, un barbecue était offert aux participants. Presque tous étaient présents pour cet instant de partage.
 
@@ -97,7 +97,7 @@ Le midi, un buffet froid préparé avec grand soin par Annie nous permettait de 
 
 La rencontre avait été annoncée dans le journal La Montagne, et un petit encart précisait que le public était le bienvenu le dimanche après-midi. Plus de quarante visiteurs se sont déplacés dans la salle des fêtes reculée de Pitelet.
 
-[![](/media/archive/1d6ece31f77fc03bcaebe472.jpg)](https://www.freelug.org/IMG/jpg/P7150029.jpg)
+[![](/media/archive/2007/1d6ece31f77fc03bcaebe472.webp)](https://www.freelug.org/IMG/jpg/P7150029.jpg)
 
 **Jérôme dans le journal !**
 
@@ -113,7 +113,7 @@ De nombreuses entrées ont réalisées par les participants :
 
 Il fut remporté haut la main par Marc notre estimé trésorier avec son arbre-maison.
 
-![](/media/archive/ebf34ee752835edf50c0a728.jpg)
+![](/media/archive/2007/ebf34ee752835edf50c0a728.webp)
 
 **Remise des prix**
 
@@ -124,20 +124,20 @@ Johan remporte le nouveau camion poubelle.
 _Atelier de modification des rails_  
 Samedi matin, Xavier notre bricoleur de LEGO proposait un atelier de modification de rails.
 
-[![](/media/archive/4dcdfd22778ae5ed154df20b.jpg)](https://www.freelug.org/IMG/jpg/P7140040.jpg)
+[![](/media/archive/2007/4dcdfd22778ae5ed154df20b.webp)](https://www.freelug.org/IMG/jpg/P7140040.jpg)
 
 **Atelier Mod Rails**
 
 _Illumination de la Tour Eiffel_  
 Luca avait amené sa Tour Eiffel aux couleurs de l’Italie. En ce 14 juillet, quoi de plus normal que de proposer une animation autour de la Tour Eiffel ! Erik équipa la tour de deux douzaines de lampes 9V et programma rapidement sur ordinateur le scintillement de la tour pour quelques secondes de spectacle le samedi soir.
 
-[![](/media/archive/f3ef9bd7f35b0ce04adbbc96.jpg)](https://www.freelug.org/IMG/jpg/from_Xavier_124.jpg)
+[![](/media/archive/2007/f3ef9bd7f35b0ce04adbbc96.webp)](https://www.freelug.org/IMG/jpg/from_Xavier_124.jpg)
 
 **La Tour Eiffel illuminée**
 
 Dimanche ce fût le tour de plusieurs personnes de construire la seconde Tour Eiffel.
 
-[![](/media/archive/1f226347b7c9969a8dad6faf.jpg)](https://www.freelug.org/IMG/jpg/P7150009.jpg)
+[![](/media/archive/2007/1f226347b7c9969a8dad6faf.webp)](https://www.freelug.org/IMG/jpg/P7150009.jpg)
 
 **Construction de la Tour Eiffel Tower**
 
@@ -177,7 +177,7 @@ Enfin, ça n’est pas de tout repos, comme vous pouvez vous en douter mais le r
 
 JAC
 
-![](/media/archive/7b3012ff51acd3584431bf81.jpg)
+![](/media/archive/2007/7b3012ff51acd3584431bf81.webp)
 
 * * *
 

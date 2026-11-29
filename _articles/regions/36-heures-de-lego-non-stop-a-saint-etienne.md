@@ -31,7 +31,7 @@ Ce salon s’est tenu au Hall A du Parc des Expositions de Saint Etienne.
 
 FreeLUG a donc présenté des dioramas Castle et Star Wars ainsi que des modèles UCS Star Wars.
 
-![](/media/archive/2facf445954bb455ec077add.jpg)
+![](/media/archive/2009/2facf445954bb455ec077add.webp)
 
 **vue d’ensemble**
 
@@ -48,7 +48,7 @@ Plusieurs "fans" viennent voir régulièrement l’avancement, la plupart des vi
 
 Un petit incident (une cannonière Star Wars dégommée par un "tremblement de table" !), des mordus de la constructions (3 personnes sont restées près de 12 heures pour la construction du Millenium), visites de quelques Freelugiens... ponctuent notre week end..
 
-![](/media/archive/a431e58a8aead27daa798c24.jpg)
+![](/media/archive/2009/a431e58a8aead27daa798c24.webp)
 
 **Millenium Falcon fini en moins de 12h !**
 
@@ -68,7 +68,7 @@ _Pierre L. / Pierrolego_
 
 Arrivé sur place vendredi vers 17h00 au parc des expositions de Saint-Etienne, je suis rapidement rejoint par Pierre et Etienne, avec une quinzaine de tables modulaires (Merci Xavier !). L’emplacement du stand est repéré et on commence le montage des tables. Erik arrive puis Pierre (Tribolego). Viennent ensuite pour moi le remontage des vaisseaux Star Wars UCS, et surtout la mise en place du diorama castle (maison de la sorcière, plusieurs maisons du village)... Le décor est planté, faisons le vivre !
 
-![](/media/archive/71f7e0d416b94fbd52a0e368.jpg)
+![](/media/archive/2009/71f7e0d416b94fbd52a0e368.webp)
 
 Ce fut un long mais très agréable week-end. L’ambiance était géniale comme toujours et l’idée du diorama évolutif était enfin l’occasion de "jouer" aux LEGO lors d’une expo. Les organisateurs étaient très contents de notre présence et nous ont d’ores et déjà conviés au prochain week-end de l’imaginaire...
 
@@ -78,11 +78,11 @@ _Laurent_
 
 Laurent a bien résumé les préparatifs, de mon côté j’avais un petit diorama Tatooine de 64 par 96 tenons, il reconstituait la scène où Luke et Obi wan se font contrôler par les forces impériales dans Star Wars épisode IV ; ainsi qu’un autre diorama Endor de 96 par 96 tenons représentant la bataille de la lune d’Endor de Star Wars épisode VI de manière humoristique.
 
-![](/media/archive/291df8efd89b4be862959ed7.jpg)
+![](/media/archive/2009/291df8efd89b4be862959ed7.webp)
 
 Ensuite, ayant prévu avec Pierre (Tribo) une bataille clone si place il y avait, nous avons été satisfaits ayant largement de quoi faire. Un peu du [même type que celle de Bourgoin](/articles/resume-de-l-exposition-a-bourgoin-jallieu/), mais ces batailles sont toujours uniques.
 
-![](/media/archive/9e1fb02445b8f04fd8c4a3f5.jpg)
+![](/media/archive/2009/9e1fb02445b8f04fd8c4a3f5.webp)
 
 De plus durant la nuit quand certain dormait, d’autre non et d’autre qui n’y arrivait pas, je me suis amusé à changer des petits détails pour rendre plus vivant la bataille en mettant en action nos amis les minifigs. Enfin, nous avions caché 5 petits Yoda sur toute la carte ce qui amusait surtout les grands qui venaient se vanter de les avoir trouvés.
 
@@ -102,7 +102,7 @@ Après les animations du Salon du Cinéma, on retrouve finalement le plaisir de 
 
 Ma partie du diorama reprenait celle de Kultiverse (l’île volcan des squelettes, et la côte). Laurent a amené la maison de la sorcière qui, avec ces décorations, a eu beaucoup de succès. Avec Pierre C, ils ont également réalisé la partie du village. Pierre L a amené le rempart en bout de diorama, l’objectif du diorama étant de proposer avant tout une grande bataille.
 
-![](/media/archive/37a69943224a61ceb361131f.jpg)
+![](/media/archive/2009/37a69943224a61ceb361131f.webp)
 
 **quel champ de bataille !!**
 
@@ -121,7 +121,7 @@ Ce fut un réel plaisir de pouvoir manipuler le diorama Castle au cours de ce we
 **–** _"Il va leur arriver quoi à ceux là ?"_  
 **–** _"Oh ! regarde où il est allé lui..."_
 
-![](/media/archive/44d9366da3a0ce806be39a79.jpg)
+![](/media/archive/2009/44d9366da3a0ce806be39a79.webp)
 
 Promis, la prochaine fois on fera pareil sur un diorama Star-Wars !
 

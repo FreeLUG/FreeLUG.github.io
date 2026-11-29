@@ -25,7 +25,7 @@ Cette animation, qui s’est tenue du 29 Mai au 1 Juin 2004 est donc notre premi
 
 Après quelques balbutiements pour mettre en place la logistique et la réalisation au pied levée par Gilles d’un barrièrage, ce n’est pas sans une certaine appréhension que nous avons laissé, à disposition du magasin, cette présentation mettant en valeur la gamme Harry Potter, agrémentée de quelques MOC réalisés pour l’occasion.
 
-![](/media/archive/691b7a04c16c632e05fe791b.jpg)
+![](/media/archive/2004/691b7a04c16c632e05fe791b.webp)
 
 **Vue générale**
 
@@ -33,55 +33,55 @@ J’avais suggéré ce thème afin de coller à l’actualité cinématographiqu
 
 Nous avions décidé avec Fabien et Gilles de préparer le Lay-out suivant :
 
-![](/media/archive/0678746be25a31afb061841b.jpg)
+![](/media/archive/2004/0678746be25a31afb061841b.webp)
 
 **LayOut initial PicWic**
 
 Un circuit simple de train, pour faire tourner le "Poudlard Express", comportant une gare en configuration terminus et une autre gare avec voie d’évitement.
 
-![](/media/archive/1392b4236b998d0fe601a421.jpg)
+![](/media/archive/2004/1392b4236b998d0fe601a421.webp)
 
 **Gare principale**
 
 Un bloc tunnel, réalisé en styrodur (polystyrène destiné à l’isolation) sur lequel était installé le château de Poudlard et le terrain de Quiddish et une zone centrale où se trouvait la résidence d’Harry Potter et la partie médiévale. Le tout était agrémenté de quelques véhicules de style anglais.
 
-![](/media/archive/6a9fd0b67bdc37baa1136177.jpg)
+![](/media/archive/2004/6a9fd0b67bdc37baa1136177.webp)
 
 **Taxi Anglais**
 
 **–** Fabien (gunter) nous a confié sa maison de l’allée des Troènes avec une petite amélioration au niveau du toit.
 
-![](/media/archive/3b01bea70532b878a55f008e.jpg)
+![](/media/archive/2004/3b01bea70532b878a55f008e.webp)
 
 **Maison Fabien**
 
 **–** Gilles a ajouté un barbecue (sa signature personnelle...) sur la maison Velux et a apporté un petit set médiéval historique.
 
-![](/media/archive/8260ce354a3857c8f4ccd366.jpg)
+![](/media/archive/2004/8260ce354a3857c8f4ccd366.webp)
 
 **Gmi\_barbecue**
 
 **–** Denis m’a confié une partie de son stock de BURP et LURP (voir le [glossaire de dicky](/articles/liste-d-acronymes/)), ainsi qu’un petit château acheté en brocante le dimanche matin.
 
-![](/media/archive/4ff71374d42be716a15e4290.jpg)
+![](/media/archive/2004/4ff71374d42be716a15e4290.webp)
 
 **Chateau de Poudlard**
 
 **–** Et pour bien faire le lien entre l’univers médiéval et les films d’Harry Potter, Raphaël avait une astuce toute trouvée. Silence on tourne !
 
-![](/media/archive/57552ea4634f194bcabba7ac.jpg)
+![](/media/archive/2004/57552ea4634f194bcabba7ac.webp)
 
 **Contribution Raphaël**
 
 Le week-end des 5 et 6 Juin, nous avons également organisé un petit atelier de construction pour permettre à nos jeunes visiteurs de mettre la main à la pâte et de nous accompagner dans nos délires créatifs.
 
-![](/media/archive/5de66aded59be528f908c249.jpg)
+![](/media/archive/2004/5de66aded59be528f908c249.webp)
 
 **Atelier construction**
 
 Histoire de faire un petit clin d’œil à nos pionniers Rhônes-Alpiens, qui avaient participé à l’exposition du centre commercial à la Part Dieu, j’ai réalisé bien plus modestement cette petite girafe.
 
-![](/media/archive/6fccb47edad44e3bf0e8f172.jpg)
+![](/media/archive/2004/6fccb47edad44e3bf0e8f172.webp)
 
 **Girafe**
 
@@ -97,7 +97,7 @@ Passé la surprise de voir l’étendue de ce que l’on pouvait faire en brique
 **–** Combien de briques y a t’il dans le serpent ?  
 **–** Excusez-moi Monsieur, où peut-on trouver les cartes Pokémon...
 
-![](/media/archive/de3390a9fcf12d3bf37d1fbe.jpg)
+![](/media/archive/2004/de3390a9fcf12d3bf37d1fbe.webp)
 
 **Denis, Gilles et Raphaël**
 
@@ -119,28 +119,28 @@ Je remercie Marc, Didier, Erik et Loys pour leur contribution et j’invite tous
 
 **–** Dauphin de Marc.
 
-[![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Presentation_Dauphin_as365.pdf "PDF - 192.4 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Presentation_Dauphin_as365.pdf "PDF - 192.4 kio")
 
 **Présentation Dauphin**
 
   
 **–** Création de Notices par Dicky.
 
-[![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Presentation_Creation_Notice.pdf "PDF - 76.2 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Presentation_Creation_Notice.pdf "PDF - 76.2 kio")
 
 **Présentation Notices**
 
   
 **–** Cde Tonquédec par Erik.
 
-[![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Presentation_Tonquedec.pdf "PDF - 121.7 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Presentation_Tonquedec.pdf "PDF - 121.7 kio")
 
 **Présentation Tonquédec**
 
   
 **–** Modules Minifig par Loys.
 
-[![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Presentation_Module_Minifig.pdf "PDF - 114 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Presentation_Module_Minifig.pdf "PDF - 114 kio")
 
 **Présentation Module Minifig**
 

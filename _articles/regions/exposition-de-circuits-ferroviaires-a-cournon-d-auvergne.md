@@ -14,7 +14,7 @@ l’AFMC de Chamalières et la CPMF de Cournon, co-organisent leurs cinquième e
 
 C’est à la salle polyvalente, à quelques pas des étangs de Cournon d’Auvergne qu’aura lieu cette exposition. Elle sera ouverte au public de 14h à 19h le Samedi, et de 9h30 à 18h, le Dimanche. Il vous sera demandé 4 Euro pour la visite des lieux.
 
-![](/media/archive/23fc96fd13970d965463f5c7.jpg)
+![](/media/archive/2006/23fc96fd13970d965463f5c7.webp)
 
 **Affiche**
 

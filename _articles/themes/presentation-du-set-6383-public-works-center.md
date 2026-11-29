@@ -11,7 +11,7 @@ source_url: "https://www.freelug.org/spip.php?article432"
 
 Présentation du set 6383 Public Works Center
 
-![](/media/archive/2f16c3128752b8c1cb13bb8d.jpg)
+![](/media/archive/2007/2f16c3128752b8c1cb13bb8d.webp)
 
 **set 6383**
 
@@ -25,7 +25,7 @@ Ce qui est frappant dès que l’on observe ce set, c’est que l’on se trouve
 
 La construction est fidèle au bâtiment de la police (n°[6384](http://guide.lugnet.com/set/6384)) et des pompiers (n°[6382](http://guide.lugnet.com/set/6382)) avec une plaque à 3 voies et 2 rideaux abaissables. Les véhicules de travaux ont pratiquement la même structure que les sets TP vendus à l’unité (n° \[[6652, 6648, 6678](http://guide.lugnet.com/set/?q=6652%2C6648_2%2C6678))
 
-![](/media/archive/cd01a8b6ee938fd8046a7c9d.jpg)
+![](/media/archive/2007/cd01a8b6ee938fd8046a7c9d.webp)
 
 ## Gros set
 
@@ -35,28 +35,28 @@ La numérotation le prouve car du N°6377 au N°6399 il n’y a que des gros set
 
 **–** la plaque à 3 voies est à la fois classique mais le marquage au sol offre une autre possibilité de construction : elle permet de regrouper les 2 garages côte à côte (Il faudra attendre 1994 avec les pompiers n°[6571](http://guide.lugnet.com/set/6571) pour retrouver une configuration quasi identique sur plaque verte).
 
-![](/media/archive/129a093a65f5222871429a9b.jpg)
+![](/media/archive/2007/129a093a65f5222871429a9b.webp)
 
 Notez que cette plaque est aussi présente dans le set [6391](http://guide.lugnet.com/set/6391).
 
 **–** La pièce "Brick 1 x 2 with Groove". Bien que cela puisse vous étonner, cette pièce en jaune n’existe que dans ce set (et en plus il en faut 24 !).
 
-![](/media/archive/f5ce4ce4fa43eafcdc527522.png)
+![](/media/archive/2007/f5ce4ce4fa43eafcdc527522.png)
 
   
 **–** Idem pour la pièce jaune "Brick 1 x 14 with Groove"
 
-![](/media/archive/e34e37aa3140979ed3623157.png)
+![](/media/archive/2007/e34e37aa3140979ed3623157.png)
 
   
 **–** Idem pour les rideaux rouges il en faut 16.
 
-![](/media/archive/a9b240d13f9afc7cdc484552.png)
+![](/media/archive/2007/a9b240d13f9afc7cdc484552.png)
 
   
 **–** la pièce "Train Level Crossing Center Rail Cap Insert" est assez déroutante pour un collectionneur de la ville quant à sa largeur de 2 tenons sur sa longueur de 8.
 
-![](/media/archive/2059d339a14a2cd985342b1e.png)
+![](/media/archive/2007/2059d339a14a2cd985342b1e.png)
 
 ## Beauté
 
@@ -66,7 +66,7 @@ Couleurs rouge, bleu, jaune et noir rend le set plus vivant, plus réaliste et p
 
 J’ai essayé de le monter et il ne me manque que 10% des pièces (stickers reproductibles).
 
-![](/media/archive/692cca77410e1617dc1ffa41.jpg)
+![](/media/archive/2007/692cca77410e1617dc1ffa41.webp)
 
 **Points négatifs :**  
 **–** la grue est absolument pas crédible, trop simplet et manque de caractère : une modification est nécessaire.  
@@ -77,7 +77,7 @@ J’ai essayé de le monter et il ne me manque que 10% des pièces (stickers rep
 **–** s’intègre parfaitement avec les autres sets.  
 **–** les couleurs variées, donne du plus au thème des TP, original...
 
-![](/media/archive/0a3ca89839b1c01fdf379a6b.jpg)
+![](/media/archive/2007/0a3ca89839b1c01fdf379a6b.webp)
 
 ## Comparaison
 
@@ -93,7 +93,7 @@ Entre 120$ et 450$ sur Bricklink.
 
 Je laisse la parole à Maximilien @+ les amis...
 
-![](/media/archive/25f59e35a6a06915f45625af.jpg)
+![](/media/archive/2007/25f59e35a6a06915f45625af.webp)
 
 _Une piqûre de rappel (bien nécessaire par les temps qui courent)._
 
@@ -107,8 +107,8 @@ En revanche, force est de constater que ce ne sont ni les véhicules, ni les per
 
 La déception, si déception il devait y avoir, viendrait à n’en pas douter de l’outillage : s’il peut paraître simple, voir franchement indigent pour un garage style DDE, il faut se rappeler qu’à l’époque, les possibilités n’étaient pas aussi nombreuses qu’aujourd’hui... Mais bon ça c’est pour chercher la petite bête...
 
-![](/media/archive/659d7a47ddc45f3e0db197ca.jpg)
+![](/media/archive/2007/659d7a47ddc45f3e0db197ca.webp)
 
 Voilà, il nous semblait à Jean-Gérald et à moi (Maximilien) intéressant de rappeler, alors qu’une toute nouvelle ville voit le jour en 2005, qu’il a existé, à une époque aujourd’hui lointaine (pas seulement en terme d’années...) des sets qui avaient alors le pouvoir de déclencher la passion (et de s’incruster durablement dans les mémoires), cette passion qui a fait de nous ce que nous sommes aujourd’hui... Espérons enfin que, dans une époque pleine de jeux vidéos, la nouvelle gamme ville, dont les véhicules accomplissent avec un certain brio le rare exploit d’être plus encombrants sans augmenter l’espace intérieur, cette gamme enthousiasmera une nouvelle génération de passionnés, lesquels auront en plus à relever le défi de défendre l’indépendance de LEGO par rapport aux autres marques (notamment les produits dérivés du cinéma...).
 
-![](/media/archive/5edc146238d19de3a8bedc30.jpg)
+![](/media/archive/2007/5edc146238d19de3a8bedc30.webp)

@@ -15,7 +15,7 @@ Pour l’[exposition de Kidexpo](/articles/kidexpo-2008/), le mot d’ordre éta
 
 Constitué de peu de pièces, ce radar se glissera subtilement entre des buissons, au détour d’un virage ou derrière un pont... Les mieux équipés n’hésiteront pas à utiliser un RCX pour flasher les délinquants de la route.
 
-![](/media/archive/b029325bc3205352402e1fef.jpg)
+![](/media/archive/2009/b029325bc3205352402e1fef.webp)
 
 **Un membre du FNAR en action**
 
@@ -23,15 +23,13 @@ Constitué de peu de pièces, ce radar se glissera subtilement entre des buisson
 
 Ou téléchargez la vidéo :
 
-Video Player
-
 [Vidéo de la publication d’origine](https://www.freelug.org/IMG/mov/radarfixe.mov)
 
 **Un motard pris en photo**
 
 Téléchargez la notice :
 
-[![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/notice_radar.pdf "PDF - 1.6 Mio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/notice_radar.pdf "PDF - 1.6 Mio")
 
 **Notice du radar automatique**
 

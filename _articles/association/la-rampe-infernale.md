@@ -15,11 +15,11 @@ La rampe infernale (ou Wacky Race chez nos confrères américains) est une comp�
 
 **Le but :** faire descendre un bolide sur une rampe et aller le plus loin possible dans un duel sans pitié !
 
-![](/media/archive/88a68457bde358708bfab57e.jpg)
+![](/media/archive/2010/88a68457bde358708bfab57e.webp)
 
 La rampe :
 
-![](/media/archive/157e75d9f22886ee2944ced5.jpg)
+![](/media/archive/2010/157e75d9f22886ee2944ced5.webp)
 
 **Les contraintes :**  
 **–** le bolide doit être uniquement constitué de pièces LEGO ;  

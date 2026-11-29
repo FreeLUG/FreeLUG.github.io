@@ -29,7 +29,7 @@ En guise d’introduction, quelques chiffres :
 **–** 1400 lots ;  
 **–** et 10 heures pour trier à 10 personnes
 
-![](/media/archive/bef5eba13c0ad9b1af9cfa1f.jpg)
+![](/media/archive/2011/bef5eba13c0ad9b1af9cfa1f.webp)
 
 ## Première séance
 
@@ -40,11 +40,11 @@ La journée débuta à 9 h, pour s’achever à 21h, avec une pause repas d’un
 Avec une telle commande, il fallait de l’organisation. Nous nous sommes répartis en trois équipes de tri :  
 **–** une pour les petites pièces, avec l’aide de la balance compteuse à précision 0,01g achetée par l’association,
 
-![](/media/archive/b383b8e8c4486dd1c72fd75f.jpg)
+![](/media/archive/2011/b383b8e8c4486dd1c72fd75f.webp)
 
 **–** les deux autres pour les pièces de plus grande taille avec un comptage exclusivement manuel !
 
-![](/media/archive/c24900b848d6255c05995937.jpg)
+![](/media/archive/2011/c24900b848d6255c05995937.webp)
 
 Jérémy a également préparé des étiquettes pour chaque lot, permettant l’identification et le pointage plus rapide des lots.
 

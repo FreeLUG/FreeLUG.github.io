@@ -33,28 +33,28 @@ De son coté Monsieur V. récupère les sponsors, nous aurons donc :
 
 -   JouéClub qui assurera un "Corner LEGO" avec en autre la dernière gamme The Hobbit tout juste livrée par le Commercial LEGO.
     
-    [![](/media/archive/cbc6f215c81c5fc99b3e0116.jpg)](https://www.freelug.org/IMG/jpg/Fans_de_Briques_Lego_Talence_2012_-_094.jpg)
+    [![](/media/archive/2013/cbc6f215c81c5fc99b3e0116.webp)](https://www.freelug.org/IMG/jpg/Fans_de_Briques_Lego_Talence_2012_-_094.jpg)
     
 -   La Radio Nostalgie Bordeaux qui annoncera l’évènement avec des spots radios et des sets à gagner à l’antenne.
 -   Thomas Cook voyage aura un espace sur lequel est mis en jeu un week-end pour 4 personnes à LEGOLAND Windsor.
 -   Ellipse affichage s’occupera comme son nom l’indique de l’affichage dans Talence, Bordeaux et ses alentours.
 -   Aux saveurs de Madinina aura un espace de vente avec des chocolats en forme de briques et minifigs LEGO.
     
-    [![](/media/archive/f74a3da41ead3a08926dd8c4.jpg)](https://www.freelug.org/IMG/jpg/Fans_de_Briques_Lego_Talence_2012_-_044.jpg)
+    [![](/media/archive/2013/f74a3da41ead3a08926dd8c4.webp)](https://www.freelug.org/IMG/jpg/Fans_de_Briques_Lego_Talence_2012_-_044.jpg)
     
 -   [Family Sphere](http://bordeaux.family-sphere.com/details-family+sphere+partenaire+de+l+expo+fans+de+briques+lego+a+talence+les+1er+et+2+decembre+2012-167.html) va prendre en charge l’animation et la surveillance de l’atelier "Mini Fans de LEGO-FAMILY SPHERE" avec un énorme stock de briques de base prêté par Samuel "Lego Lorraine" et mises à disposition pour le jeune public.
     
-    [![](/media/archive/edb6daca01a7a9e0122dc2e2.jpg)](https://www.freelug.org/IMG/jpg/Fans_de_Briques_Lego_Talence_2012_-_282.jpg)
+    [![](/media/archive/2013/edb6daca01a7a9e0122dc2e2.webp)](https://www.freelug.org/IMG/jpg/Fans_de_Briques_Lego_Talence_2012_-_282.jpg)
     
 -   Le café associatif "Chez pôle" se chargera de la buvette.
 
 Après contact, nous aurons aussi la chance d’avoir Nicolas Forsans qui proposeras à la vente l’édition française du livre "Culture LEGO".
 
-[![](/media/archive/7d0083326855d560a0221506.jpg)](https://www.freelug.org/IMG/jpg/Fans_de_Briques_Lego_Talence_2012_-_304.jpg)
+[![](/media/archive/2013/7d0083326855d560a0221506.webp)](https://www.freelug.org/IMG/jpg/Fans_de_Briques_Lego_Talence_2012_-_304.jpg)
 
 Tout est en place, maintenant on lance la promotion ! Pour ce faire, création d’une page [Facebook](http://www.facebook.com/Fansdebriqueslego) (c’est à la mode !) et convocation des médias à une [conférence de presse](http://www.sudouest.fr/2012/11/28/la-passion-de-la-petite-brique-892258-3200.php).
 
-[![](/media/archive/b146898effca5e3883beb901.jpg)](https://www.freelug.org/IMG/jpg/fans-lego-web-2.jpg)
+[![](/media/archive/2013/b146898effca5e3883beb901.webp)](https://www.freelug.org/IMG/jpg/fans-lego-web-2.jpg)
 
 Avec Nicolas Forsans nous aurons aussi droit à un passage TV dans l’émission "[Carré VIP](http://www.mytv7.net/video/ac5e70a6996s.html)" sur TV7 la chaine locale du grand Bordeaux ; et pour ma part un passage sur France Bleue Gironde dans l’émission "Place des grands hommes".
 
@@ -62,15 +62,15 @@ Après de nombreuses réunions préparatoires et mises au point, ça y est le gr
 
 Nous passons donc à la phase d’installation :
 
-![](/media/archive/62f8ba86a81dbac5dc9350f4.jpg)
+![](/media/archive/2013/62f8ba86a81dbac5dc9350f4.webp)
 
 Certains auront même besoin d’aide au vu de leur "petite" création :
 
-[![](/media/archive/ebf8009fd3fb1cdc764c5737.jpg)](https://www.freelug.org/IMG/jpg/Fans_de_Briques_Lego_Talence_2012_-_045.jpg)
+[![](/media/archive/2013/ebf8009fd3fb1cdc764c5737.webp)](https://www.freelug.org/IMG/jpg/Fans_de_Briques_Lego_Talence_2012_-_045.jpg)
 
 Toute installation réserve son lot de surprises, mais nous en avons eu une bonne en l’occurrence deux palettes en provenance de LEGO France : la première contenant de la décoration pour la salle et la deuxième un R2-D2 à l’échelle 1:1 !
 
-[![](/media/archive/85750c44923ab6c638e83da4.jpg)](https://www.freelug.org/IMG/jpg/Fans_de_Briques_Lego_Talence_2012_-_145.jpg)
+[![](/media/archive/2013/85750c44923ab6c638e83da4.webp)](https://www.freelug.org/IMG/jpg/Fans_de_Briques_Lego_Talence_2012_-_145.jpg)
 
 _Il est reparti le lundi suivant l’exposition, snif ! Je ne suis pas fan de Star Wars mais je crois que j’aurais fait un effort !_
 
@@ -78,7 +78,7 @@ Puis vient enfin l’heure fatidique et l’ouverture au public. Pour une premi�
 
 Très vite malgré le froid et la pluie par moment, une file d’attente de 200m se forme et dès 16h nous dépassons les 1500 entrées et nous devons trouver des billets d’entrées en urgence !
 
-[![](/media/archive/cf8ceb7413955318ef57550b.jpg)](https://www.freelug.org/IMG/jpg/Fans_de_Briques_Lego_Talence_2012_-_058.jpg)
+[![](/media/archive/2013/cf8ceb7413955318ef57550b.webp)](https://www.freelug.org/IMG/jpg/Fans_de_Briques_Lego_Talence_2012_-_058.jpg)
 
 Nous clôturons la journée du samedi à 18 heures avec près de 2200 visiteurs. C’est bien fatigués mais heureux que nous nous rendons au Château de Thouars pour profiter d’un bon repas, tout en refaisant entre nous le film de la journée : du vrai grand spectacle ! Une courte nuit de repos et nous repartons pour une journée marathon, avec encore plus de visiteurs, certains feront près de 1 heure d’attente !  
 Nous décidons en plus des jeux concours qui ponctuent l’exposition, de faire gagner un lot à notre 3000-ème visiteur, j’apprends plus tard depuis mon stand que nous allons fêter le 4000-ème et même en fin d’après-midi le **5000-ème visiteur** !!!!!!!! Puis vient l’heure de la fermeture définitive ; nous pouvons tous souffler, cela a été éprouvant mais plus qu’agréable. Le public a été ravi, et nous a remercié tout du long pour avoir organisé cette exposition. Même encore maintenant des remerciements arrivent sur ma boîte mail.
@@ -87,7 +87,7 @@ Voici une [vidéo](http://youtu.be/BzHhh6sOn10) qui permet de se faire une idée
 
 Bref, cette première expérience a été un énorme succès. Maintenant, il va falloir bosser pour la deuxième édition. Le public nous réclame une suite ! Ne le décevons pas et rendez-vous fin 2013.
 
-[![](/media/archive/9580d43906494f70196f92c7.jpg)](https://www.freelug.org/IMG/jpg/Fans_de_Briques_Lego_Talence_2012_-_342.jpg)
+[![](/media/archive/2013/9580d43906494f70196f92c7.webp)](https://www.freelug.org/IMG/jpg/Fans_de_Briques_Lego_Talence_2012_-_342.jpg)
 
 _Christophe "Des pompiers de briques" CASSUTTI_
 
@@ -95,7 +95,7 @@ _Christophe "Des pompiers de briques" CASSUTTI_
 
 Gwenael Quris alias Gwelego de FreeLUG :
 
-[![](/media/archive/adfc8cc9e7164166f9de9938.jpg)](https://www.freelug.org/IMG/jpg/Fans_de_Briques_Lego_Talence_2012_-_341.jpg)
+[![](/media/archive/2013/adfc8cc9e7164166f9de9938.webp)](https://www.freelug.org/IMG/jpg/Fans_de_Briques_Lego_Talence_2012_-_341.jpg)
 
 Cette Exposition a été extraordinaire, quelques jours de folie, organisée avec brio. Dès le vendredi midi, j’ai rencontré des AFOLs comme moi (on se sent moins seul de suite), le montage des dioramas s’est fait dans la bonne humeur, entre connaisseurs passionnés de la petite brique.  
 Le lendemain matin, après quelques finitions, l’heure d’ouverture des portes arrivant, le stress monte, et le monde (et quel monde) afflue, jamais je n’aurais pu imaginer autant de monde dès l’ouverture. Il est clair que la promotion de Christophe et Victor a dépassé toutes nos espérances.
@@ -123,9 +123,9 @@ _Gwelego_
 
 Pascal et Lydie Rathier alias Loco16 et Dark de FreeLUG :
 
-[![](/media/archive/e3cffe93500958e519bc8d61.jpg)](https://www.freelug.org/IMG/jpg/Fans_de_Briques_Lego_Talence_2012_-_334.jpg)
+[![](/media/archive/2013/e3cffe93500958e519bc8d61.webp)](https://www.freelug.org/IMG/jpg/Fans_de_Briques_Lego_Talence_2012_-_334.jpg)
 
-[![](/media/archive/d69fe1606d914ce599df67e5.jpg)](https://www.freelug.org/IMG/jpg/Fans_de_Briques_Lego_Talence_2012_-_335.jpg)
+[![](/media/archive/2013/d69fe1606d914ce599df67e5.webp)](https://www.freelug.org/IMG/jpg/Fans_de_Briques_Lego_Talence_2012_-_335.jpg)
 
 Nous avons reçu 2 mois avant la date un mail de Christophe nous proposant une exposition a Talence, pour du LEGO nous ne nous sommes pas fait prier, nous étions partants pour ce projet.
 
@@ -146,7 +146,7 @@ _Pascal et Lydie super motivés pour 2013_
 
 Nicolas Rigolini alias Rigo de FreeLUG :
 
-[![](/media/archive/c5481c610b8bf344c50f6e44.jpg)](https://www.freelug.org/IMG/jpg/Fans_de_Briques_Lego_Talence_2012_-_340.jpg)
+[![](/media/archive/2013/c5481c610b8bf344c50f6e44.webp)](https://www.freelug.org/IMG/jpg/Fans_de_Briques_Lego_Talence_2012_-_340.jpg)
 
 Début Octobre, juste après mon adhésion à FreeLUG, je vois passer un mail concernant une expo 100% LEGO à Talence. Talence ? Mais c’est à côté de Bordeaux ! Allez, banco ! Après tout, c’est aussi pour ça que j’ai décidé de rejoindre FreeLUG ! Je me propose donc pour exposer sur le thème City sans trop savoir exactement ce que je vais bien pouvoir présenter...
 
@@ -168,7 +168,7 @@ _RIGO._
 
 Lebian Loïc (Talence) :
 
-[![](/media/archive/ea72f5bc1feabd9c513a2911.jpg)](https://www.freelug.org/IMG/jpg/Fans_de_Briques_Lego_Talence_2012_-_339.jpg)
+[![](/media/archive/2013/ea72f5bc1feabd9c513a2911.webp)](https://www.freelug.org/IMG/jpg/Fans_de_Briques_Lego_Talence_2012_-_339.jpg)
 
 Pour moi comme pour l’organisateur ce fut un baptême du feu (spécial dédicace à toi Christophe), j’avais vu l’annonce sur Hoth Bricks, mince alors une exposition LEGO à 100 m de chez moi, faut que j’y participe c’est décidé ! Après un mois et demi de préparation c’est le grand jour. Je débarque le vendredi soir pour installer mes LEGO et faire la connaissance de mes voisins exposants. C’est là que je m’aperçois que la legomania dont je souffre n’est pas une maladie orpheline. J’apprends de notre pompier de service que nous espérons voir 800 personnes. Lendemain matin, je viens avant l’ouverture pour fignoler mon stand dédié à Star Wars et là, stupeur, il y a déjà la queue. On ouvre les portes à l’heure prévue et c’est parti pour deux jours de folie ! Les gens sont vraiment sympas, les enfants curieux posent des tas de questions (j’ai bien fait d’emmener l’encyclopédie). Les papas (et aussi quelques mamans) qui expliquent à leur enfants qui est la princesse Leia ou pourquoi Luke Skywalker est suspendu sous l’ATAT. Les maris qui me demandent comment je fais avec ma femme ! et les épouses qui me demandent où je range tout ça. A la fin de la première journée je n’avais plus de voix ! Le lendemain il a fallu remettre ça et je crois qu’il y a eu encore plus de monde. Quand je suis rentré dimanche soir j’étais crevé mais content. C’était vraiment génial on s’est bien marré, j’ai rencontré des gens supers et je remercie toute l’organisation (à qui je tire mon chapeau) de m’avoir permis de partager ma passion avec le public. Je n’ai eu que des bons retours durant l’exposition et après. Je peux déjà leur assurer que je serais là pour l’édition 2013 !
 
@@ -180,7 +180,7 @@ _Darkheart3111 le coté obscur du LEGO._
 
 Pradines Kevin alias Skrall789 de Bionifigs :
 
-[![](/media/archive/570332f63a3f88a1a3d44bae.jpg)](https://www.freelug.org/IMG/jpg/Fans_de_Briques_Lego_Talence_2012_-_336.jpg)
+[![](/media/archive/2013/570332f63a3f88a1a3d44bae.webp)](https://www.freelug.org/IMG/jpg/Fans_de_Briques_Lego_Talence_2012_-_336.jpg)
 
 Durant le week-end, j’ai juste exposé mes créations avec Loysnuva. Nous avons discuté avec les visiteurs qui nous posaient quelques questions comme « En combien de temps avez-vous crée ces monstres ? »
 
@@ -190,7 +190,7 @@ J’ai en tout cas vraiment été impressionné par la masse de monde présente 
 
 DORE Romain alias Rom104 de BricTechnic
 
-[![](/media/archive/cda886b5261b899879cf1e29.jpg)](https://www.freelug.org/IMG/jpg/Fans_de_Briques_Lego_Talence_2012_-_338.jpg)
+[![](/media/archive/2013/cda886b5261b899879cf1e29.webp)](https://www.freelug.org/IMG/jpg/Fans_de_Briques_Lego_Talence_2012_-_338.jpg)
 
 Bonjour,  
 l’exposition est déjà finie, après un bon week-end dans le monde du LEGO.
@@ -220,7 +220,7 @@ Vivement l’année prochaine pour remettre ça dans une salle plus grande.
 
 Khan et Techymind de SeTechnic
 
-[![](/media/archive/e76da4f6d966f142e19b2e18.jpg)](https://www.freelug.org/IMG/jpg/Fans_de_Briques_Lego_Talence_2012_-_337.jpg)
+[![](/media/archive/2013/e76da4f6d966f142e19b2e18.webp)](https://www.freelug.org/IMG/jpg/Fans_de_Briques_Lego_Talence_2012_-_337.jpg)
 
 Ismaël JUHOOR alias Khan (à droite sur la photo) :
 

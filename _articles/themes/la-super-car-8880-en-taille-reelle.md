@@ -18,25 +18,25 @@ Voici le dossier :
 
 Le dossier de presse se compose d’une pochette cartonnée qui comporte un dossier de 4 pages
 
-[![](/media/archive/5d433aacf846522979b2f3fb.jpg)](https://www.freelug.org/IMG/jpg/01b.jpg)
+[![](/media/archive/2011/5d433aacf846522979b2f3fb.webp)](https://www.freelug.org/IMG/jpg/01b.jpg)
 
-[![](/media/archive/dda0817dfcd610702447bf60.jpg)](https://www.freelug.org/IMG/jpg/02b.jpg)
+[![](/media/archive/2011/dda0817dfcd610702447bf60.webp)](https://www.freelug.org/IMG/jpg/02b.jpg)
 
-[![](/media/archive/04657e73058618b4e6c4ecf1.jpg)](https://www.freelug.org/IMG/jpg/03b.jpg)
+[![](/media/archive/2011/04657e73058618b4e6c4ecf1.webp)](https://www.freelug.org/IMG/jpg/03b.jpg)
 
-[![](/media/archive/4c5265cca17bc036629365d4.jpg)](https://www.freelug.org/IMG/jpg/04b.jpg)
+[![](/media/archive/2011/4c5265cca17bc036629365d4.webp)](https://www.freelug.org/IMG/jpg/04b.jpg)
 
 un descriptif technique qui compare le set au modèle taille réelle
 
-[![](/media/archive/427a3c4ce75436810c0a68cd.jpg)](https://www.freelug.org/IMG/jpg/techb.jpg)
+[![](/media/archive/2011/427a3c4ce75436810c0a68cd.webp)](https://www.freelug.org/IMG/jpg/techb.jpg)
 
 une photo avec le set et la version taille réelle
 
-[![](/media/archive/2b77cde83fa668cf890f383f.jpg)](https://www.freelug.org/IMG/jpg/8880.jpg)
+[![](/media/archive/2011/2b77cde83fa668cf890f383f.webp)](https://www.freelug.org/IMG/jpg/8880.jpg)
 
 et une carte postale qui reprend la photo de la couverture et qui montre le montage.
 
-[![](/media/archive/ee9e760ed14d8699fe2950d4.jpg)](https://www.freelug.org/IMG/jpg/8880_carte.jpg)
+[![](/media/archive/2011/ee9e760ed14d8699fe2950d4.webp)](https://www.freelug.org/IMG/jpg/8880_carte.jpg)
 
 Cette réalisation m’avait marqué à l’époque, pour sa ressemblance avec celle du set, sa taille impressionnante, le tout réalisé en briques de base. Seules les roues (pneus et jantes) ne sont pas en briques LEGO.
 

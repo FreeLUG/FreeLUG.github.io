@@ -34,7 +34,7 @@ Pour l’occasion, nous avions 30 mètres de stand.
 
 **Le diorama des ferries de Jean-Marc**
 
-[![](/media/archive/b1c21ae16335972690762a00.jpg)](https://www.freelug.org/IMG/jpg/PA240053.jpg)
+[![](/media/archive/2011/b1c21ae16335972690762a00.webp)](https://www.freelug.org/IMG/jpg/PA240053.jpg)
 
 **Le diorama City**
 
@@ -42,11 +42,11 @@ Nous étions cinq à nous partager l’espace City, 4 personnes sur un layout co
 
 **–** Module de Laurent : ville et parc
 
-[![](/media/archive/87f01e47f1faacb70d876388.jpg)](https://www.freelug.org/IMG/jpg/PA240068.jpg)
+[![](/media/archive/2011/87f01e47f1faacb70d876388.webp)](https://www.freelug.org/IMG/jpg/PA240068.jpg)
 
 **–** Module d’Eric : immeuble de bureau, bâtiments modulaires, temple
 
-[![](/media/archive/dbc313829559ee063e3422db.jpg)](https://www.freelug.org/IMG/jpg/PA240056.jpg)
+[![](/media/archive/2011/dbc313829559ee063e3422db.webp)](https://www.freelug.org/IMG/jpg/PA240056.jpg)
 
 **–** Module de Jérémy :  
 Le module est composé principalement de bâtiments modulaires.  
@@ -55,20 +55,20 @@ Sets modifiés : cinéma et mairie du TownPlan (2 boîtes), legoshop (3 boîtes
 Construction personnelle : le LEGO Store et le Starbuck Café : ce montage est une reproduction d’un autre montage réalisé par un employé d’un LEGO Store en Allemagne, ma version inclut cependant une version agrandie du Starbuck Café (+16 tenons).  
 Sur le devant on retrouve une gare routière pour les bus.
 
-[![](/media/archive/02277299262deaecba49e2a2.jpg)](https://www.freelug.org/IMG/jpg/PA240066.jpg)
+[![](/media/archive/2011/02277299262deaecba49e2a2.webp)](https://www.freelug.org/IMG/jpg/PA240066.jpg)
 
 **–** Module de Pierre : centre commercial
 
-[![](/media/archive/69bd94c69ffaa03c502b5929.jpg)](https://www.freelug.org/IMG/jpg/PA240058.jpg)
+[![](/media/archive/2011/69bd94c69ffaa03c502b5929.webp)](https://www.freelug.org/IMG/jpg/PA240058.jpg)
 
 **–** Module de Christophe : voies de garage, aiguillages télécommandés
 
-[![](/media/archive/7f703a9fbf2dc5dead6ff3eb.jpg)](https://www.freelug.org/IMG/jpg/PA240059.jpg)
+[![](/media/archive/2011/7f703a9fbf2dc5dead6ff3eb.webp)](https://www.freelug.org/IMG/jpg/PA240059.jpg)
 
 **–** La manifestation :  
 Afin de rester solidaire avec les membres restés en France, nous avons nous aussi fait notre manifestation :
 
-[![](/media/archive/aef80bc93ad44f6639d66f60.jpg)](https://www.freelug.org/IMG/jpg/PA220048.jpg)
+[![](/media/archive/2011/aef80bc93ad44f6639d66f60.webp)](https://www.freelug.org/IMG/jpg/PA220048.jpg)
 
 Les évènements en France étant relatés aussi aux Pays-Bas, notre manifestation faisait bien sourire le public :)
 
@@ -80,11 +80,11 @@ Au programme : ruines, temple sous la pression d’Eric, falaise pour la porte 
 
 Un seul regret, l’éclairage, il me manquait une lumière noire pour un effet plus spectaculaire...
 
-[![](/media/archive/a7f24dbf517c1d1a78fc7389.jpg)](https://www.freelug.org/IMG/jpg/PA240060.jpg)
+[![](/media/archive/2011/a7f24dbf517c1d1a78fc7389.webp)](https://www.freelug.org/IMG/jpg/PA240060.jpg)
 
 **Le diorama Pirates**
 
-[![](/media/archive/8bdf3b0a7f599b02aae6fe52.jpg)](https://www.freelug.org/IMG/jpg/PA240061.jpg)
+[![](/media/archive/2011/8bdf3b0a7f599b02aae6fe52.webp)](https://www.freelug.org/IMG/jpg/PA240061.jpg)
 
 **Le diorama Space Police**
 
@@ -98,11 +98,11 @@ Le diorama se séparait en deux zones :
 
 Toute la gamme SpacePolice III était présente, ainsi que des minifigs de chaque gamme Espace.
 
-[![](/media/archive/e7f91675fbde884479716aff.jpg)](https://www.freelug.org/IMG/jpg/PA240062.jpg)
+[![](/media/archive/2011/e7f91675fbde884479716aff.webp)](https://www.freelug.org/IMG/jpg/PA240062.jpg)
 
 **Le stand Fanabriques**
 
-[![](/media/archive/226d233378d74333c81dbf1d.jpg)](https://www.freelug.org/IMG/jpg/PA240051.jpg)
+[![](/media/archive/2011/226d233378d74333c81dbf1d.webp)](https://www.freelug.org/IMG/jpg/PA240051.jpg)
 
 **Le coin Mindstorms**
 
@@ -110,7 +110,7 @@ Philo n’est arrivé qu’à partir du week-end. Il a présenté son scanner 3D
 
 ## Le salon
 
-![](/media/archive/d3738b5caf8d6d4508263733.jpg)
+![](/media/archive/2011/d3738b5caf8d6d4508263733.webp)
 
 **Chateau réalisé par l’équipe hollandaise**
 
@@ -118,9 +118,9 @@ Philo n’est arrivé qu’à partir du week-end. Il a présenté son scanner 3D
 
 Pour respecter la tradition, les dernières heures du salon ont été consacrées au massacre de quelques dioramas. Il y a trois ans, c’était à coup de bulldozer. Cette année, ce fut avec les excavatrices achetées sur place, à 115 euro :)
 
-[![](/media/archive/b39fe1f2ba7bdad73d6680aa.jpg)](https://www.freelug.org/IMG/jpg/PA270257.jpg)
+[![](/media/archive/2011/b39fe1f2ba7bdad73d6680aa.webp)](https://www.freelug.org/IMG/jpg/PA270257.jpg)
 
-[![](/media/archive/3725923fa4ca111e119658eb.jpg)](https://www.freelug.org/IMG/jpg/PA270259.jpg)
+[![](/media/archive/2011/3725923fa4ca111e119658eb.webp)](https://www.freelug.org/IMG/jpg/PA270259.jpg)
 
 ## La vie à côté sur le salon
 
@@ -141,17 +141,17 @@ super promo sur l’excavatrice Technic
 
 Nous avons reçu sur notre stand quelques visiteurs : les minifigs requin Atlantis et Max du LEGO Club
 
-[![](/media/archive/3af7f9afedf0026506fd4689.jpg)](https://www.freelug.org/IMG/jpg/PA260245.jpg)
+[![](/media/archive/2011/3af7f9afedf0026506fd4689.webp)](https://www.freelug.org/IMG/jpg/PA260245.jpg)
 
 mais aussi les designers
 
-[![](/media/archive/b9a39fc7adb0af3b54bede82.jpg)](https://www.freelug.org/IMG/jpg/PA260249.jpg)
+[![](/media/archive/2011/b9a39fc7adb0af3b54bede82.webp)](https://www.freelug.org/IMG/jpg/PA260249.jpg)
 
-[![](/media/archive/840fd326949a0a3877baf5c0.jpg)](https://www.freelug.org/IMG/jpg/PA260251.jpg)
+[![](/media/archive/2011/840fd326949a0a3877baf5c0.webp)](https://www.freelug.org/IMG/jpg/PA260251.jpg)
 
 **Jamie Berard aux commandes des trains de Jean-Marc**
 
-![](/media/archive/d7215d7be32417ba86c50b31.jpg)
+![](/media/archive/2011/d7215d7be32417ba86c50b31.webp)
 
 **Mark Stafford photographiant le diorama SpacePolice (designer de la gamme)**
 
@@ -159,21 +159,21 @@ mais aussi les designers
 
 Comme toute bonne chose à un fin, il faut à un moment se décider à ranger.
 
-[![](/media/archive/fc7701c3ea4a0bb3aa02c119.jpg)](https://www.freelug.org/IMG/jpg/PA270261.jpg)
+[![](/media/archive/2011/fc7701c3ea4a0bb3aa02c119.webp)](https://www.freelug.org/IMG/jpg/PA270261.jpg)
 
 **Ca emballe...**
 
 mais on s’aperçoit sur cette photo que ce n’est pas sans conséquence :)
 
-[![](/media/archive/ccebfd618b054daad7d76679.jpg)](https://www.freelug.org/IMG/jpg/PA270263.jpg)
+[![](/media/archive/2011/ccebfd618b054daad7d76679.webp)](https://www.freelug.org/IMG/jpg/PA270263.jpg)
 
 **Ca démonte...**
 
-[![](/media/archive/3580bf3570f28d4e3b072a2b.jpg)](https://www.freelug.org/IMG/jpg/PA270264.jpg)
+[![](/media/archive/2011/3580bf3570f28d4e3b072a2b.webp)](https://www.freelug.org/IMG/jpg/PA270264.jpg)
 
 **Et ça se tourne les pouces**
 
-![](/media/archive/7be83ac4c0b998cfa834f272.jpg)
+![](/media/archive/2011/7be83ac4c0b998cfa834f272.webp)
 
 **Mince, les clés sont restées au fond de la remorque**
 

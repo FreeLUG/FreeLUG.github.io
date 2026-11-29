@@ -31,13 +31,13 @@ Gros plan sur un set d’entrée de gamme : L’attaque à l’arbalète.
 
 Ah ! Voilà une boîte comme je les aime ! Elle est superbe ! Le graphisme thématisé est une véritable pièce d’orfèvrerie. J’ai passé un long moment à contempler ce travail de pro... J’ai encore du pain sur la planche pour réaliser un montage de cette envergure ;-)
 
-![](/media/archive/c0399845714ca5c39c139efa.jpg)
+![](/media/archive/2008/c0399845714ca5c39c139efa.webp)
 
 **Recto**
 
 Le verso, dans la même veine, met l’accent sur l’aspect ludique du set qu’incarnent l’arbalète fonctionnelle sur affût et les minifigs armées jusqu’aux dents.
 
-![](/media/archive/f368df762dbc110dd15554a9.jpg)
+![](/media/archive/2008/f368df762dbc110dd15554a9.webp)
 
 **Verso**
 
@@ -45,13 +45,13 @@ Le verso, dans la même veine, met l’accent sur l’aspect ludique du set qu�
 
 L’ouverture révèle deux petits sachets transparents non numérotés et la notice.
 
-![](/media/archive/09e72ca35f9897629b7b2366.jpg)
+![](/media/archive/2008/09e72ca35f9897629b7b2366.webp)
 
 **Contenu**
 
 La notice est claire et ne recèle aucun piège. Une fois n’est pas coutume, on y distingue facilement le gris foncé du noir. Elle ne manque pas de reprendre à sa fin l’inventaire des pièces utilisées.
 
-![](/media/archive/83306f6c31b99d6598bfa1cf.jpg)
+![](/media/archive/2008/83306f6c31b99d6598bfa1cf.webp)
 
 **Notice**
 
@@ -61,7 +61,7 @@ Le montage s’articulera autour de deux grands axes : les minifigs et l’arba
 
 C’est une tradition chez LEGO, tout commence par l’assemblage des minifigs. Elles sont au nombre de trois : deux fantassins et un squelette.
 
-![](/media/archive/6fcc33e2e29a71e6ad81735f.jpg)
+![](/media/archive/2008/6fcc33e2e29a71e6ad81735f.webp)
 
 **Minifigs**
 
@@ -73,7 +73,7 @@ Le squelette est un modèle de nouvelle génération, avec des bras (enfin !) s
 
 De nombreuses armes sont à la disposition des protagonistes : deux arbalètes et une hallebarde pour les fantassins, un sabre et un bouclier rond (bien dans le ton !) pour le squelette.
 
-![](/media/archive/507455c366a826de6236c94f.jpg)
+![](/media/archive/2008/507455c366a826de6236c94f.webp)
 
 **Armes**
 
@@ -81,7 +81,7 @@ De nombreuses armes sont à la disposition des protagonistes : deux arbalètes 
 
 Un cheval squelette fait son apparition ! Il reprend le gabarit et la posture du traditionnel destrier LEGO né avec la gamme médiévale de 1984.
 
-![](/media/archive/4ab2962112f5ce89b67b6ba6.jpg)
+![](/media/archive/2008/4ab2962112f5ce89b67b6ba6.webp)
 
 **Cheval**
 
@@ -97,13 +97,13 @@ Il s’agit d’une arbalète sur affût, fonctionnelle grâce à un très simpl
 
 Son montage se fait en 14 étapes, certaines ne requérant que l’ajout d’une seule brique !
 
-![](/media/archive/7c1a27aca3b5336e15904e36.jpg)
+![](/media/archive/2008/7c1a27aca3b5336e15904e36.webp)
 
 **Etape 8**
 
 On arrive bien vite à l’étape 14 !
 
-![](/media/archive/2ab3ae72b1386b886ec36892.jpg)
+![](/media/archive/2008/2ab3ae72b1386b886ec36892.webp)
 
 **Etape 14**
 
@@ -111,7 +111,7 @@ _Un bémol : les roues affleurent au point de toucher les pièces crochets qui 
 
 Je vous ferais grâce des recommandations d’usage sur le "netirsurtoupadanloeildetoncopain" que la notice reprend à juste titre. Le mécanisme de tir fonctionne parfaitement, malgré la précision médiocre induite par le guidage sommaire. La portée est d’environ 100 coudées-tenons de l’époque ;-)
 
-![](/media/archive/e7f2973dd473da23b66689e7.jpg)
+![](/media/archive/2008/e7f2973dd473da23b66689e7.webp)
 
 **Projectiles**
 
@@ -121,17 +121,17 @@ Le rapport prix/qualité/plaisir est ENORME ! Son acquisition est bien plus ava
 
 Ce set modique ne manquera pas de subjuguer les enfants qui souhaitent mettre un pied dans l’univers médiéval de LEGO. Les AFOLs quant à eux s’en constitueront de faramineuses armées !
 
-![](/media/archive/16da32b198cb0db46f613559.jpg)
+![](/media/archive/2008/16da32b198cb0db46f613559.webp)
 
 **Vue d’ensemble**
 
 Je vous laisse admirer quelques vues rapprochées.
 
-![](/media/archive/d9c348e943edbaa7e53d2baf.jpg)
+![](/media/archive/2008/d9c348e943edbaa7e53d2baf.webp)
 
 **Détail 1**
 
-![](/media/archive/8777acc5435a3f23fac047e7.jpg)
+![](/media/archive/2008/8777acc5435a3f23fac047e7.webp)
 
 **Détail 2**
 

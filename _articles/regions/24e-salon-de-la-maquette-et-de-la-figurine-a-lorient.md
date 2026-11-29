@@ -18,7 +18,7 @@ Je tiens à remercier Pierrick Cosquer, Président du club de St Martin Des Cham
 
 _Damien_
 
-![](/media/archive/bd550cdbf187a905624bd8e4.jpg)
+![](/media/archive/2013/bd550cdbf187a905624bd8e4.webp)
 
 * * *
 

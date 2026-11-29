@@ -22,28 +22,28 @@ Le set, qui date de 2017, est celui que j’ai reçu en échange du coupon 2017,
 
 Bref, il est temps de regarder cette petite Birthday Card
 
-![](/media/archive/112bffbe700e18ebb10077db.jpg)
+![](/media/archive/2018/112bffbe700e18ebb10077db.webp)
 
 Vu la taille de la boîte, on se doute bien qu’il ne va pas y avoir grand-chose dedans, d’ailleurs c’est indiqué dessus : 20 pièces.  
 Visuellement c’est assez sobre, le fond blanc fait ressortir les couleurs vives, un emplacement est prévu pour marquer un nom si on souhaite offrir le set.  
 Il y a une banderole, des ballons, un gâteau, et des briques qui volent dans tous les sens : c’est la FÊTE !!!
 
-[![](/media/archive/537fe25e463d51cd9b429e51.jpg)](https://www.freelug.org/IMG/jpg/birthday_box_gift_002.jpg)
+[![](/media/archive/2018/537fe25e463d51cd9b429e51.webp)](https://www.freelug.org/IMG/jpg/birthday_box_gift_002.jpg)
 
 En dépliant un premier volet, on accède à une zone qui permet d’inscrire un petit message à l’heureux bénéficiaire du cadeau. Le tout sur un fond champêtre.
 
-[![](/media/archive/e8fa6f44a1e06a6ef07f5871.jpg)](https://www.freelug.org/IMG/jpg/birthday_box_gift_003.jpg)
+[![](/media/archive/2018/e8fa6f44a1e06a6ef07f5871.webp)](https://www.freelug.org/IMG/jpg/birthday_box_gift_003.jpg)
 
-[![](/media/archive/7acd0c1b177b1c6d450dbfcb.jpg)](https://www.freelug.org/IMG/jpg/birthday_box_gift_004.jpg)
+[![](/media/archive/2018/7acd0c1b177b1c6d450dbfcb.webp)](https://www.freelug.org/IMG/jpg/birthday_box_gift_004.jpg)
 
 Ce n’est qu’une fois tout déplié que l’on découvre le petit sachet qui contient les 20 pièces et une notice de montage.
 
-[![](/media/archive/3a3cbdc4a1e21f5dcc810980.jpg)](https://www.freelug.org/IMG/jpg/birthday_box_gift_005.jpg)
+[![](/media/archive/2018/3a3cbdc4a1e21f5dcc810980.webp)](https://www.freelug.org/IMG/jpg/birthday_box_gift_005.jpg)
 
 Et voilà, un gâteau sur une petite table, un cadeau et un enfant qui mange une meringue.  
 Le torso blouson bleu à capuche et t-shirt rayé vert est apparu en 2016 dans le set [60134 Fun in the park](/articles/revue-60134-le-parc-de-loisir/), et revu depuis dans le set réservé à l’enseigne britannique Sainsbury’s, et dans 5 autres sets en 2017, dont le 21310 Old Fishing Store.
 
-[![](/media/archive/f37d5975e8fb38dd7acaaaa8.jpg)](https://www.freelug.org/IMG/jpg/birthday_box_gift_006.jpg)
+[![](/media/archive/2018/f37d5975e8fb38dd7acaaaa8.webp)](https://www.freelug.org/IMG/jpg/birthday_box_gift_006.jpg)
 
 Le cadeau fonctionne aussi si vous êtes une fille, puisqu’une tête et des cheveux de remplacement sont fournis.
 

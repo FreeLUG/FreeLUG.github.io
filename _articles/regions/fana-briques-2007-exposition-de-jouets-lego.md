@@ -36,7 +36,7 @@ Dimanche :
 
 Pour tous les détails (personnes à contacter), inscriptions, etc., veuillez télécharger la documentation complète :
 
-[![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Fana_Briques_2007.pdf "PDF - 77.2 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Fana_Briques_2007.pdf "PDF - 77.2 kio")
 
 **Bulletin d’inscription (78ko)**
 

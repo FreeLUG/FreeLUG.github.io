@@ -12,7 +12,7 @@ source_url: "https://www.freelug.org/spip.php?article929"
 
 J’ai été invité à Pouilly-les-Nonains pour la première fois l’année de création de FreeLUG, il y a 6 ans... C’était en mai 2003.
 
-![](/media/archive/30c43c0aee5c1c89c076eaad.jpg)
+![](/media/archive/2009/30c43c0aee5c1c89c076eaad.webp)
 
 J’avais présenté mes courses de camions sous un petit chapiteau, dans une des rues du village. Depuis, régulièrement, lors de nos autres présentations, je croise le couple Dunez, membre actif du service des fêtes de Pouilly-les-Nonains. Ce que l’on fait leur plait beaucoup, et du coup, nous avons été invité une deuxième fois. Mais là, avec beaucoup plus de place, une bonne partie de la salle des fêtes que pour nous, et beaucoup de FreeLUGiens attendus. Malheureusement, les aléas de la vie ont fait que seuls les frères Laurenge ont pu répondre à l’appel. Ce qui n’a pas empêché les BàB d’être une nouvelle fois présents grâce au prêt des tables que nous avons assemblées dès notre arrivée, tôt le matin. En effet, il fallait qu’un maximum de choses soient installées pour 10h00, alors, ce fût une journée qui a commencée très tôt, vers 5h30 !
 
@@ -28,7 +28,7 @@ Le plus dur, comme toute exposition, étant le dimanche soir quand il faut tout 
 
 **Un très grand merci aussi à toute l’équipe du commité des fêtes de Pouilly-les-Nonains**. Je connais moins mais ils se reconnaitront, et comme ça, j’oublie personne.
 
-![](/media/archive/50d2974f7a51a648d9415d2a.jpg)
+![](/media/archive/2009/50d2974f7a51a648d9415d2a.webp)
 
 **Un grand merci aussi à BaB**, pour le prêt intégral des tables, montées de main de maître sans l’aide d’un membre constructeur pour nous aider...
 
@@ -36,20 +36,20 @@ Jérôme/JAC
 
 * * *
 
-![](/media/archive/a985ee9877b71e54039134f8.gif)
+![](/media/archive/2009/a985ee9877b71e54039134f8.gif)
 
 **vue générale**
 
 Pour cette nouvelle exposition, moi et mon frère avons, encore une fois, présenté des dioramas Star Wars.  
 La scène de l’épisode 6 sur la planète d’Endor, et la bataille des clones contre les droides.
 
-![](/media/archive/7f3ec478fb5e604e5c2adf30.gif)
+![](/media/archive/2009/7f3ec478fb5e604e5c2adf30.gif)
 
 **Endor**
 
 Un peu plus grand que lors de l’exposition à Monistrol, nous nous sommes encore bien amusés à mettre en scène les Ewoks. Aussi bien les Ewoks que les Stormtroopers en ont eu plein les fesses !!
 
-![](/media/archive/1a0522ebd1484a2ab8ec3538.gif)
+![](/media/archive/2009/1a0522ebd1484a2ab8ec3538.gif)
 
 **bataille clones/droides**
 
@@ -61,11 +61,11 @@ A côté de nous, il y avait Jac avec sa partie City. Nous l’avons aidé à re
 
 Il y eut même un match de foot, l’équipe de France contre des Trolls.
 
-![](/media/archive/885235eaa6efc58845a8a104.jpg)
+![](/media/archive/2009/885235eaa6efc58845a8a104.webp)
 
 Le France a facilement dominé les Trolls grâce à leurs magnifiques pom-pom-girls !!
 
-![](/media/archive/f55fc89f040ac6f0ccc1de3d.jpg)
+![](/media/archive/2009/f55fc89f040ac6f0ccc1de3d.webp)
 
 Nous avons encore passé un excellent week-end. Magnifiquement reçus, nous avons eu droit au logement, aux repas ainsi qu’au feu d’artifices !!
 

@@ -19,7 +19,7 @@ meuble.
 
 Aussi en voici le montage commenté.
 
-![](/media/archive/232164253f8af3b82d0f9f1c.jpg)
+![](/media/archive/2008/232164253f8af3b82d0f9f1c.webp)
 
 **La boite**
 
@@ -27,30 +27,30 @@ Ce qui marque en premier c’est le poids de la boîte, 6kg, je comprends mieux 
 
 Une fois ouverte, on découvre une première série de pièces soigneusement emballée individuellement.
 
-![](/media/archive/be7d052dfd4908b38cce5517.jpg)
+![](/media/archive/2008/be7d052dfd4908b38cce5517.webp)
 
 **Ouverture**
 
 D’abord le fond, les cotés puis les tiroirs et enfin le dessus et le dessous du meuble sans oublier la notice et le sachet de vis.
 
-![](/media/archive/612455a19d426a07568792cf.jpg)
+![](/media/archive/2008/612455a19d426a07568792cf.webp)
 
 **Les tiroirs**
 
-![](/media/archive/c78087c1aa464e1fa7499df3.jpg)
+![](/media/archive/2008/c78087c1aa464e1fa7499df3.webp)
 
 **Les pièces**
 
 Le montage n’a rien de compliqué pour qui est rodé aux meubles d’un certain vendeur suédois.
 
-![](/media/archive/3074fee0d98e3dd434eae710.jpg)
+![](/media/archive/2008/3074fee0d98e3dd434eae710.webp)
 
 **Le fond et le dessus**
 
 En moins de 5 minutes, le meuble est monté.  
 L’unité mesure 35 cm de haut, sur 35 cm de large et 30cm de profondeur
 
-![](/media/archive/ef2eab243400a889b30159d3.jpg)
+![](/media/archive/2008/ef2eab243400a889b30159d3.webp)
 
 **Et voilà il est fini**
 
@@ -63,7 +63,7 @@ Soit :
 **–** 3 de 7.5 x 8 x 4.8  
 **–** 2 de 6.5 x 13 x 4.8
 
-![](/media/archive/d62bebc43197bd53ff92fc15.jpg)
+![](/media/archive/2008/d62bebc43197bd53ff92fc15.webp)
 
 **Vue d’ensemble**
 
@@ -71,23 +71,23 @@ J’ai testé la contenance avec quelques minifigs :
 
 La case 7 x 5.5 x 4.8
 
-![](/media/archive/ff5c36f43c6151f13671d2bf.jpg)
+![](/media/archive/2008/ff5c36f43c6151f13671d2bf.webp)
 
 **18 minifigs**
 
 La case 7.5 x 8 x 4.8
 
-![](/media/archive/cbf59f3bb37fe4cd949f26bb.jpg)
+![](/media/archive/2008/cbf59f3bb37fe4cd949f26bb.webp)
 
 **26 Minifigs**
 
-![](/media/archive/c8b8d4801b9e8a99074f912e.jpg)
+![](/media/archive/2008/c8b8d4801b9e8a99074f912e.webp)
 
 **1 cheval**
 
 le case 6.5 x 13 x 4.8
 
-![](/media/archive/84ab4fd8ea838a658ea05205.jpg)
+![](/media/archive/2008/84ab4fd8ea838a658ea05205.webp)
 
 **30 minifigs et 1 cheval**
 

@@ -22,7 +22,7 @@ Stupéfait, je découvre dans le colis la caserne 2007 des pompiers !
 
 **Découverte...**
 
-![](/media/archive/a79f7a007fe0d969a95f3321.jpg)
+![](/media/archive/2007/a79f7a007fe0d969a95f3321.webp)
 
 **La boîte providentielle**
 
@@ -30,11 +30,11 @@ Très attendue par les AFOLs fans de City, cette caserne des pompiers millésime
 
 La boîte à la classique livrée bleue dévoile six sachets numérotés, un septième anonyme contenant des poutres, les nouveaux bras télescopiques et un chassis XL, et en vrac les plaques de base, trois notices et une planchette d’autocollants.
 
-![](/media/archive/6fe54e3ba59c9103080c5614.jpg)
+![](/media/archive/2007/6fe54e3ba59c9103080c5614.webp)
 
 **A l’ouverture...**
 
-![](/media/archive/dda85592ecb67bdb48287b70.jpg)
+![](/media/archive/2007/dda85592ecb67bdb48287b70.webp)
 
 **Le contenu de la boîte**
 
@@ -42,37 +42,37 @@ LEGO persiste dans son choix du montage modulaire. La caserne se compose ainsi d
 
 La caserne est superbe, très détaillée. C’est une vraie réussite ! Les photos sont éloquentes. On regrettera simplement l’absence d’une plateforme héliport... J’ai particulièrement apprécié le retour des légendaires « rideaux » qui ont forgé le succès des casernes des années 80, la porte coulissante du rez-de-chaussée et les bras à vérins du camion qui renouvellent fort joliment le genre.
 
-![](/media/archive/f413dbb5934436a19aa3d234.jpg)
+![](/media/archive/2007/f413dbb5934436a19aa3d234.webp)
 
 **La caserne dans toutes sa splendeur, véhicules remisés**
 
-![](/media/archive/7bbd16e9389823aa34b0e8cb.jpg)
+![](/media/archive/2007/7bbd16e9389823aa34b0e8cb.webp)
 
 **Salle de repos, de contrôle...**
 
-![](/media/archive/2739a3f5dd74e0aa3821c113.jpg)
+![](/media/archive/2007/2739a3f5dd74e0aa3821c113.webp)
 
 **La brigade au complet !**
 
-![](/media/archive/f726dd9ab2b43ebdada8abcd.jpg)
+![](/media/archive/2007/f726dd9ab2b43ebdada8abcd.webp)
 
 **La porte coulissante, très astucieuse**
 
-![](/media/archive/f9c41c1786e8c4d6cd2b233f.jpg)
+![](/media/archive/2007/f9c41c1786e8c4d6cd2b233f.webp)
 
 **Les "rideaux" sont de retour**
 
 Cette caserne 2007 donne un sacré coup de vieux à son aînée. Ampleur, richesse, finesse (ah ! enfin des toits constitués de plates et non pas de ces briques épaisses typiques du « easy building » des années 90 qui ont fait le malheur de la gamme).
 
-![](/media/archive/beb049a2e999cf6371e7400f.jpg)
+![](/media/archive/2007/beb049a2e999cf6371e7400f.webp)
 
 **Comparaison avec la caserne 7240 (à droite)... Sacré coup de vieux !**
 
-![](/media/archive/c933ed5445c13270640390ce.jpg)
+![](/media/archive/2007/c933ed5445c13270640390ce.webp)
 
 **L’ancienne et la nouvelle... Je préfère l’ancienne (second plan)...**
 
-![](/media/archive/62d419dbd7dedc0c24810c67.jpg)
+![](/media/archive/2007/62d419dbd7dedc0c24810c67.webp)
 
 **Au premier plan le nouveau camion, au second celui de 2006 (réf. 7239) qui ne faisait pas partie de l’ancienne caserne...**
 
@@ -85,11 +85,11 @@ _Quelques bémols : l’asymétrie, certes élégante, des garages qui ne perme
 La caserne 7945 serait-elle en proie à des phénomènes paranormaux ? Qui sait...  
 Observez attentivement ces clichés comparatifs. Le premier est issu de la boite, le second de la couverture du catalogue professionnel LEGO disponible au dernier trimestre 2006.
 
-![](/media/archive/6200a42dfa9b69d29dcab1aa.jpg)
+![](/media/archive/2007/6200a42dfa9b69d29dcab1aa.webp)
 
 **La boîte**
 
-![](/media/archive/af05b640f8b60a6746412a96.jpg)
+![](/media/archive/2007/af05b640f8b60a6746412a96.webp)
 
 **Le catalogue des nouveautés 2007 premier semestre**
 

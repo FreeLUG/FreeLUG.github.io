@@ -25,13 +25,13 @@ Allez, une de chaque :
 
 -   Ma meilleure expérience de construction de set officiel LEGO® est la Porsche 911 GT3 RS sortie l’année dernière. Passionné d’automobile sportive, de Porsche et de LEGO®, j’ai eu le sentiment d’un modèle créé sur mesure.
 
-![](/media/archive/e14d286af6c4fb1feb8fceb9.jpg)
+![](/media/archive/2017/e14d286af6c4fb1feb8fceb9.webp)
 
 **Porsche 911 GT3 RS**
 
 -   Et la création qui m’a le plus marqué, c’est un buggy style Mad Max. Un buggy permet de s’affranchir de toute contrainte de réalisme, et d’être dans le « no limit ». Mocer avec des contraintes, c’est bien et instructif, mocer en toute liberté, c’est encore mieux.
 
-![](/media/archive/fa365ec6d0cc65257129db8f.jpg)
+![](/media/archive/2017/fa365ec6d0cc65257129db8f.webp)
 
 **Moc Buggy**
 
@@ -55,7 +55,7 @@ Les exposants sont majoritairement [LUG’Est](https://www.facebook.com/lugestfc
 
 Pendant l’exposition, il y aura aussi une tombola, le jeu de la famille [LUG’Est](https://www.facebook.com/lugestfc/?fref=ts) (5 minifigs à rechercher dans l’exposition), des tables de briques pour faire construire les jeunes, et une piscine de Duplo pour les plus petits.
 
-[![](/media/archive/6c67bdd74134cde151296620.jpg)](https://www.freelug.org/IMG/jpg/Affiche-nologo.jpg)
+[![](/media/archive/2017/6c67bdd74134cde151296620.webp)](https://www.freelug.org/IMG/jpg/Affiche-nologo.jpg)
 
 **Brick Haut Doubs**
 

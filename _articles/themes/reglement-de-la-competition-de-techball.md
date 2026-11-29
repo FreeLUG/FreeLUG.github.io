@@ -17,7 +17,7 @@ Un match de foot entre deux équipes composées chacune de deux module PFS.
 
 ## Le terrain
 
-![](/media/archive/dc5371c40272908a258981ee.jpg)
+![](/media/archive/2009/dc5371c40272908a258981ee.webp)
 
 **Terrain officiel**
 
@@ -25,13 +25,13 @@ C’est un rectangle de 2m de long par 1m de large clôturé par un mur de 15cm 
 
 ## Les modules
 
-![](/media/archive/869cab43271eb06fa337d9ec.jpg)
+![](/media/archive/2009/869cab43271eb06fa337d9ec.webp)
 
 Ils doivent avoir une taille maximum de 20cmx16cmx14cm (soit un rectangle de 25 tenons par 20) et n’utiliser qu’un seul canal PFS (pas de limitation de poids). Les modules n’ont pas le droit de se déplier, de laisser des morceaux ou de lancer des objets.
 
 Les modules ne doivent contenir que des pièces LEGO d’origine (non modifiées).
 
-[![](/media/archive/15e18150a3781c1bf8dbfce9.jpg)](https://www.freelug.org/IMG/pdf/Techball.pdf "PDF - 2.2 Mio")
+[![](/media/archive/2009/15e18150a3781c1bf8dbfce9.webp)](https://www.freelug.org/IMG/pdf/Techball.pdf "PDF - 2.2 Mio")
 
 **Notice de montage d’un exemple de module**
 
@@ -39,7 +39,7 @@ Les modules ne doivent contenir que des pièces LEGO d’origine (non modifiées
 
 Il s’agit de la grosse [balle Duplo référence 23065](http://www.bricklink.com/catalogItem.asp?P=23065).
 
-![](/media/archive/fdb1e993f1b19f58f02370c1.jpg)
+![](/media/archive/2009/fdb1e993f1b19f58f02370c1.webp)
 
 **Balle officielle**
 
@@ -73,7 +73,7 @@ Si une équipe menant au score bloque volontairement les modules adverses de fa�
 
 ## Le tournoi
 
-![](/media/archive/c8455c14e2c45b5413dd4e4e.jpg)
+![](/media/archive/2009/c8455c14e2c45b5413dd4e4e.webp)
 
 En fonction du nombre de participants, ce serra :  
 **–** soit poules (sélection du premier ou des 2 premiers) puis phase finale à élimination directe ;  

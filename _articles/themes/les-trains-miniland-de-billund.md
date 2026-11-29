@@ -17,7 +17,7 @@ La plupart des fans de trains LEGO connaissent bien les modèles en 6 de large d
 Cependant ces modèles sont bien moins connus car tout le monde n’a pas obligatoirement le loisir de visiter l’un des 4 parcs. C’est pourquoi FreeLUG et RailBricks magazine ont  
 décidé de vous présenter quelques modèles de trains LEGO du MINILAND de Billund.
 
-[![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/BMT_Part_One_FR2.pdf "PDF - 1.2 Mio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/BMT_Part_One_FR2.pdf "PDF - 1.2 Mio")
 
 **Trains MINILAND de Billund**
 

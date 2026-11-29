@@ -14,19 +14,19 @@ source_url: "https://www.freelug.org/spip.php?article1293"
 On prend les mêmes et on continue...  
 L’équipe étant sympa, on a cette année été rejoints par Thomas et son père, Serge.
 
-[![](/media/archive/2577269f9f4115bb78498ffc.jpg)](https://www.freelug.org/IMG/jpg/Bolbec.jpg)
+[![](/media/archive/2011/2577269f9f4115bb78498ffc.webp)](https://www.freelug.org/IMG/jpg/Bolbec.jpg)
 
 L’expo présentée ici était à peu de chose près la même que pour le Téléthon, mais Florence a rangé la caserne des pompiers en construction pour la remplacer par son marché médiéval.
 
 Son lavoir et la cabane d’Hagrid font maintenant partie de la scène.  
 Petite difficulté à intégrer les rails et les routes, son module ayant été créé sur place, avec ce que nous avions.
 
-[![](/media/archive/84e17ef34a6d1017fc45d18f.jpg)](https://www.freelug.org/IMG/jpg/dsc_2134.jpg)
+[![](/media/archive/2011/84e17ef34a6d1017fc45d18f.webp)](https://www.freelug.org/IMG/jpg/dsc_2134.jpg)
 
 On retrouve donc toujours la vallée engloutie et les immeubles futuristes [exposés à Orléans cette année](/articles/resume-du-salon-du-modelisme-ferroviaire-d-orleans-2010/), et adossé à nous, Thomas qui a pris un malin plaisir à nous truffer sa ville de monstres, squelettes, et catastrophes en tous genres.  
 Les LEGO, c’est bien connu, c’est pacifique...
 
-[![](/media/archive/1c4231032a1015e3bfb80a72.jpg)](https://www.freelug.org/IMG/jpg/dsc_2106.jpg)
+[![](/media/archive/2011/1c4231032a1015e3bfb80a72.webp)](https://www.freelug.org/IMG/jpg/dsc_2106.jpg)
 
 Derrière notre réseau, un groupe de modélistes n’étant pas venu, par erreur de planning, une grande longueur de tables est restée vide le samedi.
 

@@ -15,7 +15,7 @@ Première exposition de FreeLUG dans un nouveau département : la Saône et Loi
 Nous avons été invités à participer à ce grand  
 Festival du jeu qui a lieu tous les 2 ans.
 
-![](/media/archive/4e8b222451dff16ca09fea7a.jpg)
+![](/media/archive/2008/4e8b222451dff16ca09fea7a.webp)
 
 Dans chacun des espaces, différentes initiations et animations auront lieu (Jeux de société, de construction, de manipulation, CD-ROM, Roller, etc.). Celles-ci seront mises en place par les membres des associations partenaires, les créateurs, et les animateurs du Centre Socio-Culturel de Saint-Marcel avec l’aide des services techniques de la ville de Saint Marcel.
 

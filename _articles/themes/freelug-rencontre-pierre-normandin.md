@@ -23,7 +23,7 @@ Depuis mes débuts, je construis dans le thème de ville (incluant les trains, �
 
 D’aussi loin que je puisse me rappeler ! Mon premier set a probablement été le DUPLO 088 (Camping). Ensuite, je me souviens d’avoir reçu les sets 600 (Police Car) et 641 (Excavator) avec lesquels je me suis beaucoup amusé !
 
-![](/media/archive/cea1d5bd4ad3d2ebec2f6e62.jpg)
+![](/media/archive/2003/cea1d5bd4ad3d2ebec2f6e62.webp)
 
 **FreeLUG :** As-tu connu un "dark ages" ?
 
@@ -35,9 +35,9 @@ Lorsque je construis, j’aime faire des choses qui n’ont pas ou peu été fai
 
 Parmi mes véhicules, mes préférés sont les bus. Pour leur look, le plaisir que j’ai eu à les construire, les défis qui m’ont été posés et le réalisme que j’ai pu leur apporter. Le bus scolaire a été construit dans le cadre d’un défi que nous nous étions lancé entre membres de MonLUG, chacun devant apporter sa version lors d’une rencontre. Quelques autres créations ont été faites à la suite de défis du genre comme le [camion utilitaire](http://www.brickshelf.com/gallery/pnorm/vehicules/Utility-truck/a-ut1.jpg) par exemple.
 
-![](/media/archive/d23981dbd6e404330f2e9bb9.jpg)
+![](/media/archive/2003/d23981dbd6e404330f2e9bb9.webp)
 
-![](/media/archive/6a209cbacffab60aec8bd655.jpg)
+![](/media/archive/2003/6a209cbacffab60aec8bd655.webp)
 
 **FreeLUG :** Quelle est la taille de ta collection de briques LEGO ?
 
@@ -49,7 +49,7 @@ J’achète les boîtes LEGO presque exclusivement que pour faire mes propres cr
 
 Je ne m’y connais pas beaucoup en photographie. J’essaie seulement d’obtenir un résultat satisfaisant compte tenu de mes connaissances. Comme mes photos sont principalement destinées à mon compte Brickshelf sur internet, je préfère utiliser un appareil numérique.
 
-![](/media/archive/5ac1209aa42b446752b66f96.jpg)
+![](/media/archive/2003/5ac1209aa42b446752b66f96.webp)
 
 **FreeLUG :** Peux-tu nous parler de [MonLUG](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=8054) ?
 

@@ -21,15 +21,15 @@ Cette seconde édition a été une réussite, puisque les exposants (pour moiti�
 
 Face à l’affluence, 1200 visiteurs, nous changerons probablement de salle l’année prochaine car trop étroite désormais.
 
-![](/media/archive/168942263fc3f7af161fca1d.jpg)
+![](/media/archive/2012/168942263fc3f7af161fca1d.webp)
 
 Nous franchissons une nouvelle étape avec un nouveau challenge et un thème pour 2012 : "Médiéval et Fantastique" ce qui n’empêche pas de retrouver les thèmes conventionnels City, jeux, StarWars...
 
-![](/media/archive/6e599f33c55365edf8f89a74.jpg)
+![](/media/archive/2012/6e599f33c55365edf8f89a74.webp)
 
 La capacité d’accueil sera doublée voir triplée en fonction du nombre d’exposants. Date prévue 17-18 Novembre 2012 Complex sportif 4 rue Lasalle 54390 FROUARD.
 
-![](/media/archive/0f891f2c0d30b71c094ec0cb.jpg)
+![](/media/archive/2012/0f891f2c0d30b71c094ec0cb.webp)
 
 * * *
 
@@ -39,11 +39,11 @@ Le week-end a mal débuté pour nous, avec une panne de l’alternateur de la vo
 
 A part ce contre temps, une chouette seconde édition, avec plus d’exposants, mais aussi beaucoup plus de visiteurs, plus de 1100 sur le week-end, la salle était alors remplie aux heures de forte affluence.
 
-![](/media/archive/f5b6aec6b7301805c2a4581e.jpg)
+![](/media/archive/2012/f5b6aec6b7301805c2a4581e.webp)
 
 Un tas de choses exposées, du City, du Technic, du Bionicle, du seventies (par Thierry ;) ) un diorama Noel et moyen age, et de notre côté nous avions amené l’animation de la fusée.
 
-![](/media/archive/9419cf7150bdd26fa1f1ff5a.jpg)
+![](/media/archive/2012/9419cf7150bdd26fa1f1ff5a.webp)
 
 ## Galeries photos
 

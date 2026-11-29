@@ -18,7 +18,7 @@ Bien que j’ai acquis ce modèle avant de le voir à la télévision, c’est u
 
 Ce n’est évidement pas le premier requin réalisé par LEGO. Si il existe plusieurs versions que ce soit en DUPLO ou en LEGO, il y a moins de modèles réalisés par montage.
 
-[![](/media/archive/c768e232991c5f1dbde1d0df.jpg)](https://www.freelug.org/IMG/jpg/6135-1.jpg)
+[![](/media/archive/2010/c768e232991c5f1dbde1d0df.webp)](https://www.freelug.org/IMG/jpg/6135-1.jpg)
 
 **photos requins**
 
@@ -26,17 +26,17 @@ Quelques photos de requins LEGO
 
 Commençons donc cette revue de façon traditionnelle par la photo de la boîte :
 
-![](/media/archive/d7ba5ebb589fb93a71520131.jpg)
+![](/media/archive/2010/d7ba5ebb589fb93a71520131.webp)
 
 **Boite 8058**
 
-![](/media/archive/bba7ae8b4f97e44f47b032e2.jpg)
+![](/media/archive/2010/bba7ae8b4f97e44f47b032e2.webp)
 
 **boite face arrière**
 
 Ensuite l’ouverture :
 
-![](/media/archive/ac3b358145b3c9566d9bc365.jpg)
+![](/media/archive/2010/ac3b358145b3c9566d9bc365.webp)
 
 **Contenu de la boite**
 
@@ -44,7 +44,7 @@ Trois sachets, une notice, une pièce séparée, une planche d’autocollants qu
 
 Examinons maintenant quelques pièces particulières figurant dans l’inventaire :
 
-![](/media/archive/f173e00b0f3d98f30d9512e1.jpg)
+![](/media/archive/2010/f173e00b0f3d98f30d9512e1.webp)
 
 **Pièces spécifiques**
 
@@ -64,30 +64,30 @@ Le montage ! Une fois n’est pas coutume, j’ai monté la minifig en premier,
 
 Les choses sérieuses commencent : le requin !
 
-![](/media/archive/275d2099aadc9652f53660d2.jpg)
+![](/media/archive/2010/275d2099aadc9652f53660d2.webp)
 
 **montage du requin**
 
-![](/media/archive/3615fbf06aed0315388584a0.jpg)
+![](/media/archive/2010/3615fbf06aed0315388584a0.webp)
 
 **La tête du requin**
 
-![](/media/archive/e2a2233e36052acc5161f1a6.jpg)
+![](/media/archive/2010/e2a2233e36052acc5161f1a6.webp)
 
 **La tête du requin partie 2**
 
-![](/media/archive/76047b64b781f541611b9df8.jpg)
+![](/media/archive/2010/76047b64b781f541611b9df8.webp)
 
 **Nageoires**
 
-![](/media/archive/efb8296aefd68c0d04624e46.jpg)
+![](/media/archive/2010/efb8296aefd68c0d04624e46.webp)
 
 **requin montage presque fini**
 
 Et la photo finale avec une petite plaque bleue toute neuve même pas encore déballée.  
 Car si les plaques bleues sont de retour, je pense que nous pouvons dire merci à Atlantis !
 
-![](/media/archive/f6aa09e7661a5a3b2c907766.jpg)
+![](/media/archive/2010/f6aa09e7661a5a3b2c907766.webp)
 
 **Montage fini**
 
@@ -98,7 +98,7 @@ Il y aussi un artefact Atlantis qui permet d’ouvrir le portail dimensionnel qu
 
 Ah oui, j’oubliais la touche finale, depuis l’[article d’Erik en début d’année](/articles/une-annee-de-pieces-en-extra/), cela va devenir une tradition, les extras parts :
 
-![](/media/archive/03bd825bb47c09d71df33e66.jpg)
+![](/media/archive/2010/03bd825bb47c09d71df33e66.webp)
 
 **Extra parts**
 

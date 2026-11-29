@@ -29,27 +29,27 @@ Un plan de stand a été réalisé en 2 parties, un diorama commun et un espace 
 
 C’est Didier Malon qui a assuré cette partie avec ce diorama, 2 circuits en boucle, un train à commande 9v par régulateur, un autre par télécommande à l’aide du système appelé Power Fonction System (PFS), dernière évolution en date des trains LEGO.
 
-![](/media/archive/1e49d5bc5aca0186ee2ad3a5.jpg)
+![](/media/archive/2011/1e49d5bc5aca0186ee2ad3a5.webp)
 
 **Circuit animation trains**
 
 Le second diorama beaucoup plus grand pour les passionnés adultes que nous sommes a été réalisé par Jérémy Roblin, Gilles Micheletti, Eric Létang, Brice Daminet, Richard Lemeiter et Didier Gallois.
 
-![](/media/archive/c8a965f3b5e4547b0a6c7db9.jpg)
+![](/media/archive/2011/c8a965f3b5e4547b0a6c7db9.webp)
 
 **Le grand circuit**
 
 Un décor Far-West, une zone portuaire, la ville et une grande gare de triage avec des installations industrielles, une mine de charbon :
 
-![](/media/archive/32398c005018a32874c69263.jpg)
+![](/media/archive/2011/32398c005018a32874c69263.webp)
 
 **La ville**
 
-![](/media/archive/1d90668cd4af8800b199f31b.jpg)
+![](/media/archive/2011/1d90668cd4af8800b199f31b.webp)
 
 **Le FarWest**
 
-![](/media/archive/fbd6fa9f0856419f753ff41d.jpg)
+![](/media/archive/2011/fbd6fa9f0856419f753ff41d.webp)
 
 **La mine**
 

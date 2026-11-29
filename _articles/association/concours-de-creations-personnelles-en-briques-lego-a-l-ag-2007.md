@@ -12,7 +12,7 @@ source_url: "https://www.freelug.org/spip.php?article526"
 
 FreeLUG propose à ses adhérents un concours de créations en briques LEGO pour son Assemblée Générale 2007.
 
-![](/media/archive/b348363b425ed815193dded9.jpg)
+![](/media/archive/2006/b348363b425ed815193dded9.webp)
 
 **Logo concours**
 

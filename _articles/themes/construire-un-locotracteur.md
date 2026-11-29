@@ -17,13 +17,13 @@ Tout d’abord, un locotracteur, qu’est-ce que c’est ? C’est une locomoti
 
 Il peut être de plusieurs types, c’est suivant le genre de matériel à tracter, mais c’est aussi en fonction des machines du parc. Certaines manoeuvres ont même été faites par des tracteurs !
 
-![](/media/archive/8cb194a4559ca8a4c927919a.jpg)
+![](/media/archive/2010/8cb194a4559ca8a4c927919a.webp)
 
 **Tracteur de manoeuvres**
 
 En général, les locotracteurs ont un aspect caractéristique, un capot, la cabine, et puis un autre capot, des fois plus petit, des fois identique. Il faut penser que, pour la manoeuvre des wagons, surtout en marchandises, le conducteur a besoin de visibilité, pour ne pas créer d’accident, en tamponnant des rames trop violemment. Il circule sur des voies déjà occupées. Alors qu’en ligne, elles sont libres. Pour des exemples, voir la [galerie de "Charlie"](http://photos.freelug.org/main.php/v/Charlie/Essai/yoyo/).
 
-![](/media/archive/e04b4ef6edadab730f8a3a44.jpg)
+![](/media/archive/2010/e04b4ef6edadab730f8a3a44.webp)
 
 **Un petit "Yoyo".**
 

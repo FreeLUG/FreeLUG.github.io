@@ -20,7 +20,7 @@ Toutes les boîtes de jeu de société LEGO sont sous blister car contrairement 
 
 Je déchire donc le plastique promptement et j’ouvre la boîte par le dessus. La boîte se présente comme une boîte classique de jeu de société, à savoir un couvercle s’emboîtant complètement sur la boîte elle-même.
 
-![](/media/archive/c73d3aafbe2a5b72ac254c80.jpg)
+![](/media/archive/2009/c73d3aafbe2a5b72ac254c80.webp)
 
 **Ouverture du sésam**
 
@@ -28,13 +28,13 @@ Première surprise, la boîte n’est pas d’aussi bonne qualité que les boît
 
 Bref on trouve dans la boîte deux sachets de pièces, deux notices et le fameux dé magique : je l’observe et je monte ses faces prestement, pendant que ma fille commence le montage du plateau de jeu. Deuxième surprise, le dé semble gros. Mais comme je l’indiquais dans l’[article précédent](/articles/la-nouvelle-gamme-lego-jeux-de-societe/), on s’y fait rapidement.
 
-![](/media/archive/40c92c02fed49e86b019585b.jpg)
+![](/media/archive/2009/40c92c02fed49e86b019585b.webp)
 
 **Le dé LEGO une fois monté**
 
 La boîte contient en fait une notice de montage tout ce qu’il y a de plus classique avec la liste des pièces à la fin, ainsi qu’un livret de règles en allemand, anglais, français et italien. Il faut dire que j’ai acheté les boîtes à un allemand, donc il se pourrait que ce livret de règle existe dans d’autres langues pour d’autres régions du monde (peut-être anglais et espagnol pour le marché américain ?).
 
-![](/media/archive/ab06e7fdf42dafff22d65f4d.jpg)
+![](/media/archive/2009/ab06e7fdf42dafff22d65f4d.webp)
 
 **La notice et les règles du jeu**
 
@@ -42,7 +42,7 @@ Comme toujours lorsque j’achète une nouvelle boîte de LEGO, ma fille veut la
 
 A son tour de jeu, on effectue deux actions : d’abord on déplace la chouette blanche pour indiquer sur quelle ligne ou quelle colonne on mise, ensuite on lance le dé. On peut alors récupérer un ingrédient de la couleur indiqué par le dé sur la ligne ou la colonne où l’on a placé la chouette blanche.
 
-![](/media/archive/c4b7d3b6b3adafeb7a6a1895.jpg)
+![](/media/archive/2009/c4b7d3b6b3adafeb7a6a1895.webp)
 
 **Ludivine déplançant la chouette blanche**
 
@@ -58,7 +58,7 @@ Cette page propose aussi des variantes, comme l’utilisation de la chauve souri
 
 Finalement les possibilités de variantes s’avèrent beaucoup plus diversifiées que je ne l’avais imaginé. Le livre de règles nous invite d’ailleurs à publier nos propres règles sur le site de [LEGO](http://jeux.lego.fr/).
 
-![](/media/archive/de1c5f2d9876e56c90af1383.jpg)
+![](/media/archive/2009/de1c5f2d9876e56c90af1383.webp)
 
 **Un conseil à l’intérieur de la boîte**
 

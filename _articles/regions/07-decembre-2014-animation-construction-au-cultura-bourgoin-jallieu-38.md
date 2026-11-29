@@ -15,13 +15,13 @@ En décembre dernier, l’équipe [Briqu’Expo Diemoz](http://www.briquexpodiem
 
 A cette occasion, toute l’équipe a mis en place les ateliers habituels :
 
-![](/media/archive/c1b8534462ea7d87d72222b4.jpg)
+![](/media/archive/2015/c1b8534462ea7d87d72222b4.webp)
 
 **Atelier construction**
 
 **–** Stand de briques. Pour l’occasion, les enfants pouvaient proposer des constructions pour un grand concours. En fin de journée, un jury allait élire et récompenser les plus belles constructions par tranche d’âge.
 
-[![](/media/archive/6a7569042cdb0626a634822b.jpg)](https://www.freelug.org/IMG/jpg/participations_au_concours.jpg)
+[![](/media/archive/2015/6a7569042cdb0626a634822b.webp)](https://www.freelug.org/IMG/jpg/participations_au_concours.jpg)
 
 **Construction des enfants**
 
@@ -37,11 +37,11 @@ Yannoch
 
 * * *
 
-![](/media/archive/8c9c0c23e8b49625b6980c87.jpg)
+![](/media/archive/2015/8c9c0c23e8b49625b6980c87.webp)
 
 L’équipe au grand complet était là !
 
-[![](/media/archive/1976101033d40333bd980a47.jpg)](https://www.freelug.org/IMG/jpg/20141207_154604.jpg)
+[![](/media/archive/2015/1976101033d40333bd980a47.webp)](https://www.freelug.org/IMG/jpg/20141207_154604.jpg)
 
 Ça créait, ça jouait : le bonheur, quoi...
 

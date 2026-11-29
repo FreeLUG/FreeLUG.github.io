@@ -35,7 +35,7 @@ Il nous a fallu quelques temps pour nous installer, discuter, se retrouver, et p
 
 Il restait quand même quelques sachets lorsque Xavier est arrivé. Et nous avons enfin pu commencer le repas...
 
-![](/media/archive/1ef34428478a13465609cf79.jpg)
+![](/media/archive/2009/1ef34428478a13465609cf79.webp)
 
 **C’est où qu’on mange ???**
 

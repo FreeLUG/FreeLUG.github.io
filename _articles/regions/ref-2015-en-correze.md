@@ -21,11 +21,11 @@ Nous retrouvons donc des FreeLUGiens à notre arrivée à la salle que Philippe 
 
 Sur décision commune ou je ne sais pas, il fut entrepris la construction d’un pont au moins grand comme ça...et voilà le résultat, très amusant, solide ce qu’il faut pour le train et très technique, même avec des briques identiques.
 
-![](/media/archive/f1c8e39ce62d400e8bd49044.jpg)
+![](/media/archive/2015/f1c8e39ce62d400e8bd49044.webp)
 
 Nous avons aussi profité d’une marche d’une bonne dizaine de kilomètres pour découvrir les lacs alentours.
 
-![](/media/archive/4efbce7151834514746e9f3d.jpg)
+![](/media/archive/2015/4efbce7151834514746e9f3d.webp)
 
 Le dimanche matin, nous profitions d’un grand vide-grenier organisé par le village. Certains y ont fait de bons achats, mais les LEGO y étaient trop chers. En même temps, il n’y en avait pas à tous les coins de rues, juste à un stand.
 
@@ -33,7 +33,7 @@ Pour ma part, le seul regret c’est d’avoir oublié l’appareil photo. J’a
 
 Tout le monde a passé un excellent weekend et on n’oubliera pas les enchères, le pont, les repas conviviaux, les sourires et le fromage du cru...
 
-![](/media/archive/95c79614edc99b4a5fd16d7d.jpg)
+![](/media/archive/2015/95c79614edc99b4a5fd16d7d.webp)
 
 Merci à tous les organisateurs.
 

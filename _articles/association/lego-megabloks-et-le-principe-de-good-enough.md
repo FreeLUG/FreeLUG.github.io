@@ -24,11 +24,11 @@ La position des fans sur le sujet pourrait être claire : ils ne peuvent concev
 
 Quelle est alors cette dernière barrière qui encore nous prive de l’usage de pièces de marques clones ? On s’aperçoit en fait qu’elle a déjà sauté et que peut-être même elle n’a jamais existé. Et c’est un membre reconnu de la communauté, [Steve Barile](http://factory.lego.com/trains/fanfiles/steve%20barile.aspx) [^5], qui nous en [donne un exemple ici](http://www.flickr.com/photos/66978286@N00/sets/72157622407819201/) :
 
-![](/media/archive/f3f39141e68644411ee6ef64.jpg)
+![](/media/archive/2009/f3f39141e68644411ee6ef64.webp)
 
 La muraille qu’il a construite pour son [jardin zen](http://www.flickr.com/photos/66978286@N00/sets/72157622407819201/show/) est constituée d’une brique 2x4 modifiée - elle est rabotée aux coins - qui n’existe pas chez LEGO. C’est une brique MegaBloks.
 
-![](/media/archive/d63834d3ab99fd53b77945d1.jpg)
+![](/media/archive/2009/d63834d3ab99fd53b77945d1.webp)
 
 Cette brique est parfaite pour constituer un mur de pierres. De plus, l’imprécision dimensionnelle des briques MB est ici sans conséquence - c’est même un atout pour cette vieille muraille. Ce qui nous ramène au principe de "Good Enough" évoqué en introduction. La brique MB est moins chère, elle a tendance à s’emboîter de manière irrégulière mais elle est bien suffisante pour construire une muraille. Elle est "Good Enough".
 

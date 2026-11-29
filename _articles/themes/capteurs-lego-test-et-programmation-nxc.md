@@ -32,7 +32,7 @@ Pour communiquer avec la brique NXT, et si vous n’avez pas installé le progra
 
 Pour vérifier que tout est en place, télécharger le firmware optimisé dans le NXT, si c’est bon, vous avez fini, sinon, lisez la documentation très bien faite de bricxcc (en anglais), et recommencez l’installation.
 
-![](/media/archive/a28a02999b5ed9adc3b88c1c.jpg)
+![](/media/archive/2009/a28a02999b5ed9adc3b88c1c.webp)
 
 **Cable de conversion RCX <-> NXT**
 
@@ -40,7 +40,7 @@ Pour vérifier que tout est en place, télécharger le firmware optimisé dans l
 
 Le NXT a 4 boutons en face avant.
 
-![](/media/archive/5cf3e4a1d9da894fec19fa4c.png)
+![](/media/archive/2009/5cf3e4a1d9da894fec19fa4c.png)
 
 **NXT - Clavier**
 
@@ -221,7 +221,7 @@ SetSensor(S1, SENSOR\_TOUCH); //configure le port 1 pour le traitement d'un capt
 
 ## Cable de conversion RCX<->NXT
 
-![](/media/archive/41cb30c8012ec966df79bf74.png)
+![](/media/archive/2009/41cb30c8012ec966df79bf74.png)
 
 **NXT schéma d’un port d’entrée**
 
@@ -236,7 +236,7 @@ Le NXT à une interface d’entrée à six câbles
 | 5 |  | Jaune |  | DIGI0/CLK |  | Ligne Horloge I2C |
 | 6 |  | Bleu |  | DIGI1/DATA |  | Ligne Données I2C |
 
-![](/media/archive/bd399611b30ea74f0b6174c9.png)
+![](/media/archive/2009/bd399611b30ea74f0b6174c9.png)
 
 **Schéma du câble de conversion**
 
@@ -250,7 +250,7 @@ LEGO vend ces câbles sous forme de kit de trois , sous [la référence 8528](ht
 
 Des fonctions particulières sont définies en NXC pour accéder aux capteurs NXT standards :
 
-![](/media/archive/0d71eb3fb5886205c75df349.png)
+![](/media/archive/2009/0d71eb3fb5886205c75df349.png)
 
 **NXT - Capteur de contact**
 
@@ -260,7 +260,7 @@ Des fonctions particulières sont définies en NXC pour accéder aux capteurs NX
 
 SetSensorTouch(S1); // contact en 1 x = SENSOR\_1; //lit le capteur
 
-![](/media/archive/3f88d4bc1b918a295e86b8c2.png)
+![](/media/archive/2009/3f88d4bc1b918a295e86b8c2.png)
 
 **NXT - Capteur de luminosité**
 
@@ -270,7 +270,7 @@ SetSensorTouch(S1); // contact en 1 x = SENSOR\_1; //lit le capteur
 
 SetSensorLight(S1); // luminosité en 1, source active, en % x = SENSOR\_1; //lit le capteur
 
-![](/media/archive/9aa5262d04f2d66f8d992f4d.png)
+![](/media/archive/2009/9aa5262d04f2d66f8d992f4d.png)
 
 **NXT - Capteur de niveau sonore**
 
@@ -282,7 +282,7 @@ Ce capteur est un capteur d’amplitude sonore, il délivre le niveau de bruit a
 
 SetSensorSound(S1); // son en 1, en dB x = SENSOR\_1; //lit le capteur
 
-![](/media/archive/c64876eba39cc7597c1a3e0e.png)
+![](/media/archive/2009/c64876eba39cc7597c1a3e0e.png)
 
 **NXT - Capteur colorimétrique**
 
@@ -318,7 +318,7 @@ int colorval; // couleur détectée unsigned int raw\[\]; //tableau des composan
 
 Ce capteur a été comparé à celui developpé par HiTechnic, dans un très bon [article de Philo](http://www.philohome.com/colcomp/cc.htm).
 
-![](/media/archive/b7bebe9f9fb2820c361bc052.png)
+![](/media/archive/2009/b7bebe9f9fb2820c361bc052.png)
 
 **NXT - Télémètre à ultrasons**
 
@@ -328,13 +328,13 @@ Comme le télémètre à ultrason est un capteur I2C, sa valeur ne peut être lu
 
 SetSensorLowspeed(S4); // configure le port 4 en I2C x = SensorUS(S4); // renvoie la distance en cm
 
-![](/media/archive/a200451d6e15a2e73d4db6cd.jpg)
+![](/media/archive/2009/a200451d6e15a2e73d4db6cd.webp)
 
 Les capteurs ultrasoniques sont vraiment très pratiques, quand on en connait [les inconvénients](http://www.societyofrobots.com/sensors_sonar.shtml). La distance effectivement mesurable est limitée, en éloignement car la déperdition de puissance de l’onde dans l’air est importante, ce qui limite pratiquement la portée du capteur. Elle est limitée aussi en proximité, car il faut "protéger" le récepteur de l’émission de l’onde, et donc la mesure ne peut se faire qu’après un certain temps, or le temps dans le cas présent, c’est une distance... De plus, les ondes émises sont sensibles à la géométrie, la densité et l’état de surface de l’obstacle. Elles ricochent, ou se perdent, ou reviennent plusieurs fois (multi-trajets).
 
 Une des limitations du capteur LEGO vient que par défaut, il émet en continu, et ne peut pas directement être commander en "ping" (choix du moment de la mesure), l’autre est que l’accés aux 7 autres mesures (car le capteur fait jusqu’à 8 mesures de l’écho) ne sont pas elles aussi disponibles. il y a là du code pour accéder aux registres I2C à faire pour exploiter à son maximum le capteur. Le fait que l’on ne puisse pas déterminer le moment de la mesure peut être génant si l’on utilise plusieurs capteurs Ultrasoniques (phénomène de cross-talk). Des expérimentations et du codage donc... On en parle là, [la documentation du protocole I2C du capteur est disponible en appendice 7 du Hardware dev kit](http://nxtasy.org/2007/02/28/ultra-sound-sensor-goes-ping-ping).
 
-![](/media/archive/6d500633671e57923e1109fd.png)
+![](/media/archive/2009/6d500633671e57923e1109fd.png)
 
 **NXT - Capteur de température**
 
@@ -356,7 +356,7 @@ Il n’existe pas d’API spécifique (encore) sous NXC pour ce capteur, il faut
 
 Les capteurs RCX doivent être connectés via le câble de conversion à la brique NXT. Ils sont donc vus par le NXT comme des capteurs analogiques, et ne bénéficient pas tous de procédures spécifiques, mais ont des modes et des types associés, facilitant leur exploitation.
 
-![](/media/archive/c93ae01b01435ee855be36ed.png)
+![](/media/archive/2009/c93ae01b01435ee855be36ed.png)
 
 **RCX - Capteur de contact**
 
@@ -366,7 +366,7 @@ Les capteurs RCX doivent être connectés via le câble de conversion à la briq
 
 SetSensorTouch(S1); // contact en 1 x = SENSOR\_1; //lit le capteur
 
-![](/media/archive/7ee1d32ee321b90e42b444b6.png)
+![](/media/archive/2009/7ee1d32ee321b90e42b444b6.png)
 
 **RCX - Capteur de température**
 
@@ -378,7 +378,7 @@ Configure le port S1..S4 pour recevoir un capteur de température RCX, avec mesu
 
 SetSensor(S1, SENSOR\_CELSIUS); x = SENSOR\_1; //lit le capteur
 
-![](/media/archive/9ea58fd13e95bc0e88194fb2.png)
+![](/media/archive/2009/9ea58fd13e95bc0e88194fb2.png)
 
 **RCX - Capteur de luminosité**
 
@@ -390,7 +390,7 @@ Ce capteur est utile pour détecter la [présence d’obstacles](http://www.phil
 
 SetSensorType(S1,SENSOR\_TYPE\_LIGHT); // capteur RCX de luminosité en 1, source active SetSensorMode(S1, SENSOR\_MODE\_PERCENT); // en % x = SENSOR\_1; //lit le capteur
 
-![](/media/archive/e7843425981ec03aa8fedfe4.png)
+![](/media/archive/2009/e7843425981ec03aa8fedfe4.png)
 
 **RCX - Capteur de rotation**
 

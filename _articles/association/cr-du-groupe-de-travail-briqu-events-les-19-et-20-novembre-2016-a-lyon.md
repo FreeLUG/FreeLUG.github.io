@@ -85,12 +85,12 @@ Profitant de la présence d’adhérents venant de loin, un restolego a été or
 
 Quelques photos :
 
-[![](/media/archive/4bfc043db29e2cd2f737fbfb.jpg)](https://www.freelug.org/IMG/jpg/IMG_1067.jpg)
+[![](/media/archive/2017/4bfc043db29e2cd2f737fbfb.webp)](https://www.freelug.org/IMG/jpg/IMG_1067.jpg)
 
-[![](/media/archive/38a510026de2993f74987d6d.jpg)](https://www.freelug.org/IMG/jpg/IMG_1071.jpg)
+[![](/media/archive/2017/38a510026de2993f74987d6d.webp)](https://www.freelug.org/IMG/jpg/IMG_1071.jpg)
 
-[![](/media/archive/ce1da0dfa2910625508458e1.jpg)](https://www.freelug.org/IMG/jpg/IMG_1068.jpg)
+[![](/media/archive/2017/ce1da0dfa2910625508458e1.webp)](https://www.freelug.org/IMG/jpg/IMG_1068.jpg)
 
-[![](/media/archive/a3a8e1e0b73edefdd14568ba.jpg)](https://www.freelug.org/IMG/jpg/IMG_1069.jpg)
+[![](/media/archive/2017/a3a8e1e0b73edefdd14568ba.webp)](https://www.freelug.org/IMG/jpg/IMG_1069.jpg)
 
-[![](/media/archive/bb7d4bccff7b94a0b0fa51bc.jpg)](https://www.freelug.org/IMG/jpg/IMG_1070.jpg)
+[![](/media/archive/2017/bb7d4bccff7b94a0b0fa51bc.webp)](https://www.freelug.org/IMG/jpg/IMG_1070.jpg)

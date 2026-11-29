@@ -17,7 +17,7 @@ J’ai toujours regretté de ne pas avoir eu le 6348, c’est donc avec plaisir 
 
 ## Descriptif de la boîte
 
-![](/media/archive/c6b87da13274ca7c7b3e647e.jpg)
+![](/media/archive/2008/c6b87da13274ca7c7b3e647e.webp)
 
 **la boite**
 
@@ -30,7 +30,7 @@ On la trouve sur le [shop](http://shop.lego.com/ByTheme/Product.aspx?p=7743&cn=1
 
 Derrière la boîte, on nous montre que le montage se fera en 4 étapes.
 
-![](/media/archive/d5aede9cb868e579c3823eb4.jpg)
+![](/media/archive/2008/d5aede9cb868e579c3823eb4.webp)
 
 **l’arrière de la boite**
 
@@ -38,7 +38,7 @@ Derrière la boîte, on nous montre que le montage se fera en 4 étapes.
 
 En ouvrant la boîte, on retrouve donc 4 sachets numérotés, un sachet avec quelques grandes pièces, une plate 6x34 sans protection, une planche d’autocollants, ainsi que 2 notices.
 
-![](/media/archive/1dc5b01bcaf30394ea480030.jpg)
+![](/media/archive/2008/1dc5b01bcaf30394ea480030.webp)
 
 **le contenu**
 
@@ -46,7 +46,7 @@ Aucune véritable nouvelle pièce me saute aux yeux, si ce n’est les menottes 
 
 On commence alors la construction avec le premier sachet.
 
-![](/media/archive/bbe69ee7717c0e4dbde19ec7.jpg)
+![](/media/archive/2008/bbe69ee7717c0e4dbde19ec7.webp)
 
 **étape 1**
 
@@ -54,7 +54,7 @@ On découvre alors un petit quad, ainsi qu’un petit poste de contrôle, chose 
 
 Pour la deuxième étape, on construit le tracteur du camion.
 
-![](/media/archive/4b42f606d5755cff78db9f97.jpg)
+![](/media/archive/2008/4b42f606d5755cff78db9f97.webp)
 
 **étape 2**
 
@@ -62,7 +62,7 @@ On retrouve le même toit que le [camion 7733](/articles/camion-de-transport-773
 
 Ensuite, nous passons à l’étape 3.
 
-![](/media/archive/af2fc773733bb9c461c28def.jpg)
+![](/media/archive/2008/af2fc773733bb9c461c28def.webp)
 
 **étape 3**
 
@@ -70,7 +70,7 @@ On commence la construction de la remorque. Celle-ci est construite à partir de
 
 Et enfin la dernière étape.
 
-![](/media/archive/3db9f48c137a727f23f539dd.jpg)
+![](/media/archive/2008/3db9f48c137a727f23f539dd.webp)
 
 **étape 4**
 
@@ -78,13 +78,13 @@ La remorque est finie, une barrière et deux plots complètent l’ensemble. Il 
 
 L’assemblage final montre un bel ensemble de police, un gros camion, un quad ainsi qu’un petit poste de police.
 
-![](/media/archive/7318e032b0cc2aba13265e0a.jpg)
+![](/media/archive/2008/7318e032b0cc2aba13265e0a.webp)
 
 **assemblage final**
 
 Lorsque l’on rajoute ce camion avec le poste de police, il commence à y avoir une grosse caserne de police.
 
-![](/media/archive/11162ad2a64cbbda1ea9302f.jpg)
+![](/media/archive/2008/11162ad2a64cbbda1ea9302f.webp)
 
 **le camion avec le poste de police**
 

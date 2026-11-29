@@ -20,7 +20,7 @@ Sur l’évènement en lui-même, par passion de la brique et du monde militaire
 
 Pour cette première édition 120 motos
 
-![](/media/archive/f69948f006b431eb7ac3c808.jpg)
+![](/media/archive/2007/f69948f006b431eb7ac3c808.webp)
 
 seront exposées représentant la garde républicaine motorisée de la gendarmerie nationale.
 
@@ -36,4 +36,4 @@ Information générale :
 **–** Surface disponible : 1m par 3m  
 **–** Divers : Toutes les personnes travaillant sur des mocs militaires ou voulant participer à cet évènement peut contacter l’organisateur ici : legodefile@yahoo.fr
 
-![](/media/archive/f509e62479a710b90d955965.jpg)
+![](/media/archive/2007/f509e62479a710b90d955965.webp)

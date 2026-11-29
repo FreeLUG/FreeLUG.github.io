@@ -25,7 +25,7 @@ Un récepteur GPS envoie les données de localisation via Bluetooth, par un prot
 -   Parce que certains utilisateurs de NXT n’ont pas peur de salir leurs robots, et de les emmener "outdoor", pour des challenges de type darpa ["grand challenge", traversée du désert de point GPS en point GPS, de 2004](http://www.darpa.mil/grandchallenge04/index.htm), ou comme le [Green Monster de Steve Hassenplug](http://www.teamhassenplug.org/robots/GreenMonster/) ou même de les mouiller, cf le [bateau des boulettes](http://www.convict.lu/htm/rob/GPS.htm).
 -   Parce que d’autres expérimentateurs ont tenté d’autres approches, en connectant un module GPS délivrant un signal série RS232 à un micro-contrôleur chargé de convertir le flux en I2C pour le NXT, comme Martijn ten Bhömer, qui a écrit un rapport lors du cours [**LEGO beyond toys**](http://www.bartneck.de/2008/03/09/lego-beyond-toys/).
 
-[![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/project_GPS.pdf "PDF - 2.4 Mio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/project_GPS.pdf "PDF - 2.4 Mio")
 
 **Projet GPS I2C**
 
@@ -44,15 +44,15 @@ Pour pouvoir connecter un récepteur GPS Bluetooth avec le NXT, il faut :
 
 -   Il vous faut aussi un récepteur Bluetooth compatible NMEA 1.2, Bluetooth 2.0 et capable de dialoguer à 4800 bauds [^1].
 
-[![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/NMEAdescription.pdf "PDF - 59 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/NMEAdescription.pdf "PDF - 59 kio")
 
 **Norme NMEA**
 
-![](/media/archive/4e838b0fe40688384a106e71.jpg)
+![](/media/archive/2010/4e838b0fe40688384a106e71.webp)
 
 Celui que j’utilise est le Holux M-1000, dont voici les caractéristiques :
 
-[![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/6154048.pdf "PDF - 225.9 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/6154048.pdf "PDF - 225.9 kio")
 
 **Holux M-1000**
 
@@ -60,38 +60,38 @@ Pour "appairer" le récepteur au NXT, il vous faudra suivre les étapes suivante
 
 -   Allez dans le menu Bluetooth du NXT, et faite une recherche de récepteurs :
     
-    ![](/media/archive/0b264b75029f9ad85d9c34b4.png)
+    ![](/media/archive/2010/0b264b75029f9ad85d9c34b4.png)
     
 
 -   Sélectionnez le récepteur
     
-    ![](/media/archive/75cd01a1c4fba046b6655544.png)
+    ![](/media/archive/2010/75cd01a1c4fba046b6655544.png)
     
 
 -   Sélectionnez le canal bluetooth (ici 1, cf code _#define BT\_CONN 1_)
     
-    ![](/media/archive/908e781866f41925fbc43467.png)
+    ![](/media/archive/2010/908e781866f41925fbc43467.png)
     
 
 -   Entrez le mot de passe (celui par défaut est 1234, celui de mon récepteur 0000)
     
-    ![](/media/archive/c7f231ab9e14b8773284cf0a.png)
+    ![](/media/archive/2010/c7f231ab9e14b8773284cf0a.png)
     
     **\->**
     
-    ![](/media/archive/7f893c952c3aa000338d4e9e.png)
+    ![](/media/archive/2010/7f893c952c3aa000338d4e9e.png)
     
 
 -   Vérifiez la connexion, le canal et le nom.
     
-    ![](/media/archive/f62e8b929c115f2712fb6bb6.png)
+    ![](/media/archive/2010/f62e8b929c115f2712fb6bb6.png)
     
 
-![](/media/archive/436df9f7340da2f0dff11853.jpg)
+![](/media/archive/2009/436df9f7340da2f0dff11853.webp)
 
 A chaque fois que le NXT ou le récepteur est éteint, il faut reprendre le processus de connexion, pour identifier le canal au récepteur (allez dans bluetooth, My contacts, vous retombez là :
 
-![](/media/archive/75cd01a1c4fba046b6655544.png)
+![](/media/archive/2010/75cd01a1c4fba046b6655544.png)
 
 Vous sélectionnez le canal, et voilà !)
 
@@ -111,13 +111,13 @@ Or toutes les informations pertinentes ne sont pas contenues dans la trame GGA (
 
 Le code source :
 
-[![](/media/archive/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/gps_library_v0.3.nxc.zip "Zip - 4.7 kio")
+[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/gps_library_v0.3.nxc.zip "Zip - 4.7 kio")
 
 **code source**
 
 Le résultat :
 
-![](/media/archive/d68213bba49fef1a099601a7.png)
+![](/media/archive/2010/d68213bba49fef1a099601a7.png)
 
 **GPS\_Display**
 

@@ -18,7 +18,7 @@ Mais l’Association culturelle est extrêmement dynamique et animait la fête p
 
 J’ai donc représenté FreeLUG, avec ma ville en modulars, avec une fois de plus, beaucoup de succès. Une très belle journée de contacts, questions, admiration et discussions.
 
-![](/media/archive/899f4ee7d9ccde3e9137569b.jpg)
+![](/media/archive/2014/899f4ee7d9ccde3e9137569b.webp)
 
 Le matin a été marqué par la rencontre d’un jeune forestier, qui se trouve être l’un des derniers du village. Nous avons parlé "LEGO Technic". C’est un passionné qui possède une jolie collection.
 

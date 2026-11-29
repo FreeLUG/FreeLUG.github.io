@@ -32,19 +32,19 @@ Le restaurant est situé dans le centre de Lyon, pour éviter de chercher trop l
 
 Comme d’habitude, enfin pour nous, les briques LEGO ont envahi la table largement avant l’apéritif. Pour honorer le thème du [triffouillis du mois de septembre](http://photos.freelug.org/main.php/v/FreeLUG/Triffouillis/toilettes/), ce sont des toilettes publiques qui se sont dispersées devant certains convives.
 
-![](/media/archive/52c007b48b4786f5d6bf2109.jpg)
+![](/media/archive/2010/52c007b48b4786f5d6bf2109.webp)
 
-![](/media/archive/49fe9387ea05e4c13765bb4f.jpg)
+![](/media/archive/2010/49fe9387ea05e4c13765bb4f.webp)
 
 Nous avons dû faire de la place pour recevoir les planches qui supportaient les tartes. Comme expliqué plus haut les tartes étaient servies à volonté. C’est-à-dire jusqu’à rassasiement complet des Afols affamés que nous étions. Etions car nous nous sommes "gavés", jusqu’à ne plus avoir de place pour le dessert.
 
-![](/media/archive/713bf8cd5e18ff3b34ad7b29.jpg)
+![](/media/archive/2010/713bf8cd5e18ff3b34ad7b29.webp)
 
 **Et une part de plus.....**
 
 Comme d’habitude, ben oui encore une fois, la discussion s’est terminée tard dans la nuit, d’abord dans la rue devant le restaurant, qui n’avait plus de place pour nous garder. Ensuite chez Pierre et Emilie.
 
-![](/media/archive/276d370786d4ec9fe6fc77fa.jpg)
+![](/media/archive/2010/276d370786d4ec9fe6fc77fa.webp)
 
 **Fin de la soirée dans la rue.....**
 

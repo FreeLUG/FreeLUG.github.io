@@ -13,9 +13,9 @@ Nous allons nous intéresser au Technic Connector Toggle Joint Toothed ([4273](h
 
 En français on pourrait parler de connecteur genouillère à dents. Elle existe en fait dans deux versions légèrement différentes :
 
-![](/media/archive/15546acd435d0a59415507f9.gif)
+![](/media/archive/2004/15546acd435d0a59415507f9.gif)
 
-![](/media/archive/eca39f1657f53e7a8ec11fe1.gif)
+![](/media/archive/2004/eca39f1657f53e7a8ec11fe1.gif)
 
 Cette pièce est apparue depuis sa première version en 1981, dans environ 80 sets. Uniquement grise, elle permet de raccorder deux axes Technic® suivant des angles prédéfinit de 90 ; 112,5 ; 135 ; 167,5 et 180 degré d’angle.
 
@@ -23,7 +23,7 @@ Par exemple dans le [8844](http://guide.lugnet.com/set/8844) elle permet de fair
 
 Depuis 1997 cette pièce a été remplacée par la série des connecteurs d’angles, qui chacun remplace deux connecteurs à genouillère mais dont l’angle de raccordement est fixe.
 
-![](/media/archive/a1a46f47297164f4b2be4eb2.jpg)
+![](/media/archive/2004/a1a46f47297164f4b2be4eb2.webp)
 
 Le connecteur à genouillère est fragile (les petites dents se cassent facilement) et les structures créés avec sont fragiles. C’est pourquoi les connecteurs d’angles qui le remplacent sont fort appréciés.
 

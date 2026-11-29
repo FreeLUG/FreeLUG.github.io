@@ -19,17 +19,17 @@ TECHNIC
 [Jennifer Clark](http://news.lugnet.com/announce/moc/?n=1585)  
 vient de mettre en ligne sa dernière création, une superbe excavatrice JCB à l’échelle des personnages Technic. Comme à l’habitude de Jennifer c’est un excellent travail. Vous trouverez des nombreuses [photos](http://www.genuinemodels.com/) et quelques vidéos pour vous rendre compte du degré de réalisme de cette création.
 
-![](/media/archive/3c8679a2cc44cf89176e58fa.jpg)
+![](/media/archive/2003/3c8679a2cc44cf89176e58fa.webp)
 
 TRAINS
 
 [Luca Giannitti](http://news.lugnet.com/town/?n=6918) nous propose un modèle du tram de Turin. Dans sa galerie [BrickShelf](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=63616) vous retrouverez des photos du modèles mis en scène dans la ville grâce à des photomontages très réussis ainsi que des photos prises à l’intérieur de la maquette.
 
-![](/media/archive/945d9ea5c62a13dde1386c00.jpg)
+![](/media/archive/2003/945d9ea5c62a13dde1386c00.webp)
 
 [Bruce Chamberlain](http://news.lugnet.com/trains/?n=21678) soumet à notre curiosité pour la première fois un MOC. Il s’agit d’un [wagon](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=64061) de taille extrême destiné à du transport exceptionnel, doté de 36 essieux ! Notez que ce wagon peut circuler sur les courbes les plus serrées.
 
-![](/media/archive/d5b5454456cb3d0f271d2c8b.jpg)
+![](/media/archive/2003/d5b5454456cb3d0f271d2c8b.webp)
 
 GENERAL
 

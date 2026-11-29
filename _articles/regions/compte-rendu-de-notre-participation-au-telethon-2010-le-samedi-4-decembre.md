@@ -25,7 +25,7 @@ Bref, on est arrivés sans tôle froissée, un peu plus tard que prévu, mais sa
 
 Montage, placement des tables, et réglage des cales sous les pieds, on est fin prêts, mais vu la météo, ce n’est pas l’affluence.
 
-[![](/media/archive/74cfc1411f004636f303c786.jpg)](https://www.freelug.org/IMG/jpg/telethon.jpg)
+[![](/media/archive/2011/74cfc1411f004636f303c786.webp)](https://www.freelug.org/IMG/jpg/telethon.jpg)
 
 **Il fait froid !**
 

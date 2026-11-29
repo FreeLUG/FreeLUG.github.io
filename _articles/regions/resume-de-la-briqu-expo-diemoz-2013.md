@@ -46,15 +46,15 @@ Pour la LGV, au fur et à mesure des sorties, nous affinons la chose. Les trains
 
 Voilà mon diorama avant les crash...
 
-![](/media/archive/35ef26233deeb5b967a0cbed.jpg)
+![](/media/archive/2013/35ef26233deeb5b967a0cbed.webp)
 
 On en apprend sur la construction des trains qui roulent vite mais aussi sur le décor à fournir. La prochaine fois que je suis dans un virage, je mettrai des sapins en méta-pièces, c’est plus simple à replacer.
 
-![](/media/archive/d5ea8ee03c361e2abfcf7f77.jpg)
+![](/media/archive/2013/d5ea8ee03c361e2abfcf7f77.webp)
 
 Un grand merci à toute l’organisation de cette belle exposition et un super week-end passé à échanger les runs avec Yann et des crashs mémorables. Bon, j’ai pas osé photographier mon prototype !
 
-![](/media/archive/902fb8410e490e05005ca325.jpg)
+![](/media/archive/2013/902fb8410e490e05005ca325.webp)
 
 **JAC**
 
@@ -68,13 +68,13 @@ Bon, on vient. Et en plus c’est une BRIQU’Expo : que demander de plus.
 
 La suite on la connait : première sortie de la LGV complète c’est à dire avec une rampe (pour le looping, on va attendre encore un peu).
 
-![](/media/archive/b22c69da03b461f4a8c39477.jpg)
+![](/media/archive/2013/b22c69da03b461f4a8c39477.webp)
 
-![](/media/archive/583c9a96f3261124057376b4.jpg)
+![](/media/archive/2013/583c9a96f3261124057376b4.webp)
 
 Une double première avec aussi le nouveau système de chronomètrage (Xavier Inc. Corp. ) et affichage sur grand écran. Il a parfaitement fonctionné tout le WE sans panne (c’est ça la double première :-) ) ce qui a permis d’enregistrer et valider plus de 800 runs sur environ 1600 réalisés.
 
-![](/media/archive/2c333c3cfbad1e85b11fd275.jpg)
+![](/media/archive/2013/2c333c3cfbad1e85b11fd275.webp)
 
 Mais le plus beau, c’est la décoration collective de la LGV avec plus de 95% de MOCs : c’est la plus belle LGV depuis sa création en 2008. Merci à tous les participants de la LGV car sans vous, la LGV c’est que des rails...
 
@@ -167,7 +167,7 @@ Tous les visiteurs pouvaient participer. Nous mettions à disposition nos véhic
 
 Au final, nous avons dû faire plus de 800 combats dans le week-end, avec des véhicules parfois très bien conçus.
 
-[![](/media/archive/dc67e6729821f5d08bbcd9b7.jpg)](https://www.freelug.org/IMG/jpg/BattletrackCardAbove.jpg)
+[![](/media/archive/2013/dc67e6729821f5d08bbcd9b7.webp)](https://www.freelug.org/IMG/jpg/BattletrackCardAbove.jpg)
 
 Notre tirage au sort afin de faire gagner des boîtes LEGO a connu un gros succès avec près de 300 participations.
 
@@ -175,11 +175,11 @@ Nous avons fini, comme tous, le week-end sur les rotules... Mais notre but a ét
 
 La team Play-Well est donc prête à animer avec entrain toutes les expositions à venir !!
 
-[![](/media/archive/8499dfad85fadf4dd6dc3dc5.jpg)](https://www.freelug.org/IMG/jpg/P1010025.jpg)
+[![](/media/archive/2013/8499dfad85fadf4dd6dc3dc5.webp)](https://www.freelug.org/IMG/jpg/P1010025.jpg)
 
 Edward
 
-![](/media/archive/a61c826c1d443f838197d49a.jpg)
+![](/media/archive/2013/a61c826c1d443f838197d49a.webp)
 
 Damien
 
@@ -226,7 +226,7 @@ Le soir on compte déjà plus de 2500 entrées !
 
 **Dimanche**  : Une bonne surprise dès le matin avec la pleine page que le Dauphiné Libéré nous consacre :
 
-![](/media/archive/481ddf946f0e8fc14cb5268d.jpg)
+![](/media/archive/2013/481ddf946f0e8fc14cb5268d.jpg)
 
 Le concours organisé avec [Brickheroes](http://www.brickheroes.com/) a attiré beaucoup de visiteurs, et une cinquantaine de participants. Tous repartiront avec un lot ! L’après-midi, c’est le Rush. Les divers stands sont pris d’assaut : concours briques jaunes, stand Play-Well, Techball, Atelier Stop-motion de Jean-Yves, et bien sur tous les stands ou des MOCs tous plus beaux les uns que les autres sont exposés !
 
@@ -248,23 +248,23 @@ Diémoz, pour un local (de Lyon), cela ne pouvait pas se manquer.
 
 Cette fois-ci, pas d’automatismes de train pour le pas gêner la circulation sur la LGV. J’ai donc opté pour une petite ville inspirée du set ["Town Plan 10184"](http://www.bricklink.com/catalogItem.asp?S=10184-1) agrémentée d’une église et de la gare, bien améliorée, déjà présente sur mes deux dernières expositions.
 
-![](/media/archive/3332cbbb9ea1213302eb97e7.jpg)
+![](/media/archive/2013/3332cbbb9ea1213302eb97e7.webp)
 
 Je viens encore une fois chercher l’émerveillement du public, c’est avec cette quatrième exposition avec FreeLUG, quelque chose dont je ne me lasse pas. De temps en temps, je fais un peu d’interaction en laissant la télécommande du train à un enfant derrière les grille. C’est toujours fort apprécié... “_Et moi monsieur, c’est quand mon tour ?_”.
 
-![](/media/archive/4e35f92d883506a1051a8577.jpg)
+![](/media/archive/2013/4e35f92d883506a1051a8577.webp)
 
 L’organisation et l’accueil FreeLUG et Sou-des-Écoles ont été tops avec une affluence record, pas besoin de faire un long discours, les images suffisent.
 
-![](/media/archive/a13c2aec32ed6a5d6a0703f8.jpg)
+![](/media/archive/2013/a13c2aec32ed6a5d6a0703f8.webp)
 
-![](/media/archive/15003b1edd51b15762fdaaef.jpg)
+![](/media/archive/2013/15003b1edd51b15762fdaaef.webp)
 
 Ce que j’ai particulièrement apprécié, ce fut la quantité d’animations prévues pour que les enfants puissent toucher aux petites briques : Duplo, Briques de bases, Fusée Ariane, StopMotion, Play-Well. C’est un truc à retenir et reproduire.
 
-![](/media/archive/86721875916ccfc334c2066e.jpg)
+![](/media/archive/2013/86721875916ccfc334c2066e.webp)
 
-![](/media/archive/3944c0b85e9da555350b4528.jpg)
+![](/media/archive/2013/3944c0b85e9da555350b4528.webp)
 
 **Vivement la prochaine !**
 
@@ -281,7 +281,7 @@ Plus l’exposition approche, plus la communication entre en action et plus je m
 
 Dorénavant mon père fait parti de l’aventure, en même temps vu mon stand ne cessant de s’agrandir, nous ne sommes pas trop de deux pour le surveiller et l’animer. (Faut aussi avouer que sa voiture est plus pratique pour transporter tout çà !).
 
-[![](/media/archive/fd67ea0e03880cfc92fdab68.jpg)](https://www.freelug.org/IMG/jpg/20130914_110335.jpg)
+[![](/media/archive/2013/fd67ea0e03880cfc92fdab68.webp)](https://www.freelug.org/IMG/jpg/20130914_110335.jpg)
 
 Quel souvenirs de ce week-end ?  
 **–** un public toujours aussi agréable et curieux de tout.  

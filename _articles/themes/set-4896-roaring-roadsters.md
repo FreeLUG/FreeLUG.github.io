@@ -18,11 +18,11 @@ Peu avant Noël, j’eus l’opportunité d’acquérir à bas prix un certain n
 
 Sachez que, si ce set propose le montage de trois véhicules différents, je ne vous présenterai en ces lignes que le modèle principal, un roadster... qui m’a littéralement bluffé ! Le petit bolide relègue le dragster et le 4x4 alternatifs au rang de faire-valoir anecdotiques.
 
-![](/media/archive/7aa0331c1fd3b23c9e1b3fd4.jpg)
+![](/media/archive/2007/7aa0331c1fd3b23c9e1b3fd4.webp)
 
 **La boîte**
 
-![](/media/archive/a210ba26f0bba432ade7bd43.jpg)
+![](/media/archive/2007/a210ba26f0bba432ade7bd43.webp)
 
 **Les modèles alternatifs**
 
@@ -36,7 +36,7 @@ Année 2006
 
 **La boîte, le montage...**
 
-![](/media/archive/abe44a5bf58c4081d93f7089.jpg)
+![](/media/archive/2007/abe44a5bf58c4081d93f7089.webp)
 
 **Le contenu de la boîte**
 
@@ -50,33 +50,33 @@ Progressivement, le modèle s’étoffe avec l’apparition des métapièces de 
 
 Je vous laisse regarder ces quelques clichés de diverses étapes du montage, ils parlent d’eux-mêmes...
 
-![](/media/archive/858c5a86f794065588385de0.jpg)
+![](/media/archive/2007/858c5a86f794065588385de0.webp)
 
 **En cours de montage 1**
 
-![](/media/archive/ce7bd294ad469101d4fd3aaf.jpg)
+![](/media/archive/2007/ce7bd294ad469101d4fd3aaf.webp)
 
 **En cours de montage 2**
 
-![](/media/archive/24881b453bd3b2376bb149cd.jpg)
+![](/media/archive/2007/24881b453bd3b2376bb149cd.webp)
 
 **En cours de montage 3**
 
 Notez l’utilisation de poulies en guise de disques de frein, joli détail !
 
-![](/media/archive/304ccefcd8b2a88fea788fd5.jpg)
+![](/media/archive/2007/304ccefcd8b2a88fea788fd5.webp)
 
 **En cours de montage 4**
 
 La carrosserie commence à restituer ses galbes agressifs.
 
-![](/media/archive/ae6bf3a2ed7e4db09a5ec8b2.jpg)
+![](/media/archive/2007/ae6bf3a2ed7e4db09a5ec8b2.webp)
 
 **En cours de montage 5**
 
 Les deux sièges sont réglables, du beau travail !
 
-![](/media/archive/b92a45ffe82ca4e6903f966a.jpg)
+![](/media/archive/2007/b92a45ffe82ca4e6903f966a.webp)
 
 **Le modèle achevé**
 
@@ -86,27 +86,27 @@ Je ne serais pas surpris d’apprendre que LEGO se soit inspiré des productions
 
 Le modèle achevé regorge de fonctionnalités et de détails : capot (avec béquille !) et coffre ouvrables, portières munies de rangements latéraux, sièges réglables, levier de vitesse, frein à main, pédalier aluminium... On se croirait presque au Salon de l’Auto ! Magnifique !
 
-![](/media/archive/357e5d6c9e3cd1b8e670e787.jpg)
+![](/media/archive/2007/357e5d6c9e3cd1b8e670e787.webp)
 
 **Vue avant...**
 
-![](/media/archive/3274fea17018853049d2eed8.jpg)
+![](/media/archive/2007/3274fea17018853049d2eed8.webp)
 
 **... Capot ouvert**
 
-![](/media/archive/e8ade2dabdc9da1632a77713.jpg)
+![](/media/archive/2007/e8ade2dabdc9da1632a77713.webp)
 
 **Vue arrière...**
 
-![](/media/archive/3af2fbc1b4f6420d4408cdbd.jpg)
+![](/media/archive/2007/3af2fbc1b4f6420d4408cdbd.webp)
 
 **... Coffre ouvert**
 
-![](/media/archive/301c20aa94bcd99a57d07597.jpg)
+![](/media/archive/2007/301c20aa94bcd99a57d07597.webp)
 
 **Détails de l’habitacle**
 
-![](/media/archive/1a3b7269de7bb02d47369b26.jpg)
+![](/media/archive/2007/1a3b7269de7bb02d47369b26.webp)
 
 **Passe la seconde !**
 

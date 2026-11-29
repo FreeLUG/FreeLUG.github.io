@@ -22,7 +22,7 @@ Au cours de l’année 2008, [une série d’annonces de la Société LEGO](/art
 
 Le dernier passage de témoin se fera d’ici peu, achevant avant 2010 la mutation tant redoutée. Ne subsistera alors qu’une déclinaison du [Power Functions System](/articles/power-functions-le-nouveau-systeme-electrique-lego/) adaptée aux besoins de l’univers ferroviaire LEGO.
 
-![](/media/archive/0e91a42490395126dc61efaa.jpg)
+![](/media/archive/2009/0e91a42490395126dc61efaa.webp)
 
 **Auteur : The LEGO Company**
 
@@ -36,11 +36,11 @@ Ce pack PFS se décompose de la sorte :
 
 L’architecture fondamentale des futurs trains en briques LEGO sous PFS, qu’ils soient des modèles commerciaux ou des [MOC](/articles/liste-d-acronymes/)s, se présentera ainsi :
 
-![](/media/archive/6fecb274c9814a4b3a4c6319.png)
+![](/media/archive/2009/6fecb274c9814a4b3a4c6319.png)
 
 Ou mieux encore en réemployant le bogie moteur apparu dans les trains 7897 et 7898, associé au câble de conversion 9 volts/PFS :
 
-![](/media/archive/480de6c2351cd449c76b02dc.png)
+![](/media/archive/2009/480de6c2351cd449c76b02dc.png)
 
 Si tant est que la commercialisation de ce bloc perdure...
 
@@ -52,7 +52,7 @@ Car il ne sera pas aisé de concevoir une motrice autour des moteurs classiques.
 
 Les [CC 72000](http://fr.wikipedia.org/wiki/Cc_72000) sont une série de locomotives diesel-électriques françaises construites de 1968 à 1974. Elles assurent aussi bien le service voyageur que marchandise, sur les lignes non électrifiées de la SNCF.
 
-![](/media/archive/91c0a57641530f9816b1ba54.jpg)
+![](/media/archive/2009/91c0a57641530f9816b1ba54.webp)
 
 **La CC 72042 en gare de Tours le 15 Juillet 2008 (Auteur : Florian P. / Wikimedia Commons / Permission : GFDL CC-BY-SA)**
 
@@ -64,40 +64,40 @@ On rencontre principalement les CC 72000 dans la livrée [Arzens](http://fr.wiki
 
 ## Une conception intégrale sous MLCAD
 
-![](/media/archive/b3dd984d5eb329c25e1167ec.png)
+![](/media/archive/2009/b3dd984d5eb329c25e1167ec.png)
 
 La CC 72000 reprend à son compte bon nombre de solutions développées avec la CC 6500 IRC. Son temps de conception s’en réduisit d’autant. Et sa modélisation directe sous [MLCAD](http://www.lm-software.com/mlcad/e_main.htm) s’imposa comme une évidence. L’impasse du prototype ne dispensa pas de valider physiquement certains assemblages virtuels, essentiellement aux niveaux de la livrée Arzens et de l’implantation des organes PFS.
 
-![](/media/archive/9b7c2af440adaa2f5228fc02.png)
+![](/media/archive/2009/9b7c2af440adaa2f5228fc02.png)
 
 La structure de la CC 6500 IRC enrobait le châssis infrarouge des trains 7897 et 7898. Exemptée de cette contrainte, la CC 72000 PFS emploie une solution plus conventionnelle. Des orifices comparables à ceux du châssis IRC permettent le câblage des bogies.
 
-![](/media/archive/d5b10a94c30539b8f51b42b0.png)
+![](/media/archive/2009/d5b10a94c30539b8f51b42b0.png)
 
 La brique-batterie, guidée par une structure d’accueil, repose sur des supports en tuiles lisses. Son extraction ne prend que quelques secondes. De multiples possibilités de cheminement garantissent un câblage aisé.
 
-![](/media/archive/601cece9bf5d9956c674c96b.png)
+![](/media/archive/2009/601cece9bf5d9956c674c96b.png)
 
 Il est envisageable d’utiliser la deuxième sortie du récepteur (rouge) pour une autre fonction électrique que la motorisation, par exemple l’éclairage des cabines.
 
 J’ai profité de l’occasion pour revoir l’aménagement des postes de conduite. Le pupitre et le siège du cheminot prennent une position plus conforme à la réalité, décalée vers la gauche.
 
-![](/media/archive/bf5b793e338df4e29ea2abc1.png)
+![](/media/archive/2009/bf5b793e338df4e29ea2abc1.png)
 
 Le haut de la caisse est tapissé de tuiles lisses.
 
-![](/media/archive/dd8a7753126c9dcdaf41c501.png)
+![](/media/archive/2009/dd8a7753126c9dcdaf41c501.png)
 
 Conjuguée à un toit amovible, cette astuce permet une accessibilité simple et rapide aux entrailles de la bête.
 
 A l’instar de la CC 6500 IRC, la CC 72000 PFS adopte un double attelage 1 + B en guise de bogies triple essieux.
 
-![](/media/archive/602370eb5672c14a31f9a2df.png)
+![](/media/archive/2009/602370eb5672c14a31f9a2df.png)
 
 ## La notice
 
 Pour les plus courageux d’entre vous, ou tout simplement à titre de consultation, voici la notice de construction de cette locomotive. Volontairement minimaliste, elle est avant tout destinée à des AFOLs.
 
-[![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/notice_cc_72000.pdf "PDF - 19.3 Mio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/notice_cc_72000.pdf "PDF - 19.3 Mio")
 
 **Notice CC 72000 « PFS Ready »**

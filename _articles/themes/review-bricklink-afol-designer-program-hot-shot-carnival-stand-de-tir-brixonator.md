@@ -25,32 +25,32 @@ Parmi ces treize sets, nous retrouvons le Hot Shot Carnival (Stand de tir) cré�
 
 La livraison des précommandes était prévue en mai 2019, mais c’est finalement aujourd’hui, le 8 juin que j’ai enfin reçu mon graal.
 
-![](/media/archive/a5cb31c3e2e479a9dab39dd3.jpg)
+![](/media/archive/2019/a5cb31c3e2e479a9dab39dd3.webp)
 
 _Ça fait bizarre de recevoir un carton BrickLink – j’ai eu une seconde de flottement quand je l’ai vu_
 
 Impatiente de découvrir le contenu, je m’arme de ciseaux et ni une, ni deux, entreprends de cisailler tout ce scotch. Et là…
 
-![](/media/archive/64365acbb8bd4df899f23664.jpg)
+![](/media/archive/2019/64365acbb8bd4df899f23664.webp)
 
 _Tadam !!_
 
 Je trouve une boîte soigneusement enveloppée d’un habillage en carton souple présentant le produit. Voilà un emballage sympa, même s’il est plutôt simple comparé aux boîtes LEGO. Au centre, nous retrouvons bien entendu une photo du modèle prise de face. En haut à gauche trône fièrement le logo BrickLink, en haut à droite le logo du label « 60th Years Anniversary », en bas à gauche un autocollant brillant indiquant que la boîte contient une pièce LEGO exclusive et en bas à droite, le numéro de l’exemplaire du set. A noter qu’en dessous se trouve une photo de l’arrière du stand de tir. C’est sobre, sans chichi et franchement, ça me suffit ; je trouve que ça a une certaine classe.  
 A l’arrière de cet habillage, on a un décor de fête foraine pour ceux qui veulent mettre en scène leur stand de tir sans forcément l’intégrer à un diorama, c’est sympa (pour moi, ça sera donc inutile, mais l’initiative est intéressante).
 
-![](/media/archive/d909029bba6005d4963189c9.jpg)
+![](/media/archive/2019/d909029bba6005d4963189c9.webp)
 
 _C’est la fête !_
 
 Et ce n’est pas la boîte en elle-même qui me fera changer d’avis, car en retirant l’habillage, je tombe sur ça :
 
-![](/media/archive/aa0547dc69c1e9d292efd0de.jpg)
+![](/media/archive/2019/aa0547dc69c1e9d292efd0de.webp)
 
 _Pas facile de trouver le bon angle pour la photo_
 
 La boîte est en carton épais et réutilisable sans souci. On y retrouve le nom de BrickLink, ainsi que des dessins de briques, le tout en noir brillant sur noir mat, donc visible selon la lumière. Moi qui ai pris l’habitude de (attention, sacrilège) jeter mes boîtes LEGO, là, impossible ; je la garde en tant que boîte de rangement pour mon petit bazar d’exposition (badges, cartes de visite, briques d’expo, etc.).
 
-![](/media/archive/864d0a162cf8eb16cb40c561.jpg)
+![](/media/archive/2019/864d0a162cf8eb16cb40c561.webp)
 
 _Et dessous…_
 
@@ -58,27 +58,27 @@ En dessous, outre les mentions légales et les rappels de sécurité, on retrouv
 
 Bon, trêve de bavardages. Si j’ai acheté ce set, ce n’est pas pour le garder en boîte, donc on passe à plus intéressant : la découverte du contenu !!
 
-![](/media/archive/1cc1d11488f9cb79e733e219.jpg)
+![](/media/archive/2019/1cc1d11488f9cb79e733e219.webp)
 
 _Excitation niveau maximal_
 
 On retrouve donc en vrac :
 
-![](/media/archive/065c246317c7dba12ba0a9c6.jpg)
+![](/media/archive/2019/065c246317c7dba12ba0a9c6.webp)
 
 _Un récapitulatif des sets proposés à la vente dans le cadre du programme_
 
-![](/media/archive/0b41203f0199da83f5094663.jpg)
+![](/media/archive/2019/0b41203f0199da83f5094663.webp)
 
 _Une carte de remerciements signée conjointement de BL et LEGO_
 
-![](/media/archive/5a876f00f22f265e0c96ad34.jpg)
+![](/media/archive/2019/5a876f00f22f265e0c96ad34.webp)
 
 _La notice et les pièces bien sûr !!_
 
-![](/media/archive/9756544b71e807f079afaa90.jpg)
+![](/media/archive/2019/9756544b71e807f079afaa90.webp)
 
-![](/media/archive/6a9814e0a86d0a337ee0371f.jpg)
+![](/media/archive/2019/6a9814e0a86d0a337ee0371f.webp)
 
 _Et la brique exclusive_
 
@@ -88,23 +88,23 @@ Mais revenons plutôt à notre notice… La couverture est identique à l’habi
 
 A l’intérieur, on retrouve :
 
-![](/media/archive/ee171004c8d4a7dd4ad6271a.jpg)
+![](/media/archive/2019/ee171004c8d4a7dd4ad6271a.webp)
 
 _Un petit speech du designer du set, ainsi que les liens vers ses pages Facebook, FlickR et Instagram._
 
-![](/media/archive/6f6f589998b666a8dbc706bf.jpg)
+![](/media/archive/2019/6f6f589998b666a8dbc706bf.webp)
 
 _Une présentation rapide du set (et les sempiternels conseils concernant l’ouverture des sachets par étape)._
 
-![](/media/archive/af5fd23bcc7c280748cbda75.jpg)
+![](/media/archive/2019/af5fd23bcc7c280748cbda75.webp)
 
 _Les étapes sont détaillées comme sur les notices officielles. J’ai juste trouvé les couleurs peut-être moins vives, mais personnellement, ça ne m’a pas du tout dérangée._
 
-![](/media/archive/fe8cfb9ac091ecd8a6d56ca3.jpg)
+![](/media/archive/2019/fe8cfb9ac091ecd8a6d56ca3.webp)
 
 _A la fin du livret, comme sur les notices LEGO, les références de toutes les pièces composant le modèle, ainsi que leur visuel._
 
-![](/media/archive/db97bb074a9c034d9ab2f26a.jpg)
+![](/media/archive/2019/db97bb074a9c034d9ab2f26a.webp)
 
 _Et enfin, ça j’ai vraiment apprécié, un petit guide des couleurs._
 
@@ -113,43 +113,43 @@ _Et enfin, ça j’ai vraiment apprécié, un petit guide des couleurs._
 C’est enfin parti pour l’étape la plus intéressante : le montage !  
 On prend donc la notice et les sachets n°1.
 
-![](/media/archive/3eade7ce9cee7e9a25bdec33.jpg)
+![](/media/archive/2019/3eade7ce9cee7e9a25bdec33.webp)
 
 _L’étape 1, fidèle à elle-même…_
 
-![](/media/archive/5aaf2ae63c27c54a45e8f7f5.jpg)
+![](/media/archive/2019/5aaf2ae63c27c54a45e8f7f5.webp)
 
 _Fin de l’étape 3 ; c’est un set résolument orienté AFOL, les étapes sont moins détaillées et c’est très bien comme ça._
 
 Une demi-heure après, les sachets n°1 sont vides :
 
-![](/media/archive/76a260dd9a351e70799d4dcc.jpg)
+![](/media/archive/2019/76a260dd9a351e70799d4dcc.webp)
 
-![](/media/archive/6628fd57387bbe6b67fdc721.jpg)
+![](/media/archive/2019/6628fd57387bbe6b67fdc721.webp)
 
-![](/media/archive/9878e408fc9237c33125447e.jpg)
+![](/media/archive/2019/9878e408fc9237c33125447e.webp)
 
-![](/media/archive/c486c39319ab210d1d61f3bc.jpg)
+![](/media/archive/2019/c486c39319ab210d1d61f3bc.webp)
 
-![](/media/archive/4f43d9a4154fd07c5746fe6f.jpg)
+![](/media/archive/2019/4f43d9a4154fd07c5746fe6f.webp)
 
 Le montage de cette première partie a été rapide (j’ai pris des photos entre temps, d’où la demi-heure) et plutôt agréable. Même les tiles du sol ne m’ont pas ennuyée. Je trouve le rendu à mon goût, du coup, je suis impatiente de passer aux sachets n°2 !
 
-![](/media/archive/b336661efe0a3e3ecaaf076e.jpg)
+![](/media/archive/2019/b336661efe0a3e3ecaaf076e.webp)
 
 Pour cette deuxième partie du montage, j’avoue n’avoir eu aucune envie de prendre des photos intermédiaires. Pourquoi ? Parce que le montage de l’enseigne m’a tapé sur les nerfs… En les lettres sont montées par blocs de plate 2x1, voir 1x1, et franchement, ce n’est pas ce que j’apprécie le plus. Minutie et patience sont indispensables et je manque cruellement de ce dernier trait de caractère. Ceci dit, la technique est intéressante et le rendu franchement joli.
 
-![](/media/archive/b486e4efcd9aa2146576156b.jpg)
+![](/media/archive/2019/b486e4efcd9aa2146576156b.webp)
 
-![](/media/archive/185e45320c472ff9c9c870bc.jpg)
+![](/media/archive/2019/185e45320c472ff9c9c870bc.webp)
 
-![](/media/archive/8b269e30889d989b5325f547.jpg)
+![](/media/archive/2019/8b269e30889d989b5325f547.webp)
 
-![](/media/archive/444caa6db87163ca99e8398e.jpg)
+![](/media/archive/2019/444caa6db87163ca99e8398e.webp)
 
-![](/media/archive/893408d56f8960d29072531f.jpg)
+![](/media/archive/2019/893408d56f8960d29072531f.webp)
 
-![](/media/archive/d29b81af4eb1252222f410c3.jpg)
+![](/media/archive/2019/d29b81af4eb1252222f410c3.webp)
 
 Petite critique également sur la cible géante au centre de l’enseigne ; les pièces tiennent mal ensemble, car le croisement des arcs de cercle n’est pas possible. Du coup, je pense ajouter un renfort à l’arrière, car celui du support est, à mon goût, insuffisant.  
 Par contre, je suis en admiration devant le fusil géant. Bonne idée !  

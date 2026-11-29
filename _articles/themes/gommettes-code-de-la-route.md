@@ -13,7 +13,7 @@ Une petite brève pour vous faire partager ma découverte du jour.
 
 Flânant dans un magasin [Cultura](http://www.cultura.com/) (distributeur de produits ludo culturels), j’ai mis la main sur ce petit sachet contenant pas moins de 320 gommettes repositionnables reprenant des panneaux du code la route.
 
-![](/media/archive/c24c4f0cfce43a1c790ad86a.jpg)
+![](/media/archive/2008/c24c4f0cfce43a1c790ad86a.webp)
 
 Il s’agit d’un produit de la marque Maildor, au prix modique de 3,34 €.
 

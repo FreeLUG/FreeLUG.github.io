@@ -15,7 +15,7 @@ L’AGMR (Association Giennoise de Modèles Réduits) nous a sollicités pour ex
 
 C’était un week-end très agréable, un peu arrosé hélas mais avec beaucoup de visiteurs.
 
-![](/media/archive/dc5b183d81d7720151da3ffb.jpg)
+![](/media/archive/2012/dc5b183d81d7720151da3ffb.webp)
 
 Remerciements :  
 **–** au président de l’AGMR, Monsieur Dureville A.  

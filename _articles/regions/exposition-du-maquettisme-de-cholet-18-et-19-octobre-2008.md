@@ -17,7 +17,7 @@ Cette fois-ci, le réseau est terminé et fonctionnel sauf les aiguillages (le p
 
 Comme les Allemands, je pourrai fignoler le décor en mettant des tiles un peu partout, des vaches, etc.
 
-![](/media/archive/bd75ebb2a669fcaa393c0365.jpg)
+![](/media/archive/2008/bd75ebb2a669fcaa393c0365.webp)
 
 Comme toujours, je tire au hasard les personnes qui joueront avec moi(garçons, filles, papa), cette formule est très appréciée du public et surtout des organisateurs qui m’invitent uniquement, ces personnes recherchent le coté interactif entre moi et les autres.
 
@@ -25,7 +25,7 @@ Lors du salon, beaucoup de Freelugiens, de têtes connues et de futurs adhérent
 
 Je remercie Stéphane Bodin notre médiévaliste d’avoir partagé avec moi ces deux jours choletais.
 
-![](/media/archive/7f0d2ee59fe6909070e916f8.jpg)
+![](/media/archive/2008/7f0d2ee59fe6909070e916f8.jpg)
 
 Une coupe, une médaille !!! rien , snif !!!!
 
@@ -39,7 +39,7 @@ Prochain salon dans une semaine au Relecq-Kerhuon.
 
 Jean-Marc de Morlaix.
 
-[![](/media/archive/f347190402428eea677a62ca.jpg)](https://www.freelug.org/IMG/jpg/DSC06138.jpg)
+[![](/media/archive/2008/f347190402428eea677a62ca.webp)](https://www.freelug.org/IMG/jpg/DSC06138.jpg)
 
 Quant à moi, je tiens à remercier Jean-Marc et son club de m’avoir accueilli sur leur stand : ce qui m’a enfin permis de ressortir mes LEGO des cartons.  
 j’y ai passé un agréable weekend à ne parler que de LEGO.

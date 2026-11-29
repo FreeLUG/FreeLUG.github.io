@@ -21,8 +21,8 @@ Après notre effort, nous avons fini par un petit goûter et quelques discussion
 
 Voici quelques photos :
 
-[![](/media/archive/617301838dfc0e1bccf13e4c.jpg)](https://www.freelug.org/IMG/jpg/IMG_0702.jpg)
+[![](/media/archive/2016/617301838dfc0e1bccf13e4c.webp)](https://www.freelug.org/IMG/jpg/IMG_0702.jpg)
 
-[![](/media/archive/01502d2ebb6f659b78f8b92b.jpg)](https://www.freelug.org/IMG/jpg/IMG_0701.jpg)
+[![](/media/archive/2016/01502d2ebb6f659b78f8b92b.webp)](https://www.freelug.org/IMG/jpg/IMG_0701.jpg)
 
-[![](/media/archive/e6ad558faf760025c4f6d300.jpg)](https://www.freelug.org/IMG/jpg/IMG_0700.jpg)
+[![](/media/archive/2016/e6ad558faf760025c4f6d300.webp)](https://www.freelug.org/IMG/jpg/IMG_0700.jpg)

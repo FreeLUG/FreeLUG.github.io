@@ -29,7 +29,7 @@ C’est sous l’impulsion de l’association _Courant d’Art_ que cette manife
 
 Pour cette occasion, JAC a créé un réseau un peu particulier. En effet, il ne s’agissait que d’un faisceau de triage avec sa butte et tout de même autour une boucle en voie unique.
 
-![](/media/archive/f73c496840703909cc9f8395.png)
+![](/media/archive/2010/f73c496840703909cc9f8395.png)
 
 **Le réseau**
 
@@ -37,13 +37,13 @@ JAC s’entraine pour le record du train le plus long
 
 Le but n’était donc pas d’exposer des décors mais bien de montrer du train, de les faire tourner et manipuler par les enfants.
 
-![](/media/archive/27541d1f98df6339ae1f6bef.jpg)
+![](/media/archive/2010/27541d1f98df6339ae1f6bef.webp)
 
 **Le dur apprentissage de la vie de cheminot**
 
 Ce qui n’a pas empêché de créer quelques scènes...
 
-![](/media/archive/b22c4e35071b856042d1f821.jpg)
+![](/media/archive/2010/b22c4e35071b856042d1f821.webp)
 
 **Oui c’est une femme qui conduisait et oui elle était blonde !**
 
@@ -51,7 +51,7 @@ désolé
 
 Ou de tester l’épandage de têtes de minifig par wagon trémie :
 
-![](/media/archive/dbd68cfe921dedb2d47790f0.jpg)
+![](/media/archive/2010/dbd68cfe921dedb2d47790f0.webp)
 
 **Oh mon dieu des têtes partout !!!**
 
@@ -59,13 +59,13 @@ aucune minifig n’a été maltraitée pour réaliser cette scène.
 
 Nous avons eu la visite d’abord de quelques habitués :
 
-![](/media/archive/db176f59318f6c380eeec674.jpg)
+![](/media/archive/2010/db176f59318f6c380eeec674.webp)
 
 **Trois étranges personnages**
 
 Puis de nos [amis foreziens](/articles/estivareilles-2008/) qui, grâce à leur LGV modulaire faite par des enfants, ont obtenus le prix _Réseaux Ferré de France_ pour leur travail auprès des jeunes.
 
-![](/media/archive/bcf51fa47740eef881321c43.jpg)
+![](/media/archive/2010/bcf51fa47740eef881321c43.webp)
 
 **Trois autres étranges personnages**
 

@@ -25,97 +25,97 @@ Tout d’abord, nous tenons à remercier les quatre adhérents qui se sont port�
 Côté enfants, peu de suspens étant donné qu’Olivier C. était le seul participant.  
 Il remporte donc le set LEGO Creator 31055 : Red Racer pour son illustration de l’expression : se mettre sur son 31.
 
-[![](/media/archive/af16158861a6dd43fe379c28.jpg)](https://www.freelug.org/IMG/jpg/oliv1.jpg)
+[![](/media/archive/2020/af16158861a6dd43fe379c28.webp)](https://www.freelug.org/IMG/jpg/oliv1.jpg)
 
-[![](/media/archive/3a6f88cf5d61e2fbf7136808.jpg)](https://www.freelug.org/IMG/jpg/oliv2.jpg)
+[![](/media/archive/2020/3a6f88cf5d61e2fbf7136808.webp)](https://www.freelug.org/IMG/jpg/oliv2.jpg)
 
 Côté adultes en revanche, ce sont onze (dont un binôme) participants qui se sont affrontés et les résultats ont été très très serrés.
 
 Hélas, il ne peut y avoir qu’un gagnant...ou plutôt devrais-je dire une gagnante puisque c’est Christelle B. qui remporte la première place et le set LEGO Speed Champions 75872 : Audi R18 e-tron quattro en nous rappelant qu’il ne faut pas pousser mémé dans les orties.
 
-[![](/media/archive/d2caa4bb844e371575856ba9.jpg)](https://www.freelug.org/IMG/jpg/001-6.jpg)
+[![](/media/archive/2020/d2caa4bb844e371575856ba9.webp)](https://www.freelug.org/IMG/jpg/001-6.jpg)
 
-[![](/media/archive/39884a7f6c596ffba08072a2.jpg)](https://www.freelug.org/IMG/jpg/002-6.jpg)
+[![](/media/archive/2020/39884a7f6c596ffba08072a2.webp)](https://www.freelug.org/IMG/jpg/002-6.jpg)
 
-[![](/media/archive/3af8131e6b2fd56f4267adb1.jpg)](https://www.freelug.org/IMG/jpg/003-4.jpg)
+[![](/media/archive/2020/3af8131e6b2fd56f4267adb1.webp)](https://www.freelug.org/IMG/jpg/003-4.jpg)
 
-[![](/media/archive/841d88b1af1db28b2daa03bc.jpg)](https://www.freelug.org/IMG/jpg/004-4.jpg)
+[![](/media/archive/2020/841d88b1af1db28b2daa03bc.webp)](https://www.freelug.org/IMG/jpg/004-4.jpg)
 
 Au vu du nombre de participants, les membres du GFC ont décidé d’attribuer un deuxième lot et c’est Stéphane B. qui, à défaut de décrocher la lune, remporte le set LEGO Creator 31059 : Sunset Street Bike.
 
-[![](/media/archive/7d3d32929850ab88f9e131f6.jpg)](https://www.freelug.org/IMG/jpg/001-7-r270.jpg)
+[![](/media/archive/2020/7d3d32929850ab88f9e131f6.webp)](https://www.freelug.org/IMG/jpg/001-7-r270.jpg)
 
-[![](/media/archive/53a0f93885b9686a15701671.jpg)](https://www.freelug.org/IMG/jpg/002-7-r90.jpg)
+[![](/media/archive/2020/53a0f93885b9686a15701671.webp)](https://www.freelug.org/IMG/jpg/002-7-r90.jpg)
 
-[![](/media/archive/dfa7969bfa055a6a9c0de3c1.jpg)](https://www.freelug.org/IMG/jpg/003-5-r90.jpg)
+[![](/media/archive/2020/dfa7969bfa055a6a9c0de3c1.webp)](https://www.freelug.org/IMG/jpg/003-5-r90.jpg)
 
-[![](/media/archive/db900ed8669720555d0384ee.jpg)](https://www.freelug.org/IMG/jpg/004-5-r90.jpg)
+[![](/media/archive/2020/db900ed8669720555d0384ee.webp)](https://www.freelug.org/IMG/jpg/004-5-r90.jpg)
 
 Nous les félicitons tous les deux, mais également les neuf autres participants, à savoir :
 
 -   Caty et Pierre B. : être au four et au moulin
 
-![](/media/archive/57850445bcfd2f9fe4b976fb.jpg)
+![](/media/archive/2020/57850445bcfd2f9fe4b976fb.webp)
 
-![](/media/archive/4331b6196375d1ef8ab92a2c.jpg)
+![](/media/archive/2020/4331b6196375d1ef8ab92a2c.webp)
 
-![](/media/archive/2dde8ce998af32e6b09abb5d.jpg)
+![](/media/archive/2020/2dde8ce998af32e6b09abb5d.webp)
 
-![](/media/archive/a7cdc9443c61d308d2e290de.jpg)
+![](/media/archive/2020/a7cdc9443c61d308d2e290de.webp)
 
 -   Erik A. : pleuvoir comme une vache qui...fait pipi
 
-[![](/media/archive/085d2022420e5d688807f35d.jpg)](https://www.freelug.org/IMG/jpg/001-9.jpg)
+[![](/media/archive/2020/085d2022420e5d688807f35d.webp)](https://www.freelug.org/IMG/jpg/001-9.jpg)
 
-[![](/media/archive/b94a404d6bf366a851766f97.jpg)](https://www.freelug.org/IMG/jpg/002-9.jpg)
+[![](/media/archive/2020/b94a404d6bf366a851766f97.webp)](https://www.freelug.org/IMG/jpg/002-9.jpg)
 
 -   Hervé S. : après la pluie, le beau temps
 
-[![](/media/archive/692cf00aeb6d354fee7daffa.jpg)](https://www.freelug.org/IMG/jpg/001-10.jpg)
+[![](/media/archive/2020/692cf00aeb6d354fee7daffa.webp)](https://www.freelug.org/IMG/jpg/001-10.jpg)
 
-[![](/media/archive/80b9a7d283eb101783f973db.jpg)](https://www.freelug.org/IMG/jpg/002-10.jpg)
+[![](/media/archive/2020/80b9a7d283eb101783f973db.webp)](https://www.freelug.org/IMG/jpg/002-10.jpg)
 
-[![](/media/archive/7cf1d55983e4053fccfb4008.jpg)](https://www.freelug.org/IMG/jpg/003-7.jpg)
+[![](/media/archive/2020/7cf1d55983e4053fccfb4008.webp)](https://www.freelug.org/IMG/jpg/003-7.jpg)
 
-[![](/media/archive/94299e598e9f1cf73d93ce40.jpg)](https://www.freelug.org/IMG/jpg/004-7.jpg)
+[![](/media/archive/2020/94299e598e9f1cf73d93ce40.webp)](https://www.freelug.org/IMG/jpg/004-7.jpg)
 
 -   Nicolas G. : avoir la tête dans le c\*\*
 
-[![](/media/archive/33c5e8ffc907e7522b870f6c.jpg)](https://www.freelug.org/IMG/jpg/001-11.jpg)
+[![](/media/archive/2020/33c5e8ffc907e7522b870f6c.webp)](https://www.freelug.org/IMG/jpg/001-11.jpg)
 
 -   Rémi L. : en ch\*\*\* une pendule
 
-[![](/media/archive/8810aac2e0763605c891242b.jpg)](https://www.freelug.org/IMG/jpg/001-12-r90.jpg)
+[![](/media/archive/2020/8810aac2e0763605c891242b.webp)](https://www.freelug.org/IMG/jpg/001-12-r90.jpg)
 
-[![](/media/archive/19e91d180677b4728996debb.jpg)](https://www.freelug.org/IMG/jpg/002-11-r90.jpg)
+[![](/media/archive/2020/19e91d180677b4728996debb.webp)](https://www.freelug.org/IMG/jpg/002-11-r90.jpg)
 
-[![](/media/archive/a29ea2f016481e51f448e45c.jpg)](https://www.freelug.org/IMG/jpg/003-8-r90.jpg)
+[![](/media/archive/2020/a29ea2f016481e51f448e45c.webp)](https://www.freelug.org/IMG/jpg/003-8-r90.jpg)
 
-[![](/media/archive/e12c13513ffbea6a1c4f9b7f.jpg)](https://www.freelug.org/IMG/jpg/004-8-r90.jpg)
+[![](/media/archive/2020/e12c13513ffbea6a1c4f9b7f.webp)](https://www.freelug.org/IMG/jpg/004-8-r90.jpg)
 
 -   Amine R. : chercher midi à quatorze heures
 
-[![](/media/archive/86358852d334807a90cf91cd.jpg)](https://www.freelug.org/IMG/jpg/001-13.jpg)
+[![](/media/archive/2020/86358852d334807a90cf91cd.jpg)](https://www.freelug.org/IMG/jpg/001-13.jpg)
 
-[![](/media/archive/9db3f640cd1d5ac182debbc9.jpg)](https://www.freelug.org/IMG/jpg/002-12.jpg)
+[![](/media/archive/2020/9db3f640cd1d5ac182debbc9.jpg)](https://www.freelug.org/IMG/jpg/002-12.jpg)
 
-[![](/media/archive/279a9603cbe8ecc26a130841.jpg)](https://www.freelug.org/IMG/jpg/003-9.jpg)
+[![](/media/archive/2020/279a9603cbe8ecc26a130841.jpg)](https://www.freelug.org/IMG/jpg/003-9.jpg)
 
-[![](/media/archive/8cf19f50a033b0047fe7b4bc.jpg)](https://www.freelug.org/IMG/jpg/004-9.jpg)
+[![](/media/archive/2020/8cf19f50a033b0047fe7b4bc.webp)](https://www.freelug.org/IMG/jpg/004-9.jpg)
 
 -   Sylvain C. : payer rubis sur l’ongle
 
-[![](/media/archive/7dbe2e2650d1d0630b56bbed.jpg)](https://www.freelug.org/IMG/jpg/001-14.jpg)
+[![](/media/archive/2020/7dbe2e2650d1d0630b56bbed.webp)](https://www.freelug.org/IMG/jpg/001-14.jpg)
 
-[![](/media/archive/1a2fc3d4f93f5747e334a2a2.jpg)](https://www.freelug.org/IMG/jpg/002-13.jpg)
+[![](/media/archive/2020/1a2fc3d4f93f5747e334a2a2.webp)](https://www.freelug.org/IMG/jpg/002-13.jpg)
 
-[![](/media/archive/a51fca54957062e8e6399929.jpg)](https://www.freelug.org/IMG/jpg/003-10.jpg)
+[![](/media/archive/2020/a51fca54957062e8e6399929.webp)](https://www.freelug.org/IMG/jpg/003-10.jpg)
 
-[![](/media/archive/5e7b9f462efc40ae75f828ed.jpg)](https://www.freelug.org/IMG/jpg/004-10.jpg)
+[![](/media/archive/2020/5e7b9f462efc40ae75f828ed.webp)](https://www.freelug.org/IMG/jpg/004-10.jpg)
 
 -   Xavier B. : jeter l’argent par les fenêtres
 
-[![](/media/archive/b73caa98dcc7edb601595b12.png)](https://www.freelug.org/IMG/png/001.png)
+[![](/media/archive/2020/b73caa98dcc7edb601595b12.png)](https://www.freelug.org/IMG/png/001.png)
 
 Merci à toutes et tous pour votre participation et à bientôt pour un nouveau concours.
 

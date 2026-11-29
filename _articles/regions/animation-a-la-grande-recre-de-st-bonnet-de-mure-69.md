@@ -13,7 +13,7 @@ source_url: "https://www.freelug.org/spip.php?article1887"
 
 Dans le cadre du partenariat avec le magasin la Grande Récré de St Bonnet de Mure pour la prochaine édition de la BRIQU’Expo Diémoz, nous avons mis en place un diorama qui restera une dizaine de jours en place.
 
-[![](/media/archive/d269aad2646c59e726546a1f.jpg)](https://www.freelug.org/IMG/jpg/Aimation_Grande_Recre_Aout_2014_22.jpg)
+[![](/media/archive/2014/d269aad2646c59e726546a1f.webp)](https://www.freelug.org/IMG/jpg/Aimation_Grande_Recre_Aout_2014_22.jpg)
 
 **Présentation du Diorama**
 
@@ -23,7 +23,7 @@ Voici la première qui consistait à mettre en place un diorama orienté City/Su
 
 Voici l’affiche qui a été réalisée pour l’occasion :
 
-![](/media/archive/5bf97e96b6c5f289f6b0f8b0.jpg)
+![](/media/archive/2014/5bf97e96b6c5f289f6b0f8b0.webp)
 
 **Affiche**
 
@@ -37,19 +37,19 @@ Pour travailler, comme à notre habitude, nous avons établi un petit plan sur B
 
 Pour exposer le diorama dans le magasin, une vitrine a été construite. Il était initialement prévu de faire une vitrine permettant d’accueillir un diorama de 2x6 baseplates de 32x32. Malheureusement, les plaques de plexi disponibles n’ont pas permis cela, et nous devrons nous contenter de 2x5.5 baseplates :
 
-![](/media/archive/0d04417921911887776d4730.jpg)
+![](/media/archive/2014/0d04417921911887776d4730.webp)
 
 **Construction de la vitrine**
 
 La vitrine repose sur un socle en bois, démontable.
 
-![](/media/archive/7118d13b07658737c2273480.jpg)
+![](/media/archive/2014/7118d13b07658737c2273480.webp)
 
 **Construction de la vitrine**
 
 Le socle de la vitrine possède un fond qui permettra d’accueillir le décor.
 
-![](/media/archive/37dca9dcf505292cf457fa99.jpg)
+![](/media/archive/2014/37dca9dcf505292cf457fa99.webp)
 
 **Construction de la vitrine**
 
@@ -57,7 +57,7 @@ Et voilà la vitrine. Un petit nettoyage sera bien sûr nécessaire.
 
 Pour mettre le diorama en valeur, nous avons décidé de réaliser un décor pour le fond de la vitrine. Ce dernier a pu être imprimé par un de nos partenaires [l’Imprimerie L’Alphabet](http://www.imprimeriealphabet.com/)
 
-![](/media/archive/c4cc5da4583baa4022551518.jpg)
+![](/media/archive/2014/c4cc5da4583baa4022551518.webp)
 
 **Décor pour le fond de la vitrine**
 
@@ -67,19 +67,19 @@ Le jour J, nous nous sommes retrouvés dans le magasin pour la mise en place :
 **–** Installation du diorama  
 **–** Fermeture de la vitrine
 
-![](/media/archive/71275a52f7420115fb4431bf.jpg)
+![](/media/archive/2014/71275a52f7420115fb4431bf.webp)
 
 **Mise en place**
 
 Mise en place du décor et des premières plaques
 
-![](/media/archive/1761a76cbf847ea9e8b10145.jpg)
+![](/media/archive/2014/1761a76cbf847ea9e8b10145.webp)
 
 **Mise en place**
 
 Mise en place du diorama dans la vitrine
 
-![](/media/archive/ef44b23cb3e0e9fbc5c49d2d.jpg)
+![](/media/archive/2014/ef44b23cb3e0e9fbc5c49d2d.webp)
 
 **Diorama**
 
@@ -91,6 +91,6 @@ La vitrine restera en place jusqu’au début du mois de septembre. Le magasin a
 
 Notre animation a été relayée dans la presse locale avec le petit article ci-dessous, paru dans le Dauphiné Libéré :
 
-![](/media/archive/c596bb9b2bf1155b7ff46682.jpg)
+![](/media/archive/2014/c596bb9b2bf1155b7ff46682.webp)
 
 **Article du Dauphiné du 29 Aout 2014**

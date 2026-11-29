@@ -21,7 +21,7 @@ Le moteur Technic PF-M développe une puissance mécanique plus grande que son p
 
 Le montage fait appel à des pièces classiques. Voici à quoi il ressemble une fois monté.
 
-![](/media/archive/66f04d3973f3c38c414dfb6c.jpg)
+![](/media/archive/2008/66f04d3973f3c38c414dfb6c.webp)
 
 **Le montage complet**
 
@@ -29,7 +29,7 @@ Et le [plan de montage réalisé avec MLCad est disponible ici](http://pagespers
 
 En situation sur un aiguillage, voilà à quoi ça peut ressembler.
 
-![](/media/archive/814e8cad8c6e1b8862db4652.png)
+![](/media/archive/2008/814e8cad8c6e1b8862db4652.png)
 
 **En situation sur l’aiguillage**
 

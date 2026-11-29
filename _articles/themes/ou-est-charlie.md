@@ -18,13 +18,13 @@ Je ne crois pas nécessaire de présenter Charlie, ce personnage qu’il faut ch
 
 Depuis quelques années, Charlie est devenu un personnage récurrent présent sur les dioramas que j’apporte en exposition. Et si finalement, comme pour les livres, nous faisions de telles fresques avec des minifigs ?
 
-![](/media/archive/5cf169d774003a84053b8f83.jpg)
+![](/media/archive/2009/5cf169d774003a84053b8f83.webp)
 
 **Extrait de Où est Charlie ?, Librairie Gründ, 1987**
 
 Charlie est un personnage très reconnaissable : pantalon bleu, pull à rayures horizontales rouges et blanches, des lunettes et un bonnet rouge. Il dispose parfois d’une canne. Un personnage facile à reproduire en LEGO.
 
-![](/media/archive/416e2a960f741eeb4ba5940d.jpg)
+![](/media/archive/2009/416e2a960f741eeb4ba5940d.webp)
 
 Inventaire :  
 **–** [le bonnet (en fait un foulard de pirate)](http://www.bricklink.com/catalogItemIn.asp?P=x70&colorID=5&in=S)  
@@ -34,7 +34,7 @@ Inventaire :
 
 En exposition, il se cache régulièrement derrière un décor ou un arbre :
 
-![](/media/archive/3ca3570eb4d6d0b4f8838f3e.jpg)
+![](/media/archive/2009/3ca3570eb4d6d0b4f8838f3e.webp)
 
 Pour ce projet, l’idée est que chaque participant vienne avec une ou plusieurs petites scènes - des modules - reprenant l’esprit des livres : beaucoup de personnages pour rendre la recherche difficile, mais aussi beaucoup de situations comiques pour donner le plaisir de tout regarder en détails.
 
@@ -48,7 +48,7 @@ Le placement des minifigs ne devra pas être linéaire (ne pas suivre l’aligne
 
 Afin de réaliser une image type poster de la scène, les modules seront orientés de 45° face à l’appareil photo. Pensez-y lorsque vous placez vos personnages.
 
-![](/media/archive/a753c218a0cd44c641ad837f.jpg)
+![](/media/archive/2009/a753c218a0cd44c641ad837f.webp)
 
 **Où est Charlie ?**
 

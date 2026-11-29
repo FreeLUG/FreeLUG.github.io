@@ -23,11 +23,11 @@ L’échelle d’une construction, quant à elle, est le rapport entre la taille
 
 Pour me faire une idée réelle de ce que suppose la réalisation à l’échelle humaine de pièces LEGO, j’ai entrepris de construire une plaque 1x1 avec des briques LEGO blanches (parce que j’ai beaucoup de briques blanches dans mon stock). En effet, c’est la pièce la plus petite avec la taille latérale unité, l’épaisseur de un tiers de l’unité et qui intègre un tenon. Cette plaque doit donc faire 13 briques de haut hors tenon et (40 « tenons ») x (40 « tenons ») de taille latérale. Quant au tenon de cette pièce, j’ai choisi de lui donner un diamètre de 28 « tenons » compatible avec l’épaisseur de 6 « tenons » de la paroi et une hauteur de 8 briques. Voici quelques photos du montage fini au bout 5 heures de montage.
 
-[![](/media/archive/d31961f25fbac9edfabffab9.jpg)](https://www.freelug.org/IMG/jpg/Plate_1x1_human_scale__002.jpg)
+[![](/media/archive/2009/d31961f25fbac9edfabffab9.webp)](https://www.freelug.org/IMG/jpg/Plate_1x1_human_scale__002.jpg)
 
 **Vue de dessus de la plaque 1x1 à l’échelle humaine.**
 
-[![](/media/archive/605e505ca2e75db0a6b43914.jpg)](https://www.freelug.org/IMG/jpg/Plate_1x1_human_scale__003.jpg)
+[![](/media/archive/2009/605e505ca2e75db0a6b43914.webp)](https://www.freelug.org/IMG/jpg/Plate_1x1_human_scale__003.jpg)
 
 **Vue de dessous de la même plaque où l’on peut distinguer le tenon creux.**
 

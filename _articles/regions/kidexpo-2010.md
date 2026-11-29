@@ -24,11 +24,11 @@ Cette fois-ci, nous étions installés directement à côté du stand LEGO Franc
 
 Notre présentation sur environ 24m2 était variée et les visiteurs ont pu admirer la campagne, la ville de Jean-Claude ainsi qu’un chantier de Sébastien. La grande roue et un autre manège de Denis ont de nouveau fait sensation. Gilles nous a ramené un circuit monorail ainsi que la tour FreeLUG. Mais que serait un diorama sur le thème de la ville sans train ? Je vous rassure, il y en avait pour le plus grand bonheur des jeunes conducteurs. N’est-ce pas T..., un jeune garçon qui se reconnaîtra certainement en lisant ces lignes ; c’était lui notre plus fidèle conducteur pendant 6 heures. Et oui, son papa était très patient et le repas du midi se prenait dans la file d’attente pour (re)-conduire un des deux trains mis à la disposition des enfants.
 
-![](/media/archive/7630bbd2e853fd17ce81fd15.jpg)
+![](/media/archive/2011/7630bbd2e853fd17ce81fd15.webp)
 
 **Vue générale du stand**
 
-![](/media/archive/2fbcb97e3dc438fc8f305801.jpg)
+![](/media/archive/2011/2fbcb97e3dc438fc8f305801.webp)
 
 **Notre stand**
 
@@ -36,11 +36,11 @@ Le salon Kidexpo étant ouvert le dernier jour d’école avant les vacances sco
 
 La preuve ci-dessous :
 
-![](/media/archive/bbd92dc56a9cc5fa88dfe0ee.jpg)
+![](/media/archive/2011/bbd92dc56a9cc5fa88dfe0ee.webp)
 
 Du côté du stand LEGO France il y avait une grande mosaïque sur le thème de Toy Story, faite uniquement de briques 1X1.
 
-![](/media/archive/f4124383d98d8f6abd2ec031.jpg)
+![](/media/archive/2011/f4124383d98d8f6abd2ec031.webp)
 
 **Mosaïque du stand LEGO France sur l thème de Toy Story**
 

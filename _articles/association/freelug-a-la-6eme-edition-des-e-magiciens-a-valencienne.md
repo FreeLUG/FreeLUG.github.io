@@ -51,4 +51,4 @@ Le Phénix - Scène Nationale de Valenciennes
 BP 39  
 59301 VALENCIENNES CEDEX
 
-[![](/media/archive/17e5214ac9d79fa230cbe27b.jpg)](https://www.freelug.org/IMG/jpg/plan.jpg)
+[![](/media/archive/2004/17e5214ac9d79fa230cbe27b.webp)](https://www.freelug.org/IMG/jpg/plan.jpg)

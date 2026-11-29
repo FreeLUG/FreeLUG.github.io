@@ -15,7 +15,7 @@ source_url: "https://www.freelug.org/spip.php?article460"
 
 A la vue des premières images non officielles parues sur le Net en Octobre 2005, le camion pompier 7891 m’a aussitôt rappelé le set 6440. J’ai alors envisagé d’écrire un article comparatif dès que j’aurais le nouvel engin dans les mains. Chose promise, chose due, le set vient de sortir dans les magasins, et je ne peux donc m’empêcher de vous le présenter.
 
-![](/media/archive/9d8cd2c0598e80e5b0eb2889.jpg)
+![](/media/archive/2006/9d8cd2c0598e80e5b0eb2889.webp)
 
 **Qu’il est beau le camion**
 
@@ -26,7 +26,7 @@ Set [7891](http://guide.lugnet.com/set/7891)
 **–** Nombre de pièces : 148  
 **–** Prix : 12,99€
 
-![](/media/archive/70ededdfec15c0cb31637a9c.jpg)
+![](/media/archive/2006/70ededdfec15c0cb31637a9c.webp)
 
 **3 sachets et le chassis**
 
@@ -37,7 +37,7 @@ Set [6440](http://guide.lugnet.com/set/6440)
 
 De taille de boîte identique, la nouvelle version compte presque deux fois plus de pièces pour un prix deux fois moindre.
 
-![](/media/archive/7030821e87a6e33d92db48c5.jpg)
+![](/media/archive/2006/7030821e87a6e33d92db48c5.webp)
 
 **Trouvez les 7 différences**
 
@@ -48,7 +48,7 @@ De même largeur (6 tenons), de même longueur (18 tenons), les deux camions ont
 
 On retrouve également deux petits canons sur le nez du camion, cachés sur le 6440 par une plaque lisse amovible.
 
-![](/media/archive/60e2e85ca7c20fc695a8f6db.jpg)
+![](/media/archive/2006/60e2e85ca7c20fc695a8f6db.webp)
 
 **15 ans les séparent**
 
@@ -69,13 +69,13 @@ Le 7891 ne dispose que d’une minifig contre deux pour son ainé. D’une faço
 
 Côté outillage, on retrouve à peu près la même chose : bouteilles à oxygène, haches, extincteurs...
 
-![](/media/archive/c1f69cba038f0dd0dd16ae13.jpg)
+![](/media/archive/2006/c1f69cba038f0dd0dd16ae13.webp)
 
 **Equipements des camions**
 
 L’équipement respiratoire du 7891 se range à l’arrière sur un petit chariot. Le canon à eau se rétracte à l’intérieur du camion. Mais où est donc passée la citerne ?
 
-![](/media/archive/5933191ea8695ba3f58541ce.jpg)
+![](/media/archive/2006/5933191ea8695ba3f58541ce.webp)
 
 **Rangement de l’équipement**
 

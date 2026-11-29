@@ -15,7 +15,7 @@ Depuis quelques temps déjà, plusieurs pièces blanches présentes dans les set
 J’ai constaté, et je ne suis malheureusement pas le seul, plusieurs pièces LEGO blanches de fabrication récentes défectueuses.  
 Nos homologues allemand du club 1000Steine l’ont également détecté, ils ont avisé LEGO ( voir la discussion en ligne : [FORUM 1000 STEINE](http://f27.parsimony.net/forum67755/messages/261.htm)).
 
-![](/media/archive/87884c9844534879dba53c95.jpg)
+![](/media/archive/2005/87884c9844534879dba53c95.webp)
 
 **2x4plates**
 
@@ -28,7 +28,7 @@ Après quelques recherches dans mon stock, j’ai retrouvé des pièces plates 2
 
 Mais malheureusement ce n’est pas tout d’autres pièces sont impliqués par ce défaut : briques 2x4, 2x3, 2x2, 1x4, ... Certes le défaut est moins important, mais reste très visible !
 
-![](/media/archive/cd2fb197c1aebda54c9fe838.jpg)
+![](/media/archive/2005/cd2fb197c1aebda54c9fe838.webp)
 
 **projet immeuble**
 

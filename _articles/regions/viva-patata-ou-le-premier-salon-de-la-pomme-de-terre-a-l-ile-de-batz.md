@@ -21,15 +21,15 @@ Heureusement, une personne du Syndicat d’Initiative de l’ile m’a repéré 
 
 Ce sont donc quatre caisses qui ont été prises en charge par une des vedettes du chenal. A leur arrivée, un taxi les a emporté en lieu sûr.
 
-![](/media/archive/b1e5ec5f86cb061bb1ef293d.jpg)
+![](/media/archive/2011/b1e5ec5f86cb061bb1ef293d.webp)
 
 De mon coté, j’ai embarqué le lendemain matin. Sur place, ma barge animée, mon BOURBON ENTERPRISE, un petit réseau ferroviaire avec une rame de secours SNCF et une rame de wagons citernes furent présentés sur une surface de 7mx0.80m.
 
-![](/media/archive/79354179009b0b142fb5c504.jpg)
+![](/media/archive/2011/79354179009b0b142fb5c504.webp)
 
 D’autres pièces furent ajoutées, sans oublier les cartes de visite de FreeLUG, une pile de catalogues LEGO et... mon livre d’or.
 
-![](/media/archive/b5ddb520a6e37a123c9f9340.jpg)
+![](/media/archive/2011/b5ddb520a6e37a123c9f9340.webp)
 
 A 14h, premiers visiteurs : 80 le premier jour malgré un vent de nord-est presque glacial sous soleil. Dehors, les gens achetaient les fameuses pommes de terre de l’ile, musique, etc.
 

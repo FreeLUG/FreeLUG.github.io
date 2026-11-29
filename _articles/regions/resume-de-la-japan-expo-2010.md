@@ -15,7 +15,7 @@ Cette année encore, FreeLUG était présent à Japan Expo, pour la 11ème édit
 
 Avec plus de 180000 visiteurs, c’est un immense salon qui réunit les fanatiques de jeux vidéo, culture japonaise, cosplay et fans de SF en tout genre.
 
-![](/media/archive/945d79c14e5588b27b975393.jpg)
+![](/media/archive/2010/945d79c14e5588b27b975393.webp)
 
 Cette année nous avons présenté principalement un diorama mélangeant deux genres, le pirate, et le Space pirate ; pour un résultat étrange mais qui a beaucoup plu.
 
@@ -25,11 +25,11 @@ Le voici en vidéo (je conseille de couper le son, le micro de mon appareil phot
 
 Outre ceci, nous avons présenté quelques nouveaux sets Prince Of Persia, des créations personnelles de tout poil pour Jac et moi, ainsi qu’un peu de Toy Story et les minifigs à collectionner. Il était aussi prévu un petit espace pour que les gens puissent essayer les jeux de société LEGO, quelques visiteurs s’y sont essayés, et se sont bien amusés.
 
-![](/media/archive/1085fc47f0e5f17945edc676.jpg)
+![](/media/archive/2010/1085fc47f0e5f17945edc676.webp)
 
 J’ai aussi, comme l’année dernière, présenté des créations de gens du monde entier basées sur des Manga/Anime Japonais, me disant qu’après tout, c’est le thème principal de ce salon.
 
-![](/media/archive/3f4afa9752a4630c18e1de2c.jpg)
+![](/media/archive/2010/3f4afa9752a4630c18e1de2c.webp)
 
 Pour vous rendre compte de l’ampleur de l’exposition, voici une petite vidéo prise lors d’une affluence moyenne dans l’exposition :
 
@@ -47,7 +47,7 @@ Enchaîner plusieurs salons à la suite, ce n’est pas facile. Quand en plus, i
 
 Ma base Space/Pirate, fraîchement remise dans les cartons après Fana’Briques est ressortie pour mon plus grand plaisir. Sur place, Guss et Erik présentaient un diorama pirates qui s’est vu attaqué par des vaisseaux spatial. C’est ce qui est bien dans ce genre de salon, le mélange de genre ne choque pas. On peut laisser libre cours à notre imagination et présenter les choses comme on le veut, au grès de nos humeurs.
 
-![](/media/archive/07bd3786b19b4eeda6d7c8ca.jpg)
+![](/media/archive/2010/07bd3786b19b4eeda6d7c8ca.webp)
 
 **L’Ile Space Pirate**
 
@@ -55,7 +55,7 @@ Du monde, du monde, certaines allées étaient impraticables aux heures de point
 
 Un très beau salon qui donne envie d’être revisité l’année prochaine.
 
-![](/media/archive/4f8875ae461d8bcb7ed6d864.jpg)
+![](/media/archive/2010/4f8875ae461d8bcb7ed6d864.webp)
 
 **Des déguisements de ouf, juste devant le stand !**
 
@@ -67,7 +67,7 @@ Ma participation à cette édition fut modeste. Avec le Mondial du Modélisme et
 
 Je suis ainsi venu avec le vaisseau amiral (construit la veille de l’installation après 600km de route), le fort du gouverneur et une version adaptée en phare, construits il y a quelques années, et une partie de la gamme Prince of Persia.
 
-![](/media/archive/ab080563c640517d1927d9ea.jpg)
+![](/media/archive/2010/ab080563c640517d1927d9ea.webp)
 
 Ceci dit, j’ai quand même amené du matériel (merci Manu pour le prêt des tables) et les jeux de société pour les présenter au public.
 

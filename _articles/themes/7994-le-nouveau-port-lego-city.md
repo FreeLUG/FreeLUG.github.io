@@ -20,12 +20,12 @@ Je suis allé l’acheter chez Toys’R’us à 69,99€, au lieu de 79,99€ su
 
 ## Descriptif et montage
 
-![](/media/archive/4c06494f084f822ad0a2003c.jpg)
+![](/media/archive/2007/4c06494f084f822ad0a2003c.webp)
 
 Une grande belle boîte qui contient 659 pièces.  
 A noter qu’elle s’ouvre sur le côté et non sur le dessus.
 
-![](/media/archive/fa699894784bb3d235f62530.jpg)
+![](/media/archive/2007/fa699894784bb3d235f62530.webp)
 
 Une boîte bien remplie avec la présence de 16 sachets avec leurs numéros. Il y a donc 5 étapes pour le montage.  
 On constate tout de suite la grosse coque du bateau.
@@ -34,52 +34,52 @@ A noter une mauvaise surprise, la plaquette d’autocollants est bien abimée, i
 
 **Première étape :** la construction du camion de transport de conteneurs.
 
-![](/media/archive/3691a8b9bb9ea69ec5a58c76.jpg)
+![](/media/archive/2007/3691a8b9bb9ea69ec5a58c76.webp)
 
 Cela reste un classique maintenant.
 
-![](/media/archive/c77c368751ddc8e24546cf02.jpg)
+![](/media/archive/2007/c77c368751ddc8e24546cf02.webp)
 
 A noter que sans son conteneur, le camion n’est pas bien beau.
 
 **Deuxième et troisième étapes :** construction des conteneurs et du bateau.
 
-![](/media/archive/080a4dd8d7a2e676d95c1ce4.jpg)
+![](/media/archive/2007/080a4dd8d7a2e676d95c1ce4.webp)
 
 Et oui, il n’y a pas de petites économies.  
 Comme le bateau de police 7899 et celui des pompiers 7906, les coques ne sont que 2 pièces non réutilisables pour autres choses hormis pour des bateaux.  
 Dommage.
 
-![](/media/archive/35f2fec8673d0c1aef33815d.jpg)
+![](/media/archive/2007/35f2fec8673d0c1aef33815d.webp)
 
 Le bateau est vite fini.  
 Il est bien vide malgré sa marchandise.
 
-![](/media/archive/c0137cfad8484f5d1e09bccf.jpg)
+![](/media/archive/2007/c0137cfad8484f5d1e09bccf.webp)
 
 **Quatrième et cinquième étapes :** construction du ponton et de la grue.
 
-![](/media/archive/b96267a84e738851e410dd03.jpg)
+![](/media/archive/2007/b96267a84e738851e410dd03.webp)
 
 Un bel ensemble, prêt à accueillir le cargo et sa cargaison.
 
-![](/media/archive/00cd300515f62b269c0a48ea.jpg)
+![](/media/archive/2007/00cd300515f62b269c0a48ea.webp)
 
 Il ne reste plus qu’à tout réunir.
 
-![](/media/archive/07d39d28401ed8142fbdd371.jpg)
+![](/media/archive/2007/07d39d28401ed8142fbdd371.webp)
 
-![](/media/archive/4d326063ee78b72b2f2f9adb.jpg)
+![](/media/archive/2007/4d326063ee78b72b2f2f9adb.webp)
 
 Un beau port qui charge et décharge les marchandises à destination de la ville...
 
 Et quand on rajoute un deuxième port et deux fois la boîte 7992, le transporteur de conteneurs, cela donne ça :
 
-![](/media/archive/8ef8ddf76c9bf32a91427575.jpg)
+![](/media/archive/2007/8ef8ddf76c9bf32a91427575.webp)
 
-![](/media/archive/117b77ed29ebfbba59c52b37.jpg)
+![](/media/archive/2007/117b77ed29ebfbba59c52b37.webp)
 
-![](/media/archive/4973f9d3debbf032cbce5927.jpg)
+![](/media/archive/2007/4973f9d3debbf032cbce5927.webp)
 
 Et oui, c’est tout de suite plus impressionnant.
 

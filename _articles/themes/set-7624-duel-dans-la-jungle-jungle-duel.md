@@ -44,7 +44,7 @@ Avouons-le, ce n’est pas le chef d’oeuvre tant espéré par les fans du mond
 
 Cette scène du « Duel dans la jungle » est tirée de la deuxième moitié du film. Nos héros sont retenus prisonniers par un corps expéditionnaire soviétique dans un campement en pleine jungle péruvienne. S’en suit une évasion, armes blanches aux poings...
 
-![](/media/archive/abb12bb3b1c0da8f637b0052.jpg)
+![](/media/archive/2008/abb12bb3b1c0da8f637b0052.webp)
 
 La reproduction d’une - bonne ! - scène de film est un exercice périlleux. Si d’autres sets comme [le temple maya](http://shop.lego.com/ByTheme/Product.aspx?p=7627&cn=536&d=519) ou [le débroussailleur militaire](http://shop.lego.com/ByTheme/Product.aspx?p=7626&cn=536&d=519) jouissent d’une légitimité incontestable, ce « Duel dans la jungle » n’était pas le choix plus pertinent. Il y avait à mon humble avis des scènes plus significatives et plus propices à la création d’une boîte à petit prix...
 
@@ -58,11 +58,11 @@ C’est le gros bémol de la gamme LEGO Indiana Jones ! Le coût de la licence 
 
 Elle reprend le graphisme propre aux collections de la gamme. Seule la mention « Kingdom of The Crystal Skull » fait référence au film. C’est un travail artistique de haute volée, harmonieux et subtil, qui finira bien par déteindre sur d’autres packagings fadasses de la marque ;-)
 
-![](/media/archive/2e19a195d71619c3d6847b15.jpg)
+![](/media/archive/2008/2e19a195d71619c3d6847b15.webp)
 
 **Le recto de la boîte...**
 
-![](/media/archive/302f05866379dfc1d9ba80ad.jpg)
+![](/media/archive/2008/302f05866379dfc1d9ba80ad.webp)
 
 **et son verso**
 
@@ -71,15 +71,15 @@ Elle reprend le graphisme propre aux collections de la gamme. Seule la mention �
 C’est bien maigre... Seulement 2 sachets non numérotés, une toile de tente et la notice.  
 Le rapport quantité/prix/plaisir est convenable. Toutefois, à budget équivalent, d’autres gammes offrent des sets bien plus généreux en pièces...
 
-![](/media/archive/67e3ca703329b7b7672a61f2.jpg)
+![](/media/archive/2008/67e3ca703329b7b7672a61f2.webp)
 
 **2 sachets...**
 
-![](/media/archive/025bd06a89c420f69de8eba5.jpg)
+![](/media/archive/2008/025bd06a89c420f69de8eba5.webp)
 
 **la toile de tente imprimée...**
 
-![](/media/archive/9e26c7d047190be58b084610.jpg)
+![](/media/archive/2008/9e26c7d047190be58b084610.webp)
 
 **et une notice sans grande utilité ;-)**
 
@@ -91,7 +91,7 @@ Il est réduit, au vu du nombre de pièces, à sa plus simple expression !
 
 Nous assemblons tour à tour Indiana Jones (minifig en tout point identique à celle du [set 7621](/articles/set-7621-le-tombeau-aux-serpents-indiana-jones/)), Mutt Williams, son fils caché (ah ! comme dans les Feux de l’Amour !), et la vénéneuse Irina Spalko, un agent soviétique férue de parapsychologie.
 
-![](/media/archive/099e6536b6f87317a91ebc08.jpg)
+![](/media/archive/2008/099e6536b6f87317a91ebc08.webp)
 
 **3 jolies minifigs**
 
@@ -103,15 +103,15 @@ Au rayon des accessoires, Indy retrouve sa besace et son fouet fétiche. Mutt jo
 
 Elle se compose d’un socle fait de briques et de plaques fondamentales recouvert d’un textile imprimé prédécoupé. C’est « la pièce » du set ! L’ensemble est original et joliment réalisé, même si l’armature (invisible de l’extérieur toutefois) gagnerait à de plus finesse et de réalisme.
 
-![](/media/archive/26195777a6465b071df7dc0a.jpg)
+![](/media/archive/2008/26195777a6465b071df7dc0a.webp)
 
 **La structure est un poil grossière**
 
-![](/media/archive/fdde6a1aa61f7e473c0a6072.jpg)
+![](/media/archive/2008/fdde6a1aa61f7e473c0a6072.webp)
 
 **La toile est à plier avec précaution**
 
-![](/media/archive/595432935dbad29ad3e829a5.jpg)
+![](/media/archive/2008/595432935dbad29ad3e829a5.webp)
 
 **La structure se fait tout de même oublier**
 
@@ -119,29 +119,29 @@ Elle se compose d’un socle fait de briques et de plaques fondamentales recouve
 
 De petites choses typiques du minimalisme synthétique des sets officiels viennent étoffer le campement soviétique. Tout d’abord une table sécable (tranchée en deux lors du duel à l’épée avec l’agent Spalko).
 
-![](/media/archive/8cb65cfe8857204f336b65cf.jpg)
+![](/media/archive/2008/8cb65cfe8857204f336b65cf.webp)
 
 **La table...**
 
-![](/media/archive/ae29d2b738db388b4dd49656.jpg)
+![](/media/archive/2008/ae29d2b738db388b4dd49656.webp)
 
 **est à découper dans la largeur ;-)**
 
 A celle-ci s’ajoute un banc sommaire,
 
-![](/media/archive/46e22cdf3e13a2127569560d.jpg)
+![](/media/archive/2008/46e22cdf3e13a2127569560d.webp)
 
 **Bof, bof, bof...**
 
 un râtelier d’armes rotatif,
 
-![](/media/archive/1efec1473bff5d89fe54ae73.jpg)
+![](/media/archive/2008/1efec1473bff5d89fe54ae73.webp)
 
 **L’inspiration revient, le sourire également :-)**
 
 et quelques babioles que je vous laisse découvrir.
 
-![](/media/archive/78fd4abfcecaf3a81be238f0.jpg)
+![](/media/archive/2008/78fd4abfcecaf3a81be238f0.webp)
 
 **L’équipement du parfait petit campeur**
 
@@ -151,7 +151,7 @@ et quelques babioles que je vous laisse découvrir.
 
 Une belle incongruité du set (d’autres n’y échappent pas non plus...). LEGO a pris quelques libertés avec la chronologie des évènements, quand ce n’est pas avec les évènements tout court ! Bien après cette scène du campement, un véhicule se plantera dans une fourmilière géante. Une scène forte aux trucages sidérants que la firme danoise a visiblement préféré fondre avec la nôtre et celle du [set 7626](http://shop.lego.com/ByTheme/Product.aspx?p=7626&cn=536&d=519). Mouais... Il eut été plus logique d’inclure ces fourmis belliqueuses dans le [set 7625](http://shop.lego.com/product/?p=7625&LangId=1036&ShipTo=FR) qui contient le véhicule amphibie par exemple !
 
-![](/media/archive/ef9db8d6ff684cfcecf4951e.jpg)
+![](/media/archive/2008/ef9db8d6ff684cfcecf4951e.webp)
 
 **Brrr !**
 
@@ -163,7 +163,7 @@ Peut-être parce que je ne recevais de gros sets qu’une fois dans l’année, 
 
 Au delà du nombre de briques et de la complexité de montage qui ne rassasieront jamais l’appétit d’un AFOL, prenons ce « Duel dans la jungle » pour ce qu’il est : un formidable instant de magie.
 
-![](/media/archive/68c497f547cf3bf7485c2762.jpg)
+![](/media/archive/2008/68c497f547cf3bf7485c2762.webp)
 
 _Les Tables de la Loi, Le Saint Graal, Roswell... Quel mystère Indy n’a-t-il donc pas encore percé ? Quel fabuleux trésor peut-il encore exhumer ?... Mmmm, je crains que le chômage technique ne guette notre valeureux archéologue..._
 

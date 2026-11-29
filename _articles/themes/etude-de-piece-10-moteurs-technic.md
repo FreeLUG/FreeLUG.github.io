@@ -19,7 +19,7 @@ Deux époques, aux styles différents, existent. La première, dès l’appariti
 
 La période 1977 - 1988 est, pour la création de moteurs, marquée par l’usage de ces pièces :
 
-| ![](/media/archive/b2b514e755ff708c751881d0.bmp) | ![](/media/archive/56f4591dfd5963af57a4dcf7.bmp) | ![](/media/archive/cdf8877226eda1717fb64f4f.bmp) | ![](/media/archive/62f0f19219edfc3091dd7c02.bmp) |
+| ![](/media/archive/2005/b2b514e755ff708c751881d0.bmp) | ![](/media/archive/2005/56f4591dfd5963af57a4dcf7.bmp) | ![](/media/archive/2005/cdf8877226eda1717fb64f4f.bmp) | ![](/media/archive/2005/62f0f19219edfc3091dd7c02.bmp) |
 | --- | --- | --- | --- |
 | Elément de bielle | Piston | Axe faisant office de Maneton de vilebrequin | Roue dentée de 24 faisant office de Masse de vilebrequin |
 | 3651 | 3652 | 3705 | x187 |
@@ -28,11 +28,11 @@ Le piston n°3652 est de section carrée ce qui est curieux pour nous qui connai
 
 Le connecteur n°3651 s’emboîte à l’intérieur du piston. La liaison ainsi formée n’a qu’un degré de liberté en rotation. Ce point doit être souligné car la liaison de la bielle au maneton du vilebrequin n’a elle aussi qu’un degré de liberté, qui doit être coplanaire pour permettre le mouvement global. Ainsi, les deux connecteurs n°3651 reliés queue à queue doivent se présenter ainsi :
 
-![](/media/archive/b966e822d13533613d7f3a34.jpg)
+![](/media/archive/2005/b966e822d13533613d7f3a34.webp)
 
 La roue dentée de 24 qui fait office de masse de vilebrequin est particulière. Il en existe deux versions et la plus ancienne possédait deux trous d’axe désaxés qui permettait le montage suivant, impossible avec la version actuelle.
 
-![](/media/archive/c871c29afbe6ab33346bc7b5.jpg)
+![](/media/archive/2005/c871c29afbe6ab33346bc7b5.webp)
 
 Il fallait, comme vous pouvez le voir, se méfier d’un mauvais montage.
 
@@ -74,7 +74,7 @@ Comme on le constate, cette première génération se compose surtout de moteurs
 
 Depuis 1990 (apparu dans le ["Rally support truck" 8850](http://guide.lugnet.com/set/8850))
 
-| ![](/media/archive/3157a946b43e4159b9bb60b9.bmp) | ![](/media/archive/0dacfe89faed724ae525cdfe.bmp) | ![](/media/archive/5b68e718c8132973596cf9e9.bmp) | ![](/media/archive/5fee73738ab9045b938004d4.bmp) | ![](/media/archive/3085944f6780ddf906df3a45.bmp) | ![](/media/archive/4ba5c23c6ce12fb23582034e.bmp) |
+| ![](/media/archive/2005/3157a946b43e4159b9bb60b9.bmp) | ![](/media/archive/2005/0dacfe89faed724ae525cdfe.bmp) | ![](/media/archive/2005/5b68e718c8132973596cf9e9.bmp) | ![](/media/archive/2005/5fee73738ab9045b938004d4.bmp) | ![](/media/archive/2005/3085944f6780ddf906df3a45.bmp) | ![](/media/archive/2005/4ba5c23c6ce12fb23582034e.bmp) |
 | --- | --- | --- | --- | --- | --- |
 | Cylindre | Piston | Bielle | Portée de vilebrequin | Masse de vilebrequin | Maneton de vilebrequin |
 | 2850 | 2851 | 2852 | 2853 | 2854 | 3704 |
@@ -90,7 +90,7 @@ Concernant les pièces de seconde génération, le cylindre n°2850 gris au dép
 
 En 2000 apparaît le bloc support de connection Technic™ n°32333, servant de carter moteur, qui facilite le montage en le simplifiant, mais qui favorise les montage en V.
 
-![](/media/archive/1b5f2e0591d2ed7244fa6276.jpg)
+![](/media/archive/2005/1b5f2e0591d2ed7244fa6276.webp)
 
 **Les types de moteur**
 

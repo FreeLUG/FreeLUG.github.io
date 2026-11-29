@@ -23,51 +23,51 @@ La première édition de la convention "Le Sanctuaire de la Culture Geek" a eu l
 
 L’association **Star Leader**, organisatrice de cet événement et habituée de la convention de Cusset où **FreeLUG** sévit depuis des années, nous a invité à participer à la première édition d’une convention qui, vu les résultats, a un bel avenir devant elle. 6 freeluguiens ont répondu présents pour exposer leurs œuvres à Pierre-Bénite, tout près de Lyon, en ce premier week-end de juin 2016. Que des nouveaux : la **FreeLUG Next Generation**, en quelque sorte... ;-)
 
-[![](/media/archive/c83b0e05a28c65a69396b9cc.jpg)](https://www.freelug.org/IMG/jpg/groupe-3.jpg)
+[![](/media/archive/2016/c83b0e05a28c65a69396b9cc.webp)](https://www.freelug.org/IMG/jpg/groupe-3.jpg)
 
 Ne vous laissez pas impressionner par nos sourires de stars contrariées : c’est la présence de l’organisatrice (dame **Sénatrice Lilou d’Éloraïlys**) qui nous intimidait... ;-) Euh... Mais alors, c’est kiki l’intimide, elle ? :o)
 
 Un grand gymnase et une salle polyvalente étaient dédiés à l’événement : l’un pour la partie exposition, l’autre comme réfectoire et salle de concert. Car oui, le dimanche après-midi, un fabuleux concert a été donné par l’harmonie **L’Abeille** ([http://harmonie-abeille.com/](http://harmonie-abeille.com/)) : des reprises de grands thèmes de films et séries télévisées, de SF principalement, avec la participation active des costumés !
 
-[![](/media/archive/bdaa879df740a0a91375df52.jpg)](https://www.freelug.org/IMG/jpg/20160605_162350.jpg)
+[![](/media/archive/2016/bdaa879df740a0a91375df52.webp)](https://www.freelug.org/IMG/jpg/20160605_162350.jpg)
 
 C’était vraiment chouette, avec des musiciens de qualité et c’est **Dark Vador** lui-même qui dirigea la formation pour le thème de fin (je vous laisse deviner lequel).
 
 Alors une convention SF, c’est quoi ? Eh bien c’est un regroupement de passionnés qui viennent (en solo ou en association) montrer leur collections d’objets, leurs costumes, leurs constructions.
 
-[![](/media/archive/ecbd4386bb2919e9a20cacf7.jpg)](https://www.freelug.org/IMG/jpg/20160604_153110.jpg)
+[![](/media/archive/2016/ecbd4386bb2919e9a20cacf7.webp)](https://www.freelug.org/IMG/jpg/20160604_153110.jpg)
 
-[![](/media/archive/b492aaed14f379e009b7537f.jpg)](https://www.freelug.org/IMG/jpg/20160604_132623.jpg)
+[![](/media/archive/2016/b492aaed14f379e009b7537f.webp)](https://www.freelug.org/IMG/jpg/20160604_132623.jpg)
 
 Ce sont aussi des vendeurs, des écrivains, des dessinateurs, des animateurs, des modélistes... Le tout dans une super ambiance d’amusement partagé (qui a dit "un tantinet régressif" ? Tsss....). De nombreux univers cinéma et télévision étaient là : Star Wars, bien sûr, mais aussi Star Trek, Docteur Who, Stargate, Ghostbusters, L’Âge de Crystal (non, non, il n’y a pas que moi qui connaît !), Le prisonnier, etc...
 
-![](/media/archive/b16c500190d9646a3aef462b.jpg)
+![](/media/archive/2016/b16c500190d9646a3aef462b.webp)
 
-[![](/media/archive/2abcad8dabd7aecab342ce70.jpg)](https://www.freelug.org/IMG/jpg/20160604_182855.jpg)
+[![](/media/archive/2016/2abcad8dabd7aecab342ce70.webp)](https://www.freelug.org/IMG/jpg/20160604_182855.jpg)
 
 Ajouté à cela un repas du samedi soir très convivial où, malgré la fatigue naissante, on rigole bien : le geek est festif à Pierre-Bénite ! :-)
 
-[![](/media/archive/dd1ac1ae971092e6d1a8daa4.jpg)](https://www.freelug.org/IMG/jpg/20160604_220732.jpg)
+[![](/media/archive/2016/dd1ac1ae971092e6d1a8daa4.webp)](https://www.freelug.org/IMG/jpg/20160604_220732.jpg)
 
 FreeLUG était donc présente, avec un joli stand peuplé de créations portant sur quelques thèmes bien connus.
 
-[![](/media/archive/6a6d64fd223436808037148f.jpg)](https://www.freelug.org/IMG/jpg/20160604_153719.jpg)
+[![](/media/archive/2016/6a6d64fd223436808037148f.webp)](https://www.freelug.org/IMG/jpg/20160604_153719.jpg)
 
-[![](/media/archive/9d6e40b9fd1d3661bd43d0fc.jpg)](https://www.freelug.org/IMG/jpg/20160605_105047.jpg)
+[![](/media/archive/2016/9d6e40b9fd1d3661bd43d0fc.webp)](https://www.freelug.org/IMG/jpg/20160605_105047.jpg)
 
-[![](/media/archive/ee3e19d2d1c76ed3da147ef3.jpg)](https://www.freelug.org/IMG/jpg/20160604_143918b.jpg)
+[![](/media/archive/2016/ee3e19d2d1c76ed3da147ef3.webp)](https://www.freelug.org/IMG/jpg/20160604_143918b.jpg)
 
-[![](/media/archive/df4b16c5d581d53f951bba3e.jpg)](https://www.freelug.org/IMG/jpg/20160604_144035.jpg)
+[![](/media/archive/2016/df4b16c5d581d53f951bba3e.webp)](https://www.freelug.org/IMG/jpg/20160604_144035.jpg)
 
-[![](/media/archive/a750e0f90ee82341bb47f99c.jpg)](https://www.freelug.org/IMG/jpg/20160605_104952.jpg)
+[![](/media/archive/2016/a750e0f90ee82341bb47f99c.webp)](https://www.freelug.org/IMG/jpg/20160605_104952.jpg)
 
 Un bon petit groupe d’exposants/copains et la visite des autres copains (dont quelques nouveaux ou futurs nouveaux), c’est l’assurance de passer un excellent week-end.
 
-[![](/media/archive/046eda7f6b363044a4aa36ce.jpg)](https://www.freelug.org/IMG/jpg/20160604_143946.jpg)
+[![](/media/archive/2016/046eda7f6b363044a4aa36ce.webp)](https://www.freelug.org/IMG/jpg/20160604_143946.jpg)
 
 Cerise sur le gâteau déjà pourtant bien bon : une séance de massage Amma offert aux exposants par **Escale Sérénité** ! On y a presque tous goûté avec délice mais j’en connais un qui a eu du rab ! ;-)
 
-![](/media/archive/da0f3e5ec668c272dd3d4967.jpg)
+![](/media/archive/2016/da0f3e5ec668c272dd3d4967.webp)
 
 Un excellent week-end avec des LEGO dedans (mais pas que !) : bonne organisation, bonne ambiance, rencontres agréables, sans parler des divers gnons, coups de griffes et autres envolées de savate(s) qui font tout le sel de ces petites réunions entre amis ! ;-)
 

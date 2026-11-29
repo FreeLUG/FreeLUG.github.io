@@ -27,25 +27,25 @@ Un nouveau train hors de la gamme City/Expert, ce n’est pas courant. Après [l
 
 Boite plutôt compacte, elle fait mine de rien son poids.
 
-[![](/media/archive/8900564c0fc254dbb156bc8b.jpg)](https://www.freelug.org/IMG/jpg/79111_boite_face.jpg)
+[![](/media/archive/2013/8900564c0fc254dbb156bc8b.webp)](https://www.freelug.org/IMG/jpg/79111_boite_face.jpg)
 
 Le verso présente comme à l’habitude les différents éléments de jeu.
 
-[![](/media/archive/0ad117dcd1d5bc776bf924b6.jpg)](https://www.freelug.org/IMG/jpg/79111_boite_dos.jpg)
+[![](/media/archive/2013/0ad117dcd1d5bc776bf924b6.webp)](https://www.freelug.org/IMG/jpg/79111_boite_dos.jpg)
 
 La boite contient six sachets numérotés (1 à 6), un sachet avec les éléments spécifiques au train (aimants et grandes roues), 16 rails courbes et 4 droits, 2 notices et une petite planche d’autocollants, le tout en vrac (pas de pochette renforcée).
 
-[![](/media/archive/b4bf139e5cf0a661d61c6e0b.jpg)](https://www.freelug.org/IMG/jpg/79111_contenu.jpg)
+[![](/media/archive/2013/b4bf139e5cf0a661d61c6e0b.webp)](https://www.freelug.org/IMG/jpg/79111_contenu.jpg)
 
 **Pièces particulières**
 
 Tout d’abord les minifigs, au nombre de 7, représentent différents personnages du film.
 
-[![](/media/archive/dd918e941cc2cf768283cc0f.jpg)](https://www.freelug.org/IMG/jpg/79111_minifigs.jpg)
+[![](/media/archive/2013/dd918e941cc2cf768283cc0f.webp)](https://www.freelug.org/IMG/jpg/79111_minifigs.jpg)
 
 Précisons que l’oiseau de Tonto se détache. Il y a fort à parier que cet oiseau apparaitra dans de nombreux MOCs de type cimetière ou champ de bataille...
 
-![](/media/archive/5735196c9283745be719e6ed.jpg)
+![](/media/archive/2013/5735196c9283745be719e6ed.webp)
 
 Les minifigs sont réparties dans les 6 sachets, comme cela est le cas depuis quelques temps. C’est surement la réponse de LEGO face aux fausses réclamations devenues trop fréquentes du fameux sachet n°1 contenant toutes les minifigs manquant dans les boites.
 
@@ -59,37 +59,37 @@ On peut tout de même citer les nouvelles couleurs de la [caisse 30150 en nougat
 
 La locomotive se construit en deux étapes avec les deux premiers sachets.
 
-[![](/media/archive/5eba0fe17cad6628160d7920.jpg)](https://www.freelug.org/IMG/jpg/79111_loco01.jpg)
+[![](/media/archive/2013/5eba0fe17cad6628160d7920.webp)](https://www.freelug.org/IMG/jpg/79111_loco01.jpg)
 
-[![](/media/archive/cfe1c91b40e3ae6abd35be58.jpg)](https://www.freelug.org/IMG/jpg/79111_loco02.jpg)
+[![](/media/archive/2013/cfe1c91b40e3ae6abd35be58.webp)](https://www.freelug.org/IMG/jpg/79111_loco02.jpg)
 
 On notera l’usage du fez doré en guise de cloche. L’intérieur de la cabine n’est pas équipé.
 
-[![](/media/archive/cdff75c48046cfb86c4be722.jpg)](https://www.freelug.org/IMG/jpg/79111_locodetail.jpg)
+[![](/media/archive/2013/cdff75c48046cfb86c4be722.webp)](https://www.freelug.org/IMG/jpg/79111_locodetail.jpg)
 
 Le tender (sachet n03) ne permet pas dans la configuration d’origine d’être équipé d’un moteur de train. Dommage.
 
-[![](/media/archive/0781a5814fc2d1f5072f3c03.jpg)](https://www.freelug.org/IMG/jpg/79111_tender.jpg)
+[![](/media/archive/2013/0781a5814fc2d1f5072f3c03.webp)](https://www.freelug.org/IMG/jpg/79111_tender.jpg)
 
 ## Les wagons
 
 Le sachet n°4 nous apporte un petit wagon équipé d’une mitrailleuse. La caisse contient pierres précieuses et lingots.
 
-[![](/media/archive/8935832bc8251ce8abe5c07a.jpg)](https://www.freelug.org/IMG/jpg/79111_wagon01.jpg)
+[![](/media/archive/2013/8935832bc8251ce8abe5c07a.webp)](https://www.freelug.org/IMG/jpg/79111_wagon01.jpg)
 
 Le sachet n°5 est un wagon doté de portes coulissantes, et d’une cellule de prison. Un levier accessible sur le toit permet de faire sauter la paroi arrière libérant ainsi le prisonnier.
 
-[![](/media/archive/6a6fd6aafd6c615312472f14.jpg)](https://www.freelug.org/IMG/jpg/79111_wagon02.jpg)
+[![](/media/archive/2013/6a6fd6aafd6c615312472f14.webp)](https://www.freelug.org/IMG/jpg/79111_wagon02.jpg)
 
 Enfin, le sachet n°6 nous apporte réservoir d’eau dynamitable, ainsi qu’un rocher n’attendant qu’à exploser, encore une fois à l’aide d’un levier.
 
-[![](/media/archive/53ac7db940650cc135f69479.jpg)](https://www.freelug.org/IMG/jpg/79111_accessoire01.jpg)
+[![](/media/archive/2013/53ac7db940650cc135f69479.webp)](https://www.freelug.org/IMG/jpg/79111_accessoire01.jpg)
 
-[![](/media/archive/4f040aa07381a6035c9b702f.jpg)](https://www.freelug.org/IMG/jpg/79111_accessoire02.jpg)
+[![](/media/archive/2013/4f040aa07381a6035c9b702f.webp)](https://www.freelug.org/IMG/jpg/79111_accessoire02.jpg)
 
 ## Conclusion
 
-[![](/media/archive/bb2ce898a0a055736ce590cd.jpg)](https://www.freelug.org/IMG/jpg/79111_train.jpg)
+[![](/media/archive/2013/bb2ce898a0a055736ce590cd.webp)](https://www.freelug.org/IMG/jpg/79111_train.jpg)
 
 Si les wagons présentent peu d’intérêt, la locomotive est plutôt sympa. Les minifigs pourront être facilement réutilisées dans différents thèmes.
 

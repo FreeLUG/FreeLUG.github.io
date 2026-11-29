@@ -16,7 +16,7 @@ Devant plus de 6500 visiteurs pour la seule journée du dimanche (26 juillet), j
 
 Comme pour les précédentes éditions, l’accueil pour les petites briques a été très positif. Toute la journée, j’ai fait ma publicité pour mon prochain salon international de la maquette (LEGO compris) le dernier week-end de mai 2010.
 
-![](/media/archive/1ae7891457d26e72060a411a.jpg)
+![](/media/archive/2009/1ae7891457d26e72060a411a.webp)
 
 La minifig bretonne a rencontré un très joli succès auprès des Parisiens, Dijonnais, Bretons. Elle va faire l’objet d’un nouveau tirage à la rentrée.
 

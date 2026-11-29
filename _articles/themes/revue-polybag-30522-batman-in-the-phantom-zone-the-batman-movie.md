@@ -19,31 +19,31 @@ Pour accompagner la sortie de « The LEGO® Batman Movie », nos amis de Billu
 
 Le polybag est habillé comme toute la gamme « The Batman Movie », de son bandeau jaune supérieur, avec le logo du film et d’un gros plan de Batman sur la droite. Le contenu du polybag y est incrusté sur un fond qui représente vraisemblablement la zone fantôme dans laquelle Batman se rend au cours de son aventure.
 
-[![](/media/archive/409b9a1a837442edda471273.jpg)](https://www.freelug.org/IMG/jpg/30522_Batman_in_the_Phantom_Zone_Polybag_001.jpg)
+[![](/media/archive/2017/409b9a1a837442edda471273.webp)](https://www.freelug.org/IMG/jpg/30522_Batman_in_the_Phantom_Zone_Polybag_001.jpg)
 
 Ici c’est une minifig de Batman que nous propose ce polybag. Elle est identique à celles contenues dans les sets 70910, 70901 et 70904, ainsi que dans le pack 853650 (le movie maker set), et également dans deux autres polybags.
 
-[![](/media/archive/eee398e3c93d708bf98bd01a.jpg)](https://www.freelug.org/IMG/jpg/30522_Batman_in_the_Phantom_Zone_Polybag_002.jpg)
+[![](/media/archive/2017/eee398e3c93d708bf98bd01a.webp)](https://www.freelug.org/IMG/jpg/30522_Batman_in_the_Phantom_Zone_Polybag_002.jpg)
 
 53 pièces composent son inventaire. Ce polybag était offert chez Cultura pour un achat dans une sélection de sets LEGO®.
 
-[![](/media/archive/95270b44868907aa7f83f878.jpg)](https://www.freelug.org/IMG/jpg/30522_Batman_in_the_Phantom_Zone_Polybag_003.jpg)
+[![](/media/archive/2017/95270b44868907aa7f83f878.webp)](https://www.freelug.org/IMG/jpg/30522_Batman_in_the_Phantom_Zone_Polybag_003.jpg)
 
 On ne va pas s’égosiller sur le visuel de la tampographie, plusieurs voix s’étaient élevées sur le net pour se plaindre que les designers de Billund auraient pu faire plus original, plus neuf. Sauf que c’est le look qu’ont choisi les réalisateurs pour ce personnage, et il faut faire avec. Bref rien d’extraordinaire, c’est propre, et les jambes sont épargnées de la moindre impression.
 
-[![](/media/archive/78a76d426ad7448eef1f22c6.jpg)](https://www.freelug.org/IMG/jpg/30522_Batman_in_the_Phantom_Zone_Polybag_004.jpg)
+[![](/media/archive/2017/78a76d426ad7448eef1f22c6.webp)](https://www.freelug.org/IMG/jpg/30522_Batman_in_the_Phantom_Zone_Polybag_004.jpg)
 
 Sur l’arrière, quelques lignes pour figurer la silhouette de Batman, et une face alternative (oups, on a gardé la même pour la photo du verso). Minimum syndical.
 
-[![](/media/archive/2cd066857b6a58804824b66a.jpg)](https://www.freelug.org/IMG/jpg/30522_Batman_in_the_Phantom_Zone_Polybag_005.jpg)
+[![](/media/archive/2017/2cd066857b6a58804824b66a.webp)](https://www.freelug.org/IMG/jpg/30522_Batman_in_the_Phantom_Zone_Polybag_005.jpg)
 
 Une fois la minifig montée, Mika attaque les 11 étapes qui vont permettre de monter le… bidule, truc, …machin, que Batman rencontre à son arrivée dans la zone fantôme. Vous vous rappelez des micro-managers noirs dans le « LEGO Movie », et bien nous avons droit ici à leur équivalent dans la zone fantôme.
 
-[![](/media/archive/439568a0083bfa42966fcdd0.jpg)](https://www.freelug.org/IMG/jpg/30522_Batman_in_the_Phantom_Zone_Polybag_006.jpg)
+[![](/media/archive/2017/439568a0083bfa42966fcdd0.webp)](https://www.freelug.org/IMG/jpg/30522_Batman_in_the_Phantom_Zone_Polybag_006.jpg)
 
 Une fois terminé, ça ressemble à… une espèce de gros virus. Par contre, c’est sympa aux designers d’avoir prévu un support transparent pour le poser.
 
-[![](/media/archive/852a521f3d3b545766c2d58e.jpg)](https://www.freelug.org/IMG/jpg/30522_Batman_in_the_Phantom_Zone_Polybag_007.jpg)
+[![](/media/archive/2017/852a521f3d3b545766c2d58e.webp)](https://www.freelug.org/IMG/jpg/30522_Batman_in_the_Phantom_Zone_Polybag_007.jpg)
 
 « Qui es-tu étranger ?! Que viens-tu faire dans la zone fantôme ?  
 I’m Batman ! »

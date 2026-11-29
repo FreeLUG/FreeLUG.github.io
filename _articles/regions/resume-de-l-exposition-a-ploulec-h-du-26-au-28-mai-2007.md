@@ -18,14 +18,14 @@ Tout d’abord, je suis triplement heureux.
 A l’occasion de la nouvelle édition du Salon de la Maquette qui s’est tenue à Ploulec’h (22) sur 3 jours, j’ai eu la joie de recevoir deux FreeLUGiens importants qui m’ont fait l’amitié de venir, et d’exposer leurs modèles au public :  
 **–** Le "Comte Erik de Amzallag", alias Brickerik, Grand Seigneur du Château de Tonquédec qui a réveillé bien des souvenirs chez les gens du coin. Son ensemble médiéval est impressionnant avec beaucoup de prouesses techniques.
 
-![](/media/archive/0b8a790c25aa0cbd393e4399.jpg)
+![](/media/archive/2007/0b8a790c25aa0cbd393e4399.webp)
 
   
 **–** Rémi Lancien, alias Darkbaron, notre concessionnaire "heureux" d’engins agricoles en tout genre, son domaine a connu parfois des discussions interminables et intéressées, pas vrai, Rémi !!!!
 
 Jean marc, heureux de retrouver son réseau qui a bien fonctionné malgré quelques imperfections au niveau des tables.
 
-![](/media/archive/db2b623922fd2bafd18867bc.jpg)
+![](/media/archive/2007/db2b623922fd2bafd18867bc.webp)
 
 Le public, grand et petit, malgré la tempête du moment, était aux anges. Signalons que le stand FreeLUG avait une longueur de 11m x 1,60m et surtout placé au centre de l’exposition, la banderole du club est difficile à placer dans ces conditions (trop haute par rapport aux tables, pas de filin au dessus, je vais réfléchir là-dessus).
 
@@ -43,7 +43,7 @@ Jean-Marc est venu avec ses ferries qui ont déjà arpenté de nombreux salons b
 
 Rémi accompagné de son fils Edwin a apporté de nombreux tracteurs qui ont attiré les passionnés du genre ainsi que des agriculteurs. Il faut dire que la table était richement garnie avec les nombreuses déclinaisons du [set 8284](http://www.brickset.com/detail.aspx?Set=8284-1) attelées de différents équipements, pour certains motorisés, pour d’autres avec système pneumatique.
 
-![](/media/archive/3db9ab67790b248ac09526bb.jpg)
+![](/media/archive/2007/3db9ab67790b248ac09526bb.webp)
 
 De mon côté, je suis venu avec le château de Tonquédec, monument local, qui a été reconnu et apprécié. C’était pour certains visiteurs la première fois qu’ils découvraient le château, pour d’autres l’occasion de se remémorer qu’il y avait encore peu, le château était à l’abandon et que le travail de restauration actuel est loin d’être fini.
 

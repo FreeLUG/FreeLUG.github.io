@@ -29,7 +29,7 @@ Le public est arrivé dès 10h00, sous le soleil et la chaleur retrouvés, le sa
 
 Les participants de FreeLUG étaient : Pierre Charles, Philippe Label, Christophe Lemaire, Franck Loiseau, Danielle Quincy-Rossignol, Laurent Spaeth et Jérôme Teissier.
 
-![](/media/archive/831f987083390484a8eb1f5e.jpg)
+![](/media/archive/2014/831f987083390484a8eb1f5e.webp)
 
 * * *
 
@@ -53,7 +53,7 @@ Heureusement je peux faire des remerciements. Je risque d’en oublier alors je 
 
 Je confirme pour mon garage qui était bien un petit centre de construction et réparation de motos volantes.
 
-![](/media/archive/7d95ae318a182d27b539f113.jpg)
+![](/media/archive/2014/7d95ae318a182d27b539f113.webp)
 
 Une phrase est resté pour ma part : "Les wagons ne sont pas rangé dans la rotondes, c’est seulement pour les locos !!!".
 
@@ -71,7 +71,7 @@ En conclusion, un bon week-end marqué par les grands sourires et regards ébahi
 
 Et surtout, un grand merci et bravo à Philippe, pour son accueil, la gestion des exposants, la réalisation du plan...
 
-[![](/media/archive/6d00bc393433be159062e5a7.jpg)](https://www.freelug.org/IMG/jpg/IMG_20140830_110732.jpg)
+[![](/media/archive/2014/6d00bc393433be159062e5a7.webp)](https://www.freelug.org/IMG/jpg/IMG_20140830_110732.jpg)
 
 **Timivox**
 

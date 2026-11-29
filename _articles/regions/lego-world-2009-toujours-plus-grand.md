@@ -33,14 +33,14 @@ Notre stand était divisé en trois parties distinctes :
 **–** une partie ville et train ;  
 **–** et une partie médiévale.
 
-![](/media/archive/9adb7c484446000906334d49.jpg)
+![](/media/archive/2009/9adb7c484446000906334d49.webp)
 
   
 **Power Miners**
 
 Seul stand AFOL consacré aux Power Miners, Manu proposait une nouvelle version de sa mine agrandie (et adaptée sur place à cause des tables) pour y accueillir l’ensemble des modèles de la gamme, y compris les combos. Les plus grands succès de son diorama ? Bob l’éponge et Patrick faisant des apparitions ponctuelles et les dernières nouveautés pour lesquelles le public demandait sans cesse où les trouver (visiblement pas encore sorties à ce moment là aux Pays-Bas).
 
-![](/media/archive/04e4358a1b9b312573e6b2fb.jpg)
+![](/media/archive/2009/04e4358a1b9b312573e6b2fb.webp)
 
   
 **La ville**
@@ -49,28 +49,28 @@ Pierre et Jérémy ont réalisé le diorama Ville qui était composé de sets of
 
 Jérémy a apporté quelques bâtiments modulaires (mairie du Town Plan, banque, cinéma du Town Plan),les maisons Creator, le garage, une zone plage avec le crousticrab de Bob et le mur d’escalade. Tout ceci sans oublier deux boucles de rails nous permettant de faire tourner deux trains.
 
-![](/media/archive/ecab5dde01739bdb07aad31d.jpg)
+![](/media/archive/2009/ecab5dde01739bdb07aad31d.webp)
 
 Pierre a, quant à lui, ramené trois Corner Cafe, un Green Grocer avec le Market Street et à la suite de ceci il y avait un bâtiment plus médiéval. En face, une petite place en angle, avec en mitoyen le Medieval Market réagencé... En bout du réseau, la Tour Eiffel, montée (et remontée) sur place, trônait parmi plusieurs touristes. De l’autre côté de la rue, une petite maison vivait sa vie avec son potager...
 
-![](/media/archive/527ae5f1b6fb341c81ebdcb8.jpg)
+![](/media/archive/2009/527ae5f1b6fb341c81ebdcb8.webp)
 
   
 **Le Castle**
 
 Eric a exposé une version imaginée ou inspirée de la porte noire de la trilogie du Seigneur des anneaux, présentée à Fanabriques 2009, et complétée avec un module complémentaire où l’on retrouve un autre lieu du livre : le marais des morts. Il y avait aussi deux maisons qui ont rejoint le village médiéval.
 
-![](/media/archive/e93abb5b1b40899e9d3d3e10.jpg)
+![](/media/archive/2009/e93abb5b1b40899e9d3d3e10.webp)
 
 Ensuite, Pierre nous montrait son nouveau château, Quéribus, reproduction du vrai château éponyme. Il a été achevé la semaine précédente pour l’[exposition de Montluçon](/articles/montlu-expo-2009/).
 
-![](/media/archive/81677e56e46f049808bf9fa7.jpg)
+![](/media/archive/2009/81677e56e46f049808bf9fa7.webp)
 
 Suivait le village avec plusieurs variantes colorées du marché médiéval et pour lequel Manu a ressorti ses maisons de la [Japan-Expo 2008](/articles/kultiverse-japan-expo-2008-quatre-jours-d-affluence/).
 
 Enfin, Erik a ressorti de ses cartons le château de Tonquédec, présenté au même endroit il y a six ans ! Mais il a été trop fainéant pour installer toutes ses armées et a simplement placé les orcs sur le champ de bataille devant la porte noire.
 
-![](/media/archive/455d40383ef72624035a3295.jpg)
+![](/media/archive/2009/455d40383ef72624035a3295.webp)
 
 ## Les autres stands
 
@@ -78,34 +78,34 @@ Le LEGO World, c’est aussi des rencontres et des échanges avec des membres d�
 
 Alors tout ce petit monde, ça donne forcément plein de stands. Quelques photos en vrac plutôt qu’un long discours.
 
-![](/media/archive/b8900a49d59d401ea9321b49.jpg)
+![](/media/archive/2009/b8900a49d59d401ea9321b49.webp)
 
 **Le stand BeLUG**
 
 Grand diorama Pirates et Castle.  
 Préparons les catapultes pour l’année prochaine !
 
-![](/media/archive/c1c8701ade5ce53adc937ffd.jpg)
+![](/media/archive/2009/c1c8701ade5ce53adc937ffd.webp)
 
 **Stand designers**
 
 Présentation des PowerMiners, Space Police, Bionicle, et figurines ToyStory et Prince of Persia
 
-![](/media/archive/ce8785873fa27f0a88703893.jpg)
+![](/media/archive/2009/ce8785873fa27f0a88703893.webp)
 
 **StarWars**
 
 Incontournable...
 
-![](/media/archive/36f9c185665dad5191710f6f.jpg)
+![](/media/archive/2009/36f9c185665dad5191710f6f.webp)
 
 **Diorama d’Aliencat**
 
 Sur le stand voisin au notre.
 
-![](/media/archive/1608fe4b0f6f17c4384d706c.jpg)
+![](/media/archive/2009/1608fe4b0f6f17c4384d706c.webp)
 
-![](/media/archive/6be17a499f75320711fbeb14.jpg)
+![](/media/archive/2009/6be17a499f75320711fbeb14.webp)
 
 ## Les activités
 
@@ -119,7 +119,7 @@ LEGO proposait également des sachets de briques à 3 euro : burps, panels, vit
 
 Enfin, un hall dédié à la vente regroupait de nombreux revendeurs de pièces détachées et de sets d’occasion.
 
-![](/media/archive/5d23bba1153feb5afa34f5ef.jpg)
+![](/media/archive/2009/5d23bba1153feb5afa34f5ef.webp)
 
 **Stand de vente**
 
@@ -131,7 +131,7 @@ Vendredi soir, des ventes spéciales étaient proposées à l’Intertoys (5% de
 
 Le même soir après le repas commun, était organisé un concours de construction où l’objectif était de reproduire le portrait de Jorgen Vig Knudstorp, CEO de LEGO, à partir de la [boîte 5585](http://www.brickset.com/detail/?Set=5585-1).
 
-![](/media/archive/ffda6e1546558d9f099d26dc.jpg)
+![](/media/archive/2009/ffda6e1546558d9f099d26dc.webp)
 
 Samedi soir, nous avions droit à une présentation (en néerlandais...) marketing par une représentante de LEGO Benelux.
 
@@ -149,7 +149,7 @@ Cette année, le package exposant contenait :
 
 Une loterie a désigné un gagnant parmi les participants étant restés les six jours, et c’est Manu qui repart avec le Faucon Millenium UCS !
 
-![](/media/archive/20a9e43af9525ef46cfa68d0.jpg)
+![](/media/archive/2009/20a9e43af9525ef46cfa68d0.webp)
 
 Côté achat, en plus des boîtes et quelques kilos de vrac, quelques goodies sont venus s’ajouter.
 
@@ -166,13 +166,13 @@ A retenir, plus de saucissons et de bouteilles, mais moins de petits déjeuners 
 
 Les 12 mètres cube n’ont pas été de trop, particulièrement au retour que nous savons toujours beaucoup plus chargé que l’aller, la cause aux nombreux achats.
 
-![](/media/archive/cecc825ed7613e2fe35f165a.jpg)
+![](/media/archive/2009/cecc825ed7613e2fe35f165a.webp)
 
 Sur place, nous avons profité de la navette mise à disposition matin et soir pour faire le trajet entre le hall d’exposition et le parc des chalets. L’occasion de faire plus ample connaissance avec d’autres Afols dans une promiscuité toute relative...
 
 Nous avons également choisi de prendre l’ensemble des diners sur place afin de profiter des activités proposées. Cela nous évitait également la contrainte de prendre du temps à cuisiner et nous véhiculer par nous mêmes. Et il aurait été dommage de rater le buffet à volonté (bière comprise) chez Billy’s.
 
-![](/media/archive/80987a509d6647c717ac7449.jpg)
+![](/media/archive/2009/80987a509d6647c717ac7449.webp)
 
 Côté hébergement, à six, nous occupions un chalet complet. La nuit supplémentaire est appréciable pour rentrer de jour, l’esprit à peu près reposé.
 

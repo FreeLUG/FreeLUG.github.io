@@ -18,51 +18,51 @@ Nous étions une dizaine de fanas de la brique à nous être donnés rendez-vous
 
 Nous étions installés sur 140 m² avec 6 stands.
 
-[![](/media/archive/15e14a00b614e627fe006535.jpg)](https://www.freelug.org/IMG/jpg/DSCN1512.jpg)
+[![](/media/archive/2007/15e14a00b614e627fe006535.webp)](https://www.freelug.org/IMG/jpg/DSCN1512.jpg)
 
 **Vue d’ensemble**
 
 La fraiseuse de Vauban a émerveillé petits et grands, mais ... on avait oublié les boules QUIES !
 
-[![](/media/archive/6d4c1343246783bb704f0808.jpg)](https://www.freelug.org/IMG/jpg/DSCN1487.jpg)
+[![](/media/archive/2007/6d4c1343246783bb704f0808.webp)](https://www.freelug.org/IMG/jpg/DSCN1487.jpg)
 
 **Vauban et sa fraiseuse**
 
 L’écluse de DenisL a passionné les marins d’eau douce.
 
-[![](/media/archive/c68e38ce51af6461e4d6bded.jpg)](https://www.freelug.org/IMG/jpg/DENIS2.jpg)
+[![](/media/archive/2007/c68e38ce51af6461e4d6bded.webp)](https://www.freelug.org/IMG/jpg/DENIS2.jpg)
 
 **Madame la Député semble interessée**
 
 Le Diorama de 13 mètres (DenisL, Didier M, Frogleap, Gilles, Nicolas) aux paysages variés fût très apprécié.
 
-[![](/media/archive/ebec1741dffe6364db8195fb.jpg)](https://www.freelug.org/IMG/jpg/DSCN1508.jpg)
+[![](/media/archive/2007/ebec1741dffe6364db8195fb.webp)](https://www.freelug.org/IMG/jpg/DSCN1508.jpg)
 
 **L’autoroute de Gilles**
 
-[![](/media/archive/bc9fa828bfc00b9a9a98cf69.jpg)](https://www.freelug.org/IMG/jpg/DSCN1493.jpg)
+[![](/media/archive/2007/bc9fa828bfc00b9a9a98cf69.webp)](https://www.freelug.org/IMG/jpg/DSCN1493.jpg)
 
 **La sècherie de Frogleap**
 
-[![](/media/archive/e9ee191378381d5c0a399ca9.jpg)](https://www.freelug.org/IMG/jpg/frogleap13.jpg)
+[![](/media/archive/2007/e9ee191378381d5c0a399ca9.webp)](https://www.freelug.org/IMG/jpg/frogleap13.jpg)
 
 **La montagne et le téléphérique de Nicolas**
 
 Le diorama Star Wars de Jeff et JLB plongeait les visiteurs dans ce monde trouble et futuriste si obscur.
 
-[![](/media/archive/4713bae66ad36fa903c07d9c.jpg)](https://www.freelug.org/IMG/jpg/frogleap30.jpg)
+[![](/media/archive/2007/4713bae66ad36fa903c07d9c.webp)](https://www.freelug.org/IMG/jpg/frogleap30.jpg)
 
 **Base Star Wars**
 
 La table "High Tech" avec GBB et autres attractions animées de Philo a été particulièrement assaillie.
 
-[![](/media/archive/2b54603b57b42485d1cbab80.jpg)](https://www.freelug.org/IMG/jpg/DSCN1490.jpg)
+[![](/media/archive/2007/2b54603b57b42485d1cbab80.webp)](https://www.freelug.org/IMG/jpg/DSCN1490.jpg)
 
 **Le grand bidule et l’horloge à balles**
 
 La collection, déjà imposante, de Minifigs de Pascal a suscité l’étonnement.
 
-[![](/media/archive/aa0d61b08f3269ab6c3de92b.jpg)](https://www.freelug.org/IMG/jpg/DSCN1489.jpg)
+[![](/media/archive/2007/aa0d61b08f3269ab6c3de92b.webp)](https://www.freelug.org/IMG/jpg/DSCN1489.jpg)
 
 **La collection de Minifigs**
 
@@ -82,7 +82,7 @@ _1er :_ Thomas - 9 ans et demi - Gagnant du gros lot
 
 Le gros lot a été offert par le magasin Oxybul de Ballainvilliers (91) \[Bateau Harry Potter 4768\]
 
-[![](/media/archive/af063ebf215d05b902eb9042.jpg)](https://www.freelug.org/IMG/jpg/remise_1er_prix_michel_1.jpg)
+[![](/media/archive/2007/af063ebf215d05b902eb9042.webp)](https://www.freelug.org/IMG/jpg/remise_1er_prix_michel_1.jpg)
 
 **Remise du 1er prix offert par le magasin Oxybul**
 

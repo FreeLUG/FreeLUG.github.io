@@ -26,13 +26,13 @@ _Samedi matin_
 
 Arrivée de Tony demeurant à 20 km d’ici, membre du forum SeTechnic, qui nous présentera sur 8m2 une trentaine de modèles : Model Team, Technic et éolienne Vestas.
 
-![](/media/archive/7b2d8f4603c6b51d423404ef.jpg)
+![](/media/archive/2010/7b2d8f4603c6b51d423404ef.webp)
 
 A midi, vin d’honneur au... champagne, et repas. A 14h, début du salon ; à 15h tapantes, Mr le Maire de Tinqeux visite le stand LEGO et à cette occasion, je lui ai offert, à sa grande surprise, une brique gravée TINQUEUX 2010. Même chose pour deux organisateurs très touchés par mon geste. Vers 17h30, une équipe télé locale me réclame une interwiew en long et en large. Leur question principale est : d’où vient cet intérêt de jouer aux LEGO après 20 ou 30 ans ou plus ?
 
 A 19h, les exposants quittent leur stand pour se reposer et manger, pour ma part, je suis resté et inévitablement, je suis invité pour un repas au... champagne.
 
-![](/media/archive/0fcecb52105a5d0ee23deaef.jpg)
+![](/media/archive/2010/0fcecb52105a5d0ee23deaef.webp)
 
 Après le repas, j’ai fait la maintenance de mon matériel passablement secoué par une différence de niveau entre 2 tables, ca reste correct quand même, j’en ai vu d’autres...
 

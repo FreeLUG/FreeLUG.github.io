@@ -18,7 +18,7 @@ Cette année, Médérik, Florence et moi serons rejoints par Pierre Laurenge pou
 
 Un bassin nous est accessible pour faire naviguer tout ce qui peut flotter.
 
-![](/media/archive/33bdd61cf88bdec8b5744917.jpg)
+![](/media/archive/2008/33bdd61cf88bdec8b5744917.jpg)
 
 **–** Dates d’exposition : du vendredi 31 octobre au dimanche 2 novembre 2008  
 **–** Lieu : Salle Paul Vatine, Collège de la Hève, Le Havre - Sainte Adresse (76)  

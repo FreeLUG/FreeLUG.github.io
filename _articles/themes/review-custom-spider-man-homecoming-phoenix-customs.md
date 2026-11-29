@@ -12,7 +12,7 @@ source_url: "https://www.freelug.org/spip.php?article2795"
 
 Aujourd’hui je vous propose la review d’une figurine custom du personnage de **Spider-Man Homecoming**.
 
-![](/media/archive/be59291df95d095949af6e62.png)
+![](/media/archive/2018/be59291df95d095949af6e62.png)
 
 _Phoenix_ est un créateur de custom reconnu par la communauté AFOL. Ses customs sont créés à partir de pièces officielles et sont sérigraphiées avec le même procédé que chez _LEGO_.  
 Vous pouvez retrouver ses créations sur son site _[phoenixcustombricks.com](http://www.phoenixcustombricks.com/)_.
@@ -33,37 +33,37 @@ Ce custom est inspiré du personnage de **Spider-Man**.
 > 
 > Source : _[Wikipedia](https://fr.wikipedia.org/wiki/Spider-Man)_.
 
-![](/media/archive/1bd04a04c3e61cd24304091c.jpg)
+![](/media/archive/2018/1bd04a04c3e61cd24304091c.webp)
 
 * * *
 
 Depuis le custom _[Galactic Master](/articles/review-lego-minifigure-custom-galactic-master/)_, les productions de _Phoenix_ sont emballés dans une boite en carton noire du plus bel effet.
 
-[![](/media/archive/bdeda599e97fcf76f9d758ba.jpg)](https://www.freelug.org/IMG/jpg/CustomSpiderManHC_01.jpg)
+[![](/media/archive/2018/bdeda599e97fcf76f9d758ba.webp)](https://www.freelug.org/IMG/jpg/CustomSpiderManHC_01.jpg)
 
 A l’intérieur, la figurine est protégée dans un sachet plastique, lui-même entouré de bourre en fibre.
 
-[![](/media/archive/3b061d5d10f0e25af9ae7987.jpg)](https://www.freelug.org/IMG/jpg/CustomSpiderManHC_02.jpg)
+[![](/media/archive/2018/3b061d5d10f0e25af9ae7987.webp)](https://www.freelug.org/IMG/jpg/CustomSpiderManHC_02.jpg)
 
 De face, **Spider-Man** est une réussite. La tampographie est magnifique.
 
 Dommage tout de même que _Phoenix_ n’ai pas choisi de jambes bi-injectées, au prix du custom cela aurait été bienvenu.
 
-[![](/media/archive/089bbc1bca14f47ed7bf2c73.jpg)](https://www.freelug.org/IMG/jpg/CustomSpiderManHC_03.jpg)
+[![](/media/archive/2018/089bbc1bca14f47ed7bf2c73.webp)](https://www.freelug.org/IMG/jpg/CustomSpiderManHC_03.jpg)
 
 Au dos l’impression est simple mais toujours très bien réalisée, les détails des plis de la capuche sont vraiment réalistes.
 
-[![](/media/archive/67775ece838ea626d7ed46fe.jpg)](https://www.freelug.org/IMG/jpg/CustomSpiderManHC_04.jpg)
+[![](/media/archive/2018/67775ece838ea626d7ed46fe.webp)](https://www.freelug.org/IMG/jpg/CustomSpiderManHC_04.jpg)
 
 Sur les côtés on a le droit à l’impression des cartouches de fluide servant à la fabrication de la célèbre toile de l’**Homme Araignée**.
 
-[![](/media/archive/828e4145bed62746c1453274.jpg)](https://www.freelug.org/IMG/jpg/CustomSpiderManHC_05.jpg)
+[![](/media/archive/2018/828e4145bed62746c1453274.webp)](https://www.freelug.org/IMG/jpg/CustomSpiderManHC_05.jpg)
 
-[![](/media/archive/5a7c6deba5ae9b9677e632e1.jpg)](https://www.freelug.org/IMG/jpg/CustomSpiderManHC_06.jpg)
+[![](/media/archive/2018/5a7c6deba5ae9b9677e632e1.webp)](https://www.freelug.org/IMG/jpg/CustomSpiderManHC_06.jpg)
 
 Une petite vue de trois-quart pour finir cette review.
 
-[![](/media/archive/4e635a6dd594ac9b2d95c2e9.jpg)](https://www.freelug.org/IMG/jpg/CustomSpiderManHC_07.jpg)
+[![](/media/archive/2018/4e635a6dd594ac9b2d95c2e9.webp)](https://www.freelug.org/IMG/jpg/CustomSpiderManHC_07.jpg)
 
 * * *
 

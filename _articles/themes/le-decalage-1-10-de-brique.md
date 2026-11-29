@@ -52,19 +52,19 @@ La _brique de Erling_
 
 Un schéma étant plus simple pour comprendre, en voici un :
 
-![](/media/archive/a669c5874c7bd931a676c757.jpg)
+![](/media/archive/2005/a669c5874c7bd931a676c757.webp)
 
 **Les cotes de la brique de Erling**
 
 Le _jumper_ permet de placer une brique 1x1 au milieu de 2 tenons, elle réalise ainsi un décalage de 1/2 tenon. On en déduit les côtes suivantes :
 
-![](/media/archive/1eb9c0b299753c189b3e2a93.jpg)
+![](/media/archive/2005/1eb9c0b299753c189b3e2a93.webp)
 
 **Les cotes du jumper**
 
 La _charnière_ pourrait également être remplacée par une brique Technic 2x1 avec 2 trous et 2 demi pins.
 
-![](/media/archive/225cb838c16ff6ed5db23636.jpg)
+![](/media/archive/2005/225cb838c16ff6ed5db23636.webp)
 
 **Charniere et brique Technic**
 
@@ -76,7 +76,7 @@ L’emploi de plates placées sur la tranche provoque un décalage d’un cinqui
 
 Pour obtenir un nombre pair de cinquième, il faut utiliser la brique de Erling, car comme vu ci-dessus, elle possède un retrait d’un cinquième.
 
-![](/media/archive/9c583ab216e4b95d286768b1.jpg)
+![](/media/archive/2005/9c583ab216e4b95d286768b1.webp)
 
 **Offset 1/5 horizontal**
 
@@ -84,7 +84,7 @@ Décalage horizontal impair et pair d’un cinquième de brique.
 
 Pour le décalage 1/10, c’est là que le jumper intervient. En effet, il propose un décalage d’une demi brique 1x1, c’est à dire 5/10 d’un tenon. C’est la pièce qui nous permet d’obtenir un décalage impair en dixième de tenon ! Donc, on a un décalage 1/5 (= 2/10) et un décalage 5/10 ; en combinant les deux avec un peu de gymnastique, on peut obtenir un décalage de 1/10 ou un de ses multiples.
 
-![](/media/archive/18b157b4e6aa4897174df853.jpg)
+![](/media/archive/2005/18b157b4e6aa4897174df853.webp)
 
 **Offset 1/10 horizontal**
 
@@ -94,13 +94,13 @@ Décalage horizontal en dixième de brique grâce à l’emploi du jumper.
 
 L’origine de ce travail était en fait l’étude des jambes des minifigs. En position allongée, cette pièce permet d’obtenir un trou pour tenon "en position basse" sans décalage... Illustrations :)
 
-![](/media/archive/b159186d8341bee7e2ccc017.jpg)
+![](/media/archive/2005/b159186d8341bee7e2ccc017.webp)
 
 **Les cotes des jambes**
 
 Le trou des jambes est plus bas d’un cinquieme de brique du trou de la brique de Erling ou de celui de la brique Technic qui est "en position haute"
 
-![](/media/archive/b2aeb368a8f4bdb5602e67ab.jpg)
+![](/media/archive/2005/b2aeb368a8f4bdb5602e67ab.webp)
 
 **Jambes et Erling en SNOT**
 
@@ -108,13 +108,13 @@ Si on couche la brique de Erling, les trous sont au meme niveau, mais elle depas
 
 Une autre façon d’obtenir ce décalage est l’usage d’une brique Technic (merci [Alban](https://www.freelug.org/spip.php?auteur30) pour cette remarque) mais qui présente l’inconvénient de ne plus être sur une même horizontale niveau support.
 
-![](/media/archive/2c5d4a35964e84ac3fa8a964.jpg)
+![](/media/archive/2005/2c5d4a35964e84ac3fa8a964.webp)
 
 **Solution alternative**
 
 Ainsi, en alternant brique de Erling et jambes de minifig, on obtient un décalage vertical d’un cinquième de brique.
 
-![](/media/archive/3bb588c0403319abc0ec34a0.jpg)
+![](/media/archive/2005/3bb588c0403319abc0ec34a0.webp)
 
 **Offset vertical 1/5**
 
@@ -122,7 +122,7 @@ Décalage vertical d’un cinquième de brique
 
 Tout comme pour le décalage horizontal, il suffit d’introduire des jumpers et un peu de gymnastique pour réaliser un décalage plus fin d’1/10.
 
-![](/media/archive/20d463762243f87fda6f8c25.jpg)
+![](/media/archive/2005/20d463762243f87fda6f8c25.webp)
 
 **Offset vertical 1/10**
 
@@ -132,7 +132,7 @@ Décalage vertical d’un dixième de brique.
 
 Ayant alors à ma disposition ces deux décalages, j’ai voulu les combiner. C’est ainsi qu’est né ce petit MOC qui n’est rien d’autre qu’un exercice de style.
 
-![](/media/archive/fc70addd08d76d4c29834d9e.jpg)
+![](/media/archive/2005/fc70addd08d76d4c29834d9e.webp)
 
 **Exemple avec les deux décalages**
 

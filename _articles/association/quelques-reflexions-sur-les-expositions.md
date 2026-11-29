@@ -29,7 +29,7 @@ Le seul véritable problème c’est la surface de table que nous demandons : �
 
 Afin d’obtenir "gain de cause", le mieux est de pouvoir leur présenter quelques photos d’une autre exposition pour qu’ils se rendent mieux compte de ce que nous présentons et donc que cela demande de la surface pour être attractif.
 
-![](/media/archive/6bf5e10224996de47379c6e2.jpg)
+![](/media/archive/2004/6bf5e10224996de47379c6e2.webp)
 
 **La première expo à Bourgoin Jallieux**
 
@@ -50,7 +50,7 @@ La surface de 15m2 peut être agencée de différentes façons :
 
 Mais attention, cela ne sert à rien de demander (et d’obtenir) 30m2 de table si vous ne pouvez en remplir correctement que la moitié : le résultat sera désastreux...
 
-![](/media/archive/896148ae493e805d700a7b57.jpg)
+![](/media/archive/2004/896148ae493e805d700a7b57.webp)
 
 **La table trop grande ...**
 
@@ -86,7 +86,7 @@ Au début, c’est facile vu qu’il n’y a rien ; mais plus le projet avance,
 
 Bref, c’est un rôle difficile et qui demande du temps, de la patience (et de la diplomatie) pour finaliser le plan. Mais ce travail est indispensable pour que le jour de l’exposition le montage soit rapide et le résultat spectaculaire ! :-)
 
-![](/media/archive/bba84db8ffc2d51bfeac7807.jpg)
+![](/media/archive/2004/bba84db8ffc2d51bfeac7807.webp)
 
 **Plan de table**
 
@@ -102,7 +102,7 @@ Pour plus de détails consultez l’article [Construction modulaire](/articles/c
 Mais les modules ne règlent pas tout ; car il faut qu’une fois assemblés, le résultat soit cohérent : il faut donc bien réfléchir à la concordance de la disposition des modules.  
 C’est la que le plan du layout joue pleinement son rôle de guide pour arriver à coordonner l’ensemble.
 
-![](/media/archive/77648bdeca8a7e438ec158b0.jpg)
+![](/media/archive/2004/77648bdeca8a7e438ec158b0.webp)
 
 **Expo de Bourgoin.**
 
@@ -149,7 +149,7 @@ Lorsque la table est très large (du style un carré de 5x5m est à déconseille
 Les gros modules s’installent avant les petits modules.  
 Un train monorail s’installe en dernier.
 
-![](/media/archive/11f1063152267a3f2ebdcd44.jpg)
+![](/media/archive/2004/11f1063152267a3f2ebdcd44.webp)
 
 **D’abord les rails.**
 
@@ -174,7 +174,7 @@ Par contre, si il s’agit d’un grande exposition (15, 20 m2 ou plus) et avec 
 **–** Présenter des modèles sales  
 **–** Faire et présenter des MOCs constitués de briques en mauvais état (ce qui ne veut pas dire qu’il ne faut utiliser que des briques neuves)
 
-![](/media/archive/789a282f358eef03983b3352.jpg)
+![](/media/archive/2004/789a282f358eef03983b3352.webp)
 
 **En guise de conclusion**
 

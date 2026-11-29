@@ -32,13 +32,13 @@ Passionné d’astronautique, je ne pouvais manquer le rendez-vous orbital de no
 
 Colorée, originale, fun à souhait... Elle est absolument magnifique ! Un travail artistique de haute volée, dans la continuité de la première collection dont était issu le [set 3825](/articles/set-3825-le-crabe-croustillant-the-krusty-krab/). Je vais finir par désespérer de retrouver ce zeste de folie au sein d’autres collections...
 
-![](/media/archive/bf6511ba4ee2ce2bc90b558a.jpg)
+![](/media/archive/2008/bf6511ba4ee2ce2bc90b558a.webp)
 
 **Le recto de la boîte**
 
 Le verso, tout aussi inspiré, détaille le contenu du set et ses diverses fonctionnalités. Parfait !
 
-![](/media/archive/c034b32cad8002dc40cadb62.jpg)
+![](/media/archive/2008/c034b32cad8002dc40cadb62.webp)
 
 **... et son verso**
 
@@ -48,7 +48,7 @@ Je ne suis pas un collectionneur orthodoxe, et j’attache en général peu d’
 
 L’ouverture révèle trois sachets numérotés, une pièce en vrac, une planchette d’autocollants et la notice.
 
-![](/media/archive/84b8b6e538f104147107d9d8.jpg)
+![](/media/archive/2008/84b8b6e538f104147107d9d8.webp)
 
 **Le contenu de la boîte**
 
@@ -62,7 +62,7 @@ Il s’articule autour de grandes étapes : minifigs, décor, engins et accesso
 
 Elles sont au nombre de trois : Bob et deux de ses compères Patrick et Sandy. Scaphandre coordonné de rigueur pour tout le monde ! J’adore !
 
-![](/media/archive/be2bdd44c9e07937d204295e.jpg)
+![](/media/archive/2008/be2bdd44c9e07937d204295e.webp)
 
 **Bob et ses acolytes**
 
@@ -70,7 +70,7 @@ Elles sont au nombre de trois : Bob et deux de ses compères Patrick et Sandy. 
 
 En quelques briques, il symbolise le fond marin extra-terrestre. Le drapeau de nos conquérants de l’absurde planté entre les algues m’a bien fait rire ! Les toques de cuisinier translucides en guise de méduses également.
 
-![](/media/archive/e7b25774eb1580a64f1070f6.jpg)
+![](/media/archive/2008/e7b25774eb1580a64f1070f6.webp)
 
 **Un petit pas pour Bob, un bond de géant pour les glands !**
 
@@ -78,7 +78,7 @@ En quelques briques, il symbolise le fond marin extra-terrestre. Le drapeau de n
 
 Exit le rouge flamboyant des rampes d’acier de Cap Canaveral... Nous avons droit ici à une subtile combinaison de planches et de clous, dans le plus pur style ponton maritime ! Avec une fonction ascenseur aïe ouille bing plok loin de décourager nos trois loustics.
 
-![](/media/archive/d1f1a88384f0402ef91324a7.jpg)
+![](/media/archive/2008/d1f1a88384f0402ef91324a7.webp)
 
 **La rampe de lancement avec ascenseur éjecteur !**
 
@@ -86,7 +86,7 @@ Exit le rouge flamboyant des rampes d’acier de Cap Canaveral... Nous avons dro
 
 C’est un gros quad reprenant les trains roulants bien connus de véhicules espace du passé. Une remorque aquarium permettant de stoker les méduses collectées lors de la sortie extra-véhiculaire complète le tout.
 
-![](/media/archive/edf7efb98bbad6c6ca9f334f.jpg)
+![](/media/archive/2008/edf7efb98bbad6c6ca9f334f.webp)
 
 **Un rover sous-marin d’inspiration lunaire**
 
@@ -96,7 +96,7 @@ Ah ! La fusée... Hummm !
 
 Le design de notre lanceur interplanétaire est typique de l’univers cartoon, avec de grands empennages arrondis. Il comprend deux étages constitués de panneaux courbes 4x4x6.
 
-![](/media/archive/85bec39881ab50a61c941b49.jpg)
+![](/media/archive/2008/85bec39881ab50a61c941b49.webp)
 
 **La fusée achevée...**
 
@@ -104,11 +104,11 @@ Le volume intérieur ainsi crée est parfaitement adapté à l’échelle de nos
 
 Les entrailles de la bête sont garnies de postes de commande et de racks d’outillage. Il y a de la place pour tous mais pas pour tout... Où vais-je donc garer le rover ?! A moins que ce ne soit un modèle lyophilisé à réhydrater sur place ;-)
 
-![](/media/archive/12dd06b02a536fcd03a26987.jpg)
+![](/media/archive/2008/12dd06b02a536fcd03a26987.webp)
 
 **... recèle bien des trésors**
 
-![](/media/archive/dbde7aa7be615b4c89abec0c.jpg)
+![](/media/archive/2008/dbde7aa7be615b4c89abec0c.webp)
 
 **Propulsion par hélice !**
 
@@ -118,11 +118,11 @@ Je ne déplore pas cette fois l’abondance d’autocollants qui étaient, au vu
 
 Je vous laisse admirer quelques vues de ce bel ensemble.
 
-![](/media/archive/a63ade88917a58f1b8a2aca3.jpg)
+![](/media/archive/2008/a63ade88917a58f1b8a2aca3.webp)
 
 **Vue d’ensemble du set**
 
-![](/media/archive/be6bb1bfe1713ea5634be092.jpg)
+![](/media/archive/2008/be6bb1bfe1713ea5634be092.webp)
 
 **Quelques vues rapprochées**
 

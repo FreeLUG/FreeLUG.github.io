@@ -13,7 +13,7 @@ source_url: "https://www.freelug.org/spip.php?article2884"
 
 Compte-rendu de ce week-end au milieu des fous de science-fiction en tout genre qui a eu lieu les 12 et 13 mai 2018.
 
-[![](/media/archive/286082b400156059ada3318a.jpg)](https://www.freelug.org/IMG/jpg/photo_58_.jpg)
+[![](/media/archive/2018/286082b400156059ada3318a.webp)](https://www.freelug.org/IMG/jpg/photo_58_.jpg)
 
 Et voilà, nous arrivons à la vingtième édition de cette magnifique convention, qui grandit d’année en année, en fréquentation et en surface d’exposition. Nous étions 5 exposants de l’association. Sur le week-end la convention a accueilli entre 13000 et 15000 visiteurs. L’entrée est gratuite, il est très difficile de compter correctement.
 
@@ -29,7 +29,7 @@ Encore un très bon cru que cette exposition. Il ne reste plus qu’à préparer
 
 Une photo de mon diorama :
 
-[![](/media/archive/8d2085191553a9cde638f08e.jpg)](https://www.freelug.org/IMG/jpg/photo_10_-2.jpg)
+[![](/media/archive/2018/8d2085191553a9cde638f08e.webp)](https://www.freelug.org/IMG/jpg/photo_10_-2.jpg)
 
 Ma galerie :  
 [Conventions SW et SF 2018](https://photos.freelug.org/main.php/v/JAC/Exposition/2018/generationSW/)
@@ -38,7 +38,7 @@ Jac
 
 * * *
 
-[![](/media/archive/90f0b6a9120bb17fae731342.jpg)](https://www.freelug.org/IMG/jpg/photo_48_.jpg)
+[![](/media/archive/2018/90f0b6a9120bb17fae731342.webp)](https://www.freelug.org/IMG/jpg/photo_48_.jpg)
 
 M’étant inscrit un peu au dernier moment (à l’AG pour tout dire), mon diorama de Mos Eisley n’est pas aussi abouti qu’il aurait pu l’être.
 
@@ -50,7 +50,7 @@ Laurent
 
 * * *
 
-[![](/media/archive/e481262d01be5e856e9f2662.jpg)](https://www.freelug.org/IMG/jpg/photo_56_.jpg)
+[![](/media/archive/2018/e481262d01be5e856e9f2662.webp)](https://www.freelug.org/IMG/jpg/photo_56_.jpg)
 
 Une troisième année à Génération Star Wars et l’occasion de sortir mon Porg. C’était aussi l’occasion de rencontrer Laurent et de revoir Jac, Pierre et Dimitri !
 
@@ -64,7 +64,7 @@ Jac pour _Pierre_
 
 * * *
 
-[![](/media/archive/fd8c659c03edff64c1a77502.jpg)](https://www.freelug.org/IMG/jpg/photo_55_.jpg)
+[![](/media/archive/2018/fd8c659c03edff64c1a77502.webp)](https://www.freelug.org/IMG/jpg/photo_55_.jpg)
 
 Cette première participation à la convention Star Wars et science-fiction de Cusset m’a vraiment plu. J’y reviendrai avec plaisir l’année prochaine.
 

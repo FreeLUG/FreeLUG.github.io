@@ -15,7 +15,7 @@ BrickJournal s’en est allé en France à la rencontre d’un constructeur à l
 
 Alban est à la fois un fan de LEGO® et de Star Wars (SW). Rien de bien original jusque là. Mais il réalise aussi des BrickFilms [^1] et celà l’a tout naturellement conduit à se lancer dans le projet "LEGO Star Wars" (LSW).
 
-![](/media/archive/1fd06ad5a63693ff96abaf15.jpg)
+![](/media/archive/2006/1fd06ad5a63693ff96abaf15.webp)
 
 **BrickJournal** : Bonjour Alban. Tout d’abord, pourrais-tu présenter "banban" à nos lecteurs ?
 
@@ -39,7 +39,7 @@ Alban est à la fois un fan de LEGO® et de Star Wars (SW). Rien de bien origina
 
 C’est un logiciel qui vous permet de gérer votre webcam pour faire des film image par image avec des fonctions spéciales comme la "pelure d’oignon". La pelure d’oignon permet de voir l’image en cours en transparence avec la précedente ce qui permet de mieux contrôler la fluidité de l’animation.
 
-![](/media/archive/cbf0b3f2f27cedb6b9f40f62.jpg)
+![](/media/archive/2006/cbf0b3f2f27cedb6b9f40f62.webp)
 
 **BJ** : Pour un tel projet, tu dois avoir beaucoup de briques pour pouvoir reconstituer toutes ces scènes.
 
@@ -55,7 +55,7 @@ C’est un logiciel qui vous permet de gérer votre webcam pour faire des film i
 
 Pour les modèles (vaisseaux et décors), je n’utilise pas les modèles officiels car ils sont trop petits (comme le faucon millénium), ou pas assez détaillés. Pour ce projet, une part du plaisir s’ancre dans la création, pas uniquement dans les prises de vue.
 
-![](/media/archive/b423121667279db8fdb07657.jpg)
+![](/media/archive/2006/b423121667279db8fdb07657.webp)
 
 Mais en général, je ne construit pas le décor en entier. Je travaille comme un décorateur dans l’industrie du cinéma. Je construit uniquement les parties visibles à l’écran. Pour les véhicules, je construit une version pour le tournage en extérieur (sans les détails intérieurs) et une autre version complètement différente pour les plans d’intérieurs, parce que c’est plus simple pour filmer.
 

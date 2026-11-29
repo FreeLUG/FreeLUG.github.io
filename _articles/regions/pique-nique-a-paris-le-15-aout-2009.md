@@ -29,6 +29,6 @@ Pour accéder au parc :
 
 Nous en profiterons pour nous essayer au Minotaurus.
 
-![](/media/archive/edd558f5737011d91651b0aa.jpg)
+![](/media/archive/2009/edd558f5737011d91651b0aa.webp)
 
 Bien sûr, si la météo ne nous est pas profitable, le pique-nique serait annulé.

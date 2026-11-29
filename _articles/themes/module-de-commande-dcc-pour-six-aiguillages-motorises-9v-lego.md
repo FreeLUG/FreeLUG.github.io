@@ -22,55 +22,55 @@ Ce choix n’a pas été simple et je dois bien dire que c’est ce qui m’a re
 
 Pour rester fidèle à la jouabilité LEGO et accessible au néophyte, j’ai décidé de retirer le circuit LS150 du boitier en plastique léger fourni par Lenz et de lui fabriquer un boitier en briques LEGO avec des connexions électriques LEGO, ce qui le rend très robuste à l’usage et discret dans une ville LEGO. Nous allons voir ensemble comment intégrer tout cela.
 
-![](/media/archive/5e039a933cd499c02439bbd3.jpg)
+![](/media/archive/2007/5e039a933cd499c02439bbd3.webp)
 
 **Sortir le circuit LS150 de son boitier plastique**
 
 Commencez par vous procurer les briques nécessaires et dont la liste figure dans le fichier MLCAD ci-joint. Les étapes d’assemblage y sont précisées. C’est un assemblage très simple. N’appelons pas ça un MOC :) Si vous n’utilisez pas MLCAD, [voici des instructions de montage imprimables](https://chezfilou.pagesperso-orange.fr/montages-lego/BoitierLS150/BoitierLS150.htm).
 
-[![](/media/archive/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/BoitierLS150.ldr.zip "Zip - 538 octets")
+[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/BoitierLS150.ldr.zip "Zip - 538 octets")
 
 **Modèle de boitier en LEGO**
 
 La [notice du décodeur LS150](http://www.lenz.com/manuals/accessorydecoders/LS150.pdf) explique très clairement pourquoi et comment rajouter deux diodes 1N4001 aux sorties en courant alternatif pour obtenir du courant continu à inversion de polarité suivant l’inversion de commande. Comme le DCC marche à base de 18V alternatif, après redressement en demi-alternance on obtient du 9V mono-alternance qui est assimilable à du 9V continu pour notre application. Le tour est joué, le moteur LEGO ne sera pas en surtension et changera de sens avec l’inversion de commande.
 
-![](/media/archive/5862232b81f1d4db859a72eb.jpg)
+![](/media/archive/2007/5862232b81f1d4db859a72eb.webp)
 
 **Souder les diodes 1N4001 aux sorties du LS150**
 
 C’est vrai il faut jouer un peu du fer à souder (attention, ce n’est pas pour les enfants parce que ça brûle), mais le DCC se mérite un peu quand même. J’ai choisi de souder les diodes sur le circuit et de ne pas les visser dans les borniers pour une raison de fiabilité du contact électrique et aussi pour le fait que je n’ai pas l’intention de réutiliser ce LS150 pour autre chose en modélisme.
 
-![](/media/archive/19b17b9f013ebe2e770209a9.jpg)
+![](/media/archive/2007/19b17b9f013ebe2e770209a9.webp)
 
 **Souder les fils de sortie**
 
 Ensuite il faut souder des fils entre la sortie du décodeur LS150 et les briques électriques qui serviront de connecteur sur le boitier terminé.
 
-![](/media/archive/0d403c2798979623a8696240.jpg)
+![](/media/archive/2007/0d403c2798979623a8696240.webp)
 
 **souder les fils sur les briques de sortie**
 
 L’opération répétée six fois, pour chaque voie de sortie, vous obtenez alors un circuit LS150 équipé pour le LEGO. Ajoutez deux fils, l’un pour le signal DCC (prise noire), qui se prend sur la voie de train, et l’autre pour le 18V alternatif de commande des aiguillages (prise jaune). C’est pour ça que je l’ai mise en jaune, pour ne pas confondre avec le 9V classique.
 
-![](/media/archive/f7cd2b58dd0c0787f85013f8.jpg)
+![](/media/archive/2007/f7cd2b58dd0c0787f85013f8.webp)
 
 **Le circuit assemblé avec tous ses fils**
 
 Il suffit alors de placer le circuit dans son boitier en LEGO, en positionnant bien les briques électriques blanches dans l’ordre des numéros de voie, ce sera plus facile à l’usage... Quelques étiquettes faciliteront le repérage des six voies (sur l’exemple photographié 13 à 18) et des deux entrées électriques (DCC pour le... DCC et VA pour le 18 Volt Alternatif).
 
-![](/media/archive/d0896cda9e6573613837f4cd.jpg)
+![](/media/archive/2007/d0896cda9e6573613837f4cd.webp)
 
 **Le LS150 dans son boitier LEGO**
 
 Le module est terminé. Il est en place dans son boitier qui reste entièrement démontable. En observant le fichier MLCAD, vous remarquerez que sur les côtés du boitier sont placées des briques-à-trous Technic offrant deux avantages : une ventilation passive du circuit (ça ne chauffe vraiment pas beaucoup, mais c’est quand même électrique) et la possibilité d’assembler plusieurs boitiers côte-à-côte à l’aide de chevilles Technic noires.
 
-![](/media/archive/400f67ad61fff2c593cbd4d4.jpg)
+![](/media/archive/2007/400f67ad61fff2c593cbd4d4.webp)
 
 **Voilà l’ensemble terminé et assemblé**
 
 En pratique, j’ai réglé la durée d’impulsion à 0.1s (voir la notice du LS150). On pourrait augmenter cette valeur si on utilise des moteurs très lents avec démultiplication pour actionner les aiguillages. Pour terminer, sachez que ce module LS150, permet aussi le pilotage des aiguillages à partir d’un ordinateur moyennant une interface PC-DCC et fera l’objet d’un prochain article.
 
-![](/media/archive/8a62fa4ea3f6afe08783706e.jpg)
+![](/media/archive/2007/8a62fa4ea3f6afe08783706e.webp)
 
 **Un boitier contenant un LS150 en situation de jeu**
 

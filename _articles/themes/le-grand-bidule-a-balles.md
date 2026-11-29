@@ -15,7 +15,7 @@ Ce document est une traduction/adaptation de "[The Great Ball Contraption](http:
 
 "Il peut être vraiment simple, ou aussi diaboliquement complexe que le temps le permet !"
 
-![](/media/archive/c67cab2cb9c13045ef4cfea8.jpg)
+![](/media/archive/2005/c67cab2cb9c13045ef4cfea8.webp)
 
 ## Principe :
 
@@ -29,7 +29,7 @@ FreeLUG prévoit d’assembler un Grand Bidule à Balles lors de l’exposition 
 
 Ce concept est né du "[Passage de balles de Ping Pong](http://www.teamhassenplug.org/pingpong.htm)" au sein du Lafayette LEGO Robotics Club (LafLRC), combiné à l’" [Usine à caisses du SMART](http://news.lugnet.com/org/us/smart/?n=303)" (Seattle Mindstorms And Robotics Techies) pour devenir le **Grand Bidule à Balles**.
 
-![](/media/archive/4406238942204e5573acff22.jpg)
+![](/media/archive/2005/4406238942204e5573acff22.webp)
 
 Le but est de faire passer des [ballons de football LEGO](http://www.peeron.com/inv/parts/x45px1) d’un module au suivant (les [ballons de basket](http://www.peeron.com/inv/parts/x493px1) conviennent également). Chaque module peut être aussi simple ou aussi complexe que le souhaite son constructeur.
 
@@ -39,7 +39,7 @@ Le but est de faire passer des [ballons de football LEGO](http://www.peeron.com/
 
 **Disposition standard d’un module**
 
-![](/media/archive/76c66adfafa2201ce7adabc9.gif)
+![](/media/archive/2005/76c66adfafa2201ce7adabc9.gif)
 
 1.  Chaque module possède un panier d’entrée, et transporte les balles jusqu’au panier d’entrée du module suivant, qui doit être aligné. [Voici](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=88862) quelques exemples de disposition de modules. Attention, les dimensions de ces exemples ne sont pas correctes !
 2.  Le [panier d’entrée](http://www.brickshelf.com/cgi-bin/gallery.cgi?i=813223) mesure 10 tenons par 10 tenons (dimensions extérieures) avec une ouverture de 8x8, et une hauteur de 10 briques.

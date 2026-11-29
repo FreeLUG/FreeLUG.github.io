@@ -15,7 +15,7 @@ source_url: "https://www.freelug.org/spip.php?article2921"
 
 J’exposais une ville avec des trains ainsi que des robots Mindstorms et Boost, un circuit DUPLO. Le train de Noël et le nouveau train jaune ont tourné sur la ville. J’ai montré le robot "éviteur d’obstacle" avec les capteurs ultrason : deux d’entre eux détectaient des objets et faisaient faire différentes actions.
 
-![](/media/archive/f1bbfb16f02f47fb8a9205c6.jpg)
+![](/media/archive/2019/f1bbfb16f02f47fb8a9205c6.webp)
 
 Roger exposait une ville avec les trains, Technic, City
 

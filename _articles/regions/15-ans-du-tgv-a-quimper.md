@@ -24,13 +24,13 @@ Il a fallu effectivement prendre le train en marche, car tout s’est déroulé 
 
 Parfaitement organisée par l’équipe régionale de la SNCF, qui nous avais contacté il y a quelques mois, nous nous sommes retrouvés ce vendredi matin avec une table dressée dans le hall de la gare pour que Jean-Marc et Ronan nous dresse un petit réseau 9V et une tente à l’extérieur pour mettre en oeuvre 3 tables avec des briques de vrac pour occuper les enfants.
 
-![](/media/archive/1192a6b0c589562de6ad5698.jpg)
+![](/media/archive/2007/1192a6b0c589562de6ad5698.webp)
 
 **Le TGV... ...Duplex**
 
 Jean-Marc avait réalisé pour l’occasion un TGV, Duplex précisait-il, que nous avons pu en avant première faire arriver en gare de Quimper. En effet grâce à l’équipe SNCF, j’ai pu récupérer quelques photos qui m’ont permis de réaliser pour l’occasion une reproduction en LEGO de la gare de Quimper.
 
-![](/media/archive/0fec2379ad5fd83e2bf2ed5c.jpg)
+![](/media/archive/2007/0fec2379ad5fd83e2bf2ed5c.webp)
 
 **La Gare de Quimper**
 
@@ -48,7 +48,7 @@ Avec l’aide de notre ami Didier (qdm) qui a supervisé les relations avec la S
 **–** Un réseau ferroviaire avec deux circuits sur 6.40 m2 à l’intérieur de la gare (Ronan, Marine et moi-même) (voir photos).  
 **–** Didier et ses briques en vrac, sous son barnum de 40m2 pour l’animation avec les enfants.
 
-![](/media/archive/9813fdfa6e0edca4e06a1c7c.jpg)
+![](/media/archive/2007/9813fdfa6e0edca4e06a1c7c.webp)
 
 **Atelier pour petits et grands**
 
@@ -58,7 +58,7 @@ La SNCF nous a "habillé", non pas en Christian LACROIX, mais, avec un superbe s
 
 Nous espérons que la SNCF renouvellera ce genre de manifestation en Bretagne pour fêter le TGV, tellement les cheminots et cheminotes (elles étaient belles !!!!!) ont été conquis(es) par les petites briques.
 
-![](/media/archive/db77ec965179faef8789a1b8.jpg)
+![](/media/archive/2007/db77ec965179faef8789a1b8.webp)
 
 **Buffet de la gare**
 

@@ -24,13 +24,13 @@ Pour rappel, le modèle de "série" (réf [3221](http://www.brickset.com/detail/
 
 La face avant représente la scène d’une livraison avec le camion, le magasin, les quelques jouets et les trois minifigs. La face arrière montre l’intérieur du magasin, l’arrière et le coté du camion et quelques boîtes aéroport.
 
-![](/media/archive/4c9ce6d06a079d5525143fb4.jpg)
+![](/media/archive/2010/4c9ce6d06a079d5525143fb4.webp)
 
 ## Le contenu
 
 La boîte est composée de 4 sachets et 2 notices, 2 plaques (6x16), une plaque de base (8x16) et une planche d’autocollants.
 
-![](/media/archive/50415d8ab3d4ca5fa7a98a17.jpg)
+![](/media/archive/2010/50415d8ab3d4ca5fa7a98a17.webp)
 
 Le montage s’effectue en trois grandes étapes :  
 **–** Le tracteur (2 sachets, notice 1)  
@@ -39,7 +39,7 @@ Le montage s’effectue en trois grandes étapes :
 
 ## Montage du tracteur
 
-![](/media/archive/0565a827ddbd67f057495a3e.jpg)
+![](/media/archive/2010/0565a827ddbd67f057495a3e.webp)
 
 Le montage du tracteur se fait en 2 parties :  
 **–** Le châssis (sachet 1)  
@@ -49,13 +49,13 @@ Le montage du tracteur commence par le montage de la minifig du chauffeur.
 
 Après quelques étapes, on se fait rapidement une idée sur la taille de l’engin.
 
-![](/media/archive/b605b6930bc73bf5f9fd1ad6.jpg)
+![](/media/archive/2010/b605b6930bc73bf5f9fd1ad6.webp)
 
 A noter la présence de 2 plates 2x6 avec trous, assez rare sur un set City.
 
 Remarque : les clignotants de couleur orange sont plus foncés que dans les autres sets et que ceux de la remorque.
 
-![](/media/archive/8d1847ad0c1f9a78732ed9de.jpg)
+![](/media/archive/2010/8d1847ad0c1f9a78732ed9de.webp)
 
 En haut :  
 **–** Plate 1x1 orange (TrDkOrange) du set 7848.
@@ -65,7 +65,7 @@ En bas :
 
 L’étape 18 comporte 7 sous étapes pour construire les pontons latéraux. La particularité est que la notice propose de monter les deux pontons de façon identique (X2), ce qui provoque une dissymétrie une fois placés sur le châssis. J’ai directement modifié le montage pour retrouver cette symétrie.
 
-![](/media/archive/b605b6930bc73bf5f9fd1ad6.jpg)
+![](/media/archive/2010/b605b6930bc73bf5f9fd1ad6.webp)
 
 Après l’étape 18 le châssis est terminé, on passe donc au montage de la cabine. Celle-ci bien que simple de conception est plutôt bien agencée :  
 **–** Poste de pilotage  
@@ -73,9 +73,9 @@ Après l’étape 18 le châssis est terminé, on passe donc au montage de la ca
 **–** Couchette  
 **–** Télévision
 
-![](/media/archive/cd757f23858a8fe8784900c4.jpg)
+![](/media/archive/2010/cd757f23858a8fe8784900c4.webp)
 
-![](/media/archive/5c0829ee7d71cc88f3245972.jpg)
+![](/media/archive/2010/5c0829ee7d71cc88f3245972.webp)
 
 A noter que les fenêtres et les cotés de la cabine utilisent des panels 2x1x2 différents de par le passé. En effet, les vitres ne sont plus affleurantes, elles sont plus grandes et un rebord est présent sur les cotés du panel.
 
@@ -83,11 +83,11 @@ Les panels bleus sont les modèles actuels, et les blancs, les anciens modèles
 
 Outre par les portes, un accès rapide à la cabine est facilité par le toit qui est articulé sur toute la longueur.
 
-![](/media/archive/381b7e1b1f282c1550a6cbf6.jpg)
+![](/media/archive/2010/381b7e1b1f282c1550a6cbf6.webp)
 
 Voila pour le tracteur :
 
-![](/media/archive/6c96d54d9e3d928a2e4fc1de.jpg)
+![](/media/archive/2010/6c96d54d9e3d928a2e4fc1de.webp)
 
 **Voila pour le tracteur :**
 
@@ -101,7 +101,7 @@ La remorque est de conception relativement simple :
 
 Des traverses en 2x6 plates viennent renforcer la structure.
 
-![](/media/archive/5e93057e4f21630666dda019.jpg)
+![](/media/archive/2010/5e93057e4f21630666dda019.webp)
 
 La remorque est couverte par un toit bleu en 6x10 plate.
 
@@ -109,7 +109,7 @@ Bien que les panels soient creux, la largeur maxi pour le chargement sera de 4 t
 
 Sous la remorque, il y a le système d’accroche, les patins pour pouvoir dételer et le train arrière.
 
-![](/media/archive/f968f795aefb8da7eb77b6ee.jpg)
+![](/media/archive/2010/f968f795aefb8da7eb77b6ee.webp)
 
   
 — Système d’arroche et patin pliant
@@ -118,7 +118,7 @@ Sous la remorque, il y a le système d’accroche, les patins pour pouvoir déte
 
 Il ne reste plus qu’à atteler la remorque sur le tracteur.
 
-![](/media/archive/d217a34605c29e5cf47be0ba.jpg)
+![](/media/archive/2010/d217a34605c29e5cf47be0ba.webp)
 
 _Nota : sur la photo ci-dessus, les autocollants ont été ajoutés par photomontage_
 
@@ -126,7 +126,7 @@ _Nota : sur la photo ci-dessus, les autocollants ont été ajoutés par photomo
 
 Le magasin, particularité de ce set par rapport au set 3221, représente un Toys’R’us. Il est assez simple mais s’intègre parfaitement aux autres sets City actuel (même format).
 
-![](/media/archive/1ad23ca0574a2885cc18af02.jpg)
+![](/media/archive/2010/1ad23ca0574a2885cc18af02.webp)
 
 Il est composé de :  
 **–** 1 panel blanc avec 2 grilles bleues par coté  
@@ -134,7 +134,7 @@ Il est composé de :
 **–** 2 présentoirs, un tonneau et une caisse à l’intérieur  
 **–** 2 minifigs (une vendeuse et un enfant)
 
-![](/media/archive/eb9a79c99751597685a2f6a6.jpg)
+![](/media/archive/2010/eb9a79c99751597685a2f6a6.webp)
 
 Présentoir LEGO :  
 **–** la caisse  
@@ -146,7 +146,7 @@ Présentoir LEGO :
 Présentoir jouet :  
 **–** une voiture RC et un aéroglisseur
 
-![](/media/archive/b177af21029c4b18c5b76fb4.jpg)
+![](/media/archive/2010/b177af21029c4b18c5b76fb4.webp)
 
 _Nota : sur la photo ci-dessus, les autocollants ont été ajoutés par photomontage_
 
@@ -154,7 +154,7 @@ _Nota : sur la photo ci-dessus, les autocollants ont été ajoutés par photomo
 
 _Nota : sur la photo ci-dessous, les autocollants ont été ajoutés par photomontage_
 
-![](/media/archive/8a94d5ba3bc03d943f419d65.jpg)
+![](/media/archive/2010/8a94d5ba3bc03d943f419d65.webp)
 
 Le camion est sympa à monter, la cabine est bien détaillée, le magasin bien que petit est complet (différents jouets, boîtes LEGO, présentoirs...).
 
@@ -168,7 +168,7 @@ J’ai cependant quatre petites remarques :
 
 Les pièces en plus dans le set :
 
-![](/media/archive/4e9ead4bebfd8af0027d8296.jpg)
+![](/media/archive/2010/4e9ead4bebfd8af0027d8296.webp)
 
   
 **–** 2 plates rondes noires  
@@ -182,6 +182,6 @@ Les pièces en plus dans le set :
 
 La planche d’autocollant :
 
-[![](/media/archive/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/autocollant.zip "Zip - 2.7 Mio")
+[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/autocollant.zip "Zip - 2.7 Mio")
 
 **La planche d’autocollant**

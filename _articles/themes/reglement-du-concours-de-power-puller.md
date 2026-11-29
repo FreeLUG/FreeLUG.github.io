@@ -52,12 +52,12 @@ Voir [annexe 1](#Annexe1)
 
 **–** Technic Bionicle Toa Hordika Lower Leg Section with Two Ball Joints (50920) [http://www.peeron.com/inv/parts/50920](http://www.peeron.com/inv/parts/50920)
 
-![](/media/archive/ff5e4efc299578303d25eecc.jpg)
+![](/media/archive/2005/ff5e4efc299578303d25eecc.webp)
 
   
 **–** Technic Connector 2 x 3 with Ball Socket’ (32174) [http://www.peeron.com/inv/parts/32174](http://www.peeron.com/inv/parts/32174)
 
-![](/media/archive/78805a0f3595a32dae6e6285.jpg)
+![](/media/archive/2005/78805a0f3595a32dae6e6285.webp)
 
 **6 - Remorque :**
 
@@ -172,7 +172,7 @@ Voir [l’annexe 3](#Annexe3) pour le programme du RCX, et [l’annexe 2](#Annex
 **–** Il peut être vertical ou horizontal, dans ce dernier cas portez l’espace à 3 studs ;  
 **–** Le connecteur rouge fait parti de la remorque.
 
-![](/media/archive/e7a59241fcbbe36561d54193.jpg)
+![](/media/archive/2005/e7a59241fcbbe36561d54193.jpg)
 
 **2 - CHAINE CINEMATIQUE**
 {: #Annexe2}
@@ -195,7 +195,7 @@ Résultat :
 
 Le RCX comptera 1000 tops et coupera le courant ou coupera le courant au bout d’une minute.
 
-![](/media/archive/eee2d26237f1cef2ae349c40.jpg)
+![](/media/archive/2005/eee2d26237f1cef2ae349c40.webp)
 
 **3 - Programme**
 {: #Annexe3}
@@ -246,12 +246,12 @@ task parcour ()
 **4 - REMORQUE (PRINCIPE)**
 {: #Annexe4}
 
-![](/media/archive/1c1a0ab1599588489e20da93.jpg)
+![](/media/archive/2005/1c1a0ab1599588489e20da93.webp)
 
   
 **–** Le fichier MLcad correspondant
 
-[![](/media/archive/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/remorque.ldr.zip "Zip - 1.2 kio")
+[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/remorque.ldr.zip "Zip - 1.2 kio")
 
 **fichier MLcad de la remorque**
 

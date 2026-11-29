@@ -14,7 +14,7 @@ source_url: "https://www.freelug.org/spip.php?article857"
 
 JOE, comme [son cousin Alfred](/articles/alfred/), est à mi-chemin entre le Maxifig et le Minifig. Si Alfred est né lors d’un week-end au bord d’une piscine, JOE est né d’abord sur une page d’un carnet de croquis avant de prendre forme au moment où Pierrick écrivait son article.
 
-![](/media/archive/0c182890101e01c360710473.jpg)
+![](/media/archive/2009/0c182890101e01c360710473.webp)
 
 **Croquis de JOE**
 
@@ -22,13 +22,13 @@ JOE, comme [son cousin Alfred](/articles/alfred/), est à mi-chemin entre le Max
 
 Mais revenons au point de départ : l’idée d’imaginer JOE... Elle ne provient pas de la vision des maxi-minifigs comparables mais d’une image vue sur Brickshelf de nos amis de LowLUG. Celle de leur logo réalisé en petites briques.
 
-![](/media/archive/1db856e8c4dd416e539a4c83.jpg)
+![](/media/archive/2009/1db856e8c4dd416e539a4c83.webp)
 
 **LOGO de LowLUG**
 
 Ce qui est intéressant dans cette réalisation est l’échelle utilisée. Concevoir des pièces LEGO en LEGO à l’échelle 3/1.
 
-![](/media/archive/6151bd026dc5a491895afad9.jpg)
+![](/media/archive/2009/6151bd026dc5a491895afad9.webp)
 
 **Bricks LEGO à l’échelle 3/1**
 
@@ -40,26 +40,26 @@ Et très vite en imaginant comment réaliser une brique ronde 1x1 à l’échell
 
 La règle de calcul étant simple, on multiplie tout par 3, j’ai commencé par mesurer un minifig en m’aidant de cette représentation.
 
-![](/media/archive/926b48d5f21e34bc09b99ea6.jpg)
+![](/media/archive/2009/926b48d5f21e34bc09b99ea6.webp)
 
 **Dimensions Minifig**
 
 Puis reportant les mesures sur le papier petits carreaux, j’ai esquissé la tête puis les mains, et très vite ont suivi les jambes, le torse puis les bras... Dans la foulée, il a fallu vérifier "en vrai" les assemblages et en une soirée, croquis à l’appui, le prototype de "_JOE 001_" est né.
 
-![](/media/archive/5f256fd7a4353d55a74df8bf.jpg)
+![](/media/archive/2009/5f256fd7a4353d55a74df8bf.webp)
 
 **Proto JOE 001**
 
 Moins d’une semaine s’est écoulée entre le premier trait de crayon et le prototype dans le creux de la main...  
 Mais quelque chose me chiffonnait : l’articulation des jambes, JOE pouvait uniquement être debout ou assis ! Il ne pouvait pas marcher.
 
-![](/media/archive/51002dffc0fff5baff9e76e5.jpg)
+![](/media/archive/2009/51002dffc0fff5baff9e76e5.webp)
 
 **Proto JOE 001 Debout / Assis**
 
 C’est alors que j’ai repensé à l’articulation utilisée dans le [ATAT Star Wars](http://www.peeron.com/inv/sets/4483-1). De nouveau, crayon en main, il a fallu introduire [ces](http://www.peeron.com/inv/parts/44225) [pièces](http://www.peeron.com/inv/parts/44224) dans un JOE déjà bien proportionné. L’opération fut une réussite et le prototype de "_JOE 002_" vit le jour 3 jours après "_JOE 001_"... ça y est : **JOE MARCHE !**
 
-![](/media/archive/57ada787bdf2c880633fa4e6.jpg)
+![](/media/archive/2009/57ada787bdf2c880633fa4e6.webp)
 
 **Proto JOE 002**
 
@@ -79,28 +79,28 @@ C’est pourquoi la version 001 vous est présentée, car elle permet beaucoup p
 
 Notices réalisées à la main ainsi que la liste des pièces. Suivront prochainement les Notices MLcad.
 
-[![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Notice-JOE-001.pdf "PDF - 13.4 Mio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Notice-JOE-001.pdf "PDF - 13.4 Mio")
 
 **Notice JOE 001**
 
-[![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Notice-JOE-002.pdf "PDF - 14.1 Mio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Notice-JOE-002.pdf "PDF - 14.1 Mio")
 
 **Notice JOE 002**
 
 Visages de "JOE" possibles, à imprimer sur transparent autocollant, pour le blanc des dents ou la pupille des yeux, des petits morceaux de papier blanc placés derrière et le tour est joué.
 
-[![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Visages_JOE.pdf "PDF - 213.6 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Visages_JOE.pdf "PDF - 213.6 kio")
 
 **Visages de JOE**
 
 ## Prêt pour l’aventure
 
-![](/media/archive/8496681b4fd121b438bbe793.jpg)
+![](/media/archive/2009/8496681b4fd121b438bbe793.webp)
 
 **En route pour 2009**
 
 Première sortie en Expo entre potes...
 
-![](/media/archive/0ff13797fe33d6ce60e3ce69.jpg)
+![](/media/archive/2009/0ff13797fe33d6ce60e3ce69.webp)
 
 **EXPO à Mouscron en Belgique**

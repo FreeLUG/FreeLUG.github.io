@@ -11,7 +11,7 @@ source_url: "https://www.freelug.org/spip.php?article340"
 
 Découvrez une version largement augmentée de cet article en pdf
 
-[![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/JBT.pdf "PDF - 437.3 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/JBT.pdf "PDF - 437.3 kio")
 
 **Les boites de vitesse**
 
@@ -28,13 +28,13 @@ La première boite de vitesse LEGO® est apparue dans le modèle _Auto chassis n
 
 3647
 
-![](/media/archive/159a82518827ee78880f1863.bmp)
+![](/media/archive/2005/159a82518827ee78880f1863.bmp)
 
 3648
 
-![](/media/archive/62f0f19219edfc3091dd7c02.bmp)
+![](/media/archive/2005/62f0f19219edfc3091dd7c02.bmp)
 
-![](/media/archive/dbcb6357d46e9024a9a769c8.jpg)
+![](/media/archive/2005/dbcb6357d46e9024a9a769c8.webp)
 
 Fig.1 Boite schématisée de la maquette Auto chassis n°956 - Configuration 1ère et marche arrière
 
@@ -42,9 +42,9 @@ Puis est apparue dans le modèle Auto chassis n°8860 de 1980 une boite 3. C’e
 
 4019
 
-![](/media/archive/3181376d2c47e4a43c2165f9.bmp)
+![](/media/archive/2005/3181376d2c47e4a43c2165f9.bmp)
 
-![](/media/archive/3249bf077e1a87ceacfec45f.jpg)
+![](/media/archive/2005/3249bf077e1a87ceacfec45f.webp)
 
 Fig.2 Boite schématisée de la maquette Auto chassis n°8860
 
@@ -67,7 +67,7 @@ C’est toujours le même type de boite qui est utilisé mais les rapports sont 
 **–** 2nde : 2:3 (0.67)  
 **–** 3ème : 3:2 (1.5)
 
-![](/media/archive/59b86f84948843841731e247.jpg)
+![](/media/archive/2005/59b86f84948843841731e247.webp)
 
 Fig.3 Boite schématisée de la maquette Test car n°8865
 
@@ -87,22 +87,22 @@ C’est en 1994 dans la Super car n°8880 qu’apparaissent ainsi les premiers �
 
 **–** Le manchon de sélection (6539)
 
-![](/media/archive/39b7090334fb85a78b8d542c.bmp)
+![](/media/archive/2005/39b7090334fb85a78b8d542c.bmp)
 
   
 **–** La roue dentée folle (6542)
 
-![](/media/archive/4f7c28a7b7ad015de50b379f.bmp)
+![](/media/archive/2005/4f7c28a7b7ad015de50b379f.bmp)
 
 Contrairement aux roues dentées habituelles, la roue dentée folle n’est pas solidaire de l’axe sur lequel elle se trouve. Elle n’est donc ni entraînée par cet axe, ni entraînante. Le manchon de sélection, lui, vient se placer sur le connecteur d’axes Technic™ n°6538.
 
-![](/media/archive/dc144d92da5f76b2e05ae9be.bmp)
+![](/media/archive/2005/dc144d92da5f76b2e05ae9be.bmp)
 
 Ainsi il est solidaire en rotation des axes ou il est placée et il peut librement se déplacer en translation suivant cinq positions.
 
 Si, par l’action de la fourchette de sélection n°6549,
 
-![](/media/archive/7e8a7ea4e45075ce64160ad0.bmp)
+![](/media/archive/2005/7e8a7ea4e45075ce64160ad0.bmp)
 
 le manchon et la roue sont mis en contact, le manchon entraîne alors la roue : tout se passe alors comme si on avait placé une roue 16 dents classique solidaire de son axe.  
 On peut grâce à ces pièces concevoir une boite de vitesse complexe dans laquelle le manchon de sélection sert à embrayer tel ou tel autre train d’engrenage. La boite conçue sur la base de ces pièces permettent :
@@ -118,27 +118,27 @@ Ainsi, dans la Super car n°8880, la boite de vitesse est une boite 4 avec les r
 **–** 3ème : 2:1 (2)  
 **–** 4ème : 3:1 (3)
 
-![](/media/archive/08abdcf3c86180ac4f730ce8.jpg)
+![](/media/archive/2005/08abdcf3c86180ac4f730ce8.webp)
 
 Fig.4 Boite schématisée de la maquette Super car n°8880
 
 C’est en 1999 qu’apparaît alors une troisième pièce : une extension de manchon de sélection (pièce 32187).
 
-![](/media/archive/4b71ca1ecb34046e2ed499fd.bmp)
+![](/media/archive/2005/4b71ca1ecb34046e2ed499fd.bmp)
 
 ainsi qu’un ensemble de deux nouvelles roues dentées de 20 (n°32269) et 12 (n°32270) dents :
 
-![](/media/archive/8ffe2010edec4b553155ec65.bmp)
+![](/media/archive/2005/8ffe2010edec4b553155ec65.bmp)
 
-![](/media/archive/0133e4b03983cbc66ea426c8.bmp)
+![](/media/archive/2005/0133e4b03983cbc66ea426c8.bmp)
 
 Elles apparaissent avec le set Super Street Sensation n°8448, accompagnée de la fourchette de sélection n°6641.
 
-![](/media/archive/c7cc5660b4492f10dfd1ec00.bmp)
+![](/media/archive/2005/c7cc5660b4492f10dfd1ec00.bmp)
 
 Cette maquette dispose d’une boite 6 (5 + marche arrière), d’une complexité telle qu’on ne comprend pas son fonctionnement immédiatement au montage. Son placement au cœur du modèle réduit ne facilite pas non plus la compréhension intime du mécanisme.
 
-![](/media/archive/c181449ce613c54c0eb994c0.jpg)
+![](/media/archive/2005/c181449ce613c54c0eb994c0.webp)
 
 Fig.5 Boite schématisée du set n°8448 en configuration de point mort - Vues du même montage suivant deux directions diamétralement opposées.
 

@@ -23,7 +23,7 @@ L’arrivée sur place s’est faite sans soucis majeur. Je connais bien les lie
 
 Nous avions une tente pour nous tout seul. Le sol était recouvert d’un dallage en bois, pas très stable, et du coup, une inquiétude pour la stabilité du réseau nous a envahi. Qu’importe, nous avons tout de même commencé le montage des tables Bab, et une fois toutes reliées entre elles, plus rien ne bougeait. Elles sont vraiment efficace, ces tables ! Par contre, y’a pas de photos. C’est très dur de se concentrer sur le montage, pour qu’il soit correct, et de penser à faire des souvenirs par l’image...
 
-![](/media/archive/7dd4f1f2e047919802cc50d4.jpg)
+![](/media/archive/2009/7dd4f1f2e047919802cc50d4.webp)
 
 **Affluence.....**
 
@@ -31,7 +31,7 @@ L’exposition était donc en plein air. Une grande tente accueillait quelques r
 
 L’ambiance était très sympathique. Le site recelait multiples choses à découvrir et à visiter, en miniature, et en grandeur nature. Nous avons passé deux jours très agréables, au milieu de cet espace ferroviaire. Les visiteurs ont vraiment apprécié notre présentation, malgré la chaleur. Un bel article dans le journal le confirme d’ailleurs. Nous avons eu droit, en exclusivité, au fonctionnement de la loco tonneau, conçue par Pierrick.
 
-![](/media/archive/495cdea6dc8e4c924218b08a.jpg)
+![](/media/archive/2009/495cdea6dc8e4c924218b08a.webp)
 
 **Pierrick à la surveillance.**
 

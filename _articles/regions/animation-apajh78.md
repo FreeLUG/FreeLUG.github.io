@@ -15,7 +15,7 @@ Cette animation demandée par l’APAJH78 (Association Pour Adultes et Jeunes Ha
 
 Cette animation a été réalisée grâce la participation de BRISY (association LEGO local).
 
-![](/media/archive/3f4a502c93fea17c312d04a7.jpg)
+![](/media/archive/2015/3f4a502c93fea17c312d04a7.webp)
 
 Durant l’après-midi, nous avons proposés 4 activités accessibles à tous :
 
@@ -26,13 +26,13 @@ Durant l’après-midi, nous avons proposés 4 activités accessibles à tous :
 
 La mosaïque, qui représentait Emmet (15200 briques) et les briques jaunes ont été prises d’assaut, les places libres étaient très rares et vite comblées.
 
-![](/media/archive/4594f47fb4e0a206d78ce238.jpg)
+![](/media/archive/2015/4594f47fb4e0a206d78ce238.webp)
 
 **Mosaïque**
 
 **Montage de la mosaïque**
 
-![](/media/archive/344149112af5451e1b781c67.jpg)
+![](/media/archive/2015/344149112af5451e1b781c67.webp)
 
 **Montage libre**
 
@@ -40,7 +40,7 @@ La mosaïque, qui représentait Emmet (15200 briques) et les briques jaunes ont 
 
 Hélas, il nous manquera 1h pour finir la mosaïque.
 
-![](/media/archive/e5f16faf98a24d31144f1d21.jpg)
+![](/media/archive/2015/e5f16faf98a24d31144f1d21.webp)
 
 **Assemblage de la mosaïque**
 
@@ -48,7 +48,7 @@ Le jeu de société consistait en un jeu de dés type petits chevaux, mais avec 
 
 La partie exposition a eu également beaucoup de succès. Elle représentait une rue à base de bâtiments type modulaire autour desquels tournaient alternativement 2 trains.
 
-![](/media/archive/42bdd805bdb079f1b731a249.jpg)
+![](/media/archive/2015/42bdd805bdb079f1b731a249.webp)
 
 **Diorama**
 

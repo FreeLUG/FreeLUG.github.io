@@ -16,7 +16,7 @@ Membre à la fois de plusieurs clubs LEGO, d’un forum (legopirate) et partenai
 
 A cette occasion, une place m’a été réservée à la demande de Mr le Maire de la ville, premier fan de LEGO. Il souhaite que... j’organise dans le futur un salon 100% LEGO, il a même écrit un article.
 
-![](/media/archive/fe2a621523aaf21cc0e6b2a4.jpg)
+![](/media/archive/2009/fe2a621523aaf21cc0e6b2a4.webp)
 
 Le but de cette participation est la création d’un club LEGO. Déjà, deux élèves suivent mes cours. Un nouvel article de presse sortira bientôt pour finaliser mon projet.
 

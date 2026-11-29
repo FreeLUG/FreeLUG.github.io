@@ -20,7 +20,7 @@ Nous vous invitons à venir exposer vos briques LEGO mais également en tant que
 
 Pour vous permettre de déclarer vos intentions, nous avons établi un formulaire de candidature à nous retourner une fois complété. Pour ce faire, cliquer sur le bouton "envoyer le formulaire" en haut à droite du document ci-dessous :
 
-[![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Fiche_de_candidature_Exposant_-_Benevole_diffuse.pdf "PDF - 394.4 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Fiche_de_candidature_Exposant_-_Benevole_diffuse.pdf "PDF - 394.4 kio")
 
 **Fiche candidature LVDB 2015**
 
@@ -28,7 +28,7 @@ Il semblerait que certains d’entre vous aient des difficultés avec le formula
 
 L’ensemble des participants s’oblige à respecter la charte Exposant - Bénévole ci-dessous :
 
-[![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Charte_Exposant-benevole.pdf "PDF - 55.6 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Charte_Exposant-benevole.pdf "PDF - 55.6 kio")
 
 **Charte LVDB 2015**
 

@@ -16,7 +16,7 @@ Après avoir contacté la direction de l’hypermarché de Saint-Pol de Léon (2
 
 Le 8 dès 6h du matin, j’ai procédé au montage du stand 4x1.60m. A 9h, tout est prêt pour recevoir, conseiller, répondre aux très nombreuses questions de la clientèle jusqu’à 19h30/20h.
 
-![](/media/archive/016676b58103d85970a2e1a3.jpg)
+![](/media/archive/2012/016676b58103d85970a2e1a3.webp)
 
 Coté présentation du stand, j’ai exposé la barge animée de l’ile de Batz qui a fonctionné comme un métronome, la houle animée avec le Bourbon, un circuit simple de trains de ma collection privée.
 
@@ -24,7 +24,7 @@ Leclerc, à ma demande, a mis des boites Technic et City pour le décor. Pendant
 
 Coté technique, ma houle a eu quelques problèmes, les engrenages avaient tendance à se déplacer, problème réglé en rentrant : l’arrière de la houle a "explosé" par le jeu des vibrations : problème réglé radicalement aussi.
 
-![](/media/archive/c38ae8b1a22765d15a9b4582.jpg)
+![](/media/archive/2012/c38ae8b1a22765d15a9b4582.webp)
 
 J ’ai eu aussi des crashs type "bataille du rail", la table n’était pas une table ordinaire mais une superposition de palettes et panneaux par dessus avec des variations de niveaux importantes à certains endroits. J ’ai essayé de réduire les écarts, certains trains roulaient très mal comme le train de Mont Blanc, le TER Bretagne.
 

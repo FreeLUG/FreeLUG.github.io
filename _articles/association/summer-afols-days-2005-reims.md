@@ -39,7 +39,7 @@ Le [GBB](/articles/le-grand-bidule-a-balles/) consiste en un ensemble de modules
 Après quelques réglages et modifications, les 12 modules travaillèrent ensemble et générèrent un joli flot de balles.  
 Nous avons pu voir de très beaux design, motorisés par un simple moteur ou un RCX. Donc pas forcément besoin d’être un féru de construction technique. Nico avait construit un système shootant des balles, de l’autre coté, Philo ou Jean-Louis se "limitèrent" à des constructions techniques.
 
-![](/media/archive/54bbf6c938359086bd356406.jpg)
+![](/media/archive/2005/54bbf6c938359086bd356406.webp)
 
 **GBC en délire**
 
@@ -49,7 +49,7 @@ Quelques photos des GBC de nos artistes
 
 Le projet Brickciel est constitué d’un empilement de modules dont la taille est définie et de 8 briques de haut. Erik nous a lancé un défi pour cette année : atteindre le plafond de la salle. Pas à pas (ou plutôt modules après modules) la contruction grandit. On a finalement eu recours à Loys (2 mètres) pour ajouter les dernières constructions. Même si chaque module doit suivre des règles de constructions strictes afin de pouvoir soutenir le poids des modules du dessus, le design est libre. Cela a donné de belles et originales constructions. LeGnome a créé un module très haut (32 briques de hauteur) et a poussé le vice en organisant un jeu où nous avions à trouver le nombre de minifigs composant cette scène.
 
-![](/media/archive/73e70f0eda240fc505d3b4ea.jpg)
+![](/media/archive/2005/73e70f0eda240fc505d3b4ea.webp)
 
 **Brickciel - Skybrick**
 
@@ -60,7 +60,7 @@ et hop le Brickciel atteint le plafond - Skybrick reaches the ceiling
 Le concours de pont le plus résistant a beaucoup retenu notre attention. D’un coté les ponts légers constitués de peu de pièces et de l’autre un aspect esthétiques ou technique des plus poussé. Le but était de résister à un poid minimum de 5kg.  
 Un seau rempli d’eau simulait la charge. La plupart des ponts émirent quelques craquements au fur et à mesure de l’augmentation du poids. Mais ils ont tous supportés les 20kg de charge ! Surprenant !
 
-![](/media/archive/2e47dd376760bb8062f15910.jpg)
+![](/media/archive/2005/2e47dd376760bb8062f15910.webp)
 
 **Bridge contest - concours de pont**
 
@@ -75,7 +75,7 @@ Plus c’est dément, mieux c’est. Le véhicule est ensuite laché sur une ram
 
 Une rencontre est toujours une bonne opportunité pour les fans de trains. Un réseau se contruisant au fur et à mesure des arrivées a pris place avec de beaux exemplaires de wagons et locomotives.
 
-![](/media/archive/c6dd970d894925d3c3bb2ad4.jpg)
+![](/media/archive/2005/c6dd970d894925d3c3bb2ad4.webp)
 
 **Tramway**
 
@@ -83,7 +83,7 @@ Une rencontre est toujours une bonne opportunité pour les fans de trains. Un r�
 
 Sur le diorama StarWars, une course de pod opposait Anakin et Sebulba. Les pods étaient montés sur des moteurs de train standards, une vrai plaisir pour ajuster la vitesse afin qu’ils ne se rentrent pas dedans.
 
-![](/media/archive/72a7d338722f85d553264dfd.jpg)
+![](/media/archive/2005/72a7d338722f85d553264dfd.webp)
 
 **Star Wars**
 

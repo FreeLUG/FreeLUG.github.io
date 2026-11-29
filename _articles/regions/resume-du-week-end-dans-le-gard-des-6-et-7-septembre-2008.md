@@ -36,19 +36,19 @@ Les festivités ont commencé le vendredi soir lorsque Sylvain a accepté qu’o
 Le samedi, Laurent, un AFOL Bagnolais (plus connu sous le pseudo ebay 123laulau) s’est joint à nous. La météo n’a pas voulu traumatiser les participants parisiens et leurs a réservé un temps de transition idéale : pluie chaude intermittente agrémentée de vent chaud (après on va dire que les gens du sud ne savent pas recevoir).  
 Ceci ne nous a pas empêché de pique-niquer sous le Pont du Gard, malgré une invasion de chien-vaches.
 
-![](/media/archive/0939eb3d00097c078f367945.jpg)
+![](/media/archive/2008/0939eb3d00097c078f367945.webp)
 
 Il s’en est suivi une démonstration de préparation de commande BrickLink sur une petite commande de plus de 120 références qu’un participant a bien voulu passer (et surtout payer).
 
-![](/media/archive/1d8b5f1f384c8e7b61fdb56c.jpg)
+![](/media/archive/2008/1d8b5f1f384c8e7b61fdb56c.webp)
 
 Le soir (tard après la préparation de la commande et la 3éme vérification du paiement fait en pièces de 5c) nous nous sommes retrouvés autour d’une paella préparée par Jean-Yves pour partager de grands moments de rire et de bonne humeur.
 
-![](/media/archive/9f2f9fcd3d5ac9923fdae69a.jpg)
+![](/media/archive/2008/9f2f9fcd3d5ac9923fdae69a.webp)
 
 Le dimanche, le beau temps étant de retour nous avons pu profiter de la piscine pour mettre à l’eau les trucs censés flotter et là nous avons eu beaucoup de bonnes surprises. En effet tous les modèles flottaient, sauf le garde républicain motorisé qui préférait faire des tours de piscine au fond (on ne lui avait pas dit que le concours d’apnée était fini).
 
-![](/media/archive/9a889f55c54b674e4b136a22.jpg)
+![](/media/archive/2008/9a889f55c54b674e4b136a22.webp)
 
 Nous avons aussi pu tester les pistolets à eau LEGO apportés par Jean-Yves, et ils marchent très bien (logique c’est du LEGO).
 
@@ -56,7 +56,7 @@ Un test de flottaison de brickerik a aussi été fait et là ce fut une catastro
 
 Tout ceci en préambule à un barbecue bien sympathique.
 
-![](/media/archive/94efdf025cc599c42ed7cf38.jpg)
+![](/media/archive/2008/94efdf025cc599c42ed7cf38.webp)
 
 Juste avant le dessert (vers 16h30) a eu lieu la désignation du gagnant du concours de truc qui flotte. Le jury étant composé de nos chères compagnes avec des critères qui leurs sont propres, Pierre Charles a donc gagné ce concours (victoire obtenue parce qu’un membre du jury a fait preuve d’un manque évident d’objectivité).
 
@@ -80,11 +80,11 @@ Une fois les gens rafraichis nous pûmes enfin nous essayer aux joies du tech-ba
 
 Suite à ce moment Technic, une soudaine envie de motoriser deux malheureuses 8880 en PFS nous saisit et c’est sans vergogne que nous nous jetâmes sur les 2 pauvres créatures sans défense. Cette aventure repoussa à tard dans la nuit l’heure du repas ce qui causa la mort prématurée de la paella qui n’apprécia pas le 3éme réchauffage.
 
-![](/media/archive/3eb54cd0e407614b6b4c79c2.jpg)
+![](/media/archive/2008/3eb54cd0e407614b6b4c79c2.webp)
 
 Ce week-end s’acheva donc sur ce dernier repas agrémenté de quelques apparitions lumineuses et de poissons trop rapides pour être vus.
 
-![](/media/archive/bd9b17f5151d33638aabf411.jpg)
+![](/media/archive/2008/bd9b17f5151d33638aabf411.webp)
 
 ## Conclusion
 

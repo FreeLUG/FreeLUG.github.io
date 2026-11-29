@@ -13,7 +13,7 @@ source_url: "https://www.freelug.org/spip.php?article1129"
 
 Très prisée dans les pays de l’Europe de l’Est, la discipline du TruckTrial consiste à construire un camion motorisé capable de franchir des obstacles de différente nature.
 
-![](/media/archive/4cdb1f7713e5fa3bd861a705.jpg)
+![](/media/archive/2010/4cdb1f7713e5fa3bd861a705.webp)
 
 **Un truck trial**
 
@@ -80,7 +80,7 @@ L’ordre de passage sera désigné par les arbitres.
 
 Des essais libres sont possibles en dehors des épreuves.
 
-![](/media/archive/27f1d401bc3df5dea29c7ee8.jpg)
+![](/media/archive/2010/27f1d401bc3df5dea29c7ee8.webp)
 
 **Exemple de truck trial en LEGO**
 

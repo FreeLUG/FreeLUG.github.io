@@ -24,7 +24,7 @@ Après vous être assuré que le frein ne provient pas d’un mauvais montage ou
 
 La cause de très loin la plus courante provient du frottement de la couronne la plus extérieure de chaque roue sur la cage en plastique du bogie aux endroits indiqués sur cette photo.
 
-![](/media/archive/e06e3bc277604352a3f42f81.jpg)
+![](/media/archive/2008/e06e3bc277604352a3f42f81.webp)
 
 **Les flèches rouges montrent l’origine des frottements**
 
@@ -34,7 +34,7 @@ La seule solution est de faire de la place pour la roue. Vous êtes alors face �
 
 Commencez par démonter l’essieu freineur de son bogie. Ne touchez pas aux roues, il faut garder leur surface intacte.
 
-![](/media/archive/8b39d9dcb58c358dd37124a9.jpg)
+![](/media/archive/2008/8b39d9dcb58c358dd37124a9.webp)
 
 **Relever l’essieu métallique avec un tournevis**
 
@@ -42,17 +42,17 @@ C’est sur le bogie que l’intervention va avoir lieu.
 
 Avec le cutter raclez le plastique à l’intérieur du passage de la roue. Il s’agit d’enlever la matière sur un angle de 45° afin que la modification soit invisible de l’extérieur. Le plastique enlevé représente environ 0,5 mm du passage de la roue. Faites l’opération sur chaque côté du bogie et sur chaque passage de roue. Vous devez donc enlever quatre fois du plastique par bogie.
 
-![](/media/archive/3c48b617fb566a9996afb9fe.jpg)
+![](/media/archive/2008/3c48b617fb566a9996afb9fe.webp)
 
 **Entailler à 45° avec le cutter**
 
-![](/media/archive/9141ddccfbcb827e68fd1baf.jpg)
+![](/media/archive/2008/9141ddccfbcb827e68fd1baf.webp)
 
 **On distingue bien l’entaille avant d’enlever le plastique**
 
 Remontez l’essieu dans son bogie. Pendant que vous y êtes, déposez une goutte d’huile fine sur l’essieu métallique à l’endroit où il frotte sur le bogie. Cela évitera à l’avenir une usure trop rapide de cet appui, qui est à l’origine de l’enfoncement de l’essieu et du frottement de la roue sur le bogie.
 
-![](/media/archive/a2181cd0e8ee8051f8a6e6dd.jpg)
+![](/media/archive/2008/a2181cd0e8ee8051f8a6e6dd.webp)
 
 **Lubrifier les points de frottement**
 

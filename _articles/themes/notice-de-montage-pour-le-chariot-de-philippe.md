@@ -12,15 +12,15 @@ source_url: "https://www.freelug.org/spip.php?article370"
 
 Il y a quelques mois, j’avais créé la notice de montage pour le chariot élévateur d’Alban :
 
-[![](/media/archive/1d27603398e454e45054b596.jpg)](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=119438)
+[![](/media/archive/2005/1d27603398e454e45054b596.webp)](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=119438)
 
 Avec le modèle de [SmhlTec](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=118780), il a inspiré à Philippe un autre chariot élévateur à trois roues :
 
-[![](/media/archive/2effa963944842bd2abe78d8.jpg)](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=119112)
+[![](/media/archive/2005/2effa963944842bd2abe78d8.webp)](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=119112)
 
 J’ai pensé que ça serait une bonne chose d’avoir une notice de montage pour ce second modèle aussi : vous avez pu le voir apparaître récemment sur [FreeLUG](http://gallery.freelug.org/Chariot)
 
-[![](/media/archive/cc2d40a5bfb02bb55c5f9d36.jpg)](http://gallery.freelug.org/Chariot)
+[![](/media/archive/2005/cc2d40a5bfb02bb55c5f9d36.webp)](http://gallery.freelug.org/Chariot)
 
 A propos de ce modèle et de sa notice :
 

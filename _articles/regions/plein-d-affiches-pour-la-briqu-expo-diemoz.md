@@ -16,7 +16,7 @@ Il y a plus d’un an, après un petit Barbecue organisé dans la région Lyonna
 
 La première affiche a été rapidement réalisée afin de communiquer au plus tôt. Une affiche qui bien sûr rappelle le thème principal de l’exposition, avec deux héros emblématiques : **Superman** et **Batman**  !
 
-![](/media/archive/97d0030438c1881b6d6d1029.jpg)
+![](/media/archive/2013/97d0030438c1881b6d6d1029.webp)
 
 **Briqu’Expo Diemoz**
 
@@ -26,7 +26,7 @@ En octobre dernier, lors d’un RestoLEGO organisé à Lyon, nous avions mis en 
 
 La première variante de l’affiche a donc été réalisée d’après le MOC de Laurent, mettant en scène une fois encore **Superman**, mais dans une situation pour le moins comique.
 
-![](/media/archive/7e017104ece49d0540922d71.jpg)
+![](/media/archive/2013/7e017104ece49d0540922d71.webp)
 
 **Briqu’Expo Diemoz**
 
@@ -34,7 +34,7 @@ Affiche réalisée suite au RestoLego
 
 Ces deux affiches étant consacrées uniquement aux héros DC, j’ai pour ma part décidé d’en réaliser une nouvelle avec des personnages Marvel : **Les Avengers**. Il s’agit de la version Comics des Avengers, puisqu’on y retrouve les personnages de Spider-Man, Wolverine ou Iron Fist qui ne font eux pas partie du casting du film.
 
-![](/media/archive/5f539e2b66ce8a28275b4d7f.jpg)
+![](/media/archive/2013/5f539e2b66ce8a28275b4d7f.webp)
 
 **Briqu’Expo Diemoz**
 
@@ -44,7 +44,7 @@ Ensuite d’autres FreeLUGiens de la région et participant à l’exposition on
 
 JAC a choisit une fois encore **Batman** accompagné d’un de ses prototype dédié à battre des records de vitesse.
 
-![](/media/archive/0b5bb77529c41ee592d5bae0.jpg)
+![](/media/archive/2013/0b5bb77529c41ee592d5bae0.webp)
 
 **Briqu’Expo Diemoz**
 
@@ -52,7 +52,7 @@ Affiche de JAC
 
 Pierre, lui, a préféré **Superman** et le fameux train Horizon Express.
 
-![](/media/archive/d0238fffc48cd9552dd0538e.png)
+![](/media/archive/2013/d0238fffc48cd9552dd0538e.png)
 
 **Briqu’Expo Diemoz**
 
@@ -62,7 +62,7 @@ Ces affiches ont été imprimées et grands et en petits (flyers) et si vous êt
 
 Enfin, dans le cadre du partenariat réalisé avec le bloggeur Papa et Geek à la fois (qui est par ailleurs aussi FreeLUGien, et qui sera bien sûr à Diémoz), nous avons eu droit à une dernière affiche, plus dark, sur laquelle on retrouve **Batman** et **Robin**, en bien mauvaise compagnie.
 
-![](/media/archive/ad44d65b31fb64e234981adc.jpg)
+![](/media/archive/2013/ad44d65b31fb64e234981adc.webp)
 
 **Briqu’Expo Diemoz**
 
@@ -74,7 +74,7 @@ Et pour finir, nous avons réalisé une dernière affiche dans le cadre du super
 
 Pour l’occasion, il fallait bien sûr une nouvelle affiche sur le thème du concours. Et pour cette petite dernière, on retrouve donc **Batman** et **Catwoman** sur la plage en train de faire des châteaux de sable.
 
-![](/media/archive/148d2e8e42660e9a6561aa02.png)
+![](/media/archive/2013/148d2e8e42660e9a6561aa02.png)
 
 **Briqu’Expo Diemoz**
 

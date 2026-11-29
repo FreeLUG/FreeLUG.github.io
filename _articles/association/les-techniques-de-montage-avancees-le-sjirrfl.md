@@ -34,19 +34,19 @@ Voici deux exemples issus d’un décor de BrickFilm par Jean-Yves :
 
 Un éboulement avec des plates 1x1 rondes tan et grises.
 
-![](/media/archive/bf99c39ff5d47201f1f42538.jpg)
+![](/media/archive/2015/bf99c39ff5d47201f1f42538.webp)
 
 Une rivière de canyon avec des plates 1x1 trans-clear (transparente blanche) et des cristaux trans-light-blue (transparent bleu clair).
 
-![](/media/archive/10f454aecdc742f0d503e2e5.jpg)
+![](/media/archive/2015/10f454aecdc742f0d503e2e5.webp)
 
 Un lac de lave avec son squelette de dragon, création de Patrick Massey, avec des plates rondes 1x1 trans-(neon)-orange.
 
-![](/media/archive/c8ed12149133aac01a070d07.jpg)
+![](/media/archive/2015/c8ed12149133aac01a070d07.webp)
 
 Et enfin le ballast par Eldeeem avec un mélange de plates et de rondes 1x1 en gris.
 
-![](/media/archive/1fdb311c1b1fed99c9491ccd.jpg)
+![](/media/archive/2015/1fdb311c1b1fed99c9491ccd.webp)
 
 Cette technique a pu se développer grâce notamment aux murs de briques présents dans les LEGO Store (magasins LEGO) qui permettent de remplir des gobelets complets de ces petites pièces à prix raisonnables (plusieurs milliers de pièces pour 10 euros).
 

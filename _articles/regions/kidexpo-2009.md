@@ -34,7 +34,7 @@ Cette année nous avons eu droit à un beau stand de 20m2, avec moquette et écl
 
 Notre diorama reposait en grande partie sur le réseau maritime de Jean-Marc qui souhaitait exposer à Paris depuis longue date. Nous en avions déjà évoqué sa visite lorsque le mondial de la maquette existait encore.
 
-![](/media/archive/c984c8505304789c5fe3fd11.jpg)
+![](/media/archive/2009/c984c8505304789c5fe3fd11.webp)
 
 Sa présence a été d’une grande aide, car malheureusement je n’ai pu me consacrer à la préparation de cet événement autant que je l’aurai souhaité et savoir qu’une grande partie du réseau avait déjà fait ses preuves a été d’un grand secours.
 
@@ -66,7 +66,7 @@ Merci à LEGO FRANCE pour le stand et l’accueil. Merci à QDM pour sa disponib
 
 ## Le TechBall
 
-![](/media/archive/26c682e7a3c22b40cddf319e.jpg)
+![](/media/archive/2009/26c682e7a3c22b40cddf319e.webp)
 
 **Le stade de Techball**
 
@@ -80,11 +80,11 @@ Ma modeste contribution cette année fut de fournir le terrain de [TechBall](/ar
 
 De son côté, LEGO France proposait une aire où le public était invité à s’initier aux futurs jeux de société. Les enfants pouvaient également se glisser dans le rôle des aventuriers du jeu Ramses Pyramid et escalader la pyramide gonflable.
 
-![](/media/archive/6a1146f6617e1a9c1523d139.jpg)
+![](/media/archive/2009/6a1146f6617e1a9c1523d139.webp)
 
 Une aire de construction était aussi à disposition avec une grande table dotée d’un circuit ferroviaire autour duquel les enfants étaient invités à construire le décor. Une mosaïque "Construis ta ville" était également présente, à laquelle Didier a participé à la conception sur ordinateur.
 
-![](/media/archive/6b13dfe7dbf135269813bd4b.jpg)
+![](/media/archive/2009/6b13dfe7dbf135269813bd4b.webp)
 
 * * *
 
@@ -108,7 +108,7 @@ Pour ma première exposition , j’en suis revenu plein de bons souvenirs, bref,
 
 Il faut avoir l’oeil de partout avec ces petits garnements comme dirait Jean Marc. Je me suis retrouvé avec une façade de caravelle complètement démembrée , mais bon plus de peur que de mal :-) .
 
-![](/media/archive/7efdf5175f9f4fb30d31ba9b.jpg)
+![](/media/archive/2009/7efdf5175f9f4fb30d31ba9b.webp)
 
 Je tiens à remercier tous les exposants pour le bon déroulement pendant ces deux jours et la très bonne ambiance et plus particulièrement à Didier à qui je dis un grand MERCI.
 

@@ -23,7 +23,7 @@ Vide grenier le dimanche
 
 Salle de 1200 m²
 
-[![](/media/archive/8971a96886f132741141d60a.jpg)](https://www.freelug.org/IMG/jpg/affiche_razac2011.jpg)
+[![](/media/archive/2011/8971a96886f132741141d60a.webp)](https://www.freelug.org/IMG/jpg/affiche_razac2011.jpg)
 
 Cette année notre association sera représentée par Erik, Pascal et moi-même sur une surface d’environ 16 m par 2m de profondeur
 
@@ -31,4 +31,4 @@ Le thème est "De la terre à la lune" laissant place à l’imagination de chac
 
 [Résumé de l’édition 2010](/articles/resume-de-l-expositon-a-razac-sur-l-isle/)
 
-![](/media/archive/8f736f3ffda036fed0f1abe1.jpg)
+![](/media/archive/2010/8f736f3ffda036fed0f1abe1.webp)

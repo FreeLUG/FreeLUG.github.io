@@ -12,23 +12,23 @@ source_url: "https://www.freelug.org/spip.php?article2325"
 
 Star Wars est un thème incontournable de l’univers LEGO et il est donc sujet à des événements, dont un qui revient chaque année : le 4 mai.
 
-![](/media/archive/eda28234e3e3c70a3d62ef26.jpg)
+![](/media/archive/2016/eda28234e3e3c70a3d62ef26.webp)
 
 **Non, on a dit SW, pas Minecraft**
 
 Pourquoi le 4 mai ? Car en anglais , le 4 mai se dit "may the fourth", qui a une prononciation très proche de "may the force" - "que la force" - ce qui donne donc un jeu de mot bien connu des fans de Star Wars : "may the fourth (force) be with you" - que le 4 mai (la force) soit avec toi.
 
-![](/media/archive/ce24ffde6d3884fc6c3c79cf.jpg)
+![](/media/archive/2016/ce24ffde6d3884fc6c3c79cf.webp)
 
 Le 4 mai a donc eu lieu un événement...euh non....le 30 avril. Allez comprendre, l’événement du 4 mai a eu lieu le 30 avril. Passons, cela n’a pas d’importance.
 
-![](/media/archive/e83257059cc9a44da115885a.jpg)
+![](/media/archive/2016/e83257059cc9a44da115885a.webp)
 
 **un "petit" achat**
 
 Reprenons. Le 30 avril a donc eu lieu un événement Star Wars dans tous les LEGO Store de France et à cette occasion, un panel de fans avait été choisi et invité à venir une heure avant l’ouverture des magasins.
 
-![](/media/archive/134ceefc2640719c1cf88337.jpg)
+![](/media/archive/2016/134ceefc2640719c1cf88337.webp)
 
 **Discussion autour de bar Minifig**
 
@@ -39,31 +39,31 @@ Déjà cela marquait l’ouverture des offres qui vont durer jusqu’au 7 mai à
 **–** Le polybag 30602 First Order Stormtrooper offert pour toute commande d’au moins 55 €.  
 **–** Le poster LEGO Star Wars : The Force Awakens offert pour toute commande d’un produit de la gamme LEGO Star Wars.
 
-![](/media/archive/e04d8370e0f234c606018dd4.jpg)
+![](/media/archive/2016/e04d8370e0f234c606018dd4.webp)
 
 **Un autre "petit" achat**
 
 De plus, à partir de 125 euros d’achat (en produit SW), le set de l’attaque du ver de l’espace était offert.
 
-![](/media/archive/066a68715559bbb688fe6c85.jpg)
+![](/media/archive/2016/066a68715559bbb688fe6c85.webp)
 
 **Le set exclusif offert**
 
-[![](/media/archive/8368d23afe6915511f376e6e.jpg)](https://www.freelug.org/IMG/jpg/SetSpaceWormWeb.jpg)
+[![](/media/archive/2016/8368d23afe6915511f376e6e.webp)](https://www.freelug.org/IMG/jpg/SetSpaceWormWeb.jpg)
 
 Le set est en édition très limité (3500 sets), LEGO a prévu un contrôle très étroit pour qu’il ne soit pas distribué plus de sets que de participants (un seul passage en caisse). Allons-nous assister à des reventes à des tarifs cosmiques de ce set très exclusif ? [^1]
 
 Nous avons par ailleurs reçu un poster original (non plié en quatre - dédicace à Will).
 
-![](/media/archive/f31c3ece78b73d20f4507c11.jpg)
+![](/media/archive/2016/f31c3ece78b73d20f4507c11.webp)
 
 **Le poster offert**
 
-[![](/media/archive/c9410dc6544d5666c00a8be7.jpg)](https://www.freelug.org/IMG/jpg/PosterWeb.jpg)
+[![](/media/archive/2016/c9410dc6544d5666c00a8be7.webp)](https://www.freelug.org/IMG/jpg/PosterWeb.jpg)
 
 Je rajouterai qu’au delà des "goodies", cette heure passée en compagnie de fans fut très agréable et qu’elle m’a permis de retrouver des têtes connues mais aussi de faire connaissance, avec un très grand plaisir, des "petits nouveaux".
 
-![](/media/archive/2fa231171bb79c9aa78c2b7e.jpg)
+![](/media/archive/2016/2fa231171bb79c9aa78c2b7e.webp)
 
 **Des habituées de Hothbricks rencontrent Will le webmestre**
 

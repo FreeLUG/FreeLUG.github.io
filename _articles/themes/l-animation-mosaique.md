@@ -22,21 +22,21 @@ Nous allons vous décrire ici l’animation mosaïque développée par Simon Pin
 
 Pour le public cela commence simplement avec des feuillets, chacun décrivant un losange à reproduire avec des briques 2x2 et 2x4 en respectant un motif de couleur.
 
-![](/media/archive/0c81fce571cb3361a7086809.jpg)
+![](/media/archive/2016/0c81fce571cb3361a7086809.webp)
 
 Ces feuillets sont déterminés par le logiciel de mosaïque créé par Simon à partir de l’image fournie par l’organisateur de l’exposition. Ainsi, en général, à part ces deux personnes, on ne connait pas le résultat final de la mosaïque : le public est donc encouragé à participer et tente de deviner le sujet de la fresque au fur et à mesure du montage.
 
-![](/media/archive/0a6ceade42b3ebc9fd984685.jpg)
+![](/media/archive/2016/0a6ceade42b3ebc9fd984685.webp)
 
 Chaque losange est haut de 19 rangées (18.24cm) et large de 20 tenons (16cm) équivalent à 100 briques 2x2. Cette taille est un bon compromis entre la facilité (l’animation est accessible aux enfants à partir de 5 ans) et une progression rapide du montage de la mosaïque (en fonction de l’affluence, une mosaïque de 2mx2m est montée en une petite journée).
 
-![](/media/archive/b887b6d9d019892d1836a80c.jpg)
+![](/media/archive/2016/b887b6d9d019892d1836a80c.webp)
 
 **Mosaïque en cours de montage - Première rangée**
 
 Chaque losange n’est donc qu’un seul des éléments qui constitue la mosaïque complète, que l’on appelle aussi "fresque". Ce sont les animateurs qui procèdent au montage de la fresque avec les losanges constitués par le public.
 
-![](/media/archive/680425c7b6daa8a752c5ddbe.jpg)
+![](/media/archive/2016/680425c7b6daa8a752c5ddbe.webp)
 
 **Une fresque en noir et blanc**
 
@@ -44,19 +44,19 @@ Pour donner une idée de taille et de nombre de pièces, une fresque de 1m80 de 
 
 Pour profiter pleinement de la fresque, il est recommandé de prendre du recul. Il est aussi possible de regarder la fresque à travers l’écran d’un smartphone (ou d’une tablette, d’un appareil photo numérique) car la pixellisation de la mosaïque y est adoucit.
 
-![](/media/archive/81180510707eb881407d814c.jpg)
+![](/media/archive/2010/81180510707eb881407d814c.webp)
 
 **Simon devant une mosaïque en cours de montage à Domjean en 2010**
 
 Chaque feuillet porte des coordonnées ligne / colonne permettant de placer les losanges depuis la ligne 1 et la colonne 1 (en bas à gauche) jusqu’à la dernière ligne en haut. On utilise des demi-losanges pour les bords de la fresque (ligne et colonne 0)
 
-![](/media/archive/642dbed91f009538d93a64f1.jpg)
+![](/media/archive/2016/642dbed91f009538d93a64f1.webp)
 
 **Un demi losange (bord latéral droit, colonne 7)**
 
 En l’absence d’un support spécifique destiné à maintenir la fresque à l’arrière pour l’empêcher de basculer (plateau, cloison,...) les losanges sont décalés d’un tenon vers l’arrière à chaque changement de niveau permettant de connecter des renforts en briques au dos de la fresque.
 
-![](/media/archive/aa73b2f9529be6896b823aa5.jpg)
+![](/media/archive/2016/aa73b2f9529be6896b823aa5.webp)
 
 **Aperçu des renforts au dos de la fresque en cours de montage**
 
@@ -86,7 +86,7 @@ A chaque couleur est associée un numéro. Ces numéros permettent de mieux fair
 | 10 | beige clair (tan) | 20 | Azur (medium azur) |
 |  |  | 21 | Sable vert (sand green) |
 
-![](/media/archive/34c945298aca39313ef1f6d4.jpg)
+![](/media/archive/2016/34c945298aca39313ef1f6d4.webp)
 
 **Quelques bacs de briques marqués du nom et du numéro de couleur.**
 
@@ -96,32 +96,32 @@ Regrouper les pièces nécessaires à la création des plus grandes fresques né
 
 ## Galerie
 
-![](/media/archive/367e6779537f581dd6983138.jpg)
+![](/media/archive/2016/367e6779537f581dd6983138.webp)
 
 **La fresque à La ville du bois en 2011**
 
-![](/media/archive/f3eb84809957b81d3f325ace.jpg)
+![](/media/archive/2012/f3eb84809957b81d3f325ace.webp)
 
 **Une fresque géante à Fana’briques en 2011**
 
-[![](/media/archive/282dba8815a07f00e307921d.jpg)](https://www.freelug.org/IMG/jpg/P9230076_2_.jpg)
+[![](/media/archive/2013/282dba8815a07f00e307921d.webp)](https://www.freelug.org/IMG/jpg/P9230076_2_.jpg)
 
 **Veneux-les-sablons en 2012**
 
-[![](/media/archive/3d55595f09c70097c89c37f5.jpg)](https://www.freelug.org/IMG/jpg/MosaiqueDiemoz2015.jpg)
+[![](/media/archive/2015/3d55595f09c70097c89c37f5.webp)](https://www.freelug.org/IMG/jpg/MosaiqueDiemoz2015.jpg)
 
 **Diémoz 2015**
 
-![](/media/archive/dcbce063c265e742db1da16b.jpg)
+![](/media/archive/2016/dcbce063c265e742db1da16b.webp)
 
 **Fontaines sur Saône et Villeurbanne 2016**
 
-![](/media/archive/7287e10e1a8ea37c3dcba567.jpg)
+![](/media/archive/2016/7287e10e1a8ea37c3dcba567.webp)
 
 **Marcillat en Combrailles 2016**
 
-[![](/media/archive/6554e8f782b06ae227bbaccc.jpg)](https://www.freelug.org/IMG/jpg/image_4.jpg)
+[![](/media/archive/2016/6554e8f782b06ae227bbaccc.jpg)](https://www.freelug.org/IMG/jpg/image_4.jpg)
 
-[![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/AnimationMosaique.pdf "PDF - 405.6 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/AnimationMosaique.pdf "PDF - 405.6 kio")
 
 **Livret de l’animateur**

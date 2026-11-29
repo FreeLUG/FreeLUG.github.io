@@ -15,7 +15,7 @@ Comme en 2007, la petite brique et mon club de la maquette ont été de nouveau 
 
 Malgré le caractère militaire omniprésent sur place dû au souvenir du débarquement de 1944, j’ai présenté un diorama identique aux précédents salons (nouveau port allumé cette fois-ci et barge animée).
 
-![](/media/archive/312b022fc7656bbe94139146.jpg)
+![](/media/archive/2009/312b022fc7656bbe94139146.webp)
 
 L’accueil fort chaleureux à mes créations était une nouvelle fois au rendez-vous. Beaucoup d’intérêt concernant le mécanisme des mouvements du bateau. Sur place, des personnes m’ont reconnu et finissent par me suivre sur le grand Ouest. Comme quoi, LEGO est apprécié...
 

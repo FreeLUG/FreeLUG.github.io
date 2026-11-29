@@ -26,7 +26,7 @@ Juste deux conventions avant de commencer :
 
 Commençons par une boite de vitesse à 2 rapports, avec sélection automatique du rapport selon le sens de rotation de l’entrée :
 
-![](/media/archive/7bdc6b891713484223bc1e24.jpg)
+![](/media/archive/2011/7bdc6b891713484223bc1e24.webp)
 
 Comme vous le voyez, une entrée (en bas de la photo), une sortie (en haut de la photo) et 2 chemins possibles (à gauche et à droite sur la photo). Celui de gauche est une réduction (pignon de sortie plus gros que l’entrée), celui de droite est une démultiplication (pignon de sortie plus petit que celui de l’entrée).
 
@@ -35,7 +35,7 @@ La sélection du chemin s’opère automatiquement, par simple friction, selon q
 L’axe d’entrée traverse la brique Technic (le support), puis un 16t (pignon menant) puis un liftarm L3. Sur ce liftarm L3 est disposé un autre 16t (pignon mené ou pignon baladeur), engrainé avec le 1er. C’est le frottement des deux 16t ensemble qui fait basculer l’ensemble à gauche ou à droite.  
 Voici la position à droite :
 
-![](/media/archive/1ea26048f9bc8f44023e6cb3.jpg)
+![](/media/archive/2011/1ea26048f9bc8f44023e6cb3.webp)
 
 Nota : le 40t en sorti n’est présent que pour mieux voir le changement de rapport de vitesse (en lui montant un pin sur un des trous périphériques).
 
@@ -47,7 +47,7 @@ La cerise sur le gâteau est que le basculement de l’ensemble d’entrée fait
 
 Bien sûr, vous pouvez modifier les rapports d’engrenages à votre guise, mais ceci peut vous obliger à augmenter la taille totale du montage.
 
-[![](/media/archive/535e7c1a955e15c9db78aa23.jpg)](https://www.freelug.org/IMG/jpg/resized_-_DSC01663.jpg)
+[![](/media/archive/2011/535e7c1a955e15c9db78aa23.webp)](https://www.freelug.org/IMG/jpg/resized_-_DSC01663.jpg)
 
 ## Boite de vitesses rotatives
 
@@ -56,57 +56,57 @@ Tout en restant dans le domaine des boites de vitesse atypiques, en voici deux r
   
 **–** La première :
 
-[![](/media/archive/40bbf28ada6d31512c57134e.jpg)](https://www.freelug.org/IMG/jpg/resized_-_DSC01686.jpg)
+[![](/media/archive/2011/40bbf28ada6d31512c57134e.webp)](https://www.freelug.org/IMG/jpg/resized_-_DSC01686.jpg)
 
 Entrée/Sortie : en-haut/en-bas (c’est réversible, donc au choix du client).  
 La sélection s’effectue par l’axe entre les deux (à gauche sur la photo). Cet axe commande la rotation de l’ensemble de pignons à droite. Sur ces photos, on est au point mort.
 
-![](/media/archive/6f97c425f271e5fbca60bd8e.jpg)
+![](/media/archive/2011/6f97c425f271e5fbca60bd8e.webp)
 
-![](/media/archive/36b431bc8c12347a1a089a10.jpg)
+![](/media/archive/2011/36b431bc8c12347a1a089a10.webp)
 
 Sur la photo ci-dessous, vous pouvez voir le détail des pignons. D’un côté on démultiplie (augmentation de la vitesse, mais diminution du couple), de l’autre on réduit (diminution de vitesse, augmentation du couple).
 
-[![](/media/archive/36a83b5db4b951f8b6322f60.jpg)](https://www.freelug.org/IMG/jpg/resized_-_DSC01689.jpg)
+[![](/media/archive/2011/36a83b5db4b951f8b6322f60.webp)](https://www.freelug.org/IMG/jpg/resized_-_DSC01689.jpg)
 
-[![](/media/archive/79b270b6da579bf19ba85665.jpg)](https://www.freelug.org/IMG/jpg/resized_-_DSC01690.jpg)
+[![](/media/archive/2011/79b270b6da579bf19ba85665.webp)](https://www.freelug.org/IMG/jpg/resized_-_DSC01690.jpg)
 
 Un des intérêts de ce montage, est que la rotation apporte roue libre et et une sorte d’embrayage.
 
-[![](/media/archive/93a8467023da084560fbc9ed.jpg)](https://www.freelug.org/IMG/jpg/resized_-_DSC01691.jpg)
+[![](/media/archive/2011/93a8467023da084560fbc9ed.webp)](https://www.freelug.org/IMG/jpg/resized_-_DSC01691.jpg)
 
 La difficulté de ce montage est de faire un système mécanique semi-bloquant pour que les pignons restent alignés une fois le rapport engagé.
 
   
 Ici une évolution de ce système (celle-ci est de moi, par contre ;-p). Il y a maintenant 2 entrées et 2 sorties (interchangeables, comme sur le montage précédent), mais il n’est pas possible d’utiliser les 2 en même temps (une entrée/une sortie à la fois) :
 
-![](/media/archive/f3ae5b682aa073ecdd25facb.jpg)
+![](/media/archive/2011/f3ae5b682aa073ecdd25facb.webp)
 
 Sur la photo suivante, vous voyez le détail des rapports de vitesse. Il y a 4 rapports possibles pour chacune des 2 entrées/sorties sachant qu’il y a 2 rapports 1:1 et les 2 autres rapports sont réduction et démultiplication.
 
-![](/media/archive/c5046c810d38e4969373dd52.jpg)
+![](/media/archive/2011/c5046c810d38e4969373dd52.webp)
 
-![](/media/archive/8b879a4f1d2ac577383eddd0.jpg)
+![](/media/archive/2011/8b879a4f1d2ac577383eddd0.webp)
 
 Ces rapports passent par les 4 axes blancs pris sur les 40t.  
 Ces 4 axes blancs forment un carré.  
 Lorsque ce carré est horizontal, ce sont les entrées/sorties diagonales qui sont en fonction :
 
-[![](/media/archive/9c8460b9e47ed7bad1209bc8.jpg)](https://www.freelug.org/IMG/jpg/resized_-_DSC01706.jpg)
+[![](/media/archive/2011/9c8460b9e47ed7bad1209bc8.webp)](https://www.freelug.org/IMG/jpg/resized_-_DSC01706.jpg)
 
 Lorsque ce carré est sur la pointe, ce sont les entrée/sortie horizontales qui sont en fonction :
 
-![](/media/archive/8acfa982b13aea1f5d2d4dea.jpg)
+![](/media/archive/2011/8acfa982b13aea1f5d2d4dea.webp)
 
-[![](/media/archive/62d5d00bc86f2d159103ca6b.jpg)](https://www.freelug.org/IMG/jpg/resized_-_DSC01714.jpg)
+[![](/media/archive/2011/62d5d00bc86f2d159103ca6b.webp)](https://www.freelug.org/IMG/jpg/resized_-_DSC01714.jpg)
 
-![](/media/archive/bba26a96bcc3bb0615342cc9.jpg)
+![](/media/archive/2011/bba26a96bcc3bb0615342cc9.webp)
 
 Sur cette dernière photo, on voit que les pignons de l’E/S diagonale ne sont plus engrainés.
 
-![](/media/archive/8a7952c063c6dd3dfa79f9c0.jpg)
+![](/media/archive/2011/8a7952c063c6dd3dfa79f9c0.webp)
 
-[![](/media/archive/d1e8c55feb9acd0aafd8cd83.jpg)](https://www.freelug.org/IMG/jpg/resized_-_DSC01703.jpg)
+[![](/media/archive/2011/d1e8c55feb9acd0aafd8cd83.webp)](https://www.freelug.org/IMG/jpg/resized_-_DSC01703.jpg)
 
 Comme sur le montage précédent, il y a une roue qui permet de sélectionner le rapport à appliquer (voir les 2 photos précédentes).  
 Ici elle n’est pas prise sur l’axe central, bien que ce soit possible, mais déportée.
@@ -121,16 +121,16 @@ Cette déformation étant beaucoup moins possible sur l’E/S horizontale du fai
 
 Plus fort maintenant : une boite de vitesse automatique (BVA) :
 
-[![](/media/archive/2f3dc71febc8cad1bccbe94a.jpg)](https://www.freelug.org/IMG/jpg/resized_-_DSC01718.jpg)
+[![](/media/archive/2011/2f3dc71febc8cad1bccbe94a.webp)](https://www.freelug.org/IMG/jpg/resized_-_DSC01718.jpg)
 
 L’entrée est à droite, la sortie à gauche.  
 Lorsque le couple devient trop fort sur l’arbre de sortie, celui-ci fait tourner le différentiel. Ce dernier, pris sur un 20t, entraine alors le liftarm qui change le rapport.
 
-[![](/media/archive/bb4e6f999d739a1db75f1e75.jpg)](https://www.freelug.org/IMG/jpg/resized_-_DSC01720.jpg)
+[![](/media/archive/2011/bb4e6f999d739a1db75f1e75.webp)](https://www.freelug.org/IMG/jpg/resized_-_DSC01720.jpg)
 
 Lorsque le couple revient à la normale, l’élastique ramène le liftarm au rapport de base.
 
-[![](/media/archive/d22605f41476907df62cba8d.jpg)](https://www.freelug.org/IMG/jpg/resized_-_DSC01719.jpg)
+[![](/media/archive/2011/d22605f41476907df62cba8d.webp)](https://www.freelug.org/IMG/jpg/resized_-_DSC01719.jpg)
 
 Très ingénieux et très efficace lorsque l’axe d’entrée est motorisé.
 
@@ -138,7 +138,7 @@ Très ingénieux et très efficace lorsque l’axe d’entrée est motorisé.
 
 On attaque maintenant les montages à différentiel :
 
-[![](/media/archive/16b505cc77d873743414d092.jpg)](https://www.freelug.org/IMG/jpg/resized_-_DSC01667.jpg)
+[![](/media/archive/2011/16b505cc77d873743414d092.webp)](https://www.freelug.org/IMG/jpg/resized_-_DSC01667.jpg)
 
 Ici un montage permettant de venir verrouiller un différentiel.  
 Ci-dessus débrayé, la roue sans axe à gauche de la pièce rouge fait que les 2 moyeux peuvent tourner indépendamment l’un de l’autre.  
@@ -146,7 +146,7 @@ Cependant, que se passe-t-il lorsqu’une des roues est dans un trou, sur de la 
 Dans ce cas, la roue qui a l’adhérence ne peut plus avancer car le différentiel passe toute la puissance sur la roue ayant le moins de résistance, à savoir celle qui n’adhère plus. Résultat : le véhicule est bloqué.  
 Pour palier ce problème, plusieurs solutions. L’une d’elle est de bloquer le différentiel :
 
-[![](/media/archive/df920d33438bf4ca53f8bd47.jpg)](https://www.freelug.org/IMG/jpg/resized_-_DSC01668.jpg)
+[![](/media/archive/2011/df920d33438bf4ca53f8bd47.webp)](https://www.freelug.org/IMG/jpg/resized_-_DSC01668.jpg)
 
 Comme ceci, embrayé, la roue sans axe est connectée à l’axe via la pièce rouge. De ce fait, elle est solidaire du 16t à droite. Les 2 engrenages (la roue sans axe et le 16t) étant solidaires des 2 moyeux, ceux-ci sont obligés de tourner ensemble. Ainsi, il n’y a plus de patinage.
 
@@ -155,11 +155,11 @@ Ce blocage, comme dans la réalité, est à utiliser avec précaution. En effet,
   
 Il y a d’autres solutions au problème de distribution de puissance par un différentiel ayant une roue qui n’adhère plus. Les photos suivantes représentent un différentiel à glissement limité.
 
-[![](/media/archive/ef7a7c3f6d2586da865faf7f.jpg)](https://www.freelug.org/IMG/jpg/resized_-_DSC01669.jpg)
+[![](/media/archive/2011/ef7a7c3f6d2586da865faf7f.webp)](https://www.freelug.org/IMG/jpg/resized_-_DSC01669.jpg)
 
-[![](/media/archive/53d8e074184a4511689bcfe7.jpg)](https://www.freelug.org/IMG/jpg/resized_-_DSC01670.jpg)
+[![](/media/archive/2011/53d8e074184a4511689bcfe7.webp)](https://www.freelug.org/IMG/jpg/resized_-_DSC01670.jpg)
 
-[![](/media/archive/3ce5847798cf57f3ce9bc2a7.jpg)](https://www.freelug.org/IMG/jpg/resized_-_DSC01673.jpg)
+[![](/media/archive/2011/3ce5847798cf57f3ce9bc2a7.webp)](https://www.freelug.org/IMG/jpg/resized_-_DSC01673.jpg)
 
 La fonction différentiel est assurée par la communication entre les 2 moyeux par le 16t central et les vis sans fin.
 
@@ -168,33 +168,33 @@ Cependant, si une roue est bloquée et l’autre libre, et qu’on continue à f
 Nota : pour que ça fonctionne, il ne faut évidement pas que les axes des moyeux (ceux où il y a les 8t) entrent dans les 40t).  
 Le montage suivant est sur le même type, implémenté différemment (l’entrainement principal est sur les roues sans axe des 2 côtés, et le 16t central est remplacé par un 8t).
 
-[![](/media/archive/7b1ebdd4ec21676ea20477c4.jpg)](https://www.freelug.org/IMG/jpg/resized_-_DSC01674.jpg)
+[![](/media/archive/2011/7b1ebdd4ec21676ea20477c4.webp)](https://www.freelug.org/IMG/jpg/resized_-_DSC01674.jpg)
 
-[![](/media/archive/cc997088bbe5c800ec297d9e.jpg)](https://www.freelug.org/IMG/jpg/resized_-_DSC01675.jpg)
+[![](/media/archive/2011/cc997088bbe5c800ec297d9e.webp)](https://www.freelug.org/IMG/jpg/resized_-_DSC01675.jpg)
 
-[![](/media/archive/ded9ad1740ceff366c79af83.jpg)](https://www.freelug.org/IMG/jpg/resized_-_DSC01676.jpg)
+[![](/media/archive/2011/ded9ad1740ceff366c79af83.webp)](https://www.freelug.org/IMG/jpg/resized_-_DSC01676.jpg)
 
 Détail de la jonction entre la roue sans axe et le corps du différentiel à glissement limité. Il s’agit d’engrainer les dents de la roue sans axe avec une plate Technic à dents, laquelle est fixée à un liftarm 5L demi-épaisseur via ses tenons, lequel est fixé au corps du différentiel via des " pins 1&½ " en haut et en bas (celui du milieu laisse passer l’axe).
 
-![](/media/archive/2ffa4c1d224def6b397866cc.jpg)
+![](/media/archive/2011/2ffa4c1d224def6b397866cc.webp)
 
-[![](/media/archive/b35ba66dc4d8c8d56e2fb36b.jpg)](https://www.freelug.org/IMG/jpg/resized_-_DSC01679.jpg)
+[![](/media/archive/2011/b35ba66dc4d8c8d56e2fb36b.webp)](https://www.freelug.org/IMG/jpg/resized_-_DSC01679.jpg)
 
   
 Le montage suivant est un autre type de limitation de glissement :
 
-![](/media/archive/bdb9f3cae4993980387fee23.jpg)
+![](/media/archive/2011/bdb9f3cae4993980387fee23.webp)
 
-[![](/media/archive/13498fe19ba4e05d41b1057b.jpg)](https://www.freelug.org/IMG/jpg/resized_-_DSC01681.jpg)
+[![](/media/archive/2011/13498fe19ba4e05d41b1057b.webp)](https://www.freelug.org/IMG/jpg/resized_-_DSC01681.jpg)
 
 Les plates 2x3 sont liées par un élastique. Entre elles, il y a des 2x2liftarms L2 demi-épaisseur avec trous d’axes. Un des trous d’axe est sur le même axe et lié à un des deux 40t. L’autre trou contient un axe avec pin.  
 Ils sont montés en opposition (voir photo suivante).
 
-[![](/media/archive/332cc821de7647d31eddbade.jpg)](https://www.freelug.org/IMG/jpg/resized_-_DSC01683.jpg)
+[![](/media/archive/2011/332cc821de7647d31eddbade.webp)](https://www.freelug.org/IMG/jpg/resized_-_DSC01683.jpg)
 
 Lorsque le différentiel " glisse " (une roue en adhérence et l’autre en patinage), alors les pins vont se rejoindre et se bloquer l’une l’autre. L’élastique est là pour limiter cet effort et permettre le retour à l’opposition plus facilement.
 
-[![](/media/archive/de1ea0aba9e6698f9a64669f.jpg)](https://www.freelug.org/IMG/jpg/resized_-_DSC01682.jpg)
+[![](/media/archive/2011/de1ea0aba9e6698f9a64669f.webp)](https://www.freelug.org/IMG/jpg/resized_-_DSC01682.jpg)
 
 Tout comme les 2 différentiels à glissement limité précédents, ce montage a un défaut : il faut veiller à ce que la position d’équilibre (ici d’opposition) soit regagnée une fois l’obstacle franchi. Sinon, le blocage devient permanent, ce qui n’est pas souhaitable non plus.
 
@@ -203,9 +203,9 @@ Ceux d’entre vous qui ont voulu faire un gros engin bien lourd, incluant les d
   
 Il y a des montages permettant de faire des différentiels plus solides. En voici un exemple :
 
-![](/media/archive/2329e8588d7ba675c89657b4.jpg)
+![](/media/archive/2011/2329e8588d7ba675c89657b4.webp)
 
-![](/media/archive/eecea5745453654a62ef59fd.jpg)
+![](/media/archive/2011/eecea5745453654a62ef59fd.webp)
 
 Je vois déjà votre œil averti se demander à quoi peut bien servir le long pin avec manchon rouge !
 
@@ -214,7 +214,7 @@ En fonction du volume/masse du montage total, on pourra même envisager de mettr
 
 Petite amélioration possible : utiliser un L4 avec stop pour le satellite central, ce qui évitera de faire sortir l’axe du cadre et économisera un manchon
 
-![](/media/archive/c635bccd5ce780344313e785.jpg)
+![](/media/archive/2011/c635bccd5ce780344313e785.webp)
 
 ## Soustracteur
 
@@ -228,11 +228,11 @@ En gros, une des entrée permet de faire tourner les 2 sorties à la même vites
 
 C’est très utile pour faire tourner des chenilles sans avoir à en bloquer une, et avoir une commande simple avec avance/recule sur un moteur, et droite/gauche sur l’autre.
 
-[![](/media/archive/6e8b33579845c02458a058e3.jpg)](https://www.freelug.org/IMG/jpg/resized_-_DSC01715.jpg)
+[![](/media/archive/2011/6e8b33579845c02458a058e3.webp)](https://www.freelug.org/IMG/jpg/resized_-_DSC01715.jpg)
 
-![](/media/archive/ec3ef17f339fb010be8b527d.jpg)
+![](/media/archive/2011/ec3ef17f339fb010be8b527d.webp)
 
-[![](/media/archive/56ddd0d3648a6ffc52322165.jpg)](https://www.freelug.org/IMG/jpg/resized_-_DSC01717.jpg)
+[![](/media/archive/2011/56ddd0d3648a6ffc52322165.webp)](https://www.freelug.org/IMG/jpg/resized_-_DSC01717.jpg)
 
 Merci pour votre attention !
 

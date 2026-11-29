@@ -18,7 +18,7 @@ Le jeu "LEGO dimensions" permet de jouer sur une console de jeu de salon (Wii U,
 
 "Sega c’est plus fort que toi", à l’époque ce slogan était déjà bien provocateur. Alors quand j’ai découvert le petit hérisson bleu qui courait à toutes vitesses sur ma télé grâce à la Mega Drive, j’ai trouvé du changement par rapport au petit plombier !
 
-[![](/media/archive/4636fa55136bbc849f963865.jpg)](https://www.freelug.org/IMG/jpg/Art_08.jpg)
+[![](/media/archive/2017/4636fa55136bbc849f963865.webp)](https://www.freelug.org/IMG/jpg/Art_08.jpg)
 
 Il me fallait donc cette nouvelle minifig, mais à quel prix. On ne trouve pas le pack actuellement à moins de 29 Euros. Heureusement j’ai profité d’une petite promotion dans un "super" supermarché du coin... Ce qui me donne tout de même 24,90 Euros pour une minifig et quelques pièces. Ça fait cher la collection. D’autant plus que la notice pour construire les deux véhicules n’est pas dans la boite. Le livret explique le lancement de jeu et le montage de la minifig, c’est tout. On apprend en fait qu’il faut avancer un peu dans le jeu avant que les notices de montage des différents véhicules se débloquent. Ça doit être la même chose pour tous les packs mais il faut le savoir. Sinon, on trouve les notices sur le S@H actuellement. J’ai donc pu les télécharger.
 
@@ -34,29 +34,29 @@ Comme je vous l’ai dis, les pièces sont chères dans ces packs !
 
 La boîte est du même type que toutes celles de la gamme. Elles sont de plus ou moins grande contenance suivant la taille du pack. On aime ou on n’aime pas, mais elle clashe bien. On sait ce à quoi on a droit, avec les modèles à construire en photo sur le devant. Au dos on trouve des images des différentes possibilités. Et oui, à l’image d’un set "Creator", plusieurs créations sont possibles. Ici, les deux sachets et la notice remplissent bien l’espace.
 
-[![](/media/archive/34722990c820a18432c8e929.jpg)](https://www.freelug.org/IMG/jpg/Art_01.jpg)
+[![](/media/archive/2017/34722990c820a18432c8e929.webp)](https://www.freelug.org/IMG/jpg/Art_01.jpg)
 
-[![](/media/archive/4231a6fc522738894a98e445.jpg)](https://www.freelug.org/IMG/jpg/Art_02.jpg)
+[![](/media/archive/2017/4231a6fc522738894a98e445.webp)](https://www.freelug.org/IMG/jpg/Art_02.jpg)
 
 Une petite image pour le contenu du pack.
 
-[![](/media/archive/bd5ad7532cf0eb10168926bc.jpg)](https://www.freelug.org/IMG/jpg/Art_03.jpg)
+[![](/media/archive/2017/bd5ad7532cf0eb10168926bc.webp)](https://www.freelug.org/IMG/jpg/Art_03.jpg)
 
 En plus de la minifig de Sonic et de ses pièces spécifiques, on trouve de nouvelles ailes à clipser et des axes de roues sur des plates 1X2. A voir ce que l’on pourra en faire ultérieurement... Les disques sont communs à toute la gamme "LEGO dimensions".
 
-[![](/media/archive/cfa969a0c385d616181f4012.jpg)](https://www.freelug.org/IMG/jpg/Art_04.jpg)
+[![](/media/archive/2017/cfa969a0c385d616181f4012.webp)](https://www.freelug.org/IMG/jpg/Art_04.jpg)
 
 La minifig de Sonic est très réussi. Les piques du hérisson correspondent bien à celles de la représentation habituelle de la petite mascotte. Le petit ventre est représenté sur le torse, ainsi que des piques supplémentaires dans le dos. La tête est très réussie à mon goût.
 
-[![](/media/archive/e584200ea87a52414dbdb770.jpg)](https://www.freelug.org/IMG/jpg/Art_05.jpg)
+[![](/media/archive/2017/e584200ea87a52414dbdb770.webp)](https://www.freelug.org/IMG/jpg/Art_05.jpg)
 
 La petite voiture est très sympa, avec une belle métapièce sérigraphiée. La construction n’est pas des plus simple, même avec des photos. La notice est vraiment nécessaire.
 
-[![](/media/archive/9ff0d3ba34ceebed012ff127.jpg)](https://www.freelug.org/IMG/jpg/Art_06.jpg)
+[![](/media/archive/2017/9ff0d3ba34ceebed012ff127.webp)](https://www.freelug.org/IMG/jpg/Art_06.jpg)
 
 On reconnait bien ici l’avion de Tails. Il est très réussi lui aussi.
 
-[![](/media/archive/7923c5a929b5b10081f78656.jpg)](https://www.freelug.org/IMG/jpg/Art_07.jpg)
+[![](/media/archive/2017/7923c5a929b5b10081f78656.webp)](https://www.freelug.org/IMG/jpg/Art_07.jpg)
 
 Tails et Knukles doivent suivre, mais je n’ai aucune date de leur sortie. Je ferai bien la collection complète mais j’espère que ce sera disponible dans des packs moins chers.
 

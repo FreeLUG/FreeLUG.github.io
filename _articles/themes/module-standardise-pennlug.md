@@ -23,7 +23,7 @@ Aujourd’hui, nous allons vous présenter un standard peu connu développé par
 
 Ce standard, à l’échelle Minifig, est orienté ville et train (les fans d’espace s’orienteront vers les [modules Moonbase](http://www.brickiwiki.com/page/LEGO+Moonbase)). Ce standard est clairement anti-stud : utilisation du SNOT pour des routes lisses et des plaques lisses pour les trottoirs et les traverses de chemin de fer comme le montre cet exemple.
 
-![](/media/archive/092b1c8740d2fd9b7863dfd1.jpg)
+![](/media/archive/2010/092b1c8740d2fd9b7863dfd1.webp)
 
 Ce standard a un inconvénient, c’est qu’il demande beaucoup de pièces. Ce n’est pas un inconvénient majeur pour des AFOLs aux moyens conséquents (et grâce à BrickLink). De plus ces pièces ne sont pas trop spécifiques (briques 1xn, plaques).
 
@@ -35,7 +35,7 @@ L’avantage, peut être décisif, pour vous décider à vous lancer dans ce sta
 
 C’est Cale Leiphart, créateur de ce standard et membre de PennLUG, qui souligne que ce standard permet d’augmenter le niveau de détail avec, par exemple, des plaques et bouches d’égout et divers marquages au sol. J’en veux pour preuve cette exemple pris en photo en 2005 lors de BrickFest.
 
-![](/media/archive/7693ea713acf5f45beba67a6.jpg)
+![](/media/archive/2010/7693ea713acf5f45beba67a6.webp)
 
 Retrouvez [les notices de montage](http://pennlug.com/?page_id=86).
 

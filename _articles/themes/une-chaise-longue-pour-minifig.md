@@ -13,7 +13,7 @@ source_url: "https://www.freelug.org/spip.php?article337"
 
 Lors de l’exposition de mon module à Orléans et St Etienne, vous avez peut-être remarqué la chaise longue dans laquelle se prélassait une minifig au bord du lac.
 
-![](/media/archive/233850702b95b7fc8d234de2.jpg)
+![](/media/archive/2004/233850702b95b7fc8d234de2.webp)
 
 Et bien, je vous en propose aujourd’hui la notice de montage. Ce MOC est inspiré du modèle que l’on peut voir dans le livre "L’univers Lego" page 70. Cependant si on monte ce modèle, on se rend vite compte qu’il est trop grand pour une minifig.
 
@@ -21,4 +21,4 @@ J’ai donc décidé de réduire la longueur des montants à 6 tenons (au lieu d
 
 Mais trève de bavardage ! voici la notice :
 
-[![](/media/archive/2b6f0cf53da548096da3c676.jpg)](https://www.freelug.org/IMG/jpg/deckchair.jpg)
+[![](/media/archive/2004/2b6f0cf53da548096da3c676.webp)](https://www.freelug.org/IMG/jpg/deckchair.jpg)

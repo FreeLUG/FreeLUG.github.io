@@ -16,13 +16,13 @@ Après les premiers jeux de société sans thème particulier, la société LEGO
 
 La boite (référence 3862) annonce la couleur : ce jeu de société se déroule dans l’école de Poudlard de l’univers Harry Potter reproduite sous forme d’un plateau à dominante beige, brune et grise.
 
-[![](/media/archive/4de3b19ae7a7e3394dc5c68d.jpg)](https://www.freelug.org/IMG/jpg/boite_AV.jpg)
+[![](/media/archive/2011/4de3b19ae7a7e3394dc5c68d.webp)](https://www.freelug.org/IMG/jpg/boite_AV.jpg)
 
 **Boite coté face.**
 
 La face arrière de la boite permet de se faire une idée plus précise du contenu c’est à dire 322 pièces, un dé, 9 micro figurines, une notice et une règle.
 
-![](/media/archive/3f686e6f05b2804fd6c3c1d9.jpg)
+![](/media/archive/2011/3f686e6f05b2804fd6c3c1d9.webp)
 
 **Boite coté pile.**
 
@@ -32,49 +32,49 @@ Passons les différents éléments du jeu en revue.
 
 Les pions micro figurine qui représentent les joueurs.
 
-![](/media/archive/d5e7bc46048b2da127ab9a95.jpg)
+![](/media/archive/2011/d5e7bc46048b2da127ab9a95.webp)
 
 **Les joueurs en 4 couleurs.**
 
 Le dé, son outil de démontage de faces et les 6 faces : 1, 2 ou 3 points, 2 faces rotation et une face "carte du maraudeur".
 
-![](/media/archive/ceb43526c23f84f2ca9902d7.jpg)
+![](/media/archive/2011/ceb43526c23f84f2ca9902d7.webp)
 
 **Le dé et ses faces.**
 
 Les personnages supplémentaires qui permettent de varier le jeu : Harry, Hermione, Ron, Draco, Dumbledore et Miss Teigne.
 
-![](/media/archive/4582a21f2bcefc07e2e67084.jpg)
+![](/media/archive/2011/4582a21f2bcefc07e2e67084.webp)
 
 **Les personnages en extra.**
 
 Les 12 cases 6x6 qui constituent les escaliers mobiles.
 
-[![](/media/archive/362419ff287a58c707e8fe0b.jpg)](https://www.freelug.org/IMG/jpg/escaliers.jpg)
+[![](/media/archive/2011/362419ff287a58c707e8fe0b.webp)](https://www.freelug.org/IMG/jpg/escaliers.jpg)
 
 **Les escaliers mobiles.**
 
 Les 4 cases 6x6 qui constituent les salles de classe : la tour de divination avec 4 boules de cristal, la salle des potions, la salle de zoologie et la bibliothèque. On notera qu’à part la tour de divination, les salles ont toutes 2 entrées.
 
-![](/media/archive/c4f9cb01dc604d9da5a62845.jpg)
+![](/media/archive/2011/c4f9cb01dc604d9da5a62845.webp)
 
 **Les 4 salles de classe.**
 
 Le plateau de jeu avec les 4 salles communes.
 
-[![](/media/archive/e71d18accb4438fd54c15690.jpg)](https://www.freelug.org/IMG/jpg/plateau_nu.jpg)
+[![](/media/archive/2011/e71d18accb4438fd54c15690.webp)](https://www.freelug.org/IMG/jpg/plateau_nu.jpg)
 
 **Le plateau nu.**
 
 Les quelques pièces en extra dont 2 faces alternatives pour le dé.
 
-![](/media/archive/125ad9a2c256849ea74d4739.jpg)
+![](/media/archive/2011/125ad9a2c256849ea74d4739.webp)
 
 **Les pièces en extra.**
 
 Au début du jeu, le plateau est entièrement rempli avec les salles de classe et les escaliers.
 
-[![](/media/archive/88a0cb2b0cfeb6f86894bfb6.jpg)](https://www.freelug.org/IMG/jpg/plateau.jpg)
+[![](/media/archive/2011/88a0cb2b0cfeb6f86894bfb6.webp)](https://www.freelug.org/IMG/jpg/plateau.jpg)
 
 **Le plateau au début du jeu.**
 

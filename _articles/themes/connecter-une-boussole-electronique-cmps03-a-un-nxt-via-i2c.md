@@ -19,7 +19,7 @@ But : se bricoler un capteur de type boussole pour le NXT, à partir d’un mod
 
 ## Introduction
 
-![](/media/archive/2aa58c5ed7740821b96cef78.jpg)
+![](/media/archive/2009/2aa58c5ed7740821b96cef78.webp)
 
 **Module CMPS03**
 
@@ -27,7 +27,7 @@ Pour renvoyer l’azimut, ce module CMPS03 utilise le capteur de champ magnétiq
 
 La consommation nominale du module est 15mA. Il y a deux manières de récupérer l’angle du module avec le nord magnétique, par interface I2C et par un signal PWM.
 
-[![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/cmps03.pdf "PDF - 1.2 Mio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/cmps03.pdf "PDF - 1.2 Mio")
 
 **Doc CMPS03**
 
@@ -39,13 +39,13 @@ toute la doc du capteur en 1 pdf
 
 Le protocole de communication I2C implémenté dans le CMPS03 est le même que celui utilisé pour accéder à la très populaire EEPROM 24C04.
 
-![](/media/archive/073319f5a390253f1bf99319.gif)
+![](/media/archive/2009/073319f5a390253f1bf99319.gif)
 
 **Chronogramme I2C**
 
 Premièrement, envoyer un bit de start, ensuite l’adresse du module(0xC0 par défaut) avec le bit de lecture/écriture au niveau bas, puis le numéro du registre que l’on veut lire.
 
-![](/media/archive/436df9f7340da2f0dff11853.jpg)
+![](/media/archive/2009/436df9f7340da2f0dff11853.webp)
 
 **Attention**
 
@@ -64,7 +64,7 @@ Enfin il ne vous reste plus qu’à lire 1 ou 2 octets représentant les valeurs
 Le module CMPS03 est conçu sans résistances de tirage pré-cablées, afin de permettre une meilleure gestion du bus au niveau du maître I2C. Le bus I2C nécessite des résistances de tirage sur les deux lignes, une seule fois pour tout le bus. Les valeurs de résistance recommandées par Devantech sont 10K pour 100KHz, 1,8K jusqu’à 400Khz, et 1,2K (ou même 1K) jusqu’à 1,3 Mhz. Au delà de 160Khz, ils préconisent d’ajouter un délai de 50µs de chaque coté de l’écriture de l’adresse du registre, par précaution.  
 J’ai câblé des résistances de tirage de 82K, comme préconisé par LEGO.
 
-![](/media/archive/243bd3eada99d75882feb7c4.jpg)
+![](/media/archive/2009/243bd3eada99d75882feb7c4.webp)
 
 **Résistances de tirage I2C**
 
@@ -83,7 +83,7 @@ Par I2C (non implémenté dans mon code) :
 
 Vous pouvez câbler une LED entre la patte 5 et le 5V (avec résistance de limitation de courant de 390ohm), comme indicateur de calibration. En effet, cette patte passe à l’état bas pendant la calibration, et haut le reste du temps (non testé).
 
-![](/media/archive/814d4f2df33b794195f484c0.jpg)
+![](/media/archive/2009/814d4f2df33b794195f484c0.webp)
 
 **Réalisation cablage bus I2C et poussoir de calibration**
 

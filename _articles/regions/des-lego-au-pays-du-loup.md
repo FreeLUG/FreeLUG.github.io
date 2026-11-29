@@ -31,7 +31,7 @@ Quatre passionnés de la brique ont répondu à mon appel : Pierre Charles, Pie
 
 Le layout a été établi et chacun a construit les décors.
 
-![](/media/archive/6c6d06b7402de8fc898d2b46.jpg)
+![](/media/archive/2009/6c6d06b7402de8fc898d2b46.webp)
 
 L’arrivée sur place s’est fait sans soucis majeurs, la salle a été très simple à trouver, et tout de suite nous avons pu nous installer. L’emplacement vide à pu être rempli, d’abord par les cartons, puis par la menuiserie, et enfin, par les briques.
 
@@ -43,7 +43,7 @@ Je laisse un peu de choses à dire à vous aussi, amis présent lors de ce salon
 
 Je souligne aussi la présence de Justin, qui a pu prendre les commandes un moment, pour remplacer une équipe de conduite bien fatiguée !!!
 
-![](/media/archive/1fc93313b8f38886da80984a.jpg)
+![](/media/archive/2009/1fc93313b8f38886da80984a.webp)
 
 [Vidéo](http://photos.freelug.org/main.php/v/rigal_daniel/st_chely/MVI_3574.AVI.html)
 
@@ -51,7 +51,7 @@ Je souligne aussi la présence de Justin, qui a pu prendre les commandes un mome
 
 **La partie de Pierre/Pierrolego**
 
-![](/media/archive/e78a0d56251a9aea32d3b599.jpg)
+![](/media/archive/2009/e78a0d56251a9aea32d3b599.webp)
 
 **partie Pierrolego**
 
@@ -86,11 +86,11 @@ Je me suis demandé longtemps ce que je pouvais faire pour cette exposition. Et 
 
 Je suis assez content de mon résultat :
 
-![](/media/archive/85875bf8fcb4ab42f86ef9ef.jpg)
+![](/media/archive/2009/85875bf8fcb4ab42f86ef9ef.webp)
 
 Le tracteur va certainement faire l’objet d’un article détaillé, pour les intéressés.
 
-![](/media/archive/a1576f357c483c272835a879.jpg)
+![](/media/archive/2009/a1576f357c483c272835a879.webp)
 
 Ce fut en tout cas une super exposition qui nous a à nouveau permis de passer un bon moment entre Afols du grand Sud-Est ainsi que de rencontrer des modélistes pleins d’astuces et d’entrain pour faire vivre leurs décors !
 
@@ -104,7 +104,7 @@ Une exposition si proche de la maison, à peine 3h de route, ça ne pouvait se l
 
 C’est donc de très bonne heure et bonne humeur que nous nous somme levés pour affronter les virages et le brouillard lozérien et arriver pas trop tard à Saint-Chely.
 
-![](/media/archive/7d8232574cb89cd490d6b32c.jpg)
+![](/media/archive/2009/7d8232574cb89cd490d6b32c.webp)
 
 Pour ce week-end exposition, je me suis forcé, et aidé de ma chère compagne, j’ai fait du city (j’en ai encore honte). Nous avons donc présenter un module avec 2 maisons, une mairie et un joli parc accompagné d’un extrêmement beau kiosque. Le week-end a été ponctué de quelques mises en scène de minifigs (affaire à suivre...) et de rencontre avec d’autres exposants super sympas.
 

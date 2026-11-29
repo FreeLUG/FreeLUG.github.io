@@ -16,7 +16,7 @@ Cela fait déjà quelques années qu’un petit groupe d’AFOLs essaye de faire
 
 ## Les trains de la LGV
 
-![](/media/archive/cff7096dfe88f24b5af8aa98.jpg)
+![](/media/archive/2010/cff7096dfe88f24b5af8aa98.webp)
 
 Cet article se propose de présenter tous les trains officiels ou proto qui ont roulé et sont classés sur la LGV.
 
@@ -32,7 +32,7 @@ Vous pouvez consulter les derniers classements ici : [Le record du monde de vit
 
 Fana’briques 2015
 
-![](/media/archive/3eea57896ae1250b9aba61f9.jpg)
+![](/media/archive/2015/3eea57896ae1250b9aba61f9.webp)
 
 AGV Italo : inspiré de l’AGV rouge Italo de NTV ce train entièrement articulé et entièrement motorisé avec 6 moteurs . C’est un train léger à centre de gravité bas qui détient actuellement (en 2015) le record de vitesse dans sa catégorie.
 
@@ -44,7 +44,7 @@ Première sortie à Festibriques 2011 (meilleur temps de l’évènement dans sa
 
 Briqu’Expo Diemoz 2015
 
-![](/media/archive/2941ee59e99cf9019bee4f4b.jpg)
+![](/media/archive/2015/2941ee59e99cf9019bee4f4b.webp)
 
 Train set Lego N° 10233 ’’Horizon Express’’ : sortie en 2013 et constitué d’une motrice et de 2 voitures. Set vendu non motorisé.  
 Pour le record sur la LGV ce train est constitué de deux motrices et 3 voitures. le tout motorisé avec 4 moteurs 9 V.
@@ -63,7 +63,7 @@ Train set Lego N° 7897 ’’passager train’’ : sortie en 2006 et constit
 
 Briqu’Expo Diemoz 2013
 
-![](/media/archive/87bd8d1c090237c39d7a852e.jpg)
+![](/media/archive/2015/87bd8d1c090237c39d7a852e.webp)
 
 Train set Lego N° 4511 ’’High Speed Train’’ : sortie en 2003 et constitué d’une motrice avec 1 moteur 9V et d’une voiture.
 
@@ -82,7 +82,7 @@ Rail’Expo 2014
 
 Briqu’Expo Diemoz 2015
 
-![](/media/archive/ffc5b6c2a6bfe2654973c59a.jpg)
+![](/media/archive/2015/ffc5b6c2a6bfe2654973c59a.webp)
 
 Train MOC.  
 Motorisation avec 4 moteurs 9 V : deux sur chaque motrice.  
@@ -94,7 +94,7 @@ Particulatité : la liaison entre les voitures est faite par un élastique...
 
 Saint Rambert 2009
 
-![](/media/archive/a609ee88ed15205402ef03b5.jpg)
+![](/media/archive/2012/a609ee88ed15205402ef03b5.webp)
 
 Shinkansen T700 ( [http://pic20.picturetrail.com/VOL1464/9580528/17445208/289467538.jpg](http://pic20.picturetrail.com/VOL1464/9580528/17445208/289467538.jpg) ) : Train conventionnel à 5 véhicules et 10 boggies inspiré de la série T700 avec sa jolie bande orange sur toute la longueur et ses ailerons de protection du pantographe.
 
@@ -106,7 +106,7 @@ Première sortie à Fana’briques 2008 avec 4 vieux moteurs. Dernière sortie �
 
 Fana’briques 2010
 
-![](/media/archive/1dbb07adbb17dafbc87a971c.jpg)
+![](/media/archive/2012/1dbb07adbb17dafbc87a971c.webp)
 
 Thalys PBA : Train avec deux locos et de 3 à 8 véhicules articulés inspiré du Thalys première génération de couleur rouge et gris. Il a la particularité de bien respecter les proportions du train réel par habillage des boggies et l’utilisation de stickers pour les fenêtres.
 
@@ -120,7 +120,7 @@ Première sortie à Fana’briques 2010 (meilleur temps de l’évènement dans 
 
 Fana’briques 2012
 
-![](/media/archive/6b91718a09f1157e53a507d8.jpg)
+![](/media/archive/2015/6b91718a09f1157e53a507d8.webp)
 
 * * *
 
@@ -128,7 +128,7 @@ Fana’briques 2012
 
 Fana’briques 2008
 
-![](/media/archive/1d5efc1037110ccfea9274a6.jpg)
+![](/media/archive/2015/1d5efc1037110ccfea9274a6.webp)
 
 Train MOC. C’est le premier TGV prototype réel qui a roulé.
 
@@ -140,7 +140,7 @@ Tous les détails sont ici : [http://lego.nico.free.fr/lego-tgv-001.htm](http:/
 
 Fana’briques 2008
 
-![](/media/archive/fc53e86a2b88bb2d5aba7f37.jpg)
+![](/media/archive/2015/fc53e86a2b88bb2d5aba7f37.webp)
 
 Train MOC
 
@@ -156,7 +156,7 @@ Fana’briques 2008
 
 Fana’briques 2008
 
-![](/media/archive/baaa592987ba3af337ed9052.jpg)
+![](/media/archive/2015/baaa592987ba3af337ed9052.webp)
 
 Train MOC.
 
@@ -168,7 +168,7 @@ Tous les détails sont ici : [http://lego.nico.free.fr/lego-4402.htm](http://le
 
 Fana’briques 2008
 
-![](/media/archive/255f4406f1593eff9546a4c3.jpg)
+![](/media/archive/2015/255f4406f1593eff9546a4c3.webp)
 
 Train MOC.
 
@@ -190,7 +190,7 @@ Fana’briques 2015
 
 BrickExpo Diemoz 2015
 
-![](/media/archive/3367b846ebb93d08563c4157.jpg)
+![](/media/archive/2015/3367b846ebb93d08563c4157.webp)
 
 Suite au essais à Fanabrique 2015 avec le ProtoTono il est apparu plusieurs choses :
 
@@ -214,7 +214,7 @@ Reste à savoir qui pourra le battre ...
 
 Saint Rambert 2009
 
-![](/media/archive/9f0bf060891d467c080b71ba.jpg)
+![](/media/archive/2015/9f0bf060891d467c080b71ba.webp)
 
 * * *
 
@@ -222,7 +222,7 @@ Saint Rambert 2009
 
 Fana’briques 2015
 
-![](/media/archive/8b1c1fd59bee3f0cbb96cdfb.jpg)
+![](/media/archive/2015/8b1c1fd59bee3f0cbb96cdfb.webp)
 
 1 moteur 9V
 
@@ -232,7 +232,7 @@ Fana’briques 2015
 
 Fana’briques 2012
 
-![](/media/archive/c2a66e170ecc4bad86bc5730.jpg)
+![](/media/archive/2012/c2a66e170ecc4bad86bc5730.webp)
 
 Proto noir articulé : Train prototype articulé à deux véhicules constitué de 2 locos motorisées RC à grandes roues et boggies double-moteur et un boggie central de prise de contact électrique dont il a permis de valider ce mode de motorisation.  
 Première sortie à Fana’briques 2012.
@@ -246,7 +246,7 @@ Première sortie à Fana’briques 2012 (meilleur temps de l’évènement dans 
 
 Rail-Expo 2014
 
-![](/media/archive/c37eb49cf7afe3b204aa1baa.jpg)
+![](/media/archive/2012/c37eb49cf7afe3b204aa1baa.webp)
 
 1 châssis de moteur 9V pour capter le courant et 1 moteur 9V PFS qui entraîne les roues via un train d’engrenages.
 
@@ -261,7 +261,7 @@ Ce train est très léger et si l’on accélère trop fort ==> gros patinage de
 
 Brick Expo Diemoz 2013
 
-![](/media/archive/4f55d01112fccc84ea0984a9.jpg)
+![](/media/archive/2013/4f55d01112fccc84ea0984a9.webp)
 
 En fait, je voulais carément créé un train, mais pour le record, je ne faisait rouler que les motrices.
 
@@ -285,7 +285,7 @@ J’ai voulu faire une rame complète sur le principe des TGV, mais c’est un p
 
 Fana’briques 2010
 
-![](/media/archive/a13966c19cccb5bdcce3764d.jpg)
+![](/media/archive/2015/a13966c19cccb5bdcce3764d.webp)
 
 BBR (Bleu Blanc Rouge) : Train prototype à 3 véhicules constitué de 2 locos motorisées RC à grandes roues et une voiture centrale de prise de contact électrique dont il a permis de valider ce mode de motorisation.
 
@@ -297,7 +297,7 @@ Première (et unique) sortie à Fana’briques 2010 (meilleur temps de l’évè
 
 Fanabriques 2010
 
-![](/media/archive/738bf506852674e4af389ad6.jpg)
+![](/media/archive/2012/738bf506852674e4af389ad6.webp)
 
 La Ligne Grande Longueur de Daniel me permet de tester un système anti roulis de caisse sur le boggie avant. Je n’atteindrai pas des vitesses mémorable, mais grâce à cette innovation, le train a beaucoup plus de fluidité dans le fonctionnement. Il passe en souplesse tous les raccords de rails, même à bonne vitesse en 18V.
 
@@ -315,7 +315,7 @@ Mon prototype profilé blanc et orange en est à sa quatrième version. J’ai m
 
 Rail-Expo 2014
 
-![](/media/archive/b2deca1a4490f4025b354b94.jpg)
+![](/media/archive/2013/b2deca1a4490f4025b354b94.webp)
 
 A la base un MOC pour délirer sur le thème : Batman a plein de Batappareils mais il n’a pas de bat-train, il faut réparer cette injustice.  
 Il n’a jamais été conçu pour faire de la vitesse, mais sur la LGV il s’en est sorti avec les honneurs en obtenant un temps tout a fait honorable car le modèle a un centre de gravité assez bas ce qui fait qu’il tenait bien dans les courbes.  
@@ -332,7 +332,7 @@ Le lien vers le topic de presentation sur BrickPirate.
 
 Fana’briques 2015
 
-![](/media/archive/6898e8ab6d8bf87a2746e15f.jpg)
+![](/media/archive/2015/6898e8ab6d8bf87a2746e15f.webp)
 
 Un moteur 9 V.
 
@@ -344,7 +344,7 @@ Un moteur 9 V.
 
 Fana’briques 2015
 
-![](/media/archive/e9c5977f1398c8bbf0134f86.jpg)
+![](/media/archive/2015/e9c5977f1398c8bbf0134f86.webp)
 
 Proto AGV2 : Train entièrement articulé, motorisé avec 8 moteurs PFS associés par pair et dérivé de l’AGV. C’est un train léger à centre de gravité bas, avec deux prises de contact électrique, des pivots amortis et une puissante motorisation PFS.
 
@@ -356,7 +356,7 @@ Première (et unique) sortie à Fana’briques 2015.
 
 Rail-Expo 2014
 
-![](/media/archive/f2406c668a646a41dee0d832.jpg)
+![](/media/archive/2012/f2406c668a646a41dee0d832.webp)
 
 Un chassis de moteur 9V pour capter le courant et un moteur de traction PSF avec de grandes roues.
 
@@ -366,7 +366,7 @@ Un chassis de moteur 9V pour capter le courant et un moteur de traction PSF avec
 
 Rail-Expo 2014
 
-![](/media/archive/965120066aa6cc49dda06149.jpg)
+![](/media/archive/2015/965120066aa6cc49dda06149.webp)
 
 1 moteur 9V Lego.
 
@@ -376,7 +376,7 @@ Rail-Expo 2014
 
 Briqu’Expo Diemoz 2015
 
-![](/media/archive/7c1dc61f248da25d7dbbced2.jpg)
+![](/media/archive/2015/7c1dc61f248da25d7dbbced2.webp)
 
 2 moteurs 9V Lego.
 
@@ -386,7 +386,7 @@ Briqu’Expo Diemoz 2015
 
 Rail-Expo 2014
 
-![](/media/archive/fa780c06d00f3b826e5c9553.jpg)
+![](/media/archive/2015/fa780c06d00f3b826e5c9553.webp)
 
 1 moteur 9V.
 
@@ -396,7 +396,7 @@ Rail-Expo 2014
 
 Fana’briques 2010
 
-![](/media/archive/c53ee7e80c95acd46353046f.jpg)
+![](/media/archive/2012/c53ee7e80c95acd46353046f.webp)
 
 Train historique. Le 28 octobre 1903, elle roule à 210,200 km/h
 
@@ -408,7 +408,7 @@ Train historique. Le 28 octobre 1903, elle roule à 210,200 km/h
 
 Briqu’Expo Diemoz 2015
 
-![](/media/archive/c3a36960140e879f6d0d17ed.jpg)
+![](/media/archive/2015/c3a36960140e879f6d0d17ed.webp)
 
 Rame TER : X 76500 encore nommée AGC (Autorail Grande Capacité) ou XCG.  
 Il s’agit d’un train composé de 3 ou 4 caisses. Les versions auvergnates sont à motorisation diesel et transmission électrique et roulent sur les lignes Clermont-Ferrand - Roanne - Lyon ; Clermont-Ferrand - Aurillac ; Clermont-Ferrand - Gannat ; Clermont-Ferrand - Moulins - Dijon ; Clermont-Ferrand - Nîmes ; Clermont-Ferrand - Moulins - Nevers.
@@ -419,7 +419,7 @@ Il s’agit d’un train composé de 3 ou 4 caisses. Les versions auvergnates so
 
 Briqu’Expo Diemoz 2015
 
-![](/media/archive/41a0f7633654731bbe093f55.jpg)
+![](/media/archive/2015/41a0f7633654731bbe093f55.webp)
 
 * * *
 
@@ -427,7 +427,7 @@ Briqu’Expo Diemoz 2015
 
 Fana’briques 2010
 
-![](/media/archive/768e6a867f3e799d61e90951.jpg)
+![](/media/archive/2012/768e6a867f3e799d61e90951.webp)
 
 "A cette vitesse, faire profilé ne sert à rien". Ok je prends la chose au pied de la lettre et du coup voilà le deuxième prototype : "La flèche Auvergnate", rouge et blanc et tout plat devant. J’aurais pu faire encore plus plat, mais bon, je voulais qu’il soit esthétique, quand même. Malgré un aspect bien différent, la conception reste identique à la version 3 de mon premier prototype. En revanche, il est équipé d’un moteur de train PFS.
 
@@ -443,7 +443,7 @@ Très important, le freinage. On a beaucoup de mal à passer la courbe à vitess
 
 Fana’briques 2010
 
-![](/media/archive/7ee2615a73e4d32f3d03c458.jpg)
+![](/media/archive/2012/7ee2615a73e4d32f3d03c458.webp)
 
 Train historique. Le Schienenzeppelin, c’est-à-dire Zeppelin sur rails, est un véhicule ferroviaire automoteur propulsé par hélice conçu par l’ingénieur Franz Kruckenberg en 1929.  
 Ce Schienenzeppelin, que Kruckenberg qualifiait d’« aérotrain » (Flugbahn-Wagen), demeura un prototype. Avec 230,2 km/h, Le 21 juin 1931 il battit le record de vitesse sur rail, et le conserva 24 ans.
@@ -454,7 +454,7 @@ Ce Schienenzeppelin, que Kruckenberg qualifiait d’« aérotrain » (Flugbahn
 
 Brick-Expo Diemoz 2013
 
-![](/media/archive/43d03843b6e9b2f08208c1dc.jpg)
+![](/media/archive/2012/43d03843b6e9b2f08208c1dc.webp)
 
 Un fourgon avec 2 châssis de moteur 9V pour capter le courant et sur la locomotive 4 moteurs buggy qui entraînent les roues via un train d’engrenages.  
 L’idée est de pouvoir augmenter la vitesse de rotation des roues pour aller plus vite.  
@@ -468,7 +468,7 @@ En fait ce train est beaucoup trop motorisé et pas assez lourd.
 
 Fana’briques 2010
 
-![](/media/archive/39aa10d0a0bacab87bf13bf9.jpg)
+![](/media/archive/2012/39aa10d0a0bacab87bf13bf9.webp)
 
 * * *
 

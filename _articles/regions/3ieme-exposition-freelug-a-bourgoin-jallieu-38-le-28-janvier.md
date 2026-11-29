@@ -23,11 +23,11 @@ Alors c’est vrai que la brique LEGO est vraiment un jouet actuel, vu la campag
 
 Nous allons présenter la boite 200 .
 
-![](/media/archive/ed298a8778bc4d22ab43ec47.jpg)
+![](/media/archive/2007/ed298a8778bc4d22ab43ec47.webp)
 
 Bien sur, nous allons aussi monter un "petit" réseau de train de 5m x 2,50m...
 
-![](/media/archive/679f390cefdcff7f04961d3b.jpg)
+![](/media/archive/2007/679f390cefdcff7f04961d3b.webp)
 
 Alors, Denis Huot et moi même, nous vous invitons à venir nous voir, histoire de faire un bout de causette.
 

@@ -27,7 +27,7 @@ En tous les cas, cette nouvelle participation ne déroge pas à la règle avec d
 
 Merci à tous pour votre participation et rendez vous l’année prochaine si vous le voulez bien.
 
-[![](/media/archive/f2d4cb4e482cbe880e87a493.jpg)](https://www.freelug.org/IMG/jpg/Photo_52_.jpg)
+[![](/media/archive/2015/f2d4cb4e482cbe880e87a493.webp)](https://www.freelug.org/IMG/jpg/Photo_52_.jpg)
 
 _JAC_
 
@@ -58,20 +58,20 @@ _Laurent_
 
 Super expo, comme l’année dernière, pour un peu je signerais presque pour l’année prochaine, même s’il n’y a rien de sûr. Parce que l’accueil est tellement bon que l’on voudrait ne jamais repartir. Merci à Jérôme et Séverine pour l’organisation et la logistique, on a juste à glisser les pieds sous la table et pour ça vous êtes à remercier.
 
-[![](/media/archive/085354d552e616303216368b.jpg)](https://www.freelug.org/IMG/jpg/IMG_1722.jpg)
+[![](/media/archive/2015/085354d552e616303216368b.webp)](https://www.freelug.org/IMG/jpg/IMG_1722.jpg)
 
 La partie LEGO était vraiment sympa comme l’année dernière, mais j’ai beaucoup apprécier les artistes qui étaient relégués dans la salle du fond. Si vous les avez ratés, tant pis pour vous ;-) mais bon je vous met la photo du mini groot pour vous faire saliver.
 
-[![](/media/archive/e33db6fe305f603cbd6c80e5.jpg)](https://www.freelug.org/IMG/jpg/IMG_1735.jpg)
+[![](/media/archive/2015/e33db6fe305f603cbd6c80e5.webp)](https://www.freelug.org/IMG/jpg/IMG_1735.jpg)
 
 Bon Jérôme si tu arrives à me soudoyer, je pense que je vais être obligé de revenir l’année prochaine ;-)  
 Je vous ai mis la photo aussi du plus beau cosplay à mon gout.
 
-[![](/media/archive/807a21bb10c53f068c499b02.jpg)](https://www.freelug.org/IMG/jpg/IMG_1770.jpg)
+[![](/media/archive/2015/807a21bb10c53f068c499b02.webp)](https://www.freelug.org/IMG/jpg/IMG_1770.jpg)
 
 Et une image de mon petit diorama, pas toucher !!!! (private joke, les intéressés se reconnaitront)
 
-[![](/media/archive/c9ee509bbb895155e6ee5b15.jpg)](https://www.freelug.org/IMG/jpg/IMG_1771.jpg)
+[![](/media/archive/2015/c9ee509bbb895155e6ee5b15.webp)](https://www.freelug.org/IMG/jpg/IMG_1771.jpg)
 
 _Xaviator_
 
@@ -79,7 +79,7 @@ _Xaviator_
 
 Le côté gros délire de cette convention m’avais déjà bien plu l’année passée, en tant que visiteur. Cette année, du coup, j’ai amené Grodédeu ! Bon il y avait de la concurrence, mais il en faut plus que ça pour l’inquiéter.
 
-[![](/media/archive/405ae36f9229aca01ace257c.jpg)](https://www.freelug.org/IMG/jpg/20150502_113348.jpg)
+[![](/media/archive/2015/405ae36f9229aca01ace257c.webp)](https://www.freelug.org/IMG/jpg/20150502_113348.jpg)
 
 Très bonne ambiance au stand LEGO malgré la chaleur importante dûe à la quantité impressionnante de gens présents dans cette salle. Quoique la construction (et déconstruction !) du Vador géant n’est pas étrangère à ma métamorphose finalement assez rapide en serpillière humaine... J’aurais dû mettre un distille frémen, comme ça, après, j’aurais pu arroser les plantes !
 

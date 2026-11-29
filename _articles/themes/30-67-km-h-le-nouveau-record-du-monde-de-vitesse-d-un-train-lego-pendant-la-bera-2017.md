@@ -30,27 +30,27 @@ Et petite nouveauté, ajout d’une 3ème catégorie : la catégorie "_Hors Cat
 
 Record actuel : 30,67 km/h - nouveau record établi lors de BERA 2017 (Briqu’Expo Rhône-Alpes 2017)
 
-![](/media/archive/d5297f8b048829bcecf908b7.jpg)
+![](/media/archive/2017/d5297f8b048829bcecf908b7.webp)
 
-![](/media/archive/3eea57896ae1250b9aba61f9.jpg)
+![](/media/archive/2015/3eea57896ae1250b9aba61f9.webp)
 
 **L’AGV Italo - nouveau record à 27,47 Km/h**
 
-[![](/media/archive/3d9766f90d92caede6329452.jpg)](https://www.freelug.org/IMG/jpg/Record_201709_Alls3Run_A04_Officiel.jpg)
+[![](/media/archive/2017/3d9766f90d92caede6329452.webp)](https://www.freelug.org/IMG/jpg/Record_201709_Alls3Run_A04_Officiel.jpg)
 
 **Récapitulatif catégorie "Proto"**
 
 Record actuel : 29,99 km/h - nouveau record établi lors de Briqu’Expo Diémoz 2015
 
-![](/media/archive/3367b846ebb93d08563c4157.jpg)
+![](/media/archive/2015/3367b846ebb93d08563c4157.webp)
 
-![](/media/archive/60bd253105fed4e02e013fc8.jpg)
+![](/media/archive/2015/60bd253105fed4e02e013fc8.webp)
 
-[![](/media/archive/75245246296c1f13b79e09be.jpg)](https://www.freelug.org/IMG/jpg/Record_201709_Alls3Run_A03_Proto.jpg)
+[![](/media/archive/2017/75245246296c1f13b79e09be.webp)](https://www.freelug.org/IMG/jpg/Record_201709_Alls3Run_A03_Proto.jpg)
 
 **Récapitulatif catégorie "Hors catégorie"**
 
-![](/media/archive/b79fc3bb583b7d8e7dcb6738.jpg)
+![](/media/archive/2017/b79fc3bb583b7d8e7dcb6738.webp)
 
 \*-\*-\*-  
 AZATOR

@@ -15,17 +15,17 @@ J’ai demandé au président du comité des fêtes si je pouvais réaliser une 
 
 J’ai fait deux semaines de préparation pour une première exposition et je fus très contant de ma petite exposition, qui s’est déroulée le 9 mai 2010.
 
-![](/media/archive/3aa2d52de058d771f8bb96f5.jpg)
+![](/media/archive/2010/3aa2d52de058d771f8bb96f5.webp)
 
 Elle a attiré énormément de spectateurs et surtout des enfants qui étaient tout épanouis, et même les anciens étaient tout émerveillés en voyant les réalisations, leur rappelant leurs enfance.
 
-![](/media/archive/37bf38249219e7a3ed4712c9.jpg)
+![](/media/archive/2010/37bf38249219e7a3ed4712c9.webp)
 
 **France Bleu Orléans**
 
 En cour d’après-midi, Sébastien Hamon m’a rejoint pour voir un peu mon exposition et m’expliquer certains trucs que je pourrais améliorer pour la prochaine.
 
-![](/media/archive/5da00fcaa717a59b6477664c.jpg)
+![](/media/archive/2010/5da00fcaa717a59b6477664c.webp)
 
 **Les canards**
 

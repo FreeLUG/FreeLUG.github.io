@@ -54,9 +54,9 @@ F : Comment s’inscrire sur Flickr ? Et comment rejoindre le groupe FreeLUG 
 B : pour l’inscription à Flickr, direction le site avec ce lien : [http://www.flickr.com/](http://www.flickr.com/)  
 et pour rejoindre l’aventure, une fois votre compte créé, dans l’onglet Groupe, cliquez sur rechercher un groupe et tapez Freelug.
 
-![](/media/archive/5595152e38a2465e01d8f14b.jpg)
+![](/media/archive/2011/5595152e38a2465e01d8f14b.webp)
 
-![](/media/archive/1e9a724e660c87d2fa65c6c2.jpg)
+![](/media/archive/2011/1e9a724e660c87d2fa65c6c2.webp)
 
 Cliquez sur l’icône du groupe FreeLUG, puis cliquez sur rejoindre le groupe.  
 C’est aussi simple que çà !

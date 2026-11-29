@@ -54,7 +54,7 @@ Le but du jeu est de déplacer un tas de briques d’une zone à une autre le pl
 
 Description de la piste :
 
-![](/media/archive/a0ed5d9f4c6594bfd0c0022f.jpg)
+![](/media/archive/2008/a0ed5d9f4c6594bfd0c0022f.webp)
 
 Une piste comporte deux zones, une de départ et une d’arrivée de dimensions 50x50cm et distantes de 1m. Elles seront délimitées par du ruban adhésif.
 

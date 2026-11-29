@@ -27,7 +27,7 @@ Je me suis imposé une largeur de 3 tenons pour le corps de la vache. C’est un
 
 Ainsi, il fallait introduire un moteur de 2 tenons dans un espace de 3 tenons tout en conservant de quoi faire le corps de la vache... La solution que j’ai adaptée est l’utilisation de panels ([pièce 2362](http://www.peeron.com/inv/parts/2362)). Une autre solution aurait pu être l’utilisation de la technique SNOT.
 
-![](/media/archive/4b9d12f364ad0fd1db62c8e8.jpg)
+![](/media/archive/2004/4b9d12f364ad0fd1db62c8e8.webp)
 
 Ces panels de 3 briques de haut permettent tout juste de placer le micromoteur et une plate électrique pour alimenter le moteur, et il reste de l’espace pour un peu plus d’un tiers de brique, espace qui sera reservé pour l’axe de transmission.
 
@@ -37,7 +37,7 @@ Il restait ensuite à faire le cou qui doit tourner, et sur lequel la tête doit
 
 La seule solution trouvée pour le cou est l’utilisation d’un tile 1x4. Toutefois, cette solution impose que les cornes de la vache ne soient pas fixées (elles coulissent sur le tile).
 
-![](/media/archive/007e18d2348d22d02bdc115d.jpg)
+![](/media/archive/2004/007e18d2348d22d02bdc115d.webp)
 
 Le cache devant la vache est fait en SNOT et inclut les pates avant.
 

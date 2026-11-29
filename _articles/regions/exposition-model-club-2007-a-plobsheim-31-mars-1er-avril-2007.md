@@ -17,25 +17,25 @@ Comme toujours, nous sommes accueillis à bras ouverts.
 
 Comme toujours, mon layout passe à la trappe, et nous nous adaptons à la disposition des tables. Comme toujours nous avons plus de place que notre demande initiale. Nous relevons ce défi sans encombre. Nous disposons de grilles murales pour nos posters ainsi que pour notre banderole. Merci aux organisateurs.
 
-![](/media/archive/51639c4a580b709933fabd28.jpg)
+![](/media/archive/2007/51639c4a580b709933fabd28.webp)
 
 **2ème Défi : L’animation.**
 
 Sur notre stand, Thierry Meyer s’occupe de son réseau de trains anciens qui attirent tant les nostalgiques que les jeunes.
 
-![](/media/archive/31a1dc7495dc5475c327e44c.jpg)
+![](/media/archive/2007/31a1dc7495dc5475c327e44c.webp)
 
 Marc Klein fait quelques démonstrations avec son robot NXT en épatant le public.
 
-![](/media/archive/ba45556ce2fa15fa48c679ad.jpg)
+![](/media/archive/2007/ba45556ce2fa15fa48c679ad.webp)
 
 Mes enfants et moi, nous nous donnons des sueurs froides ainsi qu’au public avec notre réseau 9V (DCC free, je précise). Oui, Oui, les trains 9V sont capables de prouesses, surtout les automotrices de Nico.
 
-![](/media/archive/4b8734a25802d9db81c8f238.jpg)
+![](/media/archive/2007/4b8734a25802d9db81c8f238.webp)
 
 Cascades, dérapages, drift, collisions, etc. Pour l’occasion, j’ai installé une double boucle de la mort qui tue :) autour des modèles de Nico.
 
-![](/media/archive/c5f3b01b449e34f9a3406bd3.jpg)
+![](/media/archive/2007/c5f3b01b449e34f9a3406bd3.webp)
 
 9V, Fast and Furious !!! Y a qu’à voir les vidéos ([format Quicktime](http://www.apple.com/fr/quicktime/download/win.html)) pour s’en convaincre.
 
@@ -65,4 +65,4 @@ Ecrire cet article 1 mois et demi après l’exposition, là j’ai fait fort. L
 
 **Remerciements :**
 
-![](/media/archive/22d0edef805979341802d5b4.jpg)
+![](/media/archive/2007/22d0edef805979341802d5b4.webp)

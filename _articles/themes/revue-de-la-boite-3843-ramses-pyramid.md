@@ -16,19 +16,19 @@ Et voici que la revue des dix jeux de société LEGO approche de la fin. Aujourd
 
 Revenons donc à Ramses Pyramid qui arbore fièrement sa récompense "TOY innovation 2009" dans un ovale rouge. Cette récompense est donc très prometteuse pour l’intérêt de ce jeu, et à vrai dire, c’est la raison pour laquelle je l’ai testé en dernier (enfin tout de même avant le Creationary bien sûr).
 
-![](/media/archive/b4501570145bd584c2ab4759.jpg)
+![](/media/archive/2009/b4501570145bd584c2ab4759.webp)
 
 **Le logo de la récompense.**
 
 L’ouverture de la boîte ne révèle rien de particulier à part bien sûr le retour de la plaque de base 32x32 en Tan.
 
-![](/media/archive/72cfb3b9d01a2c6589564e90.jpg)
+![](/media/archive/2009/72cfb3b9d01a2c6589564e90.webp)
 
 **Ouverture de la boîte**
 
 Pour ce qui est des nouvelles pièces, on remarquera aussi la Tile 2x2 avec un tenon central en Dark Tan.
 
-![](/media/archive/47690a6042bd1c9fe802c27b.jpg)
+![](/media/archive/2009/47690a6042bd1c9fe802c27b.webp)
 
 **Nouvelle pièce !!**
 
@@ -36,13 +36,13 @@ On pourrait se demander la raison de cette nouvelle pièce, mais en fait, elle e
 
 La construction de la pyramide a donné un peu de fil à retordre à ma fille (comme les vraies pyramides dont la construction reste assez mystérieuse !), car il s’agit de construire des carrés avec 4 pièces identiques à chaque fois.
 
-![](/media/archive/8c251505128a2f02904ee6ba.jpg)
+![](/media/archive/2009/8c251505128a2f02904ee6ba.webp)
 
 **Construction de la pyramide : aussi difficile que pour les vraies ?**
 
 La pyramide est faite d’un empilement de carrés qui s’emboîtent sans se clipser sur des tenons. La raison est que la pyramide peut tourner durant la partie, donc son maniement doit être aisé. Notez aussi la présence des tiles 1x1 marron qui sont en fait juste des marqueurs pour placer les cônes transparents.
 
-![](/media/archive/656a23a7cec00b62b2980a50.jpg)
+![](/media/archive/2009/656a23a7cec00b62b2980a50.webp)
 
 **Éléments de la pyramide**
 
@@ -50,7 +50,7 @@ Qu’en est-il du jeu maintenant ? Et bien oui, je peux dire qu’il mérite sa
 
 Comme dans toutes les boîtes de la gamme, il y a un dé à lancer au début de son tour. Le dé est un des plus décorés de la gamme. Il est fait de tiles 2x2 sérigraphiées comportant deux types d’information : un classique nombre de points pour déplacer son personnage, et un petit dessin représentant les actions spéciales que l’on peut faire.
 
-![](/media/archive/13f4ada7f0afeeba79ad89b8.jpg)
+![](/media/archive/2009/13f4ada7f0afeeba79ad89b8.webp)
 
 **Le dé**
 
@@ -58,7 +58,7 @@ Pour déplacer son pion, on lance donc le dé et on le déplace du nombre de poi
 **–** soit on possède un cône coloré de la même couleur que celui sur la marche que l’on veut gravir ;  
 **–** soit on désigne un temple secret, dont on retire le dôme pour montrer la couleur du cône à l’intérieur qui doit bien sûr être de la même couleur que celui sur la marche que l’on veut gravir.
 
-![](/media/archive/8e9d000ea5094b15b7f12088.jpg)
+![](/media/archive/2009/8e9d000ea5094b15b7f12088.webp)
 
 **Les petits "temples secrets"**
 
@@ -71,7 +71,7 @@ Pour ce qui est des actions spéciales indiquées par le dé, elles sont au nomb
 
 La rotation de la pyramide est une action redoutable, car elle permet d’éloigner une momie qui était sur la marche juste au dessus de son pion, ou bien d’amener une marche avec un cône dont on possède la couleur ou dont on connait l’emplacement dans un des temples secrets.
 
-![](/media/archive/c2087af44aca6237d616de3f.jpg)
+![](/media/archive/2009/c2087af44aca6237d616de3f.webp)
 
 **Photo de famille**
 

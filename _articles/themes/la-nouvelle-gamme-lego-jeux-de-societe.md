@@ -16,7 +16,7 @@ Vous vous doutez sûrement que je suis un fan de LEGO, mais je suis aussi un fan
 
 Je me doute qu’il y aura des détracteurs face à ce nouveau mélange, mais personnellement j’ai toujours été convaincu du mélange entre les briques LEGO et les jeux de société et c’est pour cette raison que j’ai créé mes propres règles de wargame pour briques LEGO, [c.f. mon site Bow](http://bow.lswproject.com/). Aussi je n’ai pas hésité un instant à acheter la collection complète.
 
-![](/media/archive/76c18380044b031096f5d8f1.jpg)
+![](/media/archive/2009/76c18380044b031096f5d8f1.webp)
 
 **Toute la collection : 10 jeux**
 
@@ -30,7 +30,7 @@ Toutes les boîtes font 6 cm de hauteur, ensuite elles sont réparties en 4 tail
 
 Comme sur presque toutes les boîtes de jeux de société, TLC a ajouté quelques pictogrammes pour indiquer le nombre de joueurs, l’âge minimum, ainsi que la durée de jeu.
 
-![](/media/archive/8b9b63b3d7a551dd8a9b7080.jpg)
+![](/media/archive/2009/8b9b63b3d7a551dd8a9b7080.webp)
 
 **Pictogrammes**
 
@@ -38,7 +38,7 @@ D’autre part, toutes les boîtes arborent la photo du dé personnalisable qui,
 
 Avoir un dé que l’on peut personnaliser à volonté en fonction de nos désir est franchement très séduisant. Cela permet par exemple de changer les probabilités en utilisant deux tiles de même couleurs. On peut même faire du pile ou face en utilisant 3 tiles blanches et 3 noires. Ou bien on peut créer une probabilité de 1/6 en utilisant une tile rouge et 5 blanches : dans la majeur partie du temps, il ne se passe rien, mais si le joueur tombe sur le rouge, BOOM ça explose !
 
-![](/media/archive/469ebb9e95f2bb7b9f40ff49.jpg)
+![](/media/archive/2009/469ebb9e95f2bb7b9f40ff49.webp)
 
 **Le dé Lego**
 
@@ -48,7 +48,7 @@ En revanche les arrêtes du dé sont formées d’une sorte de caoutchouc élast
 
 Fait amusant, TLC a ajouté dans les boîtes une [clef plate pour minifig réf 4006](http://www.peeron.com/inv/parts/4006), pour aider à défaire le dé. Ainsi la vieille clef plate se retrouve reconvertie en décapsuleur à dé...
 
-![](/media/archive/b68218bcb5b1248ce002a0fb.jpg)
+![](/media/archive/2009/b68218bcb5b1248ce002a0fb.webp)
 
 **Décapsuleur de Dé !**
 

@@ -18,43 +18,43 @@ Jusqu’à ce jour de Septembre 2003, ou je décide d’aller voir une course de
 
 Donc, malgré la pluie battante, je me suis baladé dans le paddock, l’accès étant libre aux visiteurs. J’ai pris pas mal de photos de tous ces camions si extraordinaires et si uniques. De retour chez moi je regarde les clichés que j’ai pris et je constate que je peux lire une adresse internet sur un beau Volvo aux couleurs rouge vifs. J’écris un petit mail de sympathie et sans aucune arrière-pensée, je présente mon diorama de courses de camions que j’exposai à l’époque. Vous pouvez voir les photos que j’ai pris lors de [l’exposition à Nohanent en 2007](http://photos.freelug.org/main.php/v/JAC/Exposition/Expositions2007/Nohanent-2007/).
 
-![](/media/archive/3316685eb40054dff8e8f113.jpg)
+![](/media/archive/2013/3316685eb40054dff8e8f113.webp)
 
 C’est alors que je reçois une réponse des plus inattendues. La personne, très intéressée me demande de construire leur camion en briques LEGO. Il se trouve que c’est le préparateur en électricité du camion qui me répond en personne. J’envoie plusieurs mail pour être bien sur d’avoir bien compris, mais c’est bien cela. J’explique alors que je suis partant pour tout construire et livrer le camion en boite avec une notice papier.
 
 Première étape, construction et mise au point du camion, non, faut pas s’emporter non plus... Mais en revanche, nous avons échangé encore quelques mails pour finaliser la construction et coller au mieux au vrai camion de course. J’ai même pu faire un déplacement au garage Volvo de Sorgue pour une visite de l’atelier.
 
-![](/media/archive/bff75be652aa6214f5ca546c.jpg)
+![](/media/archive/2013/bff75be652aa6214f5ca546c.webp)
 
 Pour donner encore plus de caractère à ce Volvo de course, je suis allé chercher les autocollants chez l’imprimeur qui édite ceux pour le vrai camion. On a fait la réduction du fichiers en direct. Bon, ils font un peu épais sur les briques LEGO, mais ça fait bien !!
 
-![](/media/archive/da7bcb605998e4842ee40640.jpg)
+![](/media/archive/2013/da7bcb605998e4842ee40640.webp)
 
 Une foi le camion terminé, je passe à la mise en notice. Certains font l’inverse, mais je préfère tester les constructions avec mes briques. Je travaille avec MLCad pour la modélisation, puis je transforme le fichier avec L3PAddon et enfin, je sort une belle image virtuelle avec Pov-Ray. Il suffit de placer l’image correctement pour bien montrer les pièces que l’on rajoute. Mais le plus compliqué à faire c’est de préparer les fichiers pour l’imprimerie. Pourtant j’ai pris énormément de plaisir à créer le livret de la notice, à faire correspondre les pages et à faire en sorte que tout se suive correctement. Surtout que j’ai imprimé les feuilles en A5 pour une notice en A3 ! Grâce à l’imprimeur que j’avais trouvé, j’ai pu avoir une belle couverture en papier glacé. J’ai appris à ce moment là qu’il fallait une bonne résolution des fichiers image pour avoir un bon rendu sur papier. Pour cette notice c’était trop tard, les images ne sont pas vraiment belles.
 
-![](/media/archive/487f02568cb3af43f228f32e.jpg)
+![](/media/archive/2013/487f02568cb3af43f228f32e.webp)
 
 Ensuite, je passe à la création de la boîte. Je la voulais type maquette avec des inscriptions sur le côté, des photos de détails du modèle, une photo du vrai, un design du dessus qui me serve de marque et même une référence. J’ai pris aussi beaucoup de plaisir à cette création. Le rendu était vraiment satisfaisant. Heureusement, je n’ai pas fait comme pour la notice et les images à imprimer ont une résolution suffisante. Les boites, je sais faire, il suffit de prévoir des rabats sur les bords pour les coller entre eux. La boite est constituée d’un fond en carton de base et d’un couvercle. J’ai aussi fait des recherches à ce sujet pour au final faire le travail moi-même. La série étant vraiment très réduite.
 
-![](/media/archive/56d84fd231b669233352eabe.jpg)
+![](/media/archive/2013/56d84fd231b669233352eabe.webp)
 
 Pour bien présenter le camion fini, j’ai construit un morceau de piste avec une représentation d’un virage. Aujourd’hui je peux le faire en brique mais ce n’était pas le cas à l’époque...
 
-![](/media/archive/ab72c702dfe312dbd1104c74.jpg)
+![](/media/archive/2013/ab72c702dfe312dbd1104c74.webp)
 
 L’année suivante, je me suis présenté au circuit de Charade avec deux boites à monter. Un membre du team s’est mis de suite à la construction et le pilote [Franck Conti](http://s300232766.onlinehome.fr/franck_conti.html) pose fièrement avec "mon" camion en LEGO. Aujourd’hui il trône encore sur le site officiel du [team TCS](http://s300232766.onlinehome.fr/maquettes.html), dans la partie maquette.
 
-![](/media/archive/d45d7a7f9486e6b3a0382189.jpg)
+![](/media/archive/2013/d45d7a7f9486e6b3a0382189.webp)
 
-![](/media/archive/fef1e04b451c76ef63e65075.jpg)
+![](/media/archive/2013/fef1e04b451c76ef63e65075.webp)
 
-![](/media/archive/63d8d9277cfd1b56a15e0109.jpg)
+![](/media/archive/2013/63d8d9277cfd1b56a15e0109.webp)
 
 Mais voilà, tout cela je l’ai fait avant la création du site [Bricklink](http://www.bricklink.com/) et de la mise en place de la vente de pièce par [pick-a-brick](http://shop.lego.com/fr-FR/Pick-A-Brick-ParTheme) sur le [shop Lego](http://shop.lego.com/fr-FR/) ou dans les parc d’attraction. Du coup, pour avoir les pièces neuves, j’ai acheté des boîtes et j’ai commandé des sachets de pièces au détail, vendus à ce moment là. Ce qui au final s’en ressentait énormément sur le prix total de la boîte, surtout avec 40 Euros de frais d’imprimerie...
 
 Très pris par l’engouement, j’ai fait aussi une boite pour un modèle plus petit, un mini-bus, contenant moins de pièces et d’un budget plus faible. Là, avec l’expérience du camion de course, j’ai sorti une notice très propre. Mais un plantage PC m’a fait perdre tous les fichiers, tous...
 
-![](/media/archive/c32c781ce63eb6710beb1f02.jpg)
+![](/media/archive/2013/c32c781ce63eb6710beb1f02.webp)
 
 Il faut énormément de travail pour avoir ce résultat. C’est un long investissement, juste pour le plaisir quelquefois. Mais c’est surtout à cause du problème de l’approvisionnement en briques que j’ai abandonné ces projets pour passer à la vente de CD de notice uniquement.
 

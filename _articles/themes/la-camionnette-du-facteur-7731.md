@@ -16,7 +16,7 @@ C’est le montage de cette dernière que j’ai choisi de vous décrire.
 
 ## Descriptif de la boite
 
-[![](/media/archive/01d31f320d0e10d1bba5747f.jpg)](https://www.freelug.org/IMG/jpg/P1190017.jpg)
+[![](/media/archive/2008/01d31f320d0e10d1bba5747f.webp)](https://www.freelug.org/IMG/jpg/P1190017.jpg)
 
 **la boite**
 
@@ -29,7 +29,7 @@ On la trouve sur le [shop](http://shop.lego.com/ByTheme/Product.aspx?p=7731&cn=3
 
 ## Montage
 
-[![](/media/archive/f13b71f79060d37bfec79591.jpg)](https://www.freelug.org/IMG/jpg/P1190018.jpg)
+[![](/media/archive/2008/f13b71f79060d37bfec79591.webp)](https://www.freelug.org/IMG/jpg/P1190018.jpg)
 
 **contenu de la boite**
 
@@ -37,21 +37,21 @@ Après ouverture de la boîte, on retrouve la notice de montage avec une planche
 
 Après un bref aperçu des pièces, on s’attaque à la construction du personnage ainsi que d’une boîte aux lettres, puis on commence la camionnette.
 
-[![](/media/archive/574db1c6adbc2a7407d00739.jpg)](https://www.freelug.org/IMG/jpg/P1190024.jpg)
+[![](/media/archive/2008/574db1c6adbc2a7407d00739.webp)](https://www.freelug.org/IMG/jpg/P1190024.jpg)
 
 **étape 8**
 
-[![](/media/archive/013a452063d8ba5e24c6baa4.jpg)](https://www.freelug.org/IMG/jpg/P1190026.jpg)
+[![](/media/archive/2008/013a452063d8ba5e24c6baa4.webp)](https://www.freelug.org/IMG/jpg/P1190026.jpg)
 
 **étape 14**
 
-[![](/media/archive/10b9b306ea428b7130cb9dd8.jpg)](https://www.freelug.org/IMG/jpg/P1190029.jpg)
+[![](/media/archive/2008/10b9b306ea428b7130cb9dd8.webp)](https://www.freelug.org/IMG/jpg/P1190029.jpg)
 
 **fin de la construction**
 
 Il est vrai que c’est une construction facile, mais c’est un plaisir, puisque l’on se retrouve avec une charmante camionnette à placer dans notre ville.
 
-[![](/media/archive/9dd20b4cc3fa261cef72f40d.jpg)](https://www.freelug.org/IMG/jpg/P1190030.jpg)
+[![](/media/archive/2008/9dd20b4cc3fa261cef72f40d.webp)](https://www.freelug.org/IMG/jpg/P1190030.jpg)
 
 **distribution du courier**
 

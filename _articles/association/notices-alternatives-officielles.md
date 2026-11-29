@@ -24,12 +24,12 @@ On ne les trouvera pas sur le [service de téléchargement des notices](http://w
 
 On en trouve à l’heure de rédaction de cet article sur la [gamme PowerMiners](http://powerminers.lego.com/en-gb/BuildingInstructions/default.aspx), et bien sûr la [gamme Technic](http://technic.lego.com/en-us/buildinginstructions/default.aspx).
 
-![](/media/archive/e0df885bd7f2f33c79850361.jpg)
+![](/media/archive/2009/e0df885bd7f2f33c79850361.webp)
 
 Par contre, on regrettera que les liens disparaissent en même temps que les produits. Ainsi, même si les notices alternatives de l’ISD 6211 ne sont plus indiquées, elles sont pourtant toujours disponibles en ligne... Mais pour combien de temps ?  
 **–** [6211-B1](http://cache.lego.com/upload/contentTemplating/StarwarsProducts/otherfiles/downloadA15188E51E9D4FE6B73BC9BE96EF389D.pdf)  
 **–** [6211-B2](http://cache.lego.com/upload/contentTemplating/StarwarsProducts/otherfiles/downloadAB48592C6A6D5BC2589A2AA280BA04D4.pdf)
 
-![](/media/archive/408b0b120496064d36b2225c.jpg)
+![](/media/archive/2009/408b0b120496064d36b2225c.webp)
 
 Avec la diffusion par Internet, LEGO fait l’économie d’éditer des notices papier, et on ne peut qu’encourager une diffusion plus large de ces notices alternatives. D’autant plus que ces notices titillent nos âmes de collectionneurs prêts à acheter de quoi les construire, en plus des modèles originaux :) Mais pour ne pas les rater, il faut rester vigilant et surveiller régulièrement les produits.

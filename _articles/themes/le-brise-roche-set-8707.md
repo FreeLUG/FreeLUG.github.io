@@ -19,13 +19,13 @@ Pour commencer cette nouvelle série, j’ai longuement hésité devant le rayon
 
 Je me décide pour le set 8707 le brise-roche en "limited edition" pour une trentaine d’euros.
 
-![](/media/archive/659ca5a56f1f0cc29115ba23.jpg)
+![](/media/archive/2009/659ca5a56f1f0cc29115ba23.webp)
 
 **Face avant**
 
 La face avant
 
-![](/media/archive/a044ef117e093204a8c4c010.jpg)
+![](/media/archive/2009/a044ef117e093204a8c4c010.webp)
 
 **Face arrière**
 
@@ -33,7 +33,7 @@ La face arrière
 
 Après ouverture, deux sachets numérotés, la notice, la planche d’autocollants, un sachet avec le monstre et les deux chenilles.
 
-![](/media/archive/a3bd152fad8e5d405ec8fffd.jpg)
+![](/media/archive/2009/a3bd152fad8e5d405ec8fffd.webp)
 
 Le premier sachet contient les pièces nécessaires à la construction du châssis, de la cabine ,la minifig et le second le système de projection de la dynamite et le reste des éléments du véhicule.
 
@@ -41,19 +41,19 @@ Le premier sachet contient les pièces nécessaires à la construction du châss
 
 Rapidement le châssis prend forme.
 
-![](/media/archive/2407773ec479067d45246892.jpg)
+![](/media/archive/2009/2407773ec479067d45246892.webp)
 
 Le support du lanceur est en place
 
-![](/media/archive/8a1c59ec486949f9f7839467.jpg)
+![](/media/archive/2009/8a1c59ec486949f9f7839467.webp)
 
 Puis la cabine, à noter l’absence de siège pour le conducteur et l’arceau qui pivote pour accéder au poste de conduite.
 
-![](/media/archive/2be236fc8e3022dd876e7872.jpg)
+![](/media/archive/2009/2be236fc8e3022dd876e7872.webp)
 
 Dans un sens
 
-![](/media/archive/7ab0ee517f24e0225d6e2e60.jpg)
+![](/media/archive/2009/7ab0ee517f24e0225d6e2e60.webp)
 
 Et dans l’autre
 
@@ -61,25 +61,25 @@ Et dans l’autre
 
 Tout d’abord l’élastique est dans une petite pochette carton et non plus sur un support plastique.
 
-![](/media/archive/210e59fe6a827c25a7c61ce0.jpg)
+![](/media/archive/2009/210e59fe6a827c25a7c61ce0.webp)
 
 Le lanceur est simple à mettre en action, en tournant la roue. La pièce [57585](http://peeron.com/inv/parts/57585) montée sur le même axe [32140](http://peeron.com/inv/parts/32140) fait basculer la pièce et voilà au retour la dynamite part
 
-![](/media/archive/f27003a354762adb5b7847ea.jpg)
+![](/media/archive/2009/f27003a354762adb5b7847ea.webp)
 
 Le lanceur
 
-![](/media/archive/bae9d9537287f32c37673c2c.jpg)
+![](/media/archive/2009/bae9d9537287f32c37673c2c.webp)
 
 il est en place
 
 Il ne reste plus que les lames et la calandre à mettre en place.
 
-![](/media/archive/9cd38bff2f24ae5ee4bb7172.jpg)
+![](/media/archive/2009/9cd38bff2f24ae5ee4bb7172.webp)
 
 Et voilà le set est fini, reste maintenant à trouver une mine pour tester l’engin.
 
-![](/media/archive/0b388e23202ee6be97e746f9.jpg)
+![](/media/archive/2009/0b388e23202ee6be97e746f9.webp)
 
 J’ai pris plaisir à monter ce set qui sera certainement pas le seul à venir compléter ma collection.
 

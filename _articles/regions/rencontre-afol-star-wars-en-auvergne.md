@@ -12,7 +12,7 @@ source_url: "https://www.freelug.org/spip.php?article914"
 
 Nous étions quelques FreeLUGiens à se retrouver à Cusset (03) pour cette nouvelle édition de "Générations Star Wars".
 
-![](/media/archive/adaa0b858132fb024ae0f921.jpg)
+![](/media/archive/2009/adaa0b858132fb024ae0f921.webp)
 
 **Affiche de cette 11e édition**
 
@@ -35,23 +35,23 @@ On s’est donc régalé devant la vitrine en cherchant un moyen de repartir ave
 
 On a quand même ramené quelques photos...
 
-![](/media/archive/c70716d8b8cd55848c815c4c.jpg)
+![](/media/archive/2009/c70716d8b8cd55848c815c4c.webp)
 
 **vue générale 1**
 
-![](/media/archive/9e61893d467099a69b7e7ea3.jpg)
+![](/media/archive/2009/9e61893d467099a69b7e7ea3.webp)
 
 **vue générale 2**
 
 Les nouveautés du second semestre :
 
-![](/media/archive/f1866446a423fac3a523ac57.jpg)
+![](/media/archive/2009/f1866446a423fac3a523ac57.webp)
 
 **Venator-class republic attack cruiser**
 
 Il y avait en plus des nouveautés, une magnifique vitrine représentant une bataille de Gungans contre des Droides...
 
-![](/media/archive/c9b65b9359860203eca50407.jpg)
+![](/media/archive/2009/c9b65b9359860203eca50407.webp)
 
 **vitrine de la bataille Gungans**
 
@@ -69,13 +69,13 @@ Seuls les frères Laurenge (tiens, ça fait bizarre de dire ça) ont pu se libé
 
 Ils sont arrivés le samedi en fin de matinée, pour l’apéro, certes !! Et nous sommes allés à Cusset, l’après midi. Là, nous avons retrouvés Franck et Cheub/Jérôme. Malgré le monde, déjà très présent en début d’après midi, nous avons réussis à nous retrouver. Faut dire que l’on savait où trouver les afols, à côté de la superbe vitrine LEGO. Autant vous dire que nous avons énormément discuter, autour de cette fameuse vitrine. Entre nous, mais aussi avec des membres très actifs des héritiers de la Force.
 
-![](/media/archive/068bf422650ecd8cd2777bef.jpg)
+![](/media/archive/2009/068bf422650ecd8cd2777bef.webp)
 
 **Point rencontre d’afols**
 
 Certains ont aussi beaucoup patienté pour un dessin sur une BD... Plus de deux heures, il me semble, dingue !
 
-![](/media/archive/5e8f54df8f643bb2eb9d963b.jpg)
+![](/media/archive/2009/5e8f54df8f643bb2eb9d963b.webp)
 
 **Mais qu’est-ce qu’il dessine ???**
 
@@ -83,7 +83,7 @@ De mon côté, j’ai pu prendre de très bons contacts pour notre emplacement d
 
 Enfin, un excellent moment, de rencontre, et de partage, dans une très bonne ambiamce. Pour la soirée, nous avons choisi trois boîtes importantes dans mon stock pour se rappeler l’année dernière. D’abord ouvrir les boîtes, puis ouvrir tous les sachets, mélanger les pièces, et enfin construire. Dur quand même, à trouver les pièces...
 
-![](/media/archive/cd8870f9894af08d88e38926.jpg)
+![](/media/archive/2009/cd8870f9894af08d88e38926.webp)
 
 **Tirage au sort des notices....**
 

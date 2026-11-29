@@ -23,11 +23,11 @@ Cette boite permet de reconstituer une scène tirée du livre _Harry Potter et l
 
 ## La boite
 
-[![](/media/archive/a9ab89557a437a0988b6b329.jpg)](https://www.freelug.org/IMG/jpg/76386-face.jpg)
+[![](/media/archive/2021/a9ab89557a437a0988b6b329.webp)](https://www.freelug.org/IMG/jpg/76386-face.jpg)
 
 Classiquement, le recto de la boite présente le modèle et la liste des figurines présentes.
 
-[![](/media/archive/2453c77f0423f9745e566b56.jpg)](https://www.freelug.org/IMG/jpg/76386-dos.jpg)
+[![](/media/archive/2021/2453c77f0423f9745e566b56.webp)](https://www.freelug.org/IMG/jpg/76386-dos.jpg)
 
 Au dos, la seule fonctionnalité de la construction, l’ouverture des lavabos, est illustrée dans un encart. Également, est présentée la transformation des trois personnages grâce au polynectar.  
 En bas, on découvre que la boite contient 2 cartes sorciers, mention qui n’apparait pas sur la face.  
@@ -35,7 +35,7 @@ Enfin, notons que le modèle n’est pas présenté complet, il manque une briqu
 
 Côté contenu, les briques sont réparties entre 2 sachets, et on trouve une planche d’autocollants "miroir".
 
-[![](/media/archive/dd1b407c4e17a04b38ed76c8.jpg)](https://www.freelug.org/IMG/jpg/76386-contenu.jpg)
+[![](/media/archive/2021/dd1b407c4e17a04b38ed76c8.webp)](https://www.freelug.org/IMG/jpg/76386-contenu.jpg)
 
 ## Les minifigs
 
@@ -45,27 +45,27 @@ Les 3 personnages sont les 3 héros du film, Harry Potter, Hermione Granger et R
 
 Harry et Ron portent respectivement en visage alternatif de leur tête ceux de Gregory Goyle et Vincent Crabbe, avec les coiffes correspondantes.
 
-[![](/media/archive/b67be0f41c18c2a50ae4967d.jpg)](https://www.freelug.org/IMG/jpg/76386-ronharry.jpg)
+[![](/media/archive/2021/b67be0f41c18c2a50ae4967d.webp)](https://www.freelug.org/IMG/jpg/76386-ronharry.jpg)
 
 Hermione vient avec une coiffe alternative en tête de chat, correspondant à l’erreur de potion de polynectar, lorsqu’elle utilise un poil de chat alors qu’elle croit utiliser un cheveu de Millicent Bulstrode.
 
-[![](/media/archive/a87d488f572fa57f5914b96c.jpg)](https://www.freelug.org/IMG/jpg/76386-hermione.jpg)
+[![](/media/archive/2021/a87d488f572fa57f5914b96c.webp)](https://www.freelug.org/IMG/jpg/76386-hermione.jpg)
 
 En accessoire, on trouve les classiques baguettes magiques, mais également une coupe contenant le nectar, le chaudron dans lequel Hermione le prépare et deux fioles.
 
 Côté célébration de la gamme, cette boite contient Harry Potter, en version dorée, avec socle et baguette. Au dos, le logo spécial anniversaire.
 
-[![](/media/archive/af3a89edb858f916543ac0e4.jpg)](https://www.freelug.org/IMG/jpg/76386-hpa.jpg)
+[![](/media/archive/2021/af3a89edb858f916543ac0e4.webp)](https://www.freelug.org/IMG/jpg/76386-hpa.jpg)
 
 ## Le montage
 
 Le sachet numéro un permet d’assembler le fond du décor et la cabine des toilettes dans laquelle Hermione se cache de honte après sa transformation.
 
-[![](/media/archive/c46454fedb4e5a5af7e50711.jpg)](https://www.freelug.org/IMG/jpg/76386-etape1.jpg)
+[![](/media/archive/2021/c46454fedb4e5a5af7e50711.webp)](https://www.freelug.org/IMG/jpg/76386-etape1.jpg)
 
 Le sachet numéro deux permet d’assembler les lavabos, dont une partie s’ouvre pour laisser accès à une trappe, qui lorsqu’on assemble les différentes boites permet d’accéder à la Chambre des Secrets.
 
-[![](/media/archive/ab3af3890cb81b4e298d32f1.jpg)](https://www.freelug.org/IMG/jpg/76386-etape2.jpg)
+[![](/media/archive/2021/ab3af3890cb81b4e298d32f1.webp)](https://www.freelug.org/IMG/jpg/76386-etape2.jpg)
 
 La brique 1x14 avec rainure [^1] est optionnelle : on l’enlève si on veut simplement jouer pour avoir accès aux éléments, on l’ajoute si on installe un autre module par dessus.
 
@@ -74,7 +74,7 @@ La brique 1x14 avec rainure [^1] est optionnelle : on l’enlève si on veut s
 Autre nouveauté de cette gamme anniversaire, l’apparition de cartes de sorciers à collectionner. Il s’agit de tiles 2x2 violettes. Au nombre total de 16, cette boite en contient 2. Celles-ci sont réparties aléatoirement dans les boites, donc même en achetant la gamme complète, rien ne garantit de toutes les obtenir. Cela annonce quelques échanges entre collectionneurs à venir. On mettra un système au sein de FreeLUG pour faciliter l’échange entre adhérents.  
 Pour ma part, la boite contenait Newt Scamander et Jocunda Sykes.
 
-[![](/media/archive/54b7ed36ceddf7cbeef6a231.jpg)](https://www.freelug.org/IMG/jpg/76386-cards.jpg)
+[![](/media/archive/2021/54b7ed36ceddf7cbeef6a231.webp)](https://www.freelug.org/IMG/jpg/76386-cards.jpg)
 
 ## Conclusion
 

@@ -31,19 +31,19 @@ Les nombreux membres qui participaient à l’appel de Didier Malon, coordinateu
 
 Il est vrai qu’au milieu des réseaux traditionnels HO ou N peut-être un peu austères pour les plus jeunes, notre réseau "en LEGO", coloré, attirait l’oeil des enfants. Les plus grands aussi étaient très curieux et n’étaient pas avares de commentaires et de félicitations.
 
-[![](/media/archive/d088a4faaca509ee65bd7de9.jpg)](https://www.freelug.org/IMG/jpg/archi2.jpg)
+[![](/media/archive/2006/d088a4faaca509ee65bd7de9.webp)](https://www.freelug.org/IMG/jpg/archi2.jpg)
 
 **Immeuble d’Eric - Eric’s building**
 
 Outre le réseau "9V" parcouru par un Hogwart Express et un TGV Réseau fort apprécié des enfants, un réseau "12V" automatisé (feux, aiguillages) laissait admirer une BB63000 en tête d’un train de fret.
 
-![](/media/archive/3abefc00a1cc8a10ee0b210a.jpg)
+![](/media/archive/2006/3abefc00a1cc8a10ee0b210a.webp)
 
 **BB63000 de Pascal - Pascal’s BB63000**
 
 Parmi les exposants, bien sûr les membres français étaient les plus nombreux mais nos amis Belges et Néerlandais avaient fait le déplacement pour notre plus grand plaisir. Ils sont bien sûr venus avec leurs créations, notamment architecturales, d’un réalisme étonnant.
 
-![](/media/archive/92b1106f99f4d5f58f68b50a.jpg)
+![](/media/archive/2006/92b1106f99f4d5f58f68b50a.webp)
 
 **Maison Schröder-Schräder, par Jan Albert - Schröder-Schräder House, by Jan**
 
@@ -57,7 +57,7 @@ L’équipe de France 2 [^1] est repassée le matin du premier jour pour prendr
 
 Le lendemain du [reportage télé](http://gallery.freelug.org/main.php/v/Gyclore/Mondial+de+la+maquette+2006.wmv.html), nous avons même reçu un passionné de 70 ans, qui fait du LEGO depuis 40 ans et qui a découvert avec une joie non dissimulée, qu’il n’était pas un cas unique !
 
-![](/media/archive/031af807c6fe38a6bf32c100.jpg)
+![](/media/archive/2006/031af807c6fe38a6bf32c100.webp)
 
 **70 ans dont 40 à faire des LEGO - 70 years old, within 30 years playing LEGO**
 
@@ -74,7 +74,7 @@ Eric y faisait d’ailleurs une petite allusion, ce qui laissait l’ami Gilles 
 
 Le degré de réalisme atteint par l’autre Erik (un k à part) [^2], nous a valu également l’intérêt des journalistes de Loco Revue et nous a permis également de présenter à nos amis exposants les subtilités de nos techniques de construction.
 
-![](/media/archive/19cd77f19aaaca9fb72de0e7.jpg)
+![](/media/archive/2006/19cd77f19aaaca9fb72de0e7.webp)
 
 **BB25500 en livrée Fret d’Erik - Freight BB25500 designed by Erik**
 
@@ -82,19 +82,19 @@ Quant à la caserne de pompiers de Loys, elle fait secrètement rêver certains 
 
 Le plateau réalisé par Denis, qui bien qu’absent sur le stand avait tenu à être de la fête apportait un peu d’espace à la vision d’ensemble et servait de cadre à l’exposition rétro des modèles de collection apportés par Jean, avec en point d’orgue le magnifique Pavillon d’Amour réalisé par Casper, signé comme il se doit avec son petit fou en cavale et portant cette année une dédicace spéciale destinée à sa girlfriend Barbara, restée au pays.
 
-![](/media/archive/db59deb50f5605dd075a285d.jpg)
+![](/media/archive/2006/db59deb50f5605dd075a285d.webp)
 
 **Casper et Barbara**
 
 Jan Albert et Vincent nous ont régalés avec leurs trains et Didier nous a apporté quelques mini-réalisations [^3] qui ont montrées que l’imagination n’était pas une question de quantité de briques.
 
-![](/media/archive/8840809340da69bb756f3b90.jpg)
+![](/media/archive/2006/8840809340da69bb756f3b90.webp)
 
 **Trains miniatures - Micro scale trains**
 
 Enfin, cerise sur le gâteau, nous n’étions pas qu’entre grands enfants à faire tourner nos petits trains, car d’autres fana (avec un N et non un D) de la brique étaient présents dans l’espace robotique, où Richard, alias Vauban présentait en avant première, en compagnie des représentants de LEGO France, le nouveau Mindstorm® NXT qui ne sortira qu’au mois d’Octobre.
 
-![](/media/archive/46e21c1bed6b8f390b427a87.jpg)
+![](/media/archive/2006/46e21c1bed6b8f390b427a87.webp)
 
 **Grogneuneu IV et Dremel II - Richard’s drilling table**
 

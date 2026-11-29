@@ -24,13 +24,13 @@ C’est une boite avec 2 voleurs, une première ! Ils s’organisent et s’éq
 
 Présentation de la boite, devant et derrière :
 
-![](/media/archive/efdc90a78bc052a3b05dfb7a.jpg)
+![](/media/archive/2010/efdc90a78bc052a3b05dfb7a.webp)
 
 **Boite face avant**
 
 La photo de la boite du modèle 7279
 
-![](/media/archive/8b04bd05b0446c9d39b2d994.jpg)
+![](/media/archive/2010/8b04bd05b0446c9d39b2d994.webp)
 
 **Boîte face arrière**
 
@@ -38,13 +38,13 @@ La boîte face arrière
 
 Le contenu :
 
-![](/media/archive/c0c97efb895ba327c661b8bc.jpg)
+![](/media/archive/2010/c0c97efb895ba327c661b8bc.webp)
 
 **Contenu**
 
 Le contenu de la boîte : 2 sachets et la notice
 
-![](/media/archive/9bdf0dd674d2ea8052ba30a3.jpg)
+![](/media/archive/2010/9bdf0dd674d2ea8052ba30a3.webp)
 
 **Inventaire**
 
@@ -52,13 +52,13 @@ Inventaire des pièces avec numéros
 
 Pas de difficultés pour le montage :
 
-![](/media/archive/0739629b18f91514315406df.jpg)
+![](/media/archive/2010/0739629b18f91514315406df.webp)
 
 **Montage final**
 
 Le modèle une fois monté !
 
-![](/media/archive/1b4076d68ecec2484e8e1df5.jpg)
+![](/media/archive/2010/1b4076d68ecec2484e8e1df5.webp)
 
 **Personnages**
 
@@ -66,13 +66,13 @@ Les acteurs du film ? :-)
 
 Quelques-unes des pièces intéressantes :
 
-![](/media/archive/063694e4a4d0386fc350706a.jpg)
+![](/media/archive/2010/063694e4a4d0386fc350706a.webp)
 
 **Pièces remarquables**
 
 Des pièces dans des nouvelles couleurs, et des nouvelles aussi : le sac qui tient sur un tenon et le pied de biche
 
-![](/media/archive/f42ea2e3e031adfff598db4c.jpg)
+![](/media/archive/2010/f42ea2e3e031adfff598db4c.webp)
 
 **Sérigraphie**
 
@@ -80,25 +80,25 @@ Deux personnages avec le dos sérigraphiés et le chien avec son visage (il a pr
 
 Et une petite histoire :
 
-![](/media/archive/b9f1f2a62b9e4e59d54e67ca.jpg)
+![](/media/archive/2010/b9f1f2a62b9e4e59d54e67ca.webp)
 
 **Histoire page 1**
 
 Le casse de la banque !
 
-![](/media/archive/bcd8baa1839d0ad191ae4f37.jpg)
+![](/media/archive/2010/bcd8baa1839d0ad191ae4f37.webp)
 
 **Histoire page 2**
 
 C’est la fuite ! Mais...
 
-![](/media/archive/9bd3d92c604e9cb633503137.jpg)
+![](/media/archive/2010/9bd3d92c604e9cb633503137.webp)
 
 **Histoire page 3**
 
 Snif ! Snif ! L’argent n’a pas d’odeur ? La police est alertée !
 
-![](/media/archive/f74ccb7fc7ebde8fa547d062.jpg)
+![](/media/archive/2010/f74ccb7fc7ebde8fa547d062.webp)
 
 **Histoire page 4**
 
@@ -106,19 +106,19 @@ En voilà un fin limier à la police ! Faites le savoir, les chiens policiers L
 
 Et pour finir quelques photos des gammes à venir et des nouveautés prévues en 2011 :
 
-![](/media/archive/fe9173a3b1cdc21517aae95d.jpg)
+![](/media/archive/2010/fe9173a3b1cdc21517aae95d.webp)
 
 **Annonce 1**
 
 Nouveau jeu vidéo City annoncé pour l’automne 2011
 
-![](/media/archive/e51ec1c40568b41db6f06d31.jpg)
+![](/media/archive/2010/e51ec1c40568b41db6f06d31.webp)
 
 **City Espace 2011**
 
 Présentation de la gamme City Espace 2011
 
-![](/media/archive/3fb8377af2001a3949e2ddd9.jpg)
+![](/media/archive/2010/3fb8377af2001a3949e2ddd9.webp)
 
 **City Police 2011**
 

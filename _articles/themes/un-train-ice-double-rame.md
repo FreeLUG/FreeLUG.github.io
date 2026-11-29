@@ -15,13 +15,13 @@ Des trains à grande vitesse sont parfois assemblés en double-rame sur certaine
 
 Ayant récemment acquis un second ICE réf. 7897, j’ai eu rapidement l’idée de constituer une double-rame en le couplant avec le premier.
 
-![](/media/archive/7380ad2d6707ba3548ff1b5e.jpg)
+![](/media/archive/2011/7380ad2d6707ba3548ff1b5e.webp)
 
 **ICE double-rame**
 
 En pratique, le couplage est réalisé au niveau de l’avant des cockpits avant et arrière à l’aide d’un coupleur spécifique.
 
-![](/media/archive/d3acd364e26d9b757dba1f85.jpg)
+![](/media/archive/2011/d3acd364e26d9b757dba1f85.webp)
 
 **Couplage des ICE par le cockpit**
 
@@ -37,11 +37,11 @@ Le montage s’avère finalement simple et ne nécessite que peu de pièces en p
 **–** 2 32123a Light\_Gray Technic Bush 1/2 Smooth with Axle Hole Reduced  
 **–** 1 32293 Black Technic Steering Link 9L
 
-![](/media/archive/f19edc9a0f02ad96f218a689.jpg)
+![](/media/archive/2011/f19edc9a0f02ad96f218a689.webp)
 
 **Couplage entre boggies.**
 
-![](/media/archive/33fbba3776e9243e7867465f.jpg)
+![](/media/archive/2011/33fbba3776e9243e7867465f.webp)
 
 **Vue éclatée du couplage.**
 

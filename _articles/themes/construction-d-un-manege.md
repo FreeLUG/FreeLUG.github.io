@@ -25,7 +25,7 @@ Constatant que le grand carrousel 10196 est beaucoup trop grand à mon goût pou
 
 Comme j’en ai l’habitude maintenant, je commence la construction de mon manège dans LDD. Voici le prototype :
 
-![](/media/archive/9360db1f9541e03e92304636.jpg)
+![](/media/archive/2010/9360db1f9541e03e92304636.webp)
 
 **modélisation dans LDD**
 
@@ -34,25 +34,25 @@ modélisation dans LDD
 Les principales caractéristiques de ce manège :  
 **–** utilisation des charnières plates pour l’aspect circulaire
 
-![](/media/archive/953cbb1597f2067ffe82f499.jpg)
+![](/media/archive/2010/953cbb1597f2067ffe82f499.webp)
 
 la base avec les charnières
 
 **–** du snot sur la partie horizontale pour les briques Technic : le mécanisme de soulèvement des chevaux est situé sous le manège
 
-![](/media/archive/ee0b702906b8e8513831e895.jpg)
+![](/media/archive/2010/ee0b702906b8e8513831e895.webp)
 
 élément de la base en snot
 
 **–** du snot sur la partie verticale : les plaques (à tenons et lisses) sont a priori plus légères qu’un tas de briques et ça permet de faire une décoration plus jolie, c’est un manège après tout !
 
-![](/media/archive/da47ff04892f27ff5498a16e.jpg)
+![](/media/archive/2010/da47ff04892f27ff5498a16e.webp)
 
 l’élément de base et le panneau vertical
 
 **–** un peu de Technic au milieu pour tenir l’ensemble
 
-![](/media/archive/f8599884f0a2162fc6d41b15.jpg)
+![](/media/archive/2010/f8599884f0a2162fc6d41b15.webp)
 
 la partie centrale du manège
 
@@ -60,23 +60,23 @@ la partie centrale du manège
 
 Quelques modifications sont apportées sur la structure interne (par rapport au modèle informatique) et sur la toiture, pour cacher les interstices.
 
-![](/media/archive/5c5b5b04c91ea16e1e7b6ba4.jpg)
+![](/media/archive/2010/5c5b5b04c91ea16e1e7b6ba4.webp)
 
 la construction progresse
 
-![](/media/archive/55267c10ad701df028db9635.jpg)
+![](/media/archive/2010/55267c10ad701df028db9635.webp)
 
 partie supérieure
 
-![](/media/archive/3940108a96e7c82ab4e110df.jpg)
+![](/media/archive/2010/3940108a96e7c82ab4e110df.webp)
 
 le chapeau et les arêtes
 
-![](/media/archive/6aea81a393697246fda59e99.jpg)
+![](/media/archive/2010/6aea81a393697246fda59e99.webp)
 
 premier cheval installé et colonnes extérieures
 
-![](/media/archive/5e27d51df2e4b13439364c5d.jpg)
+![](/media/archive/2010/5e27d51df2e4b13439364c5d.webp)
 
 le manège dans le parc
 
@@ -86,7 +86,7 @@ le manège dans le parc
 
 Le mouvement des chevaux est assuré par leur système d’attache visible sur les deuxième et troisième photos : les axes Technic avec tenon ([http://www.bricklink.com/catalogList.asp?catType=P&catID=134](http://www.bricklink.com/catalogList.asp?catType=P&catID=134)) sont reliés à un essieu et une roue qui roule sur le circuit suivant :
 
-![](/media/archive/77e3edb4ad17d82d40f9e3ac.jpg)
+![](/media/archive/2010/77e3edb4ad17d82d40f9e3ac.webp)
 
 **guide**
 

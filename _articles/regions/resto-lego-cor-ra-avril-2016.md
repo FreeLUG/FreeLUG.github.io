@@ -40,9 +40,9 @@ Nous avons aussi accueilli Yves captaincalleway parmi les nouveaux adhérents du
 
 Un très bon moment entre AFOL (et pas que) à refaire rapidement.
 
-[![](/media/archive/f6b05969ddc125b8cc1f5cae.jpg)](https://www.freelug.org/IMG/jpg/image1.jpg)
+[![](/media/archive/2016/f6b05969ddc125b8cc1f5cae.webp)](https://www.freelug.org/IMG/jpg/image1.jpg)
 
-[![](/media/archive/80ac0d83d96aee559f88487c.jpg)](https://www.freelug.org/IMG/jpg/image2.jpg)
+[![](/media/archive/2016/80ac0d83d96aee559f88487c.webp)](https://www.freelug.org/IMG/jpg/image2.jpg)
 
 Antoine
 

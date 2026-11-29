@@ -20,15 +20,15 @@ Un différentiel est composé
 
 **–** la [73071](http://www.peeron.com/inv/parts/73071) existe depuis 1980 [^1] et a disparu en 1993.
 
-![](/media/archive/5d84162a88202628642a45b5.png)
+![](/media/archive/2005/5d84162a88202628642a45b5.png)
 
 **–** la [6573](http://www.peeron.com/inv/parts/6573) existe depuis 1994 [^2] (elle remplace en fait purement et simplement la 73071)
 
-![](/media/archive/8cee09be6e03013e9b62de0e.png)
+![](/media/archive/2005/8cee09be6e03013e9b62de0e.png)
 
 La 6573 est plus compacte et dispose de deux couronnes d’entraînement (de taille différente - 16 et 24 dents) alors que la 73071 présentait une seule couronne (28 dents). Cette seconde cage possède aussi une gorge circulaire latérale crantée identique à celle présente sur la roue dentée folle (pièce #6542), utilisable avec le manchon de sélection (#6539) que nous avions présenté dans l’[article](http://www.freelug.org/article.php3?id_article=340) sur les boite à vitesse.
 
-![](/media/archive/7765695e0688d878c7371586.jpg)
+![](/media/archive/2005/7765695e0688d878c7371586.webp)
 
 Toutefois cette possibilité n’a pas été employée, à notre connaissance, dans un modèle LEGO® officiel. Elle permettrait toutefois de créer un système de blocage de différentiel comme nous le montre David Wegmuller [ici](http://www.wegmuller.org/lego/technic/ideas/index.html).
 
@@ -40,7 +40,7 @@ Les porte-satellites sont gris (73071) et gris foncé (6573), couleurs logiques 
 
 Ces pignons sont dits planétaires ou satellites en fonction de leur emplacement.
 
-![](/media/archive/61f1c869a8860cd4b2ffaff0.jpg)
+![](/media/archive/2005/61f1c869a8860cd4b2ffaff0.webp)
 
 Les pignons satellites (en fait un seul en ce qui concerne les différentiels LEGO®), portés par la cage, sont entraînés dans son mouvement de rotation.
 
@@ -48,13 +48,13 @@ En LEGO® c’est le même type de pignon qui remplit les deux fonctions planét
 
 **–** le [4143](http://www.peeron.com/inv/parts/4143) fragile (16 dents)
 
-![](/media/archive/cd79968dc901008556ff6f0b.jpg)
+![](/media/archive/2005/cd79968dc901008556ff6f0b.webp)
 
 a été remplacé en même temps que la cage du différentiel par
 
 **–** le [6589](http://www.peeron.com/inv/parts/6589) (12 dents), plus solide.
 
-![](/media/archive/bcc5d8d7011d1fef1fb62029.jpg)
+![](/media/archive/2005/bcc5d8d7011d1fef1fb62029.webp)
 
 Logiquement les fans adultes de LEGO© plébiscitent ces améliorations techniques.
 
@@ -76,9 +76,9 @@ La cellule différentielle équilibre les forces entre deux récepteurs. Le réc
 
 L’usage le plus connu du différentiel est son usage au coeur des essieux des véhicules entre les roues pour permettre, dans les virages, de compenser les différences de parcours. C’est à cela que le montage différentiel sert à 99% dans les modèles officiels LEGO®
 
-![](/media/archive/8f56bd35a7d38a0a0dd6070d.jpg)
+![](/media/archive/2005/8f56bd35a7d38a0a0dd6070d.webp)
 
-![](/media/archive/fa6f23a5bd45389d06de30e4.jpg)
+![](/media/archive/2005/fa6f23a5bd45389d06de30e4.webp)
 
 Si l’une des roues est bloquées, la cage par l’intermédiaire du satellite transmet tout le couple à l’autre roue. Elle tourne à une vitesse double.
 

@@ -18,7 +18,7 @@ Qui suis-je ? J’ai vu le jour durant la Seconde Guerre Mondiale, des mains de
 
 ## Construction
 
-![](/media/archive/89dd7f402d74c126b15b71f2.png)
+![](/media/archive/2009/89dd7f402d74c126b15b71f2.png)
 
 La principale difficulté rencontrée lors de la conception de ce [MOC](/articles/liste-d-acronymes/) de kart fut la reproduction des voies asymétriques des trains avant et arrière.
 
@@ -26,16 +26,16 @@ Plusieurs types de châssis se succédèrent sous mes doigts, souvent à base de
 
 Un compromis satisfaisant se dégagea avec l’emploi d’une architecture conventionnelle et de jantes de largeurs différentes, tout en conservant un jeu de pneus unique pour les quatre roues.
 
-![](/media/archive/1e533ad166910f48c3bb896e.png)
+![](/media/archive/2009/1e533ad166910f48c3bb896e.png)
 
 Les briques composant la carrosserie existent dans la plupart des couleurs fondamentales. Chacun pourra ainsi construire le modèle de ses rêves, voire un plateau de compétition complet. Sans oublier la possibilité d’ajouter des numéros de course :-D
 
 ## Notice
 
-![](/media/archive/de5e259a068d3734ca6621a9.png)
+![](/media/archive/2009/de5e259a068d3734ca6621a9.png)
 
 Bonne construction avè Mariooo :-)
 
-[![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/notice_moc_kart.pdf "PDF - 1.6 Mio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/notice_moc_kart.pdf "PDF - 1.6 Mio")
 
 **Notice du kart**

@@ -17,7 +17,7 @@ J’ai eu connaissance de cette exposition par l’intermédiaire du [Brickjourn
 
 Le premier modèle est en fait un regroupement de plusieurs reproductions de la célèbre "TV Tower" qui est un peu la "Tour Eiffel" de Shanghai. Il est probable que ces "TV Towers" aient été faites par les enfants bien que je ne puisse l’affirmer.
 
-![](/media/archive/d74cdab68dfe1234da6d6e1c.jpg)
+![](/media/archive/2007/d74cdab68dfe1234da6d6e1c.webp)
 
 **artiste inconnu**
 
@@ -25,19 +25,19 @@ Notez que le socle est en SNOT (briques couchées).
 
 L’exposition se déroulait dans un hall de grand magasin, elle était donc en accès libre mais les oeuvres n’étaient pas vraiment mises en valeur, juste à coté d’un escalator. Cependant il y avait quand même quelques briques à disposition des enfants.
 
-![](/media/archive/7041d3ca902c9ce64ae75481.jpg)
+![](/media/archive/2007/7041d3ca902c9ce64ae75481.webp)
 
 **Aire de jeu pour les enfants**
 
 J’ai visité cette exposition le dernier jour, ce qui explique sans doute le peu de briques disponibles dans les bacs. :-)
 
-![](/media/archive/5ae8c471ff756602718ced69.jpg)
+![](/media/archive/2007/5ae8c471ff756602718ced69.webp)
 
 **Scenic Architecture**
 
 En fait si on se réfère au [site lié à cette exposition](http://www.aapmag.com/brickbybrick/), il semblerait qu’il y ait 14 architectes (ou cabinets d’architectes) qui aient participé, mais je n’ai vu que 6 oeuvres. Peut-être n’ai-je pas bien visité tous les recoins du grand magasin ?
 
-![](/media/archive/ef363087faa425657b0a7943.jpg)
+![](/media/archive/2007/ef363087faa425657b0a7943.webp)
 
 **Map Office**
 
@@ -45,23 +45,23 @@ Ci dessus une autre oeuvre en [SNOT](http://www.brickwiki.org/index.php?title=SN
 
 L’oeuvre suivante est une des celles qui m’a le plus plu, c’est une sorte de coliseum en [SNIR](http://www.brickwiki.org/index.php?title=SNIR_techniques). On sent que l’architecte n’a pas voulu se laisser imposer la géométrie à angle droit de la brique.
 
-![](/media/archive/a7cf652c84af46ceee3d02dd.jpg)
+![](/media/archive/2007/a7cf652c84af46ceee3d02dd.webp)
 
 **Urbanus**
 
 J’ai aussi beaucoup aimé l’oeuvre suivante que je trouve très élégante. Il s’agit de deux triangles connectés par 3 colonnes évasées.
 
-![](/media/archive/1579d5588c6448ae08c507df.jpg)
+![](/media/archive/2007/1579d5588c6448ae08c507df.webp)
 
 **MADA s.p.a.m.**
 
 Un cabinet japonais nous offre une oeuvre dans un style à la [Escher](http://fr.wikipedia.org/wiki/Maurits_Cornelis_Escher).
 
-![](/media/archive/689f476fbb846e42275e8ddf.jpg)
+![](/media/archive/2007/689f476fbb846e42275e8ddf.webp)
 
 **Atelier Bow-wow**
 
-![](/media/archive/96857f79e3dd96e271e8849a.jpg)
+![](/media/archive/2007/96857f79e3dd96e271e8849a.webp)
 
 **Bernard Khoury**
 
@@ -71,7 +71,7 @@ Enfin pour l’anecdote, sachez que cette exposition de LEGO faisait partie d’
 
 * * *
 
-![](/media/archive/8934d53c431a0b5ebe08f12e.jpg)
+![](/media/archive/2007/8934d53c431a0b5ebe08f12e.webp)
 
 **Mur de PQ**
 

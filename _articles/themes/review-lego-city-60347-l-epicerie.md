@@ -13,7 +13,7 @@ source_url: "https://www.freelug.org/spip.php?article3216"
 
 Nouveauté tout juste sortie au 1er juin 2022, ce set référence 60347 de la gamme LEGO City comprend 404 pièces et est vendu au prix de 59,99€ sur le Shop LEGO.
 
-[![](/media/archive/9bce149861dd4832a8830046.jpg)](https://www.freelug.org/IMG/jpg/img_2767.jpg)
+[![](/media/archive/2022/9bce149861dd4832a8830046.jpg)](https://www.freelug.org/IMG/jpg/img_2767.jpg)
 
 Il s’agit d’un sujet pas trop traité dans la gamme "ville" de LEGO, car hormis le célèbre "[Green Grocer](https://www.bricklink.com/v2/catalog/catalogitem.page?O=10185-1#T=S&O={{ '{%' }}22iconly%22:0})" de la gamme Modular et le supermarché Kwik-E-Mart des Simpsons [71016](https://www.bricklink.com/v2/catalog/catalogitem.page?O=71016-1#T=S&O={{ '{%' }}22iconly%22:0}), je n’ai pas souvenir d’autres sets dans ce même genre de sujet "généraliste".
 
@@ -27,27 +27,27 @@ Encore une fois LEGO fait preuve d’inclusion en cassant un peu les genres pour
 
 Passons maintenant aux différentes étapes de montage de ce set, qui s’assemble sans aucune difficulté avec différents sachets numérotés.
 
-[![](/media/archive/535565e1a252cf6c144dd557.jpg)](https://www.freelug.org/IMG/jpg/img_2768.jpg)
+[![](/media/archive/2022/535565e1a252cf6c144dd557.webp)](https://www.freelug.org/IMG/jpg/img_2768.jpg)
 
 Le premier sachet est consacré aux 2 véhicules présents dans ce set. Oui, il y a bien de quoi construire 2 véhicules avec ce sachet. Nous sommes en 2022, nous avons donc une petite voiture électrique, reconnaissable à son cache prise caractéristique et un petit chariot élévateur assez classique.
 
-[![](/media/archive/13bb57934f287a9582389925.jpg)](https://www.freelug.org/IMG/jpg/img_2769.jpg)
+[![](/media/archive/2022/13bb57934f287a9582389925.webp)](https://www.freelug.org/IMG/jpg/img_2769.jpg)
 
 Ces véhicules pourront officier sur la plaque de route présente également dans ce set.
 
-[![](/media/archive/56837065802b0e8a68f740d5.jpg)](https://www.freelug.org/IMG/jpg/img_2770.jpg)
+[![](/media/archive/2022/56837065802b0e8a68f740d5.webp)](https://www.freelug.org/IMG/jpg/img_2770.jpg)
 
 Les autres étapes concernent l’assemblage de l’épicerie et de ses rayonnages et se terminent par la mise en situation avec la plaque de route et un peu d’habillage fun.
 
-[![](/media/archive/51e640f9dd085ddcc6218312.jpg)](https://www.freelug.org/IMG/jpg/img_2772.jpg)
+[![](/media/archive/2022/51e640f9dd085ddcc6218312.webp)](https://www.freelug.org/IMG/jpg/img_2772.jpg)
 
 Comme je le soulignais plus haut, il y a de la diversité dans les produits proposés, mais pas de répétitivité, juste ce qu’il faut pour bien représenter les rayons et leur approvisionnement.
 
-[![](/media/archive/f6a48b9969a56cf11a25f137.jpg)](https://www.freelug.org/IMG/jpg/img_2774.jpg)
+[![](/media/archive/2022/f6a48b9969a56cf11a25f137.webp)](https://www.freelug.org/IMG/jpg/img_2774.jpg)
 
 L’habillage final est assez sympathique avec une belle devanture, une animation de pois et un petit coin parking.
 
-[![](/media/archive/7c4c30912b88192006b89b6d.jpg)](https://www.freelug.org/IMG/jpg/img_2775.jpg)
+[![](/media/archive/2022/7c4c30912b88192006b89b6d.webp)](https://www.freelug.org/IMG/jpg/img_2775.jpg)
 
 Nous avons donc un petit set assez fun dont l’enseigne est également rappelée dans la nouvelle gare 60335 qui fera également l’objet d’une prochaine revue de boîte.
 

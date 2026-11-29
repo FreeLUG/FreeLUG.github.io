@@ -67,7 +67,7 @@ Vous pourrez en trouver trois en ce moment :
 **–** Le "Cargo train" [4512](http://guide.lugnet.com/set/4512)  
 **–** Le "Motorized Hogwarts express" [10132](http://guide.lugnet.com/set/10132)
 
-![](/media/archive/bf914459999a9a8ad355db9d.jpg)
+![](/media/archive/2005/bf914459999a9a8ad355db9d.webp)
 
 Le "Cargo train" est particulièrement apprécié par les adultes, [contrairement au 4511](/articles/4511-autopsie-d-un-train-trop-vite-fait/). Le 10132 est un set Harry Potter.
 
@@ -90,7 +90,7 @@ Locomotives :
 
 Parmi ces modèles, c’est sans doute la Santa Fe qui a connu le plus grand succès auprès des fans adultes.
 
-![](/media/archive/3644d28670206687d1a0ae79.jpg)
+![](/media/archive/2005/3644d28670206687d1a0ae79.webp)
 
 Wagons :
 
@@ -102,7 +102,7 @@ Wagons :
 
 Comme pour les locomotives, là encore ce sont les modèles Santa Fe qui sont les plus populaires parmi les fans adultes.
 
-![](/media/archive/bfc1b465444c4bf8fa4d24a1.jpg)
+![](/media/archive/2005/bfc1b465444c4bf8fa4d24a1.webp)
 
 ## Les pièces "trains"
 
@@ -114,7 +114,7 @@ Vous trouverez dans les sets de bases surtout des rails courbes. Pour vous const
 -   des aiguillages droits et gauches
 -   des croisements.
 
-![](/media/archive/935b9fa8f4625cf6228c69b8.jpg)
+![](/media/archive/2005/935b9fa8f4625cf6228c69b8.webp)
 
 Vous trouverez [ici](http://www.ngltc.org/train_depot/plans.htm) de nombreux exemples de réseaux possibles.
 
@@ -122,7 +122,7 @@ Vous trouverez [ici](http://www.ngltc.org/train_depot/plans.htm) de nombreux exe
 
 N’en achetez pas en accessoire, vous en trouverez à meilleur compte dans les sets complets.
 
-![](/media/archive/b7509ad91ce17175a389c7b1.jpg)
+![](/media/archive/2005/b7509ad91ce17175a389c7b1.webp)
 
 D’un point de vue pratique, il s’agit d’un transformateur de tension qui permet de descendre le 220V à 12V, couplé à une boitier qui délivre une tension variable de 0 à 9V directement dans les rails.
 
@@ -136,17 +136,17 @@ Ce qui fait qu’une locomotive est une locomotive, c’est aussi le boggie.
 
 Pour faire simple, il n’existe qu’une sorte d’essieu, dans deux couleurs (noir et gris).
 
-![](/media/archive/1b5101567a95df02c6115dde.jpg)
+![](/media/archive/2005/1b5101567a95df02c6115dde.webp)
 
 Etant donné la géométrie des rails, les boggies sont généralement :
 
 -   fixes, composés d’un seul essieu, et rapprochés
 
-![](/media/archive/a1ef38105fb6ef25ab4fcd78.jpg)
+![](/media/archive/2005/a1ef38105fb6ef25ab4fcd78.webp)
 
 -   mobiles, composés de deux essieux.
 
-![](/media/archive/343376077944f5d0d2ce8c41.jpg)
+![](/media/archive/2005/343376077944f5d0d2ce8c41.webp)
 
 -   de trois essieux eux même obligatoirement placés de manière serrée pour pouvoir passer les courbes.
 
@@ -154,11 +154,11 @@ Exemple : [Tender du Hogwarts Express](http://guide.lugnet.com/set/?q=10132_1&v
 
 -   de trois essieux articulés comme sur la "crocodile"
 
-![](/media/archive/86cd84696648a251088914a4.jpg)
+![](/media/archive/2005/86cd84696648a251088914a4.webp)
 
 La motorisation se fait à l’aide d’un boggie spécifique à deux essieux qui capte le courant des rails [^6]
 
-![](/media/archive/0ce0c9d99c42468f4eb30a81.jpg)
+![](/media/archive/2005/0ce0c9d99c42468f4eb30a81.webp)
 
 **–** Les attelages
 
@@ -166,7 +166,7 @@ Ce qui fait qu’un train est un train, c’est aussi l’attelage.
 
 Là aussi, un seul est proposé, noir (avec les tampons noir ou gris). Le lien s’effectue à l’aide d’aimants. Il n’est pas rare de voir d’autres types d’attelages créés à partir d’autres pièces LEGO® (élastique, boggie partagée, rotule, etc.)
 
-![](/media/archive/6657871456577030090a80c8.jpg)
+![](/media/archive/2005/6657871456577030090a80c8.webp)
 
 **–** autres pièces trains.
 
@@ -174,7 +174,7 @@ Vous trouverez aussi dans les sets trains des pièces relativement spécifiques,
 
 -   les bases
 
-![](/media/archive/5ad724dadd34d17f728494f3.jpg)
+![](/media/archive/2005/5ad724dadd34d17f728494f3.webp)
 
 Les trains sont le plus souvent construits sur des bases de 6 tenons de large. Vous pouvez cependant construire des bases plus larges, plus longues en fonction de vos besoins avec d’autres plaques.
 

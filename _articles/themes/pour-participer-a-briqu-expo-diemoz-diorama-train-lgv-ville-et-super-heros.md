@@ -63,7 +63,7 @@ Si vous décidez de participer sur ce layout :
 
 Toutes les zones vertes sont pour vos modules. Coordination générale : cdhd (Denis H)
 
-![](/media/archive/1ff0e3c8d04c5b566aa3f187.jpg)
+![](/media/archive/2012/1ff0e3c8d04c5b566aa3f187.webp)
 
 De la place pour tous : pas de limitation dans le cadre général train/ville/travaux/campagne/etc. (ELTEP) de la plaque 32x32 au décatuple module standard LGV ( 1 module standard LGV = 3x5 plaques 32x32).
 

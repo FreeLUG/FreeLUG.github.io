@@ -27,19 +27,19 @@ FreeLUG a fait le déplacement au LEGOWORLD 2003. Voici les impressions des cour
 
 Une bonne dizaine de membres de FreeLUG a fait joyeusement le deplacement en hollande pour exposer le savoir-faire francais.
 
-![](/media/archive/c18ed24d11f6db308dffa8ad.jpg)
+![](/media/archive/2003/c18ed24d11f6db308dffa8ad.webp)
 
 **FreeLUG au LEGOWorld**
 
 Après le périple de la route (mauvais chemin à la frontière belge pour certains, douane hollandaise faisant du zèle pour d’autre, coffres pleins à craquer, ...), la première impression est : "Wahou c’est grand !". Je pense qu’aucun d’entre nous, ne s’attendait à voir une exposition aussi grande dédiée à notre brique chérie.
 
-![](/media/archive/7242c7d76566e9cfee491591.jpg)
+![](/media/archive/2003/7242c7d76566e9cfee491591.webp)
 
 **Un coffre bien rempli**
 
 L’acceuil des organisateurs fut parfait. L’hébergement dans des petits chalets nous a permis de nous retrouver le soir autour de grandes tables (les français aiment bien cela, paraît-il :-) ).
 
-![](/media/archive/b247c7ab1d76ad7b23b48bbe.jpg)
+![](/media/archive/2003/b247c7ab1d76ad7b23b48bbe.webp)
 
 **FreeLUG a table :-)**
 
@@ -66,14 +66,14 @@ Un dernier petit mot sur les modèles qui m’ont le plus impressionné :
 
 **–** **L’usine de fabrication de voiture** : cette chaine de montage assemble **VRAIMENT** une voiture en briques LEGO. Tout n’est pas encore au point, mais ce qui est fait est deja impressionnant.
 
-![](/media/archive/4b1a1d8032a8bd180f2befce.jpg)
+![](/media/archive/2003/4b1a1d8032a8bd180f2befce.webp)
 
 **Une usine de montage de voiture.**
 
   
 **–** un **robot octopode** : il est tout simplement magnifique (d’un point de vue technic). Il est de plus animé uniquement par un automate et non pas un une brique programmable RCX. Ceci rajoute encore au merite du constructeur.
 
-![](/media/archive/53d8c64e5a55f78d88b2cf80.jpg)
+![](/media/archive/2003/53d8c64e5a55f78d88b2cf80.jpg)
 
 **Un octopode**
 
@@ -97,7 +97,7 @@ Ma première chose dite en arrivant sur place : "Il y a des briques LEGO® part
 Les moments forts :  
 **–** le record du monde pour la construction de l’ISD :-) 1 heure 13 minutes et 35 secondes de construction intensive
 
-[![](/media/archive/4039cfa0afbb9fa68d833d5b.jpg)](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=60720)
+[![](/media/archive/2003/4039cfa0afbb9fa68d833d5b.webp)](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=60720)
 
 **L’equipe des winners :-)**
 
@@ -135,7 +135,7 @@ Les soirées étaient autant mémorables, autant par les menus proposés par des
 
 Contrairement à ce que j’ai dit, je referais bien l’expo, l’année prochaine, si c’est possible. J’espère avec d’autres modèles...........
 
-![](/media/archive/aea6fba39c59726130b4cc6c.jpg)
+![](/media/archive/2003/aea6fba39c59726130b4cc6c.webp)
 
 **Quelques spectateurs**
 
@@ -162,7 +162,7 @@ Le décors est donc planté.
 
 A coté vous prenez soin de vos petits exposants que vous logez en pleine forêt, au calme, histoire de les laisser se remettre de leurs journées trépidantes. Et pour moi cet aspect a été un autre grand moment, car il faut dire que les membres de FreeLUG savent vivre et savent recevoir... Je ne sais pas par exemple, si notre ami organisateur hollandais, Paul a réussi à trouver le chemin du dernier bungalow, lors de sa tournée la veille du départ. Faut dire que nous l’avons un peu chargé !
 
-![](/media/archive/8fec1e0637eeb1f42fac66f9.jpg)
+![](/media/archive/2003/8fec1e0637eeb1f42fac66f9.webp)
 
 **Le groupe (manque juste Harald)**
 
@@ -170,7 +170,7 @@ J’en profite également pour dire un GRAND MERCI aux épouses et compagnes qui
 
 Je dis également un petit merci à ma petite femme pour m’avoir permis de lui prendre sa petite voiture pendant cette petite semaine...Mais pour l’année prochaine, il faudra que je pense à en changer... de voiture, pas de femme, car là c’était vraiment limite en place !
 
-![](/media/archive/128332726dc18cff0afbff92.jpg)
+![](/media/archive/2003/128332726dc18cff0afbff92.webp)
 
 **La petite voiture de ma petite femme**
 
@@ -178,7 +178,7 @@ Aucun regret concernant cette manifestation qui a en outre connu un autre évèn
 
 Du coté des réalisations de nos amis, j’ai beaucoup apprécié les nombreux trains originaux réalisés pour l’occasion, le TEE des Allemands, le train chromé des Belges, les réalisations de Steve Barile, l’idée superbe de l’immeuble de rangement, la finesse et le goût du détail de nos amis Italiens, l’excitation de l’autre Didier quand il a vu Kjel Kirk Kristriansen venir nous rendre visite et celle de Pascal quand il a découvert les vitrines historiques de véhicules au 1/87 présentées par la société LEGO.
 
-[![](/media/archive/328340a001d1285cce4b1c51.jpg)](https://www.freelug.org/IMG/jpg/LW-2003-DM051.jpg)
+[![](/media/archive/2003/328340a001d1285cce4b1c51.webp)](https://www.freelug.org/IMG/jpg/LW-2003-DM051.jpg)
 
 **L’immeuble de rangement**
 

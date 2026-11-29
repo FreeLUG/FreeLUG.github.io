@@ -14,7 +14,7 @@ Trois membres français de FreeLUG se sont rendus cet été aux Etats-Unis pour 
 
 [BrickFest](http://www.brickfest.com/) est à ce jour la plus grande réunion de fans adultes au monde.
 
-![](/media/archive/b8e692a6eafa11753e805730.gif)
+![](/media/archive/2005/b8e692a6eafa11753e805730.gif)
 
 Elle a lieu chaque année dans la proche banlieue de Washington, aux Etats-Unis, depuis l’an 2000. BrickFest dure 3 jours et se déroule plus précisément dans l’enceinte d’un bâtiment d’université sur trois étages (dans un peu plus d’une vingtaine de salles).
 
@@ -26,11 +26,11 @@ La particularité de BrickFest est qu’il ne s’agit pas d’une simple exposi
 
 Évidemment BrickFest est avant tout une exposition (certes réservée en grande partie aux AFOL, mais exposition quand même). Il y avait donc de quoi se rincer l’oeil. :-) Cet évènement se passant dans une université, il y a de nombreuse petites salles, et chacune révélait des trésors dans bien des thèmes officiels (SPAAAAAACE, Château, train/ville, Technic, Mindstorms et même des Bionicle :-)) et des thèmes complètement AFOL (microfig, moonbase, sculpture...). Inutile de dire qu’il y avait une concentration assez importante de MOCs de grande qualité.
 
-![](/media/archive/3424b574b1966ad3803eb9d4.jpg)
+![](/media/archive/2005/3424b574b1966ad3803eb9d4.webp)
 
-![](/media/archive/b15aaee7278ed5d408926e3a.jpg)
+![](/media/archive/2005/b15aaee7278ed5d408926e3a.webp)
 
-![](/media/archive/6ad5bca70f28b21fa0eaef5c.jpg)
+![](/media/archive/2005/6ad5bca70f28b21fa0eaef5c.webp)
 
 Beaucoup d’autres photos ici [http://gallery.freelug.org/v/JLB/Br...](http://gallery.freelug.org/v/JLB/Brickfest2005/)
 
@@ -44,13 +44,13 @@ Ces cérémonies sont un rituel obligatoire dans tout genre de manifestation d�
 
 Nous avons été gâtés par l’abondance de concours Mindstorms : mine rescue, mini sumo, maxi sumo, FLL. Et pour une fois, ce n’est pas Steve Hassenplug qui a tout gagné :-) la concurrence a été rude pour lui cette année.
 
-![](/media/archive/c8d39f1c8b35c510c183b934.jpg)
+![](/media/archive/2005/c8d39f1c8b35c510c183b934.webp)
 
-![](/media/archive/c11e40a8bb9408d9ba1dbd88.jpg)
+![](/media/archive/2005/c11e40a8bb9408d9ba1dbd88.webp)
 
 Il y a aussi eu un concours de rapidité de construction avec la nouvelle grue Technic [8421](http://guide.lugnet.com/set/8421), et l’établissement d’un nouveau record (battu depuis).
 
-![](/media/archive/3222c0f864bb2b7ca33bdc40.jpg)
+![](/media/archive/2005/3222c0f864bb2b7ca33bdc40.webp)
 
 **Nombreuses remises de prix**
 
@@ -70,7 +70,7 @@ Deuxième découverte à BrickFest : le jeux dirty brickster. Le principe de ce
 
 Nous y avons joué, et trouvé que ce serait une bonne idée pour nos prochaines rencontres AFOL.
 
-![](/media/archive/21bc7701313fd078235449a2.jpg)
+![](/media/archive/2005/21bc7701313fd078235449a2.webp)
 
 **Présentations diverses et discussions autour d’un thème**
 
@@ -80,7 +80,7 @@ Une des grandes forces de BrickFest sont les présentations faites par des AFOLs
 
 Nous parlons quand même d’un jeu de brique. Il serait donc dommage de ne pas trouver au moins quelque-part un lieu de construction libre. Ceci fut matérialisé par une salle dans laquelle il était possible de nager dans les briques (bon j’exagère un peu :-)). Cela faisait surtout le plaisir des petits amateurs de briques :-)
 
-![](/media/archive/b34cecfc30c5c41527eb0a2b.jpg)
+![](/media/archive/2005/b34cecfc30c5c41527eb0a2b.webp)
 
 **Projection de BrickFilms**
 

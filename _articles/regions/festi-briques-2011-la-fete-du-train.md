@@ -24,7 +24,7 @@ La disposition des voies sur ce layout a été choisie pour permettre à un maxi
 
 Le fait de se regrouper sur un seul layout doit aussi permettre que chacun puisse profiter au maximum des autres membres exposants tout en restant proche de sa réalisation et du public.
 
-![](/media/archive/128a8bdcb94c174a0fffdc47.jpg)
+![](/media/archive/2011/128a8bdcb94c174a0fffdc47.webp)
 
 **Vue générale du layout**
 

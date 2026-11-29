@@ -18,7 +18,7 @@ Suite à [l’article sur la revue de quelques capteurs HiTechnic](/articles/cap
 
 ## HiTechnic
 
-[![](/media/archive/102cff952248fe7b20ccef53.png)](http://www.hitechnic.com/)
+[![](/media/archive/2009/102cff952248fe7b20ccef53.png)](http://www.hitechnic.com/)
 
 -   **NXT Acceleration / Tilt Sensor\*** : Capteur de mouvement, donne les composantes x,y et z de l’accélération (en g)
 -   **NXT Color Sensor V2\*** : Capteur de couleur, donne les composantes RGB de la couleur de la cible
@@ -43,7 +43,7 @@ Suite à [l’article sur la revue de quelques capteurs HiTechnic](/articles/cap
 
 ## Mindsensors
 
-[![](/media/archive/ae1a22b18bb9d4ae7b853379.png)](http://www.mindsensors.com/)
+[![](/media/archive/2009/ae1a22b18bb9d4ae7b853379.png)](http://www.mindsensors.com/)
 
 -   **NXTCam-v2** : Caméra avec intelligence embarquée, proposant un certain nombre de fonctionnalités, parmi lesquelles la possibilité de "traquer" huit tâches de couleur (que vous définissez), et de donner leurs coordonnées (sur la grille du capteur).
 -   **NXTSumoEyes** : Capteur capable de renseigner le robot sur la présence d’obstacles à gauche, en face ou à droite du capteur. Peut être utilisé dans les robots SUMO, pour savoir où est l’adversaire, et ainsi mieux le pousser hors du ring...
@@ -68,7 +68,7 @@ Suite à [l’article sur la revue de quelques capteurs HiTechnic](/articles/cap
 -   **Sensor building kit for NXT with PCF8591 IC** : Kit permettant de construire ses propres capteurs analogiques, et de les interfacer en I2C.
 -   **Sensor building kit for NXT with PCF8574 IC** : Kit permettant de construire ses propres capteurs digitaux, et de les interfacer en I2C.
 -   **Port Splitter for NXT** : Kit permettant de connecter trois capteurs I2C ou trois moteurs sur un port. Les moteurs fonctionneront de concert, les capteurs I2C doivent avoir des adresses sur le bus différentes (Attention, les capteurs LEGO et les capteur HiTechnic ont la même adresse !).
--   ![](/media/archive/b8bc3f14498ee6766a0a1c32.png)
+-   ![](/media/archive/2009/b8bc3f14498ee6766a0a1c32.png)
     
     **Ball Caster** : Caster (roue folle) qui est fourni avec deux billes, une métallique, une en plastique, pour s’adapter à la surface utilisée.
     
@@ -80,17 +80,17 @@ Suite à [l’article sur la revue de quelques capteurs HiTechnic](/articles/cap
 
 ## Codatex
 
-[![](/media/archive/b293afed69d9c9effc5a1aa7.jpg)](http://www.codatex.com/)
+[![](/media/archive/2009/b293afed69d9c9effc5a1aa7.webp)](http://www.codatex.com/)
 
 -   **RFID Sensor** : Kit qui contient un capteur RFID, et deux transpondeurs, ce qui permet, entre autre, de donner des ordres au robot ou de lui donner des repères dans un local. Un kit additionnel permet de commander 10 transpondeurs supplémentaires, élargissant le spectre des possibilités.
 
-![](/media/archive/b27397cc153f0aae429c4757.jpg)
+![](/media/archive/2009/b27397cc153f0aae429c4757.webp)
 
 ## Vernier
 
-[![](/media/archive/a71b4f46756ff8e828bab7af.gif)](http://www.vernier.com/nxt/)
+[![](/media/archive/2009/a71b4f46756ff8e828bab7af.gif)](http://www.vernier.com/nxt/)
 
-![](/media/archive/de4890e2af989905d048eada.jpg)
+![](/media/archive/2009/de4890e2af989905d048eada.webp)
 
 -   **NXT Sensor Adapter** : Interface permettant de connecter au NXT les capteurs de la gamme Vernier, acteur bien connu de l’éducation et de la mesure industrielle. A titre d’exemple, voici la liste des capteurs compatibles :
     -   Accéléromètres (±25g et ±5g)
@@ -127,7 +127,7 @@ Suite à [l’article sur la revue de quelques capteurs HiTechnic](/articles/cap
 
 ## LEGO Education
 
-[![](/media/archive/d33e6a97eb2c717696d1080d.jpg)](http://www.legoeducation.us/store/detail.aspx?CategoryID=159&by=9&pt=23&ID=1656&retest=1&domainalert=1&bhcp=1)
+[![](/media/archive/2009/d33e6a97eb2c717696d1080d.webp)](http://www.legoeducation.us/store/detail.aspx?CategoryID=159&by=9&pt=23&ID=1656&retest=1&domainalert=1&bhcp=1)
 
 -   **NXT Temperature Sensor** : Le nouveau capteur de température corrige les défauts de l’ancienne version, à savoir :
 
@@ -137,15 +137,15 @@ Suite à [l’article sur la revue de quelques capteurs HiTechnic](/articles/cap
     -   Meilleure résolution (12 bits), donnant une résolution maxi de 0,0625°C,
     -   Meilleure plage de mesure (-40 à 125 °C, mais LEGO recommande -20 à 110 °C), permettant de mesurer la température de l’eau bouillante.
 
-![](/media/archive/90777ee729a153870ec5234c.jpg)
+![](/media/archive/2009/90777ee729a153870ec5234c.webp)
 
 ## POB Technology
 
-[![](/media/archive/17a0caec60d02671a5dd5d22.gif)](http://www.pob-technology.com/web/index.php?option=com_virtuemart&page=shop.browse&category_id=15&Itemid=41&lang=fr)
+[![](/media/archive/2009/17a0caec60d02671a5dd5d22.gif)](http://www.pob-technology.com/web/index.php?option=com_virtuemart&page=shop.browse&category_id=15&Itemid=41&lang=fr)
 
 -   **Dual-POB** : La Dual-POB est une carte équipée de différents connecteurs permettant la construction d’un robot avec des matériels qui ne sont pas toujours compatibles entre eux, par exemple : la brique NXT de LEGO et des servomoteurs standards. POB fournit les blocks Mindstorms pour utiliser toutes les possibilités d’Entrées/Sorties de la Dual-POB avec le NXT.
 
-![](/media/archive/c883b6a14b4e82ee608cd9c2.png)
+![](/media/archive/2009/c883b6a14b4e82ee608cd9c2.png)
 
 -   **POB-Bridge** : La POB-Bridge est une carte dédiée au Mindstorm NXT de LEGO. Elle permet de faire un pont robotique entre votre Mindstorm NXT LEGO et votre matériel robotique (capteurs, leds, POB-Eye). POB fournit les blocs Mindstorms pour utiliser toutes les possibilités d’Entrées/Sorties de la POB-Bridge avec le NXT. La POB-Bridge vous permet de :
     -   Faire l’acquisition d’une valeur analogique sur 5 entrées.
@@ -153,7 +153,7 @@ Suite à [l’article sur la revue de quelques capteurs HiTechnic](/articles/cap
     -   Communiquer avec le Port Série.
     -   Connecter un POB-Eye pour reconnaître des formes.
 
-![](/media/archive/dd5c1afdd6c573eb4121249c.jpg)
+![](/media/archive/2009/dd5c1afdd6c573eb4121249c.webp)
 
 1.  Interrupteur Général
 2.  Connecteur d’alimentation (6V to 12 V)
@@ -165,17 +165,17 @@ Suite à [l’article sur la revue de quelques capteurs HiTechnic](/articles/cap
 8.  Connecteur de programmation ICD2 Microship
 9.  Connecteur POB-Eye
 
-![](/media/archive/2190d698a6e38c38e68b06d5.jpg)
+![](/media/archive/2009/2190d698a6e38c38e68b06d5.webp)
 
 -   **POB-Eye II** : Cette carte embarque une caméra CMOS avec un micro-contrôleur 60MHz programmable, ce qui vous autorise à créer vos propres algorithmes de vision. Des primitives de reconnaissance de forme sont présentes en natives, et accessible en C, C++, Java, Basic et RISBEE (langage dédié).
 
 Attention, l’utilisation de Pob-Eye II nécessite l’usage d’une des cartes Dual-POB ou POB-Bridge.
 
-![](/media/archive/908dcac7f7eff915af7ba17c.jpg)
+![](/media/archive/2009/908dcac7f7eff915af7ba17c.webp)
 
 ## techno-stuff
 
-[![](/media/archive/42e8f8b0aa3b633fdbeb481b.jpg)](http://www.techno-stuff.com/NXT.htm)
+[![](/media/archive/2009/42e8f8b0aa3b633fdbeb481b.webp)](http://www.techno-stuff.com/NXT.htm)
 
 -   **NXT air pressure sensor** : Capteur de pression adaptable au système LEGO pneumatique
 -   **NXT Motion sensor** : Capteur de mouvement capable de déceler humains et animaux.
@@ -188,7 +188,7 @@ Attention, l’utilisation de Pob-Eye II nécessite l’usage d’une des cartes
 
 ## Roues holonomiques
 
-![](/media/archive/292b40089b23826572280aa6.jpg)
+![](/media/archive/2009/292b40089b23826572280aa6.webp)
 
 Ce sont des roues qui ont deux degrés de liberté, dans le sens de la marche (tourne autour de son axe, normal), et autour du "pneu" (comme si elle était en permanence sur la glace). Une petite [explication sur ces roues bizarres](http://sitecv.free.fr/holonome/holonome.htm), et une [autre](http://crap.gforge.inria.fr/wiki/doku.php?id=robotholo).
 

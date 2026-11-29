@@ -13,7 +13,7 @@ source_url: "https://www.freelug.org/spip.php?article822"
 
 Comme l’année précédente, Médérik, Florence et moi-même avons exposé du LEGO, à la surprise générale des visiteurs. Nous avons été rejoints le vendredi soir par Pierre, venu avec sa centrale à béton.
 
-[![](/media/archive/d3d77db694302f742317c97d.jpg)](https://www.freelug.org/IMG/jpg/0-2.jpg)
+[![](/media/archive/2008/d3d77db694302f742317c97d.webp)](https://www.freelug.org/IMG/jpg/0-2.jpg)
 
 ## 700 km pour une exposition...
 
@@ -26,7 +26,7 @@ J’avais juste prévu de mettre ma centrale à béton, déjà présenté à [Es
 
 Donc voici ce que j’ai réussi à faire...
 
-![](/media/archive/e3c3af19ed20cc51c2a3d652.jpg)
+![](/media/archive/2009/e3c3af19ed20cc51c2a3d652.webp)
 
 **ma p’tite partie**
 
@@ -35,13 +35,13 @@ Je me suis amusé à mettre pas mal de minifigs et des véhicules, c’est comme
 J’ai eu la grande chance d’avoir le C3PO en gold... et je n’avais jamais eut l’occasion de le mettre en scène lors d’expositions. Et bien c’est chose faite maintenant.  
 C3PO sur Endor...
 
-![](/media/archive/d9f40685a06f40f7916f77f4.jpg)
+![](/media/archive/2009/d9f40685a06f40f7916f77f4.webp)
 
 **C3PO et les Ewoks**
 
 j’avais amené la statue d’Anakin que j’avais, je l’ai accompagné de Babo Fett (merci Xavier !), elles rendent bien ensembles !
 
-![](/media/archive/f1ac0563e5cf9448b44759d0.jpg)
+![](/media/archive/2009/f1ac0563e5cf9448b44759d0.webp)
 
 **Anakin avec Boba Fett**
 
@@ -64,26 +64,26 @@ A l’ouverture au public, presque tout fonctionne, et sur la moitié gauche du 
 
 La première journée m’a permis de construire une dernière maison, manquante, ce qui a permis au public de voir un adulte jouer aux LEGO, et créer sur place. Expérience vraiment sympa ! Médérik, qui travaillait malheureusement, est passé voir le soir, pour fignoler l’installation de ses modules.
 
-[![](/media/archive/aba34bc207b57e421300c929.jpg)](https://www.freelug.org/IMG/jpg/dsc_1680.jpg)
+[![](/media/archive/2009/aba34bc207b57e421300c929.webp)](https://www.freelug.org/IMG/jpg/dsc_1680.jpg)
 
 Pierre est arrivé plus tard dans la soirée avec tout plein de petits morceaux imbriqués dans des boites. Il est clair qu’il n’y a que le créateur d’un MOC qui est capable de le remonter :)
 
 Le samedi soir, nous étions tellement absorbés par le montage de nos briques, que nous ne regardions pas l’heure. Cette exposition est organisée chaque année par le club de modélisme naval local. Un bassin géant nous tendait les bras. L’occasion était trop belle, nous avons commencé à faire naviguer tous les bateaux LEGO qui nous sont passés sous la main...
 
-[![](/media/archive/f9af6a630aa4d0cad3a879bf.jpg)](https://www.freelug.org/IMG/jpg/dsc_1699.jpg)
+[![](/media/archive/2009/f9af6a630aa4d0cad3a879bf.webp)](https://www.freelug.org/IMG/jpg/dsc_1699.jpg)
 
 Une fois le tour des modèles fait, nous avons cherché quoi faire naviguer, ou couler.  
 Les moteurs immergés s’adaptent à tout. Même aux modèles Technic. Un buggy fut le premier à tester les fonds marins, avec succès. ( Penser à monter les pneus sous l’eau pour les remplir d’eau... Sinon, ça flotte ).
 
-[![](/media/archive/e03dccc678b5b60d9baaf795.jpg)](https://www.freelug.org/IMG/jpg/dsc_1419.jpg)
+[![](/media/archive/2009/e03dccc678b5b60d9baaf795.webp)](https://www.freelug.org/IMG/jpg/dsc_1419.jpg)
 
 Génial... Du coup, le tracteur suivit, puis, constatant que toutes les briques LEGO flottent, le logo FreeLUG y eu droit, puis le bateau de pêche de Médérik, pas vraiment prévu pour cela à la base.
 
-[![](/media/archive/398aa4ee091ed5588f6e8cfd.jpg)](https://www.freelug.org/IMG/jpg/dsc_1492.jpg)
+[![](/media/archive/2009/398aa4ee091ed5588f6e8cfd.webp)](https://www.freelug.org/IMG/jpg/dsc_1492.jpg)
 
 Quelques modélistes restés là nous ont regardés, intrigués, mais amusés. Le lendemain matin, ils ont eu la surprise de retrouver un crabe Creator au milieu du bassin, près des récifs.
 
-[![](/media/archive/72dafa8de956462ce431311e.jpg)](https://www.freelug.org/IMG/jpg/dsc_1496.jpg)
+[![](/media/archive/2009/72dafa8de956462ce431311e.webp)](https://www.freelug.org/IMG/jpg/dsc_1496.jpg)
 
 L’heure du démontage arrivée, il fallait replier tout cela. Décidément, une exposition, c’est toujours trop court !
 
@@ -95,7 +95,7 @@ Une fois de plus, ils étaient ravis de notre prestation, et nous serons les bie
 
 Un grand merci au responsable du magasin Toys’r’Us de Montivilliers, qui nous a fourni des sachets promotionnels LEGO ( l’infirmière, le patient, et un lit ). En effet, nous avons proposé aux enfants de rechercher des prisonniers, cachés un peu partout dans le réseau. Les sachets LEGO étaient remis aux gagnants ( tous les enfants en fait... ). Tout est parti très vite !
 
-![](/media/archive/13bf3cb256ad827947634004.jpg)
+![](/media/archive/2009/13bf3cb256ad827947634004.webp)
 
 * * *
 

@@ -29,12 +29,12 @@ Une dernière remarque avant de commencer les comparaisons : la tendance chez L
 
 ## Thème Ville :
 
-![](/media/archive/81d2dc5c8a7096a9048a1818.jpg)
+![](/media/archive/2005/81d2dc5c8a7096a9048a1818.webp)
 
 Ref # : [376](http://guide.lugnet.com/set/376_2)  
 Année : 1978
 
-![](/media/archive/8349f3f71ef51537a69ca71d.jpg)
+![](/media/archive/2005/8349f3f71ef51537a69ca71d.webp)
 
 Ref # : [4886](http://guide.lugnet.com/set/4886)  
 Année : 2004
@@ -43,22 +43,22 @@ Le set [376](http://guide.lugnet.com/set/376_2) est un classique du thème Ville
 
 * * *
 
-![](/media/archive/d89daf2d99d3fd66f8f458ae.jpg)
+![](/media/archive/2005/d89daf2d99d3fd66f8f458ae.webp)
 
 Ref # : [420](http://guide.lugnet.com/set/420_1)  
 Année : 1973
 
-![](/media/archive/7354c51aee9406bd9d6d242f.jpg)
+![](/media/archive/2005/7354c51aee9406bd9d6d242f.webp)
 
 Ref # : [6623](http://guide.lugnet.com/set/6623)  
 Année : 1983
 
-![](/media/archive/1b224ece10557442cf9e9132.jpg)
+![](/media/archive/2005/1b224ece10557442cf9e9132.webp)
 
 Ref # : [7030](http://guide.lugnet.com/set/7030)  
 Année : 2003
 
-![](/media/archive/d081f6e3485d2821fe72e9b2.jpg)
+![](/media/archive/2005/d081f6e3485d2821fe72e9b2.webp)
 
 Ref # : [7236](http://guide.lugnet.com/set/7236)  
 Année : 2005
@@ -67,12 +67,12 @@ L’indémodable \[et incontournable \] voiture de police ici à travers les ann
 
 * * *
 
-![](/media/archive/c76bf15b6bc81199a8ff84e5.jpg)
+![](/media/archive/2005/c76bf15b6bc81199a8ff84e5.webp)
 
 Ref # : [645](http://guide.lugnet.com/set/645_1)  
 Année : 1979
 
-![](/media/archive/56a02332867e8a6b57f8f0f6.jpg)
+![](/media/archive/2005/56a02332867e8a6b57f8f0f6.webp)
 
 Ref # : [7031](http://guide.lugnet.com/set/7031)  
 Année : 2003
@@ -81,12 +81,12 @@ Après la voiture de police, l’hélicoptère. Alors que le set [645](http://gu
 
 * * *
 
-![](/media/archive/8cacc0faa6af9cd81fc44493.jpg)
+![](/media/archive/2005/8cacc0faa6af9cd81fc44493.webp)
 
 Ref # : [6684](http://guide.lugnet.com/set/6684)  
 Année : 1984
 
-![](/media/archive/ae7d81b6316a22235a74aea0.jpg)
+![](/media/archive/2005/ae7d81b6316a22235a74aea0.jpg)
 
 Ref # : [7033](http://guide.lugnet.com/set/7033)  
 Année : 2003
@@ -95,12 +95,12 @@ Deux vans et deux motos. Dans l’un, les minifigs sont deux policiers ; les mi
 
 * * *
 
-![](/media/archive/3596644a18a9b28b1e7fa7ad.jpg)
+![](/media/archive/2005/3596644a18a9b28b1e7fa7ad.webp)
 
 Ref # : [6690](http://guide.lugnet.com/set/6690)  
 Année : 1980
 
-![](/media/archive/e86cd51f40d28dcfbcb7a08d.jpg)
+![](/media/archive/2005/e86cd51f40d28dcfbcb7a08d.webp)
 
 Ref # : [7239](http://guide.lugnet.com/set/7239)  
 Année : 2005
@@ -109,12 +109,12 @@ Quatre tenons de large pour le set [6690](http://guide.lugnet.com/set/6690), six
 
 * * *
 
-![](/media/archive/81bb212d27c920715590986c.jpg)
+![](/media/archive/2005/81bb212d27c920715590986c.webp)
 
 Ref # : [6685](http://guide.lugnet.com/set/6685)  
 Année : 1982
 
-![](/media/archive/6bc61fe6c65d4e2f3444ae2b.jpg)
+![](/media/archive/2005/6bc61fe6c65d4e2f3444ae2b.webp)
 
 Ref # : [7238](http://guide.lugnet.com/set/7238)  
 Année : 2005
@@ -123,17 +123,17 @@ Le set [7238](http://guide.lugnet.com/set/7238) n’est qu’une version moderne
 
 * * *
 
-![](/media/archive/95b220d9a26d9640bdfb49e3.jpg)
+![](/media/archive/2005/95b220d9a26d9640bdfb49e3.webp)
 
 Réf # : [558](http://guide.lugnet.com/set/558)  
 Année : 1979
 
-![](/media/archive/95d4edd99e5b85d7596a540c.jpg)
+![](/media/archive/2005/95d4edd99e5b85d7596a540c.webp)
 
 Réf # : [6361](http://guide.lugnet.com/set/6361)  
 Année : 1986
 
-![](/media/archive/6638427f70dcbeceed1e348f.jpg)
+![](/media/archive/2005/6638427f70dcbeceed1e348f.jpg)
 
 Réf # : [7249](http://guide.lugnet.com/set/7249)  
 Année : 2005
@@ -142,12 +142,12 @@ L’évolution de la grue d’après LEGO® : je trouve ces sets, chacun dans l
 
 * * *
 
-![](/media/archive/aa2e72dbb05d444573dad4a2.jpg)
+![](/media/archive/2005/aa2e72dbb05d444573dad4a2.webp)
 
 Réf # : [607](http://guide.lugnet.com/set/607_1)  
 Année : 1979
 
-![](/media/archive/f94a1cd36f96bc98440a41b5.jpg)
+![](/media/archive/2005/f94a1cd36f96bc98440a41b5.webp)
 
 Réf # : [7246](http://guide.lugnet.com/set/7246)  
 Année : 2005
@@ -156,12 +156,12 @@ Le set [607](http://guide.lugnet.com/set/607_1) était un modèle de simplicité
 
 * * *
 
-![](/media/archive/53875732a5b1a59ec0b1a2d3.jpg)
+![](/media/archive/2005/53875732a5b1a59ec0b1a2d3.webp)
 
 Réf # : [6697](http://guide.lugnet.com/set/6697)  
 Année : 1985
 
-![](/media/archive/dd6fdc144ef23f91010e68eb.jpg)
+![](/media/archive/2005/dd6fdc144ef23f91010e68eb.webp)
 
 Réf # : [7044](http://guide.lugnet.com/set/7044)  
 Année : 2004
@@ -172,12 +172,12 @@ Si l’on met ces deux sets côte à côte, le set [7044](http://guide.lugnet.co
 
 ## Thème Designer™ :
 
-![](/media/archive/5e4677c78c727998795d5d1b.jpg)
+![](/media/archive/2005/5e4677c78c727998795d5d1b.webp)
 
 Réf # : [722](http://guide.lugnet.com/set/722_1)  
 Année : 1980
 
-![](/media/archive/12571ddc4563ba067c539f19.jpg)
+![](/media/archive/2005/12571ddc4563ba067c539f19.jpg)
 
 Réf # : [4883](http://guide.lugnet.com/set/4883)  
 Année : 2005
@@ -186,12 +186,12 @@ Le set [722](http://guide.lugnet.com/set/722_1) faisait partie du thème “[Set
 
 ## Thème Moyen âge :
 
-![](/media/archive/fdf3c6479f55505f0d0b3c3b.jpg)
+![](/media/archive/2005/fdf3c6479f55505f0d0b3c3b.webp)
 
 Réf # : [6061](http://guide.lugnet.com/set/6061)  
 Année : 1984
 
-![](/media/archive/d1801e339799d4e9c1d602a6.jpg)
+![](/media/archive/2005/d1801e339799d4e9c1d602a6.webp)
 
 Réf # : [8800](http://guide.lugnet.com/set/8800)  
 Année : 2004
@@ -202,12 +202,12 @@ Le système de soutien du bélier est situé juste derrière le pont-levis ; un
 
 * * *
 
-![](/media/archive/5726311f2b458b8068f6c484.jpg)
+![](/media/archive/2005/5726311f2b458b8068f6c484.webp)
 
 Réf # : [6021](http://guide.lugnet.com/set/6021)  
 Année : 1984
 
-![](/media/archive/4c0ca52539cbcd55d51dfe55.jpg)
+![](/media/archive/2005/4c0ca52539cbcd55d51dfe55.jpg)
 
 Réf # : [8779](http://guide.lugnet.com/set/8779)  
 Année : 2004
@@ -216,12 +216,12 @@ Ces deux sets sont-ils comparables ? Les deux mettent pourtant en scène une jo
 
 ## Thème Espace Classique :
 
-![](/media/archive/34182ce9c94518c622a4d160.jpg)
+![](/media/archive/2005/34182ce9c94518c622a4d160.webp)
 
 [Space Classic™](http://guide.lugnet.com/set/?qc=lego/system/space)  
 Année : 1978
 
-![](/media/archive/1487c8e442ae515fe25805ef.jpg)
+![](/media/archive/2005/1487c8e442ae515fe25805ef.webp)
 
 [Starwars™](http://guide.lugnet.com/set/?qc=lego/system/starwars)  
 Année : 1999

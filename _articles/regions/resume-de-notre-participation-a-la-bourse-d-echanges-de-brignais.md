@@ -17,12 +17,12 @@ Le dimanche 1er mars à Brignais (69) avait lieu la 50ème édition de la bourse
 
 A cette occasion, lors de l’AG FreeLUG, un adhérent, Jacques Morel, lui même vice-président de la MCRA , nous proposa de présenter des voitures LEGO dans leur salle, au milieu de trains, de Meccano, de modèles réduits, de véhicules radiocommandés...
 
-[![](/media/archive/9b5573c948b48a3d4a11b8be.jpg)](https://www.freelug.org/IMG/jpg/mcra-bourse-2020-14.jpg)
+[![](/media/archive/2020/9b5573c948b48a3d4a11b8be.webp)](https://www.freelug.org/IMG/jpg/mcra-bourse-2020-14.jpg)
 
 Du fait du court délai, ce ne fut qu’une petite présentation de modèles. A la vue du succès de cette exposition pluridisciplinaire dans le domaine de la reproduction de véhicules, il est probable que FreeLUG soit l’année prochaine invitée de façon plus officielle à exposer des reproductions de véhicules.
 
-[![](/media/archive/2eb92cbc024d2f02051e5d20.jpg)](https://www.freelug.org/IMG/jpg/mcra-bourse-2020-15.jpg)
+[![](/media/archive/2020/2eb92cbc024d2f02051e5d20.webp)](https://www.freelug.org/IMG/jpg/mcra-bourse-2020-15.jpg)
 
-[![](/media/archive/4bdd1ff7aeec31d4242d4e62.jpg)](https://www.freelug.org/IMG/jpg/mcra-bourse-2020-16.jpg)
+[![](/media/archive/2020/4bdd1ff7aeec31d4242d4e62.webp)](https://www.freelug.org/IMG/jpg/mcra-bourse-2020-16.jpg)
 
 Claudel Xavier / Jacques Morel

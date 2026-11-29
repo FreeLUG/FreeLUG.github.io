@@ -26,7 +26,7 @@ Rendez-vous fixé à 5h30 pour les premiers à partir. Second point de rencontre
 
 La route fut bonne, parsemée de pluie. Pour s’occuper, Manu n’hésite pas à construire en voiture deux boites Exo-Force qui occuperont la base Exo-Force.
 
-![](/media/archive/49918be74fba98e2c31e3bd0.jpg)
+![](/media/archive/2008/49918be74fba98e2c31e3bd0.webp)
 
 Nous arrivons sur les coups des 15h30 à Zwolle, objectif de notre voyage. Dès lors, nous prenons possession de notre stand et commençons l’installation. Nous sommes rejoins par Jérémy puis par Thierry et Christian. Thomas et Ronan arrivant par train viennent compléter l’équipe.
 
@@ -42,25 +42,25 @@ Notre stand était tout en longueur, à côté du stand Mindstorms, car nos amis
 
 Manu et Erik ont présenté une montagne Exo-Force, comprenant en hauteur la Cité dorée et en contre-bas des plates-formes motorisées de manutention des robots de nos gentils humains, pendant que les ponts étaient assaillis par les vilains robots.
 
-![](/media/archive/c3bacd49cf5c74cd1e398398.jpg)
+![](/media/archive/2008/c3bacd49cf5c74cd1e398398.webp)
 
 **Plate-forme Endor**
 
 Jean-Louis a exposé sa plate-forme Endor. Le thème StarWars permettant de nombreuses originalités, il n’y avait pas moins de trois plate-formes présentées au LEGOWorld cette année :) Son jeu d’échec a également été le terrain de jeu d’un bulldozer.
 
-![](/media/archive/1bb49f0c54439339d71a87d1.jpg)
+![](/media/archive/2008/1bb49f0c54439339d71a87d1.webp)
 
 **Cloître**
 
 Eric a amené un cloître construit à base de modules. Autant dire que le bâtiment a connu quelques variantes au cours de la semaine :)
 
-![](/media/archive/42c85e177a4819edc8edfbf4.jpg)
+![](/media/archive/2008/42c85e177a4819edc8edfbf4.webp)
 
 **Diorama city**
 
 Jérémy a amené une ville, dont le layout a du être réadapté compte-tenu de la forme du stand. Qu’à cela ne tienne, c’est du LEGO, c’est modulable et même destructible à coup de bulldozer.
 
-![](/media/archive/3680d3937ab52a3333085436.jpg)
+![](/media/archive/2008/3680d3937ab52a3333085436.webp)
 
 **Mosaïques**
 
@@ -86,7 +86,7 @@ Le LEGOWorld, c’est aussi de nombreux autres clubs européens.
 
 Fort de la diversité de ses 700 membres, De Bouwsteen, qui organise le LEGOWorld a pu présenté de nombreuses choses. Entre les stands Train, City, Technic, la particularité de cette année fût sans doute le musée. Un petit hall a été dédié à un ensemble de vitrines présentant une rétrospective de nombreuses gammes. On y retrouvait au complet des gammes Town, Castle, Space, Technic de tout âge mais aussi des gammes plus inhabituelles comme les Fabuland ou Paradisa.
 
-![](/media/archive/ce97f60e9d304e409632a7cc.jpg)
+![](/media/archive/2008/ce97f60e9d304e409632a7cc.webp)
 
 Coté Mindstorms, après l’usine à voitures et le flipper, nous avions droit cette année à un bowling quasi fonctionnel, avec ramassage et placement des quilles, comptage des points, retour de la boule au joueur...
 
@@ -94,7 +94,7 @@ Coté Mindstorms, après l’usine à voitures et le flipper, nous avions droit 
 
 Comme ces dernières années, nos amis Belges ont fait très fort sur leur réseau, riche en détails et finition. Les photos parlent d’elles mêmes.
 
-![](/media/archive/69853747e1c843d1a7ae2cc0.jpg)
+![](/media/archive/2008/69853747e1c843d1a7ae2cc0.webp)
 
 **Stand ItLUG**
 
@@ -106,7 +106,7 @@ Des danois de Byggepladen, des Portugais de Comunidade 0937 et des Anglais de Br
 
 LEGO, qui fête cette année ses 50 ans aux Pays-Bas avaient également apporté quelques surprises.
 
-![](/media/archive/73172d6cef0ea4de8ebdff8a.jpg)
+![](/media/archive/2008/73172d6cef0ea4de8ebdff8a.webp)
 
 La première, sans doute la plus marquante, était la présentation du set Town Plan 10184, boîte anniversaire pour les 75 ans de LEGO à sortir en janvier 2008.
 
@@ -118,7 +118,7 @@ Des designers étaient également présents : StarWars, City, Castle, Exo-Force
 
 Pierre s’est même immiscé le temps d’une après-midi dans le stand City pour construire quelques véhicules dont il a le secret.
 
-![](/media/archive/1fd283d45ac486776e19601c.jpg)
+![](/media/archive/2008/1fd283d45ac486776e19601c.webp)
 
 Deux tentes Pick-a-Brick faisaient notre bonheur (et le malheur du porte-monnaie) : d’un côté des sachets de briques tout droit sortis de boîtes (y’a bon les sachets de minifigs StarWars, Harry Potter ou Bob l’éponge ou bien les sachets de train), d’un autre des caisses de vrac.
 
@@ -132,7 +132,7 @@ Parler du LEGOWorld sans parler de l’ambiance qu’il y a autour serait un rac
 
 Les restaurants du jeudi soir et lundi soir, au Tyrol, énorme buffet à volonté, étaient pour nous l’occasion de se refaire du repas plutôt frugal du midi.
 
-![](/media/archive/e14cc7a7bb2d971a1d1c8b27.jpg)
+![](/media/archive/2008/e14cc7a7bb2d971a1d1c8b27.webp)
 
 Mais les moments les plus animés avaient bien lieu aux chalets.
 
@@ -140,11 +140,11 @@ Grands moments de convivialité aussi, qu’étaient le lancer de matelas et la 
 
 La soirée au bungalow des Belges où nous nous sommes retrouvés jusqu’à une trentaine, fût sans doute la soirée la plus symbolique : belges, français, portugais, anglais, allemands (et même australienne), tous retrouvés autour de notre thème favori des briques, mais aussi de quelques bouteilles d’origine aussi variées que nos nationalités.
 
-![](/media/archive/6195e56fc06cc4ddc68dac87.jpg)
+![](/media/archive/2008/6195e56fc06cc4ddc68dac87.webp)
 
 Le repas préparé par Thierry le samedi fût pour nous aussi l’occasion de se retrouver autour d’un bon repas, les autres repas ayant été pris aux halles.
 
-![](/media/archive/1a587d30965f1feb87195d8f.jpg)
+![](/media/archive/2008/1a587d30965f1feb87195d8f.webp)
 
 ## Le mot de Thierry
 

@@ -18,7 +18,7 @@ Apparue en 1998 dans le set Spy Runner [(8213)](http://www.bricklink.com/catalog
 
 ## **Description**
 
-![](/media/archive/cdcba47513603193a3f91a6d.jpg)
+![](/media/archive/2014/cdcba47513603193a3f91a6d.webp)
 
 Les knobs sont percées en leurs centres par un trou cruciforme pouvant accueillir un axe Technic. Elles possèdent 4 dents en forme de tonneau toutes percées en leurs centres. Elles font 3 tenons de diamètre et 1 tenon de haut. Les dents sont alignées sur l’axe technic. L’entre-axes pour faire un engrenage droit est de 2 tenons.  
 Les engrenages à base de knobs se caractérisent par un fort chevauchement des dents (environ 1 tenon). Les trous situés dans les dents permettent de loger tout élément qui peut tenir dans une main de minifig.
@@ -27,18 +27,18 @@ Les engrenages à base de knobs se caractérisent par un fort chevauchement des 
 
 ## **Comparaison avec les engrenages Technic classiques**.
 
-[![](/media/archive/10b6c2c806b7146121a30534.png)](https://www.freelug.org/IMG/png/C2-2.png)
+[![](/media/archive/2014/10b6c2c806b7146121a30534.png)](https://www.freelug.org/IMG/png/C2-2.png)
 
 **comparaison des engrenages**
 
-[![](/media/archive/76d71da4631eb150bdaac7ed.png)](https://www.freelug.org/IMG/png/C1.png)
+[![](/media/archive/2014/76d71da4631eb150bdaac7ed.png)](https://www.freelug.org/IMG/png/C1.png)
 
 **comparaison des engrenages**
 
 On peut observer que les knobs sont légèrement plus petites que les 24d mais que lors d’un montage dans un engrenage droit l’entre-axes des roues est le même que celui des 12d.  
 Les engrenages à 90° réalisés avec les knobs sont comparables a ceux réalisés avec les 20d (même encombrement, même jeux)
 
-[![](/media/archive/8dcd4e4c86fff5ac31292b35.png)](https://www.freelug.org/IMG/png/An.png)
+[![](/media/archive/2014/8dcd4e4c86fff5ac31292b35.png)](https://www.freelug.org/IMG/png/An.png)
 
 L’avantage principal des knobs est sont fort engrènement. De celui-ci découle les qualités suivantes :  
 **–**  Un transfert de couple important ;  
@@ -59,7 +59,7 @@ Les montages suivant sont soit réalisables uniquement avec des knobs, soit fiab
 
 _Renvoie d’angle variable_
 
-[![](/media/archive/57970f225c3307b4472bc437.png)](https://www.freelug.org/IMG/png/RA.png)
+[![](/media/archive/2014/57970f225c3307b4472bc437.png)](https://www.freelug.org/IMG/png/RA.png)
 
 **Renvoie d’angle**
 
@@ -67,7 +67,7 @@ Ce montage permet un débattement angulaire de 180°. L’axe de rotation passe 
 
 _Réducteur épicycloïdal_
 
-[![](/media/archive/fb0a769999058841c97f8a94.png)](https://www.freelug.org/IMG/png/Epi.png)
+[![](/media/archive/2014/fb0a769999058841c97f8a94.png)](https://www.freelug.org/IMG/png/Epi.png)
 
 **Réducteur épicycloïdale**
 
@@ -75,7 +75,7 @@ Dans ce montage, la couronne extérieure est réalisée avec des Technic bush.
 
 _Transmission mono-directive à embrayage piloté_
 
-[![](/media/archive/e4c1485e2a8a147852d93dc9.png)](https://www.freelug.org/IMG/png/Tr.png)
+[![](/media/archive/2014/e4c1485e2a8a147852d93dc9.png)](https://www.freelug.org/IMG/png/Tr.png)
 
 **Transmission mono-directive**
 
@@ -83,7 +83,7 @@ Ce mécanisme permet dans un sens d’entraîner l’axe de sortie (avec la poul
 
 _Multiplexeur à échappement\*_
 
-[![](/media/archive/ddd2305fe3339ba5f54484ea.png)](https://www.freelug.org/IMG/png/MU.png)
+[![](/media/archive/2014/ddd2305fe3339ba5f54484ea.png)](https://www.freelug.org/IMG/png/MU.png)
 
 **Multiplexeur à échappement**
 
@@ -96,7 +96,7 @@ Sa géométrie lui permet des incursions dans les autres gammes :
 **–** Base artic [6575](http://www.bricklink.com/catalogItem.asp?S=6575-1) support antennes radar  
 **–** Exoforce châssis de robot
 
-![](/media/archive/e5b9a31bd1f2b89584909d0a.jpg)
+![](/media/archive/2014/e5b9a31bd1f2b89584909d0a.webp)
 
 ****Conclusion****
 
@@ -104,7 +104,7 @@ Si vous ne l’avez pas encore, n’hésitez plus, quelque soit vos montages, ad
 
 ## Documents joints
 
--   **[![](/media/archive/cdcba47513603193a3f91a6d.jpg)transmission mono directive](https://www.freelug.org/IMG/pdf/Transmission_mono.pdf "Télécharger PDF - 1 Mio")**
+-   **[![](/media/archive/2014/cdcba47513603193a3f91a6d.webp)transmission mono directive](https://www.freelug.org/IMG/pdf/Transmission_mono.pdf "Télécharger PDF - 1 Mio")**
     
     3 septembre 2014 \- PDF - 1 Mio
     

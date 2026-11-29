@@ -27,7 +27,7 @@ Nous poursuivons le partenariat avec eux et vous les retrouverez lors de nos dif
 
 Afin de préparer au mieux leur venue, nous avons passé une très belle journée avec eux - sous le soleil - pour les aider à trier leurs caisses de vrac afin de leur permettre de reconstituer plus facilement des modèles qu’ils mettent en vente lors des expositions et ventes spéciales.
 
-![](/media/archive/f9afbc7593ff19352b5034ac.jpg)
+![](/media/archive/2017/f9afbc7593ff19352b5034ac.webp)
 
 Lors du tri, certains ont pu poser des questions sur des pièces anciennes et oubliées ou récentes et encore méconnues. Comment reconnaître les pièces LEGO parmi les Megablocks et autres Cobi ?
 
@@ -35,7 +35,7 @@ Comme un grand spécialiste présent a pu le faire remarquer et le prouver immé
 
 **"si c’est LEGO, c’est marqué dessus"**
 
-![](/media/archive/1faec8f8727ca5c97ea47e0f.jpg)
+![](/media/archive/2017/1faec8f8727ca5c97ea47e0f.webp)
 
 Soulignons que si "c’est - souvent - marqué dessus", c’est généralement marqué sur les tenons ou sous les pièces en tout petit.
 
@@ -45,7 +45,7 @@ Reconnaître à coup sûr une pièce LEGO est difficile dans la jungle des clone
 
 **"c’est pas du LEGO mais LEGO l’a quand même produit"**
 
-![](/media/archive/e4d63e44663fdea7c8bb33c8.jpg)
+![](/media/archive/2017/e4d63e44663fdea7c8bb33c8.webp)
 
 On lui laisse le soin de s’expliquer auprès des fans de Bionicle.
 

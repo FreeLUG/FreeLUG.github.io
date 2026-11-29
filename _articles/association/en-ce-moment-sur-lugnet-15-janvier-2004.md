@@ -18,7 +18,7 @@ Ce genre d’article aura pour but de vous tenir informé en Français de l’ac
 
 C’est avec plaisir que nous apprenons (n’est-ce pas philo ;-)) par [Jim Hughes](http://news.lugnet.com/technic/?n=11899) le retour de [Technica](http://isodomos.com/technica/technica.html)
 
-![](/media/archive/fcfa189d3f89ec522468dd64.gif)
+![](/media/archive/2004/fcfa189d3f89ec522468dd64.gif)
 
 Ce site web tente de retracer l’évolution du Thème Technic&reg (déjà plus de 25 ans). Un site de référence très clair avec une iconographie originale.
 
@@ -26,11 +26,11 @@ Ce site web tente de retracer l’évolution du Thème Technic&reg (déjà plus 
 
 La dernière création de [Bram Lambrecht](http://news.lugnet.com/announce/moc/?n=1725) est une maquette de BMW. Vous pouvez vous jeter sur les photos de cette réalisation sur le site [bldesign](http://lego.bldesign.org/models/?n=97)
 
-![](/media/archive/ccee981bb3c1769420751991.jpg)
+![](/media/archive/2004/ccee981bb3c1769420751991.webp)
 
 En passant, attarder vous aussi sur les nombreux autres superbes modèles de Bram comme par exemple cette [Ferrari](http://lego.bldesign.org/models/?n=29)
 
-![](/media/archive/0707208ce462174a66a181bc.jpg)
+![](/media/archive/2004/0707208ce462174a66a181bc.webp)
 
 Vous avouerez que ce concept de modélisme LEGO&copy, entre le Technic&reg et le Model Team&reg reste rare.
 

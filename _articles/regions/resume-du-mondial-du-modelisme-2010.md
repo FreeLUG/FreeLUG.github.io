@@ -28,7 +28,7 @@ Nous étions invités cette année, comme pour nos précédentes participations,
 
 Comme toute exposition, cela a commencé par le montage, instant rarement photographié... Nous nous sommes mis à construire les tables. Puis au fur et à mesure de l’arrivée des participants, le réseau a pris forme et nos réalisations sont venues agrémenter l’ensemble.
 
-![](/media/archive/2f52fc623304ff5b8191dca9.jpg)
+![](/media/archive/2010/2f52fc623304ff5b8191dca9.webp)
 
 **Montage - mercredi 16 juin**
 
@@ -40,7 +40,7 @@ Nous avons été heureux d’apprendre qu’un contrat de 3 ans avait été pass
 
 Il a été important de constater lors de cette reprise avec cette nouvelle organisation, que nos amis de la FFMF ne nous avaient pas oubliés et qu’une nouvelle fois notre diorama se trouvait au coeur de leur espace d’exposition.
 
-![](/media/archive/7bcaa207759e0c3051de42a1.jpg)
+![](/media/archive/2010/7bcaa207759e0c3051de42a1.webp)
 
 Parlons justement de ce diorama.
 
@@ -48,13 +48,13 @@ Il était principalement constitué de modules présentés par les adhérents su
 
 ## Denis (Grande roue)
 
-![](/media/archive/fb67f315e26d7436247fb4db.jpg)
+![](/media/archive/2010/fb67f315e26d7436247fb4db.webp)
 
 **Grande Roue**
 
 ## Christophe (Pont suspendu)
 
-![](/media/archive/a32d463dac206301dfb1680f.jpg)
+![](/media/archive/2010/a32d463dac206301dfb1680f.webp)
 
 **Pont suspendu**
 
@@ -62,7 +62,7 @@ Il était principalement constitué de modules présentés par les adhérents su
 
 4 jours d’exposition avec un réseau de train qui n’est pas mon point fort. Très peu d’exposants pour gérer le stand les jeudi et vendredi, donc forcement, j’appréhendais le déroulement. Heureusement nous avons eu de l’aide de dernière minute avec Julie (merci beaucoup) et le jeune Nicolas, un "pro" du train d’un stand voisin.
 
-![](/media/archive/9882a4d6fbbc7ddc7b3ee688.jpg)
+![](/media/archive/2010/9882a4d6fbbc7ddc7b3ee688.jpg)
 
 Les nombreuses visites aussi bien Freelugien (Virginie) mais aussi de gens que j’avais rencontrés à Cholet et à Saint-Martin-les-Champs m’ont fait plaisir. Un public très intéressé et curieux m’a fait oublier, que dans une semaine il y aura Fana’briques et que mes vignettes de jeux n’étaient pas encore terminées. Mon projet d’une grande ferme avance doucement et a été apprécié du public pour ses nombreux détails. En bonus j’avais le privilège de monter le set 10211 (Le grand magasin) de Thaaz, qui en avait besoin pour Fana’briques. Merci à la FFMF pour son accueil et particulièrement à Véronique.
 
@@ -70,7 +70,7 @@ Les nombreuses visites aussi bien Freelugien (Virginie) mais aussi de gens que j
 
 Étant venu en train de Lille pour être récupéré ensuite par Christophe et Daniela à la sortie de la Gare du Nord dans une voiture déjà bien chargée, mon apport était limité en volume et taille. C’est pour cela que l’on retrouve mon poste d’aiguillage ressorti pour l’occasion, accompagnant ma 141 R 840 et le petit locotracteur italien "La Sole" réalisé à l’AG 2010.
 
-![](/media/archive/85311392a572cb443567acbb.jpg)
+![](/media/archive/2010/85311392a572cb443567acbb.webp)
 
 **Poste d’aiguillage**
 
@@ -84,19 +84,19 @@ J’ai quand même trouvé un petit peu de temps pour présenter les nouveaux tr
 
 Il y avait également quelques Minifig sélectionnées à l’aide de la méthode "Code Barre" afin de donner vie à tout ça.
 
-![](/media/archive/b3b3925c0e5470c178c1528a.jpg)
+![](/media/archive/2010/b3b3925c0e5470c178c1528a.webp)
 
 ## Erik (Station de Métro et maisons anciennes)
 
 Comme pour les autres expositions en cette période, mon manque de temps pour la préparation m’a poussé a ressortir des cartons mes trois maisons lannionnaises. Sur l’espace adjacent, j’ai réalisé un héliport pour y mettre les nouveaux hélicoptères pompier et taxi.
 
-![](/media/archive/d1d2cda3f545fc90a1d7d051.jpg)
+![](/media/archive/2010/d1d2cda3f545fc90a1d7d051.jpg)
 
 Enfin, la zone ayant été élargie sur place par rapport au plan initiale, j’ai improvisé une vigne façon Tribolego.
 
 Sous terre, j’ai placé ma station de métro parisien, remise en état après un passage post-apocalyptique, dans laquelle stationnait une reproduction d’une [rame Sprague-Thomson](http://fr.wikipedia.org/wiki/Sprague-Thomson).
 
-![](/media/archive/57dc534f8413c746835fe7ff.jpg)
+![](/media/archive/2010/57dc534f8413c746835fe7ff.webp)
 
 Enfin, j’ai bien évidemment apporté mes trains français, notamment la rame VB2N Transilien.
 
@@ -115,7 +115,7 @@ Et quand même la mise à disposition de mes rails (j’ai réussi à tous les f
 
 Un MOC sur place avec les panels transparents reçus du [lugbulk](/articles/lugbulk-de-fevrier-2010/), maintenant ils ne sont plus neufs surtout après la chute de la tour, 5 minutes après sa construction ;-). Et comme d’habitude beaucoup de plaisir d’avoir participé et beaucoup de discussions.
 
-![](/media/archive/be8cefaa08b82dc7c5da37ff.jpg)
+![](/media/archive/2010/be8cefaa08b82dc7c5da37ff.jpg)
 
 Il y a des trucs bizarres : cette année nous avions décliné l’offre de prêt de tables... Et bien elles étaient disponibles dès le début de l’installation. On en a pris 2 ou 3 pour s’installer plus confortablement.
 

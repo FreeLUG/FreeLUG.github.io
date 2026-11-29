@@ -22,7 +22,7 @@ J’ai découvert ma passion pour les petites briques relativement tard. A 18 an
 _**Question 2 : Peux-tu nous parler un peu plus de l’exposition à laquelle tu participes ?  
 **_
 
-![](/media/archive/0cad0df8d2304b4f4f76f0dd.jpg)
+![](/media/archive/2016/0cad0df8d2304b4f4f76f0dd.webp)
 
 **Exposition Pixel Art et Briques LEGO® au Centre Culturel Valery-Larbaud de Vichy**
 
@@ -45,14 +45,14 @@ _**Question 3 : As-tu réalisé des pièces particulières pour cette expositio
 
 Chaque mosaïque est unique. J’ai réalisé chaque « plan » sur un logiciel de dessin vectoriel. Contrairement à ce que l’on pourrait croire cette partie-là est la plus longue !
 
-[![](/media/archive/ad9c7ab89922dce5ac771933.jpg)](https://www.freelug.org/IMG/jpg/IMG_2801.jpg)
+[![](/media/archive/2016/ad9c7ab89922dce5ac771933.webp)](https://www.freelug.org/IMG/jpg/IMG_2801.jpg)
 
 **En pleine construction**
 
 On réalisait la mise en briques à deux. Mes collègues et des amis sont venus me donner un coup de main pendant 3 mois. Il faut environ 1h30 à 2 personnes pour composer une mosaïque 48x48 tenons.  
 L’ensemble des mosaïques forme un jeu dans la salle d’exposition où il faut découvrir le nom des personnages célèbres. J’ai mis en place des ateliers de construction et coloriage de mosaïques aux feutres pour les visiteurs. Des scolaires pourront profiter de visites et d’ateliers tout au long de l’exposition. Cela représente plus de mille enfants !
 
-[![](/media/archive/281f89a0362c35c970bddb39.jpg)](https://www.freelug.org/IMG/jpg/yoda.jpg)
+[![](/media/archive/2016/281f89a0362c35c970bddb39.webp)](https://www.freelug.org/IMG/jpg/yoda.jpg)
 
 **Yoda en mosaïque**
 
@@ -72,7 +72,7 @@ Je suis surtout collectionneur. J’adore les minifigs !
 
 D’un autre côté, Je suis une sorte de doozer, je mets en place des structures un peu partout chez moi. Je peux placer dessus des vaisseaux Star Wars, des minifigs… Toutes mes structures sont construites à partir de 3 types de pièces (brick 2x2 noire, plate 1x10 noire et plate 6x10 grise). On voit un peu ce que ça donne sur la photo de la mosaïque d’Einstein ci-dessous !
 
-[![](/media/archive/d258626ff44434c917aaf70a.jpg)](https://www.freelug.org/IMG/jpg/einstein.jpg)
+[![](/media/archive/2016/d258626ff44434c917aaf70a.webp)](https://www.freelug.org/IMG/jpg/einstein.jpg)
 
 **Einstein en mosaïque**
 

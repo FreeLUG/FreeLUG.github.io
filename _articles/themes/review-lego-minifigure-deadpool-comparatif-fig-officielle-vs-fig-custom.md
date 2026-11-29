@@ -13,7 +13,7 @@ source_url: "https://www.freelug.org/spip.php?article2515"
 
 Review un peu spéciale aujourd’hui avec un comparatif de la minifigure _Deadpool_ officielle _LEGO_ et le [custom de _Phoenix_](http://www.phoenixcustombricks.com/sarcastic-mercenary/).
 
-![](/media/archive/1db0f118ba2088df36c33704.png)
+![](/media/archive/2016/1db0f118ba2088df36c33704.png)
 
 _Phoenix_ est un créateur de custom reconnu par la communauté AFOL. Ses customs sont créés à partir de pièces officielles et sont sérigraphiées avec le même procédé que chez _LEGO_.  
 Vous pouvez retrouver ses créations sur son site _[phoenixcustombricks.com](https://www.phoenixcustombricks.com/)_.
@@ -24,7 +24,7 @@ Les figs que je vais vous présenter aujourd’hui sont issues du comics _[Deadp
 
 La figurine officielle _LEGO_ a été éditée dans un seul set datant de 2012, le _[6866](http://brickset.com/sets/6866-1/Wolverine-s-Chopper-Showdown)_.
 
-[![](/media/archive/2b142ebf3419bcd7bb64f391.jpg)](https://www.freelug.org/IMG/jpg/6866_box.jpg)
+[![](/media/archive/2016/2b142ebf3419bcd7bb64f391.webp)](https://www.freelug.org/IMG/jpg/6866_box.jpg)
 
 * * *
 
@@ -33,12 +33,12 @@ La figurine officielle _LEGO_ a été éditée dans un seul set datant de 2012, 
 _Deadpool (officielle LEGO) :_  
 Belle réussite pour cette figurine officielle, la sérigraphie est sobre tout en étant détaillée.
 
-[![](/media/archive/36862a4e346dd45cb1d1b499.jpg)](https://www.freelug.org/IMG/jpg/CustomDeadPool_01.jpg)
+[![](/media/archive/2016/36862a4e346dd45cb1d1b499.webp)](https://www.freelug.org/IMG/jpg/CustomDeadPool_01.jpg)
 
 _Deadpool (Phoenix Customs) :_  
 Un custom superbe, bien plus détaillé que la figurine officielle. Cette fig est très proche du costume que porte le personnage dans le film éponyme.
 
-[![](/media/archive/c9c9f029a5f50d51da59516f.jpg)](https://www.freelug.org/IMG/jpg/CustomDeadPool_02.jpg)
+[![](/media/archive/2016/c9c9f029a5f50d51da59516f.webp)](https://www.freelug.org/IMG/jpg/CustomDeadPool_02.jpg)
 
 * * *
 
@@ -47,18 +47,18 @@ Un custom superbe, bien plus détaillé que la figurine officielle. Cette fig es
 Quand on met les deux figs côte à côte on voit tout de suite que le custom est bien plus détaillé. Pour autant la fig officielle ne parait pas ridicule car elle prend le parti de la version Comics du personnage, alors que le custom s’inspire clairement du film.  
 Chose étonnante les couleurs du torso sont complètement inversées sur les deux figs.
 
-[![](/media/archive/3a86f9b7e860ede75f91ce6d.jpg)](https://www.freelug.org/IMG/jpg/CustomDeadPool_03.jpg)
+[![](/media/archive/2016/3a86f9b7e860ede75f91ce6d.webp)](https://www.freelug.org/IMG/jpg/CustomDeadPool_03.jpg)
 
 De dos on a le même sentiment au niveau réalisation, impeccable pour les deux et un traitement radicalement différent (Comics/Film).  
 Il est à noter que le custom a le droit aux coutures sérigraphiées à l’arrière du masque.
 
-[![](/media/archive/9cdb036580c4c79105324292.jpg)](https://www.freelug.org/IMG/jpg/CustomDeadPool_04.jpg)
+[![](/media/archive/2016/9cdb036580c4c79105324292.webp)](https://www.freelug.org/IMG/jpg/CustomDeadPool_04.jpg)
 
 Sur les côtés droit et gauche, encore une fois seul le custom a le droit à des sérigraphies.
 
-[![](/media/archive/987e8ff9dad0fc862a2b34db.jpg)](https://www.freelug.org/IMG/jpg/CustomDeadPool_05.jpg)
+[![](/media/archive/2016/987e8ff9dad0fc862a2b34db.webp)](https://www.freelug.org/IMG/jpg/CustomDeadPool_05.jpg)
 
-[![](/media/archive/da0bc65575a99fa9a426aced.jpg)](https://www.freelug.org/IMG/jpg/CustomDeadPool_06.jpg)
+[![](/media/archive/2016/da0bc65575a99fa9a426aced.webp)](https://www.freelug.org/IMG/jpg/CustomDeadPool_06.jpg)
 
 * * *
 

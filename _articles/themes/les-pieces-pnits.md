@@ -27,26 +27,26 @@ Il y a 2 catégories :
 Exemple :  
 Brick 1x6x5 trans. clear avec marquage « panneau de but basket »
 
-![](/media/archive/4ecb1c308c819e1c145c4fa2.jpg)
+![](/media/archive/2006/4ecb1c308c819e1c145c4fa2.webp)
 
 **brick 1x6x5 trans clear "Panel Basket NBA"**
 
 Et la pièce PNITS :  
 Brick 1x6x5 Trans clear
 
-![](/media/archive/fa8201e313aa27b79a75b97f.jpg)
+![](/media/archive/2006/fa8201e313aa27b79a75b97f.webp)
 
 **brick 1x6x5 trans clear**
 
 ou
 
-![](/media/archive/87f73ca419d9ae94f448f421.jpg)
+![](/media/archive/2006/87f73ca419d9ae94f448f421.webp)
 
 **Wedge, Decorated 16 x 4 Triple Curved with Bronze and Black Geonosian Fighter Pattern**
 
 et la pièce PNITS :
 
-![](/media/archive/5386f5d90ba468ff91ea5558.jpg)
+![](/media/archive/2006/5386f5d90ba468ff91ea5558.webp)
 
 **Wedge 16 x 4 Triple Curved**
 
@@ -54,19 +54,19 @@ et la pièce PNITS :
 Exemple :  
 Brick 1x6x5 Green
 
-![](/media/archive/a0f520c4c2bb425dd5ea50ab.jpg)
+![](/media/archive/2006/a0f520c4c2bb425dd5ea50ab.webp)
 
 **brick 1x6x5 green**
 
 Brick 1x12 Orange
 
-![](/media/archive/1221c15e8ab79d1abd60b0a8.jpg)
+![](/media/archive/2006/1221c15e8ab79d1abd60b0a8.webp)
 
 **brick 1x12 orange**
 
 Slope 3x4 33° Brown
 
-![](/media/archive/31f68d02e7b76558ac6529ad.jpg)
+![](/media/archive/2006/31f68d02e7b76558ac6529ad.webp)
 
 **Slope 3x4x1 33°**
 

@@ -21,73 +21,73 @@ Pour 9,99 € (les prix habituels pour ces sets saisonniers), on obtient une bo�
 
 L’avant de la boîte met en scène les deux figurines, une femme et un petit garçon tenant une grosse loupe pour mieux chercher les œufs. Trois petites zones de recherche sont présentes, et une brouette avec une carotte complète le tableau. Plusieurs œufs sont imprimés pour rester dans le thème.
 
-[![](/media/archive/68d4e3904995b2637ed47ae6.jpg)](https://www.freelug.org/IMG/jpg/20170611_113124.jpg)
+[![](/media/archive/2017/68d4e3904995b2637ed47ae6.webp)](https://www.freelug.org/IMG/jpg/20170611_113124.jpg)
 
 Le dos nous montre le petit garçon cherchant, avec l’aide de sa loupe donc, des œufs dans différents endroits, et mettant sa récolte dans la brouette.
 
-[![](/media/archive/5bb52eb93a7e497811f69689.jpg)](https://www.freelug.org/IMG/jpg/20170611_113145.jpg)
+[![](/media/archive/2017/5bb52eb93a7e497811f69689.webp)](https://www.freelug.org/IMG/jpg/20170611_113145.jpg)
 
 La boîte contient 3 sachets et une notice.
 
-[![](/media/archive/e0bfa83a9761ac6b8e918a08.jpg)](https://www.freelug.org/IMG/jpg/20170611_113737.jpg)
+[![](/media/archive/2017/e0bfa83a9761ac6b8e918a08.webp)](https://www.freelug.org/IMG/jpg/20170611_113737.jpg)
 
 La jeune femme porte un magnifique t-shirt avec un dauphin, et elle sourit gentiment. Le petit garçon lui a une chemise bleu foncé à rayures rouges, et quelques taches de rousseur sur le visage. En revanche service minimal sur les jambes des deux figurines, unies.
 
-[![](/media/archive/009f170c5ec37c7b8d4ffd8e.jpg)](https://www.freelug.org/IMG/jpg/20170611_113844.jpg)
+[![](/media/archive/2017/009f170c5ec37c7b8d4ffd8e.webp)](https://www.freelug.org/IMG/jpg/20170611_113844.jpg)
 
 Le dos continue l’avant sans fioriture particulière.
 
 À noter que la jeune femme a un visage alternatif, avec des lunettes de soleil.
 
-[![](/media/archive/20a6f7375fe66895da4ba9b6.jpg)](https://www.freelug.org/IMG/jpg/20170611_113901.jpg)
+[![](/media/archive/2017/20a6f7375fe66895da4ba9b6.webp)](https://www.freelug.org/IMG/jpg/20170611_113901.jpg)
 
-[![](/media/archive/5610a9883a9d7893c8a1bd79.jpg)](https://www.freelug.org/IMG/jpg/20170611_113916.jpg)
+[![](/media/archive/2017/5610a9883a9d7893c8a1bd79.webp)](https://www.freelug.org/IMG/jpg/20170611_113916.jpg)
 
 Et voici nos deux chercheurs équipés et prêts à aller chercher les œufs.
 
 Les constructions proposées sont trois petites zones très similaires, avec une grille entourée de murets, sur une plaque d’herbe (puisque verte, logique).
 
-[![](/media/archive/307fda1c1b395fc971393988.jpg)](https://www.freelug.org/IMG/jpg/20170611_114008.jpg)
+[![](/media/archive/2017/307fda1c1b395fc971393988.webp)](https://www.freelug.org/IMG/jpg/20170611_114008.jpg)
 
 La première étape est de monter la brouette, sur laquelle pourront s’entasser les œufs trouvés.
 
-[![](/media/archive/eb1a4d323c77ba9e2e5dddd0.jpg)](https://www.freelug.org/IMG/jpg/20170611_114110.jpg)
+[![](/media/archive/2017/eb1a4d323c77ba9e2e5dddd0.webp)](https://www.freelug.org/IMG/jpg/20170611_114110.jpg)
 
 La première petite zone, sur une plaque de 6x6, présente un petit monticule de terre sous lequel se cachera un œuf bleu du plus bel effet. Une charnière, ici en position verticale, permettra d’ouvrir la cachette.
 
-[![](/media/archive/7a573c0c180e5c60b8ea9f43.jpg)](https://www.freelug.org/IMG/jpg/20170611_114340.jpg)
+[![](/media/archive/2017/7a573c0c180e5c60b8ea9f43.webp)](https://www.freelug.org/IMG/jpg/20170611_114340.jpg)
 
 On cache le trésor, puis l’on monte les murets à côté de la grille du fond...
 
-[![](/media/archive/c192eb531373d8dadc866507.jpg)](https://www.freelug.org/IMG/jpg/20170611_114514.jpg)
+[![](/media/archive/2017/c192eb531373d8dadc866507.webp)](https://www.freelug.org/IMG/jpg/20170611_114514.jpg)
 
 ... avant de planter la carottes qui serviront de couverture à la cachette secrète (qui pourrait se douter qu’un œuf est caché sous des carottes, franchement ?).
 
-[![](/media/archive/98fe7b794c59f7166d356828.jpg)](https://www.freelug.org/IMG/jpg/20170611_114611.jpg)
+[![](/media/archive/2017/98fe7b794c59f7166d356828.webp)](https://www.freelug.org/IMG/jpg/20170611_114611.jpg)
 
 La deuxième petite zone de verdure est cette fois-ci sur une plaque 6x8 d’un vert un peu plus pâle, plus grande car il s’y greffera une boîte aux lettres. Il s’agit d’un parterre de fleurs, de couleurs variées. Comme précédemment, une grille est placée au fond.
 
-[![](/media/archive/4426af8263a8cd0eb874825e.jpg)](https://www.freelug.org/IMG/jpg/20170611_114856.jpg)
+[![](/media/archive/2017/4426af8263a8cd0eb874825e.webp)](https://www.freelug.org/IMG/jpg/20170611_114856.jpg)
 
 Deux petits bouts de murets, et on construit la boîte aux lettres dans laquelle se cache un œuf, blanc cette fois-ci.
 
-[![](/media/archive/c28a34729376c94f0ea8e368.jpg)](https://www.freelug.org/IMG/jpg/20170611_114953.jpg)
+[![](/media/archive/2017/c28a34729376c94f0ea8e368.webp)](https://www.freelug.org/IMG/jpg/20170611_114953.jpg)
 
 Enfin la dernière zone, sur une plaque 6x6 à nouveau, se construit sur la même modèle grille - murets.
 
-[![](/media/archive/b01f5d1f08fa79b092f6044f.jpg)](https://www.freelug.org/IMG/jpg/20170611_115239.jpg)
+[![](/media/archive/2017/b01f5d1f08fa79b092f6044f.webp)](https://www.freelug.org/IMG/jpg/20170611_115239.jpg)
 
 Cette fois-ci on y trouve une poule et son œuf, plus un œuf (en chocolat sans doute) dans ce que je pense être un mini-poulailler.
 
-[![](/media/archive/f33cdbd3e9755bb913fdd0eb.jpg)](https://www.freelug.org/IMG/jpg/20170611_115340.jpg)
+[![](/media/archive/2017/f33cdbd3e9755bb913fdd0eb.webp)](https://www.freelug.org/IMG/jpg/20170611_115340.jpg)
 
 Et voici la zone terminée, avec un volet pivotant cachant l’œuf.
 
-[![](/media/archive/c58afd1a6d868f784761ad58.jpg)](https://www.freelug.org/IMG/jpg/20170611_115422.jpg)
+[![](/media/archive/2017/c58afd1a6d868f784761ad58.webp)](https://www.freelug.org/IMG/jpg/20170611_115422.jpg)
 
 Et voici le set complet, avec les trois œufs cachés visibles. Le petit enfant examine, toujours avec sa loupe, les pièces bonus, plutôt nombreuses.
 
-[![](/media/archive/faff2e61569ca27cf90c0f38.jpg)](https://www.freelug.org/IMG/jpg/20170611_115512.jpg)
+[![](/media/archive/2017/faff2e61569ca27cf90c0f38.webp)](https://www.freelug.org/IMG/jpg/20170611_115512.jpg)
 
 * * *
 
@@ -97,4 +97,4 @@ Bref un bon set de saison.
 
 **Bonus :** animation de toutes les étapes de construction (cliquer pour lancer).
 
-![](/media/archive/3111a0b961d6c71b3ac5a9ce.png)
+![](/media/archive/2017/3111a0b961d6c71b3ac5a9ce.png)

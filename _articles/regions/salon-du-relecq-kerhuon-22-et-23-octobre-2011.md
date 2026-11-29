@@ -12,7 +12,7 @@ source_id: 1413
 source_url: "https://www.freelug.org/spip.php?article1413"
 ---
 
-![](/media/archive/03e07a0e5829f999416cb495.jpg)
+![](/media/archive/2012/03e07a0e5829f999416cb495.webp)
 
 Seconde édition du salon de la maquette du Relecq-Kerhuon pour ma part, aux côtés des bateaux de Jean-Marc ; le weekend fut riche en casses, en imprévus, en dégringolades et en bricolages, l’occasion de faire le point et les rectifications avant le grand Cholet qui avait lieu le weekend d’après.
 
@@ -20,19 +20,19 @@ Grand succès auprès du public, surtout le dimanche après-midi, et l’exposit
 
 Rendez-vous fut également pris pour une éventuelle fête de la mer à Landerneau et pour l’édition 2012 de Sainte-Catherine.
 
-![](/media/archive/3b84b528f4b87e8520e462de.jpg)
+![](/media/archive/2012/3b84b528f4b87e8520e462de.webp)
 
 Un grand merci de nouveau à l’équipe de l’organisation, toujours aussi accueillante !
 
 Laurent & Bruno
 
-![](/media/archive/622a1578b8a1c14ae1b0b254.jpg)
+![](/media/archive/2012/622a1578b8a1c14ae1b0b254.webp)
 
-![](/media/archive/c32ef91ffbe143eec617ff4c.jpg)
+![](/media/archive/2012/c32ef91ffbe143eec617ff4c.webp)
 
-![](/media/archive/388204ae5a8f2b53c582129e.jpg)
+![](/media/archive/2012/388204ae5a8f2b53c582129e.webp)
 
-![](/media/archive/b56bf6db7355465455ea1735.jpg)
+![](/media/archive/2012/b56bf6db7355465455ea1735.webp)
 
 _Laurent_
 

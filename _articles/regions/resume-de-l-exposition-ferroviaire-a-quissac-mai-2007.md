@@ -21,7 +21,7 @@ Tout le trajet c’est bien passé, et c’est après 5 heures de route et 6 heu
 
 La concurrence a été rude. Il y avait en même temps la féria de Nîmes, mais aussi la mer toute proche pouvait nous enlever quelques visiteurs. Malgré cela et avec le temps qui n’était pas très clément, nous avons fait la rencontre de quelques visiteurs ébahis et venus exprès constater l’ampleur d’un réseau entièrement construit en briques LEGO.
 
-![](/media/archive/bf48eca138667c0373a5b639.jpg)
+![](/media/archive/2007/bf48eca138667c0373a5b639.webp)
 
 **Johan, chef de réseau.**
 

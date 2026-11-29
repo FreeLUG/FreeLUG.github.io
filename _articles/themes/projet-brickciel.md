@@ -22,7 +22,7 @@ Plusieurs tailles de modules peuvent exister.
 
 |  |  |
 | --- | --- |
-| [![](/media/archive/7fd077af77a5c47b02e34864.jpg)](http://brickerik.free.fr/brickciel/images/mod_simple_03.jpg) | [![](/media/archive/2f7cb8a2276fff7c9c44cde5.jpg)](http://brickerik.free.fr/brickciel/brickciel14.JPG) |
+| [![](/media/archive/2003/7fd077af77a5c47b02e34864.webp)](http://brickerik.free.fr/brickciel/images/mod_simple_03.jpg) | [![](/media/archive/2003/2f7cb8a2276fff7c9c44cde5.webp)](http://brickerik.free.fr/brickciel/brickciel14.JPG) |
 
 Certaines spécificités sont à respecter pour assurer la solidité et la compatibilité de l’ensemble.
 
@@ -42,34 +42,34 @@ Deux tours peuvent être réalisée à partir de modules simples, et certains é
 
 |  |  |  |  |
 | --- | --- | --- | --- |
-| [![](/media/archive/edb712d2583f78d7ad7c1d3e.jpg)](http://brickerik.free.fr/brickciel/images/expl_mod_pas.jpg) | [![](/media/archive/3a556c583224eaa36889ffc1.jpg)](http://brickerik.free.fr/brickciel/images/mod_pass.jpg) | [![](/media/archive/1743b1ae39b4fa54f885d835.jpg)](http://brickerik.free.fr/brickciel/images/passerelle_01.jpg) | [![](/media/archive/2b0690f5528e06c22fb4d520.jpg)](http://brickerik.free.fr/brickciel/images/passerelle_02.jpg) |
+| [![](/media/archive/2003/edb712d2583f78d7ad7c1d3e.webp)](http://brickerik.free.fr/brickciel/images/expl_mod_pas.jpg) | [![](/media/archive/2003/3a556c583224eaa36889ffc1.webp)](http://brickerik.free.fr/brickciel/images/mod_pass.jpg) | [![](/media/archive/2003/1743b1ae39b4fa54f885d835.webp)](http://brickerik.free.fr/brickciel/images/passerelle_01.jpg) | [![](/media/archive/2003/2b0690f5528e06c22fb4d520.webp)](http://brickerik.free.fr/brickciel/images/passerelle_02.jpg) |
 
 **–** **Le module double** (56 x24)  
 Il correspond à la fusion de deux modules simples séparés de 8 tenons.
 
 |  |  |  |
 | --- | --- | --- |
-| [![](/media/archive/b6346adafd051e58fc630619.jpg)](http://brickerik.free.fr/brickciel/images/mod_double_03.jpg) | [![](/media/archive/8eb394fb98c4fbec776004ed.jpg)](http://brickerik.free.fr/brickciel/images/mod_double_top.jpg) | [![](/media/archive/11995a5e83b2e6c5460e31fd.jpg)](http://brickerik.free.fr/brickciel/images/mod_double_02.jpg) |
+| [![](/media/archive/2003/b6346adafd051e58fc630619.webp)](http://brickerik.free.fr/brickciel/images/mod_double_03.jpg) | [![](/media/archive/2003/8eb394fb98c4fbec776004ed.webp)](http://brickerik.free.fr/brickciel/images/mod_double_top.jpg) | [![](/media/archive/2003/11995a5e83b2e6c5460e31fd.webp)](http://brickerik.free.fr/brickciel/images/mod_double_02.jpg) |
 
 **–** **Le module triple** (56 x56)  
 Il correspond à la fusion de trois modules simples positionnés en L et séparés de 8 tenons chacun.
 
 |  |  |
 | --- | --- |
-| [![](/media/archive/e231b7fa4993a6dbc1628517.jpg)](http://brickerik.free.fr/brickciel/images/mod_triple_03.jpg) | [![](/media/archive/93953f07e0c5ebe0068b524b.jpg)](http://brickerik.free.fr/brickciel/images/mod_triple_top.jpg) |
+| [![](/media/archive/2003/e231b7fa4993a6dbc1628517.webp)](http://brickerik.free.fr/brickciel/images/mod_triple_03.jpg) | [![](/media/archive/2003/93953f07e0c5ebe0068b524b.webp)](http://brickerik.free.fr/brickciel/images/mod_triple_top.jpg) |
 
 **–** **Le module quadruple (ou carré)** (56x56)  
 Il correspond à la fusion de quatre modules simples positionnés en carré et séparés de 8 tenons chacun.
 
 |  |  |
 | --- | --- |
-| [![](/media/archive/95643b8ca08016d1d1dcc413.jpg)](http://brickerik.free.fr/brickciel/images/mod_quad_03.jpg) | [![](/media/archive/3497a7bcb6cc83cd007f6e18.jpg)](http://brickerik.free.fr/brickciel/images/mod_quad_top.jpg) |
+| [![](/media/archive/2003/95643b8ca08016d1d1dcc413.webp)](http://brickerik.free.fr/brickciel/images/mod_quad_03.jpg) | [![](/media/archive/2003/3497a7bcb6cc83cd007f6e18.webp)](http://brickerik.free.fr/brickciel/images/mod_quad_top.jpg) |
 
 A partir de ces 4 modules différents, on peut obtenir un grand nombre de configurations, ainsi qu’une configuration pyramidale (pour des tours trés hautes)
 
 |  |  |  |
 | --- | --- | --- |
-| [![](/media/archive/beee97c088df969d7d60d863.jpg)](http://brickerik.free.fr/brickciel/images/expl01.jpg) | [![](/media/archive/d4e151a2ffeabbbcdc9c63fc.jpg)](http://brickerik.free.fr/brickciel/images/expl02.jpg) | [![](/media/archive/acc5be1b5f597347d7f2197f.jpg)](http://brickerik.free.fr/brickciel/images/expl03.jpg) |
+| [![](/media/archive/2003/beee97c088df969d7d60d863.webp)](http://brickerik.free.fr/brickciel/images/expl01.jpg) | [![](/media/archive/2003/d4e151a2ffeabbbcdc9c63fc.webp)](http://brickerik.free.fr/brickciel/images/expl02.jpg) | [![](/media/archive/2003/acc5be1b5f597347d7f2197f.webp)](http://brickerik.free.fr/brickciel/images/expl03.jpg) |
 
 **–** **Aménagement**
 
@@ -86,4 +86,4 @@ De façon plus générale, un module peut prendre toute forme quelconque, tant q
 A partir de ces modules, plusieurs défis peuvent etre relevés : tour la plus haute, tour intertemporelle (bas de la tour correspondant à l’Egypte, puis au moyen age et de plus en plus moderne, traversant les époques et les collections LEGO...). ELTEP !
 
 Voici le premier gratte-ciel réalisé lors de notre rencontre à Rennes en juillet 2003 :  
-[![](/media/archive/5b84abf5d770c89f54ce5cf1.jpg)](http://www.brickshelf.com/gallery/ea-the-smile/FreeLUG/2003-07-20/brickciel.jpg)
+[![](/media/archive/2003/5b84abf5d770c89f54ce5cf1.webp)](http://www.brickshelf.com/gallery/ea-the-smile/FreeLUG/2003-07-20/brickciel.jpg)

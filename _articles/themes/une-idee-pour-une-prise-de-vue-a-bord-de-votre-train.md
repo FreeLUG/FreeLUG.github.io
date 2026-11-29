@@ -14,7 +14,7 @@ L’idée est d’embarquer un appareil photo numérique de type compact à bord
 
 Ces appareils standards, largement démocratisés depuis des années, offrent pour la plupart une fonctionnalité "prise de vidéo" dont la qualité variera énormément d’un modèle à un autre, mais présentent cet avantage d’avoir, pour la plupart également, des dimensions très similaires, ce qui permet de standardiser un modèle de chariot ferroviaire (il ressort dès la conception du prototype qu’il sera impossible d’en faire un véritable wagon sur certains circuits) sur lequel charger ledit appareil.
 
-[![](/media/archive/7d997d57a735c308c0c041a1.jpg)](https://www.freelug.org/IMG/jpg/1-5.jpg)
+[![](/media/archive/2010/7d997d57a735c308c0c041a1.webp)](https://www.freelug.org/IMG/jpg/1-5.jpg)
 
 **wagonnet 1**
 
@@ -24,7 +24,7 @@ L’intérêt de l’ouvrage est simple, immédiat, et à mon sens assez énorme
 
 La contrainte de la longueur sera la plus simple à appliquer ; on préférera un wagonnet aussi court que possible, le châssis pourra consister en une plaque de 4x10, afin de concentrer au maximum le poids de l’appareil et minimiser les risques de désaxement de l’objectif, liés au balancement dans les phases d’accélération. L’appareil sera en effet bloqué contre une colonne de trois briques de hauteur, placée vers l’avant du wagonnet, et dans une fente de deux tenons et demi de large (voire trois pour des modèles pour épais), côté objectif vers le haut. On préférera ne pas disposer de colonne pour bloquer l’appareil par l’arrière, car les briques ne manqueraient jamais d’appuyer accidentellement sur les boutons de réglage, et rendraient la manipulation du chargement excessivement délicate. Dans le cas de mon appareil, la saillie pour la boucle de la dragonne permet un calage supplémentaire entre les tenons du châssis.
 
-[![](/media/archive/2ca4feef1601b01d171f0324.jpg)](https://www.freelug.org/IMG/jpg/2-5.jpg)
+[![](/media/archive/2010/2ca4feef1601b01d171f0324.webp)](https://www.freelug.org/IMG/jpg/2-5.jpg)
 
 **wagonnet 2**
 
@@ -34,7 +34,7 @@ La contrainte de la largeur pose deux problèmes ; le premier est lié directem
 
 Le second problème est celui de la force centrifuge dans les virages ; le poids de l’appareil est si important qu’il faudra immanquablement trouver une solution pour l’immobiliser dans la fente de deux tenons et demi. Je propose à cette fin l’emploi d’une cordelette nouée à deux briques de 1x1 et dotées de crochet, que l’on disposera de part et d’autre d’une barrette de 1x6 fixée juste derrière l’appareil, et le ceinturant fermement en s’enroulant autour de la colonne de trois briques à l’avant.
 
-[![](/media/archive/c622aad58daacce89d5ac58b.jpg)](https://www.freelug.org/IMG/jpg/3-5.jpg)
+[![](/media/archive/2010/c622aad58daacce89d5ac58b.webp)](https://www.freelug.org/IMG/jpg/3-5.jpg)
 
 **wagonnet 3**
 
@@ -46,7 +46,7 @@ La contrainte de la hauteur sera sans aucun doute la plus difficile à vaincre, 
 
 Je ne sais pas si cela serait le cas avec tous les autres trains, mais il se trouve que mon appareil est si lourd qu’une locomotrice seule n’est pas si suffisante pour le pousser sur tout le circuit, c’est pourquoi j’en emploie également une pour le tirer.
 
-[![](/media/archive/56445638ab4459642bc02741.jpg)](https://www.freelug.org/IMG/jpg/4-4.jpg)
+[![](/media/archive/2010/56445638ab4459642bc02741.webp)](https://www.freelug.org/IMG/jpg/4-4.jpg)
 
 **wagonnet 4**
 

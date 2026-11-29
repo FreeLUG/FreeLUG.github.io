@@ -19,7 +19,7 @@ C’est la deuxième fois que l’on me demande de prendre part à une animation
 
 C’est une première, de déménager son exposition en cours de journée. Ce n’est pas facile de prendre la décision, mais la suite m’a fait oublier ce désagrément. Et puis, je n’avais pas un grand réseau de trains !! D’ailleurs, ce village est très ancien et surplombé par un château du XIIe siècle. J’ai essayé de faire des constructions médiévales. Mais ce n’est pas facile pour un fan de trains, camions et vaisseaux spatiaux.
 
-![](/media/archive/cfb1c2a51c725aa5c88fb498.jpg)
+![](/media/archive/2008/cfb1c2a51c725aa5c88fb498.webp)
 
 **La partie médiévale**
 

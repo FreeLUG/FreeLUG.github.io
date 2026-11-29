@@ -21,7 +21,7 @@ Pour en savoir plus sur cette chaîne de magasins, cliquer ici -> : [PicWic](ht
 
 Le magasin PicWic de Sainte-Geneviève des Bois est situé dans la Zone d’Activité Commerciale de la Croix Blanche au sud de Paris, sur la N104 (Francilienne) entre Evry et Montlhéry.
 
-![](/media/archive/8394ae2364636f2b551581c7.jpg)
+![](/media/archive/2004/8394ae2364636f2b551581c7.webp)
 
 Le magasin est ouvert tous les jours :
 
@@ -62,7 +62,7 @@ Il parait même, que certains jours, le personnel (25 ans de moyenne d’age) s�
 
 **
 
-![](/media/archive/3c37f101562aab8d3db0af7f.jpg)
+![](/media/archive/2004/3c37f101562aab8d3db0af7f.webp)
 
 **Rayon LEGO**
 
@@ -74,7 +74,7 @@ De par l’importance de la surface disponible, il est nous est possible de pré
 
 ## **Les dispositions particulières**
 
-![](/media/archive/84f41a913fbce6f7cf8b81ae.jpg)
+![](/media/archive/2004/84f41a913fbce6f7cf8b81ae.webp)
 
 **Partenaire FreeLUG**
 

@@ -19,7 +19,7 @@ Cette année, nous avons essayé de revenir "aux bases" du diorama LEGO : un r�
 
 On s’est donc retrouvés à trois pour cette exposition. Après quelques échanges, nous sommes partis sur une double boucle pour faire tourner deux trains.
 
-[![](/media/archive/8c1d2da1eab5fcebff5a15d1.jpg)](https://www.freelug.org/IMG/jpg/20131110_123410.jpg)
+[![](/media/archive/2014/8c1d2da1eab5fcebff5a15d1.webp)](https://www.freelug.org/IMG/jpg/20131110_123410.jpg)
 
 Une partie ville d’un côté avec les bâtiments modulaires et villages avec des maisons individuelles et surtout deux gares .  
 J’ai ramené mon centre commercial pour faire la séparation entre les deux parties.
@@ -35,7 +35,7 @@ Pierre L. / Pierrolego
 
 * * *
 
-[![](/media/archive/1a20f9df986e96feeda16033.jpg)](https://www.freelug.org/IMG/jpg/GEDC0020.jpg)
+[![](/media/archive/2014/1a20f9df986e96feeda16033.webp)](https://www.freelug.org/IMG/jpg/GEDC0020.jpg)
 
 Après le gros barnum de Diémoz, une petite exposition en comité restreint deux mois après était plutôt sympathique.
 
@@ -51,7 +51,7 @@ Loys
 
 Comme nous sommes revenus à un réseau de train/City, j’ai proposé de faire une petite gare pour la partie campagne, histoire de sortir un nouveau MOC. Avec quelques-unes des maisons fabriquées pour Diemoz et l’immeuble multicolore (réduit pour l’occasion), c’est parti pour trois jours d’exposition.
 
-[![](/media/archive/760dbbad2188962699fa5b5b.jpg)](https://www.freelug.org/IMG/jpg/20131111_091403.jpg)
+[![](/media/archive/2014/760dbbad2188962699fa5b5b.webp)](https://www.freelug.org/IMG/jpg/20131111_091403.jpg)
 
 Nos stars habituelles, super-héros, personnages Starwars, Toy Story, ... étaient de sortie, dans le diorama ou sur un moteur de train.
 

@@ -24,19 +24,19 @@ Après un sondage lancé courant février auprès des adhérents, le CA de FreeL
 
 La commande est arrivée chez notre vice-président. Il n’y avait que la moitié de ce que nous avions demandé (malentendu sur la référence du produit et du colisage), mais cela faisait tout de même une bonne quantité de minifigs à trier. Une nouvelle commande en complément (de 20 boîtes cette fois-ci vu le succès des minifigs auprès des passionnés) est arrivée ultérieurement, avec la commande groupée des produits prestige.
 
-![](/media/archive/e7e9ee8166d331b121e2f3a1.jpg)
+![](/media/archive/2010/e7e9ee8166d331b121e2f3a1.webp)
 
 **Pierre dans les cartons...**
 
 Grâce à la liste des codes barres récupérée sur le net, l’expérience de Pierre C et Emilie et la liste imprimée sur une feuille transparente, nous pouvons facilement retrouver les personnages sans ouvrir les sachets. Après un début un peu difficile et quelques ratés, nous avançons tranquillement dans le tri.
 
-![](/media/archive/5f6c8ec699eb2a8645abcb9b.jpg)
+![](/media/archive/2010/5f6c8ec699eb2a8645abcb9b.webp)
 
 **Ils sont petits les codes barres.**
 
 Au bout de deux heures, nous sommes au bout des 720 minifigs, avec 36 séries complètes à proposer à nos adhérents.
 
-![](/media/archive/1831270bd8f3af1778ff09cd.jpg)
+![](/media/archive/2010/1831270bd8f3af1778ff09cd.webp)
 
 **Le tri est fini !**
 

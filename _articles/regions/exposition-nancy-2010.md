@@ -13,21 +13,21 @@ Une exposition sans prétention, mais qui ne mérite que de croître.
 
 Malgré la neige et le Saint Nicolas, le public était au rendez-vous. L’un des objectifs était de rencontrer des fans de LEGO de la région, ce qui fût le cas.
 
-![](/media/archive/e62b7a9e64aa8110cdb832ad.jpg)
+![](/media/archive/2010/e62b7a9e64aa8110cdb832ad.webp)
 
 En effet une rencontre informelle avec ces derniers aura lieu en début d’année pour la programmation de l’événement 2011 en Lorraine, et la mise en place des commissions, du plan de communication...
 
-![](/media/archive/d2340232042d381f4b8be2ea.jpg)
+![](/media/archive/2010/d2340232042d381f4b8be2ea.webp)
 
 Nous étions trois, Clotilde, Dr Erik et moi-même. Quelques enfants de Saizerais se sont joints à nous (Antonin, Pierre, Elliot, Eléonor, Lucie, Enzo, Nicolas).
 
-![](/media/archive/e803433a424fba97a52e317a.jpg)
+![](/media/archive/2010/e803433a424fba97a52e317a.webp)
 
 **Les enfants acteurs du projet**
 
 Le samedi un petit groupe s’est attelé à construire le Tower Bridge, et le dimanche le Dropship et AT OT Walker.
 
-![](/media/archive/f4d5042755fe64e75a1862bf.jpg)
+![](/media/archive/2010/f4d5042755fe64e75a1862bf.webp)
 
 **L’atelier Tower Bridge**
 
@@ -35,7 +35,7 @@ Après plusieurs reports de la date d’un repas, nous avons enfin pu nous resta
 
 Un grand merci à Jean-Christophe, Thierry Olivier, Jean-Marc et la boutique Grands z’enfants pour leur aide.
 
-![](/media/archive/e18df60d70623ac675878dcf.jpg)
+![](/media/archive/2010/e18df60d70623ac675878dcf.webp)
 
 Sans oublier les visiteurs et les membres de FreeLUG qui se sont rendus à l’exposition.
 
@@ -48,7 +48,7 @@ Pour cette première, j’ai fait le déplacement depuis la région parisienne p
 
 J’ai exposé le petit diorama de Noël que j’avais réalisé pour les [Galeries Lafayette un mois auparavant](/articles/vitrines-aux-galeries-lafayette/).
 
-![](/media/archive/def0003923047073ad12e9d2.jpg)
+![](/media/archive/2010/def0003923047073ad12e9d2.webp)
 
 Mais c’était aussi surtout l’occasion de rencontrer les passionnés et adhérents de la région, ce qui fut chose faite.
 

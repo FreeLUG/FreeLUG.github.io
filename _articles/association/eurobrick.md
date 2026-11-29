@@ -15,7 +15,7 @@ LEGO(r)World 2003 a été l’occasion pour l’ensemble des LUGs Européens de 
 Etaient présents les représentants des Pays-Bas, de Belgique, d’Allemagne, de France, de Grande-Bretagne, d’Italie et du Portugal. De plus assistaient à la présentation des invités  
 américains et LEGO Direct (Brad JUSTUS)
 
-![](/media/archive/3e48cf142c309c5397456420.jpg)
+![](/media/archive/2003/3e48cf142c309c5397456420.webp)
 
 Pascal Brugier (Fr), Yann Laurent (Fr), Ludo (Be), ?, Pedro Silva (Pt), ? (It), Jake McKee (LD), ?, ?, Christina Hitchcock (USA - Brickfest), Volker Drashka (All), ?, ?, Mario Ferrari (It), Larry Pieniazek (USA pour Brickish), Abner Finley (USA) et Steve Barile (USA - PNLTC, ILTCO, BrikWorx)
 

@@ -31,11 +31,11 @@ Mais toutefois nous distinguerons deux catégories primées [^1] par le vote �
 **–** catégorie reproduction bâtiment existant (photos preuve à l’appui)  
 **–** catégorie bâtiment imaginaire
 
-![](/media/archive/b70a2e9cb516dd12321bf042.jpg)
+![](/media/archive/2013/b70a2e9cb516dd12321bf042.webp)
 
 Pour information, une Microfig fait 2 briques de haut hors tenon (une Minifig fait 2 briques + 1 plate de haut)
 
-![](/media/archive/3fec545f89ba4af74141d7f9.jpg)
+![](/media/archive/2013/3fec545f89ba4af74141d7f9.webp)
 
 N’hésitez pas à poser vos questions (ou vos remarques) sur la liste, j’y répondrai.
 

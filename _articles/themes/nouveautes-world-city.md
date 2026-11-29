@@ -18,19 +18,19 @@ Aujourd’hui je vous présente trois de ces nouveaux sets, histoire de débrous
 
 L’hélicoptère, référence [7044](http://shop.lego.com/product.asp?p=7044) (201 pièces) :
 
-![](/media/archive/74efeeb7184c996e5f2b0dbc.jpg)
+![](/media/archive/2004/74efeeb7184c996e5f2b0dbc.webp)
 
 **Contenu 7044**
 
 L’aéroglisseur et la base des contrebandiers [7045](http://shop.lego.com/product.asp?p=7045) (268 pièces) :
 
-![](/media/archive/bd096be41051e2d95f14e4e3.jpg)
+![](/media/archive/2004/bd096be41051e2d95f14e4e3.webp)
 
 **Contenu 7045**
 
 Le bateau de pompiers [7046](http://shop.lego.com/product.asp?p=7046) (268 pièces :
 
-![](/media/archive/241226f8c0d13299d8b5e5ef.jpg)
+![](/media/archive/2004/241226f8c0d13299d8b5e5ef.webp)
 
 **Contenu 7046**
 

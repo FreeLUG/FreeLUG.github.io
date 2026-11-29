@@ -22,7 +22,7 @@ J’ai pris mon temps pour assembler ce set, proposé en magasin à 40 Euro tout
 
 Et puis l’après-midi est passée, j’ai mis 2h et demie pour monter le set, et j’ai eu quelques contacts sympas avec des clients. Ce qui est marrant, c’est qu’il faut un peu questionner les gens car ils n’osent pas dire qu’ils en ont chez eux, et qu’ils collectionnent, tout simplement.
 
-![](/media/archive/63868e32956880d825536249.jpg)
+![](/media/archive/2006/63868e32956880d825536249.webp)
 
 **Présentation de MOC Lego**
 

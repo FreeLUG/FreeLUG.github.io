@@ -20,7 +20,7 @@ C’est donc tout naturellement que j’ai pensé à une nouvelle version de ce 
 
 Le concours est dont lancé, avec ses délais. On a 4 semaines pour la création et 2 pour le vote, un jugement impartial par les membres de l’association. Chacun choisi 3 des meilleures constructions qu’il poste dans un courriel dans l’ordre de ses préférences. Je les entre dans un tableau en donnant 3 points au premier, 2 au deuxième et 1 au troisième.
 
-[![](/media/archive/a70cf2019dba0cbc163d40d5.jpg)](https://www.freelug.org/IMG/jpg/Art-01-45.jpg)
+[![](/media/archive/2013/a70cf2019dba0cbc163d40d5.webp)](https://www.freelug.org/IMG/jpg/Art-01-45.jpg)
 
 Nous inaugurons en même temps une nouvelle façon de procéder pour les concours qui assure une meilleure visibilité à tous et en même temps une motivation à participer. Apparemment, cela a bien porté ses fruits, avec 19 créations, toutes pleine d’ingéniosité. Dans la galerie avec le liens ci-dessous, vous trouverez toutes les entrées au concours ainsi que les explications de leurs créateurs. Je laisse maintenant la place aux gagnants pour un petit résumé de leur participation.
 
@@ -40,7 +40,7 @@ Merci à tous d’avoir soutenu ma création !
 
 Je ne joue pas pour la gagne, juste pour le plaisir de me forcer à finir un MOC, de-plus à l’échelle minifig ! Ce qui ne m’arrive vraiment pas souvent ! J’aime les concours pour cela, me créer une pression pour m’obliger à finir un MOC, c’est un peu comme avant une exposition, ça force la créativité...
 
-![](/media/archive/9ff80a87359744a4c1364641.jpg)
+![](/media/archive/2013/9ff80a87359744a4c1364641.webp)
 
 Pour les roues de la moto, je me suis inspiré d’un moc de "EWOK" de 2011 [représentant la moto du film "Tron"](http://www.flickr.com/photos/28177764@N07/5609117436/in/photostream/)
 
@@ -60,7 +60,7 @@ _Ronan_
 
 Bonjour à tous, une fois n’est pas coutume, j’ai sorti mon MOC sur le thème du concours...
 
-![](/media/archive/588fca8bed8c537bff0233b9.jpg)
+![](/media/archive/2013/588fca8bed8c537bff0233b9.webp)
 
 J’ai été assez inspiré, étant moi-même "père-noël" pour la troisième année consécutive dans un centre commercial... J’ai fabriqué un engin basé sur le petit sachet (cerf ou renne ) que j’ai récupéré à Veneux, je crois.
 
@@ -98,7 +98,7 @@ Le projet me plaît, mais que choisir, quel engin moderne peut remplacer le tra�
 
 Mais heureusement la raison me revient en voyant trainer dans mon stock de vrac le squelette d’un Exo-Force. Voila l’idée, un mécha pour le Père Noël !
 
-![](/media/archive/1e6399aa48b46c82bda6eb1d.jpg)
+![](/media/archive/2013/1e6399aa48b46c82bda6eb1d.webp)
 
 Je récupère donc ce squelette et je commence à réfléchir à comment je pourrais l’habiller, quand dans mon stock me saute aux yeux [cette pièce](http://www.bricklink.com/catalogItem.asp?P=43712pb18) avec dessus cet as de pique. Cela fait longtemps que je rêve de réutiliser cette pièce dans un MOC.
 

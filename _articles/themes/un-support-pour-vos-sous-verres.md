@@ -16,7 +16,7 @@ Sur un diorama, j’aime bien que tout soit construit en briques LEGO. Lors de m
 
 Les modèles sont assez faciles à présenter, soit en situation sur le diorama, soit exposés par exemple, pour les véhicules, dans un garage.
 
-![](/media/archive/c8dec33dfdbea8df3d2a8b06.jpg)
+![](/media/archive/2011/c8dec33dfdbea8df3d2a8b06.webp)
 
 **Présentoir à CD**
 
@@ -56,13 +56,13 @@ Pour les deux pieds arrière :
 
 Faire un angle droit avec les briques 2x8 et 2x6, verrouiller l’angle avec une seconde rangée 2x6, finir l’angle droit par une brique 2x4, mettre les plaques 2x2 sous les briques 2x2 placées sous la première équerre.
 
-![](/media/archive/582059c176415a9e4e4fd915.jpg)
+![](/media/archive/2011/582059c176415a9e4e4fd915.webp)
 
 **Etape 01**
 
 Placer les pieds arrière sur les briques techniques des pieds avant.
 
-![](/media/archive/bf1f2a3e87aa2e44f93f20b8.jpg)
+![](/media/archive/2011/bf1f2a3e87aa2e44f93f20b8.webp)
 
 **Etape 02**
 
@@ -70,7 +70,7 @@ Finir les pieds avant.
 
 4 briques 1x4 à placer sur les pieds avants de chaque coté pour rattraper le niveau des pieds arrières.
 
-![](/media/archive/19e3ed36f33f8ef170ca5dc5.jpg)
+![](/media/archive/2011/19e3ed36f33f8ef170ca5dc5.webp)
 
 **Etape 03**
 
@@ -82,7 +82,7 @@ Renfort avec les briques Technic verticales :
 
 Sur les briques Technic 1x16 mettre un pin long et placer la brique Technic 1x2. A faire deux fois.
 
-![](/media/archive/cfbf2788a9100cc73bd4363e.jpg)
+![](/media/archive/2011/cfbf2788a9100cc73bd4363e.webp)
 
 **Etape 04**
 
@@ -100,7 +100,7 @@ Fixations des montants en briques Technic en haut du mat central :
 
 Emboiter les équerres en haut au dessus des plaques 2x4 la partie 4 tenons face aux briques Technic en prenant les briques Technic 1x16 et 1x2.
 
-![](/media/archive/a2d13a971f928983a6b6735b.jpg)
+![](/media/archive/2011/a2d13a971f928983a6b6735b.webp)
 
 **Etape 05**
 
@@ -113,17 +113,17 @@ Pour fignoler le sommet :
 
 Présentoir fini :
 
-![](/media/archive/b43bf023dd5e1cc7ff103872.jpg)
+![](/media/archive/2011/b43bf023dd5e1cc7ff103872.webp)
 
 **Présentoir vue de face**
 
-![](/media/archive/b51df32276c1e8a74b61ba08.jpg)
+![](/media/archive/2011/b51df32276c1e8a74b61ba08.webp)
 
 **Présentoir vue arrière**
 
 Ici, le présentoir construit par JAC.
 
-![](/media/archive/6f067bf72c9844392259cb00.jpg)
+![](/media/archive/2011/6f067bf72c9844392259cb00.webp)
 
 **Le modèle de JAC**
 
@@ -133,6 +133,6 @@ Ici, le présentoir construit par JAC.
 
 Ci-dessous la notice de construction avec MLCad.
 
-[![](/media/archive/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/Notice-5.zip "Zip - 11.6 kio")
+[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/Notice-5.zip "Zip - 11.6 kio")
 
 **Notice**

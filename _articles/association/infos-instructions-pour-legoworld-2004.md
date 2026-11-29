@@ -13,9 +13,9 @@ Tous les infos imaginables conçernant LEGO(R)WORLD 2004
 
 Ben, ça ma pris quatre jours de traduire tout, mais finalement le défi est vaincu ; veuillez trouver ci-joint les infos et instructions pour LEGO(R)WORLD 2004. Je vous souhaite bonne lecture, n’oubliez pas que ce n’est pas écrit en français mais en franco-hollandais, donc des petites erreurs sont possibles. Tous mes excuses pour ça.
 
-[![](/media/archive/7fe251d6b39597811439d705.svg)](https://www.freelug.org/IMG/doc/Info_LEGOWORLD_2004_fr_new.doc "Word - 439.5 kio")
+[![](/media/archive/2004/7fe251d6b39597811439d705.svg)](https://www.freelug.org/IMG/doc/Info_LEGOWORLD_2004_fr_new.doc "Word - 439.5 kio")
 
-[![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Info_LEGOWORLD_2004_fr_new.pdf "PDF - 317.5 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Info_LEGOWORLD_2004_fr_new.pdf "PDF - 317.5 kio")
 
 Hasta la pasta,
 

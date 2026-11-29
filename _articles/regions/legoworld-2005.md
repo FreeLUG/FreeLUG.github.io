@@ -37,7 +37,7 @@ FreeLUG avait réservé une très grande place pour son stand. Celui-ci était c
 
 Nous avions un diorama d’une vingtaine de mètres de long qui faisait référence à un plateau de cinéma. Nous pouvions y retrouver des thèmes divers et variés comme la ville, le train, le bateau, le château, le western, StarWars, etc.
 
-![](/media/archive/19f5975324f9d4d9aef31a89.jpg)
+![](/media/archive/2005/19f5975324f9d4d9aef31a89.webp)
 
 **FreeLUG fait son Holywood au LEGOWorld**
 
@@ -47,7 +47,7 @@ Par manque de préparation (oui on s’y met toujours trop tard) ce diorama manq
 
 Cela a beaucoup plus notamment aux plus jeunes pour une raison simple, notre stand était à leur hauteur. En effet de nombreux stands, faits par des adultes, ont tendance a être à plus d’un mètre, trop haut pour les cherubins.
 
-![](/media/archive/b0bf82f67d940e8fcc5b5af9.jpg)
+![](/media/archive/2005/b0bf82f67d940e8fcc5b5af9.webp)
 
 **Le layout FreeLUG**
 
@@ -55,17 +55,17 @@ Avec en premier plan le cirocco d’Eric
 
 Nous avions aussi le manège de flouflou qui avait de quoi faire tourner la tête à certains.
 
-![](/media/archive/827c5ef0aae2df2cbb59c6d3.jpg)
+![](/media/archive/2005/827c5ef0aae2df2cbb59c6d3.webp)
 
 **Tu me fais tourner la tête...**
 
-![](/media/archive/0e2a65957e98fddcb80e9057.jpg)
+![](/media/archive/2005/0e2a65957e98fddcb80e9057.webp)
 
 **Le layout Tatooine**
 
 Vue de derrière. Notez la rivière naturelle de café ;)
 
-![](/media/archive/e719d043d5a8f37aa26284a5.jpg)
+![](/media/archive/2005/e719d043d5a8f37aa26284a5.webp)
 
 **La zone Western**
 
@@ -75,7 +75,7 @@ Vue de derrière...
 
 C’était sans conteste le gros succès de notre présentation. Le système a fonctionné en continu avec un minimum de défaillance et il nous a permis également d’avoir nos amis Italiens en réalisation live sur notre stand. Et voir les frères Ferrari, en live, extirper les pièces du dernier camion grue pour réaliser un module GBB, faisait qu’il y avait également du spectable en coulisse !
 
-![](/media/archive/cdca67b50f469c55676009a8.jpg)
+![](/media/archive/2005/cdca67b50f469c55676009a8.webp)
 
 **Des p’tites billes partout ..**
 
@@ -83,13 +83,13 @@ C’était sans conteste le gros succès de notre présentation. Le système a f
 
 Richard n’a pas hésité à déplacer son aspirateur pour nettoyer la tonne de poussière que sa fraiseuse a généré durant cette semaine. Elle a eu aussi beaucoup de succès, et même KKK a eu le droit à sa plaque gravée par un Richard tout ému :-)
 
-![](/media/archive/64769a0d40f594b01aa9c7c9.jpg)
+![](/media/archive/2005/64769a0d40f594b01aa9c7c9.webp)
 
 **bzzzzzzzzzzzzzzt !!!**
 
 Philo a eu son moment de gloire, justement lors du passage de KKK sur notre stand. Il s’est fait un plaisir de lui montrer son horloge à billes.
 
-![](/media/archive/84c0d10d91c2201948ff4813.jpg)
+![](/media/archive/2005/84c0d10d91c2201948ff4813.webp)
 
 **Philo demo**
 
@@ -107,7 +107,7 @@ Il est clair que les points forts de cette édition du LEGOWorld étaient dans u
 
 **–** L’impressionnant réseau de nos amis de Belug,
 
-![](/media/archive/6b3e98d0a02f54b7c47c7b19.jpg)
+![](/media/archive/2005/6b3e98d0a02f54b7c47c7b19.webp)
 
 **Le réseau de BeLug**
 
@@ -115,17 +115,17 @@ Leur réseau est en général très détaillé et très bien integré. C’est u
 
 **–** Le réseau de notre ami Allemand Ben, toujours prêt à faire passer des messages personnels :
 
-![](/media/archive/198fa5aa4879b7465637a487.jpg)
+![](/media/archive/2005/198fa5aa4879b7465637a487.webp)
 
 **Le réseau de Ben**
 
 **–** Le flipper,
 
-![](/media/archive/8666943fb016652208883364.jpg)
+![](/media/archive/2005/8666943fb016652208883364.webp)
 
 **Flipper et un dos pas fin...**
 
-![](/media/archive/88f02f161f46a7e25ed98b37.jpg)
+![](/media/archive/2005/88f02f161f46a7e25ed98b37.webp)
 
 **Gros plan sur les RCX**
 
@@ -135,7 +135,7 @@ Réalisé uniquement en briques LEGO et contrôlé par 15 RCX qui communiquent e
 
 **–** Une belle collection historique de Technic, juste en face de nous, par nos amis Maiko et Astrid.
 
-![](/media/archive/d4692096cf93422086f7687e.jpg)
+![](/media/archive/2005/d4692096cf93422086f7687e.webp)
 
 **Collection Technics**
 
@@ -145,7 +145,7 @@ D’ailleurs régulièrement Manu a été embauché pour en faire le gardienage.
 
 **–** Nos amis anglo-americano-hollandais, lui avec une présentation très spatiale et elle avec des oeuvres très originales notamment à base de Clikits ou de Knights’ Kingdom.
 
-![](/media/archive/db4f90cce0450e84d79b068b.jpg)
+![](/media/archive/2005/db4f90cce0450e84d79b068b.webp)
 
 **Clickits sous lumiere noire**
 
@@ -155,7 +155,7 @@ Oeuvre de Meg, original.
 
 Comme chaque année, l’intérêt du LW résidait aussi dans l’ambiance qu’il y avait en dehors de l’exposition (la vie communautaire renvoit certains d’entre nous à l’âge des colonies de vacances... et les blagues s’en ressentent). Cela nous permis aussi de lier des liens plus forts avec d’autres LUG ou avec les responsables LEGO. Les soirées Pizzas, pâtes (par notre toulousain-Rital) ou crêpes, arrosées de cidre et de chouchen, ont été des parties de bonnes rigolades.
 
-![](/media/archive/969e458983f092929c3ef13f.jpg)
+![](/media/archive/2005/969e458983f092929c3ef13f.webp)
 
 **De quoi ca parle quand un ambassadeur rencontre un responsable AFOL ?**
 
@@ -163,13 +163,13 @@ On sait pas, mais ca parle beaucoup en tout cas (surtout quand un italo francais
 
 Quoiqu’il en soit, il faut se mefier des Clikits. A trop forte dose cela peut rendre un peu .. heu .. bizarre .. comme l’atteste cette photo :
 
-![](/media/archive/8c8b27973c01a12bc13e6147.jpg)
+![](/media/archive/2005/8c8b27973c01a12bc13e6147.webp)
 
 **Oh sheila ! .. ah non c’est que Khan ..**
 
 Les LEGO rendent-ils fou ? On peut se le demander en voyant ces deux la...
 
-![](/media/archive/4ba21212ac2b3a38523f1f38.jpg)
+![](/media/archive/2005/4ba21212ac2b3a38523f1f38.webp)
 
 **oh je me vois dedans :-)**
 
@@ -184,7 +184,7 @@ La meilleure réponse restant celle de KKK : à partir du moment où on prend d
 
 En parlant de fleurs, un projet collaboratif a débuté pendant le LW. Le but est de réaliser le logo FreeLUG en fleurs sur une grande plaque grise de base.
 
-![](/media/archive/58bf8d15187728961bf7f0d6.jpg)
+![](/media/archive/2005/58bf8d15187728961bf7f0d6.webp)
 
 **Projet Logo Fleurs**
 

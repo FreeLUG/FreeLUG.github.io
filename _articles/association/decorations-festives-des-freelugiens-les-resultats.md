@@ -27,93 +27,93 @@ _La liste sera enrichie des participations au fur et à mesure qu’elles arrive
 
 **1\. Caroline G.**
 
-[![](/media/archive/67e76bfd838a2e9c6acf7dc7.jpg)](https://www.freelug.org/IMG/jpg/cg-01_grand_.jpg)
+[![](/media/archive/2020/67e76bfd838a2e9c6acf7dc7.webp)](https://www.freelug.org/IMG/jpg/cg-01_grand_.jpg)
 
-[![](/media/archive/21303bead6929e6150259203.jpg)](https://www.freelug.org/IMG/jpg/cg-02_grand_-r90.jpg)
+[![](/media/archive/2020/21303bead6929e6150259203.webp)](https://www.freelug.org/IMG/jpg/cg-02_grand_-r90.jpg)
 
-[![](/media/archive/6e1063ee15efa113bb1023c1.jpg)](https://www.freelug.org/IMG/jpg/cg-03_grand_.jpg)
+[![](/media/archive/2020/6e1063ee15efa113bb1023c1.webp)](https://www.freelug.org/IMG/jpg/cg-03_grand_.jpg)
 
 **2\. Sergio D.**
 
-[![](/media/archive/9ce1dd0e0bc516c09343e3ef.jpg)](https://www.freelug.org/IMG/jpg/sd_-_01_grand_.jpg)
+[![](/media/archive/2020/9ce1dd0e0bc516c09343e3ef.webp)](https://www.freelug.org/IMG/jpg/sd_-_01_grand_.jpg)
 
-[![](/media/archive/fee46e3fe6cfb210e31326a8.jpg)](https://www.freelug.org/IMG/jpg/sd_-_02_grand_.jpg)
+[![](/media/archive/2020/fee46e3fe6cfb210e31326a8.webp)](https://www.freelug.org/IMG/jpg/sd_-_02_grand_.jpg)
 
-[![](/media/archive/5e24ef556f2b34c3b98193a5.jpg)](https://www.freelug.org/IMG/jpg/sd_-_03_grand_.jpg)
+[![](/media/archive/2020/5e24ef556f2b34c3b98193a5.webp)](https://www.freelug.org/IMG/jpg/sd_-_03_grand_.jpg)
 
 **3\. Christophe M.**
 
-[![](/media/archive/bc76aef3fb8e1bb921a8a389.jpg)](https://www.freelug.org/IMG/jpg/cm_-_01_grand_.jpg)
+[![](/media/archive/2020/bc76aef3fb8e1bb921a8a389.webp)](https://www.freelug.org/IMG/jpg/cm_-_01_grand_.jpg)
 
-[![](/media/archive/7fba321af353a108be3c38e4.jpg)](https://www.freelug.org/IMG/jpg/cm_-_02_grand_.jpg)
+[![](/media/archive/2020/7fba321af353a108be3c38e4.webp)](https://www.freelug.org/IMG/jpg/cm_-_02_grand_.jpg)
 
-[![](/media/archive/14e27d13e029a891c980ede2.jpg)](https://www.freelug.org/IMG/jpg/cm_-_03_grand_-r90.jpg)
+[![](/media/archive/2020/14e27d13e029a891c980ede2.webp)](https://www.freelug.org/IMG/jpg/cm_-_03_grand_-r90.jpg)
 
 **4\. Yves M.**
 
-[![](/media/archive/5ce7a737113786141d9d032a.jpg)](https://www.freelug.org/IMG/jpg/ym-01_grand_.jpg)
+[![](/media/archive/2020/5ce7a737113786141d9d032a.webp)](https://www.freelug.org/IMG/jpg/ym-01_grand_.jpg)
 
-[![](/media/archive/1de1bfee4079b4ac179963c0.jpg)](https://www.freelug.org/IMG/jpg/ym-02_grand_.jpg)
+[![](/media/archive/2020/1de1bfee4079b4ac179963c0.webp)](https://www.freelug.org/IMG/jpg/ym-02_grand_.jpg)
 
-[![](/media/archive/0cd8821e1402b0795520a208.jpg)](https://www.freelug.org/IMG/jpg/ym-03_grand_.jpg)
+[![](/media/archive/2020/0cd8821e1402b0795520a208.webp)](https://www.freelug.org/IMG/jpg/ym-03_grand_.jpg)
 
 **5\. Xavier D.**
 
-[![](/media/archive/2181790d76dca751bae9ffb7.jpg)](https://www.freelug.org/IMG/jpg/xd-01_grand_.jpg)
+[![](/media/archive/2020/2181790d76dca751bae9ffb7.webp)](https://www.freelug.org/IMG/jpg/xd-01_grand_.jpg)
 
-[![](/media/archive/f9954269491cf0987ced03e9.jpg)](https://www.freelug.org/IMG/jpg/xd-02_grand_.jpg)
+[![](/media/archive/2020/f9954269491cf0987ced03e9.webp)](https://www.freelug.org/IMG/jpg/xd-02_grand_.jpg)
 
-[![](/media/archive/97642bd2109a72f12aa1b46f.jpg)](https://www.freelug.org/IMG/jpg/xd-03_grand_.jpg)
+[![](/media/archive/2020/97642bd2109a72f12aa1b46f.webp)](https://www.freelug.org/IMG/jpg/xd-03_grand_.jpg)
 
 **6\. Caty et Pierre (Ecrou Papillon)**
 
-[![](/media/archive/8f65d9c57a3b24a440e2642a.jpg)](https://www.freelug.org/IMG/jpg/cp-01.jpg)
+[![](/media/archive/2020/8f65d9c57a3b24a440e2642a.webp)](https://www.freelug.org/IMG/jpg/cp-01.jpg)
 
 image gif ci-dessous, cliquez dessus
 
-[![](/media/archive/5c1485ed43bad2ad59fdb886.png)](https://www.freelug.org/IMG/gif/cp-02.gif)
+[![](/media/archive/2020/5c1485ed43bad2ad59fdb886.png)](https://www.freelug.org/IMG/gif/cp-02.gif)
 
-[![](/media/archive/2243d1db32932099bb113464.jpg)](https://www.freelug.org/IMG/jpg/cp-03.jpg)
+[![](/media/archive/2020/2243d1db32932099bb113464.webp)](https://www.freelug.org/IMG/jpg/cp-03.jpg)
 
 **7\. Jean Alain T.**
 
-[![](/media/archive/a2f08854e363b194be9ae1da.jpg)](https://www.freelug.org/IMG/jpg/ja-01.jpg)
+[![](/media/archive/2020/a2f08854e363b194be9ae1da.webp)](https://www.freelug.org/IMG/jpg/ja-01.jpg)
 
-[![](/media/archive/2efd3964b3d76d4906736b92.jpg)](https://www.freelug.org/IMG/jpg/ja-02.jpg)
+[![](/media/archive/2020/2efd3964b3d76d4906736b92.jpg)](https://www.freelug.org/IMG/jpg/ja-02.jpg)
 
-[![](/media/archive/e2457871ba6630cd815459e1.jpg)](https://www.freelug.org/IMG/jpg/ja-03.jpg)
+[![](/media/archive/2020/e2457871ba6630cd815459e1.webp)](https://www.freelug.org/IMG/jpg/ja-03.jpg)
 
 **8\. Aurélien B.**
 
-[![](/media/archive/9c3ee2df22c375d87b6d90cd.jpg)](https://www.freelug.org/IMG/jpg/ab-01.jpg)
+[![](/media/archive/2020/9c3ee2df22c375d87b6d90cd.webp)](https://www.freelug.org/IMG/jpg/ab-01.jpg)
 
 **9\. Sylvain J.**
 
-[![](/media/archive/efd4ed14db407c69a0043bb5.jpg)](https://www.freelug.org/IMG/jpg/sj-01_grand_.jpg)
+[![](/media/archive/2020/efd4ed14db407c69a0043bb5.webp)](https://www.freelug.org/IMG/jpg/sj-01_grand_.jpg)
 
-[![](/media/archive/15c6fcf090a5538dc93595e9.jpg)](https://www.freelug.org/IMG/jpg/sj-02_grand_.jpg)
+[![](/media/archive/2020/15c6fcf090a5538dc93595e9.webp)](https://www.freelug.org/IMG/jpg/sj-02_grand_.jpg)
 
-[![](/media/archive/2fb9d4c97c38f49fd715f5cf.jpg)](https://www.freelug.org/IMG/jpg/sj-03_grand_.jpg)
+[![](/media/archive/2020/2fb9d4c97c38f49fd715f5cf.webp)](https://www.freelug.org/IMG/jpg/sj-03_grand_.jpg)
 
 **10\. Virginie L.D.**
 
-[![](/media/archive/de77e2e8beb36e36e43e8e58.jpg)](https://www.freelug.org/IMG/jpg/vld-01_grand_.jpg)
+[![](/media/archive/2020/de77e2e8beb36e36e43e8e58.webp)](https://www.freelug.org/IMG/jpg/vld-01_grand_.jpg)
 
-[![](/media/archive/4c7e25c12bbb4dd1a6f0a5a0.jpg)](https://www.freelug.org/IMG/jpg/vld-02_grand_.jpg)
+[![](/media/archive/2020/4c7e25c12bbb4dd1a6f0a5a0.webp)](https://www.freelug.org/IMG/jpg/vld-02_grand_.jpg)
 
 **11\. Rémi L.**
 
-[![](/media/archive/7aa8e1025ab2caf3c619fc96.jpg)](https://www.freelug.org/IMG/jpg/rl-01_grand_-2.jpg)
+[![](/media/archive/2020/7aa8e1025ab2caf3c619fc96.webp)](https://www.freelug.org/IMG/jpg/rl-01_grand_-2.jpg)
 
-[![](/media/archive/4568f56ba217f3bf1964a2cd.jpg)](https://www.freelug.org/IMG/jpg/rl-02_grand_.jpg)
+[![](/media/archive/2020/4568f56ba217f3bf1964a2cd.webp)](https://www.freelug.org/IMG/jpg/rl-02_grand_.jpg)
 
 **12\. Charles F.**
 
-[![](/media/archive/759564de1576c933204d54ec.jpg)](https://www.freelug.org/IMG/jpg/cf-01_grand_-2.jpg)
+[![](/media/archive/2020/759564de1576c933204d54ec.webp)](https://www.freelug.org/IMG/jpg/cf-01_grand_-2.jpg)
 
-[![](/media/archive/e0c133dbcacafb14b8f41850.jpg)](https://www.freelug.org/IMG/jpg/cf-02_grand_-2.jpg)
+[![](/media/archive/2020/e0c133dbcacafb14b8f41850.webp)](https://www.freelug.org/IMG/jpg/cf-02_grand_-2.jpg)
 
-[![](/media/archive/f4949dd8163ff8bb73fd3cf4.jpg)](https://www.freelug.org/IMG/jpg/cf-03_grand_-2.jpg)
+[![](/media/archive/2020/f4949dd8163ff8bb73fd3cf4.webp)](https://www.freelug.org/IMG/jpg/cf-03_grand_-2.jpg)
 
 **Joyeux Noël !**
 

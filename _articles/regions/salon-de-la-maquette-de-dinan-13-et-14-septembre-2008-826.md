@@ -16,7 +16,7 @@ Suite à ma prestation fort remarquée lors du [salon de Bourgbarré prés de Re
 C’est donc avec plaisir que je me suis rendu à Dinan.  
 Mon stand était situé au milieu de la grande salle prés du podium, le public était venu nombreux et très surpris de jouer avec moi.
 
-![](/media/archive/651cf0653abb8836a293704b.jpg)
+![](/media/archive/2008/651cf0653abb8836a293704b.webp)
 
 Au cours de ce salon, il faudra noter la présence d’un local (Ghislain Baudon) et d’une famille normande (famille Eury) venue en voisins, merci.
 

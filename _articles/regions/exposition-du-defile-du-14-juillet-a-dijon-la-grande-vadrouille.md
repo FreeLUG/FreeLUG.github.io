@@ -18,19 +18,19 @@ La première question que l’on peut se poser c’est : pourquoi ? Cela amèn
 
 Tout d’abord et bien évidemment, c’est dû par une envie d’exposition qui ne fait que croître de plus en plus et qui est dû aux autres AFOLs : je tiens d’ailleurs à remercier les AFOLs présents à Claix en 2005 et à Ceyrat en mars 2007 pour avoir su me donner le goût à continuer et à amplifier l’envie d’exposer. C’est une très belle aventure humaine que je conseille à tous les passionnés LEGO, car quand vous en faite une puis deux... et bien c’est tout naturellement que cette envie reste.
 
-![](/media/archive/c98f8a143000da41b09c7ce7.jpg)
+![](/media/archive/2007/c98f8a143000da41b09c7ce7.webp)
 
 **set N°7235**
 
 Ensuite, il faut se tourner vers le LEGO lui-même : bien que vilipendé au départ dû à sa forme playmobilienne le set 7235 fut pour moi une véritable révélation, et je le trouve très réaliste et beau après l’avoir monté pour la première fois.
 
-![](/media/archive/d33b24085eb3a70bc7b2fde8.jpg)
+![](/media/archive/2007/d33b24085eb3a70bc7b2fde8.webp)
 
 **défilé du 14 juillet 2006**
 
 Enfin, l’idée de faire le défilé du 14 juillet n’est pas un hasard non plus... car avec mon père depuis les années 90 chaque 14 juillet nous faisions une scène du défilé du 14 juillet avec la police et les pompiers dans mon atelier LEGO... De plus le choix de mettre en avant la gendarmerie n’est pas non plus un hasard puisque dans ma famille on est gendarme de père en fils... j’ai donc rendu hommage à ma famille et à cette armée qui m’a toujours plu.
 
-![](/media/archive/fd58f325257a74326720af29.jpg)
+![](/media/archive/2007/fd58f325257a74326720af29.webp)
 
 **défilé de 2002 dans mon atelier LEGO**
 
@@ -45,13 +45,13 @@ J’ai commencé par faire une visite aux magasins de Jouets de Chalon-Sur-Saone
 
 Le choix de faire une exposition dans un magasin de jouet me semblait être le mieux adapté pour voir du monde pour cette première en Bourgogne.
 
-![](/media/archive/9dc414ef0be7298ac19de65e.jpg)
+![](/media/archive/2007/9dc414ef0be7298ac19de65e.webp)
 
 **le magasin Toy’s R Us de Dijon**
 
 Ensuite suivant mes convictions d’associer nos expositions freelugiennes à une bonne cause, j’avais décidé de faire de la gendarmerie et de l’association de la prévention routière les partenaires de cette exposition.
 
-![](/media/archive/e1eb1dca90a38a6fee67b677.jpg)
+![](/media/archive/2007/e1eb1dca90a38a6fee67b677.webp)
 
 **présentoir gendarmerie / prévention routière**
 
@@ -65,19 +65,19 @@ Audio Player
 
 **Europe 2**
 
-[![](/media/archive/7fe251d6b39597811439d705.svg)](https://www.freelug.org/IMG/doc/bien_public.doc "Word - 30 kio")
+[![](/media/archive/2004/7fe251d6b39597811439d705.svg)](https://www.freelug.org/IMG/doc/bien_public.doc "Word - 30 kio")
 
 **Le Bien Public**
 
 C’est donc avec impatience que j’attendais ce moment de pouvoir enfin construire mes 121 motos et je dois dire que je me suis régalé.
 
-![](/media/archive/a88a9a03db7d62746808cac7.jpg)
+![](/media/archive/2007/a88a9a03db7d62746808cac7.webp)
 
 **couverture 7235 ;)**
 
 Malheureusement le set 7235 est fait pour la police en blanc, je l’ai donc modifié (notez une grande première pour un collectionneur) avec de la peinture voiture couleur gendarmerie et le résultat est incroyable !
 
-![](/media/archive/b6eb79a104d9611e25816d32.jpg)
+![](/media/archive/2007/b6eb79a104d9611e25816d32.webp)
 
 **Quelle belle couleur !**
 
@@ -85,13 +85,13 @@ Le montage s’est effectué une semaine avant l’exposition.
 
 L’exposition elle-même s’est très bien déroulée, l’accueil du magasin fut très chaleureux avec un bel emplacement d’exposition près du rayon LEGO.
 
-![](/media/archive/02f2994e416e46d7178fa3c1.jpg)
+![](/media/archive/2007/02f2994e416e46d7178fa3c1.webp)
 
 **le LEGOshow !!!**
 
 Après 2 heures de montage avec l’aide vers la fin du chef du magasin et du caméraman de France 3 qui visiblement voulaient toucher du LEGO !!!
 
-![](/media/archive/0cf81c8aa53fa0113531f337.jpg)
+![](/media/archive/2007/0cf81c8aa53fa0113531f337.webp)
 
 **Le défilé LEGO et moi**
 
@@ -116,7 +116,7 @@ J’ai pris un grand plaisir à organiser et réaliser cette exposition. C’ét
 
 Je tiens à remercier spécialement le Freelugien de Fanabriques : Thierry, qui a fait un petit détour (60km quand même) pour venir me voir en exposition avant d’aller à la REF. Cela m’a beaucoup touché, je te remercie de ton amitié et merci pour la conversation que l’on a eu ensemble. C’est souvent les simples gestes qui font de notre club un groupe solidaire et soudé.
 
-![](/media/archive/19b18e7fa091e917f8d381ac.jpg)
+![](/media/archive/2007/19b18e7fa091e917f8d381ac.webp)
 
 **Thierry**
 
@@ -128,7 +128,7 @@ Reste maintenant à savoir si le défilé se poursuivra l’année prochaine, en
 
 JeanG
 
-![](/media/archive/8e689fa97ceb520e5536f067.jpg)
+![](/media/archive/2007/8e689fa97ceb520e5536f067.webp)
 
 ## Photos
 

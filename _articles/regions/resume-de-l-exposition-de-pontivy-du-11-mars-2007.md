@@ -14,7 +14,7 @@ L’association Arts et Collections de Pontivy a organisé son 9ème salon de la
 
 Cette manifestation a duré une journée, trop juste à mon goût (ils vont étudier par la suite leur salon sur 2 jours). Les organisateurs, qui m’avaient repéré à Lorient en novembre dernier, souhaitaient vivement ma présence, chose promise, chose due.
 
-![](/media/archive/8702783e9bd6aead2d4346f8.jpg)
+![](/media/archive/2007/8702783e9bd6aead2d4346f8.webp)
 
 Je les remercie beaucoup pour leur travail avec la presse (quatre quotidiens, deux articles avec photo pour l’instant).  
 Je remercie également la secrétaire de l’association pour l’hébergement. Son mari est collectionneur de voitures miniatures comme moi...

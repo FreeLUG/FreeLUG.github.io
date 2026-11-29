@@ -25,7 +25,7 @@ Après une route très très matinale avec Laurent et Bruno, une installation en
 
 Notre présence étant signalée par voie de presse locale, le public a été agréablement surpris de nous voir et s’est longtemps attardé sur nos MOCS.
 
-![](/media/archive/ee819f36edbf67b9470d9c47.jpg)
+![](/media/archive/2011/ee819f36edbf67b9470d9c47.webp)
 
 Certaines personnes, en coulisses, se lamentaient de ne plus voir LEGO, c’est chose faite.
 
@@ -37,7 +37,7 @@ Saluons au passage les nouveaux exposants Laurent, Bruno, Cyril et Damien qui on
 
 Pour ma part, j’avais un oeil vigilant sur mes trains, ma barge animée et sur un certain mick...
 
-![](/media/archive/59493d288e1b69d18f648eca.jpg)
+![](/media/archive/2011/59493d288e1b69d18f648eca.webp)
 
 J’ai beaucoup conversé avec l’organisateur et ses enfants qui étaient aux anges.
 
@@ -53,11 +53,11 @@ Après avoir constaté plusieurs fragilités imprévues sur une partie du stade 
 
 Sitôt après avoir préparé l’installation du stand, l’heure était déjà à constater les dégâts, conséquents pour un premier salon sous la bannière de FreeLUG. Une grande partie de mon stade était endommagée et demandait des réparations avant d’être intégré au diorama de Cyril, un de mes vaisseaux de ligne avait complètement démâté dans le fourgon, et un autre avait subi des dommages structurels.
 
-![](/media/archive/5a9d48d4964c4db312d2e9b4.jpg)
+![](/media/archive/2011/5a9d48d4964c4db312d2e9b4.webp)
 
 Une grosse partie de ma matinée a donc été consacrée à bricoler une à une les tribunes de mon stade pour le faire provisoirement tenir debout, à retaper mes bateaux, mais surtout à faire plus ample connaissance des Freelugiens qui prenaient part à l’évènement. Cyril et Mickbatto étaient là pour assurer l’ambiance sur le stand depuis le début de la journée, puis Damien est venu me donner main forte, d’abord pour me prêter l’un de ses vaisseaux spatiaux qui m’a permis d’improviser une scène de crash sur une tribune impossible à réparer, puis pour consolider la structure du stade et rétablir le courant dans les projecteurs.
 
-![](/media/archive/0bed0b3333ed0f549acb256a.jpg)
+![](/media/archive/2011/0bed0b3333ed0f549acb256a.webp)
 
 Les créations présentées étaient toutes très intéressantes, chacun a eu sa part de succès, et aucun MOC n’a été boudé par les félicitations du public. La visite d’Erik était elle aussi très intéressante, mais il n’a pas eu autant de succès que les LEGO auprès du public... C’était super gentil quand même d’être venu Monsieur le Président ;)
 
@@ -75,7 +75,7 @@ _LaurentB_
 
 Présent lors du salon de Montfort-sur-Meu, j’y ai fait la connaissance de Boris et Maxime. C’est toujours un plaisir de parler avec d’autres passionnés. Lorsque Jean-Marc m’a proposé (via le forum LEGOPIRATE) de participer à l’exposition multi-collection de la Chapelle des Fougeretz, j’ai accepté de suite !
 
-![](/media/archive/5006b02312da6e8229ed789e.jpg)
+![](/media/archive/2011/5006b02312da6e8229ed789e.webp)
 
 J’ai donc préparé avec Laurent un layout (à la dernière minute puisque je lui ai envoyé la veille à minuit pour lire sa réponse le lendemain à 6H !). Arrivé juste à temps à la salle, j’ai déchargé rapidement mes quelques caisses. Pas de problème de mon coté, le voyage s’était bien passé. J’ai donc pu pleinement profiter du salon et parler LEGO avec les autres. J’ai découvert d’autres façon de penser la brique (vraiment comme un travail ou plutôt comme un jouet). Je me souviendrais longtemps des yeux d’un gamin à qui les parent ont dit : « Ne touche pas c’est fragile » quand Mike leur à répondu : « Si, Si, chez nous on touche avec les yeux et on regarde avec les doigts ! » Bon, du coup j’ai passé ma journée à courir après des figurines qui ce promenaient toutes seules, mais elles sont toutes rentrées avec moi !
 
@@ -96,13 +96,13 @@ Au delà de la bonne humeur qui règne toujours sur ces expositions, j’ai ét�
 
 Je savais déjà à quoi m’attendre avec les bateaux de Jean-Marc et de Laurent, mais j’ai aussi découvert les accessoires de Damien (table, fleurs, bougeoirs) ainsi que ses chouettes vaisseaux.
 
-![](/media/archive/919f0e9c7d5e2dbecfbbdf70.jpg)
+![](/media/archive/2011/919f0e9c7d5e2dbecfbbdf70.webp)
 
-![](/media/archive/71e7720fead1bd8b464e2186.jpg)
+![](/media/archive/2011/71e7720fead1bd8b464e2186.webp)
 
 Quant à Mickael, il était venu avec une panoplie de tracteurs.
 
-![](/media/archive/1281637e6cd4daafec752510.jpg)
+![](/media/archive/2011/1281637e6cd4daafec752510.webp)
 
 Tout ce petit monde a constitué une équipe fort sympathique qui promet encore de bons moments à [Briqu’Expo Parigné](https://www.freelug.org/spip.php?article1275) !
 

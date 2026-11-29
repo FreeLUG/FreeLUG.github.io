@@ -31,9 +31,9 @@ Notre choix se porte donc sur :
 **–** des mosaïques  
 **–** montages simples,
 
-![](/media/archive/61a49cf7b0a8a7ccd54e718a.jpg)
+![](/media/archive/2011/61a49cf7b0a8a7ccd54e718a.webp)
 
-![](/media/archive/b60b84e06f62371ce08dc198.jpg)
+![](/media/archive/2011/b60b84e06f62371ce08dc198.webp)
 
   
 **–** des sets à (re)monter (trains et ToyStory),  
@@ -41,19 +41,19 @@ Notre choix se porte donc sur :
 **–** des livres "d’idées"  
 **–** et les jeux de société.
 
-![](/media/archive/8bb81013b71ff8ffad1e885c.jpg)
+![](/media/archive/2011/8bb81013b71ff8ffad1e885c.webp)
 
 Le week-end de l’animation, nous sommes aidés de quelques parents pour assister les enfants dans leurs constructions.
 
 Environ 150 enfants sont venus nous voir durant le week-end, certains plusieurs fois. Et je dirais qu’il y avait autant de filles que de garçons (y compris sur la robotique)
 
-![](/media/archive/524412fb24f4daa34e612376.jpg)
+![](/media/archive/2011/524412fb24f4daa34e612376.webp)
 
 Parmi les points à améliorer que j’ai pu constater :  
 **–** il manquait d’animateurs : il faut souvent aider les plus petits à lire les plans ou trouver les pièces  
 **–** j’avais ramené mon stock de rail : dans un premier temps les enfant faisait ce qu’ils voulaient avec, mais la place n’était pas suffisante à terre pour jouer. Le lendemain, j’ai alors pris un nombre réduit de rails que j’ai posés sur les tables. Du coup, j’ai du remonter quelques fois les trains "volants" : il faut donc de la place au sol, bien délimiter si on veux laisser libre les enfants pour faire leur circuit.
 
-![](/media/archive/3aa20e0c13f5bdc2dcecebc5.jpg)
+![](/media/archive/2011/3aa20e0c13f5bdc2dcecebc5.webp)
 
 **–** j’avais ramené le bulldozer et la pelleteuse, mais les fréquences faisaient conflit avec les train PFS, j’ai donc du les ranger (la salle étant trop petite pour les éloigner)  
 **–** les trains et les sets Toys Story ont pu être montés/démontés plusieurs fois : il faut penser à mettre un "règlement intérieur" à l’entrée du stand précisant que la nourriture/confiserie/boisson n’est pas autorisée (des pièces se retrouvent collantes après) , et de mordre les pièces LEGO (un outils spécial est à la disposition des enfants pour le démontage)  

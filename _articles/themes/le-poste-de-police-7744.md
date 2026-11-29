@@ -19,7 +19,7 @@ Après le poste de police [7237](http://www.peeron.com/inv/sets/7237-2), LEGO no
 
 ## Descriptif de la boîte
 
-![](/media/archive/3f831cf45c889c87681da336.jpg)
+![](/media/archive/2008/3f831cf45c889c87681da336.webp)
 
 **la boite**
 
@@ -32,13 +32,13 @@ On la trouve sur le [shop](http://shop.lego.com/ByTheme/Product.aspx?p=7744&cn=1
 
 On peut ouvrir le couvercle de la boîte pour découvrir plus de détails.
 
-![](/media/archive/855ba886adda45b70dc1a821.jpg)
+![](/media/archive/2008/855ba886adda45b70dc1a821.webp)
 
 **sous le couvercle**
 
 Derrière la boîte, on nous montre que le montage se fera en neuf étapes.
 
-![](/media/archive/59c3ddc35ef6f260769a43f2.jpg)
+![](/media/archive/2008/59c3ddc35ef6f260769a43f2.webp)
 
 **derrière la boite**
 
@@ -48,7 +48,7 @@ Je trouve que neuf étapes est bien beaucoup, mais cela reste un jouet qui est d
 
 En ouvrant la boîte, on retrouve donc 9 sachets numérotés, un sachet avec quelques grandes pièces, une planche d’autocollants, une plaque 16x32 en dark stone, une plaque 32x32 avec double voie en dark stone ainsi que 4 notices.
 
-![](/media/archive/af8c7fc4cf23f80acb00b0d4.jpg)
+![](/media/archive/2008/af8c7fc4cf23f80acb00b0d4.webp)
 
 **le contenu**
 
@@ -56,55 +56,55 @@ A noter quelques nouvelles pièces.
 
 Des menottes pour les méchants.
 
-![](/media/archive/41ae6c1f54072949afd81b50.jpg)
+![](/media/archive/2008/41ae6c1f54072949afd81b50.webp)
 
 **les menottes**
 
 Cette pièce blanche se trouve sur le capot de la voiture. Elle fait 2x4 et 2 plates de haut. Elle est creuse.  
 Elle se retrouve dans la gamme Racers en noire.
 
-![](/media/archive/878fe74a00d7c808dbd29fb9.jpg)
+![](/media/archive/2008/878fe74a00d7c808dbd29fb9.webp)
 
 **pièce 1 dessus**
 
-![](/media/archive/ad87efc57fe3b72858a948aa.jpg)
+![](/media/archive/2008/ad87efc57fe3b72858a948aa.webp)
 
 **pièce 1 dessous**
 
 La porte de prison vient rejoindre les autres portes déjà sorties parmi les nouveautés. On retrouve le même cadre.
 
-![](/media/archive/5f55f3082c53c403304667aa.jpg)
+![](/media/archive/2008/5f55f3082c53c403304667aa.webp)
 
 **pièce 2 porte de prison**
 
 **–** Vient ensuite le début du montage.  
 On commence donc par la première étape pour construire une moto et une voiture.
 
-![](/media/archive/7a4a87d0015e0e7066ae64d1.jpg)
+![](/media/archive/2008/7a4a87d0015e0e7066ae64d1.webp)
 
 **étape 1**
 
 Ensuite, on complète les véhicules en faisant une petite camionnette.
 
-![](/media/archive/1cb684128a708ad4f0ba03ec.jpg)
+![](/media/archive/2008/1cb684128a708ad4f0ba03ec.webp)
 
 **étape 2**
 
 Après quoi on s’attaque à la construction du premier module.
 
-![](/media/archive/e1fd143cd2618239c99efa6c.jpg)
+![](/media/archive/2008/e1fd143cd2618239c99efa6c.webp)
 
 **étape 3**
 
 La prison avec ses deux cellules.
 
-![](/media/archive/1ece755bb7cb56f366bcdfb6.jpg)
+![](/media/archive/2008/1ece755bb7cb56f366bcdfb6.webp)
 
 **étape 4**
 
 Enfin après la 5e étape on passe à l’assemblage final.
 
-![](/media/archive/7969cc4036e76eee8edcf367.jpg)
+![](/media/archive/2008/7969cc4036e76eee8edcf367.webp)
 
 **étape 5 + 4 + 3**
 
@@ -113,46 +113,46 @@ Enfin après la 5e étape on passe à l’assemblage final.
 On passe donc à l’étape 6.  
 J’ai d’ailleurs été ravi de retrouver ces portes de garage que je trouve excellentes.
 
-![](/media/archive/0a2609a7c5634524bd9f7576.jpg)
+![](/media/archive/2008/0a2609a7c5634524bd9f7576.webp)
 
 **étape 6**
 
 On commence l’étage dans la 7e étape.
 
-![](/media/archive/fc1db19231cbf72d74a12c54.jpg)
+![](/media/archive/2008/fc1db19231cbf72d74a12c54.webp)
 
 **étape 7**
 
 Vient ensuite la 8e étape sans difficulté.
 
-![](/media/archive/466e124f9e805a2ad1188ace.jpg)
+![](/media/archive/2008/466e124f9e805a2ad1188ace.webp)
 
 **étape 8**
 
 Puis pour finir, nous ouvrons le dernier sachet numéroté 9.  
 On finit alors le dernier étage.
 
-![](/media/archive/8212715e4e643e585fc3b359.jpg)
+![](/media/archive/2008/8212715e4e643e585fc3b359.webp)
 
 **étape 9**
 
 On assemble alors la prison avec les bureaux et le garage.  
 Cela fait quand même un bel ensemble.
 
-![](/media/archive/fb053bf00358daf431ca6540.jpg)
+![](/media/archive/2008/fb053bf00358daf431ca6540.webp)
 
 **assemblage des 2 parties**
 
 On ajoute les véhicules avec les minifigs.  
 Il y a de quoi faire avec tout ce petit monde, et ce grand commissariat.
 
-![](/media/archive/a9d024478f008af146589387.jpg)
+![](/media/archive/2008/a9d024478f008af146589387.webp)
 
 **fini**
 
 Petit détail dans les bureaux. A noter la présence de la fontaine à eau, de la cafetière, ainsi que du bureau interrogatoire avec la vitre sans tain.
 
-![](/media/archive/f1bfbcd00a9cb16354f1a777.jpg)
+![](/media/archive/2008/f1bfbcd00a9cb16354f1a777.webp)
 
 **détail**
 

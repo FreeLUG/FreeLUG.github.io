@@ -2,7 +2,7 @@
 layout: "section"
 title: "CAD"
 source_id: 44
-image: /media/themes/rubon44-ecb92.jpg
+image: /media/themes/rubon44-ecb92.webp
 image_source: https://www.freelug.org/local/cache-vignettes/L120xH120/rubon44-ecb92.jpg?1794439450
 permalink: "/themes/cad/"
 source_url: "https://freelug.org/spip.php?rubrique44"

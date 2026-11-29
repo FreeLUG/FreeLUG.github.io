@@ -18,17 +18,17 @@ Depuis 26 ans habitante du Pays Saint Lois et depuis quelques années avec beauc
 
 Le soir même, sans rendez-vous, nous rencontrons Mr Lemarchand Directeur de la médiathèque d’Agneaux qui nous fait entièrement confiance et nous fixons la date de l’exposition et des ateliers enfants.
 
-![](/media/archive/577cb51485eae99ac7307667.jpg)
+![](/media/archive/2012/577cb51485eae99ac7307667.webp)
 
 Cette magnifique salle à 5 min de chez moi est propice à une première expérience (rassurée par un contexte local) car à cette date ni l’un ni l’autre n’avons organisé d’exposition. Tous deux adhérents de FreeLUG, je ne me sens pas seule dans cette aventure pour avoir participé et rencontré d’autres adhérents à des expositions et ce sentiment s’est confirmé.
 
-![](/media/archive/a844e16d084903523177cb44.jpg)
+![](/media/archive/2012/a844e16d084903523177cb44.webp)
 
 **Agneaux3**
 
 Je remercie de suite Philo pour son prêt de Grand Bidule à Balles (GBB), Jean-Marc pour le joli carrousel et pour plein de ferroviaire car la ville de Jérôme s’est agrandie, cette belle salle lui a donné des ailes et Jean-Claude pour la réplique de la mairie de la ville d’Agneaux qui a tant paru dans la presse.
 
-![](/media/archive/00c50f6178448535a0ff052b.jpg)
+![](/media/archive/2012/00c50f6178448535a0ff052b.webp)
 
 **Agneaux1**
 
@@ -44,7 +44,7 @@ Avec Benjamin (11 ans et très responsable) des projets sont en cours, j’espè
 
 Trois groupes d’enfants du centre de loisirs d’Agneaux sont venus sur 3 demi-journées d’ateliers, et 3 autres demi-journées ateliers pour tous et sur inscriptions (de 14 enfants) ont eu lieu.
 
-![](/media/archive/78280685b1bc70a7a46a83b5.jpg)
+![](/media/archive/2012/78280685b1bc70a7a46a83b5.webp)
 
 **Agneaux2**
 
@@ -62,13 +62,13 @@ _Brigitte Eury_
 
 Une très bonne expérience ! Pour une deuxième exposition, plus de 1000 visiteurs. Mon seul regret est de ne pas avoir pu être sur place tous les jours. Durant ces deux semaines, il y a eu beaucoup d’échanges avec les AFOLs qui sont venus à notre exposition et le public. Cela a permis à la communauté Manchoise de s’agrandir.
 
-![](/media/archive/350cd7d3498790fcb90fdb0f.jpg)
+![](/media/archive/2012/350cd7d3498790fcb90fdb0f.webp)
 
 Je remercie Jean-Marc Barré pour les trains de marchandise, les plaques et les rails, Jacky (Le Mans) pour les rails, les plaques et le démontage, Thierry (Condé) pour le démontage, Brigitte et Alain Eury pour le matériel et l’aide au montage/ démontage de l’exposition, Jean -Claude Petit pour sa création, Philo pour le prêt de ses modules de grand bidule à balles, Benjamin pour sa présence et son aide durant l’exposition, Mr Lemarchand et le personnel de la médiathèque pour son aide tout au long de l’exposition.
 
 _Jérôme Weiss_
 
-![](/media/archive/9228527a708082c38d4c2032.jpg)
+![](/media/archive/2012/9228527a708082c38d4c2032.webp)
 
 * * *
 
@@ -80,7 +80,7 @@ Bravo et bonne continuation
 
 _Jean-Marc Barré_
 
-![](/media/archive/6896bfd13c738989f9705ff8.jpg)
+![](/media/archive/2012/6896bfd13c738989f9705ff8.webp)
 
 **Agneaux5**
 

@@ -16,7 +16,7 @@ Disons tout de suite que ce salon ne figurait pas dans mon planning legotique, m
 
 Pour 2 mètres carrés à peine, j’ai emmené quelques modèles (ferry blanc, remorqueur rouge, un bateau des phares et balises de Morlaix, la grande échelle américaine et en avant première pour Brigitte : le TGV DUPLEX, par minibus municipal (réservé aux associations de la ville).
 
-![](/media/archive/d596fb527ff3211b7b2c303f.jpg)
+![](/media/archive/2007/d596fb527ff3211b7b2c303f.webp)
 
 Sur place, Brigitte, la représentante normande de FreeLUG (très active), est venue me voir plusieurs fois.  
 Tout au long du week end, nous avons beaucoup discuté autour de la petite brique.

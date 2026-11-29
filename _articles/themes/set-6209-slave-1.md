@@ -16,7 +16,7 @@ A l’heure des polémiques qu’engendre [la sortie de l’exceptionnel et fort
 
 60 euros. C’est la somme qu’il vous faudra débourser pour acquérir le vaisseau de Boba Fett version 2006 (une première version fut produite par LEGO en 2000, [la référence 7144](http://guide.lugnet.com/set/7144), un autre en 2002 [la référence 7153](http://guide.lugnet.com/set/7153) en livrée Jango Fett, le père de l’autre ! Star Wars... c’est Dallas en apesanteur...), vu dans l’Episode V - "L’empire contre-attaque". On est loin des montants à trois chiffres qui deviennent monnaie courante - c’est le cas de dire :) - chez LEGO dès qu’on évoque la thématique Star Wars.
 
-![](/media/archive/b4bb11731144bc1609307d87.jpg)
+![](/media/archive/2007/b4bb11731144bc1609307d87.webp)
 
 **La boîte**
 
@@ -26,29 +26,29 @@ Set 6209 - 537 pièces - Année 2006
 
 La boîte ouverte révèle 9 sachets, des poutres et des plates en vrac (curieux pour ces dernières...), une immense verrière fumée de cockpit et la notice (pfff... on peine toujours autant à distinguer le noir du gris foncé !).
 
-![](/media/archive/f4dd1f982a776194b4624e68.jpg)
+![](/media/archive/2007/f4dd1f982a776194b4624e68.webp)
 
 **Le contenu de la boîte**
 
 Comme de coutume, la notice débute avec l’assemblage des minifigs, 3 en l’occurrence : Boba Fett, Fendar (pourquoi lui ?!) et un garde anonyme de la cité aérienne Bespin. A noter la présence d’IG-88 (doit-on le considérer comme une minifig...) un droïde métallisé du plus bel effet, et d’une brique représentant Han Solo prisonnier de son caisson de carbonite. C’est beaucoup. C’est bien !
 
-![](/media/archive/861c9aa9330686a6b296e4d3.jpg)
+![](/media/archive/2007/861c9aa9330686a6b296e4d3.webp)
 
 **Les minifigs**
 
 Je ne m’éterniserai par sur le montage. Il est rapide, trop rapide, comme toujours :). L’essentiel de la structure du vaisseau est composé de méta pièces. Notez que les coloris employés sont peu courants dans la représentation traditionnelle des vaisseaux spatiaux ! J’apprécie toutefois cette touche d’exotisme assez harmonieuse.
 
-![](/media/archive/318d2cb36d8389bb88bf6b5e.jpg)
+![](/media/archive/2007/318d2cb36d8389bb88bf6b5e.webp)
 
 **En cours de montage n°1**
 
 Le dessous de l’engin a été particulièrement soigné. La raison en est simple : le Slave est un vaisseau à inclinaison variable ; ce dessous deviendra en vol un arrière...
 
-![](/media/archive/b7ad3a2e75e536d4cf09ab9c.jpg)
+![](/media/archive/2007/b7ad3a2e75e536d4cf09ab9c.webp)
 
 **En cours de montage n°2**
 
-![](/media/archive/d1e7efd8e3bd845fe6447918.jpg)
+![](/media/archive/2007/d1e7efd8e3bd845fe6447918.webp)
 
 **Le modèle achevé**
 
@@ -56,17 +56,17 @@ Le dessous de l’engin a été particulièrement soigné. La raison en est simp
 
 Oui ! Et bougrement bien.
 
-![](/media/archive/eac13bce651bb1878bf04dcd.jpg)
+![](/media/archive/2007/eac13bce651bb1878bf04dcd.webp)
 
 **Le slave, ça vole comme ça !**
 
 C’est là toute son originalité : un vol à inclinaison variable. Posé sur sa semelle de fer à repasser, il bascule progressivement à la verticale. Subtil raffinement, le siège du pilote suit l’inclinaison qui est imprimée aux ailettes stabilisatrices en fonction des différentes phases de vol, pour une visibilité totale depuis le poste de pilotage !
 
-![](/media/archive/2a4f7b1243dbcdf10d553cff.jpg)
+![](/media/archive/2007/2a4f7b1243dbcdf10d553cff.webp)
 
 **Avant basculement...**
 
-![](/media/archive/ba4d5374cde57122f7b538ce.jpg)
+![](/media/archive/2007/ba4d5374cde57122f7b538ce.webp)
 
 **... Après !**
 
@@ -74,7 +74,7 @@ Si le modèle ne paie pas de mine à première vue, ses entrailles regorgent de 
 
 Des mécanismes simples mais bien pensés :
 
-![](/media/archive/9e23e3ded28e34248b3302a3.jpg)
+![](/media/archive/2007/9e23e3ded28e34248b3302a3.webp)
 
 **Détail d’un mécanisme**
 
@@ -86,27 +86,27 @@ Laissons parler les photos...
 
 Des canons rotatifs, des leviers de manoeuvres et de déclenchements : du beau travail !
 
-![](/media/archive/5d5ca19c1511d7d3f8cfe709.jpg)
+![](/media/archive/2007/5d5ca19c1511d7d3f8cfe709.webp)
 
 **Un vaisseau bourré de fonctionnalités !**
 
-![](/media/archive/06a160056d8fe29919d7042a.jpg)
+![](/media/archive/2007/06a160056d8fe29919d7042a.webp)
 
 **Oeil au beurre noir en perspective !**
 
-![](/media/archive/1b7818a971858596b976c3cb.jpg)
+![](/media/archive/2007/1b7818a971858596b976c3cb.webp)
 
 **La trappe de bombardement...**
 
-![](/media/archive/9088b56539509b5022b46386.jpg)
+![](/media/archive/2007/9088b56539509b5022b46386.webp)
 
 **... Boom !**
 
-![](/media/archive/7c7f68b77eaeae50214bc95b.jpg)
+![](/media/archive/2007/7c7f68b77eaeae50214bc95b.webp)
 
 **La soute qui abrite Han Solo carbonité !**
 
-![](/media/archive/21308346b807f061ff83c6f8.jpg)
+![](/media/archive/2007/21308346b807f061ff83c6f8.webp)
 
 **Episode VII : Slave 1 contre Supergliss 40 !**
 

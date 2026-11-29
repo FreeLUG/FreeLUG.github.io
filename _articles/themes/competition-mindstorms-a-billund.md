@@ -13,7 +13,7 @@ source_url: "https://www.freelug.org/spip.php?article335"
 Ci-dessous la traduction du [message envoyé par Jan](http://news.lugnet.com/lego/?n=2742)  
 , représentant LEGO pour les fans en Europe. Nous l’avons rencontré à LW.
 
-[![](/media/archive/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Invitation_AFOL_Mindstorms_tournament.pdf "PDF - 55.3 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Invitation_AFOL_Mindstorms_tournament.pdf "PDF - 55.3 kio")
 
 **Invitation AFOL Mindstorms tournament**
 

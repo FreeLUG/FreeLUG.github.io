@@ -35,13 +35,13 @@ Le concours était divisé en deux catégories, adultes et enfants. Les huit enf
 
 Côté adulte, le jury a du départager les 30 participants. La moto de Pierre a remporté le concours.
 
-![](/media/archive/4d048a3973c71cad982e77d4.jpg)
+![](/media/archive/2008/4d048a3973c71cad982e77d4.webp)
 
 ## Concours de Sumo
 
 Une autre activité du week-end qui s’est déroulée autour du déjeuner du dimanche fut le concours sumo. Depuis 2003, nous n’avions pas organisé de concours de sumo. L’arrivée du NXT et du nouveau système Power Functions ont relancé l’activité, et cette année il y a eu six participants en catégories sumo autonome (avec 8 sumos) et huit participants en catégorie sumo téléguidé.
 
-![](/media/archive/761e7a6329fb7100e1261952.jpg)
+![](/media/archive/2008/761e7a6329fb7100e1261952.webp)
 
 **Catégorie sumo autonome**
 
@@ -59,21 +59,21 @@ Les briques LEGO en plastique n’étaient pas les seules bienvenues : nous avi
 
 Les yeux et papilles se sont régalés !
 
-![](/media/archive/8ff7a3c282a97126eeb917e4.jpg)
+![](/media/archive/2008/8ff7a3c282a97126eeb917e4.webp)
 
 ## Présentation Power Functions
 
 Dimanche après-midi, Philo et Didier E ont fait un petit atelier présentation du système Power Functions et présentaient notamment les nouvelles lumières. Le thème des trains Power Functions a également été abordé, et quelques réponses ont été apportées sur les "linear actuator", ces nouveaux éléments Technic à venir au second semestre 2008.
 
-![](/media/archive/5b5c4fb04c549cb725ec3cea.jpg)
+![](/media/archive/2008/5b5c4fb04c549cb725ec3cea.webp)
 
-![](/media/archive/3029886822fbe6ef0d3a7425.jpg)
+![](/media/archive/2008/3029886822fbe6ef0d3a7425.webp)
 
 ## Virée au PicWic
 
 Comme chaque année, le dimanche matin est l’occasion de se rendre en groupe au Pic-Wic de Sainte-Geneviève, partenaire FreeLUG.
 
-![](/media/archive/fdec729acd7903839e4e6569.jpg)
+![](/media/archive/2008/fdec729acd7903839e4e6569.webp)
 
 Encore une occasion pour nous de vider littéralement le rayon :)
 
@@ -81,17 +81,17 @@ Encore une occasion pour nous de vider littéralement le rayon :)
 
 Le passage au Pic-Wic suscita l’envie d’organiser un draft. La boîte choisie fut le [battle pack StarWars 7667](http://guide.lugnet.com/set/7667)
 
-![](/media/archive/bd69cd25f33a319630c6c5e3.jpg)
+![](/media/archive/2008/bd69cd25f33a319630c6c5e3.webp)
 
 ## Autres activités
 
 Bien sûr, à côté de tout cela, la rencontre de l’AG, c’est aussi de nombreuses discussions, des échanges de briques ou encore la construction de quelques boîtes fraîchement achetées.
 
-![](/media/archive/084ab46d848490e524d72f82.jpg)
+![](/media/archive/2008/084ab46d848490e524d72f82.webp)
 
 Enfin, il ne faut non plus oublier qu’une telle rencontre, c’est un peu d’organisation, et que ça nécessite quelques tâches, notamment celle du nettoyage...
 
-![](/media/archive/5979938ecdff28476fb71aa7.jpg)
+![](/media/archive/2008/5979938ecdff28476fb71aa7.webp)
 
 ## Le mot de Phil-C
 
@@ -114,7 +114,7 @@ Merci à tous pour ce week-end et rendez-vous en juin pour Fana’briques !
 
 ## Galeries de photos
 
-![](/media/archive/308ee2bdf185829da5baabf0.jpg)
+![](/media/archive/2008/308ee2bdf185829da5baabf0.webp)
 
 Galerie de photos :  
 **–** [FreeLUG](http://photos.freelug.org/main.php/v/FreeLUG/Evennements/AG_2008/)  

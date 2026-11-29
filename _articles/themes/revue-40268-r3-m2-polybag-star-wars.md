@@ -17,27 +17,27 @@ R3-M2 est un droïde astromech de l’alliance rebelle. Il apparaît dans le fil
 
 Ce polybag est atypique à plus d’un titre, puisqu’il propose le droïde sur un socle, avec une petite carte en plastique en fond, et un pin technic sur le côté, laissant suggérer une déclinaison avec d’autres personnages.
 
-[![](/media/archive/59c991aa82c57248567fb4f0.jpg)](https://www.freelug.org/IMG/jpg/DSC00040_Snapseed.jpg)
+[![](/media/archive/2017/59c991aa82c57248567fb4f0.webp)](https://www.freelug.org/IMG/jpg/DSC00040_Snapseed.jpg)
 
 Livrée Rogue One pour ce polybag en plastique différent des polybags traditionnels.
 
-[![](/media/archive/23e09924636db6909799c6a7.jpg)](https://www.freelug.org/IMG/jpg/DSC00041_Snapseed.jpg)
+[![](/media/archive/2017/23e09924636db6909799c6a7.webp)](https://www.freelug.org/IMG/jpg/DSC00041_Snapseed.jpg)
 
 Les pièces qui composent le droïde et son socle sont présentées dans un sachet, à part de la notice de construction, de la plaque de fond et d’un sticker.
 
-[![](/media/archive/b52104539f5b599619a394a6.jpg)](https://www.freelug.org/IMG/jpg/DSC00042_Snapseed.jpg)
+[![](/media/archive/2017/b52104539f5b599619a394a6.webp)](https://www.freelug.org/IMG/jpg/DSC00042_Snapseed.jpg)
 
 4 pièces pour le droïde, dont un très beau dôme en trans-black sérigraphié. Le corps du droïde bénéficie lui aussi d’une impression fine et détaillée.
 
-[![](/media/archive/ca0cfd47be0252a2396a9ffb.jpg)](https://www.freelug.org/IMG/jpg/DSC00043_Snapseed.jpg)
+[![](/media/archive/2017/ca0cfd47be0252a2396a9ffb.webp)](https://www.freelug.org/IMG/jpg/DSC00043_Snapseed.jpg)
 
 La plaque de fond, un décor de base rebelle, avec les logos LEGO® et Star Wars.
 
-[![](/media/archive/78c4d269a9551ff1ad219bbf.jpg)](https://www.freelug.org/IMG/jpg/DSC00044_Snapseed.jpg)
+[![](/media/archive/2017/78c4d269a9551ff1ad219bbf.webp)](https://www.freelug.org/IMG/jpg/DSC00044_Snapseed.jpg)
 
 C’est vite construit, la plaque tient grâce à deux petits axes technic rouge 2L, et est suffisamment rigide pour tenir bien droit.
 
-[![](/media/archive/6d04c86e3802449c82f106ee.jpg)](https://www.freelug.org/IMG/jpg/DSC00045_Snapseed.jpg)
+[![](/media/archive/2017/6d04c86e3802449c82f106ee.webp)](https://www.freelug.org/IMG/jpg/DSC00045_Snapseed.jpg)
 
 **Conclusion.** L’ensemble est plutôt anecdotique et ne vaut que par la promesse d’une série future que l’on pourra assembler. Qui seront les personnages des futurs polybags ? Tout le monde y va de ses souhaits et espoirs sur la toile.
 

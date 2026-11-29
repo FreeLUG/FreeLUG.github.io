@@ -16,7 +16,7 @@ De nouveau invitée pour présenter quelques nouveautés aux clients de notre po
 
 J’entretiens depuis déjà plusieurs années des rapports étroits avec le personnel du [PicWic de Sainte-Geneviève des Bois](/articles/picwic-sainte-genevieve-des-bois-partenaire-freelug/), qui outre le fait de nous accueillir de façon traditionnelle, maintenant, le dimanche matin de nos assemblées générales, nous accueille également amicalement dans le cadre de petites expositions ponctuelles.
 
-![](/media/archive/339b93f2db36a7da9c4f1260.jpg)
+![](/media/archive/2007/339b93f2db36a7da9c4f1260.webp)
 
 **Vue générale du Layout**
 
@@ -26,13 +26,13 @@ Adeline a maintenant succédé à Sébastien à la tête du rayon LEGO, mais Sé
 
 Après [Kultima](/articles/1er-salon-kultima-novembre-2007/) et avant la Ville du Bois, c’est mon "layout Castle" qui a servi de support à cette exposition.
 
-![](/media/archive/75a0378076a281f7b2135695.jpg)
+![](/media/archive/2007/75a0378076a281f7b2135695.webp)
 
 **Vue rapprochée**
 
 J’avais également apporté le [Bulldozer 8275](/articles/le-bulldozer-8275-selon-la-societe-lego/) que j’ai pu laisser manoeuvrer dans les mains de quelques visiteurs plus ou moins jeunes.
 
-![](/media/archive/53036af38b95161bb9ce3b96.jpg)
+![](/media/archive/2007/53036af38b95161bb9ce3b96.webp)
 
 **Le Bulldozer 8275**
 

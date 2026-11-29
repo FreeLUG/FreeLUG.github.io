@@ -18,20 +18,20 @@ Donc, à peine sortie des presses, j’ai acheté les 4 derniers mini racer, cuv
 
 A chaque année, la couvercle des boites sa couleur : c’est citron vert en 2011.
 
-![](/media/archive/24a11ae4a37815ee3c20dc83.jpg)
+![](/media/archive/2011/24a11ae4a37815ee3c20dc83.webp)
 
 Après ouverture des boites, premier changement : il n’y a plus de petit sachet pour les pièces qui sont directement en vrac dans la boite avec la notice et la (mini) planche d’autocollants. Oui, jamais de pièces sérigraphiées dans cette série à prix d’appel.
 
-![](/media/archive/f821ce252207dad95d08114e.jpg)
+![](/media/archive/2011/f821ce252207dad95d08114e.webp)
 
 Vite, je me lance dans le montage. Pour faire plus riche, je dis que je commence par faire tous les ’châssis’.  
 Pas de nouvelles pièces surprises.
 
-![](/media/archive/d5a6db673b2a3377745f5f9f.jpg)
+![](/media/archive/2011/d5a6db673b2a3377745f5f9f.webp)
 
 Encore quelques pièces sur chaque châssis et voila la carrosserie terminée.
 
-![](/media/archive/4907d2c71df1276f7db1a107.jpg)
+![](/media/archive/2011/4907d2c71df1276f7db1a107.webp)
 
 Là on commence à mieux voir : alors comme ’d’hab’, il y a la voiture de course, le 4X4, la police et le super turbo vitaminé lemon.
 
@@ -39,7 +39,7 @@ Et aussi quelques petites pièces en plus.
 
 Reste le plus précis à faire, mettre tous les autocollants qui vont réellement habiller ces quatre voitures pour pouvoir les sortir décemment en public.
 
-![](/media/archive/15ed23584424ead59b06e1ac.jpg)
+![](/media/archive/2011/15ed23584424ead59b06e1ac.webp)
 
 En final, quatre nouveaux modèles tout à fait dans la ligné de la série. Pas de nouvelles ’minimétapièce’ (c’est un nouveau concept uniquement accessible aux fans des miniracer).
 

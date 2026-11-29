@@ -18,13 +18,13 @@ Bien qu’il y ait de nombreux lieux dans les livres, c’est bien sûr le chât
 
 La traditionnelle photo de la boîte avant l’ouverture :
 
-![](/media/archive/430aad41bd533fc53ea2e0ad.jpg)
+![](/media/archive/2010/430aad41bd533fc53ea2e0ad.webp)
 
 **Boite**
 
 Face avant
 
-![](/media/archive/053ef3535032c96cd94cd5fd.jpg)
+![](/media/archive/2010/053ef3535032c96cd94cd5fd.webp)
 
 **Boite\_2**
 
@@ -34,13 +34,13 @@ La boîte est bien remplie et compte pas moins de 10 sachets + 3 pièces, suivis
 
 Le contenu :
 
-![](/media/archive/603cf273027bb72a12988c82.jpg)
+![](/media/archive/2010/603cf273027bb72a12988c82.webp)
 
 **Contenu**
 
 Contenu
 
-![](/media/archive/ed08a790eedd234bbb6db13b.jpg)
+![](/media/archive/2010/ed08a790eedd234bbb6db13b.webp)
 
 **Contenu\_2**
 
@@ -48,13 +48,13 @@ Notices + Autocollants
 
 Le montage, 10 sachets, 9 étapes, pas beaucoup de pièces par sachets, ce qui montre un effort pour que les plus jeunes puissent monter le modèle sans trop de difficultés.
 
-![](/media/archive/9dd29393f3cef2201c23ac37.jpg)
+![](/media/archive/2010/9dd29393f3cef2201c23ac37.webp)
 
 **Château monté**
 
 Les personnages :
 
-![](/media/archive/2ed9139b1f2f0a37e8e3e6a3.jpg)
+![](/media/archive/2010/2ed9139b1f2f0a37e8e3e6a3.webp)
 
 **Minifigs**
 
@@ -62,13 +62,13 @@ Seuls les moldus ne voient pas Harry sur la photo !
 
 Je vous laisse le soin d’admirer Harry avec sa cape d’invisibilité !
 
-![](/media/archive/693a501f0f3d0c6c2c187fbf.jpg)
+![](/media/archive/2010/693a501f0f3d0c6c2c187fbf.webp)
 
 **Grande salle**
 
 La grande salle avec bien sûr toujours des plats et desserts exceptionnels !
 
-![](/media/archive/c43415ac228f6ea2242bfdbe.jpg)
+![](/media/archive/2010/c43415ac228f6ea2242bfdbe.webp)
 
 **Salle sur demande + Salles communes Griffondor et Serpentard**
 
@@ -76,13 +76,13 @@ La salle sur demande avec l’armoire à disparaître utilisée par Drago et les
 Et oui, fait important, contrairement à ce qu’indique Bricklink , c’est l’épisode 5 + 6 qui est représenté.  
 Ainsi que les 2 salles communes Griffondor et Serpentard.
 
-![](/media/archive/0655c315a3839f4118f605b7.jpg)
+![](/media/archive/2010/0655c315a3839f4118f605b7.webp)
 
 **Bureau du directeur**
 
 Le bureau du directeur.
 
-![](/media/archive/d1b19c7ea06ae7077857980d.jpg)
+![](/media/archive/2010/d1b19c7ea06ae7077857980d.webp)
 
 **Chouettes**
 

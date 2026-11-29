@@ -20,7 +20,7 @@ Dès le montage fait, j’ai eu envie de le modifier.
 
 Pour commencer, j’ai jumelé les essieux.
 
-![](/media/archive/9436216797ade785150d0fea.jpg)
+![](/media/archive/2013/9436216797ade785150d0fea.webp)
 
 Les premières constatations :  
 **–** Il gagne en gueule ;  
@@ -56,17 +56,17 @@ C’est l’essieu le plus compliqué car en plus d’assurer la motricité, il 
 
 Les photos de l’essieu d’origine.
 
-![](/media/archive/01a3b34adbe6842db9e7ecf4.jpg)
+![](/media/archive/2013/01a3b34adbe6842db9e7ecf4.webp)
 
-![](/media/archive/2fec02447d9957f305544266.jpg)
+![](/media/archive/2013/2fec02447d9957f305544266.webp)
 
 Les photos du nouvel essieu.
 
-![](/media/archive/cff8447d02b746836f8c5792.jpg)
+![](/media/archive/2013/cff8447d02b746836f8c5792.webp)
 
-![](/media/archive/042ed68d8b5340496b4e92db.jpg)
+![](/media/archive/2013/042ed68d8b5340496b4e92db.webp)
 
-![](/media/archive/649c8b708e82fe50e9ed8a96.jpg)
+![](/media/archive/2013/649c8b708e82fe50e9ed8a96.webp)
 
 Les remarques :  
 **–** L’ensemble est beaucoup plus gros que sur le 9398. Ce qui se traduit par 2 tenons de plus en largeur et 1 de plus en hauteur au niveau des accroches de suspension.  
@@ -78,9 +78,9 @@ Les remarques :
 
 Cet essieu bien que plus simple que le précédent a la particularité d’intégrer un arbre intermédiaire sur la direction. Cet arbre a pour rôle de remettre dans le bon sens la commande de direction (inversée dans l’essieu central), augmenter le déplacement de façon à rattraper les jeux.
 
-![](/media/archive/aaf810c232d6c23e6c3f01d7.jpg)
+![](/media/archive/2013/aaf810c232d6c23e6c3f01d7.webp)
 
-![](/media/archive/4b4f19f9cc347eb585be8e92.jpg)
+![](/media/archive/2013/4b4f19f9cc347eb585be8e92.webp)
 
 Les remarques :  
 **–** Comme sur l’essieu central : c’est gros et les roues sont dans l’axe du différentiel.  
@@ -90,9 +90,9 @@ Les remarques :
 
 Après la réalisation des 2 autres essieux, celui-ci ne présente aucune difficulté majeure.
 
-![](/media/archive/e04b26d317090f741917e69c.jpg)
+![](/media/archive/2013/e04b26d317090f741917e69c.webp)
 
-![](/media/archive/1d2b1c924f11a8aef801384f.jpg)
+![](/media/archive/2013/1d2b1c924f11a8aef801384f.webp)
 
 Les remarques :  
 **–** Comme sur les 2 autres essieux : c’est gros et les roues sont dans l’axe du différentiel.
@@ -101,9 +101,9 @@ Les remarques :
 
 Cette étape qui ne paraît pas compliquée a demandé pas mal de travail.
 
-![](/media/archive/f043cc98fc91d309dd1dbdb4.jpg)
+![](/media/archive/2013/f043cc98fc91d309dd1dbdb4.webp)
 
-![](/media/archive/52aba929a6a1c74bfc5fc1fc.jpg)
+![](/media/archive/2013/52aba929a6a1c74bfc5fc1fc.webp)
 
 Au début cela paraît simple : juste remonter et élargir les accroches de suspension puis rallonger le châssis. Sauf que pour d’obscures raisons de puissance électrique, il faut aussi intégrer un deuxième récepteur IR (facile) et rajouter un deuxième boitier pile (ouille et pas que pour le volume). Il a aussi fallu rigidifier la partie arrière, ce qui n’est pas forcement évident vue la géométrie trapézoïdale du châssis. Mais en LEGO, un peu de temps et quelques opérations de montage-démontage viennent à bout de tous les maux.
 
@@ -111,9 +111,9 @@ Au début cela paraît simple : juste remonter et élargir les accroches de sus
 
 Dans un premier temps je ne souhaitais pas me casser les pieds à créer un nouveau look. J’ai donc juste réadapté la carrosserie existante. Opération presque simple.
 
-![](/media/archive/a2ec93546aeaaa1455b356ed.jpg)
+![](/media/archive/2013/a2ec93546aeaaa1455b356ed.webp)
 
-![](/media/archive/1ae3c1c5faf7594ad3894d24.jpg)
+![](/media/archive/2013/1ae3c1c5faf7594ad3894d24.webp)
 
 Les points particuliers :  
 **–** Sur le modèle de base les poutres avant passent juste sur les supports de suspensions. Donc avec les modifications du châssis, il a fallu démonter tout l’avant pour les déplacer.  
@@ -124,11 +124,11 @@ Les points particuliers :
 Ce n’est pas une étape en soit mais je sais que vous l’attendez depuis le début de l’article.  
 Voici donc les photos d’ensemble du modèle.
 
-![](/media/archive/4f4002540f29d145a6e076a6.jpg)
+![](/media/archive/2013/4f4002540f29d145a6e076a6.webp)
 
-![](/media/archive/292c1b2a910f5ff4a1fbd5ec.jpg)
+![](/media/archive/2013/292c1b2a910f5ff4a1fbd5ec.webp)
 
-![](/media/archive/292c1b2a910f5ff4a1fbd5ec.jpg)
+![](/media/archive/2013/292c1b2a910f5ff4a1fbd5ec.webp)
 
 ## 8° étape : Le but est il atteint ?
 
@@ -139,9 +139,9 @@ Souvenez-vous des raisons de cette modification :
 
 Voici quelques éléments pour juger.
 
-![](/media/archive/03fdbc98796ba50e4fc6d04f.jpg)
+![](/media/archive/2013/03fdbc98796ba50e4fc6d04f.webp)
 
-![](/media/archive/4019ce2ab8681f4ce2057d5f.jpg)
+![](/media/archive/2013/4019ce2ab8681f4ce2057d5f.webp)
 
 Les caractéristiques des 2 modèles :
 

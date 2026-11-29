@@ -15,7 +15,7 @@ source_url: "https://www.freelug.org/spip.php?article1181"
 
 Depuis que la boutique 1001bricks a cessé de vendre le BrickJournal, il était devenu difficile d’acquérir le magazine BrickJournal en version papier. L’association a alors effectué une commande groupée des derniers numéros du magazine pour satisfaire à la demande de ses adhérents qui voulaient compléter leur collection.
 
-![](/media/archive/1a0abcc2e89820021a7a17cc.jpg)
+![](/media/archive/2010/1a0abcc2e89820021a7a17cc.webp)
 
 Le [BrickJournal](http://www.brickjournal.com/) est une revue éditée par un passionnée de la brique LEGO, Joe Meno. A ses débuts, elle était disponible en version téléchargeable sur son site. Lors de son passage en édition imprimée aux Etats-Unis, Sylvain (1001 bricks) s’est chargé de sa distribution dans les autres pays. Mais cela lui donnait trop de travail, par rapport à son entreprise de vente de pièces détachée LEGO dont la taille est encore grandissante.
 
@@ -27,7 +27,7 @@ Après un premier sondage, il est apparu que nous pouvions commander les numéro
 
 Sylvain connaissant bien l’éditeur s’est chargé de tout commander aux Etats-Unis. Enfin, après un agréable voyage dans le Sud, j’ai pu à mon tour récupérer les colis et me charger de la distribution.
 
-![](/media/archive/283bb36da8b322827f1bdb65.jpg)
+![](/media/archive/2010/283bb36da8b322827f1bdb65.webp)
 
 **4 cartons pour cette commande**
 

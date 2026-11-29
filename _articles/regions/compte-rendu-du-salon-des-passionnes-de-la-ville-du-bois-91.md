@@ -26,7 +26,7 @@ Nous étions néanmoins la plus forte représentation, avec 5 passionnés qui on
 
 En plus en arrivant fièrement avec nos beaux T-shirts FreeLUG ([pour les conditions de vente](mailto:tresoriers@freelug.org)), nous l’avons, d’entrée, joué très professionnelle.
 
-![](/media/archive/c4ff902adae7952b9907dade.jpg)
+![](/media/archive/2003/c4ff902adae7952b9907dade.webp)
 
 **L’équipe FreeLUG**
 
@@ -34,7 +34,7 @@ Quelques petites heures après, nous avions une préparation de Betton dans les 
 
 Denis s’est retiré sous sa grande bâche noire pour monter en secret son petit cabanon où à grand renfort d’effets sonores et lumineux, il nous a concocté un petit univers Halloween effrayant à souhait. Les courageux qui ont osé franchir la porte, ont quand même été récompensé par un petit bonbon.
 
-![](/media/archive/fd896536817fae6f34bb12d4.jpg)
+![](/media/archive/2003/fd896536817fae6f34bb12d4.webp)
 
 **HalLEGOween**
 
@@ -42,7 +42,7 @@ FreeLUG ne recule devant aucun sacrifice quand il s’agit de faire plaisir à s
 
 D’ailleurs, comme le mot d’ordre des organisateurs était de faire partager nos passions auprès des visiteurs, nous avions également mis à disposition des "enfants" quelques briques en vrac afin qu’ils puissent venir s’amuser avec nous.
 
-![](/media/archive/f902b91b3e5d6ce827e62c9c.jpg)
+![](/media/archive/2003/f902b91b3e5d6ce827e62c9c.webp)
 
 **Le coin des constructeurs**
 
@@ -60,6 +60,6 @@ Même le journaliste du journal régional qui est passé nous interviewer, nous 
 
 Denis avait également organisé un petit concours où il s’agissait de deviner le nombre de pièces d’un modèle exposé. C’est Solène, 12 ans, qui a donné le nombre le plus proche par défaut de 180 pièces (pour 186) et qui remporte donc le petit buggy technique.
 
-![](/media/archive/29642194a03b39df537aec01.jpg)
+![](/media/archive/2003/29642194a03b39df537aec01.webp)
 
 **Denis lors de la remise du prix à Solène**

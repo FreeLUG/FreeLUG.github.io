@@ -15,7 +15,7 @@ Les petites boîtes ayant été testées, montons en régime avec les boîtes mo
 
 Autant vous le dire tout de suite, je n’étais pas très attiré par cette boîte, car je trouvais l’espèce de pyramide marron/grise plutôt hideuse. D’autant qu’à part une crotte de dinosaure, je ne voyais pas très bien ce que c’était censé représenter.
 
-![](/media/archive/6adf94733a95c6d4bb97876c.jpg)
+![](/media/archive/2009/6adf94733a95c6d4bb97876c.webp)
 
 **Mais qu’est-ce que c’est que ce truc ?**
 
@@ -23,13 +23,13 @@ En lisant les règles, on apprend qu’il s’agit d’un volcan surmonté d’u
 
 A l’ouverture de la boîte, cette fois-ci pas de grande surprise si ce n’est le petit sachet qui contient un nombre impressionnant de tiles 1x1.
 
-![](/media/archive/128fae412ada9d84f9cc92a1.jpg)
+![](/media/archive/2009/128fae412ada9d84f9cc92a1.webp)
 
 **Ouverture de la boîte**
 
 Comme à son habitude, ma fille attaque le montage du volcan, et là je dois dire que c’est plutôt désastreux. Au lieu d’utiliser des grandes briques de 2x10 ou 2x8, les designers ont utilisé des briques plus modestes à emboîter en décalé ; autant dire que ce n’est pas vraiment solide et ma fille m’a finalement laissé monter la base.
 
-![](/media/archive/a368ad80e867435bb155fd6e.jpg)
+![](/media/archive/2009/a368ad80e867435bb155fd6e.webp)
 
 **Construction du volcan**
 
@@ -39,13 +39,13 @@ Tant bien que mal, on arrive à la fin du montage, et je dois dire que le dragon
 
 Avant de commencer à vous détailler les règles, voici une photo de famille des chevaliers qui vont se lancer à l’escalade de ce volcan. Vous noterez que la sérigraphie est différente de ceux de la boîte Minotaurus. Combien de mini-minifig différentes TLC a-t-elle produit ? Sont-ils tous différents dans toutes les boîtes ? Nous le verrons au fur et à mesure que j’ouvrirai les boîtes...
 
-![](/media/archive/3be6216f3f862aaed619b9ea.jpg)
+![](/media/archive/2009/3be6216f3f862aaed619b9ea.webp)
 
 **Les chevaliers du volcan carré...**
 
 Qu’en est-il du jeu maintenant ? Et bien c’est une très belle surprise ! Dans Lava Dragon, on construit le dé au fur et à mesure que la partie se déroule. Du coup, la configuration du dé est différente à chaque partie. Cette construction de dé m’a fait pensé à un jeu de cartes de société qui s’appelle [Dominion](http://en.wikipedia.org/wiki/Dominion_\(game\)), où les joueurs construisent leur propre pile de cartes au cours du jeu. Dominion est célèbre pour le plaisir qu’il procure aux joueurs de choisir leur probabilité de gagner.
 
-![](/media/archive/4034abf3b022a264ddd7b0ee.jpg)
+![](/media/archive/2009/4034abf3b022a264ddd7b0ee.webp)
 
 **Modification du dé**
 
@@ -53,7 +53,7 @@ Au début d’une partie de Lava Dragon, les joueurs placent devant eux toutes l
 
 Lorsqu’ils lancent le dé, s’il reste une place libre sur la face du dé qui sort, ils peuvent placer une de leur tile. Ensuite les joueurs déplacent leur pion du nombre de tiles de leur couleur visible sur la face du dé qui est sortie. Certaines faces peuvent devenir très avantageuses pour un joueur, par exemple dans cette partie, le joueur blanc a pu placer 3 tiles blanches et pouvait donc se déplacer de 3 tenons à chaque fois que le dé s’arrêtait sur cette face :
 
-![](/media/archive/60045488867c3767a3947322.jpg)
+![](/media/archive/2009/60045488867c3767a3947322.webp)
 
 **Trois tiles blanche sur la même face !**
 

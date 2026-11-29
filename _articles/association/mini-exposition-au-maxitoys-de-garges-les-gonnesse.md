@@ -19,7 +19,7 @@ Manu a présenté deux de ses plates-formes Exo-Force, l’AT-ST UCS Star Wars e
 
 De mon côté, j’ai réalisé un petit diorama 32x32 représentant une scène de bataille StarWars pour mettre en avant les deux sets [Battle Pack 7654 et 7655](http://guide.lugnet.com/set/?q=7654%2C7655). J’ai également réalisé une petite chasse de Tie Fighters derrière le X-Wing de Luc.
 
-![](/media/archive/63fc600911cf226f2d5c3547.jpg)
+![](/media/archive/2007/63fc600911cf226f2d5c3547.webp)
 
 Philo est passé dans la matinée et nous a laissé sa grue Power Function pour la journée. Avec son bull et celui de Manu, une démonstration de ces engins réussis a pu être faite.
 

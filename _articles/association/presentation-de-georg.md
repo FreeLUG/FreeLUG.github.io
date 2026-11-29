@@ -21,17 +21,17 @@ Avec tout de même des pauses car très chers, puis une grande pause de 2005 à 
 Puis depuis que j’ai mon espace perso pour ma passion, je m’y suis remis comme le montre ces quelques photos :  
 de ma collection :
 
-[![](/media/archive/7c8c823fc8d8d4321c2d4338.jpg)](https://www.freelug.org/IMG/jpg/IMAG0088.jpg)
+[![](/media/archive/2012/7c8c823fc8d8d4321c2d4338.webp)](https://www.freelug.org/IMG/jpg/IMAG0088.jpg)
 
 **Starwars et autres**
 
-[![](/media/archive/ad2e48187b81b0ac3bf237fd.jpg)](https://www.freelug.org/IMG/jpg/IMAG0089.jpg)
+[![](/media/archive/2012/ad2e48187b81b0ac3bf237fd.webp)](https://www.freelug.org/IMG/jpg/IMAG0089.jpg)
 
 **Star wars**
 
 Quelques scènes et objets Star Wars dans vitrines accrochés au mur de l’escalier
 
-[![](/media/archive/57a414aeadcb805cbc3d62d4.jpg)](https://www.freelug.org/IMG/jpg/IMAG0087.jpg)
+[![](/media/archive/2012/57a414aeadcb805cbc3d62d4.webp)](https://www.freelug.org/IMG/jpg/IMAG0087.jpg)
 
 **Architecture**
 
@@ -39,19 +39,19 @@ Collection architecture
 
 puis mon espace perso :
 
-[![](/media/archive/a71b83faf792b6ac24095546.jpg)](https://www.freelug.org/IMG/jpg/IMAG0091.jpg)
+[![](/media/archive/2012/a71b83faf792b6ac24095546.webp)](https://www.freelug.org/IMG/jpg/IMAG0091.jpg)
 
 **Entrée espace lego**
 
 Pirates des caraibes et toy story
 
-[![](/media/archive/e67204a0613efc96596bdc1d.jpg)](https://www.freelug.org/IMG/jpg/IMAG0092.jpg)
+[![](/media/archive/2012/e67204a0613efc96596bdc1d.webp)](https://www.freelug.org/IMG/jpg/IMAG0092.jpg)
 
 **espace lego**
 
 diaorama, ...
 
-[![](/media/archive/a3644a754015be0fdaa97600.jpg)](https://www.freelug.org/IMG/jpg/IMAG0093.jpg)
+[![](/media/archive/2012/a3644a754015be0fdaa97600.webp)](https://www.freelug.org/IMG/jpg/IMAG0093.jpg)
 
 **Espace de travail**
 
@@ -59,13 +59,13 @@ Collection divers, technics etc
 
 réalisation en cours d’un diorama Cityville :
 
-[![](/media/archive/c56750dfb8e1133d721fa961.jpg)](https://www.freelug.org/IMG/jpg/IMAG0094.jpg)
+[![](/media/archive/2012/c56750dfb8e1133d721fa961.webp)](https://www.freelug.org/IMG/jpg/IMAG0094.jpg)
 
 **Diaorama Lego City**
 
 Village de Noel en cours d’électrification (éclairage) :
 
-[![](/media/archive/3b8efd363408605e3593fc43.jpg)](https://www.freelug.org/IMG/jpg/IMAG0086.jpg)
+[![](/media/archive/2012/3b8efd363408605e3593fc43.webp)](https://www.freelug.org/IMG/jpg/IMAG0086.jpg)
 
 **Noel**
 
@@ -73,6 +73,6 @@ Village de noel
 
 Espace travail, électricité :
 
-[![](/media/archive/86013edff5d3a43e35c4460e.jpg)](https://www.freelug.org/IMG/jpg/IMAG0095.jpg)
+[![](/media/archive/2012/86013edff5d3a43e35c4460e.webp)](https://www.freelug.org/IMG/jpg/IMAG0095.jpg)
 
 **espace elec et pièces**

@@ -18,14 +18,14 @@ Pour me faire des propostions vous pouvez m’ecrire a l’adresse suivante : [
 
 | Numero | description | photo |
 | --- | --- | --- |
-| x189c01 | Mini cylindre Pneumatic | ![](/media/archive/a29a42a38301af22932555cc.jpg) |
-| 5119 | Micro Moteur | ![](/media/archive/b7ecf90a86c3831d2df95760.jpg) |
+| x189c01 | Mini cylindre Pneumatic | ![](/media/archive/2003/a29a42a38301af22932555cc.webp) |
+| 5119 | Micro Moteur | ![](/media/archive/2003/b7ecf90a86c3831d2df95760.webp) |
 
 ## Sets Recherchés}}
 
 | Numero | description | photo |
 | --- | --- | --- |
-| 8443 | Pneumatic Log Loader / Pneumatic Logger | [![](/media/archive/a9e7d5f565418e8f3d0fb25b.jpg)](http://guide.lugnet.com/set/8443) |
+| 8443 | Pneumatic Log Loader / Pneumatic Logger | [![](/media/archive/2003/a9e7d5f565418e8f3d0fb25b.webp)](http://guide.lugnet.com/set/8443) |
 
 ## Pieces a vendre/echanger
 

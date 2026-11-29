@@ -13,7 +13,7 @@ source_url: "https://www.freelug.org/spip.php?article1981"
 
 La 10 ème édition de l’exposition française 100% LEGO à ne pas manquer. FreeLUG y participe. Venez exposer sur la LGV et jouer avec vos trains grande vitesse.
 
-![](/media/archive/d1d680e129663bcc70d65a68.jpg)
+![](/media/archive/2015/d1d680e129663bcc70d65a68.jpg)
 
 **Lieu**
 
@@ -35,7 +35,7 @@ Le thème principal de l’exposition est Le western . Même s’il est recomman
 
 La salle sera mise à disposition dès le vendredi 26 au matin (afin d’installer entre autre la LGV). Toutes les installations doivent être terminées pour l’ouverture au public le vendredi 26/06 à 18h30.
 
-![](/media/archive/f0c8a424b33f9ff86295888e.jpg)
+![](/media/archive/2015/f0c8a424b33f9ff86295888e.webp)
 
 **Exposer sur la LGV ? :**
 
@@ -83,4 +83,4 @@ N’ hésitez pas à poser vos questions si vous en avez.
 
 [Diemoz 2013 - Le Layout](http://youtu.be/TsqM8cv_cYA)
 
-![](/media/archive/da4ca509afe53aadae39481f.jpg)
+![](/media/archive/2015/da4ca509afe53aadae39481f.webp)

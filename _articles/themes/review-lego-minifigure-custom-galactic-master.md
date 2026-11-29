@@ -12,17 +12,17 @@ source_url: "https://www.freelug.org/spip.php?article2617"
 
 Aujourd’hui je vous propose la review d’une figurine custom : **Galactic Master**, custom de **Luke Skylwalker** version "_The Force Awakens_".
 
-[![](/media/archive/5d566fe3e3bf2dffb72e62f4.jpg)](https://www.freelug.org/IMG/jpg/GalacticMaster.jpg)
+[![](/media/archive/2017/5d566fe3e3bf2dffb72e62f4.webp)](https://www.freelug.org/IMG/jpg/GalacticMaster.jpg)
 
 _Phoenix_ est un créateur de custom reconnu par la communauté AFOL. Ses customs sont créés à partir de pièces officielles et sont sérigraphiées avec le même procédé que chez _LEGO_. Vous pouvez retrouver ses créations sur son site _[phoenixcustombricks.com](http://www.phoenixcustombricks.com/)_.
 
-![](/media/archive/1db0f118ba2088df36c33704.png)
+![](/media/archive/2016/1db0f118ba2088df36c33704.png)
 
 * * *
 
 La fig que je vais vous présenter est donc issue du film _Star Wars : The Force Awakens_ sorti en décembre 2015 sur les écrans de cinéma.
 
-[![](/media/archive/047636ee01359f970e046bc1.jpg)](https://www.freelug.org/IMG/jpg/SW7.jpg)
+[![](/media/archive/2017/047636ee01359f970e046bc1.webp)](https://www.freelug.org/IMG/jpg/SW7.jpg)
 
 Elle sera en vente sur le site de Phoenix dans quelques jours au prix de 65$, j’ai la chance de l’avoir reçue en avance car je l’avais précommandée il y a quelques mois déjà. Ce qui me permet de vous offrir cette review exclusive avant sa sortie officielle.
 
@@ -36,7 +36,7 @@ Elle sera en vente sur le site de Phoenix dans quelques jours au prix de 65$, j�
 > 
 > Source : _[Wikipedia](https://fr.wikipedia.org/wiki/Luke_Skywalker)_.
 
-[![](/media/archive/2e1d33f6141336a350d419e8.jpg)](https://www.freelug.org/IMG/jpg/old-luke_0f902e2f.jpg)
+[![](/media/archive/2017/2e1d33f6141336a350d419e8.webp)](https://www.freelug.org/IMG/jpg/old-luke_0f902e2f.jpg)
 
 Luke Skywalker (Mark Hamill) dans Star Wars : The Force Awakens
 
@@ -44,11 +44,11 @@ Luke Skywalker (Mark Hamill) dans Star Wars : The Force Awakens
 
 Figurine exclusive oblige, _Phoenix_ fournit sa création dans une boite en carton noire. Cela change du traditionnel sachet plastique et donne un côté qualitatif indéniable.
 
-[![](/media/archive/a1ff25e251b876d2705692e3.jpg)](https://www.freelug.org/IMG/jpg/PHOENIX_LUKE_GEEKSAREA-1.jpg)
+[![](/media/archive/2017/a1ff25e251b876d2705692e3.webp)](https://www.freelug.org/IMG/jpg/PHOENIX_LUKE_GEEKSAREA-1.jpg)
 
 A l’intérieur, la figurine est protégée dans un sachet plastique et est entourée de bourre en fibre. La cape est placée derrière la figurine.
 
-[![](/media/archive/285a0d75d15ce05a99b9240a.jpg)](https://www.freelug.org/IMG/jpg/PHOENIX_LUKE_GEEKSAREA-2.jpg)
+[![](/media/archive/2017/285a0d75d15ce05a99b9240a.webp)](https://www.freelug.org/IMG/jpg/PHOENIX_LUKE_GEEKSAREA-2.jpg)
 
 Sans être la plus originale des sérigraphies que j’ai vues (la faute au costume/tunique originale qui n’autorise pas des milliers de fioritures), elle reste néanmoins très précise et très fidèle au film (voir photo plus haut). **La réalisation quant à elle est de haute volée**.
 
@@ -56,19 +56,19 @@ C’est une quasi perfection pour la teinte de la tunique sur le pantalon, et le
 
 Le visage a le droit aux taches blanches dans la barbe et l’âge de _Luke_ est bien retranscrit. Quelques mèches blanches dans les cheveux et ça aurait été le Nirvana.
 
-[![](/media/archive/5818b9178e3adaaad273d1bf.jpg)](https://www.freelug.org/IMG/jpg/PHOENIX_LUKE_GEEKSAREA-4.jpg)
+[![](/media/archive/2017/5818b9178e3adaaad273d1bf.webp)](https://www.freelug.org/IMG/jpg/PHOENIX_LUKE_GEEKSAREA-4.jpg)
 
 Au dos on retrouve la sobriété de la face. Pas de visage alternatif de présent.
 
-[![](/media/archive/a25575d07e20d0058567c982.jpg)](https://www.freelug.org/IMG/jpg/PHOENIX_LUKE_GEEKSAREA-5.jpg)
+[![](/media/archive/2017/a25575d07e20d0058567c982.webp)](https://www.freelug.org/IMG/jpg/PHOENIX_LUKE_GEEKSAREA-5.jpg)
 
 Sur les côtés, aucune sérigraphie ne vient agrémenter ce custom. La main chromée est quant à elle superbement réalisée, le chromage est parfait.
 
-[![](/media/archive/6ad749b70fbf6959ebb4598f.jpg)](https://www.freelug.org/IMG/jpg/PHOENIX_LUKE_GEEKSAREA-3.jpg)
+[![](/media/archive/2017/6ad749b70fbf6959ebb4598f.webp)](https://www.freelug.org/IMG/jpg/PHOENIX_LUKE_GEEKSAREA-3.jpg)
 
 Gros plan sur la main chromée.
 
-[![](/media/archive/9fc842a4273b38de72e9a393.jpg)](https://www.freelug.org/IMG/jpg/PHOENIX_LUKE_GEEKSAREA-6.jpg)
+[![](/media/archive/2017/9fc842a4273b38de72e9a393.webp)](https://www.freelug.org/IMG/jpg/PHOENIX_LUKE_GEEKSAREA-6.jpg)
 
 * * *
 

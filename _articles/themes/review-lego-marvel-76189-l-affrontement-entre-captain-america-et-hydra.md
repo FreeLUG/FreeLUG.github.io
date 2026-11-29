@@ -12,40 +12,40 @@ source_url: "https://www.freelug.org/spip.php?article3124"
 
 Une boite de SuperHéros dans l’ex gamme junior, ça donne donc quoi ?
 
-[![](/media/archive/2e1bc85dfc73aa1bdeb9d62d.jpg)](https://www.freelug.org/IMG/jpg/sam_3700.jpg)
+[![](/media/archive/2021/2e1bc85dfc73aa1bdeb9d62d.webp)](https://www.freelug.org/IMG/jpg/sam_3700.jpg)
 
 Le set comprend 49 pièces avec deux personnages. Pour un prix de 9,99€ soit un rapport prix/pièces de 0,203 euros, c’est très cher diront certains. Mais est-ce vraiment une gamme pour les adultes ?  
 Une petite vue arrière donne une idée de la jouabilité du set :
 
-[![](/media/archive/acb3cc3172a27c8b3881ff9f.jpg)](https://www.freelug.org/IMG/jpg/sam_3701.jpg)
+[![](/media/archive/2021/acb3cc3172a27c8b3881ff9f.webp)](https://www.freelug.org/IMG/jpg/sam_3701.jpg)
 
 Venons au principal : le contenu de la boite :
 
-[![](/media/archive/ef77c21e091f4e38ac9625c5.jpg)](https://www.freelug.org/IMG/jpg/sam_3702.jpg)
+[![](/media/archive/2021/ef77c21e091f4e38ac9625c5.webp)](https://www.freelug.org/IMG/jpg/sam_3702.jpg)
 
 Deux personnages, Captain America et un méchant, un soldat d’Hydra
 
-[![](/media/archive/78ddd4c2e139bf6a3536b604.jpg)](https://www.freelug.org/IMG/jpg/sam_3703.jpg)
+[![](/media/archive/2021/78ddd4c2e139bf6a3536b604.webp)](https://www.freelug.org/IMG/jpg/sam_3703.jpg)
 
 Avec une grosse metapièce, la moto se monte très très vite :
 
-[![](/media/archive/10e3c2f22243df34f538ba18.jpg)](https://www.freelug.org/IMG/jpg/sam_3706.jpg)
+[![](/media/archive/2021/10e3c2f22243df34f538ba18.webp)](https://www.freelug.org/IMG/jpg/sam_3706.jpg)
 
 Petite subtilité, les jantes avec pneus :
 
-[![](/media/archive/2efd09dfa1814aef81bd1407.jpg)](https://www.freelug.org/IMG/jpg/sam_3707.jpg)
+[![](/media/archive/2021/2efd09dfa1814aef81bd1407.webp)](https://www.freelug.org/IMG/jpg/sam_3707.jpg)
 
-[![](/media/archive/efa53c3c79d51d10c662ab85.jpg)](https://www.freelug.org/IMG/jpg/sam_3708.jpg)
+[![](/media/archive/2021/efa53c3c79d51d10c662ab85.webp)](https://www.freelug.org/IMG/jpg/sam_3708.jpg)
 
-[![](/media/archive/79643f925999b7387f4c60b9.jpg)](https://www.freelug.org/IMG/jpg/sam_3710.jpg)
+[![](/media/archive/2021/79643f925999b7387f4c60b9.webp)](https://www.freelug.org/IMG/jpg/sam_3710.jpg)
 
 Passons au lance bidule, vraiment inutile :
 
-[![](/media/archive/e4d5bb43a9e3647b50d8d859.jpg)](https://www.freelug.org/IMG/jpg/sam_3711.jpg)
+[![](/media/archive/2021/e4d5bb43a9e3647b50d8d859.webp)](https://www.freelug.org/IMG/jpg/sam_3711.jpg)
 
 Voilà fini, une petite photo de famille !
 
-[![](/media/archive/cd5e34873d675eaa43e7d21d.jpg)](https://www.freelug.org/IMG/jpg/sam_3713.jpg)
+[![](/media/archive/2021/cd5e34873d675eaa43e7d21d.webp)](https://www.freelug.org/IMG/jpg/sam_3713.jpg)
 
 **Conclusion**  
 Que dire : pour adulte, ben entre un Captain et un méchant lambda, c’est peu pour les adultes que nous sommes.  

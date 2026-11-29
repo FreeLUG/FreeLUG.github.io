@@ -24,7 +24,7 @@ Non pas d’autre sachet coincé à l’intérieur, ça me paraît un peu vide c
 
 Mais ce n’est qu’une fausse impression, la boîte contient quand même 547 pièces, ce qui occupe quand même une bonne heure pour réaliser l’assemblage principal présenté sur la face avant de la boîte.
 
-![](/media/archive/8e56a7658b212ba7abf2bd69.jpg)
+![](/media/archive/2003/8e56a7658b212ba7abf2bd69.webp)
 
 **Vue générale**
 
@@ -36,13 +36,13 @@ Le montage chasse véritablement l’impression de "trop peu", que j’ai eu à 
 
 Car dans ce modèle de bateau off-shore, les pièces Technic® servent à rendre la barre fonctionnelle. Les mouvements du volant sont répercutés par un jeu de timonerie, utilisant les 4 cardans, et qui permet de transmettre les changements de direction aux deux moteurs, via la crémaillère.
 
-![](/media/archive/10d6a120bf2725b1438976ec.jpg)
+![](/media/archive/2003/10d6a120bf2725b1438976ec.webp)
 
 **Vue du dessous**
 
 L’intérieur des compartiments moteurs est détaillé à l’aide de quelques pièces de nouvelles générations, accompagnés de petits tuyaux pour l’arrivée d’essence (LEGO® préconise Octan !).
 
-![](/media/archive/7fd98ba64eba28e5cca76565.jpg)
+![](/media/archive/2003/7fd98ba64eba28e5cca76565.webp)
 
 **Détail des moteurs**
 
@@ -52,7 +52,7 @@ En final, on obtient un beau bolide de 43x14cm qui a fière alure sur une étag�
 
 Voilà donc la description de ce modèle, dont la notice permet également 9 autres assemblages comprenant entre autre un sous-marin, un bateau de pêche, un jet ski et un catamaran, dont la voile est à découper dans la notice (bof !).
 
-![](/media/archive/b52277256b7127f49599e29f.jpg)
+![](/media/archive/2003/b52277256b7127f49599e29f.webp)
 
 **Verso de la boîte**
 

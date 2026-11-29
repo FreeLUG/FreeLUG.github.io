@@ -43,7 +43,7 @@ Leur accueil a été chaleureux et nous avons alors envisagé d’affilier FreeL
 
 Evidement je ne me doutais pas alors, qu’un an plus tard, nous serions déjà en mesure d’y participer.
 
-![](/media/archive/d984afd8c5fa8354cb13cf91.jpg)
+![](/media/archive/2005/d984afd8c5fa8354cb13cf91.webp)
 
 **Vue générale**
 
@@ -73,7 +73,7 @@ premiers visiteurs tout était oublié.
 
 16000 visiteurs le Samedi, 18000 le dimanche (chiffres des organisateurs) et en permanence des spectateurs sur 3 rangs, formant un attroupement qui se voyait de loin dans les allées !!!
 
-![](/media/archive/a14692091f03fc46489750d0.jpg)
+![](/media/archive/2005/a14692091f03fc46489750d0.webp)
 
 **Vue sur la foule**
 
@@ -105,7 +105,7 @@ Si vous voulez jeter un petit coup d’oeil, reportez-vous au tableau en fin d�
 
 Pour ma part, les hostilités ont commencé comme assistant de Didier (qdm) pour la découpe du Styrodur du niveau supérieur un beau dimanche de printemps 2005.
 
-![](/media/archive/2406baa8ec6c90a26158570d.jpg)
+![](/media/archive/2005/2406baa8ec6c90a26158570d.webp)
 
 **Préparation**
 

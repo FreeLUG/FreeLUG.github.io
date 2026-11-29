@@ -26,11 +26,11 @@ Un quatrième donne l’[équivalence entre les bloc actuels et les anciens bloc
 
 Le premier écran permet de lancer soit la conception d’un nouveau programme (le + dans le rond rouge à gauche), soit un programme déjà enregistré (sur la droite).
 
-![](/media/archive/874d75ff1ffaac8894dcfdde.png)
+![](/media/archive/2024/874d75ff1ffaac8894dcfdde.png)
 
 **Présentation de l’écran**
 
-[![](/media/archive/86f4a5b539d4b0ac48828716.jpg)](https://lh3.googleusercontent.com/T2WvnlNoN7Acoo4koRF0aQ7Omcr2sbUcFHwzXck1OFSrl7HbaqFDpbsbYwd_O9yVelMei3NVrZne02qAc8Mp6LL9Zs5qXFDxMUbdnG7G9VgrTij5ZVKF_qeUZUHaly9Rskn7Jio4pQ=w864)
+[![](/media/archive/2024/86f4a5b539d4b0ac48828716.webp)](https://lh3.googleusercontent.com/T2WvnlNoN7Acoo4koRF0aQ7Omcr2sbUcFHwzXck1OFSrl7HbaqFDpbsbYwd_O9yVelMei3NVrZne02qAc8Mp6LL9Zs5qXFDxMUbdnG7G9VgrTij5ZVKF_qeUZUHaly9Rskn7Jio4pQ=w864)
 
 Sur le haut de l’écran :
 
@@ -48,15 +48,15 @@ Sur le bas de l’écran :
 
 Sur le bas de l’écran, se présentent 6 onglets. Chaque onglet contient un type de commande
 
-[![](/media/archive/82f6ff3c67ed90ebbbbbb8eb.jpg)](https://www.freelug.org/IMG/jpg/ecran_1-2.jpg)
+[![](/media/archive/2024/82f6ff3c67ed90ebbbbbb8eb.webp)](https://www.freelug.org/IMG/jpg/ecran_1-2.jpg)
 
 ## L’onglet jaune / bloc d’écoulement
 
-[![](/media/archive/56e5beeefc43a76542b55f2d.jpg)](https://www.freelug.org/IMG/jpg/jaune.jpg)
+[![](/media/archive/2024/56e5beeefc43a76542b55f2d.webp)](https://www.freelug.org/IMG/jpg/jaune.jpg)
 
 ## L’onglet orange / bloc capteur
 
-[![](/media/archive/6f486aedacfbe3079f554cc3.jpg)](https://www.freelug.org/IMG/jpg/orange.jpg)
+[![](/media/archive/2024/6f486aedacfbe3079f554cc3.webp)](https://www.freelug.org/IMG/jpg/orange.jpg)
 
 ## L’onglet vert / bloc moteur
 
@@ -65,23 +65,23 @@ L’écosystème Powered Up utilise 2 types de moteurs :
 -   les moteurs simples : sur les moteurs simples, la vitesse de rotation est contrôlée par une fréquence envoyée par le hub. il n’y a pas de contrôle interne de vitesse ou position – exemple le moteur M [45303](https://www.bricklink.com/v2/catalog/catalogitem.page?S=45303-1&name=WeDo%202.0%20Medium%20Motor&category=%5BEducational%20&%20Dacta%5D%5BWeDo%5D#T=S&O={{ '{%' }}22iconly%22:0}))
 -   les moteurs tachymétriques : sur le moteur tachymétrique, un encodeur et des capteurs de positions internes permettent de piloter finement la rotation du moteur (en vitesse angulaire ou en degré) – exemple les moteurs [L](https://www.bricklink.com/v2/catalog/catalogitem.page?S=88013-1#T=S&O={{ '{%' }}22iconly%22:0})/[XL](https://www.bricklink.com/v2/catalog/catalogitem.page?S=88014-1#T=S&O={{ '{%' }}22iconly%22:0}) et le moteur [88008](https://www.bricklink.com/v2/catalog/catalogitem.page?S=88008-1&name=Medium%20Linear%20Motor&category=%5BPower%20Functions%5D%5BPowered%20Up%5D#T=S&O={{ '{%' }}22iconly%22:0})
 
-[![](/media/archive/56ea867501eb510473d776e1.jpg)](https://www.freelug.org/IMG/jpg/vert.jpg)
+[![](/media/archive/2024/56ea867501eb510473d776e1.webp)](https://www.freelug.org/IMG/jpg/vert.jpg)
 
 ## L’onglet violet / bloc son et lumière
 
-[![](/media/archive/42c34e8ea7fdb0b71beb5bbc.jpg)](https://www.freelug.org/IMG/jpg/violet.jpg)
+[![](/media/archive/2024/42c34e8ea7fdb0b71beb5bbc.webp)](https://www.freelug.org/IMG/jpg/violet.jpg)
 
 ## L’onglet blanc / bloc opération sur les données
 
-[![](/media/archive/dea243085b62fb56d0f411b5.jpg)](https://www.freelug.org/IMG/jpg/blanc.jpg)
+[![](/media/archive/2024/dea243085b62fb56d0f411b5.webp)](https://www.freelug.org/IMG/jpg/blanc.jpg)
 
 ## L’onglet gris-bleu / bloc Composite
 
-[![](/media/archive/b20143295c6ce5af51d924a1.jpg)](https://www.freelug.org/IMG/jpg/image6-2.jpg)
+[![](/media/archive/2024/b20143295c6ce5af51d924a1.webp)](https://www.freelug.org/IMG/jpg/image6-2.jpg)
 
 ## L’onglet bleu-vert / bloc personnalisé
 
-[![](/media/archive/a228109663fef68253a9e036.jpg)](https://www.freelug.org/IMG/jpg/bleu.jpg)
+[![](/media/archive/2024/a228109663fef68253a9e036.webp)](https://www.freelug.org/IMG/jpg/bleu.jpg)
 
 ## Exemple simple
 
@@ -89,7 +89,7 @@ Le programme suivant analyse des couleurs via le capteur de proximité/couleur e
 
 Ce type de programme a été réalisé pour un train qui fait des allers-retours sur une voie unique avec un repère bleu à chaque bout (gare) et patiente en gare quelques secondes avant de repartir dans l’autre sens.
 
-[![](/media/archive/767a21b6f31c1e526a3131c3.jpg)](https://www.freelug.org/IMG/jpg/exemple.jpg)
+[![](/media/archive/2024/767a21b6f31c1e526a3131c3.webp)](https://www.freelug.org/IMG/jpg/exemple.jpg)
 
 — 
 

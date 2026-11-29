@@ -19,59 +19,59 @@ Si l’année 2003 fut l’année du premier contact, l’année 2004 fut l’an
 
 Il faut dire qu’il y avait une sacré équipe de joyeux lurons (et on a même découvert que certains étaient des joyeux lurons .. n’est-ce pas Manu ? ;-))
 
-![](/media/archive/9bbdb01f3a8a6c76df319df0.jpg)
+![](/media/archive/2004/9bbdb01f3a8a6c76df319df0.webp)
 
-![](/media/archive/068b5d9662a68a1a24b7a4ac.jpg)
+![](/media/archive/2004/068b5d9662a68a1a24b7a4ac.webp)
 
 Ceci nous a valu de nous faire un grand copain : André le chauffeur du bus qui nous ramenait tous les soirs vers nos chalets (ca fait riche ce terme) :-)
 
-![](/media/archive/81611ae21ccd0aba994fed18.jpg)
+![](/media/archive/2004/81611ae21ccd0aba994fed18.webp)
 
 à qui nous chantions tous les soirs "Sneller André, Sneller .." [^3] sans que cela ait eu le moindre effet sur sa conduite (faut dire que ca flashait beaucoup la-bas .. n’est pas Nicolas ? :-D ). La voix de bariton de Gaël n’a d’ailleurs pas laissé une hollandaise de marbre, puisqu’il s’est fait une grande copine : Astrid
 
-![](/media/archive/e590c74d2806b1d2387df3de.jpg)
+![](/media/archive/2004/e590c74d2806b1d2387df3de.webp)
 
 Notre bonne humeur ne s’arrêtant pas à la sortie du LEGOWorld, les soirées au chalet furent elles aussi plutot joviales, comme l’atteste ces quelques photos prisent au hasard (enfin presque)
 
-![](/media/archive/eb677d560cf303b2cffadc56.jpg)
+![](/media/archive/2004/eb677d560cf303b2cffadc56.webp)
 
 Certains aperos rendant certains "joyeux" ..
 
-![](/media/archive/7523d266aa1439bfc5243788.jpg)
+![](/media/archive/2004/7523d266aa1439bfc5243788.webp)
 
 et d’autres un peu endormi .. :-)
 
-![](/media/archive/8287479a506a3dba411784f2.jpg)
+![](/media/archive/2004/8287479a506a3dba411784f2.webp)
 
 Heureusement que certains restaient sobre pour s’occuper de notre tambouille (merci à Dominique et Jean) .. enfin ils louchaient bien sur la bouteille de "zizcoincoin" quand même :-)
 
-![](/media/archive/daf152915f9b08d26fc35ff9.jpg)
+![](/media/archive/2004/daf152915f9b08d26fc35ff9.webp)
 
 Les journées n’en n’etait pas moins festive avec notre troupe de danceurs étoiles (ici enflammant la piste de Foxkids)
 
-![](/media/archive/48e5309e4094ae9cde152814.jpg)
+![](/media/archive/2004/48e5309e4094ae9cde152814.webp)
 
 qu’on a aussi vu propager leur bonne humeur auprès des hotesses du salon (qui n’a pas eu son petit bracelet pour pas se perdre ?)
 
-![](/media/archive/be38ecefe89510720574a7bd.jpg)
+![](/media/archive/2004/be38ecefe89510720574a7bd.webp)
 
 Heureusement que cette troupe de joyeux drille s’accordaient quelques moment de répis autour d’un "bon repas" le midi ..
 
-![](/media/archive/98f0f0ff3b9accb91fc80bd6.jpg)
+![](/media/archive/2004/98f0f0ff3b9accb91fc80bd6.webp)
 
 pour finir par une petite sieste sous la "hoth" ..
 
-![](/media/archive/2a3e574457db35ee3d45bcad.jpg)
+![](/media/archive/2004/2a3e574457db35ee3d45bcad.webp)
 
 sinon ils n’auraient jamais fini la semaine (certains microbes ont pourtant bien essayé de les arreter).
 
 Mais Le francais est quand même un peu professionnel et sait se tenir lorsque les parents d’Harald viennent visiter le stand FreeLUG (et admirer la sublimissime base de Hoth [^4])
 
-![](/media/archive/8d0b8046857f1ee7e98373ff.jpg)
+![](/media/archive/2004/8d0b8046857f1ee7e98373ff.webp)
 
 Cette semaine s’est d’ailleurs finie par le rêve de tout AFOL : un bain de briques dans l’intertoys (noté l’air interrogatif de notre quebecois :-))
 
-![](/media/archive/a3d9da5c0a2b43c90b5cbca0.jpg)
+![](/media/archive/2004/a3d9da5c0a2b43c90b5cbca0.webp)
 
 ## Et sinon il y avait des briques a ce LEGOWorld ?
 
@@ -79,11 +79,11 @@ Heu oui je crois .. enfin j’ai pas bien regardé .. :-))
 
 Une création qu’on ne pouvait pas rater, une replique gigantesque d’un futur pont en hollande. Le modèle lego faisant deja plus de 15 mètres de longs sur 4 mètres de haut.
 
-![](/media/archive/a043ff53e11cdaada16ed875.jpg)
+![](/media/archive/2004/a043ff53e11cdaada16ed875.webp)
 
 Et évidemment le fabuleux [^5] diorama StarWars de l’attaque de la planète Hoth ; fait conjointement avec Un hollandais : Hein-Jan Kemperman (aussi vendeur des fabuleuses armes de [LittleArmory](http://www.littlearmory.com/)), Yann, Gael et Jean-Louis (ah oui Manu a empiler quelques briques aussi :-))
 
-![](/media/archive/e45687875d2eff38e9d6bcf6.jpg)
+![](/media/archive/2004/e45687875d2eff38e9d6bcf6.webp)
 
 Je laisse maintenant la parole a chacun des particpants pour qu’ils puissent aussi raconter des co.. heu ce qu’ils ont trouver de bien dans ce millésime 2004 du LEGOWorld.
 
@@ -95,7 +95,7 @@ Du côté des Technics et Mindstorms la réalisation la plus belle était une pe
 
 Menno Gorter était également présent, cet inconnu sur le web fabrique de superbes robots marcheurs de toutes tailles et toutes formes : pneumatiques, moteurs, 2, 4 et 6 jambes. La spécificité de ses créations est qu’ il réduit l’ électronique au maximum cherchant d’abord des solutions mécaniques..là encore un vrai travail d’horlogerie....
 
-![](/media/archive/70f9233f70f0c3e6da0ca836.jpg)
+![](/media/archive/2004/70f9233f70f0c3e6da0ca836.webp)
 
 Il y avait aussi un podium sur lequel se déroulait des petits combats de robots radiocommandés (infrarouge et radio). Un vrai show musical et lumineux pour accompagner ces petits robots assez simple souvent chargés d’un caméra sans fil.
 
@@ -180,13 +180,13 @@ Bravo à nos FreeLUGiens exposants pour leurs talents :
 
 Bon, qu’est-ce qu’il reste à dire ? Même si beaucoup des AFOLS (Amateur Adulte de LEGO) hollandais avaient amené que des trains (mais allez, quelle est la fonction d’un train sans passagers, sans gares, sans maisons etc.!!!), Il y avait suffisamment des constructions intéressantes à voir, que même mes parents sont restés plus qu’une heure à la salle des AFOLS. Ce que J’ai trouvé très intéressante moi-même était les horloges par un hollandais qui était là juste deux jours.
 
-![](/media/archive/64cf2475586fc8872eefe382.jpg)
+![](/media/archive/2004/64cf2475586fc8872eefe382.webp)
 
 Il avait amené une horloge d’environ 1.80m de hauteur qui fonctionnait réellement (à quatre fois de la vitesse normale, mais bon) et c’était très impressionnant. J’aimerais également donner mes compliments à BELUG pour leur création d’une ville superbe. Honnêtement J’ai trouvé ça la plus belle création de Legoworld 2004.
 
 L’atmosphère dans l’équipe était nickel, J’aimerais surtout les voyages dans l’autobus et je vais exercer mes chansons françaises pour l’année prochaine.
 
-![](/media/archive/fb94ddf6e4067cee855d7ccc.jpg)
+![](/media/archive/2004/fb94ddf6e4067cee855d7ccc.webp)
 
 J’aimerais remercier tout l’équipe et surtout notre couple belge responsable pour l’achat de l’alimentation et pour la cuisine superbe !
 

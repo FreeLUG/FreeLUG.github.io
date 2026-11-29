@@ -29,33 +29,33 @@ Le thème était un MOC de 16x16 sur l’univers Disney. La présence d’une mi
 
 Voici les photos des différents MOC. Dans l’ordre vous avez Laurent (Aladdin), Sandra (Alice), Marie (avec deux créations Stitch et Ariel), Yannick (QuakeShot) et Pierre (Minnie).
 
-[![](/media/archive/d3fcbe7d9cfc0660226f5190.jpg)](https://www.freelug.org/IMG/jpg/image1-3.jpg)
+[![](/media/archive/2016/d3fcbe7d9cfc0660226f5190.webp)](https://www.freelug.org/IMG/jpg/image1-3.jpg)
 
-[![](/media/archive/07b1744cd2dbf85892d2db03.jpg)](https://www.freelug.org/IMG/jpg/image2-2.jpg)
+[![](/media/archive/2016/07b1744cd2dbf85892d2db03.webp)](https://www.freelug.org/IMG/jpg/image2-2.jpg)
 
 LAURENT
 
-[![](/media/archive/fc9f7c29774bc0087660c0bd.jpg)](https://www.freelug.org/IMG/jpg/image3.jpg)
+[![](/media/archive/2016/fc9f7c29774bc0087660c0bd.webp)](https://www.freelug.org/IMG/jpg/image3.jpg)
 
 SANDRA
 
-[![](/media/archive/08920e00590217f77930df6d.jpg)](https://www.freelug.org/IMG/jpg/image4.jpg)
+[![](/media/archive/2016/08920e00590217f77930df6d.webp)](https://www.freelug.org/IMG/jpg/image4.jpg)
 
-[![](/media/archive/bf2eb6b6b6ad24d17208c715.jpg)](https://www.freelug.org/IMG/jpg/image5.jpg)
+[![](/media/archive/2016/bf2eb6b6b6ad24d17208c715.webp)](https://www.freelug.org/IMG/jpg/image5.jpg)
 
 MARIE
 
-[![](/media/archive/eac91e0b7ea5c62f5f99fddb.jpg)](https://www.freelug.org/IMG/jpg/image7.jpg)
+[![](/media/archive/2016/eac91e0b7ea5c62f5f99fddb.webp)](https://www.freelug.org/IMG/jpg/image7.jpg)
 
 YANNICK
 
-[![](/media/archive/99b56d1c2d7f2f2b62627ea7.jpg)](https://www.freelug.org/IMG/jpg/image6.jpg)
+[![](/media/archive/2016/99b56d1c2d7f2f2b62627ea7.webp)](https://www.freelug.org/IMG/jpg/image6.jpg)
 
 PIERRE
 
 Et notre grand Gagnant : Laurent
 
-[![](/media/archive/163e5500bb3051a4c4794a9f.jpg)](https://www.freelug.org/IMG/jpg/image8.jpg)
+[![](/media/archive/2016/163e5500bb3051a4c4794a9f.webp)](https://www.freelug.org/IMG/jpg/image8.jpg)
 
 _\------------------_
 

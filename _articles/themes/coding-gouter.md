@@ -24,7 +24,7 @@ Un coding gouter, c’est des papas et des mamans, geeks (ou pas !), qui amène
 
 La philosophie est simple, on apprend en faisant, pas de cours, mais de la bidouille, le droit de laisser tomber une activité, d’y revenir, de faire et défaire, bref ce n’est pas l’école, c’est un goûter !!!
 
-[![](/media/archive/20135824355b7752613e855a.jpg)](https://www.freelug.org/IMG/jpg/P1020758.jpg)
+[![](/media/archive/2012/20135824355b7752613e855a.webp)](https://www.freelug.org/IMG/jpg/P1020758.jpg)
 
 ## Et les Mindstorms dans tout ça ?
 
@@ -36,29 +36,27 @@ Sitôt téléchargé, sitôt installé, sitôt planté -> Aïe, marche pas sous 
 
 Configuration des capteurs standards LEGO facile, des moteurs NXT facile, mon alpharex2.0 marche en avant et en arrière, les blocs sont faciles à manipuler, j’ai trouvé le logiciel !
 
-[![](/media/archive/9c4947fde8f55bdfc05f5ba1.jpg)](https://www.freelug.org/IMG/jpg/IMG_4986.jpg)
+[![](/media/archive/2012/9c4947fde8f55bdfc05f5ba1.webp)](https://www.freelug.org/IMG/jpg/IMG_4986.jpg)
 
 Le second écueil était le robot : construit, ou à construire ? Simple et robuste (c’est des enfants), ou plus sophistiqué, pour montrer plus de potentialités (c’est déjà des mini hackeurs !). J’ai donc refait un tour sur le net, et j’ai trouvé le [Robot fait en 5 minutes](http://www.nxtprograms.com/NXT2/five_minute_bot/index.html)
 
-![](/media/archive/69529b97b2beca81a59fca41.jpg)
+![](/media/archive/2012/69529b97b2beca81a59fca41.webp)
 
 J’imprime, je lis, et je me dis que je vais projeter les instructions de montage sur un mur, pour que tout le petit monde profite du plan en même temps, en grand pour aider pour les étapes.
 
-![](/media/archive/f70395ef0d4b18aea8f29adf.jpg)
+![](/media/archive/2012/f70395ef0d4b18aea8f29adf.webp)
 
-[![](/media/archive/4e09b6bd741a0129569714bb.jpg)](https://www.freelug.org/IMG/jpg/P1020757.jpg)
+[![](/media/archive/2012/4e09b6bd741a0129569714bb.webp)](https://www.freelug.org/IMG/jpg/P1020757.jpg)
 
 Voilà, j’ai construit l’atelier autour d’un vidéo projecteur, qui diffusait le plan du robot "5 minutes", de mes 4 boites de rangements (toutes dérangées après....), des 4 Kits NXT et de ma brique modifée JTAG qui finalement a servi aussi.
 
-[![](/media/archive/8169c9d9f6a718cf0c773790.jpg)](https://www.freelug.org/IMG/jpg/IMG_0655.jpg)
+[![](/media/archive/2012/8169c9d9f6a718cf0c773790.webp)](https://www.freelug.org/IMG/jpg/IMG_0655.jpg)
 
 Les 5 robots construits, et la carcasse du marcheur, les enfants voulant construire leur propre robot !
 
-[![](/media/archive/27e57709405d4413863068a1.jpg)](https://www.freelug.org/IMG/jpg/IMG_0654.jpg)
+[![](/media/archive/2012/27e57709405d4413863068a1.webp)](https://www.freelug.org/IMG/jpg/IMG_0654.jpg)
 
 Vidéo d’une démonstration des deux sortes de robots qui ont émergé, un "danseur" sans capteurs, et un "éviteur" d’obstacle avec capteur à ultrasons.
-
-Video Player
 
 [Vidéo de la publication d’origine](https://www.freelug.org/IMG/mov/test1.mov)
 
@@ -70,19 +68,19 @@ Les enfants ont d’abord fait le tour des activités, pendant que j’installai
 
 Deux grandes se sont vite détachées, les trois plus petits ont mis un peu plus de temps, mais tout le monde a fini son robot, et ils étaient fonctionnels.
 
-[![](/media/archive/7affc3b883aeb2efe5f67196.jpg)](https://www.freelug.org/IMG/jpg/P1020761.jpg)
+[![](/media/archive/2012/7affc3b883aeb2efe5f67196.webp)](https://www.freelug.org/IMG/jpg/P1020761.jpg)
 
 Premier programme, avec pour principe de "faire danser le robot", en avant, en arrière, tour sur le coté, et on recommence en variant les vitesses.
 
-[![](/media/archive/f723cb7c185d42a1d336951f.png)](https://www.freelug.org/IMG/png/danseur1.png)
+[![](/media/archive/2012/f723cb7c185d42a1d336951f.png)](https://www.freelug.org/IMG/png/danseur1.png)
 
-[![](/media/archive/42145cba48d151ae1e626aab.png)](https://www.freelug.org/IMG/png/danseur2.png)
+[![](/media/archive/2012/42145cba48d151ae1e626aab.png)](https://www.freelug.org/IMG/png/danseur2.png)
 
 Les deux grandes en ont eu vite marre et ont voulu le faire éviter les gens. Ni une ni deux, ajout d’un bras et d’un capteur à ultrason, une consigne à 30cm, et hop le tour était joué !
 
-![](/media/archive/9f27ec8cfb3fed59b90c7489.jpg)
+![](/media/archive/2012/9f27ec8cfb3fed59b90c7489.webp)
 
-[![](/media/archive/9082b0437a2ce5229314d211.png)](https://www.freelug.org/IMG/png/eviteur.png)
+[![](/media/archive/2012/9082b0437a2ce5229314d211.png)](https://www.freelug.org/IMG/png/eviteur.png)
 
 Mais elles en voulaient plus, un comportement aléatoire de ballade dans la pièce, et non pas du "tout droit". On n’est pas arrivé à faire quelque chose de bien ficelé, mais les idées fusent vite !
 

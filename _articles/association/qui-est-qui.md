@@ -4,7 +4,7 @@ title: "Qui est qui ?"
 source_id: 688
 permalink: "/articles/qui-est-qui/"
 source_url: "https://freelug.org/spip.php?article688"
-published_at: "2025-04-10T17:30:00Z"
+published_at: "2026-11-28T08:23:58Z"
 authors:
   [
     "Erik \"brickerik\" Amzallag",
@@ -16,16 +16,18 @@ description: "A la demande des adhérents, voici la liste de \"Qui fait quoi ?\"
 section: "/association/faq/"
 ---
 
-A la demande des adhérents, voici la liste de "Qui fait quoi ?" au sein de FreeLUG.
+À la demande des adhérents, voici la liste de "Qui fait quoi ?" au sein de FreeLUG.
+
+La composition du conseil d’administration, du bureau et les responsabilités attribuées ci-dessous ont été mises à jour d’après le [compte rendu de la réunion du 16 avril 2026](https://forum.freelug.org/t/cr-de-la-reunion-du-16-avril-2026/3414), à la suite de l’assemblée générale du 28 mars 2026.
 
 ## Le Conseil d’Administration
 
-Composé de 8 membres élus par les adhérents réunis en Assemblée Générale, le CA se présente ainsi :
+Composé de 11 membres élus par les adhérents réunis en Assemblée Générale, le CA se présente ainsi :
 
 **Le Bureau :**
 
 -   Président : **Emmanuel BONNARD**
--   Vice-Président : **Stéphane PARADOT**
+-   Président adjoint : **Stéphane PARADOT**
 -   Secrétaire : **Sébastien HAMON**
 -   Secrétaire adjoint : **Nicolas WEEGER**
 -   Trésorier : **Nicolas CHARNAY**
@@ -33,16 +35,26 @@ Composé de 8 membres élus par les adhérents réunis en Assemblée Générale,
 
 **Les autres membres du Conseil d’Administration :**
 
+-   **Xavier DELECOURT**
+-   **Laurent ELLERBACH**
+-   **Charles FOULON**
+-   **Denis HUOT**
+-   **Marie LAURENGE**
+
+**Les responsabilités attribuées :**
+
 -   Ventilation boîte contact : **Sébastien HAMON** et **Nicolas WEEGER**
--   Responsable suivi BE/animation/expo/COR/REF : **Stéphane PARADOT**
+-   Responsables suivi Expo/BE/Animation/REF/CoR : **Stéphane PARADOT** et **Laurent ELLERBACH**
 -   Gestion du bulk : **Stéphane PARADOT**
--   Responsable dotation BE/COR/GFC : **Sébastien HAMON**
--   Community Manager / Réseaux sociaux : **François DISDIER**
+-   Responsable dotation BE/CoR/GFC : **Xavier DELECOURT**
+-   Responsables réseaux sociaux : **Marie LAURENGE**, **Charles FOULON** et **Denis HUOT**
 -   Gestion du matériel : **Sébastien HAMON**
+
+Les réunions du CA se tiennent le premier jeudi de chaque mois à 21h00.
 
 **Le Comité Opérationnel et Technique :**
 
-En plus des membres du CA, le COT regroupe :
+Le COT réunit les membres du CA et les responsables suivants :
 
 -   Ambassadeur : **Stéphanie PRIN**
 -   Contact LEGO FR et DK : **Stéphanie PRIN**
@@ -98,7 +110,9 @@ Correction, mise en page et publication des contributions (**[redacteurs@freelug
 
 ## Communication et réseau sociaux
 
--   **François DISDIER**.
+-   **Marie LAURENGE** ;
+-   **Charles FOULON** ;
+-   **Denis HUOT**.
 
 ## Et bien sûr...
 

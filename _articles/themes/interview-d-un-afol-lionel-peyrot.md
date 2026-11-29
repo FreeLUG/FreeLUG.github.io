@@ -16,7 +16,7 @@ _**Question 1 : Bonjour Lionel. Dans un premier temps, peux-tu te présenter ?
 
 Alors Lionel Peyrot alias yoyolerigolo 38 ans, artisan dans le photovoltaïque, originaire de Limoges je suis maintenant dans le Rhône. Je suis tombé dans les LEGO® tout petit comme un peu tout le monde puis l’âge arrivant j’ai un peu lâché même si j’ai toujours eu des LEGO® à portée de main et les weekend je m’amusais à faire des petits vaisseaux en micro scale sans le savoir.
 
-![](/media/archive/05076b6221c987687046e3fe.jpg)
+![](/media/archive/2017/05076b6221c987687046e3fe.webp)
 
 Lors de mon déménagement sur le lyonnais, deux choses m’ont suivi qui pour moi étaient indispensables : mes livres et mes LEGO®. Petit à petit ma chérie s’y est mise aussi. Et il y a 4 ans, ma belle-mère m’a dit qu’il y avait une expo LEGO® à Saint Lager, du coup j’y suis allé par curiosité et j’ai découvert des gens aussi déjantés que moi. Avec ma chère et tendre on est alors devenu membres de [CRAZYMOCS](http://www.crazymocs.com/).
 
@@ -32,11 +32,11 @@ En fait le président a commencé la page [Facebook](https://www.facebook.com/Cr
 
 _**Question 4 : Vous avez maintenant organisé plusieurs expositions. Peux-tu nous parler de quelques-unes de ces éditions passées ? Vos plus belles réussites ?**_
 
-![](/media/archive/60db4bd01dded8864d31c545.jpg)
+![](/media/archive/2017/60db4bd01dded8864d31c545.webp)
 
 Pour moi la plus belle est toujours celle à venir mais la première que j’ai faite en exposant était vraiment sympa. C’était notre toute première expo en exposant avec ma chérie et j’avais fait un diorama sur la base Hoth et ma chérie avait fait son labo. On a passé un weekend a rigoler et s’amuser comme si on avait 10 ans. On passe beaucoup de temps à rigoler entre nous et avec les spectateurs.
 
-![](/media/archive/6e9ac51f0dec30b03d684ff1.jpg)
+![](/media/archive/2017/6e9ac51f0dec30b03d684ff1.webp)
 
 _**Question 5 : Pour finir, peux-tu nous parler de cette exposition à venir ? Que pourra-t-on y voir ?**_
 
@@ -45,7 +45,7 @@ L’exposition de cette année verra des constructions très variées telles que
 Rappels sur l’exposition :  
 Exposition 100% LEGO® organisée par CRAZYMOCS à Saint-Lager
 
-[![](/media/archive/579f8611d3453f59b0381c58.png)](https://www.freelug.org/IMG/png/afiche_expo_2017.png)
+[![](/media/archive/2017/579f8611d3453f59b0381c58.png)](https://www.freelug.org/IMG/png/afiche_expo_2017.png)
 
 Ouverture au public :
 

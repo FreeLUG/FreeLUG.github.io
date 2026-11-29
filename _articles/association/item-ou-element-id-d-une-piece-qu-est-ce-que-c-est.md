@@ -38,7 +38,7 @@ Il existe plusieurs méthodes. Les exemples portent sur la brique 2x4 rouge.
 
 Depuis 2006, les notices de montage contiennent à leur fin l’inventaire des pièces avec leur numéro d’item.
 
-![](/media/archive/f137f31a8299d6962fd7f44c.jpg)
+![](/media/archive/2011/f137f31a8299d6962fd7f44c.webp)
 
 Ainsi, si vous savez dans quelle boite se trouve une certaine pièce, avec la notice il est très facile de trouver l’item.
 
@@ -49,7 +49,7 @@ Si vous n’avez pas les notices, vous pouvez les télécharger directement sur 
 
 Depuis 2007, LEGO propose sur son [site de vente en ligne un pick-a-brick](http://shop.lego.com/pab/). Sur ce site, on y trouve également l’item (ici l’_element ID_) d’une pièce.
 
-![](/media/archive/a3929c2ee9f388e5abc29472.png)
+![](/media/archive/2011/a3929c2ee9f388e5abc29472.png)
 
 Toutefois, l’assortiment du Pick-a-Brick étant limité, on peut ne pas trouver la pièce voulue.
 
@@ -60,7 +60,7 @@ Depuis la même période, LEGO offre via son [site de service de remplacement de
 
 Il suffit d’indiquer la référence de la boite dans laquelle se trouve la pièce pour obtenir l’inventaire.
 
-![](/media/archive/84ab0a8eab5f005dfa76a47d.jpg)
+![](/media/archive/2011/84ab0a8eab5f005dfa76a47d.webp)
 
 L’item est indiqué dans la fenêtre d’information qui s’affiche lorsqu’on clique sur la pièce.
 
@@ -73,7 +73,7 @@ En se rendant sur la page de la boîte dont on sait où se trouve la pièce, il 
 
 La liste des pièces avec leur numéro d’item s’affiche alors.
 
-![](/media/archive/1c451dcd45c0d776729e52ca.jpg)
+![](/media/archive/2011/1c451dcd45c0d776729e52ca.webp)
 
   
 **A l’aide de Bricklink**
@@ -84,7 +84,7 @@ Il suffit de se rendre sur la page catalogue de la pièce souhaitée, ici [notre
 
 Au bas de cette page, vous trouverez la liste de toutes les couleurs dans laquelle apparait cette pièce avec l’item correspondant.
 
-![](/media/archive/480d0497b56eebb53b39de97.png)
+![](/media/archive/2011/480d0497b56eebb53b39de97.png)
 
   
 **A partir de l’extrait de la base de Bricklink**

@@ -16,31 +16,31 @@ Je vous avais promis de tester Robo Champ en deuxième, malheureusement c’éta
 
 De toute manière, j’aime bien les labyrinthes, alors je ne vais pas bouder mon plaisir ! Comme d’habitude, voici une photo de la boîte ouverte :
 
-![](/media/archive/9740b9beff099b39df817096.jpg)
+![](/media/archive/2009/9740b9beff099b39df817096.webp)
 
 **Ouverture de la boîte**
 
 Première surprise, je remarque aussitôt la présence d’un léger carton perforé. Je me doute assez rapidement qu’il s’agit d’un gabarit pour construire plus rapidement les murs du labyrinthe. Malheureusement le carton est vraiment très léger et il s’est abimé dans la boîte. Cela n’empêche pas son utilisation mais encore une fois je doute fortement de sa durée de vie, surtout avec tous ces trous, il risque de se déchirer facilement. Je pense que je vais le recoller sur un carton plus fort.
 
-![](/media/archive/b1fae66f6760cd2e0b3f7a3b.jpg)
+![](/media/archive/2009/b1fae66f6760cd2e0b3f7a3b.webp)
 
 **Gabarit pour monter les murs du labyrinthe plus vite**
 
 Le gabarit couvre la moitié de la plaque car le labyrinthe est symétrique. A noter tout de même qu’il faut bien faire attention à respecter la notice de montage si on veut pouvoir monter tous les murs. Ma fille ayant utilisé deux briques 1x3 pour un mur en L au lieu d’une brique 1x2 et d’une brique 1x4, j’ai passé un bon bout de temps à retrouver l’erreur.
 
-![](/media/archive/e6cb0678c2c96a0b7baf40ac.jpg)
+![](/media/archive/2009/e6cb0678c2c96a0b7baf40ac.webp)
 
 **Le gabarit est symétrique**
 
 Cette boîte m’offre aussi la première occasion de vous montrer une tile 1x2 avec le dessin d’une face de dé classique (en l’occurrence ici un 3).
 
-![](/media/archive/08b5b4763afdc0a2557a79e3.jpg)
+![](/media/archive/2009/08b5b4763afdc0a2557a79e3.webp)
 
 **Tile 2 x 2 servant de face de dé**
 
 Mais ce n’est pas la pièce la plus intéressante du set, loin de là ! En effet cette boîte nous offre une nouvelle pièce extraordinaire qui va faire rêver plus d’un MOCeur, et c’est la deuxième surprise ! Une plate 1x1 ronde percée (dans laquelle on peut faire passer une barre) :
 
-![](/media/archive/a3b4b3dbad415adba98dbf4f.jpg)
+![](/media/archive/2009/a3b4b3dbad415adba98dbf4f.webp)
 
 **Nouvelle pièce !!**
 
@@ -48,7 +48,7 @@ Cette pièce est vraiment très utile car elle permet de transformer une barre e
 
 Et chose incroyable cette pièce n’est utilisée que pour représenter la ceinture du Minotaure, c’est à dire qu’elle est purement décorative et loin d’être essentielle au montage. Mais je pense que, comme toutes les nouvelles pièces, elle est utilisée plus largement dans d’autres boîtes de la gamme.
 
-![](/media/archive/0c2abaf5f5834f39795a27c3.jpg)
+![](/media/archive/2009/0c2abaf5f5834f39795a27c3.webp)
 
 **Le minotaure**
 
@@ -56,13 +56,13 @@ Le Minotaure justement parlons-en. Il est monté sur une barre 1x4 (sabre laser)
 
 Sinon qu’y a-t-il d’autre dans cette boîte ? Des bébés minifigs bien-sûr !
 
-![](/media/archive/244a6421adf70cf27d391fe0.jpg)
+![](/media/archive/2009/244a6421adf70cf27d391fe0.webp)
 
 **Oh le joli bébé !**
 
 En fait s’il s’agit de mini-minifig large de un tenon seulement, fait d’une seule pièce, et qui servent de pions dans les jeux de société LEGO. Mais avouez qu’ils feront de jolis bébés. Sauf peut-être si on s’attarde trop longtemps sur leur mine patibulaire, et si on chipote sur leur absence de bras.
 
-![](/media/archive/7bd206efbec285f7dc7cbc3b.jpg)
+![](/media/archive/2009/7bd206efbec285f7dc7cbc3b.webp)
 
 **Allez, on se donne la main pour la photo !**
 
@@ -70,7 +70,7 @@ Bon et si on jouait maintenant ? L’âge recommandé sur la boîte est de 7 an
 
 La règle de base est encore une fois simple : à son tour on lance le dé. Si on tombe sur un chiffre (3, 4, 5 ou 6) on avance un de ses pions du nombre de tenons équivalents (le déplacement en diagonal étant interdit). Si on tombe sur la face noire on déplace le Minotaure de 8 tenons. Et si on tombe sur la face grise on peut déplacer un mur gris pour le placer où on veut sur le plateau pour bloquer la progression des autres joueurs. Si le Minotaure touche un pion, le pion retourne à sa case départ et le Minotaure retourne au centre. Le but du jeu étant d’atteindre l’acropole au centre.
 
-![](/media/archive/ba93332dee9d179d9cfaa97e.jpg)
+![](/media/archive/2009/ba93332dee9d179d9cfaa97e.webp)
 
 **Fin de partie**
 
@@ -78,7 +78,7 @@ Notre première partie s’est déroulée très vite, à peine un ou deux murs o
 
 Et là effectivement, ma fille n’a pas arrêté de déplacer les murs, alors que mon épouse me harcelait avec le Minotaure. Bien que mon épouse était en tête de la partie et aurait dû donc être la cible des blocages, une alliance féminine m’a quasiment emmuré vivant !
 
-![](/media/archive/91e7d2bf3101935f0d5306f6.jpg)
+![](/media/archive/2009/91e7d2bf3101935f0d5306f6.webp)
 
 **Acharnement enfantin**
 

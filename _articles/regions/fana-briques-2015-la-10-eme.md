@@ -35,11 +35,11 @@ La taille de l’expo aussi : celle de la maturité avec une grande diversité 
 
 Sur la partie gauche la partie city
 
-![](/media/archive/3c5e9c09e9e982314f548b64.jpg)
+![](/media/archive/2015/3c5e9c09e9e982314f548b64.webp)
 
 Et sur le côté droit un grand ensemble western qui est aussi le thème 2015 de Fana’briques.
 
-![](/media/archive/25d58c61d1d90a9aaf709a10.jpg)
+![](/media/archive/2015/25d58c61d1d90a9aaf709a10.webp)
 
 Mais je vais laisser chacun parler de ’’son expo’’.  
 Merci à tous
@@ -53,15 +53,15 @@ Ainsi, samedi après-midi, après avoir remplacé un moteur défectueux, mon AGV
 Comme il se doit, après un Shinkansen en 2008, un Thalys en 2010 et un AGV Italo en 2012, j’ai amené un nouveau train qui se veut une évolution de l’AGV en 8 tenons de large avec quelques innovations techniques : pivots amortis, bogies à deux moteurs, grandes roues et double prise de contact électrique.  
 J’avais préparé ce train pour la catégorie officielle mais la commission ne l’a pas reconnu comme tel et il a participé au challenge proto : en ligne droite, il a tout de même atteint 29,00 km/h mais, comme il freine mal, il n’a pas bouclé le tour.
 
-[![](/media/archive/783b046f08b2fc1399882b1b.jpg)](https://www.freelug.org/IMG/jpg/2015_06_27Andreas_OverbergFanabriques0941.jpg)
+[![](/media/archive/2015/783b046f08b2fc1399882b1b.webp)](https://www.freelug.org/IMG/jpg/2015_06_27Andreas_OverbergFanabriques0941.jpg)
 
 _Mes trois trains du weekend : au premier rang, le Thalys de 2010 à 10 voitures (seules 7 sont alignées), juste derrière, l’AGV rouge à vitres bleues qui a établi le nouveau record dans sa catégorie et au troisième rang, l’AGV-NG (Next Generation) blanc (le gros avec 5 voitures articulées). (Photo A. Overberg)_
 
-[![](/media/archive/cb00da9202fa20e636b01dec.jpg)](https://www.freelug.org/IMG/jpg/AGVs_by_France_et_Alex.jpg)
+[![](/media/archive/2015/cb00da9202fa20e636b01dec.webp)](https://www.freelug.org/IMG/jpg/AGVs_by_France_et_Alex.jpg)
 
 _Les deux AGV (galerie de France et Alex)._
 
-[![](/media/archive/19933f9dc74b7d7605f38a47.jpg)](https://www.freelug.org/IMG/jpg/AGV-NG_crashed.jpg)
+[![](/media/archive/2015/19933f9dc74b7d7605f38a47.webp)](https://www.freelug.org/IMG/jpg/AGV-NG_crashed.jpg)
 
 _L’AGV-NG crashé au bout de la ligne droite (photo de Silvood du forum BrickTechnic)._
 
@@ -87,7 +87,7 @@ Déjà il faut participer à l’installation et au montage de la centaine de ta
 
 Ensuite vient le moment des runs et la perte corps et âme de la locotonneau.
 
-![](/media/archive/8b1c1fd59bee3f0cbb96cdfb.jpg)
+![](/media/archive/2015/8b1c1fd59bee3f0cbb96cdfb.webp)
 
 Mais grâce à ça, le prototono est né et a chatouillé le record du monde. L’envie de continuer est née, peut-être un record à la prochaine expo...  
 Fana’briques reste un rassemblement incontournable pour les AFOLs.

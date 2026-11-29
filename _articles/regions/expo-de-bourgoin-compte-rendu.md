@@ -16,7 +16,7 @@ Pour notre première participation à une exposition de jouets, nous avons réus
 
 Je voudrais aussi remercier les organisateurs de l’expo, le club Omnibus, un club de train de Bourgoin, qui a fait tout ce qu’il fallait pour nous aider en repondant à nos souhaits.
 
-![](/media/archive/ad9b10e8bb8ae843d24a36c1.jpg)
+![](/media/archive/2003/ad9b10e8bb8ae843d24a36c1.webp)
 
 **Mais commençons par le début...**  
 Je suis donc arrivé le premier avec trois panières, mon stock lego et les modèles de Bobsup. Après l’agencement des tables pour avoir un peu plus de largeur, c’est Jibouille qui est arrivé...  

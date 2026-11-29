@@ -22,7 +22,7 @@ Une exclusivité qui se paye au prix fort, comme nous allons le voir...
 
 Nous avons trois références disponibles : MUJI Circus, MUJI Sea et MUJI Animals. Le Japon dispose de deux références supplémentaires, MUJI Transparent et MUJI Christmas.
 
-![](/media/archive/6c4367f73d4a22833a0dae51.jpg)
+![](/media/archive/2011/6c4367f73d4a22833a0dae51.webp)
 
 A cela, il faut ajouter en supplément la perforeuse qui permet de faire des trous. Des trous - au standard LEGO - qui permettront de fixer papier et briques LEGO ensembles, c’est en effet tout le concept du produit.
 
@@ -32,7 +32,7 @@ Tout comme les [boîtes Architecture](/articles/gamme-architecture-21000-sears-t
 
 De couleur blanche, elles sont richement illustrées par des photos sur la face et les côtés.
 
-![](/media/archive/36ec151713294cc6480cc4d1.jpg)
+![](/media/archive/2011/36ec151713294cc6480cc4d1.webp)
 
 Au dos, des explications dans diverses langues et les mentions légales, le tout étant collé sur le texte d’origine, en japonais.
 
@@ -62,11 +62,11 @@ Pour information, les briques sont fabriquées au Danemark et en Hongrie, tandis
 
 ## La perforeuse
 
-![](/media/archive/9aa22f335656784a14f81e39.jpg)
+![](/media/archive/2011/9aa22f335656784a14f81e39.webp)
 
 La perforeuse est livrée avec une petite réglette en plastique souple.
 
-![](/media/archive/ecfde5d8c3dc3a718035557d.jpg)
+![](/media/archive/2011/ecfde5d8c3dc3a718035557d.webp)
 
 La réglette permet de tracer les ronds (9 x 2) aux emplacements standards des tenons sur le bord d’une feuille.
 
@@ -82,17 +82,17 @@ Commençons par la boîte contenant le plus de pièces...
 
 Deux sachets de pièces, l’un contenant les briques et grandes plates, l’autre les petites pièces.
 
-![](/media/archive/c5e3736f9df8c3bf6d5fb515.jpg)
+![](/media/archive/2011/c5e3736f9df8c3bf6d5fb515.webp)
 
 Ces petites pièces sont principalement des plates rondes 1x1, des charnière plates, et des plates avec clip ou barres ; en gros tout ce qui permet de réaliser des liaisons pivots.
 
 Il y a également 6 feuilles de papier préimprimées, à colorier et découper, et un petit livret imagé avec les photos des animaux à réaliser.
 
-![](/media/archive/be1e20ecd134f007b8c4eaf3.jpg)
+![](/media/archive/2011/be1e20ecd134f007b8c4eaf3.webp)
 
 Le couvercle de la boite a deux volets, l’un contenant l’inventaire du contenu.
 
-![](/media/archive/1961db70c31edd3abeeae2f8.jpg)
+![](/media/archive/2011/1961db70c31edd3abeeae2f8.webp)
 
 Et ça s’arrête là...
 
@@ -100,7 +100,7 @@ Et ça s’arrête là...
 
 Les deux autres boîtes, bien que sur des thèmes différents, partagent le même inventaire. Notez la présence de deux plaques de base blanches 16 x 32 dans chaque boîte.
 
-![](/media/archive/38e982c8b586f6bc4b88f7c7.jpg)
+![](/media/archive/2011/38e982c8b586f6bc4b88f7c7.webp)
 
 L’inventaire en pièces est moins riche : principalement de la brique 2x2 blanche, des ronds 1x1 et des plaques tournantes.
 
@@ -108,7 +108,7 @@ On retrouve les 6 feuilles de papier, chacune propre à leur thème.
 
 Et voilà ce que ça peut donner :
 
-![](/media/archive/2ae12e9e049c857adf11eddc.jpg)
+![](/media/archive/2011/2ae12e9e049c857adf11eddc.webp)
 
 **Exemple tiré du site MUJI**
 

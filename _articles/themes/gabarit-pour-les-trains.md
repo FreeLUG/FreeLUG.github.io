@@ -39,7 +39,7 @@ La hauteur actuelle est définie par la BB17000 de Erik, posée sur rails et pan
 
 La hauteur minimale à laisser libre est de 17 briques. Si le circuit est équipé de caténaires, la caténaire doit se trouver à 17 briques au dessus du sol. Un tunnel devrait donc être un peu plus haut.
 
-![](/media/archive/74589e5218d6d8738b8dc792.jpg)
+![](/media/archive/2018/74589e5218d6d8738b8dc792.webp)
 
 ## Encombrement en courbe
 
@@ -51,7 +51,7 @@ Pour vérifier simplement le gabarit, faire circuler un petit chariot de 8 tenon
 La valeur donnée dans le tableau est à ajouter en prolongation de cette brique. Le gabarit est respecté si rien ne vient gêner la circulation du chariot. Sur le schéma, la brique jaune représente le débordement intérieur, la brique bleue le débordement extérieur.  
 _Les dimensions ci-dessous sont exprimées en tenons_
 
-![](/media/archive/8cb5eccfab130fa36f3454a8.jpg)
+![](/media/archive/2018/8cb5eccfab130fa36f3454a8.webp)
 
 **Définition des termes employés**
 
@@ -64,7 +64,7 @@ _Les dimensions ci-dessous sont exprimées en tenons_
 Les courbes étroites sont les courbes classiques, en configuration C-C-C-C (C pour rail courbe)  
 L’encombrement en courbe est important, dû au déport des wagons en 8 de large.
 
-![](/media/archive/c76fa9df2f2702dc1acbe686.jpg)
+![](/media/archive/2018/c76fa9df2f2702dc1acbe686.jpg)
 
 La zone colorée représente la zone concernée par le gabarit en courbe.
 
@@ -230,7 +230,7 @@ Une cellule finale est absente dans la source et porte la mention « Cellule abs
 
 Les courbes larges, plus adaptées aux trains en 8 sont en configuration C-D-C-D-C-D-C (C pour rail courbe, D pour rail droit)
 
-![](/media/archive/4c50d02120baca0456b73cb7.jpg)
+![](/media/archive/2018/4c50d02120baca0456b73cb7.jpg)
 
 La zone colorée représente la zone concernée par le gabarit en courbe.
 

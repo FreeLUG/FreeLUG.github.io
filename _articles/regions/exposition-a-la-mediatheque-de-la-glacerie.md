@@ -14,15 +14,15 @@ Résumé de l’exposition à la médiathéque de La Glacerie, Manche, en décem
 
 Cette expérience en médiathèque est notre première exposition, initiée en Septembre par la responsable animations de la médiathèque de La Glacerie.
 
-![](/media/archive/77661c7efad0a00008ecc88d.jpg)
+![](/media/archive/2012/77661c7efad0a00008ecc88d.webp)
 
 Tout novembre et décembre 2011, Jérome adhérent Manchois a exposé sa ville et ses trains (ainsi que l’Emerald Night d’Alain Eury). Pour l’occasion, la médiathèque était décorée d’affiches gracieusement données par LEGO et de vitrines prêtées par Brigitte parmi les étagères de la médiathèque.
 
-![](/media/archive/51d89d4b8d2770f21996ce9f.jpg)
+![](/media/archive/2012/51d89d4b8d2770f21996ce9f.webp)
 
 Durant les deux mois de l’exposition, la ville fut en perpétuelle évolution, nous avons même eu l’aide d’un stagiaire qui est fan de la petite brique mais qui ne connaissait pas FreeLUG. Dans cette ville nous avons reproduit pour l’occasion la médiathèque, nous avons aussi créé des bâtiments pour l’occasion.
 
-![](/media/archive/bafb89cd3cac60dd53dd53a6.jpg)
+![](/media/archive/2012/bafb89cd3cac60dd53dd53a6.webp)
 
 Tout les week-ends, Jérôme animait les trains et laissait les enfants les commander, durant la semaine, le stagiaire s’en chargeait.
 

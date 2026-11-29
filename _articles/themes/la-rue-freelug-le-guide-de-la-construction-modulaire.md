@@ -20,7 +20,7 @@ Mais l’attrait des bâtiments modulaires vient également des principes simple
 
 **D’où cette idée, réaliser une « Rue FreeLUG », la « FreeLUG street » si nous devions, un jour, collaborer à une « LUG’s street ».**
 
-![](/media/archive/dafde5a207615cb1c1aa4285.jpg)
+![](/media/archive/2012/dafde5a207615cb1c1aa4285.webp)
 
 Forte d’un peu plus de 250 adhérents répartis aux six coins de l’hexagone et même au-delà de nos frontières, l’association pourrait avoir sa rue aux bâtiments tous uniques et originaux représentant chacune nos régions. En reprenant les architectures diverses et variées qui composent nos villes et villages, allant des colombages de l’_Est_ aux briques du _Nord_ en passant par les enduits chauds et colorés du _Sud_ ou les pierres des maisons bretonnes.
 
@@ -42,17 +42,17 @@ Cet article à pour objet la description de la SMCC appliquée dans les construc
 
 De manière générale, chaque plaque de base est de 32 tenons de profondeur. La largeur est variable avec les bâtiments linéaires, étant toujours un multiple de 8 tenons. Une largeur généralement utilisée est de 16 tenons de large. Les points de connexion, la chaussée, les murs etc, auraient alors les tailles suivantes :
 
-![](/media/archive/fc88b1170669fc806fc1365b.jpg)
+![](/media/archive/2012/fc88b1170669fc806fc1365b.webp)
 
 **Fixations bâtiments linéaires 1**
 
-![](/media/archive/0cde4adb2e7026e577bdab05.jpg)
+![](/media/archive/2012/0cde4adb2e7026e577bdab05.webp)
 
 **Fixations bâtiments linéaires 2**
 
 Que votre bâtiment soit de 8 tenons de large ou 64 tenons de large, les dimensions sur la profondeur des fixations sont toujours les mêmes. De cette façon, les briques Technic 2x1 avec 1 trou seront toujours alignées et permettront ainsi aux bâtiments d’être attachés les uns aux autres grâce à l’utilisation de « pins » Technic.
 
-[![](/media/archive/e26916dd66efeb58ed532545.jpg)](https://www.freelug.org/IMG/jpg/middle-walls.jpg)
+[![](/media/archive/2012/e26916dd66efeb58ed532545.webp)](https://www.freelug.org/IMG/jpg/middle-walls.jpg)
 
 **Fixation des modules de l’animalerie - ©LEGO®**
 
@@ -60,11 +60,11 @@ Que votre bâtiment soit de 8 tenons de large ou 64 tenons de large, les dimensi
 
 Dans le cas d’un bâtiment d’angle, vous avez à faire deux points de connexion, avec un angle de 90 degrés, les uns par rapport aux autres. Par conséquent, votre socle devra toujours être de 32 x 32 tenons. Bien sûr, vous pouvez rendre le bâtiment plus grand en attachant des bâtiments linéaires formant un ensemble continu de chaque côté, mais le module d’angle doit rester 32 x 32 :
 
-![](/media/archive/e7b98d2a111522338d31ad46.jpg)
+![](/media/archive/2012/e7b98d2a111522338d31ad46.webp)
 
 **Fixations bâtiments d’angle 1**
 
-![](/media/archive/5c7a11660d83bcd3825fe2c6.jpg)
+![](/media/archive/2012/5c7a11660d83bcd3825fe2c6.webp)
 
 **Fixations bâtiments d’angle 2**
 
@@ -72,11 +72,11 @@ Dans le cas d’un bâtiment d’angle, vous avez à faire deux points de connex
 
 Le principe adopté est 8 tenons à l’avant et 8 tenons à l’arrière. Comme pour le dernier modèle réalisé par LEGO.
 
-[![](/media/archive/fb7fe809444ebe30e03c2d11.jpg)](https://www.freelug.org/IMG/jpg/front-close-up.jpg)
+[![](/media/archive/2012/fb7fe809444ebe30e03c2d11.webp)](https://www.freelug.org/IMG/jpg/front-close-up.jpg)
 
 **Façade avant de l’animalerie - ©LEGO®**
 
-[![](/media/archive/7e4c9ee6c535824e3f107a8b.jpg)](https://www.freelug.org/IMG/jpg/back-view.jpg)
+[![](/media/archive/2012/7e4c9ee6c535824e3f107a8b.webp)](https://www.freelug.org/IMG/jpg/back-view.jpg)
 
 **Façade arrière de l’animalerie - ©LEGO®**
 
@@ -84,7 +84,7 @@ Si vous regardez dans la réalité une ancienne rue, vous verrez que tous les b�
 
 Si vous mettez un certain nombre de bâtiments dans une rangée, cette méthode de l’alignement "non parfait" vous donnera de plus jolis résultats. L’essentiel est de laisser les briques Technic 2x1 sur la plaque de base, dans la bonne position pour la connexion, vous êtes ainsi libres de placer vos façades avant et mur arrière comme vous le souhaitez. Il pourrait en résulter quelque chose comme ceci :
 
-![](/media/archive/c55e2ca2ae8196ffbc56195b.jpg)
+![](/media/archive/2012/c55e2ca2ae8196ffbc56195b.webp)
 
 **Vue en plan de la variation de profondeur**
 

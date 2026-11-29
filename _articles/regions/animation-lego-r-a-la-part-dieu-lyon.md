@@ -19,7 +19,7 @@ Comme il restait pas mal de caisses de briques jaunes, blanches et noires à not
 
 Pour ce qui est de la girafe, naturellement, nous avons commencé par les pattes :
 
-![](/media/archive/690d5a8ef2473a386914324a.jpg)
+![](/media/archive/2003/690d5a8ef2473a386914324a.webp)
 
 Arrivé en haut de la cuisse, j’ai eu un petit doute quant à la stabilité et la solidité de la future girafe. Je me suis demandé si on n’était pas parti dans un modèle trop grand !
 
@@ -27,7 +27,7 @@ Denis ne manquait pas de nous mettre en garde dès qu’une patte de la girafe c
 
 Au moment de la jonction des pattes entre elles, nous avons donc consolidé fortement la structure.
 
-![](/media/archive/d5138334ec7c72ad8d33b3a9.jpg)
+![](/media/archive/2003/d5138334ec7c72ad8d33b3a9.webp)
 
 L’heure tourne, et il faut absolument finir avant la fermeture du stand. On empile les briques à toute vitesse, on prends des poignées entières de briques, on ne se donne même pas la peine de ramasser les briques qui tombent de nos mains !
 
@@ -35,11 +35,11 @@ C’est bientot la fin, Loys se lance dans la construction de la tête tandis qu
 
 Malheuresement il nous manquera un peu de temps pour fignoler, ce qui fait que la tête est un peu petite. Mais la girafe fait tout de même 1m70, et on a mis environ 4 heures pour la construire.
 
-![](/media/archive/1299d48479492eff2d51320c.jpg)
+![](/media/archive/2003/1299d48479492eff2d51320c.webp)
 
 Denis, lui, n’a pas eu le temps d’attaquer son poussin, mais son oeuf est achevé.
 
-![](/media/archive/d412cccb9c3be78206e61dcc.jpg)
+![](/media/archive/2003/d412cccb9c3be78206e61dcc.webp)
 
 **Conclusion**
 

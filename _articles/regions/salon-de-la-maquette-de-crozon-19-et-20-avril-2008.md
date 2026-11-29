@@ -17,7 +17,7 @@ Pour la deuxième année consécutive, les organisateurs de Crozon n’ont pas p
 
 Après le bronze de l’an passé pour le remorqueur rouge, une nouvelle médaille de bronze m’a récompensé avec le TGV Duplex dans le cadre du difficile concours IMPS Provinces de France.
 
-![](/media/archive/9643dd1d480c7b2a7c4c2510.jpg)
+![](/media/archive/2008/9643dd1d480c7b2a7c4c2510.webp)
 
 Dans ce concours , je ne peux pas inscrire un modèle en LEGO dans une catégorie précise (ex : remorqueur rouge dans la catégorie bateaux, ce n’est pas une maquette traditionnelle, pour mémoire, il y a 13 catégories dont plusieurs dioramas civils et militaires).
 

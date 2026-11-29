@@ -18,7 +18,7 @@ Et bien d’abord il faut se demander si on garde encore un peu plus sa construc
 
 Une fois la poussière disparue, on peut s’occuper des pièces. Certaines couleurs ont beaucoup de mal à traverser les épreuves du temps et surtout les rayons du soleil. Le plus connu est le blanc qui devient jaune, mais il en va de même pour le gris qui devient plus foncé. Il y a d’autres couleurs comme le jaune et le bleu qui passent aussi, mais ici, le vaisseau est blanc et gris.
 
-[![](/media/archive/66f6db28fa0e427c72b42a82.jpg)](https://www.freelug.org/IMG/jpg/photo_11_-4.jpg)
+[![](/media/archive/2020/66f6db28fa0e427c72b42a82.webp)](https://www.freelug.org/IMG/jpg/photo_11_-4.jpg)
 
 Certaines pièces sont bien imbriquées dans le montage. Il faut presque détruire le vaisseau entièrement pour les changer. Il ne faut pas perdre le fil pour remonter à l’origine. J’en profite tout de même pour apporter quelques légères modifications, car il y a 20 ans, je ne construisais pas de la même manière. Le siège du pilote a été revu entièrement.
 
@@ -26,7 +26,7 @@ Dans le concept, je me souviens des contraintes que je m’étais données. Je v
 
 Il y avait un pilote avec une casquette pour la version d’origine. Je vais échanger avec une nouvelle minifigurine féminine et plus stylée.
 
-[![](/media/archive/08c0922a38552282ab6f2a68.jpg)](https://www.freelug.org/IMG/jpg/photo_17_.jpg)
+[![](/media/archive/2020/08c0922a38552282ab6f2a68.webp)](https://www.freelug.org/IMG/jpg/photo_17_.jpg)
 
 On arrive maintenant à la phase présentation pour la convention Star Wars de Cusset (03) en 2019. Je pensais l’exposer soit en vol au-dessus de l’eau, soit posé dans le sable. C’est la deuxième option que j’ai finalement choisie en faisant en sorte que les pieds soient légèrement enfoncés comme dans du sable fin. Cela donne plus l’impression que le vaisseau a du poids. Pour simplifier les choses, ou pas, je ne l’aligne pas sur la bordure du cadre. Cela laisse plus de place pour animer la sortie de ma pilote.
 
@@ -36,11 +36,11 @@ Il se trouve que l’empilage de pièces est venu se placer pile-poil dans le ca
 
 Une petite vérification dans mon stock pour voir si j’ai assez d’arches couleur sable de 1x4 car je ne voulais pas oublier d’enfoncer le vaisseau dans le sable ou, tout du moins, d’en donner l’impression.
 
-[![](/media/archive/42af1cbb2622edac3e89e049.jpg)](https://www.freelug.org/IMG/jpg/photo_31_-2.jpg)
+[![](/media/archive/2020/42af1cbb2622edac3e89e049.webp)](https://www.freelug.org/IMG/jpg/photo_31_-2.jpg)
 
 Le rendu final est magnifique, enfin à mon goût, bien sûr. Le cadre est très simple d’aspect car je n’ai pas voulu le surcharger de détails, le vaisseau ayant déjà des formes compliquées.
 
-[![](/media/archive/50967990d3e11de943e592b3.jpg)](https://www.freelug.org/IMG/jpg/photo_32_.jpg)
+[![](/media/archive/2020/50967990d3e11de943e592b3.webp)](https://www.freelug.org/IMG/jpg/photo_32_.jpg)
 
 A voir si c’est reparti pour être exposé dans ma salle de jeux pendant 20 ans !
 

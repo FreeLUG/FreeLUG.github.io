@@ -27,7 +27,7 @@ Le concours de création de cette année imposait deux contraintes :
 **–** un maximum de 100 pièces ;  
 **–** une seule couleur de pièces autorisées.
 
-![](/media/archive/ac5e12bea98fd92ab1d12ce0.jpg)
+![](/media/archive/2009/ac5e12bea98fd92ab1d12ce0.webp)
 
 C’est Stéphanie qui remporte le concours dans la catégorie adulte, et son fils Bastien pour la catégorie enfant. Mais que fait le père ? Il parait qu’il s’est rattrapé au tournoi de Techball ;)
 
@@ -35,7 +35,7 @@ C’est Stéphanie qui remporte le concours dans la catégorie adulte, et son fi
 
 Richard a réalisé dimanche matin un petit exposé sur [la conception de MOCs par le dessin, pour faire écho à son article sur ce sujet](/articles/pre-concevoir-des-mocs-par-le-dessin-sans-ordinateur/).
 
-![](/media/archive/3f81980e5f366428e5471ed4.jpg)
+![](/media/archive/2009/3f81980e5f366428e5471ed4.webp)
 
 **Le mot de Richard :**
 
@@ -53,7 +53,7 @@ Mais le grand affrontement tant attendu s’est déroulé le dimanche matin et a
 
 Les matchs se sont déroulés en 2 mi-temps de 2 minutes avec changement de camps à chaque fois. Le grand nombre d’équipes nous a obligé à appliquer le principe de l’élimination directe.
 
-![](/media/archive/8782c0aa3944069c06e2b7b5.jpg)
+![](/media/archive/2009/8782c0aa3944069c06e2b7b5.webp)
 
 Le Podium :  
 **–** 1° Bastien et Pierrick.  
@@ -90,7 +90,7 @@ Cette AG fût l’occasion de proposer une partie du "[Brick Only Wargamme](http
 
 Médérick, Brice ainsi que Sylvain (le fils de Daniela) se sont pris au jeu, hélas la partie n’a pu être terminée...
 
-![](/media/archive/aaa79b46dc0cd644254e57d7.jpg)
+![](/media/archive/2009/aaa79b46dc0cd644254e57d7.webp)
 
 Au vu de la concentration des joueurs je pense que je le jeu à atteint son but.
 
@@ -100,7 +100,7 @@ En tout cas merci à tous, cette partie m’a permis de confirmer les facteurs p
 
 Comme annoncé, nous avons également tenté de réaliser un espace [Où est Charlie ?](/articles/ou-est-charlie/). Peu de modules ont été amenés, c’était la première fois. Il faut voir si le concept va prendre pour de prochaines rencontres.
 
-![](/media/archive/1aa4bddbb22bfe17735b99aa.jpg)
+![](/media/archive/2009/1aa4bddbb22bfe17735b99aa.webp)
 
 ## Les créations
 
@@ -108,11 +108,11 @@ l’Assemblée Générale, c’est aussi l’occasion de venir présenter ses de
 
 Tandis que Jean-Marc donnait le mal de mer à toute l’assemblée avec sa barge montée sur houle bretonne...
 
-![](/media/archive/086df0e9ec7f14384daf993c.jpg)
+![](/media/archive/2009/086df0e9ec7f14384daf993c.webp)
 
 ... Denis, lui, donnait le tournis avec sa grande roue.
 
-![](/media/archive/bdd797140deb5009cde8f861.jpg)
+![](/media/archive/2009/bdd797140deb5009cde8f861.webp)
 
 **Le mot de Denis :**Première sortie de la grande roue foraine.
 
@@ -131,7 +131,7 @@ J’espère que mon modèle plaira au public qui pourra l’observer lors des ex
 
 Philo n’était pas en reste de son côté, puisqu’à défaut de faire tourner la tête aux participants, il a jeté son dévolu sur une pauvre grenouille, afin de la passer sous toutes ses coutures (ou plutôt moulures) avec son scanner 3D à base de NXT.
 
-![](/media/archive/4fbac3d334bbc1c3cb8f2c8a.jpg)
+![](/media/archive/2009/4fbac3d334bbc1c3cb8f2c8a.webp)
 
 Plus humblement, on a pu également admirer les camions PFS de Xavier (et la vidéo qui va bien), différents bâtiments (même celui d’un AFOL encore refoulé) tels qu’une bibliothèque, une bijouterie ou encore un lavoir, mais aussi des wagons et trains et encore bien d’autres choses.
 
@@ -151,7 +151,7 @@ Jean-Marc de Morlaix, membre ACTIF de la FPABP.
 
 Un bon et beau week-end d’AG, et une nuit de gardiennage sur le thème de l’humour cinématographique... Pour ma part, côté MOC, pas de trains cette année... Mais un petit [ATAT](http://photos.freelug.org/main.php/v/Charlie/AG+2009_001/AG_2009-060.jpg.html) et la première sortie de "JOE" cousin d’ALFRED.
 
-![](/media/archive/8a20abf2089d12a08980f8a5.jpg)
+![](/media/archive/2009/8a20abf2089d12a08980f8a5.webp)
 
 **JOE avec son T-Shirt FreeLUG**
 

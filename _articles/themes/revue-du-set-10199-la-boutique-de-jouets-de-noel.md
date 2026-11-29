@@ -27,19 +27,19 @@ Tout d’abords la fiche signalétique
 
 Devant
 
-![](/media/archive/a89295a6b3197af788c98279.jpg)
+![](/media/archive/2011/a89295a6b3197af788c98279.webp)
 
 **devant**
 
 Derrière
 
-![](/media/archive/6a0640619716510c5858340c.jpg)
+![](/media/archive/2011/6a0640619716510c5858340c.webp)
 
 **derrière**
 
 Les sachets et la notice
 
-![](/media/archive/b400e9493188d18e12103b3e.jpg)
+![](/media/archive/2011/b400e9493188d18e12103b3e.webp)
 
 **Les sachets et la notice**
 
@@ -47,7 +47,7 @@ Les sachets et la notice
 
 Bon et bien c’est des minifigs donc c’est du grand classique à monter. Il y en a 7, 3 enfants et 4 adultes, plus 1 bonhomme de neige à construire qui est très réaliste et très sympa.
 
-![](/media/archive/e813fe3c3d2f16ac479eff6f.jpg)
+![](/media/archive/2011/e813fe3c3d2f16ac479eff6f.webp)
 
 **Etape 1 : les minifigs**
 
@@ -59,7 +59,7 @@ Cela étant dit, dans sa forme présente je le trouve vraiment parfait, et d’u
 
 Et donc avec les minifigs et les accessoires ça donne ça :
 
-![](/media/archive/c99fce135c91cb59912febc4.jpg)
+![](/media/archive/2011/c99fce135c91cb59912febc4.webp)
 
 **Etape 2 : le banc et le lampadaire**
 
@@ -71,7 +71,7 @@ Le sapin est construit par niveau autour d’un axe Technic central et il est tr
 
 Et puis il est bien grand ce sapin.
 
-![](/media/archive/d0ce9037a709624399924e52.jpg)
+![](/media/archive/2011/d0ce9037a709624399924e52.webp)
 
 **Etape 3 : le sapin, les cadeaux et l’échelle**
 
@@ -85,11 +85,11 @@ La construction est très intéressante car elle propose des concepts d’assemb
 
 Et voilà le magasin est prêt à accueillir tous ces clients.
 
-![](/media/archive/862ae91997f1fbd6a18fe5e1.jpg)
+![](/media/archive/2011/862ae91997f1fbd6a18fe5e1.webp)
 
 **Etape 4 : magasin vue avant**
 
-![](/media/archive/4d8eb146e50444a3b2019602.jpg)
+![](/media/archive/2011/4d8eb146e50444a3b2019602.webp)
 
 **Etape 4 : magasin vue arrière**
 
@@ -102,7 +102,7 @@ Un mot sur le prix, il est quand même un peu élevé vu qu’il contient beauco
 
 Un set à conseiller à tout le monde, passionné ou pas.
 
-![](/media/archive/e2f69db0f701894ff91f4b70.jpg)
+![](/media/archive/2011/e2f69db0f701894ff91f4b70.webp)
 
 **Le set complet**
 

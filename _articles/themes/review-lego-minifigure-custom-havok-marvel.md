@@ -12,7 +12,7 @@ source_url: "https://www.freelug.org/spip.php?article2527"
 
 Aujourd’hui je vous propose la review d’une figurine custom du personnage de **Havok**.
 
-![](/media/archive/1db0f118ba2088df36c33704.png)
+![](/media/archive/2016/1db0f118ba2088df36c33704.png)
 
 > _Phoenix_ est un créateur de custom reconnu par la communauté AFOL. Ses customs sont créés à partir de pièces officielles et sont sérigraphiées avec le même procédé que chez LEGO.
 
@@ -22,7 +22,7 @@ Vous pouvez retrouver ses créations sur son site _[phoenixcustombricks.com](htt
 
 La fig que je vais vous présenter est issue du comics _[X-Men](https://fr.wikipedia.org/wiki/X-Men)_ édité par _[Marvel](https://fr.wikipedia.org/wiki/Marvel_Comics)_.
 
-![](/media/archive/53bf93a365caf6ffd665a96e.png)
+![](/media/archive/2017/53bf93a365caf6ffd665a96e.png)
 
 * * *
 
@@ -30,23 +30,23 @@ La fig que je vais vous présenter est issue du comics _[X-Men](https://fr.wikip
 
 Son vrai nom est Alexander Summers. Il est le frère du mutant nommé _Cyclope_ (Scott Summers), leader de l’équipe des _X-Men_. Après la mort de leurs parents, les deux frères sont séparés. Alex ne montre aucun signe de mutation avant de se faire capturer par Ahmet Abdol, le _Monolithe Vivant_ (source _[Wikipedia](https://fr.wikipedia.org/wiki/Havok_\(comics\))_).
 
-![](/media/archive/887638c7b84748679e54b2e3.jpg)
+![](/media/archive/2017/887638c7b84748679e54b2e3.webp)
 
 * * *
 
 De face la sérigraphie respecte complètement le costume du super-héros, les sérigraphies du torse, bien que simples sont sublimes. Le visage est très bien réalisé, le ton "chair" ne parait pas passé sur la tête noire.
 
-[![](/media/archive/76accdcf058fca197e58dd43.jpg)](https://www.freelug.org/IMG/jpg/CustomHavok_01.jpg)
+[![](/media/archive/2017/76accdcf058fca197e58dd43.webp)](https://www.freelug.org/IMG/jpg/CustomHavok_01.jpg)
 
 De dos on retrouve quasiment le même dessin que sur le recto. La réalisation est toujours impeccable.
 
-[![](/media/archive/987cb6be7ba35122e47d694f.jpg)](https://www.freelug.org/IMG/jpg/CustomHavok_02.jpg)
+[![](/media/archive/2017/987cb6be7ba35122e47d694f.webp)](https://www.freelug.org/IMG/jpg/CustomHavok_02.jpg)
 
 Côtés gauche et droit, nous avons droit à une sérigraphie sur chaque bras. C’est un plus qui ajoute au réalise du costume.
 
-[![](/media/archive/60ff18a2b7a96f079ecf04ae.jpg)](https://www.freelug.org/IMG/jpg/CustomHavok_03.jpg)
+[![](/media/archive/2017/60ff18a2b7a96f079ecf04ae.webp)](https://www.freelug.org/IMG/jpg/CustomHavok_03.jpg)
 
-[![](/media/archive/952fcf0ddf75c6188a9cd89f.jpg)](https://www.freelug.org/IMG/jpg/CustomHavok_04.jpg)
+[![](/media/archive/2017/952fcf0ddf75c6188a9cd89f.webp)](https://www.freelug.org/IMG/jpg/CustomHavok_04.jpg)
 
 * * *
 

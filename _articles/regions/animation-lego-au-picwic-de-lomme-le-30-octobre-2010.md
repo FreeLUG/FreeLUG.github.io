@@ -15,7 +15,7 @@ source_url: "https://www.freelug.org/spip.php?article1244"
 
 Comme en 2009, le magasin PicWic de Lomme et LEGO se sont associés pour faire une semaine d’animations du 27 octobre au 8 novembre 2010 au moment des vacances de la Toussaint. Cette année le thème était le train, avec notamment la réalisation au 30/1ème de l’ancienne locomotive verte du set RC Marchandise.
 
-![](/media/archive/1c673cca40ebfc4b7ddb5ead.jpg)
+![](/media/archive/2011/1c673cca40ebfc4b7ddb5ead.webp)
 
 **Train RC au 30/1 ème**
 
@@ -27,31 +27,31 @@ Lors de la préparation, PicWic nous fournissant l’espace et les tables néces
 
 Pour le réseau de trains, ayant participé indirectement au [LEGOWORLD 2010](/articles/legoworld-2010-resume-de-la-dixieme-edition/) qui se terminait deux jours plutôt (j’y reviendrais), en réalisant une modeste partie du réseau de BeLUG de 35m de long avec la reproduction d’une partie de la gare de Mariembourg ; avec Vincent, Jean-François et Ludo, nous avons imaginé une compression de ce réseau en rapprochant les 2 gares distantes de 35m en une seule.
 
-![](/media/archive/c0ca8d782d05df66099f48cb.jpg)
+![](/media/archive/2011/c0ca8d782d05df66099f48cb.webp)
 
 **Réseau de trains**
 
 Le cœur de la présentation au PicWic de Lomme réunissait ainsi la reproduction de la gare voyageur de Treignes avec son bâtiment voyageur et le dépôt de Mariembourg avec sa rotonde, son parc à charbon, sa fosse et son château d’eau. Le tout agrémenté de locomotives vapeur, trains marchandises...
 
-![](/media/archive/2f3573483adfb162132864d5.jpg)
+![](/media/archive/2011/2f3573483adfb162132864d5.webp)
 
 **Mariembourg et Treignes réunies**
 
 A deux pas, se tenait Michel, avec son parcours de GBB.
 
-![](/media/archive/23a320c75cc59dba95e383b5.jpg)
+![](/media/archive/2011/23a320c75cc59dba95e383b5.webp)
 
 **Michel et son GBB**
 
 Au final, une journée bien chargée, un public ravi, le personnel de PicWic enchanté et des animateurs LEGO qui se demandaient où étaient les enfants qui avaient désertés leur stand...
 
-![](/media/archive/7ada6762e6fdcf55c895241c.jpg)
+![](/media/archive/2011/7ada6762e6fdcf55c895241c.webp)
 
 **Espace spécifique pour les animations LEGO**
 
 Cerise sur le gâteau, le directeur du magasin a mis à disposition une vitrine LEGO pour y exposer quelques réalisations originales, j’y ai glissé pour quelques semaines ma 141R accompagnée d’un poste d’aiguillage, plus quelques petites choses.
 
-![](/media/archive/88c28bba8afa47753ab9cb8c.jpg)
+![](/media/archive/2011/88c28bba8afa47753ab9cb8c.webp)
 
 **Vitrine mise à disposition**
 
@@ -77,6 +77,6 @@ Expérience à renouveler sans aucun doutes
 
 **LEGOWORLD 2010,** de retour de Hollande, le jeudi 28, les FreeLUGiens se sont arrêtés en chemin pour enfin faire un vrai repas après dix jours à Zwolle, l’occasion de manger tous ensembles et faire un petit tour au PicWic, comme Annie en pleine action pour construire une grande brique.
 
-![](/media/archive/f3eaf2ed6452a5faa3696dfd.jpg)
+![](/media/archive/2011/f3eaf2ed6452a5faa3696dfd.webp)
 
 **Annie en action**

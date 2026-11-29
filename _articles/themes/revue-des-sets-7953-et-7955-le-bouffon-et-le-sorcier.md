@@ -18,23 +18,23 @@ Mais point de guerriers, de soldats ou de (preux) chevaliers pour cette premièr
 
 C’est en effet à deux personnages d’un autre genre auquel nous avons droit : un bouffon (ou fou du roi, référence 7953) et un sorcier (référence 7955).
 
-![](/media/archive/1c71ca49db774cccf9e60e60.jpg)
+![](/media/archive/2010/1c71ca49db774cccf9e60e60.webp)
 
 Les boîtes sont légèrement plus petites que les précédentes Impulse, on fait l’économie d’un peu de carton.
 
 A l’arrière, comme pour tout Impulse, juste du texte.
 
-![](/media/archive/0ba05f2b8d4c0b7d10f3f72e.jpg)
+![](/media/archive/2010/0ba05f2b8d4c0b7d10f3f72e.webp)
 
 22 pièces pour le fou, 19 pour le sorcier, un prix d’environ 4 euro.
 
-![](/media/archive/d117ae54db58ce972fde5e9d.jpg)
+![](/media/archive/2010/d117ae54db58ce972fde5e9d.webp)
 
 ## Le sorcier 7955
 
 Nous avons droit ici à un magnifique sorcier de couleur vert foncé (dark green). Chapeau sérigraphié aux armoiries de sa faction, jambes également décorées, seul le buste est uni.
 
-![](/media/archive/4126fcb337361b6ab4b1d8f3.jpg)
+![](/media/archive/2010/4126fcb337361b6ab4b1d8f3.webp)
 
 La barbe noire, qui était jusqu’alors une [PNITS](/articles/les-pieces-pnits/), est maintenant banalisée avec cette boîte d’entrée de gamme. [Son prix devrait chuter rapidement sur Bricklink](http://www.bricklink.com/search.asp?itemID=1845&colorID=11).
 
@@ -42,19 +42,19 @@ En accessoire, l’inévitable baguette, mais aussi une table avec fioles, et un
 
 Bien évidemment, on ne peut que rapprocher ce sorcier du [magicien de la gamme précédente, lui-même en boîte Impulse 5614](/articles/sets-impulse-partie-2-2-castle/). Ce qui nous donne un petit combat entre le Bien et le Mal.
 
-![](/media/archive/f0cf75a43baaddc5738dd53a.jpg)
+![](/media/archive/2010/f0cf75a43baaddc5738dd53a.webp)
 
 ## Le bouffon 7953
 
 Du côté des gentils, ce bouffon apportera rires aux bonnes gens de votre cité médiévale, avec son spectacle de jonglerie sur sa petite scène.
 
-![](/media/archive/823c016b4a37dd2c5bcb6e87.jpg)
+![](/media/archive/2010/823c016b4a37dd2c5bcb6e87.webp)
 
 Le personnage, très proche du fou de la gamme précédente, est cette fois-ci dans les couleurs blanche et rouge. A la différence de son prédécesseur, le dos est également sérigraphié, et la tête est à double face (qui correspond donc à celle du [set 7079](http://www.brickset.com/detail/?Set=7079-1)).
 
 Mais qu’on se le dise, le "rouge et bleu" ne se laissera pas prendre sa place aussi facilement !
 
-![](/media/archive/fc26b0245ca9f336317fff12.jpg)
+![](/media/archive/2010/fc26b0245ca9f336317fff12.webp)
 
 ## Conclusion
 

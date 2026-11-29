@@ -30,27 +30,27 @@ Comme les pièces LEGO en formes de dômes hémisphériques les plus grandes ne 
 
 La première grille est composée de carreaux de la taille d’une brique. Peu importe l’échelle tant que la proportion hauteur sur largeur (1,2) est respectée. Chacun des trois niveaux est découpé suivant un diamètre.
 
-[![](/media/archive/bc23fd66241e286279438a82.jpg)](https://www.freelug.org/IMG/jpg/grid1.jpg)
+[![](/media/archive/2012/bc23fd66241e286279438a82.webp)](https://www.freelug.org/IMG/jpg/grid1.jpg)
 
 Ces trois diamètres servent à tracer trois cercles sur la grille suivante, composée de carrés. Ces cercles permettent de déterminer quels carrés doivent ou non être noircis (ceux qui sont inclus à plus de la moitié dans le cercle). On obtient finalement les formes successives à reproduire avec des briques.
 
-[![](/media/archive/01586ee8d0d8fc3a8f7c5cd6.jpg)](https://www.freelug.org/IMG/jpg/Grid2.jpg)
+[![](/media/archive/2012/01586ee8d0d8fc3a8f7c5cd6.webp)](https://www.freelug.org/IMG/jpg/Grid2.jpg)
 
 La dernière image illustre le résultat final. Bien sûr, cette méthode n’indique pas quelles tailles de briques utiliser pour reproduire les formes successives. Ce type de problème est difficile à programmer alors qu’un être humain le résout facilement. Le dôme, constitué uniquement de briques n’est pas joli. On va améliorer l’aspect en les combinant avec des plates.
 
-![](/media/archive/4fb8aa7b192d337e14c57ea6.jpg)
+![](/media/archive/2012/4fb8aa7b192d337e14c57ea6.jpg)
 
 Pour utiliser des plates, on change simplement la première grille pour une grille plus fine, avec un rapport hauteur sur largeur de 0,4.
 
-[![](/media/archive/c031cb2711d3347bbe476d42.jpg)](https://www.freelug.org/IMG/jpg/Grid3.jpg)
+[![](/media/archive/2012/c031cb2711d3347bbe476d42.webp)](https://www.freelug.org/IMG/jpg/Grid3.jpg)
 
 Il faut bien comprendre que rien n’oblige à utiliser des cercles dont la taille est un multiple de l’unité de base, et même un changement de diamètre minime peux avoir des conséquences sur la forme du cercle pixelisé. Les grilles montrent les tracés pour la première couche de briques et les deux couches de plates suivantes.
 
-[![](/media/archive/f610e8cd48f382d08951eb62.jpg)](https://www.freelug.org/IMG/jpg/Grid4.jpg)
+[![](/media/archive/2012/f610e8cd48f382d08951eb62.webp)](https://www.freelug.org/IMG/jpg/Grid4.jpg)
 
 Le dôme final, utilisant des briques et des plates, apparaît bien plus lisse. Ce n’est pas encore parfait, mais c’est un dôme de petite taille pour cette technique et vous pouvez l’améliorer en utilisant des plates lisses ou des petites briques pentues comme la « cheese slope ».
 
-![](/media/archive/8c65d280dd73fe09c12608f2.jpg)
+![](/media/archive/2012/8c65d280dd73fe09c12608f2.jpg)
 
 ## Les programmes
 
@@ -58,44 +58,44 @@ La technique de la grille papier fonctionne mais elle reste approximative et lon
 
 Le programme permet de choisir la taille du dôme et donne pour chaque coordonnée la hauteur de la construction (en nombre de plates). Ici, le programme de Gugick pour un dôme de 32 tenons de diamètre.
 
-[![](/media/archive/96008d55f085a0b1755ffb1b.jpg)](https://www.freelug.org/IMG/jpg/program01.jpg)
+[![](/media/archive/2012/96008d55f085a0b1755ffb1b.webp)](https://www.freelug.org/IMG/jpg/program01.jpg)
 
 Même si le calcul est automatisé, pour ces modèles de grande taille il faut faire preuve d’organisation au moment de passer au montage. Une méthode consiste à monter d’abord une structure composée uniquement de briques, en partant de la périphérie qui constitue la base en repérant les chiffres supérieurs aux multiples de trois successifs.
 
-![](/media/archive/fe78168beddb702476e3f85d.jpg)
+![](/media/archive/2012/fe78168beddb702476e3f85d.webp)
 
 Un filtre permet de n’afficher que les couches supérieures dans le programme que je vous propose.
 
-![](/media/archive/f13629ca694ee3b16f376d31.jpg)
+![](/media/archive/2012/f13629ca694ee3b16f376d31.webp)
 
 Dans une seconde phase, les manques sont complétés avec des plates, généralement de petites tailles (beaucoup de 1x1 et 1x2).
 
 Comme vous pouvez le constater sur la photo ci-contre, le résultat est parfait pour ce dôme de grand diamètre, mais prenez bien en compte que ce type de construction nécessite une très grande quantité de pièces.
 
-[![](/media/archive/f89977787a11a19b70eab36c.jpg)](https://www.freelug.org/IMG/jpg/domecreator.jpg)
+[![](/media/archive/2012/f89977787a11a19b70eab36c.webp)](https://www.freelug.org/IMG/jpg/domecreator.jpg)
 
 Pour finir, voici la notice de montage pour ce dôme hémisphérique de 8 tenons de diamètre.
 
 ## Notice d’un dôme de diamètre 8
 
-[![](/media/archive/b5193e3e44d0d40315ef764c.png)](https://www.freelug.org/IMG/png/TennisBall_0_00_ci.png)
+[![](/media/archive/2012/b5193e3e44d0d40315ef764c.png)](https://www.freelug.org/IMG/png/TennisBall_0_00_ci.png)
 
-[![](/media/archive/8e48842a76455a5c6ce07fde.png)](https://www.freelug.org/IMG/png/TennisBall_0_01_ci.png)
+[![](/media/archive/2012/8e48842a76455a5c6ce07fde.png)](https://www.freelug.org/IMG/png/TennisBall_0_01_ci.png)
 
-[![](/media/archive/f396f00771c54441e21babd9.png)](https://www.freelug.org/IMG/png/TennisBall_0_02_ci.png)
+[![](/media/archive/2012/f396f00771c54441e21babd9.png)](https://www.freelug.org/IMG/png/TennisBall_0_02_ci.png)
 
-[![](/media/archive/137e4970e08a43abed5ab482.png)](https://www.freelug.org/IMG/png/TennisBall_0_03_ci.png)
+[![](/media/archive/2012/137e4970e08a43abed5ab482.png)](https://www.freelug.org/IMG/png/TennisBall_0_03_ci.png)
 
-[![](/media/archive/d3080a26d968037e30847002.png)](https://www.freelug.org/IMG/png/TennisBall_0_04_ci.png)
+[![](/media/archive/2012/d3080a26d968037e30847002.png)](https://www.freelug.org/IMG/png/TennisBall_0_04_ci.png)
 
 * * *
 
 Téléchargez la feuille de calcul DomeCreator pour OpenOfficeCalc ou Excel
 
-[![](/media/archive/a2154a8921cffe95fc3bd958.svg)](https://www.freelug.org/IMG/ods/DomeCreator.ods "OpenDocument Spreadsheet - 23.9 kio")
+[![](/media/archive/2012/a2154a8921cffe95fc3bd958.svg)](https://www.freelug.org/IMG/ods/DomeCreator.ods "OpenDocument Spreadsheet - 23.9 kio")
 
 **DomeCreator (OpenDocument)**
 
-[![](/media/archive/e5b5e142e24fa16fe6ca2ffd.svg)](https://www.freelug.org/IMG/xls/DomeCreator.xls "Excel - 203.5 kio")
+[![](/media/archive/2012/e5b5e142e24fa16fe6ca2ffd.svg)](https://www.freelug.org/IMG/xls/DomeCreator.xls "Excel - 203.5 kio")
 
 **DomeCreator (Excel)**

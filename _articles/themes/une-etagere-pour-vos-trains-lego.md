@@ -22,7 +22,7 @@ Alors j’ai décidé dans un premier temps de réfléchir aux dimensions, à l�
 
 ## Voici ce qui ressort de mes premières idées
 
-![](/media/archive/f2c9d24c77cdad3cf41b71b7.jpg)
+![](/media/archive/2007/f2c9d24c77cdad3cf41b71b7.webp)
 
 Pour information :
 
@@ -36,15 +36,15 @@ Pour information :
 
 ## Voici le résultat final :
 
-![](/media/archive/35b970502b475df88732c366.jpg)
+![](/media/archive/2007/35b970502b475df88732c366.webp)
 
 \_
 
-![](/media/archive/4d4f21dce8965341d143ff9e.jpg)
+![](/media/archive/2007/4d4f21dce8965341d143ff9e.webp)
 
 \_
 
-![](/media/archive/83ce72673a6e9e26d7480a75.jpg)
+![](/media/archive/2007/83ce72673a6e9e26d7480a75.webp)
 
 \_
 

@@ -15,19 +15,19 @@ Les 2 et 3 décembre 2017 nous avons eu le plaisir d’exposer au TGS [Toulouse 
 
 Nous avons pu avoir un superbe stand sur fond noir, idéal pour les photos !
 
-![](/media/archive/d59eeb380c1aa284ec3f7bbc.jpg)
+![](/media/archive/2018/d59eeb380c1aa284ec3f7bbc.webp)
 
 Quelle est votre version de L’UCS Millennium falcon préférée ? Celle de 2018 ou 2008 ? ;)
 
-![](/media/archive/0ebaf951d3e07eff153a728f.jpg)
+![](/media/archive/2018/0ebaf951d3e07eff153a728f.webp)
 
 Il y avait du monde, beaucoup de monde !
 
-![](/media/archive/a72ab06f8c4a059a5d331d47.jpg)
+![](/media/archive/2018/a72ab06f8c4a059a5d331d47.webp)
 
 Et un stormpooper ;)
 
-![](/media/archive/b48f3f6338b5da5d4550a4f4.jpg)
+![](/media/archive/2018/b48f3f6338b5da5d4550a4f4.webp)
 
 Vous pouvez retrouver [plus de photos dans cet album](https://flic.kr/s/aHsma9YLq5)
 

@@ -15,11 +15,11 @@ Suite à une invitation du collectif contre la future implantation de la déchar
 
 C’est donc sous un barnum que je me suis installé, dés 8h, en compagnie d’autres exposants qui présentaient entre autres des pow pow , (petits bateaux qui avancent grâce à une pièce chauffée par une bougie.
 
-![](/media/archive/c89deb647a7eeedd4aafae31.jpg)
+![](/media/archive/2012/c89deb647a7eeedd4aafae31.webp)
 
 Sans surprise, j’ai présenté le BOURBON et sa houle animée, la barge animée de l’Ile de Batz, un circuit de trains et... un panneau en briques : _NON A LA DECHARGE_, histoire de marquer le coup sans être politique.
 
-![](/media/archive/a1c77a41b2a387ed948a38f9.jpg)
+![](/media/archive/2012/a1c77a41b2a387ed948a38f9.webp)
 
 L’électricité du stand était fournie par un groupe électrogène assez bruyant, il a fallu augmenter un peu la puissance vu le nombres de transfos 9v. C’est le charme de la campagne profonde juste à coté de la ferme et ses vaches !
 

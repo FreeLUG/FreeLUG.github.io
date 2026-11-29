@@ -12,7 +12,7 @@ source_url: "https://www.freelug.org/spip.php?article1111"
 
 Deux jours de jeu et de construction, presque sans dormir, ce n’est pas si long que ça !
 
-[![](/media/archive/1531635e439c9a899bdfe112.jpg)](https://www.freelug.org/IMG/jpg/Sans-titre-1-2.jpg)
+[![](/media/archive/2010/1531635e439c9a899bdfe112.webp)](https://www.freelug.org/IMG/jpg/Sans-titre-1-2.jpg)
 
 **vue d’ensemble du stand**
 
@@ -24,7 +24,7 @@ Cette année, on a pu y voir quelques modèles Star Wars, des dioramas Star Wars
 
 Personnellement je me suis consacré à la création d’une région d’orcs. Beaucoup de gris foncé, mais un peu de bleu pour une petite rivière qui fait tourner un pilon...
 
-![](/media/archive/e529a4fcd0e99146ea0b9c80.jpg)
+![](/media/archive/2010/e529a4fcd0e99146ea0b9c80.webp)
 
 **la partie des orcs**
 
@@ -46,13 +46,13 @@ En 2009, j’avais fait juste un passage éclair à Saint-Etienne pour cette exp
 
 Dix ans que j’avais ça en tête et ça y est, je me décide enfin à la construire, ma base "space pirate". Certains diront qu’il serait temps, mais, ça ne se construit pas comme ça. Je voulais que, en voyant l’ile, on ait l’impression de se retrouver devant un village colonial en bord de mer. Alors qu’il n’en est rien...
 
-![](/media/archive/3b6a2cc1f342802af0460ad4.jpg)
+![](/media/archive/2010/3b6a2cc1f342802af0460ad4.webp)
 
 **La base Space Pirate**
 
 Grâce à l’envoi de la part de LEGO France, nous avons pu présenter une partie des jeux disponible en magasin. L’ambiance étant à ce mode de loisir, dans le hall d’exposition, nous avons très vite pris le pas sur le jeu, au détriment de la grande bataille entre les nains et les goblins. Beaucoup de visiteurs et d’exposants ont élu domicile sur nos tables pour tester le [Minotaurus](/articles/revue-de-la-boite-3841-minotaurus/) ou le [Creationary](/articles/revue-de-la-boite-3844-creationary/). Ce dernier nous a permis d’ailleurs de contempler des créations mémorables et innommables, mais tout cela dans la bonne humeur !
 
-![](/media/archive/72fc9d6dcd34c60cba9ca33e.jpg)
+![](/media/archive/2010/72fc9d6dcd34c60cba9ca33e.webp)
 
 **Un zoo !!**
 
@@ -66,7 +66,7 @@ L’ambiance a été très sympa, on a bien ri, le sommeil a manqué surtout pou
 
 Merci à l’organisation, ce fut une bonne exposition, en espérant revenir l’année prochaine :) et merci aux FreeLUGiens ;)
 
-![](/media/archive/80ce6496952c9a6279ebaba2.jpg)
+![](/media/archive/2010/80ce6496952c9a6279ebaba2.webp)
 
 **Le méchant Sarlac !!**
 
@@ -82,7 +82,7 @@ J’aime beaucoup cet événement, de part la diversité des visiteurs et des ex
 
 Enfin, j’adresse un grand merci aux organisateurs qui oeuvrent à rendre ce week-end complètement hors du temps, avec les costumes et le repas d’époque, les démonstrations de combat à l’arme blanche... C’est génial ! A l’année prochaine !
 
-![](/media/archive/4e14a5b26d47904b778c3b24.jpg)
+![](/media/archive/2010/4e14a5b26d47904b778c3b24.webp)
 
 **Le village des nains de Laurent.**
 

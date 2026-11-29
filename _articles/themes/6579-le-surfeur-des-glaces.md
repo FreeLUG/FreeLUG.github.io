@@ -22,7 +22,7 @@ J’ai découvert la série Arctic lors de l’achat d’un lot. La boîte étai
 
 La face avant représente le char à voile en action avec la base en arrière plan et le dos présente deux modèles alternatifs.
 
-![](/media/archive/43d7fd6373b1374e42b8024b.jpg)
+![](/media/archive/2010/43d7fd6373b1374e42b8024b.webp)
 
 ## Le contenu
 
@@ -33,29 +33,29 @@ A l’intérieur de la boîte, il y a :
 **–** Une notice de montage  
 **–** Une planche d’autocollant
 
-![](/media/archive/a384345fa7b2812b8f7b0ffc.jpg)
+![](/media/archive/2010/a384345fa7b2812b8f7b0ffc.webp)
 
 ## Montage du modèle
 
 Comme toujours, tout commence par l’ouverture des deux sachets. Le premier contient 22 pièces (à gauche) et le second, 18 pièces (à droite).
 
-![](/media/archive/fda3459f74f1033cba6c4d8d.jpg)
+![](/media/archive/2010/fda3459f74f1033cba6c4d8d.webp)
 
 Le montage se fait rapidement (18 étapes). On commence par la minifig et la base.
 
-![](/media/archive/27a3bbb00a1514e6e08c9579.jpg)
+![](/media/archive/2010/27a3bbb00a1514e6e08c9579.webp)
 
 Ensuite, on attaque le char qui possède 2 patins sous le châssis
 
-![](/media/archive/121e83ec7112ee31f69ce4be.jpg)
+![](/media/archive/2010/121e83ec7112ee31f69ce4be.webp)
 
 Et voila le char prêt à prendre le vent.
 
-![](/media/archive/6e237f10322f7340a14a4bfe.jpg)
+![](/media/archive/2010/6e237f10322f7340a14a4bfe.webp)
 
 ## Montages alternatifs
 
-![](/media/archive/2edbc120075e9f8edc7a449f.jpg)
+![](/media/archive/2010/2edbc120075e9f8edc7a449f.webp)
 
 ## Conclusion
 
@@ -64,10 +64,10 @@ Un petit modèle rapidement monté, avec quelques pièces sympas et des couleurs
 Les pièces en plus dans le set :  
 **–** 1 piolet
 
-![](/media/archive/067968757297d910dc25bc45.jpg)
+![](/media/archive/2010/067968757297d910dc25bc45.webp)
 
 La planche d’autocollants
 
-[![](/media/archive/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/autocollant-2.zip "Zip - 181.3 kio")
+[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/autocollant-2.zip "Zip - 181.3 kio")
 
 **autocollants**

@@ -22,13 +22,13 @@ C’est sous un week-end ensoleillé que trois de nos adhérents, Richard, Erik 
 
 A l’entrée de l’exposition, Richard présentait sa fraiseuse et Jean-Louis maintenait en activité le GBB et présentait quelques modèles UCS StarWars, ainsi que son jeu d’echec sur le thème d’Endor.
 
-![](/media/archive/8b8e96c80ebc154be00a9f59.jpg)
+![](/media/archive/2006/8b8e96c80ebc154be00a9f59.webp)
 
 **GBB, Fraiseuse et StarWars**
 
 A l’interieur, Erik présentait un petit réseau ferriovaire comprenant sa gare et quelques trains.
 
-![](/media/archive/1fbd4f3f9af89bd2b45c4600.jpg)
+![](/media/archive/2006/1fbd4f3f9af89bd2b45c4600.webp)
 
 **Le réseau**
 

@@ -20,7 +20,7 @@ Translation into French of the article [Castle ’07 Designer Feedback](http://w
 
 Classic-Castle avait proposé à ses lecteurs de poser des questions aux désigners de la gamme Castle. Voici la réponse.
 
-![](/media/archive/23615388595e4287ebb1022e.jpg)
+![](/media/archive/2007/23615388595e4287ebb1022e.webp)
 
 ## Commentaires du designer de la gamme Castle 2007
 

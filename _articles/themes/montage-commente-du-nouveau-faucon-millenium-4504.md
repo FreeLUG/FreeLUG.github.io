@@ -25,25 +25,25 @@ source_url: "https://www.freelug.org/spip.php?article262"
 
 La première chose qu’on découvre en achetant ce set est la boite (évidemment :-)).
 
-![](/media/archive/e527f99793540f47e5cffa35.jpg)
+![](/media/archive/2004/e527f99793540f47e5cffa35.webp)
 
 **La boite fermée**
 
 Et celle-ci nous réserve une bonne surprise : elle a un rabat qui permet d’être tenu encore plus en haleine avec des photos de l’interieur du Faucon Millenium, ainsi que des photos de l’enigmatique set 10131 (lire [ceci](http://eurobricks.hosting.ipsyn.com/forum/index.php?act=ST&f=2&t=107&s=62ec9836bd6c4227a20289f2d3296fc1) et [cela](http://eurobricks.hosting.ipsyn.com/forum/index.php?act=ST&f=2&t=133&s=2c8777042b89cb820ae733e8564243b0) à ce propos).
 
-![](/media/archive/c328599026070db08be527ff.jpg)
+![](/media/archive/2004/c328599026070db08be527ff.webp)
 
 **La boite avec le rabat ouvert**
 
 Sans plus attendre on ouvre la boite
 
-![](/media/archive/2245cfe2ec8d62541c5d5f1e.jpg)
+![](/media/archive/2004/2245cfe2ec8d62541c5d5f1e.webp)
 
 **La boite ouverte**
 
 On peut s’apercevoir que, comme c’est souvent l’habitude chez LEGO®, la boite n’est remplie qu’a moitié. La deuxième chose dont on s’apercoit, est la présence d’un correctif sur l’étape 57. La mise en production aurait-elle été faite dans la hâte, sans avoir le temps de tout verifier ? mystère.
 
-![](/media/archive/a7e519ff1ce92932efea66e7.jpg)
+![](/media/archive/2004/a7e519ff1ce92932efea66e7.webp)
 
 **Correction d’une erreur a l’étape 57**
 
@@ -55,7 +55,7 @@ Après avoir fait le tour de la boite, ce qui n’est pas le plus passionnant, n
 
 Les minfigs, et particulierement celle de Leia, ont participé, au moins autant que le Faucon Millenium lui-même, à rendre le précédent set ( le [7190](http://guide.lugnet.com/set/7190/) ) très recherché (il suffit de chercher le 7190 sur [bricklink](http://www.bricklink.com/) pour s’en rendre compte). Nous allons donc passer rapidement en revue les nouvelles minifigs de ce Faucon Millenium.
 
-![](/media/archive/37344b7f9aaa68908dcfe8f5.jpg)
+![](/media/archive/2004/37344b7f9aaa68908dcfe8f5.webp)
 
 **Les minifigs**
 
@@ -63,7 +63,7 @@ La première chose qui saute aux yeux, et fait bondir les puristes, est que les 
 
 Un petit détail, qui dénote un peu du manque de rigueur pour la notice, est que Han n’a pas la même couleur de veste sur la notice que celle qui est présente sur la minifig. Rien de grave, mais cela fait quand même 2 grosses erreurs sur cette notice.
 
-![](/media/archive/7f19f02fa378b84824b5b51d.jpg)
+![](/media/archive/2004/7f19f02fa378b84824b5b51d.webp)
 
 **Une autre erreur dans la notice ..**
 
@@ -73,7 +73,7 @@ Comparons, maintenant, les minifigs avec leurs ainées du 7190 :
 
 **Han Solo**
 
-![](/media/archive/5369784400358be7302b4f7b.jpg)
+![](/media/archive/2004/5369784400358be7302b4f7b.webp)
 
 **Comparaison des Han**
 
@@ -81,7 +81,7 @@ Mis a part la couleur de la "peau" de la minifig, nous constatons que cette minf
 
 **Pincess Leia**
 
-![](/media/archive/15b5eb86d11ef959b927af7c.jpg)
+![](/media/archive/2004/15b5eb86d11ef959b927af7c.webp)
 
 **Comparaison des Leia**
 
@@ -89,11 +89,11 @@ Cette princesse retrouve la même chevelure (tant recherchée) que celle du 7190
 
 **Chewbacca et C3PO**
 
-![](/media/archive/e44b8a777d555be0377b9fff.jpg)
+![](/media/archive/2004/e44b8a777d555be0377b9fff.webp)
 
 **Comparaison des Chewbacca**
 
-![](/media/archive/7767943cd59a7deaf735c650.jpg)
+![](/media/archive/2004/7767943cd59a7deaf735c650.webp)
 
 **Comparaison des c3po**
 
@@ -101,7 +101,7 @@ Rien de particulier à dire sur ces minifigs. Les couleurs ne sont pas rigoureus
 
 **Le snowtrooper et son canon**
 
-![](/media/archive/071a0d7967340dd1edc46d7e.jpg)
+![](/media/archive/2004/071a0d7967340dd1edc46d7e.webp)
 
 **Le snowtrooper et le web canon.**
 
@@ -115,53 +115,53 @@ Parmi les premières choses que j’ai constaté, il y a l’abondance de la cou
 
 Si l’on gagne dans ce faucon un bel hyperdrive (Han et Chewbacca en sont tout content :-)) ..
 
-![](/media/archive/825a68bda4834649fe8705ac.jpg)
+![](/media/archive/2004/825a68bda4834649fe8705ac.webp)
 
 **L’hyperdrive en place et fonctionnel (enfin on espère :-) )**
 
 on perd par contre bon nombre de cachette qui étaient présente dans le précédent Faucon. La seule qui reste se trouve dans le "nez" du faucon :
 
-![](/media/archive/984ae35f16fb355f53c09f3c.jpg)
+![](/media/archive/2004/984ae35f16fb355f53c09f3c.webp)
 
 **La seule cachette qui reste.**
 
 La structure externe du faucon est faite à base de pieces articulées entres elles (c’est ce qui donne la rondeur du vaisseau). Cette méthode, si elle donne de bon résultat en terme de "rondeur", a tendance à "aérer" le vaisseau, ce qui lui fait perdre un peu de réalisme.
 
-![](/media/archive/77f9a186bf7533d7811778af.jpg)
+![](/media/archive/2004/77f9a186bf7533d7811778af.webp)
 
 **Le contour du vaisseau (pas étanche tout cela :-) )**
 
 Parmi les nouveautés de ce Faucon nous avons aussi un nouveau poste de tir, dans lequel une minifig peut tenir (ce qui n’était pas vraiment le cas du précédent Faucon). Nous voyons ici Han dans ce poste.
 
-![](/media/archive/28b7f397d5be6f4db40039e5.jpg)
+![](/media/archive/2004/28b7f397d5be6f4db40039e5.webp)
 
 **Le poste de tir**
 
 Le poste de pilotage a été revu aussi. Il permet de faire tenir 2 personnages (contre un seul dans le 7190). Enfin ca c’est la théorie, dans la pratique il n’est pas aisé de les faire tenir tous les deux. Il n’y a qu’une seul position dans laquelle Han et Chewbacca peuvent tenir (le pauvre Chewbacca doit garder le bras en l’air .. il risque la crampe :-)).
 
-![](/media/archive/295d4c026df0dc23c764447b.jpg)
+![](/media/archive/2004/295d4c026df0dc23c764447b.webp)
 
 **Le poste de pilotage.**
 
-![](/media/archive/fa3bdf11e2cc0aa95c2b8ada.jpg)
+![](/media/archive/2004/fa3bdf11e2cc0aa95c2b8ada.webp)
 
 **Poste de pîlotage**
 
 Enfin dernière nouveauté interessante de ce vaisseau : la passerelle pour descendre du faucon monte et descend en tirant sur l’écoutille externe du vaisseau. Voici les images avec la passerelle relevée et avec la passerelle abaissée :
 
-![](/media/archive/1bf70a88002f320dc8a469c7.jpg)
+![](/media/archive/2004/1bf70a88002f320dc8a469c7.webp)
 
 **Passerelle fermée (vue de l’intérieur)**
 
-![](/media/archive/5cfbb504af4a7a4903c4778a.jpg)
+![](/media/archive/2004/5cfbb504af4a7a4903c4778a.webp)
 
 **La passerelle fermée**
 
-![](/media/archive/56b32d65db09ba838f6947f1.jpg)
+![](/media/archive/2004/56b32d65db09ba838f6947f1.webp)
 
 **Passerelle ouverte (vue de l’intérieur)**
 
-![](/media/archive/7e154c2130f9ad7b59faa0ca.jpg)
+![](/media/archive/2004/7e154c2130f9ad7b59faa0ca.webp)
 
 **La passerelle ouverte**
 
@@ -169,7 +169,7 @@ Enfin dernière nouveauté interessante de ce vaisseau : la passerelle pour des
 
 Han se plaignait [ici](http://www.fbtb.net/greg/swlego12.gif) de devoir retenir son souffle dans la "capsule" de survie. Ceci a été corrigé dans cette nouvelle version du Faucon Millenium, comme nous le montre cette photo comparant les 2 capsules :
 
-![](/media/archive/112bb71ec9bd0b43b0599746.jpg)
+![](/media/archive/2004/112bb71ec9bd0b43b0599746.webp)
 
 **Comparaison des capsules de secours.**
 
@@ -179,17 +179,17 @@ Par contre du fait de la construction de ce nouveau Faucon, c’est maintenant d
 
 Voici tout d’abord quelques photos des 2 vaisseaux l’un a coté de l’autre. Contrairement à ce que j’avais pu penser, ce nouveau faucon n’est pas plus petit que l’ancien.
 
-![](/media/archive/a7cb87adede1c3441613a9fe.jpg)
+![](/media/archive/2004/a7cb87adede1c3441613a9fe.webp)
 
 **Comparaison des Faucons**
 
-![](/media/archive/626cb0704c74f361b91a4094.jpg)
+![](/media/archive/2004/626cb0704c74f361b91a4094.webp)
 
 **Comparaison des Faucons (bis)**
 
 D’allure générale, ce Faucon Millenium fait beaucoup plus réaliste que l’ancien, si l’on excepte son ouverture en "marguerite".
 
-![](/media/archive/5b57f004f28c6bcee41fffdf.jpg)
+![](/media/archive/2004/5b57f004f28c6bcee41fffdf.webp)
 
 **Le Faucon "ouvert"**
 

@@ -18,11 +18,11 @@ Ce fait mérite d’être signalé car c’est plutôt rare par chez nous.
 
 Ronan de Concarneau dont c’est sa première sortie officielle en salon, m’a fait l’amitié de venir et présenter sa collection de 600 minifigs et un diorama.
 
-![](/media/archive/c8c29ccef7c1a27ca9d55093.jpg)
+![](/media/archive/2008/c8c29ccef7c1a27ca9d55093.webp)
 
 Pour ma part, j’ai présenté la suite et fin de mon réseau trains et ferries.
 
-![](/media/archive/46d061564552273ba0c795a0.jpg)
+![](/media/archive/2008/46d061564552273ba0c795a0.webp)
 
 Le réseau ne sera plus représenté chez moi sauf décision de mon club vis à vis des enfants, en revanche, il sera visible dans les villes qui m’accueilleront comme Dinan à la rentrée.
 

@@ -27,7 +27,7 @@ J’ai commandé la boîte sur le Shop Lego en ligne, pratiquement dès sa mise 
 
 La boîte LEGO est classique mais très jolie. Le camion en jette. Tout laisse augurer une belle construction.
 
-![](/media/archive/0f901c977274005fbf0ca80b.jpg)
+![](/media/archive/2010/0f901c977274005fbf0ca80b.webp)
 
 **La belle boîte de la bête !**
 
@@ -35,7 +35,7 @@ On entend bien bouger les pièces à l’intérieur. Ce qui veut dire qu’il re
 
 A l’ouverture, on trouve deux livrets pour la notice, une superbe planche d’autocollants que j’ai collé (il va neiger !), les pneus qui se baladent et 7 sachets de pièces, non numérotés.
 
-![](/media/archive/31f6bdd640cccb14306b49a5.jpg)
+![](/media/archive/2010/31f6bdd640cccb14306b49a5.webp)
 
 **Le contenu...**
 
@@ -43,19 +43,19 @@ La construction commence par le châssis, puis, en partant vers l’avant, la di
 
 Les barres Technic sont repérées par leurs tailles. En plus, une vue à l’échelle 1 les représente sur la notice. On ne peut pas se tromper.
 
-![](/media/archive/f2efe5605e52a8b3bb41ba47.jpg)
+![](/media/archive/2010/f2efe5605e52a8b3bb41ba47.webp)
 
 **Etape du châssis.**
 
 On enchaîne par le moteur, bien visible une fois le camion fini. Il n’y a rien d’extraordinaire à ce moteur. C’est un Technic tout simple. Je le regrette un peu, car tout de même, pour de la course, il manque une bonne prise d’air et quelques pièces pour simuler un gros turbocompresseur. Surtout quand on voit la taille du pot d’échappement.
 
-![](/media/archive/8083c818559f82ddc07851d2.jpg)
+![](/media/archive/2010/8083c818559f82ddc07851d2.webp)
 
 **Le V8 un peu dépouillé.**
 
 Après avoir assemblé le pont arrière, en "métapièce et avec un nouveau différentiel, on passe au montage de la cabine. Et là, placement des grands autocollants. Pour le premier, argh, blocage, il n’y a aucun numéro pour les repérer. Mais bon, ils sont quand même bien reconnaissables. Deuxième angoisse, ils sont légèrement électriques et se plaquent tout seul sur la pièce ! Enfin, ils se décollent très bien. Tant qu’on ne les lâche pas complètement, on a droit à plusieurs tentatives. Ils sont très fins, très propres. On les distingue à peine une fois posés. En fait, je me plains, mais c’est un vrai régal à placer. Ils épousent parfaitement les pièces. Le rendu final en vaut vraiment le coup. En fait, ce que je n’aime pas, c’est quand un autocollant recouvre plusieurs pièces. Ce n’est pas le cas ici.
 
-![](/media/archive/c0fb82d9818d9b3fd8c8d6e8.jpg)
+![](/media/archive/2010/c0fb82d9818d9b3fd8c8d6e8.webp)
 
 **La pose des autocollants.**
 
@@ -65,6 +65,6 @@ Pour les regrets, il y a le moteur, mais je vous en ai déjà parlé. La cabine 
 
 Sinon, je ne suis pas déçu du tout par le rendu final ! On a un camion agressif, qui devrait faire bien peur au bitume. Les logos sont superbes, il y a eu de la recherche, j’adore le "smooth oil" ! C’est vraiment un chouette modèle, pour tous les fans de camions. On l’a examiné sous toutes les coutures avec Elvisnake et Ramoutcho (du forum SeTechnic), on n’a pas trouvé grand chose à ajouter. Mais cela pourra faire l’objet d’un autre article.
 
-![](/media/archive/f1684c4e303d9bf9598866e7.jpg)
+![](/media/archive/2010/f1684c4e303d9bf9598866e7.webp)
 
 **Une gueule à tomber !!**

@@ -14,28 +14,28 @@ Commencé le premier janvier 2010, j’ai mis de coté toutes les extra-parts de
 
 Le fameux sac zip alimenté avec patience :
 
-![](/media/archive/edddee026f6acdf456001cde.jpg)
+![](/media/archive/2011/edddee026f6acdf456001cde.webp)
 
 Et les photos des extra-parts :
 
 Les habituelles pièces en surplus :
 
-![](/media/archive/50cf5a074e082f6c189a1079.jpg)
+![](/media/archive/2011/50cf5a074e082f6c189a1079.webp)
 
-![](/media/archive/d7ee4d07ead3715030cb4550.jpg)
+![](/media/archive/2011/d7ee4d07ead3715030cb4550.webp)
 
-![](/media/archive/8c479e26370a0f6ab79fbd28.jpg)
+![](/media/archive/2011/8c479e26370a0f6ab79fbd28.webp)
 
-![](/media/archive/38a7b80658f6eb7430f352cc.jpg)
+![](/media/archive/2011/38a7b80658f6eb7430f352cc.webp)
 
 Avec les minifigures et autres boites, beaucoup de pièces pour les personnages :
 
-![](/media/archive/3fcfca0dc981de5489b7f6f9.jpg)
+![](/media/archive/2011/3fcfca0dc981de5489b7f6f9.webp)
 
 Il y a également un bras de squelette NinjaGo monté quelques jours avant Noël ! Et des jambes de Minifig trouvé en plus dans une boite d’avion 3181 !
 
-![](/media/archive/5246bee1a3846f0019da60d2.jpg)
+![](/media/archive/2011/5246bee1a3846f0019da60d2.webp)
 
 Et d’autres beaucoup plus inattendues :
 
-![](/media/archive/ba7761e80071e768eb2188d3.jpg)
+![](/media/archive/2011/ba7761e80071e768eb2188d3.webp)

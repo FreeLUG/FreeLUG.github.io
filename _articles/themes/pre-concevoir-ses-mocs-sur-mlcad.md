@@ -65,7 +65,7 @@ Très souvent, le MOC diffère du rendu. En effet, lors de la construction, de n
 
 Réalisée pour l’exposition d’Orléans 2004, je me suis basé sur la gare de Juziers, en région parisienne. MLCad m’a permis de représenter l’espace que j’avais à disposition pour l’exposition et ainsi de définir le plan d’occupation.
 
-![](/media/archive/c699422f4c929a540ed0ceb8.jpg)
+![](/media/archive/2007/c699422f4c929a540ed0ceb8.webp)
 
 Entre les deux, on note entre autre la différence du toit. Initialement, c’était dû à un manque de slopes noires. Mais le résultat final est bien meilleur, car il m’a permis d’apporter quelques détails supplémentaires et du réalisme.
 
@@ -73,31 +73,31 @@ Entre les deux, on note entre autre la différence du toit. Initialement, c’é
 
 Rame pas excessivement complexe, la modélisation m’a surtout permis de valider la quantité des briques 1x2 grill et des 2x3 arrondies nécessaires, que j’ai pu puiser dans [mes voitures Santa-Fe](http://guide.lugnet.com/set/?q=10022%2C10025).
 
-![](/media/archive/803c2bc1594c8c2d99c438f4.jpg)
+![](/media/archive/2007/803c2bc1594c8c2d99c438f4.webp)
 
 **Aérotrain I80HV**
 
 Egalement pour l’exposition d’Orléans, j’avais prévu la reproduction de cet engin qui appartient à l’histoire orléannaise. Entre les deux, la longueur est réduite, et le support (rails tout en briques) est remplacé par du monorail.
 
-![](/media/archive/61f64964ad21c1672257ea19.jpg)
+![](/media/archive/2007/61f64964ad21c1672257ea19.webp)
 
 **Voiture de mesure Mélusine**
 
 Voiture de mesure et de contrôle qui s’insère dans une rame de TGV, cette Mélusine est basée sur le design du TGV de Xavier. Ici seul un côté a été modélisé, pour me fournir un support à la construction.
 
-![](/media/archive/e80543c8082e19a514e0f4f7.jpg)
+![](/media/archive/2007/e80543c8082e19a514e0f4f7.webp)
 
 **Gare de triage, dépôt d’Achères**
 
 Ce bâtiment, reproduction de la gare de triage du dépôt d’Achères (Yvelines) a été grandement conçu sur MLCad. On peut noter l’évolution de la taille entre les différentes versions. La version CAD ne possède aucun aménagement intérieur contrairement à la version en briques.
 
-[![](/media/archive/d86a5c8cd62c6fe38222b0fb.jpg)](https://www.freelug.org/IMG/jpg/comparaison_acheres.jpg)
+[![](/media/archive/2007/d86a5c8cd62c6fe38222b0fb.webp)](https://www.freelug.org/IMG/jpg/comparaison_acheres.jpg)
 
 **Café de la gare**
 
 Parfois, la modélisation ne permet pas d’aboutir à un résultat correct dans la réalité.
 
-![](/media/archive/d08ffb14392b75828091a732.jpg)
+![](/media/archive/2007/d08ffb14392b75828091a732.webp)
 
 Cette version CAD n’a plus grand chose à voir avec la version en briques.
 

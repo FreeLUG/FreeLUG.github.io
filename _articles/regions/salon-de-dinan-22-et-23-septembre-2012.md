@@ -23,13 +23,13 @@ Cette année, j’ai amené :
 Arrivé vendredi vers 14h, j’ai commencé le montage du stand. Brigitte et Alain Eury, en voisins et visiteurs, m’ont rejoint.  
 Le stand de 6m x 2.40m fut terminé vers les 22h, je prends mon temps maintenant.
 
-![](/media/archive/5b4856412d2d632ffe50522b.jpg)
+![](/media/archive/2012/5b4856412d2d632ffe50522b.webp)
 
 Merci à Brigitte et Alain pour le coup de main et les scénettes. Je me suis vite familiarisé avec la plate forme, réactualisée depuis, qui est un diorama alternatif car toutes les plaques de base proviennent du diorama trains et ferries, mes 19m de rails droits étaient réquisitionnés.
 
 Au final, j’ai du réapprendre ce système car il fallait repérer le courant selon les aiguillages, les rails courbes emmêlés de Brikolego ont fonctionné correctement, une première sur le Grand Ouest.
 
-![](/media/archive/3aa8d00a42e976a9398cd4e3.jpg)
+![](/media/archive/2012/3aa8d00a42e976a9398cd4e3.webp)
 
 Je travaille toujours en manuel, les enfants ont apprécié même si le niveau était assez dur durant les 2 jours. Je m’y attendais, pari réussi quand même.
 
@@ -39,11 +39,11 @@ Pour les Côtes d’Armor, ça commence à devenir intéressant, et c’était l
 
 A 10h, le stand FreeLUG, flamme sortie pour l’occasion, accueille ses premiers visiteurs, le public est ravi...
 
-![](/media/archive/156ab8d97449aafe02273890.jpg)
+![](/media/archive/2012/156ab8d97449aafe02273890.webp)
 
 Dimanche, grosse cohue, beaucoup d’enfants ont joué avec mes trains, la barge animée de l’ile de Batz tournait comme une horloge, la houle animée m’a inquiété car les axes soutenant les chenilles avaient tendance à sortir de leur trou. Le problème a été repéré et réparé en rentrant.
 
-![](/media/archive/a81e1ba2c4df66f0b575d9f3.jpg)
+![](/media/archive/2012/a81e1ba2c4df66f0b575d9f3.webp)
 
 A 18h, démontage du stand en 1 heure presque, chacun est reparti sauf moi qui sera hébergé chez Jul le local le soir.
 

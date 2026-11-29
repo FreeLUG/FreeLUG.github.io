@@ -55,7 +55,7 @@ Globalement, il vaut mieux ne pas être effrayé par l’informatique, mais à y
 
 Allez... un petit dessin pour schématiser ce que j’essaie d’expliquer et vous pourrez ensuite vous jeter dans le vide.
 
-![](/media/archive/820d2fca16020d25417f2b86.jpg)
+![](/media/archive/2007/820d2fca16020d25417f2b86.webp)
 
 Et c’est parti ! Regardez votre locomotive allumer seule ses phares à l’arrêt (eh oui le DCC permet ça) et se déplacer sur le réseau sans contrôle local. Le mieux est ensuite de prendre le contrôle d’une autre locomotive équipée DCC de votre côté (avec DecoderPro installé sur votre PC), et alors commence l’amusement total. On peut gérer le trafic avec sa(ses) locomotive(s) pilotées localement en fonction des mouvements de(s) (l’)autre(s) locomotive(s) gérée(s) par le joueur distant. Pour vous faire rêver un peu plus, imaginez qu’on peut aussi jouer avec plusieurs joueurs distants, chacun pilotant sa locomotive sur votre circuit de train.
 

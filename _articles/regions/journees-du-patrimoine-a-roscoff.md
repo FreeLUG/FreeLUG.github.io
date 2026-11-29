@@ -21,7 +21,7 @@ Le public, malgré un parcours important entre les bâtiments, est venu nombreux
 
 Les locaux ont, bien sûr, reconnu la barge de l’Ile de Batz, mais en LEGO, c’était moins sûr. Quant au mécanisme, il a fallu tout expliquer en français car certains me parlaient en breton, hum, hum... ne rigolez pas, le breton est une véritable langue !
 
-![](/media/archive/bc7dc678ac942eab2297d0e7.jpg)
+![](/media/archive/2010/bc7dc678ac942eab2297d0e7.webp)
 
 A l’heure du repas, samedi et dimanche, fort sympathique préparé par la cantine municipale, j’ai mangé avec des personnages hauts en couleurs, des troubadours, des soldats du temps du Roi soleil, des corsaires de Saint-Malo, des femmes en robe d’époque, des femmes de lle en tenue de travail, pleins de personnages allant du Moyen-Age à la Belle époque, c’était extraordinaire, j’ai même eu droit à des chants marins d’une association médiévale de Dinan.
 

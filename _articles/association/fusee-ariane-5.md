@@ -40,27 +40,27 @@ Avant de se retrouver, Gilles a [modélisé un essai de brique x4 et essayé de 
 
 Après les arrivées au compte-goutte et les cafés chamallows, nous sommes montés dans la pièce où Jérémy avait entreposé les caisses. Heureusement, il avait vidé la pièce pour l’occasion (et aussi un peu pour ses travaux d’agrandissement).
 
-![](/media/archive/2dc552907244cec2afe15db1.jpg)
+![](/media/archive/2011/2dc552907244cec2afe15db1.webp)
 
 Après plusieurs essais et discussions, nous somme partis sur la base de construction de la fusée et boosters par tranches de 4 briques de hauteur, pour les parties qui seront montées par les visiteurs. Le reste (base, tuyères, coiffes) sera déjà assemblé car il ne présente pas assez de parties similaires.
 
-![](/media/archive/d2191fb1de6f50e4b683cd3a.jpg)
+![](/media/archive/2011/d2191fb1de6f50e4b683cd3a.webp)
 
-![](/media/archive/886407b109382ab21f1cd90f.jpg)
+![](/media/archive/2011/886407b109382ab21f1cd90f.webp)
 
-![](/media/archive/5e984cd614b1ac94f2e2975c.jpg)
+![](/media/archive/2011/5e984cd614b1ac94f2e2975c.webp)
 
-![](/media/archive/89d212f31ee29856e8eac643.jpg)
+![](/media/archive/2011/89d212f31ee29856e8eac643.webp)
 
-![](/media/archive/b603f6107ddece5aeecccccd.jpg)
+![](/media/archive/2011/b603f6107ddece5aeecccccd.webp)
 
-![](/media/archive/bd677b8714cfc9d0e608214d.jpg)
+![](/media/archive/2011/bd677b8714cfc9d0e608214d.webp)
 
-![](/media/archive/bb7063a2eb5089f90de93216.jpg)
+![](/media/archive/2011/bb7063a2eb5089f90de93216.webp)
 
 Voila le résultat que nous avons obtenu après quelques heures de travail.
 
-![](/media/archive/79c9514125685f5583d6fc98.jpg)
+![](/media/archive/2011/79c9514125685f5583d6fc98.webp)
 
 Tout ceci n’est qu’un début, nous validerons surement cela à l’assemblée générale en essayant un montage à partir des plans.
 
@@ -78,11 +78,11 @@ Gilles est en train de modéliser les éléments que nous avons créés à parti
 
 Comme d’habitude, quand nous nous rencontrons l’ambiance fut calme et studieuse. Donc chahut, blagues et bêtises en tout genre, plus concours pour trouver quelles farces faire aux autres
 
-![](/media/archive/f5f1387f2fc3438cf03349c4.jpg)
+![](/media/archive/2011/f5f1387f2fc3438cf03349c4.webp)
 
-![](/media/archive/bb16027bd610b8e42f2b0180.jpg)
+![](/media/archive/2011/bb16027bd610b8e42f2b0180.webp)
 
-![](/media/archive/0fa4683f011c180fc9c9f052.jpg)
+![](/media/archive/2011/0fa4683f011c180fc9c9f052.webp)
 
 Malheureusement il n’y a pas de photos de tout ;-)
 

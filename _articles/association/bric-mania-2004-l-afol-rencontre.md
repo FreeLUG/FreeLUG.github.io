@@ -18,13 +18,13 @@ source_url: "https://www.freelug.org/spip.php?article290"
 
 Cette rencontre a donc eu lieu à Grenoble les 24 & 25 juillet. Il y a eu du monde, il y a eu du beau temps et surtout, il y a eu beaucoup de Lego ...
 
-![](/media/archive/26ee0f0b44487575b2770c60.jpg)
+![](/media/archive/2004/26ee0f0b44487575b2770c60.webp)
 
 Cela débute par l’arrivée des premiers dès le vendredi après midi. Surement les plus pressés, quoique.. Il y en a un qui a mit près de 12h pour descendre de Paris.. N’est ce pas Gilles !!
 
 La première construction mise en place fut l’imposante [usine Smart](http://gallery.freelug.org/Bricmania2004/dscn1929) de[Denis "Cdhd"](http://gallery.freelug.org/6studs/Denis_CDHD). Ensuite, le [réseau train](http://gallery.freelug.org/BricMania-2004/100_1062) commence à s’assembler sur la grande table..
 
-![](/media/archive/3b9b0fc86e8fcbc989432463.jpg)
+![](/media/archive/2004/3b9b0fc86e8fcbc989432463.webp)
 
 Et la, le premier soucis du week end apparait : le manque de tables.. Et hop.. les premiers arrivés furent de corvée de convoyage de tables !!!
 
@@ -34,7 +34,7 @@ Quand toutes les constructions LEGO furent montées, on pouvait voir qu’il y e
 
 Certaines pièces étaient aussi trés originales, et c’est trés justement que [les vaches d’Erik](http://gallery.freelug.org/BricMania-2004/100_1091) furent désignées "meilleur Moc de Bric’Mania 2004".
 
-![](/media/archive/a3fa26bc3363345d8b99ec44.jpg)
+![](/media/archive/2004/a3fa26bc3363345d8b99ec44.webp)
 
 Une autre chose fut aussi une réussite, c’est les trois présentations de Didier, Erik et Alban... vraiment très interressant de découvrir les trucs et astuces de certains.
 

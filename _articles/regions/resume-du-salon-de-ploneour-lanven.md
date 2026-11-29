@@ -17,17 +17,17 @@ Entre temps, le réseau (trains et ferries), que vous connaissez bien, a évolu�
 
 Dans ces conditions, il me paraissait naturel que la représentation legotique s’élargisse à de nouveaux membres, j’ai donc invité Ronan, et... Vincent Meew de BeLUG. Ce dernier, plus breton que belge, m’a fait l’amitié de venir et montrer au public un superbe diorama breton (10m2).
 
-![](/media/archive/c0836f6e6e4d32250a8d7c4b.jpg)
+![](/media/archive/2009/c0836f6e6e4d32250a8d7c4b.webp)
 
 Le stand FreeLUG avait donc une surface de 30m2 avec au programme : trains et ferries, diorama breton belge, collection minifigs et scène de festival rock. Plus de 1800 visiteurs sont venus nous voir, un chiffre remarquable malgré la crise et surtout le beau temps.
 
-![](/media/archive/151afedec3d9003ee205fa82.jpg)
+![](/media/archive/2009/151afedec3d9003ee205fa82.webp)
 
 Le public avec nos réalisations legotiques a vivement apprécié tous les détails. Durant les 2 jours, nous avons reçu de futurs membres (Yann, Dominick, Mickael...), nous serons dans la dizaine pour la rentrée. Notons la présence fort sympathique de Boris et son fils venus spécialement de Redon.
 
 J’ai présenté en avant première un nouveau bateau, un patrouilleur des Affaires Maritimes de Lorient "IRIS". En marge du salon, j’ai eu des contacts avec Reims pour un salon vers la mi-mai 2010. A voir !!!
 
-![](/media/archive/31175b7d3c4b69c201d90c3b.jpg)
+![](/media/archive/2009/31175b7d3c4b69c201d90c3b.webp)
 
 En conclusion,les organisateurs ont été ravis de notre prestation, vive Plonéour-Lanvern 2012.
 
@@ -41,7 +41,7 @@ jean-marc
 Belle expo, beaucoup de rencontres, et une organisation au top !  
 5 minifigs en costume breton Bigouden ont été réalisées pour l’occasion
 
-![](/media/archive/9cf64a0a0be145a2f472cba0.jpg)
+![](/media/archive/2009/9cf64a0a0be145a2f472cba0.webp)
 
 et merci à vincent de Belug pour ça magnifique ville de Ploemeur et sa plage.
 

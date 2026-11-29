@@ -20,7 +20,7 @@ Pourquoi cette désaffection ? Car les fans adultes sont bien souvent plus int�
 
 Prenons pour exemple cette nouvelle pièce (2010) que Pierrick "PZ" a porté à notre attention : [l’axe de 4 avec arrêt (Axle 4 with stop)](http://www.bricklink.com/catalogItem.asp?P=87083).
 
-![](/media/archive/8d5f1c1aaaf05eb8cfafcb62.jpg)
+![](/media/archive/2011/8d5f1c1aaaf05eb8cfafcb62.webp)
 
 Cette pièce apparaît dès la première année dans pas moins de 33 sets, et pas seulement des sets Technic. Elle semble donc présenter une très grande utilité, utilité purement technique toutefois, elle demeure cachée dans les montages et par conséquent n’apparaît qu’en gris foncé.
 

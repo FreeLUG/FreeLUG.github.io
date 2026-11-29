@@ -42,7 +42,7 @@ Nous sommes arrivés de bonne heure, à 9h35, Jan nous rejoint vers 10h00. Il no
 
 Tout est bien prévu, pas de mauvaise surprise pour les tables et la surface demandée.
 
-[![](/media/archive/1a263260d57eb1eef23d35de.jpg)](https://www.freelug.org/IMG/jpg/sk2j.jpg)
+[![](/media/archive/2006/1a263260d57eb1eef23d35de.webp)](https://www.freelug.org/IMG/jpg/sk2j.jpg)
 
 **La salle**
 
@@ -58,11 +58,11 @@ Arrivent ensuite Eric et Sylvie, à qui nous faisons découvrir les lieux. L’i
 
 Samedi matin c’est le jour de l’ouverture au public, à 10h00 ils arrivent. Il y a également une deuxième salle avec un atelier de construction et avec des jeux gonflables pour les enfants.
 
-![](/media/archive/1c722ba0c41f52a0e51cbb0d.jpg)
+![](/media/archive/2006/1c722ba0c41f52a0e51cbb0d.webp)
 
 **Stand FreeLUG**
 
-![](/media/archive/8b0ea743019b75577b53e1b6.jpg)
+![](/media/archive/2006/8b0ea743019b75577b53e1b6.webp)
 
 **stand FreeLUG 2**
 
@@ -75,7 +75,7 @@ Le public est présent, mais sans la grande foule des grandes expositions. Cela 
 L’après midi est prévue une petite journée découverte de la région. Nous allons visiter l’île de Romo et voir la mer du Nord ! Il fait beau et découvrir la plage est un régal !  
 La plage est immense, sauvage et de sable fin, c’est le paradis des cerf-volants.
 
-![](/media/archive/5d88862c3b5b302e7ef0e900.jpg)
+![](/media/archive/2006/5d88862c3b5b302e7ef0e900.webp)
 
 **La plage**
 
@@ -91,7 +91,7 @@ Ce matin il faut se lever plus tôt, l’ouverture au public est prévue pour 9h
 
 Il y a agitation coté Stand LEGO , le compte à rebours est lancé pour l’ouverture de nouvelles boites pic’n’mix et il y a foule ! Le décompte commence : 10, 9 , 8 , 7 , 6 , 5, 4 , 3 , 2 , 1 , 0 : 9h00 ! Nos petites mains fébriles peuvent se remettre au travail et remplir de nouveau les petits sacs de pièces ...
 
-![](/media/archive/2a58eec3059d1a86fbe91802.jpg)
+![](/media/archive/2006/2a58eec3059d1a86fbe91802.webp)
 
 **pick n’ mix : la bataille !!!**
 
@@ -99,7 +99,7 @@ Vers 10h00 , nous allons profiter de la piscine couverte et du tobogan pour nous
 
 Nous passons le reste de la journée à faire le tour des stands et à discuter avec les autres participants. Le contact passe bien, nous apprécions leurs créations et ils nous félicitent pour les nôtres avec sincérité ! :-)
 
-![](/media/archive/1b3bc318e42fb9d975289195.jpg)
+![](/media/archive/2006/1b3bc318e42fb9d975289195.webp)
 
 **Vue générale**
 
@@ -111,7 +111,7 @@ Le parc LEGO, la ville de Billund, là où tout a commencé en 1932...
 Chacun se prépare et commence de s’émerveiller sur ce qu’il va découvrir.  
 La nuit va être longue...
 
-![](/media/archive/4ec57eeb36faf3f177293248.jpg)
+![](/media/archive/2006/4ec57eeb36faf3f177293248.webp)
 
 **Legoland : on n’a pas résisté**
 

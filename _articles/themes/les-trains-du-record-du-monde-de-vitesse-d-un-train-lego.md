@@ -12,7 +12,7 @@ source_url: "https://www.freelug.org/spip.php?article2109"
 
 ## Les trains de la LGV
 
-![](/media/archive/cff7096dfe88f24b5af8aa98.jpg)
+![](/media/archive/2010/cff7096dfe88f24b5af8aa98.webp)
 
 Cet article se propose de présenter tous les trains officiels ou proto qui ont roulé et sont classés sur la LGV.
 
@@ -26,7 +26,7 @@ Chaque train est présenté une seule fois avec son meilleur temps supérieur à
 
 Fanabrique 2015
 
-![](/media/archive/3eea57896ae1250b9aba61f9.jpg)
+![](/media/archive/2015/3eea57896ae1250b9aba61f9.webp)
 
 * * *
 
@@ -40,7 +40,7 @@ Saint Rambert 2009
 
 BrickExpo Diemoz 2013
 
-![](/media/archive/87bd8d1c090237c39d7a852e.jpg)
+![](/media/archive/2015/87bd8d1c090237c39d7a852e.webp)
 
 * * *
 
@@ -48,7 +48,7 @@ BrickExpo Diemoz 2013
 
 Fanabrique 2015
 
-![](/media/archive/2941ee59e99cf9019bee4f4b.jpg)
+![](/media/archive/2015/2941ee59e99cf9019bee4f4b.webp)
 
 * * *
 
@@ -56,7 +56,7 @@ Fanabrique 2015
 
 Fanabrique 2015
 
-![](/media/archive/ffc5b6c2a6bfe2654973c59a.jpg)
+![](/media/archive/2015/ffc5b6c2a6bfe2654973c59a.webp)
 
 * * *
 
@@ -64,7 +64,7 @@ Fanabrique 2015
 
 Saint Rambert 2009
 
-![](/media/archive/a609ee88ed15205402ef03b5.jpg)
+![](/media/archive/2012/a609ee88ed15205402ef03b5.webp)
 
 * * *
 
@@ -72,7 +72,7 @@ Saint Rambert 2009
 
 Fanabriques 2010
 
-![](/media/archive/1dbb07adbb17dafbc87a971c.jpg)
+![](/media/archive/2012/1dbb07adbb17dafbc87a971c.webp)
 
 * * *
 
@@ -80,7 +80,7 @@ Fanabriques 2010
 
 Fanabriques 2012
 
-![](/media/archive/6b91718a09f1157e53a507d8.jpg)
+![](/media/archive/2015/6b91718a09f1157e53a507d8.webp)
 
 * * *
 
@@ -88,7 +88,7 @@ Fanabriques 2012
 
 Fanabriques 2008
 
-![](/media/archive/1d5efc1037110ccfea9274a6.jpg)
+![](/media/archive/2015/1d5efc1037110ccfea9274a6.webp)
 
 * * *
 
@@ -96,7 +96,7 @@ Fanabriques 2008
 
 Fanabriques 2008
 
-![](/media/archive/fc53e86a2b88bb2d5aba7f37.jpg)
+![](/media/archive/2015/fc53e86a2b88bb2d5aba7f37.webp)
 
 * * *
 
@@ -110,7 +110,7 @@ Fanabriques 2008
 
 Fanabriques 2008
 
-![](/media/archive/baaa592987ba3af337ed9052.jpg)
+![](/media/archive/2015/baaa592987ba3af337ed9052.webp)
 
 * * *
 
@@ -118,7 +118,7 @@ Fanabriques 2008
 
 Fanabriques 2008
 
-![](/media/archive/255f4406f1593eff9546a4c3.jpg)
+![](/media/archive/2015/255f4406f1593eff9546a4c3.webp)
 
 * * *
 
@@ -136,7 +136,7 @@ Fanabriques 2015
 
 Saint Rambert 2009
 
-![](/media/archive/9f0bf060891d467c080b71ba.jpg)
+![](/media/archive/2015/9f0bf060891d467c080b71ba.webp)
 
 * * *
 
@@ -144,7 +144,7 @@ Saint Rambert 2009
 
 Fanabriques 2015
 
-![](/media/archive/8b1c1fd59bee3f0cbb96cdfb.jpg)
+![](/media/archive/2015/8b1c1fd59bee3f0cbb96cdfb.webp)
 
 * * *
 
@@ -152,7 +152,7 @@ Fanabriques 2015
 
 Fanabrique 2012
 
-![](/media/archive/c2a66e170ecc4bad86bc5730.jpg)
+![](/media/archive/2012/c2a66e170ecc4bad86bc5730.webp)
 
 * * *
 
@@ -160,7 +160,7 @@ Fanabrique 2012
 
 Rail-Expo 2014
 
-![](/media/archive/c37eb49cf7afe3b204aa1baa.jpg)
+![](/media/archive/2012/c37eb49cf7afe3b204aa1baa.webp)
 
 * * *
 
@@ -168,7 +168,7 @@ Rail-Expo 2014
 
 Brick Expo Diemoz 2013
 
-![](/media/archive/4f55d01112fccc84ea0984a9.jpg)
+![](/media/archive/2013/4f55d01112fccc84ea0984a9.webp)
 
 * * *
 
@@ -176,7 +176,7 @@ Brick Expo Diemoz 2013
 
 Fanabriques 2011
 
-![](/media/archive/738bf506852674e4af389ad6.jpg)
+![](/media/archive/2012/738bf506852674e4af389ad6.webp)
 
 * * *
 
@@ -184,7 +184,7 @@ Fanabriques 2011
 
 Rail-Expo 2014
 
-![](/media/archive/b2deca1a4490f4025b354b94.jpg)
+![](/media/archive/2013/b2deca1a4490f4025b354b94.webp)
 
 * * *
 
@@ -192,7 +192,7 @@ Rail-Expo 2014
 
 Fanabriques 2015
 
-![](/media/archive/6898e8ab6d8bf87a2746e15f.jpg)
+![](/media/archive/2015/6898e8ab6d8bf87a2746e15f.webp)
 
 * * *
 
@@ -200,7 +200,7 @@ Fanabriques 2015
 
 Fanabriques 2015
 
-![](/media/archive/e9c5977f1398c8bbf0134f86.jpg)
+![](/media/archive/2015/e9c5977f1398c8bbf0134f86.webp)
 
 * * *
 
@@ -208,7 +208,7 @@ Fanabriques 2015
 
 Rail-Expo 2014
 
-![](/media/archive/f2406c668a646a41dee0d832.jpg)
+![](/media/archive/2012/f2406c668a646a41dee0d832.webp)
 
 * * *
 
@@ -216,7 +216,7 @@ Rail-Expo 2014
 
 Rail-Expo 2014
 
-![](/media/archive/965120066aa6cc49dda06149.jpg)
+![](/media/archive/2015/965120066aa6cc49dda06149.webp)
 
 * * *
 
@@ -230,7 +230,7 @@ Rail-Expo 2014
 
 Fanabriques 2010
 
-![](/media/archive/c53ee7e80c95acd46353046f.jpg)
+![](/media/archive/2012/c53ee7e80c95acd46353046f.webp)
 
 * * *
 
@@ -244,7 +244,7 @@ Fanabriques 2015
 
 Fanabriques 2010
 
-![](/media/archive/a13966c19cccb5bdcce3764d.jpg)
+![](/media/archive/2015/a13966c19cccb5bdcce3764d.webp)
 
 * * *
 
@@ -252,7 +252,7 @@ Fanabriques 2010
 
 Fanabriques 2011
 
-![](/media/archive/768e6a867f3e799d61e90951.jpg)
+![](/media/archive/2012/768e6a867f3e799d61e90951.webp)
 
 * * *
 
@@ -260,7 +260,7 @@ Fanabriques 2011
 
 Fanabriques 2010
 
-![](/media/archive/7ee2615a73e4d32f3d03c458.jpg)
+![](/media/archive/2012/7ee2615a73e4d32f3d03c458.webp)
 
 * * *
 
@@ -274,7 +274,7 @@ Brick-Expo Diemoz 2013
 
 Brick-Expo Diemoz 2013
 
-![](/media/archive/43d03843b6e9b2f08208c1dc.jpg)
+![](/media/archive/2012/43d03843b6e9b2f08208c1dc.webp)
 
 * * *
 
@@ -282,7 +282,7 @@ Brick-Expo Diemoz 2013
 
 Fanabriques 2010
 
-![](/media/archive/39aa10d0a0bacab87bf13bf9.jpg)
+![](/media/archive/2012/39aa10d0a0bacab87bf13bf9.webp)
 
 * * *
 

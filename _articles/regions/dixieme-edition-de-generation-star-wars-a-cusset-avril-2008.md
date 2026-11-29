@@ -23,7 +23,7 @@ source_url: "https://www.freelug.org/spip.php?article749"
 
 Il y a 5 ans, j’exposais pour la première fois à cette manifestation qui rassemble tous les passionnés des films Star Wars et Science-Fiction à Cusset, à côté de Vichy (03). Depuis, j’ai toujours suivi cette exposition chaque année avec une autre participation en tant qu’exposant il y a 3 ans. Pour fêter la dixième édition, j’ai proposé à quelques membres de l’association qui le souhaitaient, d’y participer.
 
-![](/media/archive/d55cb5d38a1251ebe32744c9.jpg)
+![](/media/archive/2008/d55cb5d38a1251ebe32744c9.webp)
 
 C’était aussi l’occasion de demander à Phenix21000 (Fred) de participer à sa première exposition et de nous présenter sa base Hoth. Une construction que je suis depuis pratiquement ses débuts.
 
@@ -37,15 +37,15 @@ JAC/Jérôme
 
 * * *
 
-![](/media/archive/fc12e5212d4944eeebaae1f9.jpg)
+![](/media/archive/2008/fc12e5212d4944eeebaae1f9.webp)
 
 ## Encore une superbe exposition !
 
-![](/media/archive/d16d0fb77ee8e352c2b17438.jpg)
+![](/media/archive/2008/d16d0fb77ee8e352c2b17438.webp)
 
 Du Star Wars de partout, de magnifiques costumes, beaucoup de monde, de la joie et de la bonne humeur durant tout le week-end. Pour ce qui est des LEGO, une magnifique base rebelle de Hoth, Fred a fait ici une magnifique présentation de ce que l’on peut faire avec quelques LEGO, un peu de temps, quelques idées... !
 
-![](/media/archive/3da15cd500655dad87cdc534.jpg)
+![](/media/archive/2008/3da15cd500655dad87cdc534.webp)
 
 La présentation du Millenium revu et corrigé par JAC, une sympathique petite bataille de droïdes contre des clones et des Jedi, et les magnifiques cadres reprenant les principaux personnages de l’univers Star Wars de Cheub.
 
@@ -103,7 +103,7 @@ Quelle belle aventure ce fut que cette exposition à Cusset ! On ne peut par co
 
 Le plus dur dans ces montages fut les deux MTT : Fred et JAC ont eu la bonne idée de mélanger les deux sur la table pour jouer au concours de celui qui monte la boîte le plus vite !
 
-![](/media/archive/58a57d3f80bdd715b5084b36.jpg)
+![](/media/archive/2008/58a57d3f80bdd715b5084b36.webp)
 
 **Y’a des briques......**
 
@@ -115,7 +115,7 @@ Heureusement toutes les boîtes furent montées à temps pour créer sur place u
 
 Heureusement que la flotte de X-wing et de Snowspeeders était là pour protéger les cadres de la rébellion !
 
-![](/media/archive/9bdb7cb6f47c46e988be1b15.jpg)
+![](/media/archive/2008/9bdb7cb6f47c46e988be1b15.webp)
 
 **Pas si grande la base, pour les guerriers de l’Empire !!**
 

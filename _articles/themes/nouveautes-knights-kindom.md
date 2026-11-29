@@ -22,7 +22,7 @@ Oyez, oyez les enfants, voici sans nul doute les nouvelles vedettes de vos anniv
 
 Arrivés en avant première le 22 Avril 2004 chez certains détaillants, voici donc les nouveaux personnages du "Royaume des Chevaliers" (Knights Kindom)
 
-![](/media/archive/aa76b2b37f459a073942de14.jpg)
+![](/media/archive/2004/aa76b2b37f459a073942de14.webp)
 
 **Toute la bande**
 
@@ -36,25 +36,25 @@ L’équipe se compose de quatre gentils...
 
 Jayko, le chevalier bleu (réf. 8771) : C’est le plus rapide des chevaliers. Il est également parait-il, le fils du roi.
 
-![](/media/archive/01a85fe56066a30e36edd175.jpg)
+![](/media/archive/2004/01a85fe56066a30e36edd175.webp)
 
 **Le chevalier bleu**
 
 Danju, le chevalier violet (réf. 8770) : C’est le plus intelligent des chevaliers, sa sagesse et son expérience lui permettent de déjouer les pièges.
 
-![](/media/archive/2405510b0fa493f845329a47.jpg)
+![](/media/archive/2004/2405510b0fa493f845329a47.webp)
 
 **Le chevalier violet**
 
 Rascus, le chevalier vert (réf. 8772) : C’est le chevalier le plus agile. Il est celui qui sait franchir les obstacles et n’est pas maladroit (comme le Papa de gmi).
 
-![](/media/archive/e91b4ec861a69b241c645416.jpg)
+![](/media/archive/2004/e91b4ec861a69b241c645416.webp)
 
 **Le chevalier vert**
 
 Santis, le chevalier rouge (réf. 8773) : C’est le plus fort. Il est capable de casser des mega blocs (pas fait sans le faire exprès) de pierre.
 
-![](/media/archive/30160db76da4edc130855772.jpg)
+![](/media/archive/2004/30160db76da4edc130855772.webp)
 
 **Le chevalier rouge**
 
@@ -62,7 +62,7 @@ Santis, le chevalier rouge (réf. 8773) : C’est le plus fort. Il est capable 
 
 Vladek, le chevalier noir (réf. 8774) : (qui à l’air vraiment méchant !)
 
-![](/media/archive/9d72c46dd0bee88ede5e9799.jpg)
+![](/media/archive/2004/9d72c46dd0bee88ede5e9799.webp)
 
 **Le chevalier noir**
 
@@ -72,7 +72,7 @@ Chaque figurine est en fait livrée avec une petite histoire sur la notice illus
 
 Voici donc pour environ 10 euro, ce que vous aurez comme pièces.
 
-![](/media/archive/80e8f96aeab70b2a6dd6c313.jpg)
+![](/media/archive/2004/80e8f96aeab70b2a6dd6c313.webp)
 
 **Composition d’un Chevalier**
 
@@ -84,13 +84,13 @@ Le corps, d’une seule pièce, intègre un mécanisme de mouvement du bras (tou
 
 C’est là que ça devient un peu plus intéressants pour les techniciens dans l’âme, car les pièces peuvent à mon sens plus facilement être réutilisées que les rotules des Bionicle® et permettent la connexion à d’autres éléments System® ou Technic®. Les faces supérieures et inférieures sont en effet au standard tenon, alors que les faces latérales permettent la fixation d’axes Technic®.
 
-![](/media/archive/19da1f5d5bd97ad504e2ce78.jpg)
+![](/media/archive/2004/19da1f5d5bd97ad504e2ce78.webp)
 
 **Quelques nouvelles pièces**
 
 De nombreuses possibilités d’exploitation s’ouvrent donc à nos mains expertes. Les rotations s’effectuent en palier, grâce à un mécanisme à cliquet autant sur l’axe flexion que sur l’axe rotation.
 
-![](/media/archive/10cfeb544f2b79d74e459d95.jpg)
+![](/media/archive/2004/10cfeb544f2b79d74e459d95.webp)
 
 **Autres nouvelles pièces**
 

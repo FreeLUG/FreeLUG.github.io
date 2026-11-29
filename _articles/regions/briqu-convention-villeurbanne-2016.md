@@ -49,11 +49,11 @@ Le but de cette Briqu’Convention reste la même, proposer une convention uniqu
 
 L’association des élèves de la promo GMD était de nouveau au rendez-vous pour s’occuper de mains de maître de toute l’intendance : préparation des salles, entrées, buvette, repas, coup de main...
 
-[![](/media/archive/bd11e17504327c2076a91155.jpg)](https://www.freelug.org/IMG/jpg/_MG_8185.jpg)
+[![](/media/archive/2016/bd11e17504327c2076a91155.webp)](https://www.freelug.org/IMG/jpg/_MG_8185.jpg)
 
 La particularité de cette convention est l’exposition qui a lieu dans des salles de classes. Les exposants étaient répartis dans 17 salles. Grâce à la grande diversité des thèmes apportés par les AFOL, nous avons pu découvrir des univers différents à l’entrée de chaque salle... Technic, Ville, Star Wars, Train, Bionicle, Friends...
 
-[![](/media/archive/bad8afe88656d534a15346de.jpg)](https://www.freelug.org/IMG/jpg/_MG_8374.jpg)
+[![](/media/archive/2016/bad8afe88656d534a15346de.webp)](https://www.freelug.org/IMG/jpg/_MG_8374.jpg)
 
 L’association Bionifigs était présente en nombre pour remplir l’espace qui leur était alloué.
 
@@ -63,22 +63,22 @@ La salle de projection diffusait en boucle les aventures d’Henri et Edmond, qu
 
 Quant à la mosaïque, nous avons pu proposer la mosaïque présente lors de l’exposition de Fontaines sur Saône. Quelques milliers de briques rouges 2x4 étaient à disposition du public, ou encore de nombreuses belles créations d’un jour ont été présentées.
 
-[![](/media/archive/6cdc4c84b605239ea09f754e.jpg)](https://www.freelug.org/IMG/jpg/IMG_8383.jpg)
+[![](/media/archive/2016/6cdc4c84b605239ea09f754e.webp)](https://www.freelug.org/IMG/jpg/IMG_8383.jpg)
 
 Pour la partie "AFOL", les matins ont vu les nouvelles présentations de Didier"SixStuds" sur "Tenons et antistuds" (que vous pouvez retrouver sur notre [site](http://www.freelug.org/spip.php?article2217)) et Erik"Brickerik" sur les pièces qui disparaissent du catalogue.
 
-[![](/media/archive/52ad8fc0d65d8008024fb14e.jpg)](https://www.freelug.org/IMG/jpg/IMG_7934.jpg)
+[![](/media/archive/2016/52ad8fc0d65d8008024fb14e.webp)](https://www.freelug.org/IMG/jpg/IMG_7934.jpg)
 
 Un draft a été l’occasion d’un tour de table géant et des AFOL patientant leur tour pour choisir un sachet de pièces...
 
 Le samedi à 18 h a eu lieu la finale du LRC (LEGO Robot Challenge), c’est un challenge ou des étudiants ont 24 h pour créer et programmer un robot LEGO Mindstorms.  
 C’est 10 équipes qui se sont affrontées lors de cette finale.
 
-[![](/media/archive/60a5347c2a3d7f0812f66ef2.jpg)](https://www.freelug.org/IMG/jpg/IMG_7974.jpg)
+[![](/media/archive/2016/60a5347c2a3d7f0812f66ef2.webp)](https://www.freelug.org/IMG/jpg/IMG_7974.jpg)
 
 Durant le week-end, de nombreux échanges ont permis à chacun de débattre et de convaincre sur les meilleures techniques de constructions ou encore sur les nouvelles pièces...
 
-[![](/media/archive/ed033cb322522ee31bb1c52f.jpg)](https://www.freelug.org/IMG/jpg/IMG_8098.jpg)
+[![](/media/archive/2016/ed033cb322522ee31bb1c52f.webp)](https://www.freelug.org/IMG/jpg/IMG_8098.jpg)
 
 Nous sommes heureux de vous avoir proposé cet événement et souhaitons l’améliorer pour vous proposer de nouvelles choses...
 
@@ -91,7 +91,7 @@ Première Briqu’Convention pour Tigrounette et TitLego05 !
 Pour notre seconde participation à un événement FreeLUG, nous avons été heureux de participer à ce dernier.  
 Tout était au TOP, de l’organisation à l’accueil en passant par les conférences qui étaient très instructives.
 
-[![](/media/archive/bdc5c61caebe68609a9057ab.jpg)](https://www.freelug.org/IMG/jpg/IMG_3634.jpg)
+[![](/media/archive/2016/bdc5c61caebe68609a9057ab.webp)](https://www.freelug.org/IMG/jpg/IMG_3634.jpg)
 
 **Ninjago de Tigrounette et TitLego05**
 
@@ -106,15 +106,15 @@ _Sophie et Johan_
 
 Bon, alors, la **Briqu’Convention** a ceci de particulier pour moi que la première édition fut ma toute première expérience comme exposant. Ce fut aussi la toute première sortie de Grodédeu. Il s’est donc créé un lien particulier. J’aime cet endroit et le format de l’exposition : plusieurs salles permettant de segmenter un peu les vagues de visiteurs (bon, là, il y en a eu vraiment beaucoup, du coup, parfois, ça sentait un peu la croquette...) et de créer des zones à thèmes.
 
-![](/media/archive/4ccb68f7cf28179f994837ec.jpg)
+![](/media/archive/2016/4ccb68f7cf28179f994837ec.webp)
 
 J’aime beaucoup également la partie convention, avec les opportunités de regroupement de tous les exposants. Autant d’occasions de dire des âneries, ce qui me change des éternelles questions de visiteurs (combien de pièces ? Combien de temps ? C’est vraiment vous qui avez fait ça ? Avec quelles briques ? Et tant d’autres...).
 
-[![](/media/archive/8e7b51c70a17b11c81617066.jpg)](https://www.freelug.org/IMG/jpg/20160403_093059.jpg)
+[![](/media/archive/2016/8e7b51c70a17b11c81617066.webp)](https://www.freelug.org/IMG/jpg/20160403_093059.jpg)
 
 Merci **Fabrice Ville** et les étudiants du GMD pour tous vos efforts, votre gentillesse, votre accueil et le super couscous ! Préparez-vous psychologiquement : je reviendrai l’année prochaine ! :-)
 
-![](/media/archive/bdd156692aaa773ddc1abefd.jpg)
+![](/media/archive/2016/bdd156692aaa773ddc1abefd.webp)
 
 _Jérôme_
 
@@ -124,7 +124,7 @@ Première édition pour moi à la **Briqu’Convention** en tant qu’exposant (
 Les visiteurs étaient vraiment très agréables et très intéressés.  
 La partie convention est un moyen bien sympathique de ne pas rester toute la journée sur une expo et du coup nous permets d’apprendre des choses intéressantes par des conférenciers tout aussi intéressants.
 
-[![](/media/archive/afb080b44edada3364fdd35e.jpg)](https://www.freelug.org/IMG/jpg/Briqu_Convention_2016.jpg)
+[![](/media/archive/2016/afb080b44edada3364fdd35e.webp)](https://www.freelug.org/IMG/jpg/Briqu_Convention_2016.jpg)
 
 **Briqu’Convention 2016**
 
@@ -139,16 +139,16 @@ _Pierrick_
 
 Deuxième sortie pour **Air Brick** avec notre cockpit d’A320 et première participation pour nous à la Briqu’Convention. Pour cette édition, avec l’aide d’Emmanuel et de Benoît nous avons construit une cage de projection et acquis un vidéoprojecteur dédié. Le rendu visuel est très nettement amélioré, avec l’impression d’être "dedans".
 
-[![](/media/archive/20396ce9a40d6511b0353b09.jpg)](https://www.freelug.org/IMG/jpg/BC2016-Airbrick-3.jpg)
+[![](/media/archive/2016/20396ce9a40d6511b0353b09.webp)](https://www.freelug.org/IMG/jpg/BC2016-Airbrick-3.jpg)
 
-[![](/media/archive/33dfbbccbf8af7667a626175.jpg)](https://www.freelug.org/IMG/jpg/BC2016-Airbrick-6.jpg)
+[![](/media/archive/2016/33dfbbccbf8af7667a626175.webp)](https://www.freelug.org/IMG/jpg/BC2016-Airbrick-6.jpg)
 
 Dominique Brultey, instructeur A320 et Emmanuel Simon, pilote de ligne, sont venu m’aider à animer.  
 L’animation s’est déroulée en deux parties :
 
 -   les matinées ont été réservées pour les élèves de collège et lycée qui préparent le B.I.A (Brevet d’Initiation à l’Aéronautique). Quelques élèves des Lazaristes, Minimes et Bellecombe ont répondu à l’invitation. Nous avons fait une présentation de l’avion et un vol de démonstration. Le vidéoprojecteur de la salle nous a bien aidés pour afficher les instruments en grand.
 
-[![](/media/archive/443b099abc831af364faad11.jpg)](https://www.freelug.org/IMG/jpg/BC2016-Airbrick-7.jpg)
+[![](/media/archive/2016/443b099abc831af364faad11.webp)](https://www.freelug.org/IMG/jpg/BC2016-Airbrick-7.jpg)
 
 -   les après-midi, nous avons fait passer les jeunes visiteurs entre 10 et 15 ans pour un tour de piste de Lyon St Exupéry.  
     Merci à notre sponsor, [Aviasim](http://www.aviasim.fr/fr/), qui nous a permis de financer une partie du système de projection. Merci aussi à [QPAC](http://www.qpac.eu/index.php/a320-simulator-at-tu-dresden) qui nous a fourni la dernière version de la logique A320 pour X-Plane.
@@ -168,13 +168,13 @@ Pour la deuxième année consécutive, l’association Diémoise [Ludodiem](http
 
 L’objectif était de montrer sur une journée ce que les enfants étaient capables de faire, de partager avec les enfants d’une autre association de robotique et d’assister à la finale de la coupe de robotique, histoire de voir ce que les élèves ingénieurs sont capables de faire ... ou pas.
 
-[![](/media/archive/6a2ebf2a32227b6fe4d465ea.jpg)](https://www.freelug.org/IMG/jpg/BC_Villeurbanne_1.jpg)
+[![](/media/archive/2016/6a2ebf2a32227b6fe4d465ea.webp)](https://www.freelug.org/IMG/jpg/BC_Villeurbanne_1.jpg)
 
 **Parcours de Robotique**
 
 Cette année encore, les élèves nous ont proposé un beau spectacle, avec des robots parfois performants, parfois assez médiocre, avec une animation de Fabrice toujours dans la bonne humeur !
 
-[![](/media/archive/5301e0a233b13309632f1e7e.jpg)](https://www.freelug.org/IMG/jpg/BC_Villeurbanne_2.jpg)
+[![](/media/archive/2016/5301e0a233b13309632f1e7e.webp)](https://www.freelug.org/IMG/jpg/BC_Villeurbanne_2.jpg)
 
 **Coupe de Robotique**
 
@@ -194,7 +194,7 @@ Ce format d’exposition est vraiment sympa, découper la journée avec les anim
 
 Pour moi c’était la première présentation des "cubes", au nombre de 6 dont 3 participations d’autres AFOL ça commence doucement et j’espère que ça va s’agrandir.
 
-[![](/media/archive/1b354cf6fbee8c7585adf39c.jpg)](https://www.freelug.org/IMG/jpg/13009710_10209221120263448_67635375_o.jpg)
+[![](/media/archive/2016/1b354cf6fbee8c7585adf39c.webp)](https://www.freelug.org/IMG/jpg/13009710_10209221120263448_67635375_o.jpg)
 
 **Cubes Disque-Monde**
 
@@ -215,12 +215,12 @@ _Laurent_
 
 Au fil de ces deux jours, les visiteurs ont pu, en compagnie de tous les exposants appréciés, au-delà des différentes techniques, toutes les créations et expositions de set ou MOC en LEGO.
 
-[![](/media/archive/c7357af6ffedaf050d660c41.jpg)](https://www.freelug.org/IMG/jpg/IMG_8056.jpg)
+[![](/media/archive/2016/c7357af6ffedaf050d660c41.webp)](https://www.freelug.org/IMG/jpg/IMG_8056.jpg)
 
 J’ai pu moi aussi participer à ce grand rassemblement en exposant des créations autour du monde de Disney et des Elves, dans une salle que j’ai partagé avec une jeune fille très attachante et prometteuse dans le monde des LEGO.  
 (Un peu de rose dans ce monde de noir et parfois en gris très très foncé)
 
-[![](/media/archive/8488b17d252f4bd0ea2d5d10.jpg)](https://www.freelug.org/IMG/jpg/IMG_8057.jpg)
+[![](/media/archive/2016/8488b17d252f4bd0ea2d5d10.webp)](https://www.freelug.org/IMG/jpg/IMG_8057.jpg)
 
 J’ai beaucoup apprécié les différentes interventions, les matins, faites par et pour les AFOL.  
 Ce fut un week-end très enrichissant, ou j’ai pu rencontrer en me promenant des personnes sympathiques et ouvertes.  

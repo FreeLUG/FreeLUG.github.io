@@ -18,7 +18,7 @@ Bien sûr, dans l’article je vous explique aussi la fonction des feux suivant 
 
 La voie ferrée est divisée en portions isolées entre elles, les cantons. Les cantons sont protégés par des feux tricolores. Un feu protège deux cantons, voire trois. La longueur des cantons est fonction de la vitesse autorisée sur la portion de voie où ils sont situés. C’est à dire que le train doit pouvoir s’arrêter sur la longueur de deux cantons. Si on a trois cantons : A, B et C, alignés et quatre feux : 1 avant A, 2 entre A et B, 3 entre B et C et 4 en bout de C.
 
-![](/media/archive/3d92c232e408e10d00a4f3a6.jpg)
+![](/media/archive/2011/3d92c232e408e10d00a4f3a6.webp)
 
 **Plan de base**
 
@@ -26,19 +26,19 @@ Plan 01
 
 Un train entre en A, il a eu le feu vert. Lorsqu’il passe en A, le feu 1 passe au rouge. Il roule jusqu’au canton B.
 
-![](/media/archive/d6813aadbf32191dd46ea34b.jpg)
+![](/media/archive/2011/d6813aadbf32191dd46ea34b.webp)
 
 **Plan 02**
 
 Le feu 2 passe au rouge lorsqu’il le franchit. Tant que le reste du train est en A le feu 1 reste au rouge. Dès qu’il quitte A, le feu passe au orange.
 
-![](/media/archive/e0a78b4b2a4da6ad59f9dcab.jpg)
+![](/media/archive/2011/e0a78b4b2a4da6ad59f9dcab.webp)
 
 **Plan 03**
 
 Lorsque le train quitte complètement le canton B : 1 passe au vert, 2 passe au orange et 3 au rouge. Et ainsi de suite.
 
-![](/media/archive/3a21ee31bdec1467eeff22e8.jpg)
+![](/media/archive/2011/3a21ee31bdec1467eeff22e8.webp)
 
 **Plan 04**
 
@@ -50,7 +50,7 @@ Ce sont les essieux des trains qui conduisent un courant entre les 2 fils de rai
 
 Ils comportent 3 couleurs, comme expliqué ci-dessus. Toutes les locomotives comportent une brosse, située en général sous la cabine 1. Un peu avant le feu est placé un "crocodile" entre les voies. C’est une sorte de grille longue de 1,50m environ. C’est elle qui envoie l’information de la position du feu par l’intermédiaire de la brosse, dans la cabine. Si le conducteur franchit la portion du crocodile, l’automate considère que le train est sur le canton suivant. Ce qui peut être très préjudiciable dans le cas d’un carré non franchissable, car tout est enregistré dans une boîte noire, dans la locomotive.
 
-![](/media/archive/d2d3d17c38593726225720fa.jpg)
+![](/media/archive/2011/d2d3d17c38593726225720fa.webp)
 
 **Le "crocodile"**
 
@@ -60,7 +60,7 @@ Si le feu orange est éclairé, cela signifie que le canton d’après est occup
 
 Si le canton suivant est occupé c’est le feu rouge qui s’éclaire. le conducteur a effectué exactement la même opération que pour un feu orange. Il a signalé le signal fermé à l’ordinateur de la locomotive. Mais ce feu rouge qui implique un arrêt autorise toutefois une marche à vue. C’est indiqué sur le portique par un "F" pour "franchissable". Le conducteur va alors parcourir tout le canton sans dépasser la vitesse de 30 Km/h.
 
-![](/media/archive/2eda25a91f50a532bed6ab10.jpg)
+![](/media/archive/2011/2eda25a91f50a532bed6ab10.webp)
 
 **Signal de cantonnement**
 
@@ -70,7 +70,7 @@ On croirait le feu éteint, mais il n’en est rien. C’est qu’en fait, le fe
 
 L’œilleton de sécurité est blanc et sert à préciser que c’est bien un feu rouge franchissable de cantonnement. Il est toujours éclairé lorsque le signal est en mode "cantonnement". Il est situé à côté du panneau noir cerclé de blanc qui comporte les feux. L’oœilleton sert à assurer le conducteur qu’il est bien en présence d’un signal franchissable de cantonnement. Au contraire d’un carré de 2 feux rouges dont l’un des deux pourrait être grillé.
 
-![](/media/archive/993ea40a63d944d74573a287.jpg)
+![](/media/archive/2011/993ea40a63d944d74573a287.webp)
 
 **Signal NF, comportant un "carré" : 2 feux rouges.**
 
@@ -90,7 +90,7 @@ Ils sont beaucoup plus importants et donnent beaucoup d’informations. Ils peuv
 
 Un panneau d’informations supplémentaire surmonte quelques signaux.
 
-![](/media/archive/c818990dfc0166115fe08257.jpg)
+![](/media/archive/2011/c818990dfc0166115fe08257.webp)
 
 **Signal de limitation de vitesse**
 
@@ -103,7 +103,7 @@ Vous trouverez beaucoup d’information sur ce site :
 
 Les signaux placés dans les triages sont très simples, mais très stricts. Ils comportent deux feux, un blanc et un violet, que l’on confond facilement avec du rouge. Le blanc signifie que la voie est ouverte mais limitée à 30 Km/h. Le violet est un carré. Le franchissement est strictement interdit.
 
-![](/media/archive/fe7384a726a49b47564f39fe.jpg)
+![](/media/archive/2011/fe7384a726a49b47564f39fe.webp)
 
 **Signal de triage**
 
@@ -111,7 +111,7 @@ Ce signal a été pris sur une portion de voie réelle en sortie du triage de la
 
 Certains signaux à deux feux sont aussi placés par terre, entre les voies.
 
-![](/media/archive/0662b60754d066ebeee080ce.jpg)
+![](/media/archive/2011/0662b60754d066ebeee080ce.webp)
 
 **Feux de départ de faisceaux**
 
@@ -125,7 +125,7 @@ Retrouvez également les articles de Xavier et Banban pour la [fabrication d’u
 
 J’ai reproduit un signal qui peut être placé en pleine voie et qui comporte un signal d’arrêt absolu. Il a donc l’oœilleton. J’en avais mis 2 en place sur le réseau que l’on a présenté à [l’exposition d’Avignon](/articles/24e-model-show-avignon-6-et-7-novembre-2010/). Mais je lui ai apporté quelques petites modifications.
 
-[![](/media/archive/f7e6d3751755724ac1ff4382.jpg)](https://www.freelug.org/IMG/zip/Notice-3.zip "Zip - 9.8 kio")
+[![](/media/archive/2011/f7e6d3751755724ac1ff4382.webp)](https://www.freelug.org/IMG/zip/Notice-3.zip "Zip - 9.8 kio")
 
 **Notice de construction d’un signal 4 feux.**
 

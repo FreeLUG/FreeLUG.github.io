@@ -13,7 +13,7 @@ Très inspiré par cette petite chapelle, voici comment je l’ai reproduite.
 
 Jussat est un hameau composé de quelques groupes de fermes et résidence, situé sur la commune de Randan, au Nord du département du Puy-de-Dôme (63), en Auvergne.
 
-![](/media/archive/a2a254f515674166e2757566.jpg)
+![](/media/archive/2014/a2a254f515674166e2757566.webp)
 
 Sur le mur d’enceinte de l’église, il y a une belle plaque explicative de la vie de l’édifice avec quelques gravures. En voici un extrait.
 
@@ -23,22 +23,22 @@ L’église de Jussat est une petite construction qui date du XIIe siécle. Elle
 
 Je cherchais une petite église à reproduire pour nos dioramas. J’en avais trouvé une de style romane à Saint-Denis-Combarnazat (63). Mais la reproduction que j’en avais fait ne me satisfaisait pas du tout, trop grosse et en plus de couleur jaune... En continuant mes recherches, j’ai trouvé celle là beaucoup plus belle à mon goût.
 
-![](/media/archive/7fc15fd9492a8e6c054ad1d5.jpg)
+![](/media/archive/2014/7fc15fd9492a8e6c054ad1d5.webp)
 
 En réalité, elle est entourée de son cimetière et d’un mur d’enceinte, comme ça se fait dans les petits villages. Mais, je n’ai pas reproduit le cimetière ici. Ce n’est pas vraiment le genre de chose que j’aime construire.
 
 J’ai choisi la couleur grise, mais ce n’est pas celle qui se rapproche le plus de son aspect réel. En fait il faudrait que je refasse seulement les pans de mur avec des briques couleurs sable. Mais l’ensemble me plait comme ça. L’abside m’a posé quelques problèmes, surtout pour la toiture, mais ça a été résolu. Par contre, j’ai simplifié pour les gargouilles, pas évident à transcrire à cette échelle et en briques LEGO. Je n’ai pas reproduit exactement les ouvertures du clocher, mais j’ai pris plaisir à placer les abassons.
 
-![](/media/archive/9f09016a7184963eb9fcff72.jpg)
+![](/media/archive/2014/9f09016a7184963eb9fcff72.webp)
 
-![](/media/archive/d92c7b6cef590e95fea3667c.jpg)
+![](/media/archive/2014/d92c7b6cef590e95fea3667c.webp)
 
 Il fallait pouvoir placer quelques fidèles du village, j’ai donc reproduit succintement l’intérieur qui n’est pas très riche en réalité. Il n’y a pas beaucoup de place, mais les petits bancs pourront tout de même accueillir quelques minifig pieuses...
 
-![](/media/archive/e9e925e1e1a9f3018d30c20d.jpg)
+![](/media/archive/2014/e9e925e1e1a9f3018d30c20d.webp)
 
 J’ai pu la mettre en place sur quelques expositions, lors de la reproduction de village. Voici justement une photo. En dessous, le lien vers sa galerie.
 
-[![](/media/archive/f33783693bcb29d507c896a1.jpg)](https://www.freelug.org/IMG/jpg/Art-02-45.jpg)
+[![](/media/archive/2014/f33783693bcb29d507c896a1.webp)](https://www.freelug.org/IMG/jpg/Art-02-45.jpg)
 
 [Photo de l’église en briques LEGO](http://photos.freelug.org/main.php/v/JAC/MOC/Batiment/Medieval/Eglise2Jussat/)

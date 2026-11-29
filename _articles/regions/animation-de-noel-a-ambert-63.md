@@ -23,7 +23,7 @@ Cette petite ville d’Auvergne a offert à ses 6900 habitants une semaine de No
 La jeune femme qui dirige le service communication, fan de nos petites  
 briques, avait contacté l’association FreeLUG pour une participation à l’exposition. En ces semaines de fêtes, j’ai pu seule m’y rendre. J’ai donc présenté ma ville (modular et mocs) sur tables 1,20m x 1,80m et les vaisseaux SW 1999/2000 (déjà à Cusset cette année) dans trois vitrines.
 
-![](/media/archive/6c44657c26816ad94ec6b896.jpg)
+![](/media/archive/2014/6c44657c26816ad94ec6b896.webp)
 
 Mme Trait a présenté trois panneaux sur l’histoire de la marque avec quelques photos de sets.
 
@@ -44,7 +44,7 @@ Ambert
 Auvergne > Puy-de-Dôme > Ambert 26/12/13 - 06h00  
 Jusqu’au 28 décembre, l’annexe de la mairie accueille le village LEGO® imaginé par Danièle, 72 ans
 
-![](/media/archive/772546aa43b3574520d044b3.jpg)
+![](/media/archive/2014/772546aa43b3574520d044b3.webp)
 
 Dans la mezzanine de sa petite maison, Danièle a aussi un petit village médiéval qui fait la joie de Jeanne, sa petite-fille avec son magicien, sa sorcière, Robin, et ses chevaliers. - JAULHAC François
 

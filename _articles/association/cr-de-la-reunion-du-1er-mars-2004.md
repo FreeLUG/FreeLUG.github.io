@@ -92,7 +92,7 @@ Pas nécessaire dans une asso loi 1901 qui n’est pas déclarée d’utilité p
 
 Pas de rajout de mention. juste "partenaire de .."
 
-![](/media/archive/eb0d4fe4858154e94172c4fc.png)
+![](/media/archive/2004/eb0d4fe4858154e94172c4fc.png)
 
 ## Visite LEGOLAND : presentation par Didier des infos receuillies
 

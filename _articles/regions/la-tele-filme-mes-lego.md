@@ -22,7 +22,7 @@ Un vin d’honneur fut préparé à son arrivée dans la salle avec la présence
 
 Le tournage continue jusqu’à 20h.
 
-![](/media/archive/1d62ba2ea9e36cf1b9850e9d.jpg)
+![](/media/archive/2010/1d62ba2ea9e36cf1b9850e9d.webp)
 
 Ne connaissant pas la région, je lui ai fait une visite guidée de ma ville et du bord de mer.
 

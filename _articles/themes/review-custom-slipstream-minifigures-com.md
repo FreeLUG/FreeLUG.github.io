@@ -14,7 +14,7 @@ source_url: "https://www.freelug.org/spip.php?article2647"
 
 Aujourd’hui je vous propose la review de la figurine custom **Slipstream** (_Tracer_, mascotte du jeu vidéo _Overwatch_), venant du site _[minifigures.com](http://www.minifigures.com/)_, site anglais créé en 2004 et spécialisé dans le custom des minifigures _LEGO_.
 
-![](/media/archive/8593980a3a9c3c79c73f9279.png)
+![](/media/archive/2017/8593980a3a9c3c79c73f9279.png)
 
 Le site utilise des pièces _LEGO_ officielles vierges qui ont droit ensuite à une impression digitale (procédé différent de la sérigraphie). Ils ont maintenant une clientèle mondiale avec notamment des entreprises comme _Google_, _Pixar_ ou _Fox Studio_...
 
@@ -27,7 +27,7 @@ Le site utilise des pièces _LEGO_ officielles vierges qui ont droit ensuite à 
 > 
 > Source : _[Wikipedia](https://fr.wikipedia.org/wiki/Overwatch)_.
 
-![](/media/archive/2bdb8d95af9c66c49b8d82be.png)
+![](/media/archive/2017/2bdb8d95af9c66c49b8d82be.png)
 
 * * *
 
@@ -37,37 +37,37 @@ Le site utilise des pièces _LEGO_ officielles vierges qui ont droit ensuite à 
 > 
 > Source : _[Wikia Overwatch](http://fr.overwatch.wikia.com/wiki/Tracer)_.
 
-[![](/media/archive/be42f535ca31c882a3c3491e.png)](https://www.freelug.org/IMG/png/Tracer.png)
+[![](/media/archive/2017/be42f535ca31c882a3c3491e.png)](https://www.freelug.org/IMG/png/Tracer.png)
 
 * * *
 
 L’emballage est soigné et résistant, il reprend en arrière-plan la version 3D de la minifigure présente sur le site. Nouveauté, on peut maintenant ouvrir le blister sans tout déchirer, ce dernier n’étant plus scellé.
 
-[![](/media/archive/84d002f73a274d0ed15a01cf.jpg)](https://www.freelug.org/IMG/jpg/CustomSlipstream_01.jpg)
+[![](/media/archive/2017/84d002f73a274d0ed15a01cf.webp)](https://www.freelug.org/IMG/jpg/CustomSlipstream_01.jpg)
 
 De face, **Slipstream** est une réussite, on constate tout de suite le bon en avant réalisé par _Minifigures.com_ sur la qualité de l’impression numérique par rapport à leurs premières productions.
 
 La fig regorge de détails, on aimerait que _LEGO_ fasse la même chose sur ses sérigraphies.
 
-[![](/media/archive/2822f671b80df2a3579f82ac.jpg)](https://www.freelug.org/IMG/jpg/CustomSlipstream_02.jpg)
+[![](/media/archive/2017/2822f671b80df2a3579f82ac.webp)](https://www.freelug.org/IMG/jpg/CustomSlipstream_02.jpg)
 
 Au dos, même impression qu’à l’avant, c’est beau. Nous avons même droit à un visage alternatif.
 
-[![](/media/archive/1153245ca9692599c551118f.jpg)](https://www.freelug.org/IMG/jpg/CustomSlipstream_03.jpg)
+[![](/media/archive/2017/1153245ca9692599c551118f.webp)](https://www.freelug.org/IMG/jpg/CustomSlipstream_03.jpg)
 
 Je ne sais pas si c’est grâce à l’impression numérique, mais les côtés de la fig sont richement décorés. Bien plus que ce que fait _LEGO_ même aujourd’hui sur ses dernières productions.
 
-[![](/media/archive/9fffed0824e959aac9b20462.jpg)](https://www.freelug.org/IMG/jpg/CustomSlipstream_04.jpg)
+[![](/media/archive/2017/9fffed0824e959aac9b20462.webp)](https://www.freelug.org/IMG/jpg/CustomSlipstream_04.jpg)
 
-[![](/media/archive/176f646ce014a043a8589a3a.jpg)](https://www.freelug.org/IMG/jpg/CustomSlipstream_05.jpg)
+[![](/media/archive/2017/176f646ce014a043a8589a3a.webp)](https://www.freelug.org/IMG/jpg/CustomSlipstream_05.jpg)
 
 Seules pièces non officielles, les pistolets customs.
 
-[![](/media/archive/53abd9b33445ed4cbf21fa10.jpg)](https://www.freelug.org/IMG/jpg/CustomSlipstream_06.jpg)
+[![](/media/archive/2017/53abd9b33445ed4cbf21fa10.webp)](https://www.freelug.org/IMG/jpg/CustomSlipstream_06.jpg)
 
 **Slipstream** avec ses pistolets.
 
-[![](/media/archive/e004bd377b1a00018614a0ae.jpg)](https://www.freelug.org/IMG/jpg/CustomSlipstream_07.jpg)
+[![](/media/archive/2017/e004bd377b1a00018614a0ae.webp)](https://www.freelug.org/IMG/jpg/CustomSlipstream_07.jpg)
 
 * * *
 

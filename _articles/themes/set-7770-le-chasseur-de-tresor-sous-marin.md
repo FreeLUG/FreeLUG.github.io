@@ -28,25 +28,25 @@ Une fois n’est pas coutume, c’est un set à quelques euro que j’ai choisi 
 
 La boîte possède un très joli graphisme avec des couleurs lumineuses et attractives. J’aimerais retrouver ce genre de travail artistique dans la gamme City. Un voeu pieux...
 
-![](/media/archive/ccd5e1fddd7377f1195d34c0.jpg)
+![](/media/archive/2007/ccd5e1fddd7377f1195d34c0.webp)
 
 **Le recto de la boîte**
 
 La boîte contient deux sachets transparents et une notice.
 
-![](/media/archive/0090bee275e5ef5f8be5e69b.jpg)
+![](/media/archive/2007/0090bee275e5ef5f8be5e69b.webp)
 
 **f(petite boîte) = peu de briques !**
 
 Remarquez que les pièces d’or et les palmes sont en grappes, comme pour une maquette. C’est assez rare chez LEGO !
 
-![](/media/archive/9e424117ec468bc161229e6c.jpg)
+![](/media/archive/2007/9e424117ec468bc161229e6c.webp)
 
 **Des grappes de pièces, c’est rare**
 
 La notice est claire et précise. Elle comporte 19 étapes au total.
 
-![](/media/archive/6f6b6cda99c45c333c2917de.jpg)
+![](/media/archive/2007/6f6b6cda99c45c333c2917de.webp)
 
 **Un montage simplifié à l’extrême**
 
@@ -54,25 +54,25 @@ La notice est claire et précise. Elle comporte 19 étapes au total.
 
 La minifig plongeur, avec bouteille d’air et casque.
 
-![](/media/archive/c953dc1d318c9691aec91cb4.jpg)
+![](/media/archive/2007/c953dc1d318c9691aec91cb4.webp)
 
 **La minifig plongeur**
 
 Un petit rocher avec une algue fait office de décor sous-marin.
 
-![](/media/archive/418ce7f92fef5e3baeb02742.jpg)
+![](/media/archive/2007/418ce7f92fef5e3baeb02742.webp)
 
 **Un décor symbolique**
 
 Un coffre vient s’ajouter au rocher pour étendre les possibilités de jeu. On peut le remplir de pièces d’or et de pierres précieuses. Mais il faudra se méfier des serpents venimeux ! Ouaip ! Un trésor, ça se mérite...
 
-![](/media/archive/db3d655748b7e169d44044d0.jpg)
+![](/media/archive/2007/db3d655748b7e169d44044d0.webp)
 
 **Un coffre bourré de richesses et de dangers !**
 
 Le montage du scooter sous-marin est rapide et sans piège.
 
-![](/media/archive/11de673e0e253291171ef29b.jpg)
+![](/media/archive/2007/11de673e0e253291171ef29b.webp)
 
 **Le scooter sous-marin en cours de montage**
 
@@ -82,13 +82,13 @@ Deux fusils à harpon sont accrochés de part et d’autre du châssis.
 
 Par la suite, les palmes du plongeur prendront place à l’arrière. Il faut obligatoirement les enlever pour asseoir le plongeur aux commandes l’engin.
 
-![](/media/archive/1718eb7d5ae544325560c3e2.jpg)
+![](/media/archive/2007/1718eb7d5ae544325560c3e2.webp)
 
 **Le scooter sous-marin dans toute sa splendeur !**
 
 L’ensemble est magnifique. Même si la boîte contient peu de briques, l’essentiel est là pour de longues heures de jeu, comme sur la banquette arrière de la voiture de mon papa sur la route des vacances...
 
-![](/media/archive/9fd27b1f643ddfa5f16bfd2f.jpg)
+![](/media/archive/2007/9fd27b1f643ddfa5f16bfd2f.webp)
 
 **Un petit set particulièrement réussi !**
 

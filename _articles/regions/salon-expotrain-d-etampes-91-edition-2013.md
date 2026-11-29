@@ -16,7 +16,7 @@ FreeLUG était invitée et, à ce titre, a sollicité ses adhérents pour y expo
 
 L’exposition prenait place dans une salle des fêtes d’Etampes. De nombreux clubs de modélisme ferroviaire, ainsi que des professionnels, mais également des particuliers, avaient fait le déplacement. Chacun y présentait ses réalisations, souvent impressionnantes, tant en taille que dans le niveau de détail réalisé.
 
-[![](/media/archive/e958de75fb8e1119d94ca888.jpg)](https://www.freelug.org/IMG/jpg/DSC03366.jpg)
+[![](/media/archive/2013/e958de75fb8e1119d94ca888.webp)](https://www.freelug.org/IMG/jpg/DSC03366.jpg)
 
 **Le livre d’or du stand FreeLUG**
 
@@ -26,7 +26,7 @@ Pour sa part, FreeLUG était doté d’un stand de 11 m x 6,50 m, positionné su
 
 Toutes les générations de trains LEGO y étaient représentées et tous les modules interconnectés par des routes.
 
-[![](/media/archive/723814cdab9b7dbf22c2096b.jpg)](https://www.freelug.org/IMG/jpg/DSC03377.jpg)
+[![](/media/archive/2013/723814cdab9b7dbf22c2096b.webp)](https://www.freelug.org/IMG/jpg/DSC03377.jpg)
 
 **Le module 12V d’Alexis**
 
@@ -34,29 +34,29 @@ Les dernières finitions !!
 
 Alexis avait apporté son réseau de train 12V, avec une colline et un train corail de sa création.
 
-![](/media/archive/ea3375f6402089733f8f6367.jpg)
+![](/media/archive/2013/ea3375f6402089733f8f6367.webp)
 
 **Le module 9V de Stéphane**
 
 Stéphane présentait son diorama 9V avec des modulars. Il y avait une partie interactive avec le public, avec des minifigs "Jeux Olympiques" cachées à retrouver et un dispositif chargement/déchargement actionné par les enfants.
 
-![](/media/archive/2f8ba0bb47632078d0d078c0.jpg)
+![](/media/archive/2013/2f8ba0bb47632078d0d078c0.webp)
 
 **La gare de ferroutage de Denis**
 
-[![](/media/archive/5c2a39eb1ccb06adc72a75fe.jpg)](https://www.freelug.org/IMG/jpg/IMG_1808.jpg)
+[![](/media/archive/2013/5c2a39eb1ccb06adc72a75fe.webp)](https://www.freelug.org/IMG/jpg/IMG_1808.jpg)
 
 **La tour FreeLUG**
 
 Denis exposait sa gare de ferroutage, dominée de très haut par la tour FreeLUG de Gilles.
 
-![](/media/archive/33c064e99188775017d1dcd0.jpg)
+![](/media/archive/2013/33c064e99188775017d1dcd0.webp)
 
 **Le module PFS de Bruno**
 
 Quant à Bruno, ses trains PFS avaient élu domicile au centre du dispositif avec une boucle à double voie.
 
-[![](/media/archive/ce19721a7e273fb2c9aee41b.jpg)](https://www.freelug.org/IMG/jpg/IMG_1807.jpg)
+[![](/media/archive/2013/ce19721a7e273fb2c9aee41b.webp)](https://www.freelug.org/IMG/jpg/IMG_1807.jpg)
 
 **Vue générale**
 

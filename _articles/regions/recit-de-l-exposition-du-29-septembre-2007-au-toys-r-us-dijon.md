@@ -13,7 +13,7 @@ La fête des aéroports !!! Record à battre : 15m de pistes en longueur !!!
 
 ## En route pour une nouvelle aventure
 
-![](/media/archive/0f832e1df6c5d694b6356965.jpg)
+![](/media/archive/2007/0f832e1df6c5d694b6356965.webp)
 
 Après le succès du 14 juillet 2007 au Toys’R’Us de Dijon, le directeur du magasin m’a sollicité pour participer au un an de rénovation du magasin de Dijon.
 
@@ -27,13 +27,13 @@ Cependant le layout comme vous l’avez deviné était différents de celui de C
 
 ## J’adore quand un plan se déroule sans accroc
 
-![](/media/archive/2a4e34857589ffa671690c25.jpg)
+![](/media/archive/2007/2a4e34857589ffa671690c25.webp)
 
 **La mauvaise surprise**
 
 Le début ne s’est pas passé exactement comme c’était prévu. Il est 13h quand j’arrive avec ma cargaison de LEGO. Et la grosse surprise quand je rentre dans le magasin : le stand n’est pas en place. Et en effet rien d’aménagé au niveau du stand LEGO. Le chef de secteur Mickael est venu me voir quelques minutes après mon arrivée afin de me signaler que le camion qui devait livrer les palettes le matin était en retard et qu’il vient tout juste d’arriver en quai. Le stand ne sera pas mis en place avant cet après-midi 15h voire 16h. Un peu furieux à l’intérieur de moi-même pour m’être déplacé si tôt pour rien, très vite je décidais de m’activer et de les aider à monter mon stand.
 
-![](/media/archive/7fd8ac777ecfedb80dc88e79.jpg)
+![](/media/archive/2007/7fd8ac777ecfedb80dc88e79.webp)
 
 **On se détend tout en rigolade**
 
@@ -50,7 +50,7 @@ Video Player
 Il est 16h (vendredi) quand je pose mes premières plaques. Comme à Chamblanc j’ai d’abord posé les plaques puis mis sur la table l’ensemble des petits sets emballés en sachets pour pouvoir libérer les gros sets. A 19h le magasin ferme.  
 Le lendemain matin 7h30 (Samedi) nous sommes revenus pour finir et à 10h tout était terminé et nous attendions plus que les gens arrivent. L’ouverture du magasin était à 9h et l’anniversaire du magasin commençait donc.
 
-![](/media/archive/25670c55f6b9d98c9226d3cb.jpg)
+![](/media/archive/2007/25670c55f6b9d98c9226d3cb.webp)
 
 ## le déroulement du samedi
 
@@ -73,11 +73,11 @@ voici les sets mis en valeur :
 
 **–** set 6392 de 1985
 
-![](/media/archive/8844eb1421ca7cfe9c29018a.jpg)
+![](/media/archive/2007/8844eb1421ca7cfe9c29018a.webp)
 
 **–** set 6396 de 1990
 
-![](/media/archive/9dd35bd9c565710b55a9aca8.jpg)
+![](/media/archive/2007/9dd35bd9c565710b55a9aca8.webp)
 
 **–** [set 6597 de 1995](http://guide.lugnet.com/set/6597)
 
@@ -85,7 +85,7 @@ voici les sets mis en valeur :
 
 Soit au total plus de 100 sets d’exposés. Un article est en cours sur les aéroports de 1985 à 2006.
 
-![](/media/archive/6dfe86effa71638d0915623e.jpg)
+![](/media/archive/2007/6dfe86effa71638d0915623e.webp)
 
 ## Conclusion
 
@@ -105,4 +105,4 @@ Spécial remerciement :
 
 [http://www.brickshelf.com/cgi-bin/g...](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=282432)
 
-![](/media/archive/0d06d21365f14ca5188c465b.jpg)
+![](/media/archive/2007/0d06d21365f14ca5188c465b.webp)

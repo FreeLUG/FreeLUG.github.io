@@ -32,31 +32,31 @@ Tout était réuni en cette édition pour que le sourire soit sur les lèvres de
 
 Le thème général de cette édition était le basket, inspiré par le succès précédent du GBB et de ses innombrables ballons. A cet effet, Fanabriques a pu obtenir en prêt de LEGO France, deux grandes sculptures de basketteurs qui accueillaient les visiteurs à l’entrée.
 
-![](/media/archive/a6ce8496a74e136a591f7ae0.jpg)
+![](/media/archive/2009/a6ce8496a74e136a591f7ae0.webp)
 
 A l’extérieur, sous les tonnelles, les enfants pouvaient s’adonner à des tournois de basket LEGO avec la mise à disposition de 10 terrains [3432](http://www.bricklink.com/catalogItemPic.asp?S=3432-1). Des vitrines présentaient l’ensemble de la gamme LEGO Basket. Enfin, des maxifigs se livraient à un match sur un grand terrain - la suite des maxifigs "jeux olympiques" de l’année dernière.
 
-![](/media/archive/ddda9e41fe15961ac7f8dadc.jpg)
+![](/media/archive/2009/ddda9e41fe15961ac7f8dadc.webp)
 
 ## Les stands
 
 A l’intérieur, nous retrouvions les très nombreux exposants. Face à l’entrée, un champs d’éoliennes Vestas annonçait aux visiteurs l’ambiance de l’exposition : grande et animée.
 
-![](/media/archive/f004c30788efe66a6ce08d70.jpg)
+![](/media/archive/2009/f004c30788efe66a6ce08d70.webp)
 
 Toujours plus grand chaque année, le GBB fait le bonheur des enfants obnubilés par ces petites balles sautant d’un module à un autre. Cette année, les modules étaient disposés en un grand carré.
 
-![](/media/archive/e7fbc258c8c1cb11ae4f99de.jpg)
+![](/media/archive/2009/e7fbc258c8c1cb11ae4f99de.webp)
 
 Sur la scène, des membres de Festibriques et de FreeLUG présentaient un grand diorama composé, sur une partie, d’un aéroport regroupant de nombreux sets officiels, au centre un grand ensemble d’immeubles et sur la dernière partie des sets City et trains.
 
-![](/media/archive/4a16e6cbf14e45adaeeeafd2.jpg)
+![](/media/archive/2009/4a16e6cbf14e45adaeeeafd2.webp)
 
 Tout citer serait trop compliqué, mais en vrac, voici ce que le visiteur pouvait découvrir :  
 **–** un grand diorama Castle réalisé par les Allemands du club [MBFR](http://www.mbfr.org/home/index_d.php)  
 **–** les gammes Castle, proposées par Yannick
 
-![](/media/archive/4cafe9adf8a70886f468b09e.jpg)
+![](/media/archive/2009/4cafe9adf8a70886f468b09e.webp)
 
   
 **–** des dioramas StarWars  
@@ -68,7 +68,7 @@ Tout citer serait trop compliqué, mais en vrac, voici ce que le visiteur pouvai
 **–** des tirelires cochons  
 **–** un diorama Harry Potter, mettant en scène les boîtes de la gamme, à travers un grand château et saule cogneur mouvant
 
-![](/media/archive/452f5ae166658f715eccc818.jpg)
+![](/media/archive/2009/452f5ae166658f715eccc818.webp)
 
   
 **–** des modèles et créations Technic  
@@ -82,11 +82,11 @@ Il faut dire qu’avec tous ces exposants venant de France, Belgique, Allemagne,
 
 Nous avions durant l’exposition la présence de Pierre Normandin, désigner City chez LEGO, qui présentait l’ensemble des nouveautés City du second semestre 2009, ainsi que les jeux de société prévus pour 2010. L’après-midi s’est terminée par une présentation en avant première du transport d’éolienne, dont Pierre est le désigner et a répondu aux questions des participants lors d’une séance de questions-réponses.
 
-![](/media/archive/a2aab6eab82ddfb11f39d2cf.jpg)
+![](/media/archive/2009/a2aab6eab82ddfb11f39d2cf.webp)
 
 A suivi la traditionnelle soirée tartes flambées qui a permis à tous les participants de se retrouver ensemble. Des enchères et un quizz LEGO ont animé la soirée.
 
-![](/media/archive/9b1fd5cea7bd0acc90ad8d9d.jpg)
+![](/media/archive/2009/9b1fd5cea7bd0acc90ad8d9d.webp)
 
 ## Ateliers d’animation
 
@@ -96,13 +96,13 @@ Des membres de FreeLUG proposaient quelques ateliers d’animation à destinatio
 
 Jac a transformé son circuit de course en une adaptation du jeu de l’oie. Chaque enfant disposait d’un camion de course, et avançait du nombre de plaques indiqué par le résultat du lancé de dé.
 
-![](/media/archive/98c8ceda1fac07f64d911f45.jpg)
+![](/media/archive/2009/98c8ceda1fac07f64d911f45.webp)
 
 **Découverte des sports**
 
 Daniela a choisi d’étendre le thème de l’exposition à tous les sports en invitant les enfants à trouver le nom de chaque sport représenté par une petite vignette.
 
-![](/media/archive/2228b5a9e3db846d7be37ed6.jpg)
+![](/media/archive/2009/2228b5a9e3db846d7be37ed6.webp)
 
 **Atelier PFS**
 
@@ -111,13 +111,13 @@ Pierrick de son côté proposait un atelier composé de trois activités :
 **–** un tas de briques à faire bouger avec un bulldozer ;  
 **–** un slalom à réaliser avec un module PFS.
 
-![](/media/archive/f0498a2e555a26f404f7ae89.jpg)
+![](/media/archive/2009/f0498a2e555a26f404f7ae89.webp)
 
 **Atelier BrickFilms**
 
 Jean-Yves, gardant en tête la bonne expérience du [salon du cinéma](/articles/salon-du-cinema-2009-paillettes-et-strass-pour-nos-minifigs/), proposait un stand d’animation image par image. La scène prenait place dans un bar perdu quelque part dans une galaxie lointaine.
 
-![](/media/archive/1569985038d431ffabf34d9e.jpg)
+![](/media/archive/2009/1569985038d431ffabf34d9e.webp)
 
 Et découvrez le film, une fois achevé !
 
@@ -128,11 +128,11 @@ Et découvrez le film, une fois achevé !
 
 En plus de cela, le concours enfants organisé par Fanabriques permettait aux jeunes passionnés de montrer leur création ([Voir article](http://fanabriques.free.fr/index.php?conect=&action=articles&catid=2&scatid=&artid=36%20Fanabriques)).
 
-![](/media/archive/6d4bf4127bc804d099b4535b.jpg)
+![](/media/archive/2009/6d4bf4127bc804d099b4535b.webp)
 
 Des aires de jeux, comme des tables pleines de briques ou la piscine de Duplo prêtée par LEGO France faisait le bonheur des plus jeunes qui pouvaient alors construire à leur tour.
 
-![](/media/archive/52988a6ce2ef20689d2601cc.jpg)
+![](/media/archive/2009/52988a6ce2ef20689d2601cc.webp)
 
 Enfin, à la sortie de l’exposition, un stand de vente offrait la possibilité aux visiteurs d’acheter les dernières nouveautés ou bien des modèles d’occasion. Le samedi soir déjà, 80 % du stock avait été vendu !
 

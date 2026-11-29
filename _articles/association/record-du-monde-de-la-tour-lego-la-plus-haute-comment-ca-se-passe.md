@@ -25,13 +25,13 @@ Les visiteurs participent en construisant des modules de 25 briques de haut sur 
 
 Les ateliers sont situés dans des tentes, ici jaunes à toit rouge.
 
-![](/media/archive/9993c98150f32b640fdba0bd.jpg)
+![](/media/archive/2012/9993c98150f32b640fdba0bd.webp)
 
 **Le village pour la construction de la tour**
 
 A la base de la tour, les modules sont cruciformes. A chaque module, la taille rétrécit pour finir en carré au sommet.
 
-![](/media/archive/7393e79ed4921cd579e2fdcd.jpg)
+![](/media/archive/2012/7393e79ed4921cd579e2fdcd.webp)
 
 **Modules en attente**
 
@@ -41,7 +41,7 @@ Car évidemment, pas question pour le public d’aller construire la tour à 30 
 
 C’est donc deux experts de chez LEGO qui s’assurent de la conformité des modules et qui vont les empiler, aidés d’une nacelle.
 
-![](/media/archive/61ec29e7b0676a906dce6756.jpg)
+![](/media/archive/2012/61ec29e7b0676a906dce6756.webp)
 
 **Différents motifs composent la tour**
 
@@ -60,31 +60,31 @@ Chaque participant repartait avec un diplôme.
 
 Chaque module est emboité à coups de marteau.
 
-![](/media/archive/a5be971cf79ff2bc18c3d7e9.jpg)
+![](/media/archive/2012/a5be971cf79ff2bc18c3d7e9.webp)
 
 **Fixation des modules à coups de marteau**
 
 A hauteur régulière, une plaque métallique équipée de crochets est glissée dans un module.
 
-![](/media/archive/ca5e979a57ff1be18aa19be8.jpg)
+![](/media/archive/2012/ca5e979a57ff1be18aa19be8.webp)
 
 **Pièce metallique de fixation des câbles**
 
 A ces crochets, quatre câbles reliés à des blocs de béton au sol permettent de s’assurer que la tour ne basculera pas, par exemple à cause du vent.
 
-![](/media/archive/5e82afe85b198f618627fd83.jpg)
+![](/media/archive/2012/5e82afe85b198f618627fd83.webp)
 
 **Un petit tour de manivelle pour tendre le câble fixé au bloc de béton**
 
 Les derniers éléments de la tour sont glissés sur une tige métallique et un chapeau, serré à l’aide d’un gros écrou papillon vient couvrir et fixer le sommet de la structure. 20 câbles ont été utilisés pour la tour de Paris.
 
-![](/media/archive/32ccadc543007588768719ca.jpg)
+![](/media/archive/2012/32ccadc543007588768719ca.webp)
 
 **De nombreux câbles de maintien**
 
 Au sol, la tour repose sur un tablier, et un périmètre de sécurité est établi tout autour.
 
-![](/media/archive/a58aacd51195e5260aa7ecd1.jpg)
+![](/media/archive/2012/a58aacd51195e5260aa7ecd1.webp)
 
 **Dernier coup d’oeil de contrôle avant la pose des derniers modules**
 
@@ -92,13 +92,13 @@ Au sol, la tour repose sur un tablier, et un périmètre de sécurité est étab
 
 Un mètre enrouleur est relié à un gros poids LEGO. L’enrouleur est fixé au sommet de la tour, et le poids est lâché jusqu’au pied de la tour.
 
-![](/media/archive/e98d7be1e5a93871285f6622.jpg)
+![](/media/archive/2012/e98d7be1e5a93871285f6622.webp)
 
 **Les derniers modules, et le poids reliés au mètre-enrouleur**
 
 Il ne reste plus qu’à lire la valeur !
 
-![](/media/archive/602685153298bce0c0f1110b.jpg)
+![](/media/archive/2012/602685153298bce0c0f1110b.webp)
 
 **Descente du poids, sur fond de soleil couchant**
 
@@ -106,7 +106,7 @@ Il ne reste plus qu’à lire la valeur !
 
 La dernière brique, une 2x4 jaune portant en inscription la hauteur de la tour, a été posé par Kai, le NinjaGo !
 
-![](/media/archive/9536ccfca023f2a64cf0943f.jpg)
+![](/media/archive/2012/9536ccfca023f2a64cf0943f.webp)
 
 **Kai, le NinjaGo qui va placer la dernière brique au sommet de la tour**
 
@@ -122,7 +122,7 @@ La hauteur, 31,60 mètres est de 21cm plus élevée que le précédent record (3
 
 En plus d’une partie du personnel de LEGO France, des organisateurs de Kidexpo et de deux journalistes, trois membres de FreeLUG ont eu la chance de pouvoir monter au sommet !
 
-![](/media/archive/e6ba3bae9723a558659586ee.jpg)
+![](/media/archive/2012/e6ba3bae9723a558659586ee.webp)
 
 **Vue du sommet de la tour, sur fond de sa grande soeur Tour Eiffel, depuis la nacelle**
 

@@ -15,7 +15,7 @@ Dany, un AFOL que j’ai rencontré lors d’une précédente exposition, nous a
 Thierry et Félix, Nicolas étaient de la partie. Nous avons passé un bon dimanche sympathique et convivial.  
 Placé à coté du stand de Dany, ce fût l’occasion de discussions, d’échanges de bons procédés, etc...
 
-![](/media/archive/752208d7e2f5d7bcf62dfb56.jpg)
+![](/media/archive/2007/752208d7e2f5d7bcf62dfb56.webp)
 
 Le stand de Dany est en arrière-plan.
 

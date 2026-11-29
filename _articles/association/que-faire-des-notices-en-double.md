@@ -21,7 +21,7 @@ Je me promets de m’y attarder à un moment perdu pour leur faire honneur, les 
 
 En septembre j’avais prévu quand même que ce jour arriverait puisque j’ai profité des offres de la rentrée pour acheter aux meilleurs prix, des classeurs et des pochettes plastiques. Le tout afin de protéger mes chères notices mises à l’écart et négligées.
 
-![](/media/archive/af5cbf5f6f574aa718225283.jpg)
+![](/media/archive/2010/af5cbf5f6f574aa718225283.webp)
 
 **Rangement en classeur.....**
 
@@ -34,7 +34,7 @@ J’ai vraiment du mal à passer à la vente d’article LEGO même si je le fai
 
 Et j’ai repensé aux matinées dans ma cour d’école où l’on échangeait, négociait nos vignettes Panini afin de compléter notre album de foot (qui pour ma part maintenant m’étonne encore que je m’y sois intéressé !).
 
-![](/media/archive/6b64447627d7a73d23de5423.jpg)
+![](/media/archive/2010/6b64447627d7a73d23de5423.webp)
 
 **Du vrac de notices en double.....**
 

@@ -33,13 +33,13 @@ Le lendemain, découverte du hall d’exposition : deux grands bâtiments accol
 Nous avons présenté quatre dioramas :  
 **–** Pierre avec son immeuble et les Avengers
 
-[![](/media/archive/5d3e4fdbdd2792ef1b1be62f.jpg)](https://www.freelug.org/IMG/jpg/skaerbaek_2012_SH07.jpg)
+[![](/media/archive/2013/5d3e4fdbdd2792ef1b1be62f.webp)](https://www.freelug.org/IMG/jpg/skaerbaek_2012_SH07.jpg)
 
 **Immeuble et les Avengers**
 
 **–** Manu avec la maison hantée
 
-[![](/media/archive/f02cd692e832e3df5fb97550.jpg)](https://www.freelug.org/IMG/jpg/skaerbaek_2012_SH08.jpg)
+[![](/media/archive/2013/f02cd692e832e3df5fb97550.jpg)](https://www.freelug.org/IMG/jpg/skaerbaek_2012_SH08.jpg)
 
 **la maison hantée**
 
@@ -47,13 +47,13 @@ Nous avons présenté quatre dioramas :
 
 **–** Et nous les autres un diorama collectif représentant la France des années 60
 
-[![](/media/archive/5ea0873d1806b9d28f724075.jpg)](https://www.freelug.org/IMG/jpg/skaerbaek_2012_SH139.jpg)
+[![](/media/archive/2013/5ea0873d1806b9d28f724075.webp)](https://www.freelug.org/IMG/jpg/skaerbaek_2012_SH139.jpg)
 
 **diorama frenchie**
 
 Nous y avons inséré le Tour de France d’Eric
 
-[![](/media/archive/8dcf902e54c7251742a3af50.jpg)](https://www.freelug.org/IMG/jpg/skaerbaek_2012_SH147.jpg)
+[![](/media/archive/2013/8dcf902e54c7251742a3af50.webp)](https://www.freelug.org/IMG/jpg/skaerbaek_2012_SH147.jpg)
 
 **tour de france**
 
@@ -67,9 +67,9 @@ Je ne suis pas déçu par tout de qui est présenté de la petite vignette à 25
 
 Mais le plus Homérique fut sans aucun doute l’opération ’caisse bleue’ du vendredi soir ; un grand moment :
 
-![](/media/archive/8dee83493808f3ef22f1f355.jpg)
+![](/media/archive/2013/8dee83493808f3ef22f1f355.webp)
 
-![](/media/archive/198b5deba569b9d08a600023.jpg)
+![](/media/archive/2013/198b5deba569b9d08a600023.webp)
 
 _cdhd_
 
@@ -101,7 +101,7 @@ _Samuel_
 
 * * *
 
-![](/media/archive/eab647d389973bce154906ac.jpg)
+![](/media/archive/2013/eab647d389973bce154906ac.webp)
 
 manque Daniela, Samuel et Denis parti dans les briques ou les mocs...
 

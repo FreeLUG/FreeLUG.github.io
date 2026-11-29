@@ -24,19 +24,19 @@ Nous nous sommes donc retrouvés à 12 :
 Un draft était proposé aux participants autour du set Creator 31067, ainsi qu’un concours de création de figurine à l’échelle miniland, dans l’esprit du set "Casse Noisette" offert par TLC ces dernières semaines.  
 Et puis comme c’est aussi la période des cadeaux, un peu de vrac a été distribué aux présents en fin d’après-midi.
 
-![](/media/archive/a7ed2e7a5758a5de6a3601d0.jpg)
+![](/media/archive/2017/a7ed2e7a5758a5de6a3601d0.webp)
 
-![](/media/archive/5d29ccc3dace846faf970d80.jpg)
+![](/media/archive/2017/5d29ccc3dace846faf970d80.webp)
 
-![](/media/archive/6d0b6bd4f6e170e4b3d532ee.jpg)
+![](/media/archive/2017/6d0b6bd4f6e170e4b3d532ee.webp)
 
-![](/media/archive/8fb3cc47db3904023f26fcb3.jpg)
+![](/media/archive/2017/8fb3cc47db3904023f26fcb3.webp)
 
 Une séance de draft animée...
 
-![](/media/archive/3663f6c38d1528fe998337fb.jpg)
+![](/media/archive/2017/3663f6c38d1528fe998337fb.webp)
 
-![](/media/archive/905451015b723e0932713828.jpg)
+![](/media/archive/2017/905451015b723e0932713828.webp)
 
 Kevin, seul participant au concours. Tant mieux pour lui, il a pu choisir son lot ;)
 

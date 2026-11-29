@@ -18,7 +18,7 @@ Skaerbaek est une petite bourgade danoise située à 80km de Billund (capitale d
 
 Nous partons vendredi matin (Manu et Thierry) au volant d’un 23m3 chargé de la Bugatti et des Maxifigs Olymiques réalisées pour Fana’briques. Nous rejoignons Marc et Daniel (de Karlsruhe).
 
-![](/media/archive/390c837e279eb0b49df454e8.jpg)
+![](/media/archive/2008/390c837e279eb0b49df454e8.webp)
 
 A noter que la prise en charge des frais de location de la camionnette est assurée par l’office de tourisme. La Bugatti rejoindra pour leur compte Berlin après Skaerbaek.
 
@@ -33,14 +33,14 @@ Le Fritidscenter est un centre de vacances avec salles de sport, piscine, stade,
 
 Nous mettons en place notre lay-out et notre Bugatti samedi matin dans une des deux salles réservées à l’exposition. Rencontre avec les afols. Inauguration samedi à 11 heures en présence de la directrice adjointe de LEGO. Le public arrive. Bonne fréquentation le samedi.
 
-![](/media/archive/e9e0a765f15d6a4267ded3f7.jpg)
+![](/media/archive/2008/e9e0a765f15d6a4267ded3f7.webp)
 
 Samedi soir : repas obligatoire pour tous les afols, jeux, enchères et bons moments. 12 Nationalités différentes dont 5 Brésiliens.
 
 Dimanche : Le public moins nombreux que samedi déambule dans les allées bordées de briques... Les quatre accompagnés de Serge (BeLUG) allons visiter l’ile de Römo. Le plus original étant que les voitures circulent et se garent sur la plage. L’après-midi verra la visite du boss de LEGO et quelques autres personnalités legotiques.  
 Dimanche soir, nous rangeons notre matériel.
 
-![](/media/archive/7e61ec3c9ec6a6296b6937ee.jpg)
+![](/media/archive/2008/7e61ec3c9ec6a6296b6937ee.webp)
 
 Lundi, départ pour Billund.  
 Au programme, découverte du magasin d’usine, visite du musée privé et visite de l’usine. Fantastique journée !

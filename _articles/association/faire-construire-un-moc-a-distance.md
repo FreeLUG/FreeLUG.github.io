@@ -39,25 +39,25 @@ Depuis que je vis en Chine, il m’est arrivé à plusieurs reprises de particip
 
 **Un minigolf pour l’exposition Saint Rambert 2007** (Constructeur : Loys et Denis. Voir [la galerie de Loys](http://photos.freelug.org/main.php/v/Chimere/Minigolf/) pour plus de photos)
 
-![](/media/archive/d2efd0a49841e8ac9034235a.jpg)
+![](/media/archive/2012/d2efd0a49841e8ac9034235a.webp)
 
 **Vue rapprochée du minigolf**
 
-![](/media/archive/00687579d0aa19151ba8421d.jpg)
+![](/media/archive/2012/00687579d0aa19151ba8421d.webp)
 
 **Vue d’ensemble du minigolf conçu par Banban, construit par Loys**
 
-![](/media/archive/a46e5fda5035bad2b78b77bb.jpg)
+![](/media/archive/2012/a46e5fda5035bad2b78b77bb.webp)
 
 **Loys construisant le minigolf avec la notice MLCAD sur son portable.**
 
 **Une loco Maersk pour JeanG**, dévoilée à l’exposition d’Orléans 2008 (Constructeur : JeanG). Notez que toutes les pièces ne sont pas disponibles en Bleu Maersk, JeanG les a peintes.
 
-![](/media/archive/5c7826c1e35542b605bfd88a.jpg)
+![](/media/archive/2012/5c7826c1e35542b605bfd88a.webp)
 
 **Loco Maersk conçue par Banban, construite par JeanG**
 
-![](/media/archive/10ddd61e3552729740bb4e95.jpg)
+![](/media/archive/2012/10ddd61e3552729740bb4e95.webp)
 
 **JeanG montrant la loco Maersk a Phillipe**
 
@@ -65,11 +65,11 @@ Depuis que je vis en Chine, il m’est arrivé à plusieurs reprises de particip
 
 Réalisé pour l’assemblée générale de 2010
 
-![](/media/archive/71d83222f547d617aafeefab.jpg)
+![](/media/archive/2012/71d83222f547d617aafeefab.webp)
 
 **Concours de Construction de Container** (Constructeur : Erik)
 
-![](/media/archive/c26def96cc33ef1b0f301f0a.jpg)
+![](/media/archive/2012/c26def96cc33ef1b0f301f0a.webp)
 
 **Le camion conçu par Banban et construit par Erik**
 
@@ -104,7 +104,7 @@ La construction du camion a aussi apporté son lot de discussions par mail. Je l
 
 A un moment donné, j’ai même glissé un "Illegal Move" dans le montage, sans le dire à Erik, juste pour voir sa réaction. Il s’en est bien sûr plaint à juste titre, je lui ai envoyé la photo pour lui prouver que c’était possible, mais je l’ai quand même retiré, pour ne pas heurter la sensibilité des puristes. :-)
 
-![](/media/archive/67e50651307103aeb1e16924.jpg)
+![](/media/archive/2012/67e50651307103aeb1e16924.webp)
 
 **Illegal Move : le bas de la brique technique 1x1 coince fortement sur le tenon de la plate 2x3**
 
@@ -114,7 +114,7 @@ Pour réaliser ce montage, il faut vraiment y aller en force. Bref, de quoi heur
 
 Etre Constructeur peut parfois révéler des surprises. En suivant la notice de montage du MOCeur, on peut y découvrir des assemblages originaux voir parfois incongrus. Sans que je sache vraiment pourquoi, le Constructeur de mon minigolf s’est amusé du montage de mon banc, et a décidé de qualifier cela de "banbanterie".
 
-![](/media/archive/c1c51e27804876c493f23375.jpg)
+![](/media/archive/2012/c1c51e27804876c493f23375.webp)
 
 **Le banc qui a donné naissance au terme "banbanterie"**
 
@@ -124,30 +124,30 @@ Depuis la banbanterie désigne un montage réalisé par Banban sur MLCad et (pre
 
 Ci-dessous vous pouvez télécharger les fichiers [LDraw](http://www.ldraw.org/) que j’ai créés lors des différentes aventures de construction à distance :
 
-[![](/media/archive/e250f8f314d2ecfd560c3e02.png)](https://www.freelug.org/IMG/zip/Minigolf.mpd.zip "Zip - 26.1 kio")
+[![](/media/archive/2012/e250f8f314d2ecfd560c3e02.png)](https://www.freelug.org/IMG/zip/Minigolf.mpd.zip "Zip - 26.1 kio")
 
 **MLCad du minigolf**
 
-[![](/media/archive/5f83819f0c464b3010efa50c.png)](https://www.freelug.org/IMG/zip/Loco_Maersk.mpd.zip "Zip - 6 kio")
+[![](/media/archive/2012/5f83819f0c464b3010efa50c.png)](https://www.freelug.org/IMG/zip/Loco_Maersk.mpd.zip "Zip - 6 kio")
 
 **MLCad de la Loco Maersk**
 
-[![](/media/archive/75e9a639cb3243ea0a4e83b0.png)](https://www.freelug.org/IMG/zip/SNOTWing.mpd.zip "Zip - 1.6 kio")
+[![](/media/archive/2012/75e9a639cb3243ea0a4e83b0.png)](https://www.freelug.org/IMG/zip/SNOTWing.mpd.zip "Zip - 1.6 kio")
 
 **MLCad du Concours Snot Qui Peut**
 
-[![](/media/archive/ca30a50170af423103cfe076.png)](https://www.freelug.org/IMG/zip/Truck.mpd.zip "Zip - 3.9 kio")
+[![](/media/archive/2012/ca30a50170af423103cfe076.png)](https://www.freelug.org/IMG/zip/Truck.mpd.zip "Zip - 3.9 kio")
 
 **MLCad du Camion**
 
-[![](/media/archive/79938d7a538d22b59bc005c1.png)](https://www.freelug.org/IMG/zip/Container.mpd.zip "Zip - 1.4 kio")
+[![](/media/archive/2012/79938d7a538d22b59bc005c1.png)](https://www.freelug.org/IMG/zip/Container.mpd.zip "Zip - 1.4 kio")
 
 **MLCad du Container**
 
-[![](/media/archive/5e023df4575bbeee2f951a7f.png)](https://www.freelug.org/IMG/zip/BackTrailer.mpd.zip "Zip - 1.3 kio")
+[![](/media/archive/2012/5e023df4575bbeee2f951a7f.png)](https://www.freelug.org/IMG/zip/BackTrailer.mpd.zip "Zip - 1.3 kio")
 
 **MLCad de la remorque de derrière**
 
-[![](/media/archive/b52a76b65392bcaadf5e598d.png)](https://www.freelug.org/IMG/zip/MiddleTrailer.mpd.zip "Zip - 1.3 kio")
+[![](/media/archive/2012/b52a76b65392bcaadf5e598d.png)](https://www.freelug.org/IMG/zip/MiddleTrailer.mpd.zip "Zip - 1.3 kio")
 
 **MLCad de la remorque du milieu**

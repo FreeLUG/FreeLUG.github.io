@@ -16,11 +16,11 @@ Nunchuk de Wii ouvert, préparé et assaisonné sur lit de NXT, à la mode I2C, 
 
 Suite à une visite sur les forums nxtasy à la recherche d’idées de capteurs alternatifs à ceux fournis par LEGO, et particulièrement ce [topic](http://forums.nxtasy.org/index.php?showtopic=3075), j’ai décider de me lancer dans la connexion via I2C de ma brique NXT et d’un Nunchuk.
 
-![](/media/archive/2c25b0ce59547c0bf63a3d7c.jpg)
+![](/media/archive/2009/2c25b0ce59547c0bf63a3d7c.webp)
 
 ## Ingrédients
 
-![](/media/archive/e663ac4077d64a9b2461499d.jpg)
+![](/media/archive/2009/e663ac4077d64a9b2461499d.webp)
 
 **–** 1 [Nunchuk de Wii](http://www.wiili.org/index.php/Wiimote/Extension_Controllers/Nunchuk) (dont le câble a été mâchouillé par le chat) trouvé sur Ebay déjà démonté par son propriétaire, et qui s’en débarrassait pour 3€, FdP compris ;  
 **–** 1 [connecteur mâle NXT](http://www.mindsensors.com/index.php?module=pagemaster&PAGE_user_op=view_page&PAGE_id=67), du [câble RJ12](http://www.philohome.com/nxtcables/nxtcable.htm) et une [pince modifiée](http://www.philohome.com/crimp/crimp.htm), ou une extrémité d’un câble NXT coupé en deux (snif !) ;  
@@ -34,21 +34,21 @@ Suite à une visite sur les forums nxtasy à la recherche d’idées de capteurs
 
 Ouvrir délicatement le nunchuk, puis sortir le noyau (aussi appelé PCB), réserver la coque.
 
-[![](/media/archive/cde38a643cd5d8f0ab9740a9.jpg)](https://www.freelug.org/IMG/jpg/Nunchuck_top.jpg)
+[![](/media/archive/2009/cde38a643cd5d8f0ab9740a9.webp)](https://www.freelug.org/IMG/jpg/Nunchuck_top.jpg)
 
 Dessouder les résistances sms R1 et R2, délicatement, avec une panne fine, en forçant légèrement sur le coté, une fois la deuxième soudure fondue.
 
-![](/media/archive/fd7fe172776738426642a706.jpg)
+![](/media/archive/2009/fd7fe172776738426642a706.webp)
 
-![](/media/archive/d93ed660d99a40a598970f87.jpg)
+![](/media/archive/2009/d93ed660d99a40a598970f87.webp)
 
 Si vous avez les ingrédients nécessaires pour faire un câble dédié (pour rappel : 1 connecteur mâle NXT, du câble RJ12 et une pince modifiée), alors dessoudez carrément le connecteur noir et réservez le câble blanc (avec le connecteur de la Wiimote).
 
-[![](/media/archive/b3c40c76dfae95870e33d892.jpg)](https://www.freelug.org/IMG/jpg/Nunchuck_btm.jpg)
+[![](/media/archive/2009/b3c40c76dfae95870e33d892.webp)](https://www.freelug.org/IMG/jpg/Nunchuck_btm.jpg)
 
 Effectuez le montage des résistances de 33k et de la diode, puis soudez les brins du câble RJ12.
 
-![](/media/archive/9f21a8542926aade24011fdb.jpg)
+![](/media/archive/2009/9f21a8542926aade24011fdb.webp)
 
 A l’autre extrémité, faites le sertissage du connecteur NXT, vérifiez visuellement le résultat (court circuits, plots de soudures, ordre et tenue des fils), puis vérifiez à l’ohmmètre.
 
@@ -61,15 +61,15 @@ A l’autre extrémité, faites le sertissage du connecteur NXT, vérifiez visue
 | 5 | Jaune | DIGI0/CLK | Ligne Horloge I2C |
 | 6 | Bleu | DIGI1/DATA | Ligne Données I2C |
 
-![](/media/archive/6d69a69090a001f60bd10053.jpg)
+![](/media/archive/2009/6d69a69090a001f60bd10053.webp)
 
 Sinon, coupez un long câble NXT en deux, coupez le câble du nunchuk avant le connecteur de la Wiimote, et connectez les deux câbles.
 
-![](/media/archive/82d404fb2b79dbb27a151e4f.jpg)
+![](/media/archive/2009/82d404fb2b79dbb27a151e4f.webp)
 
 Faites le montage des résistances de 33k et de la diode, au niveau du connecteur noir, prés de la platine du nunchuk.
 
-![](/media/archive/8baf73022a08810f168fa650.jpg)
+![](/media/archive/2009/8baf73022a08810f168fa650.webp)
 
 Vérifiez visuellement le résultat (court circuits, plots de soudures, ordre et tenue des fils), puis vérifiez à l’ohmmètre.
 
@@ -81,6 +81,6 @@ Un PC avec [Brixcc](http://bricxcc.sourceforge.net/), [NBC/NXC](http://bricxcc.s
 
 Le code dessine un cercle contrôlé par le joystick analogique, et le carré est contrôlé par le capteur d’accélération [ST Microelectronics LIS3L02AL "3-axis accelerometer"](http://www.st.com/stonline/products/literature/ds/11668.pdf).
 
-![](/media/archive/8f725e7578fee4a9a91fc315.jpg)
+![](/media/archive/2009/8f725e7578fee4a9a91fc315.webp)
 
 _Note du 23/12/2010_ - correction du code source donné en exemple, embrouille dans la procédure GetParameter sur la variable `count`, qui est égale à 6, et que j’ai voulu supprimer, mais pas entièrement, d’où une erreur de type "count non déclarée". Code mis à jour, et testé ! Ca fonctionne. Ouf. Merci philo ;-)

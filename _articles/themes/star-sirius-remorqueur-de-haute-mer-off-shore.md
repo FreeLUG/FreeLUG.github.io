@@ -16,21 +16,21 @@ Aujourd’hui, je vous présente le "STAR SIRIUS", c’était un remorqueur rév
 
 Ce bateau, ou _supply_, avait un sister ship, STAR SIPECA, bateau toujours construit en deux exemplaires identiques, parfois 3 comme le célèbre TITANIC coulé en avril 1912 par un iceberg, OLYMPIA et BRITTANIC.
 
-![](/media/archive/3e54fce287ddecd057fa5857.jpg)
+![](/media/archive/2011/3e54fce287ddecd057fa5857.webp)
 
 Pour mon diorama, avec l’aide d’une revue spécialisée, j’ai conçu le Star Sirius en version briques en moins de deux mois (je suis assez lent). Une première chez FreeLUG. C’est donc une maquette de 112 tenons de long environ par 26 tenons de large.
 
-![](/media/archive/73a4b529d37fe0035d5f181d.jpg)
+![](/media/archive/2011/73a4b529d37fe0035d5f181d.webp)
 
 Tous les éléments du bateau sont reproduits sauf les ancres (j’espère, un jour, y remédier).
 
-![](/media/archive/f2e0b43b661feb0f725b45a4.jpg)
+![](/media/archive/2011/f2e0b43b661feb0f725b45a4.webp)
 
 La mature du bateau (partie noire au dessus de la passerelle) m’a posé pas mal de problèmes, heureusement le SNOT (assemblage complexe de pièces) est passé par là.
 
 Au niveau du radier extérieur, observez un câble noir qui sert à remorquer un bateau éventuellement, déplacer une plate forme, etc., et remontez jusqu’au tambour horizontal situé sous le château (terme marin désignant la partie habitable du bateau).
 
-![](/media/archive/c91d68e12fb43221ec05fcb1.jpg)
+![](/media/archive/2011/c91d68e12fb43221ec05fcb1.webp)
 
 De chaque coté du tambour, vous apercevrez des tambours verticaux mais en diagonale. Ce sont de gros treuils qui servent à hisser sur le pont des objets très lourds.
 

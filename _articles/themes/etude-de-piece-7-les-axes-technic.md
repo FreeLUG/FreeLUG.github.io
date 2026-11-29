@@ -17,7 +17,7 @@ Il existe une grande variété d’axes Technic™. Ce sont des pièces longilig
 
 Leur taille se mesure en tenons (0.8mm). Il existe toutes les tailles d’axes de 2 à 8, ainsi que des axes de taille 10 et 12.
 
-![](/media/archive/3070a990c29583648acc8e8a.jpg)
+![](/media/archive/2005/3070a990c29583648acc8e8a.webp)
 
 Il existe aussi, c’est beaucoup moins connu, des axes de taille supérieure (16 et 32) qui sont apparus en 2004.
 
@@ -35,7 +35,7 @@ Certains axes, employés dans certains sets comme décorations plus qu’en tant
 **–** brun en 2001 ([Sopwith Camel](http://guide.lugnet.com/set/3451))  
 **–** tan en 2003 ([Saturn V Moon Mission](http://guide.lugnet.com/set/7468))
 
-![](/media/archive/a0869c698e89075f4b3f827f.jpg)
+![](/media/archive/2005/a0869c698e89075f4b3f827f.webp)
 
 Après près de 20 ans sans changements, la société LEGO® nous a offert 6 nouvelles couleurs (avec le gris) en l’espace de 7 ans. Toutefois notre enthousiasme doit être modéré à la fois par le faible éventail de tailles proposées dans ces couleurs aujourd’hui :
 

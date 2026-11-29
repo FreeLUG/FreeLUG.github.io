@@ -32,7 +32,7 @@ La FAA ou FreeLUG Academy Awards est le nom donné à un groupe de personnes, me
 Ce groupe a pour rôles d’imaginer les concours, leurs règlements et d’être jury.  
 Ce groupe est composé actuellement de 12 membres.
 
-[![](/media/archive/5bec9cdf498b0a3c72830e13.png)](https://www.freelug.org/IMG/png/diapo_1.png)
+[![](/media/archive/2014/5bec9cdf498b0a3c72830e13.png)](https://www.freelug.org/IMG/png/diapo_1.png)
 
 Trois concours furent proposés au deuxième trimestre 2014. Voici leurs comptes-rendus respectifs.
 
@@ -63,11 +63,11 @@ Stéphane B. a proposé sa vignette intitulée “Luke... C’est ton fils ! ..
 
 Dark Vador grimé en femme, dans la célèbre scène où il avoue être le père de Luke. Mais cette fois ci, dans une version remaniée !
 
-[![](/media/archive/7d72d0854296caa7f554fd71.jpg)](https://www.freelug.org/IMG/jpg/Luke____C_est_ton_fils_______NOOOON___.jpg)
+[![](/media/archive/2014/7d72d0854296caa7f554fd71.webp)](https://www.freelug.org/IMG/jpg/Luke____C_est_ton_fils_______NOOOON___.jpg)
 
 Samir L. a proposé sa vignette intitulée “Mommy, may this song be with you !”
 
-[![](/media/archive/add15cbddb70d86fe8b1164c.jpg)](https://www.freelug.org/IMG/jpg/Mommy__may_this_song_be_with_you__.jpg)
+[![](/media/archive/2014/add15cbddb70d86fe8b1164c.webp)](https://www.freelug.org/IMG/jpg/Mommy__may_this_song_be_with_you__.jpg)
 
 Le jury était composé de :  
 **–** 11 membres de la FAA ne participant pas au concours ;  
@@ -100,7 +100,7 @@ La réponse était B, une brique Duplo 2x2. La brique Modulex n’est emboitable
 2ème question :  
 Voici une photo représentant l’entrée d’un parc Legoland. De quel parc s’agit-il ?
 
-![](/media/archive/8d4e4912943f406798a0e128.png)
+![](/media/archive/2014/8d4e4912943f406798a0e128.png)
 
 -   A – Billund
 -   B – Sierksdorf
@@ -118,12 +118,12 @@ Pour tout achat du set 10232 Palace Cinema entre le 1er sept et le 31 déc 2013,
 
 La réponse était B, un sticker LEGO Movie. Cet autocollant est en fait un set exclusif (réf. 5002891) donné pour l’achat du Palace Cinema
 
-![](/media/archive/305665e49d5628fa61eedd3d.png)
+![](/media/archive/2014/305665e49d5628fa61eedd3d.png)
 
 4ème question :  
 Quelle est la référence Bricklink de cette porte ?
 
-![](/media/archive/4e1172c59dedb0d4ec2b31df.png)
+![](/media/archive/2014/4e1172c59dedb0d4ec2b31df.png)
 
 La réponse était 3861mi.  
 LEGO Minitalia était une gamme produite et disponible uniquement en Italie dans les années 1970 à 1976. La majorité des pièces était différente des autres pièces LEGO en plusieurs points. Au total, il y eut 21 ensembles Minitalia produits.  
@@ -138,21 +138,21 @@ Lequel de ces personnages tirés des Simpsons est Maître Constructeur dans le f
 
 La réponse était B, Milhouse Van Houten. Contrairement à la plupart des constructeurs et des personnages du film , Milhouse est apparu dans LEGO Movie avant sa sortie physique dans la gamme 71005 Minifigures Les Simpsons. Il apparaît et est cité parmi les maîtres constructeurs présents à Cloud Cuckoo Land.
 
-![](/media/archive/75eb01e839a292c7ae404ad1.png)
+![](/media/archive/2014/75eb01e839a292c7ae404ad1.png)
 
-![](/media/archive/e02d2b64e04d4a22d10ba890.png)
+![](/media/archive/2014/e02d2b64e04d4a22d10ba890.png)
 
 6ème question :  
 Combien y a-t-il de pièces dans ce MOC ?
 
-[![](/media/archive/85ce97d5e355fd4e5ffc9823.jpg)](https://www.freelug.org/IMG/jpg/1-IMG_5778.jpg)
+[![](/media/archive/2014/85ce97d5e355fd4e5ffc9823.webp)](https://www.freelug.org/IMG/jpg/1-IMG_5778.jpg)
 
 Cette question servait à départager les participants ayant correctement répondu aux cinq précédentes questions.  
 La bonne réponse était 71 pièces (deux ewoks contenant 3 pièces chacun, un tronc d’arbre N°30131, 4 feuilles N°30239, 3 plantes avec trois feuilles N°x8, 4 feuilles d’arbres N°2417, 2 petites feuilles d’arbres N°2423, 1 tige de fleur N°3741, 4 fleurs N°3742, 7 arches marron formant les branches N°2339, 1 tile 2x2 rouge décorée N°88409, 9 plate round 1x1 N°4073, 5 round 1x1 N°4062, 1 lance N°3841, 12 plates 2x4 N°3020, 2 plates 2x8 N°3034, 2 plates 4x4 N°3031, 4 plates 1x6 N°3666, 2 cordes N°x127c11 et 1 verre)
 
 Ci-dessous, un tableau reprenant les réponses des participants (en rouge, la bonne réponse pour chaque question) :
 
-![](/media/archive/be367f00cba00c83fb99e7bf.png)
+![](/media/archive/2014/be367f00cba00c83fb99e7bf.png)
 
 Rémi remporte donc ce concours et, de ce fait, un lot de 500 grammes de pièces diverses neuves (ou quasi neuves).
 

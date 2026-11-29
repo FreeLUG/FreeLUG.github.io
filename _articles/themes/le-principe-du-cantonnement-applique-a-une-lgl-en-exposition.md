@@ -31,7 +31,7 @@ Lorsqu’un train pénètre dans un canton, le signal d’entrée du canton est 
 
 Cela se fait soit manuellement par échange d’informations entre postes de cantonnement, soit dans les chemins de fer modernes de manière automatique, grâce aux systèmes dits de « block automatique » utilisant les circuits de voie. On parle de « cantonnement absolu » quand cette règle est appliquée strictement.
 
-![](/media/archive/7e27b9a006d6299b75b80652.jpg)
+![](/media/archive/2010/7e27b9a006d6299b75b80652.webp)
 
 **Signaux de début d’un cantonnement sur une LGV.**
 
@@ -56,7 +56,7 @@ _Exemple d’utilisation du cantonnement pour ralentir ou accélérer un train S
 
 La mise en œuvre se fait en isolant d’abord les différents cantons les uns des autres à l’aide d’un petit bout d’adhésif isolant collé au point de contact entre rails et la vérification de l’isolation à l’aide d’un ohm-mètre. Une fois les cantons constitués, il ne reste plus qu’à relié chaque canton à une alimentation afin de pouvoir appliquer des tensions différentes selon la nature du canton. On peut réduire le nombre des alimentations en raccordant tous les cantons "rapides" à une seule et même alimentation et tous les cantons "lents" à une autre alimentation. La solution luxueuse est d’avoir autant d’alimentations que de cantons ce qui permet d’adapter la tension à la configuration de chaque canton.
 
-![](/media/archive/3f7257702439818fc7493955.jpg)
+![](/media/archive/2010/3f7257702439818fc7493955.webp)
 
 **Pupitre de la LGL**
 
@@ -74,13 +74,13 @@ La solution consiste en (1) modifier la rame en remplaçant les boggies moteurs 
 
 L’exposition Festi’briques 2010 bis nous a donné l’occasion de mettre cette belle théorie en pratique puisqu’une surface de 3m80 par 10m y était réservée pour y exposer du "train". C’est donc une ébauche de Ligne de Grande Longueur développant 24 mètres qui a été installée en forme de cacahouète avec des virages d’un diamètre de 3m70 construits à l’aide de rails droits légèrement désorientés (cf article dans Railbricks 1 et un [précédent article sur FreeLUG](/articles/une-ligne-moyenne-vitesse-pour-la-mise-au-point-des-trains-pour-la-lgv2/)). Elle consiste en 9 cantons de 21 rails droits chacun ayant chacun son alimentation.
 
-[![](/media/archive/553cf3a2a00f64ce62ff753d.jpg)](https://www.freelug.org/IMG/jpg/schema_electrique_lgl_large.jpg)
+[![](/media/archive/2010/553cf3a2a00f64ce62ff753d.webp)](https://www.freelug.org/IMG/jpg/schema_electrique_lgl_large.jpg)
 
 **Schéma électrique de la LGL**
 
 Schéma de la Ligne de Grande Longueur installée lors de Festi’briques 2010 bis. La voie extérieure est partitionnée en neuf cantons (chaque canton possède sa propre alimentation électrique) auxquels s’ajoutent la voie en parallèle de la ligne droite et les deux zones de trains de marchandises et de voyageurs (chaque zone a sa propre alimentation électrique pour permettre aux trains d’y circuler).
 
-![](/media/archive/f22274eab8a8d68205e00e41.jpg)
+![](/media/archive/2010/f22274eab8a8d68205e00e41.webp)
 
 **Vue d’ensemble de la LGL**
 

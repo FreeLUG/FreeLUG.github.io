@@ -12,7 +12,7 @@ source_url: "https://www.freelug.org/spip.php?article524"
 
 Cet article est une traduction de [l’article de Christopher Snead](http://www.mechahub.com/index.php?option=com_content&task=view&id=112&Itemid=167) publié sur [Mechahub](http://www.mechahub.com/) et fait suite à l’article [Les techniques d’articulation](/articles/les-techniques-d-articulation/).
 
-![](/media/archive/12e6453c809f2422c03fe8b2.jpg)
+![](/media/archive/2006/12e6453c809f2422c03fe8b2.webp)
 
 Quand on s’imagine un mecha avançant dans le désert, écrasant les troupes ennemies avec une débauche de force et de puissance de feu, on l’imagine souvent doté d’engrenages gigantesques entraînant ses membres.
 
@@ -22,13 +22,13 @@ Les articulations à engrenages et à vis sans fin diffèrent des autres techniq
 
 Les vis sans fin sont de réels objets de mécanique ; elles peuvent être entraînées par des moteurs pour mouvoir, faire rouler ou même marcher des créations. Examinons certains avantages et inconvénients de cet élégant mais parfois complexe système d’articulation.
 
-![](/media/archive/52c41f3c3567d100477813c0.jpg)
+![](/media/archive/2006/52c41f3c3567d100477813c0.webp)
 
 Ill. 1
 
 L’illustration ci-dessus présente un montage vis sans fin. Le fait de tourner l’axe de la vis sans fin fait tourner très doucement la roue dentée à 24 dents, créant une grande force (couple) même en appliquant un couple faible en entrée. A l’inverse, on ne peut entraîner la vis sans fin en faisant tourner la roue dentée. On cassera une dent sans jamais faire tourner la vis sans fin. La vis sans fin est un de ces mécanismes géniaux qui nous sont parvenus à travers les siècles ; c’est heureux que la société LEGO nous en fournisse une version dans sa gamme Technic. Si vous voulez en savoir plus consultez [cet article sur les engrenages (en anglais)](http://science.howstuffworks.com/gear5.htm).
 
-![](/media/archive/b4ac5125f988cfb47b0b06a1.jpg)
+![](/media/archive/2006/b4ac5125f988cfb47b0b06a1.webp)
 
 Ill. 2
 
@@ -42,7 +42,7 @@ J’appelle ce glissement de la vis sans fin le glissement primaire. D’autre a
 
 Il y a de nombreuses façons de supprimer ce glissement primaire. Le plus simple consiste à utiliser la boîte Throwbot (Illustration 3). Si vous ne savez pas ce qu’est le Throwbot, ne vous en souciez pas et sachez simplement que c’est une gamme LEGO intermédiaire entre le Technic et le Bionicle. Cette gamme nous apporte deux pièces intéressantes : la rotule et la boîte Throwbot.
 
-![](/media/archive/33814f6c694ce977a14db162.jpg)
+![](/media/archive/2006/33814f6c694ce977a14db162.webp)
 
 Ill. 3
 
@@ -50,7 +50,7 @@ L’espace destiné à recevoir la vis sans fin est plus petit que la longueur d
 
 Il y des combinaisons d’éléments qui permettent de supprimer le glissement primaire dont un exemple est présenté par l’illustration 4. On pourrait faire une base de données de l’ensemble des solutions mais je vous conseille en attendant d’expérimenter par vous-même à l’aide de différentes pièces des montages visant à éliminer complètement le glissement.
 
-![](/media/archive/4d628e384824e03270152ca2.jpg)
+![](/media/archive/2006/4d628e384824e03270152ca2.webp)
 
 Ill. 4
 
@@ -58,13 +58,13 @@ Maintenant que nous avons éliminé le glissement primaire, un autre se présent
 
 Il reste encore une source de glissement que j’appellerai tertiaire, qui est du à la nature même des axes qui sont flexibles. Je ne connais qu’un moyen d’éliminer ce glissement : n’utilisez pas d’axes Technic.
 
-![](/media/archive/94f953b2af1274ad53ecece1.jpg)
+![](/media/archive/2006/94f953b2af1274ad53ecece1.webp)
 
 Ill. 6
 
 Si vous voulez en apprendre plus sur la technologie de la vis sans fin, je vous recommande le projet Teknomeka de Brian Cooper. Expérimentez aussi les techniques de montage Technic par exemple en montant un set comme la pelleteuse 8419. Il contient deux vis sans fin et une plaque tournante (NdT ou table de rotation : turntable).
 
-![](/media/archive/a1bcceea314a7c4a582f2746.jpg)
+![](/media/archive/2006/a1bcceea314a7c4a582f2746.webp)
 
 Ill. 7
 

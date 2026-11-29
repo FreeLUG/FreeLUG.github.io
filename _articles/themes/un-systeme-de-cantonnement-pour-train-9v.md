@@ -23,7 +23,7 @@ Tout d’abord, pour pouvoir isoler une portion de circuit, il va falloir un peu
 
 Pour cela, c’est très simple, il suffit de relever la patte métalique qui fait contact à l’extrémité d’un des rails, et de la couper avec une pince coupante.
 
-![](/media/archive/b1b1d0eac6f296dd4957983e.jpg)
+![](/media/archive/2006/b1b1d0eac6f296dd4957983e.webp)
 
 **Avertissement** Enfant, ne faites pas cette manipulation. Demandez à un adulte de vous aider. L’auteur ne saurait être tenu responsable de blessure éventuelle et/ou de dommage provoqué par de mauvais branchements électriques.
 
@@ -39,13 +39,13 @@ L’astuce consiste juste à relier les deux inverseurs de polarité avec le bon
 
 Voici le montage que je vous propose :
 
-[![](/media/archive/931e7483b600c8f995c3fa80.jpg)](https://www.freelug.org/IMG/jpg/feux_train_switch1.jpg)
+[![](/media/archive/2006/931e7483b600c8f995c3fa80.webp)](https://www.freelug.org/IMG/jpg/feux_train_switch1.jpg)
 
 **Attention** à l’étape 6, il faut emboiter les engrenages dans une certaines position : Basculez l’inverseur du haut sur le rouge, et celui du bas sur la zone morte, puis emboitez l’inverseur du haut sur son support. Ensuite vérifiez qu’en basculant l’inverseur du haut sur le vert celui du bas fait contact, et qu’en ramenant celui du haut sur le rouge, celui du bas retourne en zone morte.
 
 Et en rajoutant quelques briques pour faire joli :
 
-![](/media/archive/1441e28f614dbd2166d70a1f.jpg)
+![](/media/archive/2006/1441e28f614dbd2166d70a1f.webp)
 
 Pour ce qui est de l’alimentation maintenant, j’utilise 2 transformateurs. Le premier est mis à fond et sert à alimenter le feu (ou les feux, car si vous avez plusieurs montages de ce type, on peut alimenter tous les feux avec le même transformateur). La puissance est maximale pour que les diodes soient bien visibles.
 
@@ -55,11 +55,11 @@ Vous pouvez bien évidement faire varier la puissance de ce deuxième transforma
 
 Voici schématiquement les branchements que vous devez faire avec un tronçon et un feu, je vous laisse imaginer ce que cela donne avec deux tronçons et deux feux.
 
-![](/media/archive/6f78cb8ca7084c6ace2eb9e9.jpg)
+![](/media/archive/2006/6f78cb8ca7084c6ace2eb9e9.webp)
 
 Voila une photo du montage :
 
-![](/media/archive/7335d3cd53cfd9fa53ddbcf9.jpg)
+![](/media/archive/2006/7335d3cd53cfd9fa53ddbcf9.webp)
 
 Pour éviter de tirer un cable de votre transformateur de commande de vitesse jusqu’au tronçon isolé, il est possible d’utiliser un cable d’alimentation de voie pour repiquer le courant de la partie non isolée et le réinjecter via l’inverseur de polarité dans le tronçon. Mais cela vous oblige à avoir la commande de basculement de feu près du feu en lui-même.
 

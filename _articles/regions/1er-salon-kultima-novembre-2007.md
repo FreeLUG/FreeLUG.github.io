@@ -24,7 +24,7 @@ source_url: "https://www.freelug.org/spip.php?article680"
 
 Et effectivement, il faut bien reconnaître que l’univers des jeux LEGO se prête également au support de l’imaginaire et pour répondre à la demande des organisateurs nous avions préparé un petit aperçu des possibilités de réalisations LEGO avec une présentations de sets Star Wars, un plateau médiéval et une base Exo-force pour illustrer le coté Manga.
 
-![](/media/archive/6ab54e764d71b295857b6835.jpg)
+![](/media/archive/2007/6ab54e764d71b295857b6835.webp)
 
 **Vue d’ensemble**
 
@@ -34,7 +34,7 @@ Passons donc en revue les réalisations présentées à Kultima.
 
 Tout d’abord Jean-Louis, qui a assuré la coordination de notre participation à cet évènement, est venu avec une partie de sa collection Star Wars et ses réalisations personnelles sous la forme de son jeu d’échecs "Endor" et de la plate-forme d’atterrissage qui a reçue la visite de l’empereur pour une petite séance de bottage de fesses...
 
-![](/media/archive/e47e299ad362c9bc686b0f77.jpg)
+![](/media/archive/2007/e47e299ad362c9bc686b0f77.webp)
 
 **Vador à la botte de l’Empereur**
 
@@ -46,11 +46,11 @@ Tout d’abord la tranche d’age : Plus dans la tranche adolescents/jeunes adu
 
 Ensuite le look : Evidement nous avons eu la visite de beaucoup de fans de Star Wars, dont bon nombre de membres la 501ème division déjà rencontrés lors de la [Nuit StarWars au Toys’R’Us de la Défense](/articles/nuit-starwars-au-toys-r-us-de-la-defense/).
 
-![](/media/archive/1f906abd105267da715a82e2.jpg)
+![](/media/archive/2007/1f906abd105267da715a82e2.webp)
 
 **501ème**
 
-![](/media/archive/17b136858f0eef96b6457a66.jpg)
+![](/media/archive/2007/17b136858f0eef96b6457a66.webp)
 
 **Pilote cherche X-wing...**
 
@@ -58,7 +58,7 @@ Mais nous avons eu aussi la visite de quelques vampires, fées, elfes, jeunes fi
 
 Nous sommes même tombés sur un fan club qui nous est dédié, même si elles ne savent pas encore écrire correctement le nom de l’association.
 
-![](/media/archive/1b0de1d5fabd9ca8584b416e.jpg)
+![](/media/archive/2007/1b0de1d5fabd9ca8584b416e.webp)
 
 **Fan club Free(L/H)ug**
 
@@ -68,7 +68,7 @@ Et puis pour terminer ce compte rendu, une rapide présentation du plateau médi
 
 Un petit mot aussi pour souligner la participation amicale de [Quelug](http://www.quelug.org/modules/news/) à notre évènement, puisque Pierre Normandin, actuellement en visite sur notre continent, est venu nous supporter (et c’est pas toujours facile...). Nous avons trouvé quand même de quoi l’occuper avec quelques boîtes SW à monter.
 
-![](/media/archive/0a5672be22e56bc568e2f0a0.jpg)
+![](/media/archive/2007/0a5672be22e56bc568e2f0a0.webp)
 
 **Briques et Pierre**
 

@@ -15,7 +15,7 @@ source_url: "https://www.freelug.org/spip.php?article1307"
 En visite chez des amis, j’ai reçu en cadeau cette boite que j’avais décidée de ne pas acheter à 26 Euros pour 153 pièces.  
 Bon, maintenant que je l’ai, je ne vais pas la jeter et donc allons-y pour une petite revue de ce set.
 
-![](/media/archive/e1d6176c251c3af5615daba7.jpg)
+![](/media/archive/2011/e1d6176c251c3af5615daba7.webp)
 
 **La boite 4737 et son contenu.**
 
@@ -25,7 +25,7 @@ Passé cette première impression, je me lance dans le montage.
 
 Bonne surprise par rapport à la version 1 : il y a 5 minifigs dont 3 avec une tête réversible (3 minifigs dans la version 1)
 
-![](/media/archive/9fc033a6587db2400e4df62e.jpg)
+![](/media/archive/2011/9fc033a6587db2400e4df62e.webp)
 
 **Les 8 têtes !**
 
@@ -35,12 +35,12 @@ Tout y est pour faire un match : les joueurs, l’arbitre et deux petites catap
 
 Chaque élément du jeu étant séparé, cela permet aussi une bonne jouabilité.
 
-![](/media/archive/d0bdf5d10462afef69f7a1a3.jpg)
+![](/media/archive/2011/d0bdf5d10462afef69f7a1a3.webp)
 
 En conclusion : je suis pas fan de ce set, mais quand-même, si vous aimez Harry Potter, alors pourquoi pas.
 
 PS : Vous avez sans aucun doute remarqué qu’il manque un des anneaux des buts sur la photo du set terminé. Il était bien dans la boite, mais il a disparu suite à l’intervention d’un groupe de félins venu m’aider. Je cherche encore cette pièce...
 
-![](/media/archive/463b6c5c931a3ef4fb9ecb6b.jpg)
+![](/media/archive/2011/463b6c5c931a3ef4fb9ecb6b.webp)
 
 **Lequel est le coupable ?**

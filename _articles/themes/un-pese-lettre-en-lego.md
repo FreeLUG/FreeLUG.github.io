@@ -30,19 +30,19 @@ Les balances au cours de l’histoire ont beaucoup évolué avec des variations 
 
 La balance à fléau, purement mécanique, rudimentaire, est ce que je recherche. Sa variation, la balance de Roberval, emporte mon adhésion. Elle permet de peser des objets plus volumineux, même si cela implique une précision plus faible à cause de frottements plus nombreux. Elle est aussi plus robuste.
 
-![](/media/archive/11674ccf3e4a4c8990b5255d.jpg)
+![](/media/archive/2011/11674ccf3e4a4c8990b5255d.webp)
 
 **Balance vide équilibrée**
 
 Le principe de la balance de Roberval repose sur un quadrilatère déformable. On détermine le poids d’un objet en comparant son poids avec d’autres objets de masse connue : les poids [^3].
 
-![](/media/archive/b9eaf6f3a6cb120097e2bcef.jpg)
+![](/media/archive/2011/b9eaf6f3a6cb120097e2bcef.webp)
 
 **Balance chargée déséquilibrée**
 
 Pour limiter les frottements, j’ai privilégié un montage "léger" ; par exemple les plateaux sont constitués uniquement d’axes Technic, il n’y aucun habillage (pas une seule plaque ou panneau). Le pèse-lettre est avant tout pratique avant d’être esthétique. Il peut être encore amélioré (allégé), en employant par exemple uniquement des poutres studless plus légères que les briques Technic et le dédoublement du fléau supérieur est, je pense, superflu.
 
-![](/media/archive/0d72d87286f88e472a29be20.jpg)
+![](/media/archive/2011/0d72d87286f88e472a29be20.webp)
 
 **Détail - Flèche facilitant le repérage horizontal**
 
@@ -50,7 +50,7 @@ Pour limiter les frottements, j’ai privilégié un montage "léger" ; par exe
 
 Pour peser, en plus de la balance, il faut des accessoires : les poids. Dans mon cas je veux une solution "tout LEGO" et j’utilise des briques Technic en guise de poids, poutres préalablement pesées sur une balance de laboratoire (voir le tableau récapitulatif ci-après).
 
-![](/media/archive/30ca560c8c282be53ceb8352.jpg)
+![](/media/archive/2011/30ca560c8c282be53ceb8352.webp)
 
 **Les "poids" à l’œuvre**
 

@@ -90,33 +90,33 @@ _1) Plate supérieure :_
 **–** Limez au maximum la 2x4 pour permettre le passage de la LED et de la gaine  
 **–** Creusez une petite encoche pour le passage du fil
 
-![](/media/archive/419b83f85131f34fa56841c3.jpg)
+![](/media/archive/2010/419b83f85131f34fa56841c3.webp)
 
-![](/media/archive/6eb5c11d516adf96b45ca4a6.jpg)
+![](/media/archive/2010/6eb5c11d516adf96b45ca4a6.webp)
 
 _2) Plate inférieure :_  
 **–** Enlevez presque complètement les tenons de la plate 2x4  
 Sauf les 2 du haut, juste coupés en 2 (c’est plus facile pour le collage)  
 **–** Limez pour l’emplacement de la résistance
 
-![](/media/archive/9a978c1bc456e8bbc3fcc996.jpg)
+![](/media/archive/2010/9a978c1bc456e8bbc3fcc996.webp)
 
 _3) Les LEDs :_  
 **–** Placez les LEDs (les 2 dans le même sens)
 
-![](/media/archive/faa62a34376c28585ae7629a.jpg)
+![](/media/archive/2010/faa62a34376c28585ae7629a.webp)
 
 La partie plate de la LED et le coté du (-)
 
 _4) Fil du (-) :_  
 **–** Dénudez sur 5 cm
 
-![](/media/archive/4b0d02d894df0096f5696f73.jpg)
+![](/media/archive/2010/4b0d02d894df0096f5696f73.webp)
 
   
 **–** Enroulez sur les pattes des LEDs en commençant par celle opposée à l’encoche
 
-![](/media/archive/f56f2c75f1d61c4bc271b727.jpg)
+![](/media/archive/2010/f56f2c75f1d61c4bc271b727.webp)
 
   
 **–** La soudure viendra après
@@ -124,53 +124,53 @@ _4) Fil du (-) :_
 _5) Fil du (+) et résistance :_  
 **–** Enroulez la patte de la résistance sur les pattes des LEDs en commençant coté de l’encoche
 
-![](/media/archive/968c6174855b2a163d8f565c.jpg)
+![](/media/archive/2010/968c6174855b2a163d8f565c.webp)
 
 _6) Pattes des LEDs :_  
 **–** Courbez les pattes des LEDs
 
-![](/media/archive/c52e16feae8685f0beb426f6.jpg)
+![](/media/archive/2010/c52e16feae8685f0beb426f6.webp)
 
 _7) Fil du (+) :_  
 **–** Dénudez le fil sur 1 cm, enroulez-le sur la patte de la résistance  
 **–** Soudez (en courbant bien les pattes, on doit pouvoir se passer de souder)
 
-![](/media/archive/5ebff37391e923817df37e0e.jpg)
+![](/media/archive/2010/5ebff37391e923817df37e0e.webp)
 
 _8) Gaine thermo (ou ruban isolant) :_  
 **–** Coupez 2 cm et la mettre sur la résistance
 
-![](/media/archive/fdeba1ce478fb1552905fa02.jpg)
+![](/media/archive/2010/fdeba1ce478fb1552905fa02.webp)
 
   
 **–** Chauffez-la (je fais cela rapidement au briquet)
 
-![](/media/archive/d63c6fe50dfb8cba6d81b06a.jpg)
+![](/media/archive/2010/d63c6fe50dfb8cba6d81b06a.webp)
 
 _9) Positionnement :_  
 **–** Placez les fils et la résistance
 
-![](/media/archive/9ede073a606f9b0ae68db1ea.jpg)
+![](/media/archive/2010/9ede073a606f9b0ae68db1ea.webp)
 
 _10) Collage :_  
 **–** Collez les deux plates en les maintenant fortement
 
-![](/media/archive/9ec441b1e1fead4556c2ccc5.jpg)
+![](/media/archive/2010/9ec441b1e1fead4556c2ccc5.webp)
 
 _11) Connecteur :_  
 **–** Soudez un connecteur (on peut toujours utiliser des petits dominos)
 
 ## Résultat
 
-![](/media/archive/64d3734b44e04c677bf49e7c.jpg)
+![](/media/archive/2010/64d3734b44e04c677bf49e7c.webp)
 
 En exposition
 
-![](/media/archive/87300c7d616801ba20ce6774.jpg)
+![](/media/archive/2010/87300c7d616801ba20ce6774.webp)
 
-![](/media/archive/d02a46aca024b2ea45a7818f.jpg)
+![](/media/archive/2010/d02a46aca024b2ea45a7818f.webp)
 
-![](/media/archive/1176e4ed15caed433dcde44d.jpg)
+![](/media/archive/2010/1176e4ed15caed433dcde44d.webp)
 
 ## Remarques
 

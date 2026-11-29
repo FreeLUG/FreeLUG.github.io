@@ -21,13 +21,13 @@ Il a fallu tout d’abord combiner nos modules respectifs. Le réseau de trains 
 
 La mise au point du diorama a commencé sur la table d’un restaurant à Lille.
 
-![](/media/archive/ac6df7228b23572ba9de02a4.jpg)
+![](/media/archive/2010/ac6df7228b23572ba9de02a4.webp)
 
 **Réflexion au resto**
 
 Prétexte pour déjeuner ensemble, nous avons mis sur papier nos idées.
 
-![](/media/archive/652371891229c44c3c5408a9.jpg)
+![](/media/archive/2010/652371891229c44c3c5408a9.webp)
 
 **Croquis resto mis au propre**
 
@@ -35,7 +35,7 @@ Avant que Vincent utilise le [logiciel de Banban](http://bluebrick.lswproject.co
 
 Finalement à Ciney, c’est un stand de pratiquement 20m de long qui se développe pour le plus grand plaisir des enfants et des plus grands.
 
-![](/media/archive/ab5e4883dfcd187dbeabb352.jpg)
+![](/media/archive/2010/ab5e4883dfcd187dbeabb352.webp)
 
 **Vue Générale**
 
@@ -45,13 +45,13 @@ En fait les trains passaient du module Wallon au module Flamand en passant par l
 
 L’équipe de Ciney 2009, de gauche à droite : Richard, Peter, Vincent, Jean François, Peter, Anne, Jean-Marc et Michel.
 
-![](/media/archive/460a4abaa42191b6b3c90894.jpg)
+![](/media/archive/2010/460a4abaa42191b6b3c90894.webp)
 
 **Equipe de CINEY**
 
 Ce qui m’a frappé et touché à Ciney, c’était le fait de ne pas avoir eu recours aux barrières. Un public émerveillé ou connaisseur qui observait le diorama dans sa globalité ou cherchait les détails sans la tentation de toucher.
 
-![](/media/archive/0e979ff6fdf242e6b4a85d1d.jpg)
+![](/media/archive/2010/0e979ff6fdf242e6b4a85d1d.webp)
 
 **Wall-E**
 

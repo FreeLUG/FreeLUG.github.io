@@ -20,19 +20,19 @@ Aprés le week end à [Saint Chély d’Apcher](/articles/des-lego-au-pays-du-lo
 
 Pour plus de facilité, je représente ce que j’avais fait à Saint Chély d’Apcher, c’est à dire un chantier, mes Corner Cafe, un cinéma et une zone de fret... J’amène en plus ma gare, présentée pour la première fois à [Saint Rambert d’Albon en 2007](/articles/compte-rendu-de-l-exposition-de-saint-rambert-d-albon/) et ce sera la dernière... et oui, je l’ai détruite le dimanche lors du démontage, volontairement... faut bien se renouveler un peu !
 
-![](/media/archive/c6cec5e2ef95bd21cd545044.jpg)
+![](/media/archive/2009/c6cec5e2ef95bd21cd545044.webp)
 
 **du CITY**
 
 Mon frère a présenté ce qu’il avait fait à Saint Etienne, Endor et Tatooine.
 
-![](/media/archive/ae82289391c6606ae178b3ea.jpg)
+![](/media/archive/2009/ae82289391c6606ae178b3ea.webp)
 
 **Tatooine**
 
 Avec une amélioration pour Endor. La plate forme d’atterrissage de la navette impériale, avec son AT-AT.
 
-![](/media/archive/d5ff3bc5dd4941f37c0e1410.jpg)
+![](/media/archive/2009/d5ff3bc5dd4941f37c0e1410.webp)
 
 **Endor**
 
@@ -42,7 +42,7 @@ A noter que nos voisins d’exposition présentaient des... PLAYMOBIL... Et oui,
 
 Dans une autre salle, on pouvait voir encore des LEGO. C’étaient des manèges tout en LEGO, réalisés par Adrien (si mes souvenirs sont bons).
 
-![](/media/archive/a34d12bfffac9a1b085acb18.jpg)
+![](/media/archive/2009/a34d12bfffac9a1b085acb18.webp)
 
 **Des manéges..!**
 

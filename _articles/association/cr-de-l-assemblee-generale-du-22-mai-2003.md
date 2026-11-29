@@ -149,7 +149,7 @@ La question des membres gratuits sera rediscutée par le CA lors de prochaines r
 Le logo a été choisi par vote par les membres temporaires du CA.  
 FreeLUG tient tout particulièrement à remercier Eric Druon pour sa contribution majeur dans la création du [logo](http://photos.freelug.org/diapo.php?cat=4&expand=all).
 
-![](/media/archive/99d70511ca6f5fb078068717.jpg)
+![](/media/archive/2003/99d70511ca6f5fb078068717.webp)
 
 ## Activités traditionnelles
 

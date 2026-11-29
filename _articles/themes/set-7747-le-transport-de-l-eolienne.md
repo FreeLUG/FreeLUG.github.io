@@ -27,19 +27,19 @@ Ce set est une exclusivité Shop@Home, mais comme d’autres sets, on peut le tr
 **–** Nombre de minifigs : 2  
 **–** Prix moyen constaté : 60€, [disponible sur le shop](http://shop.lego.com/ByTheme/Product.aspx?p=7747&cn=356&d=9#reviews).
 
-![](/media/archive/63591edeb0cbe275c5458a01.jpg)
+![](/media/archive/2009/63591edeb0cbe275c5458a01.webp)
 
 **La boîte**
 
 Une grande boîte pour présenter en entier le camion de transport ainsi que l’éolienne.
 
-![](/media/archive/b29fe0ff2a889dc9638d8070.jpg)
+![](/media/archive/2009/b29fe0ff2a889dc9638d8070.webp)
 
 **à l’arrière...**
 
 Derrière, on retrouve les différentes possibilités de transport. On peut voir aussi que le montage se fera en quatre étapes.
 
-![](/media/archive/1ee23307bb569a5f706d2507.jpg)
+![](/media/archive/2009/1ee23307bb569a5f706d2507.webp)
 
 **le contenu...**
 
@@ -49,19 +49,19 @@ Une fois la boîte ouverte, on voit qu’on a droit à six sachets numérotés, 
 
 **La première étape** est évidement consacrée au montage de la voiture pilote. On ouvre donc le premier sachet.
 
-![](/media/archive/a13f60e7a32dba7b76c0e65b.jpg)
+![](/media/archive/2009/a13f60e7a32dba7b76c0e65b.webp)
 
 **un tas de briques...**
 
 Puis on se lance dans la construction !
 
-![](/media/archive/d7789bbf4f4e2d12b0a165e6.jpg)
+![](/media/archive/2009/d7789bbf4f4e2d12b0a165e6.webp)
 
 **...ça se construit...**
 
 Et voilà le résultat !
 
-![](/media/archive/bed37e13253ec48b59fce422.jpg)
+![](/media/archive/2009/bed37e13253ec48b59fce422.webp)
 
 **...et voilà la voiture..!**
 
@@ -71,13 +71,13 @@ Une bien belle voiture pilote. Avec ses portières, et le panneau à l’arrièr
 
 Dans le deuxième sachet, on fait la base du tracteur.
 
-![](/media/archive/d71aea4494e99cc9527de35f.jpg)
+![](/media/archive/2009/d71aea4494e99cc9527de35f.webp)
 
 **la base du camion**
 
 Puis avec le troisième sachet, on finit le tracteur.
 
-![](/media/archive/781350656cc132465ae388f0.jpg)
+![](/media/archive/2009/781350656cc132465ae388f0.webp)
 
 **le tracteur fini**
 
@@ -85,7 +85,7 @@ Un beau gros tracteur, on y retrouve les bases des autres camions sortis derniè
 
 **Troisième étape, la remorque.**
 
-![](/media/archive/7a28b091edc531b1fdd006e2.jpg)
+![](/media/archive/2009/7a28b091edc531b1fdd006e2.webp)
 
 **la remorque**
 
@@ -95,13 +95,13 @@ Une longue remorque, que l’on peut encore rallonger suivant ce que l’on tran
 
 C’est avec le cinquième sachet que l’on monte le mât de l’éolienne.
 
-![](/media/archive/122c141753ec4b09ac374949.jpg)
+![](/media/archive/2009/122c141753ec4b09ac374949.webp)
 
 **la base de l’éolienne**
 
 Puis avec le dernier sachet, on fait le rotor ainsi que les trois pales.
 
-![](/media/archive/56dc306178940fb9f94aa703.jpg)
+![](/media/archive/2009/56dc306178940fb9f94aa703.webp)
 
 **l’éolienne finie**
 
@@ -109,7 +109,7 @@ Une petite éolienne, mais elle reste réaliste.
 
 Voici donc l’ensemble une fois fini.
 
-![](/media/archive/ecef52eb9bea2dcd1a8e7e59.jpg)
+![](/media/archive/2009/ecef52eb9bea2dcd1a8e7e59.webp)
 
 **l’ensemble**
 
@@ -117,25 +117,25 @@ On peut alors commencer à essayer les différentes possibilités de transport. 
 
 Donc on commence par amener le mât sur le chantier...
 
-![](/media/archive/54c3f19b3a7971b255e8e996.jpg)
+![](/media/archive/2009/54c3f19b3a7971b255e8e996.webp)
 
 **le transport du mât**
 
 Puis c’est au tour du rotor...
 
-![](/media/archive/5b13520610f1cdfdd5d32ad0.jpg)
+![](/media/archive/2009/5b13520610f1cdfdd5d32ad0.webp)
 
 **le transport du rotor**
 
 Et enfin les pales.
 
-![](/media/archive/331150b3120cf48cf3e8c732.jpg)
+![](/media/archive/2009/331150b3120cf48cf3e8c732.webp)
 
 **le transport des pales**
 
 Sans oublier la voiture pilote qui escorte chacun des convois !
 
-![](/media/archive/e8fea8d19a8aca7925f6a60c.jpg)
+![](/media/archive/2009/e8fea8d19a8aca7925f6a60c.webp)
 
 **la voiture pilote**
 

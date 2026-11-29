@@ -11,13 +11,13 @@ source_url: "https://www.freelug.org/spip.php?article1183"
 
 Comparaison entre les moteurs de train 9V, RC et Power Functions
 
-![](/media/archive/6d2a8cee604cc27fbf107863.jpg)
+![](/media/archive/2010/6d2a8cee604cc27fbf107863.webp)
 
 **Moteurs 9V, RC et PFS**
 
 Les [essais génériques de moteurs](http://www.philohome.com/motors/motorcomp.htm) m’avaient montré que le nouveau moteur de train Power Functions se comportait très bien, en particulier par rapport au moteur RC. J’ai donc fait un test plus approfondi en conditions réelles... Pour ce faire, j’ai embarqué sur un train un NXT équipé du capteur [PowerMeter de Mindsensors](http://www.mindsensors.com/index.php?module=pagemaster&PAGE_user_op=view_page&PAGE_id=125), chargé de mesurer en permanence la consommation du moteur.
 
-[![](/media/archive/942b05491de7e35f62bb1aa4.jpg)](http://www.philohome.com/ttrain/tt1.jpg)
+[![](/media/archive/2010/942b05491de7e35f62bb1aa4.jpg)](http://www.philohome.com/ttrain/tt1.jpg)
 
 La photo ci-dessus montre le train avec son équipement de mesure.
 
@@ -25,14 +25,14 @@ La photo ci-dessus montre le train avec son équipement de mesure.
 -   Le wagon du milieu reçoit le NXT alimenté par batterie Li-ion, le capteur PowerMeter et une [carte de commande à relais](http://www.philohome.com/motors/measure-nxt2.jpg) que j’avais fabriquée pour mes tests de moteurs.
 -   A droite, une petite voiture avec un capteur de rotation RCX sans friction permet de mesurer la distance parcourue sur la voie.
     
-    ![](/media/archive/0e6d95ad26406ac5e1b9b862.jpg)
+    ![](/media/archive/2010/0e6d95ad26406ac5e1b9b862.jpg)
     
     La piste elle même est un simple ovale, avec l’un des virages surélevé (8 plates). La longueur de rail, mesuré au milieu de la voie, est d’environ 3.45m. Les tests ont été réalisés avec deux longueurs de trains. Le premier n’a que les trois voitures de test. Deux wagons ont étés ajoutés pour la seconde série de tests afin de stresser davantage le moteur. Tandis que le train avance, le NXT enregistre en permanence le temps, la tension, le courant et les impulsions sur le capteur de rotation. De ces valeurs une feuille Excel déduit la distance parcourue, la vitesse du train, la puissance instantanée et l’énergie consommée.
     
 
 ## Test à trois voitures
 
-[![](/media/archive/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/test1.zip "Zip - 147.8 kio")
+[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/test1.zip "Zip - 147.8 kio")
 
 **Feuille Excel du test 3 voitures**
 
@@ -64,15 +64,15 @@ La variation de vitesse est de
 -   +/- 52% pour le train RC
 -   +/- 17% pour le train PF
 
-[![](/media/archive/633b1d3b3bff559a20a1a77a.gif)](http://www.philohome.com/ttrain/9v-1.gif)
+[![](/media/archive/2010/633b1d3b3bff559a20a1a77a.gif)](http://www.philohome.com/ttrain/9v-1.gif)
 
-[![](/media/archive/c04a1a79ce012badba684bad.gif)](http://www.philohome.com/ttrain/rc-1.gif)
+[![](/media/archive/2010/c04a1a79ce012badba684bad.gif)](http://www.philohome.com/ttrain/rc-1.gif)
 
-[![](/media/archive/736ea9cffa344260e9e5d5ac.gif)](http://www.philohome.com/ttrain/pf-1.gif)
+[![](/media/archive/2010/736ea9cffa344260e9e5d5ac.gif)](http://www.philohome.com/ttrain/pf-1.gif)
 
 ## Test à cinq voitures
 
-[![](/media/archive/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/test2.zip "Zip - 197.1 kio")
+[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/test2.zip "Zip - 197.1 kio")
 
 **Feuille Excel du test 5 voitures**
 
@@ -112,13 +112,13 @@ La variation de vitesse est de
 -   +/- 15% pour le train PF
 -   +/- 27% pour le train PF
 
-[![](/media/archive/9accf8a376179406b36f0e5f.gif)](http://www.philohome.com/ttrain/9v-2.gif)
+[![](/media/archive/2010/9accf8a376179406b36f0e5f.gif)](http://www.philohome.com/ttrain/9v-2.gif)
 
-[![](/media/archive/def3c93429a3492625c315a7.gif)](http://www.philohome.com/ttrain/rc-2.gif)
+[![](/media/archive/2010/def3c93429a3492625c315a7.gif)](http://www.philohome.com/ttrain/rc-2.gif)
 
-[![](/media/archive/38a7651e5fe55f6a499d0384.gif)](http://www.philohome.com/ttrain/pf-2.gif)
+[![](/media/archive/2010/38a7651e5fe55f6a499d0384.gif)](http://www.philohome.com/ttrain/pf-2.gif)
 
-[![](/media/archive/96b09c82e662e3cd1a7fc849.gif)](http://www.philohome.com/ttrain/pf-2-3_6.gif)
+[![](/media/archive/2010/96b09c82e662e3cd1a7fc849.gif)](http://www.philohome.com/ttrain/pf-2-3_6.gif)
 
 ## Conclusion
 

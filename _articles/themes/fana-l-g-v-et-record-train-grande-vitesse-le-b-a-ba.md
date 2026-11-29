@@ -19,7 +19,7 @@ Ce concept se développe donc autour de plusieurs axes :
 **–** le chronométrage et l’homologation du record ;  
 **–** la décoration de la LGV.
 
-![](/media/archive/cff7096dfe88f24b5af8aa98.jpg)
+![](/media/archive/2010/cff7096dfe88f24b5af8aa98.webp)
 
 ## La ligne grande vitesse
 
@@ -33,7 +33,7 @@ Gabarit roulant 8 tenons y compris les deux virages. Tunnels, ponts et autres vi
 Aucun aiguillage, tile, décoration, etc. sur la ligne LGV.  
 Il n’y a pas de rail d’alimentation central pour les moteurs 12V.
 
-[![](/media/archive/808040c34e2d365c933a39c0.jpg)](https://www.freelug.org/IMG/jpg/LTGV-II-10.jpg)
+[![](/media/archive/2010/808040c34e2d365c933a39c0.webp)](https://www.freelug.org/IMG/jpg/LTGV-II-10.jpg)
 
 **Alimentation électrique**
 
@@ -96,7 +96,7 @@ Pour la catégorie "record officiel" le nombre de boggies moteur est strictement
 
 Nota : un boggie est la composition de deux essieux et 4 roues. L’organisation ne fournit pas les moteurs. Chaque participant vient avec ses moteurs qu’il pourra faire fonctionner jusqu’à 60V sous son entière responsabilité.
 
-[![](/media/archive/e08b45f8620834e62a459c58.jpg)](https://www.freelug.org/IMG/jpg/Photo-76.jpg)
+[![](/media/archive/2010/e08b45f8620834e62a459c58.webp)](https://www.freelug.org/IMG/jpg/Photo-76.jpg)
 
 L’organisation ne remboursera aucun moteur.
 

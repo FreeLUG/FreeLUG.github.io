@@ -48,7 +48,7 @@ A la sortie de l’exposition, dans une dernière salle, les visiteurs accédaie
 Avec cette participation à l’article, PL 2011 se termine. Pour une première exposition 100% LEGO, je pense que les exposants peuvent être fiers. Fier d’avoir fait de ce week-end un bon moment.  
 Il faut dire que c’était un vrai challenge. Mais quel succès !
 
-[![](/media/archive/ca01554fd2d3bfacf454c93a.jpg)](https://www.freelug.org/IMG/jpg/BEPL2011_Public.jpg)
+[![](/media/archive/2012/ca01554fd2d3bfacf454c93a.webp)](https://www.freelug.org/IMG/jpg/BEPL2011_Public.jpg)
 
 L’installation de la salle fut un peu plus rapide que prévu cela nous a permis de parer à l’imprévisible (il y en a toujours). Mais heureusement nous avions pour nous plusieurs "Mac Gyver" et au final, les visiteurs ont pu bénéficier d’une belle exposition.
 
@@ -62,7 +62,7 @@ _Jean-Claude_
 
 Les messages affluent avec plein de questions, sur la liste de discussion de la région... Ça veut dire que la date approche. J’ai prévu d’exposer ma base Space Pirate.
 
-[![](/media/archive/2798b7ce0ca9476af45bbcd9.jpg)](https://www.freelug.org/IMG/jpg/BEPL2011_SpacePirate.jpg)
+[![](/media/archive/2012/2798b7ce0ca9476af45bbcd9.webp)](https://www.freelug.org/IMG/jpg/BEPL2011_SpacePirate.jpg)
 
 Comme on a essayé de réunir les thèmes, pour notre première exposition FreeLUG sur 2 jours, je me retrouve placé entre l’ile pirate de Mickbatto et les grands bateaux de Laurent.
 
@@ -86,7 +86,7 @@ _Jean-Marc, qui a confié son appareil photo à Laurent..._
 
 * * *
 
-[![](/media/archive/b7075fb9db43974353ff222e.jpg)](https://www.freelug.org/IMG/jpg/BEPL2011_Pompiers.jpg)
+[![](/media/archive/2012/b7075fb9db43974353ff222e.webp)](https://www.freelug.org/IMG/jpg/BEPL2011_Pompiers.jpg)
 
 **Pompiers de Christophe**
 
@@ -96,7 +96,7 @@ Première exposition 100% LEGO de FreeLUG ? Parigné-L’Évêque, le Mans, que
 
 La nuit fut courte, mais tout était fin prêt (sauf mes voisins) pour l’inauguration puis l’ouverture au public, et l’exposition s’est déroulée pendant deux jours sans temps morts, entre les bricolages à droite à gauche pour repérer et améliorer les failles de mes dioramas, les discussions enflammées avec les autres AFOLs, les visites sur le stand de Gaëlle, Jean-Marc à aller emb..., et bien sûr l’accueil des visiteurs la plupart du temps émerveillés. Bon, il fallait aussi surveiller les deux zigotos qui me servaient de voisins, JAC et Mickbatto, pour ne pas les nommer ; bien sympathiques mais quelque peu envahissants, incontrôlables, infernaux voire tendrement détestables lorsqu’ils s’en prenaient à mes bateaux à grands coups de lance-missile ou qu’ils posaient des cales sur les rails de mon vaisseau de ligne, mais, fort heureusement pour eux et pour mes nerfs, aucune casse n’a été à déplorer. Ce qui ne fut pas une raison pour ne pas renforcer les mâts déjà bien améliorés depuis le précédent salon, à peine rentré à la maison.
 
-[![](/media/archive/79acbdc50f6f118485620b34.jpg)](https://www.freelug.org/IMG/jpg/BEPL2011_PirateMick.jpg)
+[![](/media/archive/2012/79acbdc50f6f118485620b34.webp)](https://www.freelug.org/IMG/jpg/BEPL2011_PirateMick.jpg)
 
 **Ile pirate de Mick**
 
@@ -108,7 +108,7 @@ _LaurentB_
 
 * * *
 
-[![](/media/archive/3497d17fd7f6a5cd75fe8741.jpg)](https://www.freelug.org/IMG/jpg/BEPL2011_Mind.jpg)
+[![](/media/archive/2012/3497d17fd7f6a5cd75fe8741.webp)](https://www.freelug.org/IMG/jpg/BEPL2011_Mind.jpg)
 
 **Base de Mindrunner**
 
@@ -138,7 +138,7 @@ _Brigitte et Alain_
 
 * * *
 
-[![](/media/archive/28f32d9bfee776cae0a4c9e1.jpg)](https://www.freelug.org/IMG/jpg/BEPL2011_SP.jpg)
+[![](/media/archive/2012/28f32d9bfee776cae0a4c9e1.webp)](https://www.freelug.org/IMG/jpg/BEPL2011_SP.jpg)
 
 **Rochers volants d’Erik**
 
@@ -150,7 +150,7 @@ En tous cas, je vous remercie tous de m’avoir, à nouveau donné l’occasion 
 
 Pour terminer, j’ai aussi une pensée pour tous les visiteurs au regard effaré à l’idée de répondre à la question de notre stand train DCC et ville pour le quizz.
 
-[![](/media/archive/850e98d0c72dbd5aa1a09b49.jpg)](https://www.freelug.org/IMG/jpg/BEPL2011_Train.jpg)
+[![](/media/archive/2012/850e98d0c72dbd5aa1a09b49.webp)](https://www.freelug.org/IMG/jpg/BEPL2011_Train.jpg)
 
 C’est promis, je ne recommencerai plus ce genre de question effrayante : combien de tenons de long et de large fait ce stand ? Il y en a eu des mamans affolées à l’idée de trouver le moyen d’aider leur enfant à répondre... et qui ne se voyaient pas compter les "petits machins" tout du long des 21 mètres de façade. Et les papas qui nous regardaient en se demandant si on étaient vraiment bien dans notre tête pour poser une question pareille. Ouf, la calculatrice du téléphone portable et la modularité par plaques LEGO leur avait finalement sauvé leur dimanche !!!
 
@@ -160,7 +160,7 @@ _Philippe/Frogleap_
 
 * * *
 
-[![](/media/archive/ce5a9711e2c7973e557aea67.jpg)](https://www.freelug.org/IMG/jpg/BEPL2011_SW.jpg)
+[![](/media/archive/2012/ce5a9711e2c7973e557aea67.webp)](https://www.freelug.org/IMG/jpg/BEPL2011_SW.jpg)
 
 **Base Hoth de Dominick**
 
@@ -184,7 +184,7 @@ _Damien_
 
 * * *
 
-[![](/media/archive/491e6172fa3fd8972bd1d4a9.jpg)](https://www.freelug.org/IMG/jpg/BEPL2011_Ville.jpg)
+[![](/media/archive/2012/491e6172fa3fd8972bd1d4a9.webp)](https://www.freelug.org/IMG/jpg/BEPL2011_Ville.jpg)
 
 **Diorama CITY**
 

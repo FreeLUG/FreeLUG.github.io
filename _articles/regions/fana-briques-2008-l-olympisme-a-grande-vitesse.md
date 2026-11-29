@@ -26,19 +26,19 @@ Plus grand, plus d’exposants, plus de briques, plus de vitesse. Voilà comment
 
 Ritte Ritte Ross et FreeLUG sont co-réalisateurs. Ritte Ritte Ross est aussi producteur, c’est l’association responsable, qui couvre (organisation, assurances, locations, etc) et qui enregistre recettes et dépenses. Le bénéfice va donc intégralement à cette association. Le metteur en scène est la famille Meyer à Rosheim. C’est par leur initiative que tout est parti.
 
-![](/media/archive/6be6bd199ea08bfa8b02ed66.jpg)
+![](/media/archive/2008/6be6bd199ea08bfa8b02ed66.webp)
 
 **Mosaique par Didier**
 
 Cette année, nous avons investi une salle plus grande. Un chapiteau monté à l’avant de la salle permettait l’accueil du public et proposait l’exposition de Maxifigs Olympiques, des tables de jeux remplies de briques, la Bugatti et la buvette.
 
-![](/media/archive/52351e7817dde8d11f4928a9.jpg)
+![](/media/archive/2008/52351e7817dde8d11f4928a9.jpg)
 
 **Les Maxifigs**
 
 La salle accueillait les exposants (60 exposants de six nationalités différentes) et leurs réalisations.
 
-![](/media/archive/87679aff11b1e2dde7666fc8.jpg)
+![](/media/archive/2008/87679aff11b1e2dde7666fc8.webp)
 
 **Gbb**
 
@@ -51,7 +51,7 @@ Pour clore la description du décor, à la sortie de la salle, le public trouvai
 
 En tout 2.000 m2 dont 1.400m2 réservés à l’exposition des briques.
 
-![](/media/archive/b9ebb0fd25cd379572b05d50.jpg)
+![](/media/archive/2008/b9ebb0fd25cd379572b05d50.webp)
 
 **Base Manu**
 
@@ -59,13 +59,13 @@ En tout 2.000 m2 dont 1.400m2 réservés à l’exposition des briques.
 
 Vendredi matin, construction du chapiteau par dix personnes, achats alimentaires dès 7 heures du matin, arrivée de Jan Beyer (LEGO).
 
-![](/media/archive/62b048dfc9e9d4b1db92ff0c.jpg)
+![](/media/archive/2008/62b048dfc9e9d4b1db92ff0c.webp)
 
 **Jan**
 
 Les exposants arrivent par petits groupes, tiens une camionnette allemande, tiens une camionnette de Lyon, tiens une golf du 29, une voiture de Belgique, etc. A 14 heures, ouverture de la salle, mise en place des surfaces d’exposition, etc. La longue ligne TGV commence à s’imposer, Denis, Loys et Jac s’activent, Xavier, grosse fièvre en prime reste dans un coin (chapeau à toi d’être venu malgré ta chaleur interne excessive), Jean-Marc et son voisin Dominique (le Capitol) s’observent, Daniel se rassure (pas simple d’assembler des dizaines de modules composant une route intergalactique),les exposants continuent d’arriver et s’installent au fur et à mesure.
 
-![](/media/archive/1b86ebf97e7dd7a267ff021b.jpg)
+![](/media/archive/2008/1b86ebf97e7dd7a267ff021b.webp)
 
 **Base Daniel**
 
@@ -79,30 +79,30 @@ Derniers préparatifs avant l’apéro. Le conseiller général ainsi que le mai
 13 Heures : Ouverture au public.  
 Les Oh, les ah, se font entendre. Le public répondra timidement à cette demi-journée (500 personnes).
 
-![](/media/archive/8ee65f4cfc1afce16461bf38.jpg)
+![](/media/archive/2008/8ee65f4cfc1afce16461bf38.webp)
 
 **Base Guy**
 
   
 19 Heures : Départ pour notre soirée, 120 personnes pour déguster notre tarte flambée locale, ainsi que deux gâteaux, un en l’honneur des 5 ans de FreeLUG, le deuxième en l’honneur des jeunes mariés, Anne et Jean-Marc de Belgique.
 
-![](/media/archive/24e1e078026c3b353a6c3896.jpg)
+![](/media/archive/2008/24e1e078026c3b353a6c3896.webp)
 
 **Soirée Tarte Flambée**
 
-![](/media/archive/b962ff4db24193dc0f21b457.jpg)
+![](/media/archive/2008/b962ff4db24193dc0f21b457.webp)
 
 **Les gâteaux**
 
 Dimanche, le soleil est à nouveau de la partie (soleil et chaleur n’engagent peu à la visite d’exposition, dommage).
 
-![](/media/archive/00442a1961876f69c1cc246a.jpg)
+![](/media/archive/2008/00442a1961876f69c1cc246a.webp)
 
 **Les Tanks de Seb**
 
 Marc Klein met sa casquette de guide et emmène les personnes intéressées pour une visite d’Obernai. Le concours enfants voit les premières créations arriver. 50 participants et que de belles créations ! Prix, discours en fin de matinée - lot de consolation pour tous les participants.
 
-![](/media/archive/3bf0d835f70a9fb3b61e4fb8.jpg)
+![](/media/archive/2008/3bf0d835f70a9fb3b61e4fb8.webp)
 
 **Ca travaille !**
 
@@ -115,7 +115,7 @@ La fête fut belle.
 Au total 2200 personnes (payants, invités, exposants et organisateurs) auront arpenté le chemin bordé de briques.  
 Je m’amuse et je me fais plaisir, telle est ma devise depuis le 1er Fana’briques.
 
-![](/media/archive/6f94cc6ec7a7521b2815814e.jpg)
+![](/media/archive/2008/6f94cc6ec7a7521b2815814e.webp)
 
 **Comme c’est long**
 
@@ -169,13 +169,13 @@ Ayant beaucoup entendu parler de cette exposition comme l’**événement franç
 
 Je me suis donc joint au layout commun, CITY/train. J’ai présenté une rue tout en longueur. Une gare côtoie la mairie, avec une série d’immeubles, et quelques maisons...
 
-![](/media/archive/31938d5664481f12ed6acf1c.jpg)
+![](/media/archive/2008/31938d5664481f12ed6acf1c.webp)
 
 **ma p’tite partie**
 
 J’ai aussi présenté lors de cette exposition, mes Corner Cafe... J’en ai acheté trois... Il y en a un monté normalement, un monté en angle intérieur, et le dernier en ligne droite. Je me suis bien amusé à modifier ces Corner Cafe, et je suis bien content du résultat final !
 
-![](/media/archive/97fc35b93784a0dcb4c2e7de.jpg)
+![](/media/archive/2008/97fc35b93784a0dcb4c2e7de.webp)
 
 **les 3 Corner Cafe**
 
@@ -198,26 +198,26 @@ J’ai moi aussi rencontré FreeLUG par hasard lors du [mondial de la maquette d
 
 Arrivé vendredi en fin d’après-midi, je commence par une première prise de contact avec la communauté d’afols et première discussion pour trouver un endroit pour mes véhicules. Eh oui, venant du Canada, je n’ai pu venir avec autant de LEGO que j’aurais souhaité ! Pierrolego m’accueille gentiment sur son Layout où nous mettons en place différentes petites scènes.
 
-[![](/media/archive/70a4047c1ca435d568627d33.jpg)](https://www.freelug.org/IMG/jpg/P6290122.jpg)
+[![](/media/archive/2008/70a4047c1ca435d568627d33.webp)](https://www.freelug.org/IMG/jpg/P6290122.jpg)
 
 **un accident et un**
 
 Jean-Marc fait également une petite place sur le sien pour que j’installe quelques véhicules.  
 Samedi matin, réveil à 6h du matin, mise en place des derniers détails et première manipulation des trains avec Jean-Marc.
 
-![](/media/archive/427b4912a11bde69c35d8993.jpg)
+![](/media/archive/2008/427b4912a11bde69c35d8993.webp)
 
 **ne pas faire tomber le train.. ne pas faire tomber le train dans l’eau ......oups il est tombé**
 
 Une longue journée nous a donc attendus. Mais nous entendons des OHHH !!! AHH !!! devant nos modules qui nous réconfortent pour le reste de la journée ! Début du record de vitesse des TGVs, allons voir ce qui si passe et apporter une aide éventuelle ! Si on évitait qu’ils tombent par terre au niveau du virage ? J’assiste à l’arrivée du premier TGV et au premier arrêt à la dernière seconde, comme beaucoup qui suivront.
 
-[![](/media/archive/35da684dcdaeb7ef32774306.jpg)](https://www.freelug.org/IMG/jpg/P6290048.jpg)
+[![](/media/archive/2008/35da684dcdaeb7ef32774306.webp)](https://www.freelug.org/IMG/jpg/P6290048.jpg)
 
 **attention ! trafic anoncé !**
 
 Deux jours d’exposition très intenses, un public très chaleureux, merci à tous les exposants et une mention spéciale à Thierry Meyer, Pierrolego et Jean-Marc Barre. À Fana’brique 2009 avec plus de LEGO et plus d’intensité. Ainsi je vous laisse sur une note humoristique de nos amis belges.
 
-[![](/media/archive/9b850ad678d5e18da1a69f97.jpg)](https://www.freelug.org/IMG/jpg/P6290105.jpg)
+[![](/media/archive/2008/9b850ad678d5e18da1a69f97.webp)](https://www.freelug.org/IMG/jpg/P6290105.jpg)
 
 **le Manken Pis de nos amis belges**
 

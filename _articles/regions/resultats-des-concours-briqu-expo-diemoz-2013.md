@@ -36,7 +36,7 @@ Pour cette première exposition à Diemoz, de nombreux jeux et concours ont ét�
 
 **Résultat pour le concours Briques Jaunes + de 10 ans de Dimanche :**
 
-![](/media/archive/dac824838cedbd3237f04963.jpg)
+![](/media/archive/2013/dac824838cedbd3237f04963.webp)
 
 **Les enfants en pleine construction**
 
@@ -57,7 +57,7 @@ Photo prise par Papa et Geek à la fois
 
 **Résultat pour le concours Briques Jaunes - de 10 ans de Samedi :**
 
-![](/media/archive/de14886500739f1d04beab58.jpg)
+![](/media/archive/2013/de14886500739f1d04beab58.webp)
 
 **Quelques constructions primées**
 
@@ -80,7 +80,7 @@ Dimanche matin, les enfants ont amené leurs construction pour le concours organ
 
 Pour ce concours, les résultats ont été communiqués le jour même et les lots remis directement aux vainqueurs.
 
-![](/media/archive/195881529aa48ace7851174c.jpg)
+![](/media/archive/2013/195881529aa48ace7851174c.webp)
 
 **Remise des lots offerts par le site Brickheroes**
 

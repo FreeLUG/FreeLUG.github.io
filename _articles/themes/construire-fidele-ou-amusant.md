@@ -14,7 +14,7 @@ Lorsqu’on construit un modèle, on a le choix : se rapprocher au plus près d
 
 Un passionné de la construction avec des briques dans tout les sens (le SNOT), [Jordan Schwartz](http://www.brickstud.com/) a choisi pour thème les camions de l’Himalaya. Ils sont particuliers car très colorés, très haut, avec beaucoup de décorations qui correspondent à chaque chauffeur. La revue de cette création est parue dans le Brickjournal numéro 12.
 
-![](/media/archive/080ca89625aee51c5dcf5d82.jpg)
+![](/media/archive/2011/080ca89625aee51c5dcf5d82.webp)
 
 **Diorama de Jordan SCHWARTZ**
 
@@ -24,11 +24,11 @@ Mais voilà, ce n’est plus jouable. Rien que pour prendre une photo il faut ma
 
 C’est la reproduction fidèle d’un modèle réel. J’ai choisi un camion pour exemple, mais la diversité des thèmes est illimitée bien sûr. Pour exemple, cette magnifique Ford Mustang, construite par Captain Spaulding (Brickpirate)
 
-![](/media/archive/d3bd01de501e1949a892d4e4.jpg)
+![](/media/archive/2011/d3bd01de501e1949a892d4e4.webp)
 
 **Muscle-car de CaptainSpaulding, photo de face**
 
-![](/media/archive/df5df0e5bda552a71a23cacf.jpg)
+![](/media/archive/2011/df5df0e5bda552a71a23cacf.webp)
 
 **Muscle-car de CaptainSpaulding, vue de dessous**
 
@@ -55,7 +55,7 @@ D’ailleurs si on contemple le catalogue LEGO actuel, on trouve encore des mod�
 
 Vu que c’est ma manière de construire, je vais prendre un de mes modèles pour exemple. C’est une construction connue dont la notice figure dans le magasine [RAILBRICKS](http://railbricks.com/index.php) numéro 07. Si on veut rester fidèle à la réalité, les portes de cette petite draisine sont beaucoup moins large. Mais là n’est pas la vraie question dans ce type de construction.
 
-![](/media/archive/fcf430d9dc8737a8c9bd6493.jpg)
+![](/media/archive/2011/fcf430d9dc8737a8c9bd6493.webp)
 
 **Ma draisine DU65**
 

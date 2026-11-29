@@ -42,19 +42,19 @@ Voilà pour la petite histoire du Sandcrawler...
 
 Toujours disponible sur le [shop](http://shop.lego.com/ByTheme/Product.aspx?p=10144&cn=240&d=322).
 
-![](/media/archive/ca6b93387dc883a76c61a1b4.jpg)
+![](/media/archive/2008/ca6b93387dc883a76c61a1b4.webp)
 
 **la boite**
 
 C’est une belle grosse boîte, qui a l’air bien remplie. Le derrière de la boîte nous montre les quelques fonctions intéressantes proposé par ce Sandcrawler.
 
-![](/media/archive/dd0e8f39f93cb29c9ffe4b3e.jpg)
+![](/media/archive/2008/dd0e8f39f93cb29c9ffe4b3e.webp)
 
 **la boite de derrière**
 
 Sur la tranche de la boîte, nous avons un aperçu des 11 personnages, dont 7 droïdes.
 
-![](/media/archive/a009acd522ca09b6828f032a.jpg)
+![](/media/archive/2008/a009acd522ca09b6828f032a.webp)
 
 **les personnages**
 
@@ -62,7 +62,7 @@ Sur la tranche de la boîte, nous avons un aperçu des 11 personnages, dont 7 dr
 
 On ouvre donc la boîte par le dessus. Et on constate qu’effectivement la boîte est bien remplie...
 
-![](/media/archive/dddd71f651494a8947fad83e.jpg)
+![](/media/archive/2008/dddd71f651494a8947fad83e.webp)
 
 **le contenu**
 
@@ -70,7 +70,7 @@ On découvre alors pas moins de 22 sachets, non numérotés pour apprécier enco
 
 On ouvre alors les sachets, et on commence un petit tri.
 
-![](/media/archive/6816ec3777b4b138942f2b73.jpg)
+![](/media/archive/2008/6816ec3777b4b138942f2b73.webp)
 
 **un petit tri...**
 
@@ -78,7 +78,7 @@ Rien d’exceptionnel dans les pièces, si ce n’est la dominance de la couleur
 
 On commence tout naturellement par le montage des personnages.
 
-![](/media/archive/0c4c5b2491604d3dfc195193.jpg)
+![](/media/archive/2008/0c4c5b2491604d3dfc195193.webp)
 
 **les minifigs**
 
@@ -89,25 +89,25 @@ Après les personnages, on s’attaque à la construction du Sandcrawler.
 
 Les premières étapes permettent la construction de la base du véhicule avec l’aide de plusieurs plates.
 
-![](/media/archive/a13a561ff235776abc104ea6.jpg)
+![](/media/archive/2008/a13a561ff235776abc104ea6.webp)
 
 **étape 6**
 
 Puis on commence vite par monter les murs.
 
-![](/media/archive/958f3d59a5819bd65a5b5a5e.jpg)
+![](/media/archive/2008/958f3d59a5819bd65a5b5a5e.webp)
 
 **étape 14**
 
 On voit déjà que le Sandcrawler prend du poil de la bête, enfin bon il commence à être gros...
 
-![](/media/archive/7d13c738dffa4fbce7066f54.jpg)
+![](/media/archive/2008/7d13c738dffa4fbce7066f54.webp)
 
 **étape 18**
 
 On arrive alors à la construction des chenilles. L’assemblage des chenilles est long mais on arrive tout de même à notre fin.
 
-![](/media/archive/aed62b8e00d320607dbd4d96.jpg)
+![](/media/archive/2008/aed62b8e00d320607dbd4d96.webp)
 
 **les chenilles**
 
@@ -115,23 +115,23 @@ Les deux chenilles arrières sont directrices, les deux devant sont fixes. Pour 
 
 La construction se poursuit sans difficultés.
 
-![](/media/archive/b64dd8b88545f949b8413c19.jpg)
+![](/media/archive/2008/b64dd8b88545f949b8413c19.webp)
 
 **étape 23**
 
 On s’attaque à l’avant de la bête.
 
-![](/media/archive/d705348b007e96f03f7c81a6.jpg)
+![](/media/archive/2008/d705348b007e96f03f7c81a6.webp)
 
 **étape 29**
 
-![](/media/archive/f88dc890458b7e0c91105f46.jpg)
+![](/media/archive/2008/f88dc890458b7e0c91105f46.webp)
 
 **étape 34**
 
 Et enfin on fini le Sandcrawler par l’étape 37.
 
-![](/media/archive/489fbaa7261c1f5b57d14cf7.jpg)
+![](/media/archive/2008/489fbaa7261c1f5b57d14cf7.webp)
 
 **étape 37 et fin**
 
@@ -142,37 +142,37 @@ Le Sandcrawler est symétrique, le côté droit est identique au côté gauche.
 
 Il y a une cabine de pilotage sur le devant tout en haut. On retrouve divers ouvertures sur le dessus du Sandcrawler pour faire rentrer toute la marchandise dans les entrailles de la bête.
 
-![](/media/archive/0dc796f8f03b107485e9e25c.jpg)
+![](/media/archive/2008/0dc796f8f03b107485e9e25c.webp)
 
 **ouvertures sur le dessus**
 
 Au milieu du Sandcrawler, il y a un module qui se démonte du reste. Ce module a pour base la fameuse plaque 12x24, qui permet d’avoir un atelier Jawas que l’on peut enlever et ainsi profiter de l’espace intérieur.
 
-![](/media/archive/fd6d29f51b9b3e308651e80f.jpg)
+![](/media/archive/2008/fd6d29f51b9b3e308651e80f.webp)
 
 **l’intérieur avec beaucoup de place !**
 
-![](/media/archive/4fd66eecc87b101e58294619.jpg)
+![](/media/archive/2008/4fd66eecc87b101e58294619.webp)
 
 **intérieur du module**
 
 Pour aider les Jawas à charger les droïdes dans les soutes, une grue est disponible. Elle se range à l’intérieur sur l’avant, puis on peut la sortir et la mettre en place sur le toit du véhicule.
 
-![](/media/archive/3f7987ba84c9038a107fbe77.jpg)
+![](/media/archive/2008/3f7987ba84c9038a107fbe77.webp)
 
 **la grue rangée à l’intérieur**
 
-![](/media/archive/7c2a7891b1ad2039f3f191db.jpg)
+![](/media/archive/2008/7c2a7891b1ad2039f3f191db.webp)
 
 **vue de côté**
 
 Enfin quelques vues supplémentaires du véhicule utilisé par les Jawas sur Tatooine...
 
-![](/media/archive/bce381d1d6728566f3d3778b.jpg)
+![](/media/archive/2008/bce381d1d6728566f3d3778b.webp)
 
 **vue de devant**
 
-![](/media/archive/96b1823391398ae3bb5d9c37.jpg)
+![](/media/archive/2008/96b1823391398ae3bb5d9c37.webp)
 
 **vue de derrière**
 

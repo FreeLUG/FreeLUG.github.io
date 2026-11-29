@@ -19,7 +19,7 @@ Il reste 1h30 d’expo, mais la foule est toujours impressionnante ! Même si l
 
 Et si dehors la foule patiente, à l’intérieur de la salle elle fourmille ! Il y a du monde dans les allées c’est le moins que l’on puisse dire... Mais les visiteurs ne semblent pas gênés outre mesure, et réussissent à profiter de l’événement.
 
-![](/media/archive/14e8a17e591a6bd6835d254c.jpg)
+![](/media/archive/2013/14e8a17e591a6bd6835d254c.webp)
 
 **Beaucoup de monde**
 
@@ -30,7 +30,7 @@ C’est donc avec le sentiment du devoir accompli que nous avons attaqué le ran
 
 Que ce soit le diorama city, le château d’Harry Potter, le diorama de la Cité de l’Architecture, les dioramas Star Wars, Egypte, Ninjago, pirates, mais aussi les Technic et surtout les Grands Bidules à Balles, tout a plu au public. Et que dire des animations ! Le pilotage des 4x4 a été un succès, et la réalisation de la mosaïque un "truc de fous". Elle représentait une Ferrari 458 sur le circuit des 24h, et cela a enchanté les visiteurs.
 
-![](/media/archive/9c9ab5ec0dc7ec2cc90dc875.jpg)
+![](/media/archive/2013/9c9ab5ec0dc7ec2cc90dc875.webp)
 
 **La mosaïque**
 
@@ -42,6 +42,6 @@ Merci à vous tous les exposants et bénévoles sans qui rien ne serait possible
 
 A bientôt
 
-![](/media/archive/fbb60ca60c8f213350c658ad.jpg)
+![](/media/archive/2013/fbb60ca60c8f213350c658ad.webp)
 
 **es exposants et bénévoles**

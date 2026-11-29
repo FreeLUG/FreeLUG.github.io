@@ -39,7 +39,7 @@ Le salon du modélisme ferroviaire d’Orléans a lieu tous les deux ans sur les
 
 Cette grosse exposition nationale d’environ 5000 mètres carrés, dont 130 pour notre stand, se prépare longtemps à l’avance. C’est en janvier 2007 que notre association a été sollicitée par l’AMFC pour déposer un dossier de candidature. FreeLUG a répondu présent et délégué la coordination du stand à Philippe "frogleap", régional de l’étape. Chaque participant était membre de FreeLUG en 2008, condition _sine qua non_ pour permettre sa présence. Outre cette adhésion, deux associations régionales d’adultes fans de LEGO ont été représentées, BàB et Festi’briques. Pour la préparation en commun, les outils du site web ont été mis à contribution : la liste de diffusion freelug-amfc, [le site de photos photos.freelug.org](http://photos.freelug.org/) et bien sûr le bavardage sur irc (canal #freelug) pour les passages d’informations en temps réel.
 
-[![](/media/archive/db22c834735faa4ab763c1a8.jpg)](https://www.freelug.org/IMG/jpg/A-3.jpg)
+[![](/media/archive/2008/db22c834735faa4ab763c1a8.webp)](https://www.freelug.org/IMG/jpg/A-3.jpg)
 
 **L’ensemble du stand FreeLUG**
 
@@ -74,13 +74,13 @@ Comme à chaque exposition, on me reproche d’avoir terminé de m’installer a
 J’ai donc décidé de préparer mes modules sur leur tables, et de les faire voyager "complets"... Deux tables doubles sont donc arrivées, supportant leur partie de montagne, et il ne restait plus qu’à placer les maisons sur leur emplacement, et les quelques détails (poteaux, minifigs, véhicules, barrières...), assez rapidement au final.  
 Du coup, mon module était complètement terminé le samedi à 14H. Un exploit pour ceux qui me connaissent...
 
-[![](/media/archive/b3991103d4b31c028fd86361.jpg)](https://www.freelug.org/IMG/jpg/DSC_2071.jpg)
+[![](/media/archive/2008/b3991103d4b31c028fd86361.webp)](https://www.freelug.org/IMG/jpg/DSC_2071.jpg)
 
 **Module de la Mine d’Indy**
 
 Dommage, mes wagonnets qui tournaient à merveille chez moi durant le montage, refusaient de prendre les virages sous la montagne. Les rails ont bougé au transport, et je n’ai pas réussi à les replacer _(note de Didier : c’est bien ce qu’on dit, ton module n’était en fait pas fini d’être monté...)_.
 
-[![](/media/archive/d3d77db694302f742317c97d.jpg)](https://www.freelug.org/IMG/jpg/0.jpg)
+[![](/media/archive/2008/d3d77db694302f742317c97d.webp)](https://www.freelug.org/IMG/jpg/0.jpg)
 
 **Les wagonnets**
 
@@ -93,7 +93,7 @@ Je cite Nicolas : "J’étais le premier, et me voila en troisième position...
 
 Quand à Philippe, il s’est lâché en fin de salon. Vers 17H45 le dimanche soir, avant la fermeture et le démontage, celui-ci s’est permis de "vraquer" les trains, le tout sous l’oeil de la caméra de TF1... (en aura-t-on les rushs ?).
 
-![](/media/archive/ca2a3e2cf52f2ca35d78d1dc.jpg)
+![](/media/archive/2008/ca2a3e2cf52f2ca35d78d1dc.webp)
 
 **17h 45, bientôt la fin !!**
 
@@ -114,16 +114,16 @@ _Pascal (LeGnome)_
 Pour ma première participation à l’exposition d’Orléans j’ai voulu réaliser mon premier MOC de train.  
 Étant originaire de Lorraine j’ai souhaiter réaliser une création en rapport avec l’histoire ferroviaire et industrielle de ma région. C’est comme cela que m’est venue l’idée d’un train transport de fonte en fusion.
 
-![](/media/archive/2d10386eb4025def5752ec46.jpg)
+![](/media/archive/2008/2d10386eb4025def5752ec46.webp)
 
 J’ai donc réalisé une série de quatre wagons-torpilles (appelés aussi wagons "Torpédo", wagons "cigares", wagons-poches, ou encore wagons-foudres), qui servaient à transporter la fonte ou l’acier en fusion sur (ou entre) les sites sidérurgiques.
 
-![](/media/archive/8526257ea87adf9d355a41cb.jpg)
+![](/media/archive/2008/8526257ea87adf9d355a41cb.webp)
 
 Après l’avoir constaté sur photo et en avoir parlé avec mon oncle, ancien mécanicien à la SNCF, j’ai aussi réalisé une série de quatre wagons-freins qui servaient à compenser le manque d’essieux par rapport à leur poids des wagons-torpilles.  
 Ces wagons étaient en général des wagons plats ou des wagons tombereaux remplis de sable.
 
-![](/media/archive/a4fed2eaab9ee3a50318ba5d.jpg)
+![](/media/archive/2008/a4fed2eaab9ee3a50318ba5d.webp)
 
 Le seul bémol est que mes wagons-torpilles sont encore hors gabarit (trop longs et trop larges... mais ça va changer !) donc mon train à péniblement fini un tour du réseau d’Orléans avant de revenir sur sa voie de garage.
 
@@ -146,7 +146,7 @@ _Eric ( SystemDbrick )_
 
 Cette année, pour ma deuxième participation, j’ai décidé, moi aussi, de réaliser mon premier MOC sur le thème "Trains" (hormis le funiculaire d’il y a 2 ans). J’ai souhaité faire participer le public à l’animation d’une gare de ferroutage.
 
-![](/media/archive/c87cbf1dd4095fb0ebf1c8b0.jpg)
+![](/media/archive/2008/c87cbf1dd4095fb0ebf1c8b0.jpg)
 
 En effet, il s’agit d’enchainer deux actions : Immobilisation du wagon et rotation de celui-ci.
 
@@ -169,14 +169,14 @@ Mon projet de faire Orléans a donc mûri pendant 4 ans et je ne me voyais pas v
 
 Pas moins d’un an pour réfléchir sur comment se rapprocher le plus possible d’un Moc réaliste. N’étant qu’un grand collectionneur, mocer était une action nouvelle dont je ne maitrisais pas grand chose. C’est grâce à ma rencontre avec Pierre Normandin et surtout Jac que j’ai pris confiance en moi pour oser l’impensable : faire des mocs. Ce train est donc mon premier moc train et je devais donc apprendre beaucoup de choses dont mettre mon train au gabarit FreeLUG.
 
-![](/media/archive/697553525ec8b4f1b690bc32.jpg)
+![](/media/archive/2008/697553525ec8b4f1b690bc32.webp)
 
 **ATSF GP 60 M (6 tenons X 52,5 tenons)**
 
 Le choix de faire en 6 de large fut une évidence pour moi car cela me permettait de garder un pied dans les sets officiels qui sont eux aussi en 6 de large.  
 Mais dans cette aventure j’ai décidé de ne pas y aller seul. Après avoir vu les banbanteries à [Saint Rambert](/articles/compte-rendu-de-l-exposition-de-saint-rambert-d-albon/), c’est-à-dire un AFOL habitant loin faisant du moc par l’intermédiaire d’un autre (Loys a créé grâce au plan MLcad de Banban un mini-golf), j’ai trouvé l’idée sympathique, en plus fait par l’un des meilleurs mocer au monde (Banban)... J’ai donc lancé un défi à Banban de faire la même locomotive (mais lui en 8 tenons de large). Cela m’a permis d’avoir une relation sympathique avec lui et d’apprendre à mieux se connaitre après une exposition trop courte à [Claix en 2005](/articles/exposition-de-claix-2005/).
 
-![](/media/archive/f96b78cef2e79120517ee3a9.jpg)
+![](/media/archive/2008/f96b78cef2e79120517ee3a9.webp)
 
 **Une banbanterie de plus**
 
@@ -188,7 +188,7 @@ L’arrivée à Orléans fut un tout petit peu catastrophique : j’ai tourné 
 
 Heureusement la suite du _week-end_ fut plus glorieuse puisque mon train passait partout mais seul petit hic le tunnel de Denis n’était pas aux normes et donc j’ai du enlever à contre-cœur un container sur chaque wagon... snif...
 
-![](/media/archive/0e31e1facfecfa827f8033cf.jpg)
+![](/media/archive/2008/0e31e1facfecfa827f8033cf.webp)
 
 Mes premières pensées de remerciement vont à Philippe qui a dû supporter mes questionnements et mes envies qui parfois pouvaient l’énerver, à juste titre d’ailleurs, mais au final le résultat est là : mon train tourne.  
 Je remercie Banban pour avoir accepté cette nouvelle Banbanterie (j’espère que tu continueras encore à en faire)... maintenant je vise une brickerikerie...  
@@ -230,7 +230,7 @@ _Xavier/Brikolego_
 
 Pour moi ce fut un _week-end_ de folie avec un nombre impressionnant de visiteurs (FreeLUGien(ne)s ou non), il y avait par moment 3 à 4 rangée de personnes devant notre stand.
 
-[![](/media/archive/404eccac2f76291553b026a5.jpg)](https://www.freelug.org/IMG/jpg/DSCF0062_SH1.jpg)
+[![](/media/archive/2008/404eccac2f76291553b026a5.webp)](https://www.freelug.org/IMG/jpg/DSCF0062_SH1.jpg)
 
 Le temps est passé très vite et le moment du démontage est vite arrivé, ça sentait la fin et un peu de tristesse se lisait sur tous les visages des participants.
 
@@ -240,13 +240,13 @@ _Sébastien_
 
 **Le module BàB**
 
-![](/media/archive/84715afaf4d51463329ce8bc.jpg)
+![](/media/archive/2008/84715afaf4d51463329ce8bc.webp)
 
 L’idée est simple : plutôt que d’essayer de raccorder au mieux nos modules personnels les uns aux autres, l’idée est de mettre en commun l’espace que nous avait affecté Philippe pour faire un seul ’MegaModule’ qui ’parle’ aux visiteurs.
 
 L’équipe est formée et la décision est prise lors d’un petit apéritif-construction (Denis, Jac, Loys, Xavier) de se lancer effectivement dans cette aventure. Nous faisons donc une première maquette de notre module où une plaque 32\*32 = 4 modules standards réels.
 
-![](/media/archive/9738e95dbc8847611b68dbe0.jpg)
+![](/media/archive/2008/9738e95dbc8847611b68dbe0.webp)
 
 **La maquette originale du ’mega module’ BaB**
 
@@ -259,7 +259,7 @@ Malgré tout, nous nous organisons aussi un _week-end_ pour ajuster en vrai les 
 
 C’est aussi à ce moment là que Julien nous contacte : oui, nous allons héberger son superbe immeuble de bureau errant (ça me fait un immeuble de moins à construire, vu que j’étais vraiment à la rue...) qui complète parfaitement le quartier des affaires du module BaB.
 
-![](/media/archive/2ba06cb00ec3eb515ce28711.jpg)
+![](/media/archive/2008/2ba06cb00ec3eb515ce28711.webp)
 
 **Prémontage du Mega Module pour vérifications et mise à jour du layout sur BlueBrick**
 
@@ -267,7 +267,7 @@ Le jour J et... les 80 tables xBaB à charger très très très tôt le matin po
 
 (Après Fanabrique 2008 où nous avions 50 tables pour la LGV, Orléans et ses 80 tables nous ont permis de bien valider ce concept mais avec encore quelques améliorations à venir...)
 
-[![](/media/archive/731376491c8bef322a949dc2.jpg)](https://www.freelug.org/IMG/jpg/80tables.jpg)
+[![](/media/archive/2008/731376491c8bef322a949dc2.webp)](https://www.freelug.org/IMG/jpg/80tables.jpg)
 
 Le reste de l’histoire ?  
 Et bien un _week-end_ formidable et un MegaModule que nous avons réussi à monter dans les temps, n’est-ce pas Philippe ? : le métro aérien de Loys était le premier à circuler à 10h pile le samedi.
@@ -282,11 +282,11 @@ _Denis H. (cdhd)_
 
 Orléans est une grande exposition qui a lieu tous les deux ans. Grande par le nombre de visiteurs, par le nombre de participants présents, par le temps de préparation et le temps d’installation : 12 h, en comptant tout. Notre module BAB, prévu depuis Février a eu besoin de tout ce temps pour être préparé correctement. Mais, le résultat final en vaut le coup. C’est juste un peu dommage que cela soit si court. Car nous resterions bien un jour de plus dans cette ambiance. La joie de tous nous retrouver et de faire circuler des trains immenses. Alors que dès le rangement, la déception se lit sur tous les visages !! Je n’en dirai pas plus pour laisser la place à quelques photos.
 
-![](/media/archive/6a0e97c814a08dcaa14288de.jpg)
+![](/media/archive/2008/6a0e97c814a08dcaa14288de.webp)
 
 **C’est l’heure de ranger pour Daniel**
 
-![](/media/archive/844a5f92788b836a0d79d482.jpg)
+![](/media/archive/2008/844a5f92788b836a0d79d482.webp)
 
 **Et aussi pour Pierre.....**
 

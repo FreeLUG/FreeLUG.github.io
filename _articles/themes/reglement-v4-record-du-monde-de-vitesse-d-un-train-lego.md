@@ -19,7 +19,7 @@ Dernière version mise à jour : le 31-07-2015
 Des barrières efficaces doivent être mises en place afin d’interdire strictement au public la possibilité de toucher les rails (et en particulier aux enfants).  
 Les virages sont de plus protégés vis à vis du public pas des panneaux de plexiglass.
 
-![](/media/archive/47e44435189b6267707be0a6.jpg)
+![](/media/archive/2013/47e44435189b6267707be0a6.webp)
 
 En dehors des périodes officielles de course, l’alimentation est bridée à 15V.  
 Les enfants mineurs qui souhaitent concourir doivent obligatoirement être accompagnés d’un parent lors des courses. Dans ce cas, la course se fait sous la responsabilité directe et exclusive du(des) parent(s) présent(s).
@@ -43,7 +43,7 @@ OU
 OU  
 **–** un train MOC qui soit crédible en taille (longueur, largeur et hauteur des éléments roulant) par rapport aux minifig ainsi qu’aux train LEGO en boite : dans ce cas la longueur du châssis de chaque élément roulant doit-être de 24 tenons minimum.
 
-![](/media/archive/05c53c4bab93581c6afff8c1.jpg)
+![](/media/archive/2012/05c53c4bab93581c6afff8c1.webp)
 
 Une commission technique composée d’experts statuera sur l’éligibilité de chaque rame à participer aux tentatives de record sur les critères suivants :  
 **–** la rame doit être composée d’au minimum 5 éléments roulants distincts (motrice, voiture, automotrice) formant un train avec un minimum de 6 bogies moteur ou libre,  
@@ -77,7 +77,7 @@ Longueur minimum totale : 24 tenons
 Largeur minimum : 6 tenons ;  
 Largeur maximum : 14 tenons ;
 
-![](/media/archive/bd867f8065df31bed478ff97.jpg)
+![](/media/archive/2012/bd867f8065df31bed478ff97.webp)
 
 ## Le chronométrage pour le "record officiel" de vitesse T.G.V.
 
@@ -104,9 +104,9 @@ La distance de mesure de la vitesse moyenne ne peut pas être inférieure à 7m 
 
 Pour que le chrono soit homologué, le train complet doit finir un tour complet c’est à dire revenir au point de départ de la ligne droite chronométré sans avoir déraillé ou avoir été remis sur les rails.
 
-![](/media/archive/9f222efeead9883901d14b6b.jpg)
+![](/media/archive/2015/9f222efeead9883901d14b6b.webp)
 
-![](/media/archive/3eea57896ae1250b9aba61f9.jpg)
+![](/media/archive/2015/3eea57896ae1250b9aba61f9.webp)
 
 **Vitesse réelle et vitesse LEGO**
 
@@ -136,7 +136,7 @@ La LGV est faite de rails spéciaux (pour les spécialistes : rails en aluminiu
 
 Les virages de chaque extrémité sont d’un rayon de 1450 mm et en dévers (max 13°). Les attaques de courbes sont des clotoïdes.
 
-![](/media/archive/121e94b2f435256b0d48bbf2.jpg)
+![](/media/archive/2013/121e94b2f435256b0d48bbf2.webp)
 
 Le gabarit roulant minimum en largeur doit être de 14 tenons y compris les deux virages.
 
@@ -146,7 +146,7 @@ La longueur de la ligne droite est de 30 mètres. Aucun aiguillage, tile, décor
 
 Il y a une rampe au bout de la ligne droite chronométrée, et une pente en sortie de boucle pour le retour.
 
-![](/media/archive/4ea867cce6bd38afc8d07b04.jpg)
+![](/media/archive/2013/4ea867cce6bd38afc8d07b04.webp)
 
 **Profil en long de la rampe**
 
@@ -156,7 +156,7 @@ La rampe permet de monter de 40 briques sur une longueur de 3,50 mètres (idem p
 
 Le % de pente de la rampe est très important et comme sur une vraie LGV l’inertie et la puissance des trains doit permettre de monter sans problèmes...
 
-![](/media/archive/fc7b907c9f1bc10a43f26324.jpg)
+![](/media/archive/2015/fc7b907c9f1bc10a43f26324.webp)
 
 **Alimentation électrique**
 

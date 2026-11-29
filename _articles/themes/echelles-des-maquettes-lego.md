@@ -37,7 +37,7 @@ Elle correspond plus à la gamme Technic® ainsi qu’aux personnages de cette g
 
 Les échelles plus importantes (échelle 1 par exemple) ne sont pas notablement utilisées. On peut toutefois citer certaines sculptures comme le Darth Maul :
 
-![](/media/archive/bd0b4b4d27d439d3180ad270.jpg)
+![](/media/archive/2004/bd0b4b4d27d439d3180ad270.webp)
 
 **Exemples**
 
@@ -45,15 +45,15 @@ Certains modèles ont des maquettes en plusieurs échelles :
 
 **–** Le X-wing en échelle microfig et minifig
 
-![](/media/archive/b00f94ff304d5c2b621a2393.jpg)
+![](/media/archive/2004/b00f94ff304d5c2b621a2393.webp)
 
 **–** La navette spatiale minifig (même si c’est du Technic®) et microfig
 
-![](/media/archive/974f25bc612a050f847001f5.jpg)
+![](/media/archive/2004/974f25bc612a050f847001f5.webp)
 
 **–** La formule 1 Ferrari en échelle Technique et en échelle Minifig
 
-![](/media/archive/0b361f7f3afd5842b7176235.jpg)
+![](/media/archive/2004/0b361f7f3afd5842b7176235.webp)
 
 **Pour choisir**
 

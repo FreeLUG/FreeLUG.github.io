@@ -26,7 +26,7 @@ La liste ci-dessous présente les modèles avec un lien vers une galerie de phot
 
 **BBB6002**
 
-![](/media/archive/ef3d246f20a22ace2f27a635.jpg)
+![](/media/archive/2006/ef3d246f20a22ace2f27a635.webp)
 
   
 **–** Auteur : Philippe Label (fr)  
@@ -34,20 +34,20 @@ La liste ci-dessous présente les modèles avec un lien vers une galerie de phot
 
 **BB7200**
 
-![](/media/archive/b239657eb3b8ec66065bbbe0.jpg)
+![](/media/archive/2006/b239657eb3b8ec66065bbbe0.webp)
 
   
 **–** Auteur : Alban Nanty (fr)  
 **–** Galerie : [http://www.brickshelf.com/cgi-bin/g...](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=152867)  
 **–** Fichier CAD : [http://www.brickshelf.com/gallery/B...](http://www.brickshelf.com/gallery/Banban/BB7200-Loco/bb7200.mpd)
 
-![](/media/archive/c0e7e58aeed5357f44270dd9.jpg)
+![](/media/archive/2006/c0e7e58aeed5357f44270dd9.webp)
 
   
 **–** Auteur : Loys Bailly (fr)  
 **–** Galerie : [http://www.brickshelf.com/cgi-bin/g...](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=181302)
 
-![](/media/archive/ef397b5c927fd29f4b43c3dc.jpg)
+![](/media/archive/2006/ef397b5c927fd29f4b43c3dc.webp)
 
   
 **–** Auteur : Emmanuel Bernard (fr)  
@@ -55,7 +55,7 @@ La liste ci-dessous présente les modèles avec un lien vers une galerie de phot
 
 **BB8500**
 
-![](/media/archive/7b148ee3ec16e6314f65bae8.jpg)
+![](/media/archive/2006/7b148ee3ec16e6314f65bae8.webp)
 
   
 **–** Auteur : Paul Mauduit (fr)  
@@ -63,7 +63,7 @@ La liste ci-dessous présente les modèles avec un lien vers une galerie de phot
 
 **BB8501**
 
-![](/media/archive/8966ac6a5857549fb2aa9af6.jpg)
+![](/media/archive/2006/8966ac6a5857549fb2aa9af6.webp)
 
   
 **–** Auteur : Philippe Label (fr)  
@@ -71,7 +71,7 @@ La liste ci-dessous présente les modèles avec un lien vers une galerie de phot
 
 **BB9200 Capitole**
 
-![](/media/archive/9e141f621ef434850c2b5556.jpg)
+![](/media/archive/2006/9e141f621ef434850c2b5556.webp)
 
   
 **–** Auteur : Timothy Gould (au)  
@@ -80,7 +80,7 @@ La liste ci-dessous présente les modèles avec un lien vers une galerie de phot
 
 **BB15000**
 
-![](/media/archive/5ff206b7edc77995db5eeb8d.jpg)
+![](/media/archive/2006/5ff206b7edc77995db5eeb8d.webp)
 
   
 **–** Auteur : Loys Bailly (fr)  
@@ -88,7 +88,7 @@ La liste ci-dessous présente les modèles avec un lien vers une galerie de phot
 
 **BB17000/BB25500**
 
-![](/media/archive/419bdfcb95f12177b1677f37.jpg)
+![](/media/archive/2006/419bdfcb95f12177b1677f37.jpg)
 
   
 **–** Auteur : Erik Amzallag (fr)  
@@ -96,7 +96,7 @@ La liste ci-dessous présente les modèles avec un lien vers une galerie de phot
 
 **BB 26000 Sybic**
 
-![](/media/archive/682215281f9b752783808a5d.jpg)
+![](/media/archive/2006/682215281f9b752783808a5d.webp)
 
   
 **–** Auteur : Tim Gould (au)  
@@ -109,7 +109,7 @@ La liste ci-dessous présente les modèles avec un lien vers une galerie de phot
 
 **CC6500**
 
-![](/media/archive/739bf30d59cbb71b74d85c60.jpg)
+![](/media/archive/2006/739bf30d59cbb71b74d85c60.webp)
 
   
 **–** Auteur : Alain Parra (fr)  
@@ -119,7 +119,7 @@ La liste ci-dessous présente les modèles avec un lien vers une galerie de phot
 
 **CC40100**
 
-![](/media/archive/ea82de81873de188f541f39d.jpg)
+![](/media/archive/2006/ea82de81873de188f541f39d.webp)
 
   
 **–** Auteur : Nicolas Filatre (fr)  
@@ -127,7 +127,7 @@ La liste ci-dessous présente les modèles avec un lien vers une galerie de phot
 
 **Traxx E 186 Euro Cargo Rail**
 
-![](/media/archive/03f4e13827795cc66d5700b1.jpg)
+![](/media/archive/2006/03f4e13827795cc66d5700b1.webp)
 
   
 **–** Auteur : Paul Mauduit (fr)  
@@ -137,7 +137,7 @@ La liste ci-dessous présente les modèles avec un lien vers une galerie de phot
 
 **Duplex**
 
-![](/media/archive/c6fe879e22c1e014221b3f01.gif)
+![](/media/archive/2006/c6fe879e22c1e014221b3f01.gif)
 
   
 **–** Auteur : James Mathis (us)  
@@ -146,7 +146,7 @@ La liste ci-dessous présente les modèles avec un lien vers une galerie de phot
 
 **PBKA**
 
-![](/media/archive/5488d4590c8a5ab6a29c2c79.gif)
+![](/media/archive/2006/5488d4590c8a5ab6a29c2c79.gif)
 
   
 **–** Auteur : James Mathis (us)  
@@ -155,7 +155,7 @@ La liste ci-dessous présente les modèles avec un lien vers une galerie de phot
 
 **Nord**
 
-![](/media/archive/5198eaac7a3f77f973811da0.gif)
+![](/media/archive/2006/5198eaac7a3f77f973811da0.gif)
 
   
 **–** Auteur : James Mathis (us)  
@@ -164,7 +164,7 @@ La liste ci-dessous présente les modèles avec un lien vers une galerie de phot
 
 **Postal**
 
-![](/media/archive/74d5d68d9dc6bff9b912a0e0.jpg)
+![](/media/archive/2006/74d5d68d9dc6bff9b912a0e0.webp)
 
   
 **–** Auteur : Xavier Viallefont (fr)  
@@ -174,7 +174,7 @@ La liste ci-dessous présente les modèles avec un lien vers une galerie de phot
 
 **MS 61 rénovée**
 
-![](/media/archive/2d64693d1124f9f7efa3175e.jpg)
+![](/media/archive/2006/2d64693d1124f9f7efa3175e.webp)
 
   
 **–** Auteur : Arnaud/74louloute (fr)  
@@ -182,7 +182,7 @@ La liste ci-dessous présente les modèles avec un lien vers une galerie de phot
 
 **Z6300**
 
-![](/media/archive/8f910caebe853f37b23c0a7c.jpg)
+![](/media/archive/2006/8f910caebe853f37b23c0a7c.webp)
 
   
 **–** Auteur : Erik Amzallag (fr)  
@@ -191,7 +191,7 @@ La liste ci-dessous présente les modèles avec un lien vers une galerie de phot
 
 **Z20500**
 
-![](/media/archive/b01d0145fd5df4fa67990055.jpg)
+![](/media/archive/2006/b01d0145fd5df4fa67990055.webp)
 
   
 **–** Auteur : Pascal Brugier (fr)  
@@ -201,7 +201,7 @@ La liste ci-dessous présente les modèles avec un lien vers une galerie de phot
 
 **X4300**
 
-![](/media/archive/a76a475920cc85f6754f27db.jpg)
+![](/media/archive/2006/a76a475920cc85f6754f27db.webp)
 
   
 **–** Auteur : Nicolas Filatre (fr)  
@@ -211,7 +211,7 @@ La liste ci-dessous présente les modèles avec un lien vers une galerie de phot
 
 **BB61000**
 
-![](/media/archive/fc40a574698f511bd50f8850.jpg)
+![](/media/archive/2006/fc40a574698f511bd50f8850.webp)
 
   
 **–** Auteur : Nicolas de Strasbourg (fr)  
@@ -219,7 +219,7 @@ La liste ci-dessous présente les modèles avec un lien vers une galerie de phot
 
 **BB62400 bleue et jaune/grise**
 
-![](/media/archive/8403d428e4d376c6ea1bbdc3.jpg)
+![](/media/archive/2006/8403d428e4d376c6ea1bbdc3.webp)
 
   
 **–** Auteur : Philippe Label (fr)  
@@ -227,7 +227,7 @@ La liste ci-dessous présente les modèles avec un lien vers une galerie de phot
 
 **BB63000 Arzens**
 
-![](/media/archive/9852edbd38677f0188b1eb38.jpg)
+![](/media/archive/2006/9852edbd38677f0188b1eb38.webp)
 
   
 **–** Auteur : Pascal Bréard (fr)  
@@ -237,7 +237,7 @@ La liste ci-dessous présente les modèles avec un lien vers une galerie de phot
 
 **BB63000 Fret**
 
-![](/media/archive/207933862d0ee8b46829621a.jpg)
+![](/media/archive/2006/207933862d0ee8b46829621a.webp)
 
   
 **–** Auteur : Pascal Bréard (fr)  
@@ -245,7 +245,7 @@ La liste ci-dessous présente les modèles avec un lien vers une galerie de phot
 
 **BB67000**
 
-![](/media/archive/4760b6e74abe5b89bbc256d8.jpg)
+![](/media/archive/2006/4760b6e74abe5b89bbc256d8.webp)
 
   
 **–** Auteur : Jérôme Tessier (fr)  
@@ -253,7 +253,7 @@ La liste ci-dessous présente les modèles avec un lien vers une galerie de phot
 
 **BB 67400**
 
-![](/media/archive/03a4ee5f5c74bbbbacf052e1.jpg)
+![](/media/archive/2006/03a4ee5f5c74bbbbacf052e1.webp)
 
   
 **–** Auteur : Paul Mauduit (fr)  
@@ -261,7 +261,7 @@ La liste ci-dessous présente les modèles avec un lien vers une galerie de phot
 
 **A1A A1A 68000**
 
-![](/media/archive/cea1109de3ffa32858460897.jpg)
+![](/media/archive/2006/cea1109de3ffa32858460897.webp)
 
   
 **–** Auteur : Philippe Label (fr)  
@@ -269,7 +269,7 @@ La liste ci-dessous présente les modèles avec un lien vers une galerie de phot
 
 **CC72000**
 
-![](/media/archive/fbf000fc1b29b205aa59f370.jpg)
+![](/media/archive/2006/fbf000fc1b29b205aa59f370.webp)
 
   
 **–** Auteur : Alain Parra (fr)  
@@ -280,7 +280,7 @@ La liste ci-dessous présente les modèles avec un lien vers une galerie de phot
 
 **X-73500**
 
-![](/media/archive/1bc9bf2a5f52672ab0345922.jpg)
+![](/media/archive/2006/1bc9bf2a5f52672ab0345922.webp)
 
   
 **–** Auteur : Nicolas de Strasbourg (fr)  
@@ -290,7 +290,7 @@ La liste ci-dessous présente les modèles avec un lien vers une galerie de phot
 
 **030TB**
 
-![](/media/archive/24524746f5aaf8ff92035b0c.jpg)
+![](/media/archive/2006/24524746f5aaf8ff92035b0c.webp)
 
   
 **–** Auteur : Nicolas de Strasbourg (fr)  
@@ -298,7 +298,7 @@ La liste ci-dessous présente les modèles avec un lien vers une galerie de phot
 
 **141R**
 
-![](/media/archive/85b61e7df3dc0ee41c78d85e.jpg)
+![](/media/archive/2006/85b61e7df3dc0ee41c78d85e.webp)
 
   
 **–** Auteur : Richard Lemeiter  
@@ -308,7 +308,7 @@ La liste ci-dessous présente les modèles avec un lien vers une galerie de phot
 
 **Draisine**
 
-![](/media/archive/0d716f57584788bb58e2a662.jpg)
+![](/media/archive/2006/0d716f57584788bb58e2a662.webp)
 
   
 **–** Auteur : Loys Bailly (fr)  
@@ -317,7 +317,7 @@ La liste ci-dessous présente les modèles avec un lien vers une galerie de phot
 
 **Draisine**
 
-![](/media/archive/05e57682bed06e10b21b9734.jpg)
+![](/media/archive/2006/05e57682bed06e10b21b9734.webp)
 
   
 **–** Auteur : Jérôme Teissier (fr)  
@@ -325,7 +325,7 @@ La liste ci-dessous présente les modèles avec un lien vers une galerie de phot
 
 **Y 8000**
 
-![](/media/archive/e7c9ce93416fa9349ab66ee5.jpg)
+![](/media/archive/2006/e7c9ce93416fa9349ab66ee5.webp)
 
   
 **–** Auteur : Paul Mauduit (fr)  
@@ -335,7 +335,7 @@ La liste ci-dessous présente les modèles avec un lien vers une galerie de phot
 
 **Wagon multimodal Modalohr**
 
-![](/media/archive/d81a37c3841c7d5cca1db453.jpg)
+![](/media/archive/2006/d81a37c3841c7d5cca1db453.webp)
 
   
 **–** Auteur : Alban Nanty (fr)  
@@ -343,7 +343,7 @@ La liste ci-dessous présente les modèles avec un lien vers une galerie de phot
 
 **Grue ferroviaire**
 
-![](/media/archive/b69ac9086596f6d26c9305f7.jpg)
+![](/media/archive/2006/b69ac9086596f6d26c9305f7.webp)
 
   
 **–** Auteur : Philippe Label (fr)  
@@ -352,7 +352,7 @@ La liste ci-dessous présente les modèles avec un lien vers une galerie de phot
 
 **Réfrigéré STEF**
 
-![](/media/archive/7f8f1365597e377d2d3ac65a.jpg)
+![](/media/archive/2006/7f8f1365597e377d2d3ac65a.webp)
 
   
 **–** Auteur : Didier Enjary (fr)  
@@ -360,7 +360,7 @@ La liste ci-dessous présente les modèles avec un lien vers une galerie de phot
 
 **Wagon plat**
 
-![](/media/archive/6d9d4f3eba43caf2ef9af38a.jpg)
+![](/media/archive/2006/6d9d4f3eba43caf2ef9af38a.webp)
 
   
 **–** Auteur : Didier Enjary (fr)  
@@ -368,7 +368,7 @@ La liste ci-dessous présente les modèles avec un lien vers une galerie de phot
 
 **Tombereau type EAOS**
 
-![](/media/archive/b8e7df61c590df0a3ba9fbd5.jpg)
+![](/media/archive/2006/b8e7df61c590df0a3ba9fbd5.webp)
 
   
 **–** Auteur : Erik Amzallag (fr)  
@@ -376,7 +376,7 @@ La liste ci-dessous présente les modèles avec un lien vers une galerie de phot
 
 **Porte conteneur DHL**
 
-![](/media/archive/8c80d8f7b45fc3f4c31d0d42.jpg)
+![](/media/archive/2006/8c80d8f7b45fc3f4c31d0d42.webp)
 
   
 **–** Auteur : Paul Maduit (fr)  
@@ -386,7 +386,7 @@ La liste ci-dessous présente les modèles avec un lien vers une galerie de phot
 
 **Voiture Corail Couchettes**
 
-![](/media/archive/d1fcb3e4ad76b0f67863c37f.jpg)
+![](/media/archive/2006/d1fcb3e4ad76b0f67863c37f.webp)
 
   
 **–** Auteur : Alban Nanty (fr)  
@@ -394,7 +394,7 @@ La liste ci-dessous présente les modèles avec un lien vers une galerie de phot
 
 **VB2N Transilien**
 
-![](/media/archive/261ea1aa5d6b5b886960c795.jpg)
+![](/media/archive/2006/261ea1aa5d6b5b886960c795.webp)
 
   
 **–** Auteur : Erik Amzallag (fr)  
@@ -402,7 +402,7 @@ La liste ci-dessous présente les modèles avec un lien vers une galerie de phot
 
 **RIO/RIB Transilien**
 
-![](/media/archive/7076dc18a1574162a4379f25.jpg)
+![](/media/archive/2006/7076dc18a1574162a4379f25.webp)
 
   
 **–** Auteur : Paul Mauduit (fr)  
@@ -410,7 +410,7 @@ La liste ci-dessous présente les modèles avec un lien vers une galerie de phot
 
 **Voiture USI livrée TER**
 
-![](/media/archive/fbd71d571660cc98fdb599cb.jpg)
+![](/media/archive/2006/fbd71d571660cc98fdb599cb.webp)
 
   
 **–** Auteur : Paul Mauduit (fr)  
@@ -420,7 +420,7 @@ La liste ci-dessous présente les modèles avec un lien vers une galerie de phot
 
 **Locomotive Péchot Bourdon de 1888**
 
-![](/media/archive/f1b3a1a8f4ff9bacbeccdb03.jpg)
+![](/media/archive/2006/f1b3a1a8f4ff9bacbeccdb03.webp)
 
   
 **–** Auteur : Paul Mauduit (fr)  
@@ -428,7 +428,7 @@ La liste ci-dessous présente les modèles avec un lien vers une galerie de phot
 
 **Locotracteur Baldwin 50HP de 1917**
 
-![](/media/archive/473786abec0bdc703ec3307a.jpg)
+![](/media/archive/2006/473786abec0bdc703ec3307a.webp)
 
   
 **–** Auteur : Paul Mauduit (fr)  
@@ -436,7 +436,7 @@ La liste ci-dessous présente les modèles avec un lien vers une galerie de phot
 
 **Locotracteur Crochat**
 
-![](/media/archive/fa3f27000918e891e2111ac0.jpg)
+![](/media/archive/2006/fa3f27000918e891e2111ac0.webp)
 
   
 **–** Auteur : Paul Mauduit (fr)  

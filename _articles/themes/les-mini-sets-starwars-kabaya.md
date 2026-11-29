@@ -13,7 +13,7 @@ source_url: "https://www.freelug.org/spip.php?article285"
 
 Ces sets sont au nombre de 3 (c’est donc un set de sets :-))
 
-![](/media/archive/99b26a0f52504efbfd71730d.jpg)
+![](/media/archive/2004/99b26a0f52504efbfd71730d.webp)
 
 **–** Lugnet : [6963,6964,6965](http://guide.lugnet.com/set/?q=6963%2C6964%2C6965&v=a)  
 **–** Peeron : [6963](http://www.peeron.com/inv/sets/6963-1), [6964](http://www.peeron.com/inv/sets/6964-1), [6965](http://www.peeron.com/inv/sets/6965-1)  
@@ -21,7 +21,7 @@ Ces sets sont au nombre de 3 (c’est donc un set de sets :-))
 **–** Nombre de pièces : 6963 = 41, 6963 = 25, 6963 = 32  
 **–** Signe particulier : distribué au japon avec des bonbons Kabaya
 
-![](/media/archive/16f4a49ff79b1bbd2466c0ef.jpg)
+![](/media/archive/2004/16f4a49ff79b1bbd2466c0ef.webp)
 
 **Les bonbons**
 
@@ -33,31 +33,31 @@ Les sets sont emballés dans des jolies boites cartonnées :
 
 -   Le X-wing :
 
-![](/media/archive/34d5aa2b45550d31b1699718.jpg)
+![](/media/archive/2004/34d5aa2b45550d31b1699718.webp)
 
-![](/media/archive/f0cb053a2eafaf5d675f80b7.jpg)
+![](/media/archive/2004/f0cb053a2eafaf5d675f80b7.webp)
 
 -   Le Slave I
 
-![](/media/archive/3459d621c6ba779b128c7420.jpg)
+![](/media/archive/2004/3459d621c6ba779b128c7420.webp)
 
-![](/media/archive/5989458106feef77ae12fb7a.jpg)
+![](/media/archive/2004/5989458106feef77ae12fb7a.webp)
 
 -   Le Tie-Interceptor
 
-![](/media/archive/fbd951af082f11814f7cd069.jpg)
+![](/media/archive/2004/fbd951af082f11814f7cd069.webp)
 
-![](/media/archive/ea3147804f15575ec71aaaf6.jpg)
+![](/media/archive/2004/ea3147804f15575ec71aaaf6.webp)
 
 Une fois n’est pas coutume, je garderai précieusement les boites de ces sets, car ce n’est pas tous les jours que j’ai des boites LEGO® avec une description en japonais :-)
 
 Ces boites contiennent des petits sachets imprimés avec le modèle qu’il contient :
 
-![](/media/archive/68608abe593d50e6f0cf61a6.jpg)
+![](/media/archive/2004/68608abe593d50e6f0cf61a6.webp)
 
-![](/media/archive/ce8979c1148d1bbb5bf187d2.jpg)
+![](/media/archive/2004/ce8979c1148d1bbb5bf187d2.webp)
 
-![](/media/archive/7f5c640ff326b8c30372ff1f.jpg)
+![](/media/archive/2004/7f5c640ff326b8c30372ff1f.webp)
 
 Ces sachets contenant la notice et les pieces. Cela fait un peu poupée russe, mais cela à son charme :-)
 
@@ -69,13 +69,13 @@ Une fois le déballage fait, on peut s’attaquer à la construction, et à la d
 
 ## Le mini X-wing (6963)
 
-![](/media/archive/3523c040e9b8fea3d6a0fb6f.jpg)
+![](/media/archive/2004/3523c040e9b8fea3d6a0fb6f.webp)
 
 Rien de vraiment particulier à dire la dessus. Il est rigoureusement identique à celui du set [4484](http://guide.lugnet.com/set/4484).
 
 ## Le Slave I (6964)
 
-![](/media/archive/9b0b758900cc625cb0dfad28.jpg)
+![](/media/archive/2004/9b0b758900cc625cb0dfad28.webp)
 
 Vous voyez sur la photo ci-dessus, la comparaison du modèle "Kabaya" (à droite) avec le modèle venant du set [4487](http://guide.lugnet.com/set/4487) (à gauche donc).
 
@@ -85,7 +85,7 @@ Ces changements de couleurs sont la seule raison d’avoir ce set, car, hormis c
 
 ## Le mini Tie-Interceptor (6965)
 
-![](/media/archive/929e6eecc8fb83d2dc2e54bf.jpg)
+![](/media/archive/2004/929e6eecc8fb83d2dc2e54bf.webp)
 
 Voila la seule vraie nouveauté de ce triplet de mini modèles StarWars. Il est ici présenté à coté du Tie-Fighter dont il se rapproche le plus. Le principe de construction s’en rapproche beaucoup aussi d’ailleurs. Le cockpit est quasiment identique, à une petite tile imprimée près (regardez sur la photo, la tile au-dessus du cockpit du Tie-Interceptor)
 

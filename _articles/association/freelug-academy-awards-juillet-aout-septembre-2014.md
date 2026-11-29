@@ -29,7 +29,7 @@ source_url: "https://www.freelug.org/spip.php?article1907"
 
 La FAA ou FreeLUG Academy Awards est le nom donné à un groupe de personnes, membres de FreeLUG, en charge d’organiser des concours sous la bannière de l’association. Ce groupe a pour rôle d’imaginer les concours, leurs règlements et d’être jury. Ce groupe est composé actuellement de 11 membres.
 
-![](/media/archive/04daf0d8e7da6d18cb94151d.png)
+![](/media/archive/2014/04daf0d8e7da6d18cb94151d.png)
 
 Cinq concours furent proposés au troisième trimestre 2014. Voici leurs comptes-rendus respectifs.
 
@@ -59,7 +59,7 @@ Votes exprimés : 10
 **–** Stéphane : 9 voix  
 **–** Mickbatto : 1 voix
 
-[![](/media/archive/aa5f9477ee98b7fd4ff26bea.jpg)](https://www.freelug.org/IMG/jpg/02-2.jpg)
+[![](/media/archive/2014/aa5f9477ee98b7fd4ff26bea.webp)](https://www.freelug.org/IMG/jpg/02-2.jpg)
 
 Stéphane remporte donc ce concours et, de ce fait, un lot de 5 LEGO Minifigures®.
 
@@ -71,7 +71,7 @@ Votes exprimés : 10
 **–** Photo 6 : 1 voix  
 **–** Photo 10 : 4 voix
 
-![](/media/archive/3dbbefd1c162e6f68cf3a27c.jpg)
+![](/media/archive/2014/3dbbefd1c162e6f68cf3a27c.webp)
 
 Mickbatto, auteur de la photo 10, remporte donc ce concours et, de ce fait, un lot de 5 LEGO Minifigures®
 
@@ -86,33 +86,33 @@ Nous avons reçu 7 participations pour ce concours.
 
 L’Abribus de Loop :
 
-[![](/media/archive/97bcfdf020c2336607b96ee3.jpg)](https://www.freelug.org/IMG/jpg/abribus_1.jpg)
+[![](/media/archive/2014/97bcfdf020c2336607b96ee3.webp)](https://www.freelug.org/IMG/jpg/abribus_1.jpg)
 
 La station de vélo de Thomas L. :
 
-[![](/media/archive/4f38f87662b713668c9c72f3.jpg)](https://www.freelug.org/IMG/jpg/Station_de_velo_1.jpg)
+[![](/media/archive/2014/4f38f87662b713668c9c72f3.webp)](https://www.freelug.org/IMG/jpg/Station_de_velo_1.jpg)
 
 Le passage à niveau de Soda Maître :
 
-[![](/media/archive/bd042e6dfd3db8a82a540edf.jpg)](https://www.freelug.org/IMG/jpg/grand_passage_a_niveau_1.jpg)
+[![](/media/archive/2014/bd042e6dfd3db8a82a540edf.webp)](https://www.freelug.org/IMG/jpg/grand_passage_a_niveau_1.jpg)
 
 **Le passage à niveau de Soda Maître**
 
 Le lampadaire de JAC :
 
-[![](/media/archive/3bd969acb0f305d16c813dc7.jpg)](https://www.freelug.org/IMG/jpg/Lampadaire_2.jpg)
+[![](/media/archive/2014/3bd969acb0f305d16c813dc7.webp)](https://www.freelug.org/IMG/jpg/Lampadaire_2.jpg)
 
 La poubelle de Denis Ha. :
 
-[![](/media/archive/d3ca8b64c24f4889601f6b6b.jpg)](https://www.freelug.org/IMG/jpg/Poubelle.jpg)
+[![](/media/archive/2014/d3ca8b64c24f4889601f6b6b.webp)](https://www.freelug.org/IMG/jpg/Poubelle.jpg)
 
 La barrière de chantier d’Eric B. :
 
-[![](/media/archive/f791105e51a16b1f7fbc749e.jpg)](https://www.freelug.org/IMG/jpg/Barriere_de_chantier.jpg)
+[![](/media/archive/2014/f791105e51a16b1f7fbc749e.webp)](https://www.freelug.org/IMG/jpg/Barriere_de_chantier.jpg)
 
 Le kiosque de Laurent C. :
 
-[![](/media/archive/b5bae222ef345dbf19646d8c.jpg)](https://www.freelug.org/IMG/jpg/Kiosque_1.jpg)
+[![](/media/archive/2014/b5bae222ef345dbf19646d8c.webp)](https://www.freelug.org/IMG/jpg/Kiosque_1.jpg)
 
 Le jury était composé de :  
 **–** 11 membres de la FAA ne participant pas au concours ;  
@@ -138,11 +138,11 @@ Nous avons reçu deux participations pour ce concours.
 
 Denis Ha. a proposé un Rubik’s Cube :
 
-[![](/media/archive/6d246cdc0429deb249899db0.jpg)](https://www.freelug.org/IMG/jpg/LEGO_-_Rubix_Cube.jpg)
+[![](/media/archive/2014/6d246cdc0429deb249899db0.webp)](https://www.freelug.org/IMG/jpg/LEGO_-_Rubix_Cube.jpg)
 
 Et Scrat1982 (membre FAA) a proposé une église :
 
-[![](/media/archive/ccdebbc8f21e960b3f9c8dfd.jpg)](https://www.freelug.org/IMG/jpg/Concours_Trimestriel_-_Scrat1982_Medium_.jpg)
+[![](/media/archive/2014/ccdebbc8f21e960b3f9c8dfd.webp)](https://www.freelug.org/IMG/jpg/Concours_Trimestriel_-_Scrat1982_Medium_.jpg)
 
 Le jury était composé de :  
 **–** 10 membres de la FAA ne participant pas au concours ;  
@@ -156,7 +156,7 @@ Votes exprimés : 7
 
 Denis Ha. remporte donc ce concours et, de ce fait, un lot de trois sets city.
 
-![](/media/archive/32aefccc11431d556fd7334c.png)
+![](/media/archive/2014/32aefccc11431d556fd7334c.png)
 
 **Concours organisés pour la Rencontre Estivale FreeLUG (REF) :**
 
@@ -178,9 +178,9 @@ Il s’agissait donc d’imaginer ce dicton ou son contraire, sur une vignette 1
 
 Membres du Jury : "JAC", Géraldine, "Jul-boy" et "Bibou"
 
-[![](/media/archive/bee58edafc5858e47973cd71.jpg)](https://www.freelug.org/IMG/jpg/DSC_7026.jpg)
+[![](/media/archive/2014/bee58edafc5858e47973cd71.webp)](https://www.freelug.org/IMG/jpg/DSC_7026.jpg)
 
-[![](/media/archive/ea72b1e9d8d39588e0f898e1.jpg)](https://www.freelug.org/IMG/jpg/DSC_7027.jpg)
+[![](/media/archive/2014/ea72b1e9d8d39588e0f898e1.webp)](https://www.freelug.org/IMG/jpg/DSC_7027.jpg)
 
 2nd concours :
 
@@ -200,15 +200,15 @@ guider, vous deviez construire un phare sur la base d’un thème ayant déjà �
 
 Membres du Jury : Yann , Rémi L., Jean Yves B., Mickael E. et un bulletin sans nom (mais ne participant au concours)
 
-[![](/media/archive/45bb01718123a9d5ac883b88.jpg)](https://www.freelug.org/IMG/jpg/DSC_7006.jpg)
+[![](/media/archive/2014/45bb01718123a9d5ac883b88.webp)](https://www.freelug.org/IMG/jpg/DSC_7006.jpg)
 
-[![](/media/archive/2eb7f013084d6b37c10522ae.jpg)](https://www.freelug.org/IMG/jpg/DSC_7001.jpg)
+[![](/media/archive/2014/2eb7f013084d6b37c10522ae.webp)](https://www.freelug.org/IMG/jpg/DSC_7001.jpg)
 
 L’ensemble des concours était noté sur 3 critères : créativité, esthétisme et complexité de la création. Une échelle de 1 à 10 pts a été utilisée avec 10 pts comme maximum.
 
 Un set a récompensé les deux premiers de chaque concours.
 
-![](/media/archive/7ab16d2ff516f998a9c74dad.png)
+![](/media/archive/2014/7ab16d2ff516f998a9c74dad.png)
 
 _Merci à LEGnOme pour ses photos._
 

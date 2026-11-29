@@ -31,7 +31,7 @@ Rappel des tarifs :
 
 Un grand parking sera mis à disposition des visiteurs à proximité de la salle. Il suffira de suivre le fléchage mis en place à Diemoz et dans les communes environnantes.
 
-![](/media/archive/898bbc24648b2cfe39d818de.png)
+![](/media/archive/2015/898bbc24648b2cfe39d818de.png)
 
 **Attention, il n’y a pas de distributeur d’argent à Diemoz**, et les cartes bleues ne seront pas acceptées par les vendeurs. Pensez à retirer de l’argent avant de venir. Sinon, les distributeurs les plus proches sont à [Heyrieux](https://www.google.fr/maps/place/Heyrieux/@45.6275119,5.0578744,13z/data=!3m1!4b1!4m2!3m1!1s0x47f4d033df0c12a3:0x408ab2ae4be77d0) et [Saint Georges d’Espéranche](https://www.google.fr/maps/place/Saint-Georges-d'Esp%C3%A9ranche/@45.562804,5.088995,13z/data=!3m1!4b1!4m2!3m1!1s0x47f4d6acadf37b5f:0x408ab2ae4be6c00).
 
@@ -41,7 +41,7 @@ Les organisateurs mettent à disposition deux entrées :
 -   Une entrée pour les personnes ayant déjà leurs billets
 -   Une entrée pour les personnes n’ayant pas encore leurs billets
 
-![](/media/archive/1bb5a65a18c5af5368d40eac.jpg)
+![](/media/archive/2015/1bb5a65a18c5af5368d40eac.webp)
 
 **Jusqu’à 100m de file d’attente en 2013**
 
@@ -61,13 +61,13 @@ Sans vous dévoiler tout ce que nous vous réservons voici un petit aperçu des 
 
 **–** Comme en 2013, un grand stand de briques sera à votre disposition. Laissez aller votre imagination et proposez nous vos constructions les plus folles. Chaque soir, un jury récompensera les réalisations les plus remarquables.
 
-[![](/media/archive/b0db6867f78e202bb4f6cbeb.jpg)](https://www.freelug.org/IMG/jpg/P1120547.jpg)
+[![](/media/archive/2015/b0db6867f78e202bb4f6cbeb.webp)](https://www.freelug.org/IMG/jpg/P1120547.jpg)
 
 **Le stand de briques jaunes**
 
 Les lots proposés seront les suivants :
 
-[![](/media/archive/94ca5979104039f1cd2265cc.jpg)](https://www.freelug.org/IMG/jpg/briques.jpg)
+[![](/media/archive/2015/94ca5979104039f1cd2265cc.jpg)](https://www.freelug.org/IMG/jpg/briques.jpg)
 
 **Lots pour les concours de construction Briques**
 
@@ -76,19 +76,19 @@ Les lots proposés seront les suivants :
 **–** Retrouvez les 10 personnages aux couleurs de MOZ.  
 10 minifigurines présentes sur les dioramas des exposants ont revêtu le T-Shirt de MOZ :
 
-[![](/media/archive/48f760badb797185d7d87ccf.jpg)](https://www.freelug.org/IMG/jpg/Les_supporters_de_MOZ.jpg)
+[![](/media/archive/2015/48f760badb797185d7d87ccf.webp)](https://www.freelug.org/IMG/jpg/Les_supporters_de_MOZ.jpg)
 
 **Les supporters de MOZ**
 
 Retrouvez les tous, notez leur emplacement sur le bulletin de participation présent dans le livret pour gagner un des lots suivants :
 
-[![](/media/archive/3604df16a6efa788c103e3ba.jpg)](https://www.freelug.org/IMG/jpg/bonhomme.jpg)
+[![](/media/archive/2015/3604df16a6efa788c103e3ba.jpg)](https://www.freelug.org/IMG/jpg/bonhomme.jpg)
 
 **Lots pour les concours MOZ**
 
 **–** Enfin, des tombolas seront organisées Samedi et Dimanche basées sur le principe des calendriers. Il suffira d’acheter une des dates du calendrier, et les dates tirées au sort pourront repartir avec les lots suivants :
 
-[![](/media/archive/c42d09e8007f4c18d44077b3.jpg)](https://www.freelug.org/IMG/jpg/Tombolas.jpg)
+[![](/media/archive/2015/c42d09e8007f4c18d44077b3.webp)](https://www.freelug.org/IMG/jpg/Tombolas.jpg)
 
 **Lots pour les tombolas**
 
@@ -98,13 +98,13 @@ Retrouvez les tous, notez leur emplacement sur le bulletin de participation pré
 
 Un grand concours a été organisé avec [Samsofy](http://www.samsofy.fr/). Pour participer, il suffisait de réaliser une photo sur le thème « Les bolides » et dans l’esprit de l’artiste.
 
-![](/media/archive/a4aee3451b4d527fb63c438c.jpg)
+![](/media/archive/2015/a4aee3451b4d527fb63c438c.webp)
 
 **Les bolides selon Samsofy**
 
 Les photos des participants seront exposées tout le week-end. Un jury, composé de l’artiste, un membre FreeLUG, un membre du Sou des Ecoles et trois personnes de l’équipe organisatrice sélectionneront les trois plus belles photos de chaque catégorie qui se verront récompensées par un des lots suivants :
 
-[![](/media/archive/4cd765fc0c3979900d090dfe.jpg)](https://www.freelug.org/IMG/jpg/samsofy.jpg)
+[![](/media/archive/2015/4cd765fc0c3979900d090dfe.jpg)](https://www.freelug.org/IMG/jpg/samsofy.jpg)
 
 **Lots pour le concours de Photo avec Samsofy**
 
@@ -116,7 +116,7 @@ Tous les détails du concours sont disponibles [ici](http://freelug.org/spip.php
 Un concours de construction est également organisé avec notre partenaire [Hoth Bricks](http://www.hothbricks.com/) : **Imaginer le véhicule de l’an 3000**. Pas de contrainte ni de limite. Attention, il est évident que le modèle doit être constitué exclusivement de briques LEGO et que votre véhicule doit être une vraie création. Pas de "modification" d’un set existant ou de pompage manifeste de la création d’autrui.  
 **Pour participer** : Il vous faudra apporter votre création le dimanche 13 septembre avant 11h00 sur le lieu de l’exposition. Tous les modèles participants seront exposés et un jury désignera les gagnants de ce concours dont la dotation, motivante, se trouve ci-dessous :
 
-[![](/media/archive/2b6dee13199207af68896d47.jpg)](https://www.freelug.org/IMG/jpg/hothbricks.jpg)
+[![](/media/archive/2015/2b6dee13199207af68896d47.webp)](https://www.freelug.org/IMG/jpg/hothbricks.jpg)
 
 **Lots pour le concours de construction avec Hoth Bricks**
 
@@ -129,13 +129,13 @@ Le parcours sera à disposition tout le week-end, et il vous sera possible de fa
 
 Sans vous dévoiler toutes les subtilités du parcours surprise, voici les principaux éléments qui vous permettront de réaliser votre Buggy :
 
-[![](/media/archive/295da60cd699abe30add2fe5.jpg)](https://www.freelug.org/IMG/jpg/trace.jpg)
+[![](/media/archive/2015/295da60cd699abe30add2fe5.webp)](https://www.freelug.org/IMG/jpg/trace.jpg)
 
 **Tracé du parcours**
 
 Les lots suivants sont à gagner :
 
-[![](/media/archive/c1b03c3682bc3cc83b0ad9fe.jpg)](https://www.freelug.org/IMG/jpg/buggy.jpg)
+[![](/media/archive/2015/c1b03c3682bc3cc83b0ad9fe.webp)](https://www.freelug.org/IMG/jpg/buggy.jpg)
 
 **Lots pour le concours de Buggy**
 
@@ -145,7 +145,7 @@ Plus de détails disponibles [ici](http://www.freelug.org/spip.php?article2081).
 
 Nous vous proposons de créer et amener à Diemoz un véhicule dans la lignée des véhicules proposés par LEGO dans la gamme [Speed Champions](http://shop.lego.com/fr-FR/Speed-Champions-ParTheme?bcBack=yes). Le véhicule devra respecter le gabarit et l’esprit de la gamme. Les véhicules des participants seront intégrés au diorama de la LGV dès Samedi 10h00. Un jury délibèrera le Dimanche en début d’après midi pour récompenser les 3 vainqueurs par un des lots suivants.
 
-[![](/media/archive/104df641f6fd87fb8716a24d.jpg)](https://www.freelug.org/IMG/jpg/afol.jpg)
+[![](/media/archive/2015/104df641f6fd87fb8716a24d.webp)](https://www.freelug.org/IMG/jpg/afol.jpg)
 
 **Lots pour le concours de construction Speed Champions**
 

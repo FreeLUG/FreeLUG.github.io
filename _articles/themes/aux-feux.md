@@ -21,7 +21,7 @@ Prenons les problèmes dans l’ordre !
 
 Pour un feu tricolore, il y a... 3 couleurs :-) ; du rouge, du vert et du orange. On a donc le choix de prendre trois leds de couleur différente ou des leds RVB pouvant faire 16 millions de couleurs différentes.
 
-[![](/media/archive/c998f0907b0fa7b94521233c.jpg)](https://www.freelug.org/IMG/jpg/led_5mm_2types.jpg)
+[![](/media/archive/2020/c998f0907b0fa7b94521233c.webp)](https://www.freelug.org/IMG/jpg/led_5mm_2types.jpg)
 
 Du type de leds choisi va dépendre la commande à mettre en place. Ce choix est donc important car le design du feu peut être assez impacté.
 
@@ -35,7 +35,7 @@ Pour les leds RVB il y a de nouveau un choix à faire. En effet le web regorge d
 
 -   Les leds dites "adressables" : La valeur de l’intensité lumineuse de chaque couleur, pour chaque led, est envoyée sur un fil. L’information circule de led en led sous forme "série". Le programme de commande est un peu plus compliqué mais le câblage est beaucoup plus simple car il n’utilise que 3 fils : 1 fil de 5V pour l’alimentation, 1 fil de masse et 1 fil d’adresse pour choisir la couleur !
 
-![](/media/archive/ca259a4864b9e9f6924c7f39.jpg)
+![](/media/archive/2020/ca259a4864b9e9f6924c7f39.webp)
 
 Schéma de câblage des leds adressables
 
@@ -45,13 +45,13 @@ Vous avez deviné c’est ce type de leds que j’ai utilisé !
 
 Ces leds existent en version CMS, 5mm et 8mm. On oublie le 8mm car ces leds sont trop grosses. Avec les autres j’ai fait trois essais et j’ai vite abandonné la version CMS (celle de gauche) car vraiment délicate à réaliser. Les deux autres câblages sont identiques avec une version "free" (à droite) et une version circuit imprimé (au milieu). C’est cette dernière version légèrement modifiée qui servira pour la version finale du feu.
 
-![](/media/archive/26b6c516147b5ce5ca360229.jpg)
+![](/media/archive/2020/26b6c516147b5ce5ca360229.webp)
 
 Câblages des leds
 
 Pour le design, c’est très subjectif selon les personnes. Voici quelques premiers essais :
 
-[![](/media/archive/aaa13becfef931124b68e3dc.jpg)](https://www.freelug.org/IMG/jpg/refuok.jpg)
+[![](/media/archive/2020/aaa13becfef931124b68e3dc.webp)](https://www.freelug.org/IMG/jpg/refuok.jpg)
 
 Quelques différentes versions des feux
 
@@ -66,13 +66,13 @@ Ils ont tous été rejetés pour différentes raisons. En vrac :
 -   fixation tête-support pas assez solide ;
 -   et j’en oublie forcement...
 
-[![](/media/archive/d4669e8ff2af2dcd7ff8c271.jpg)](https://www.freelug.org/IMG/jpg/refu01.jpg)
+[![](/media/archive/2020/d4669e8ff2af2dcd7ff8c271.webp)](https://www.freelug.org/IMG/jpg/refu01.jpg)
 
 ## La version retenue
 
 Après tous ces essais, et bien d’autres, j’ai retenu la version ci-dessous pour mes feux.
 
-[![](/media/archive/d7f186e8ead53b1379f96a9f.jpg)](https://www.freelug.org/IMG/jpg/rendu01.jpg)
+[![](/media/archive/2020/d7f186e8ead53b1379f96a9f.webp)](https://www.freelug.org/IMG/jpg/rendu01.jpg)
 
 Coté fonctionnel : Leds 5mm ; Mini circuit imprimé pour l’alimentation et la mise en série des datas ; Taille de l’ensemble assez modeste (taille d’une plate 1\*3 et c’est important pour la suite).
 
@@ -81,17 +81,17 @@ Coté design : Profondeur de la tête du feu équivalente à 1 brique ; Hauteu
 Pour l’avant du feu j’ai utilisé exactement la même technique que pour le feu de signalisation pour train.  
 J’ai pris une [brique 2\*4 sans renfort latéraux](https://www.bricklink.com/v2/catalog/catalogitem.page?P=3001old#T=C&C=5) afin d’avoir un rendu final meilleur. J’ai coupé le tour à l’aide d’un cutter en me guidant avec le même assemblage qu’en 2006 (je l’ai refait... je n’avais pas gardé l’ancien :-) ). Après le perçage des tubes à 5mm, je les ai biseautés "à l’instinct" et le tour était joué !
 
-![](/media/archive/793159eb1bd1afec9ec55269.jpg)
+![](/media/archive/2020/793159eb1bd1afec9ec55269.webp)
 
 Les leds rentrent maintenant parfaitement dans les tubes qui servent de support.
 
 Pour gagner l’épaisseur du circuit imprimé, j’ai coupé l’intérieur d’une [plate 2\*4 Technic](https://www.bricklink.com/v2/catalog/catalogitem.page?P=3709b#T=C) en me guidant avec une plate 1\*3 (la taille de mon circuit imprimé vous vous souvenez ?)
 
-[![](/media/archive/a213b752a48111bca04e35ac.jpg)](https://www.freelug.org/IMG/jpg/decoupe03.jpg)
+[![](/media/archive/2020/a213b752a48111bca04e35ac.webp)](https://www.freelug.org/IMG/jpg/decoupe03.jpg)
 
 Pour la fixation avec le support j’ai utilisé une [machine à laver](https://www.freelug.org/IMG/pdf/DicoFranglaisAFOL.pdf) et une [Plate, Modified 2 x 2 with Groove and 1 Stud in Center](https://www.bricklink.com/v2/catalog/catalogitem.page?P=87580#T=C) percée au centre du tenon pour faire passer le fils.
 
-[![](/media/archive/97b5953d27b5f1ef949eee63.jpg)](https://www.freelug.org/IMG/jpg/tete02.jpg)
+[![](/media/archive/2020/97b5953d27b5f1ef949eee63.webp)](https://www.freelug.org/IMG/jpg/tete02.jpg)
 
 Une fois l’assemblage terminé, il reste à allumer les leds de la bonne couleur et dans le bon ordre.
 
@@ -99,11 +99,11 @@ Une fois l’assemblage terminé, il reste à allumer les leds de la bonne coule
 
 Pour réaliser l’adressage des leds correctement, j’ai utilisé un microcontrôleur Arduino Uno pour faire la mise au point du programme et j’ai ensuite miniaturisé le tout avec un Attiny 85 (il reste encore un peu du boulot mais le confinement actuel ne me permet pas l’accès à certaines machines :-( )
 
-[![](/media/archive/c2be0477ac6f6fc4974637aa.jpg)](https://www.freelug.org/IMG/jpg/arduino01.jpg)
+[![](/media/archive/2020/c2be0477ac6f6fc4974637aa.webp)](https://www.freelug.org/IMG/jpg/arduino01.jpg)
 
 platine de prototypage arduino UNO
 
-[![](/media/archive/8f0a894de00ebfda0cd8c71b.jpg)](https://www.freelug.org/IMG/jpg/ci02.jpg)
+[![](/media/archive/2020/8f0a894de00ebfda0cd8c71b.webp)](https://www.freelug.org/IMG/jpg/ci02.jpg)
 
 En programmant j’étais accompagné par ma fille aînée qui s’entraînait au code sur l’ordinateur à coté du mien et elle ne se gêne pas pour me faire une réflexion quand je lui demande son avis, je cite :  
 \- « Mais papa ! Les feux ! Au carrefour ! Ils peuvent avoir 2 modes de fonctionnements. Soit normal soit orange clignotant ! »  
@@ -115,21 +115,19 @@ Et me voila à modifier mon programme, ajouter un bouton pour passer d’un mode
 
 Lorsque tout est validé on passe à la phase de mise en place. J’ai mes 4 feux, il faut juste réaliser un carrefour (en [snot](https://www.freelug.org/IMG/pdf/DicoFranglaisAFOL.pdf) c’est plus joli)
 
-[![](/media/archive/55cf3bb2f03460881b05882c.jpg)](https://www.freelug.org/IMG/jpg/carefour01.jpg)
+[![](/media/archive/2020/55cf3bb2f03460881b05882c.webp)](https://www.freelug.org/IMG/jpg/carefour01.jpg)
 
-[![](/media/archive/5417d8cb4bfda7f56eb4ea21.jpg)](https://www.freelug.org/IMG/jpg/carefour02.jpg)
+[![](/media/archive/2020/5417d8cb4bfda7f56eb4ea21.webp)](https://www.freelug.org/IMG/jpg/carefour02.jpg)
 
 et le résultat final !
 
-[![](/media/archive/e6d70c179786b32c81c1e54f.jpg)](https://www.freelug.org/IMG/jpg/final01.jpg)
+[![](/media/archive/2020/e6d70c179786b32c81c1e54f.webp)](https://www.freelug.org/IMG/jpg/final01.jpg)
 
-[![](/media/archive/e5891a9dce095a93ff4909e8.jpg)](https://www.freelug.org/IMG/jpg/final02.jpg)
+[![](/media/archive/2020/e5891a9dce095a93ff4909e8.webp)](https://www.freelug.org/IMG/jpg/final02.jpg)
 
-[![](/media/archive/f3f2bc750ddfcd50b6f6e041.jpg)](https://www.freelug.org/IMG/jpg/final03.jpg)
+[![](/media/archive/2020/f3f2bc750ddfcd50b6f6e041.webp)](https://www.freelug.org/IMG/jpg/final03.jpg)
 
 Pour finir rien de mieux qu’un petit film pour vraiment apprécier le résultat.
-
-Video Player
 
 [Vidéo de la publication d’origine](https://www.freelug.org/IMG/mp4/feux.mp4)
 

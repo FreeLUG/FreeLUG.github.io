@@ -16,13 +16,13 @@ Et une fois n’est pas coutume, je vais commencer cet article par remercier tou
 
 Je voudrais aussi remercier toutes les personnes qui sont venues nous voir, Didier, Jérôme, Emmanuel et d’autres venant d’assez loin pour nous voir, et avec qui nous avons largement eu le temps de discuter briques...
 
-![](/media/archive/98ccf1ef09220e05adfc53af.jpg)
+![](/media/archive/2007/98ccf1ef09220e05adfc53af.webp)
 
 **La fine équipe**
 
 Notre table était donc installée en deux parties : **les anciens modèles et un réseau moc.**
 
-![](/media/archive/873778d9d0134d5706edfeb4.jpg)
+![](/media/archive/2007/873778d9d0134d5706edfeb4.webp)
 
 **La table**
 
@@ -32,7 +32,7 @@ Le réseau était constitué de quelques modules déjà vus pour la plupart. Il 
 
 Le matériel roulant était constitué des trois motrices BB7200, BB15000 et pour sa première sortie la CC72000, tirant soit des wagons porte-containers, soit les voitures Corail d’Alban Nanty. Une remarque à ce sujet, les transformateurs 9v LEGO sont vraiment trop faibles pour tirer des trains en 8 tenons de large. Avis aux futurs exposant !! :)
 
-![](/media/archive/8e0be39133f8c72857a2f1a8.jpg)
+![](/media/archive/2007/8e0be39133f8c72857a2f1a8.webp)
 
 **CC72000 & wagons Corail**
 

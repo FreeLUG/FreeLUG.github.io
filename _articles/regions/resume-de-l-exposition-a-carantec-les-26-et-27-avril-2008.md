@@ -18,7 +18,7 @@ Cette manifestation mettait en évidence nos maquettes traditionnelles et en LEG
 Elle permettait aussi de rappeler au public qu’un salon se tiendra prochainement à Morlaix (17 et 18 mai 2008).  
 Pour ma part, et ce n’est pas une surprise, le bouche à oreille a fonctionné pour voir mes modèles au milieu des maquettes.
 
-![](/media/archive/98d8d35a93837c576f9e6e3e.jpg)
+![](/media/archive/2008/98d8d35a93837c576f9e6e3e.webp)
 
 Certains enfants avaient carrément demandé à leurs parents d’acheter mes bateaux : NEIN, NON, NO, NIET...
 

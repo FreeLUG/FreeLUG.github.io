@@ -54,11 +54,11 @@ L’écartement des rails de la voie LEGO est plus grand que celui des moteurs e
 
 **Longueur**
 
-![](/media/archive/a84f7f0169814e2bef7f54d1.jpg)
+![](/media/archive/2013/a84f7f0169814e2bef7f54d1.webp)
 
 Les premières tentatives à grande vitesse ont été faites sur des lignes droites de 13 mètres puis de 19 mètres de long et la conclusion était évidente. Plus vous allez vite, plus la ligne devait être longue. Aujourd’hui, la ligne à grande vitesse est de 30 mètres de long (sans les courbes), mais est encore trop courte : l’utilisation d’une rampe pour obtenir l’aide de la gravité pour ralentir le train avant de la courbe ou de l’accélérer dans la ligne d’entrée, est très utile .
 
-![](/media/archive/0242407a5cd7ebf626551868.jpg)
+![](/media/archive/2013/0242407a5cd7ebf626551868.webp)
 
 **Joint et éclisses**
 
@@ -69,7 +69,7 @@ Les rails droits LEGO sont de 12,8 cm de long. En conséquence, le train rencont
 La courbe de la ligne à grande vitesse n’a pas seulement un grand rayon (1,5 m), mais elle dispose également d’un dévers (maximum 13 °). Comme dans le monde réel, une clotoïde est utilisée comme courbe de transition de voie dans le but de limiter les conséquences de l’accélération centrifuge  
 [Trains et virages](http://www.freelug.org/spip.php?article1041)
 
-![](/media/archive/7fc98081aa4cdaba124cca6c.jpg)
+![](/media/archive/2012/7fc98081aa4cdaba124cca6c.webp)
 
 **L’alimentation électrique**
 
@@ -79,7 +79,7 @@ La ligne à grande vitesse est alimenté par une alimentation sur mesure offrant
 
 Maintenant, vous avez juste à faire rouler vos trains. Un ordinateur avec son logiciel ad hoc fait maison et un couple de capteurs optiques permettent d’afficher des statistiques sur la vitesse du train (jusqu’à 30 km / h) en direct pour le public pendant les événements.
 
-![](/media/archive/2c333c3cfbad1e85b11fd275.jpg)
+![](/media/archive/2013/2c333c3cfbad1e85b11fd275.webp)
 
 **conclusion**
 
