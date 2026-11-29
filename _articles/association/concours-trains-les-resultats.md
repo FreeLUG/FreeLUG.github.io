@@ -40,7 +40,7 @@ Au vu du nombre de participations, le GFC a décidé de récompenser les 2 premi
 
 [![](/media/archive/2020/cb523b1529e258506c9df2e4.webp)](https://www.freelug.org/IMG/jpg/jt05-2.jpg)
 
-[Vidéo de la publication d’origine](https://www.freelug.org/IMG/mp4/jt-video.mp4)
+[Voir la vidéo (MP4)](/media/video/jt-video.mp4)
 
 **2\. Stéphane B. - Train pompier**
 
@@ -54,7 +54,7 @@ Au vu du nombre de participations, le GFC a décidé de récompenser les 2 premi
 
 [![](/media/archive/2020/a0378901e18b1dbbe4d89cbc.webp)](https://www.freelug.org/IMG/jpg/sb05.jpg)
 
-[Vidéo de la publication d’origine](https://www.freelug.org/IMG/mp4/sb-video.mp4)
+[Voir la vidéo (MP4)](/media/video/sb-video.mp4)
 
 **3\. Yoann G. - Train Noir & Jaune**
 
@@ -68,7 +68,7 @@ Au vu du nombre de participations, le GFC a décidé de récompenser les 2 premi
 
 [![](/media/archive/2020/9c2027c365b697005c7ab32f.webp)](https://www.freelug.org/IMG/jpg/yg05.jpg)
 
-[Vidéo de la publication d’origine](https://www.freelug.org/IMG/mp4/yg-video.mp4)
+[Voir la vidéo (MP4)](/media/video/yg-video.mp4)
 
 **4\. Frank S. - Du Brisquet,** un hommage à la 031-130T conçue par Gaston du Bousquet. Livrée maison vaguement, mais alors très vaguement, inspirée par une livrée EST.
 
@@ -82,7 +82,7 @@ Au vu du nombre de participations, le GFC a décidé de récompenser les 2 premi
 
 [![](/media/archive/2020/aa1ee689872cc9737c05e156.webp)](https://www.freelug.org/IMG/jpg/fs05.jpg)
 
-[Vidéo de la publication d’origine](https://www.freelug.org/IMG/mp4/fs-video.mp4)
+[Voir la vidéo (MP4)](/media/video/fs-video.mp4)
 
 **5\. Caty et Pierre (Ecrou Papillon) - Projet refusé : "Yellow Train"**  
 Ensemble composé d’une locomotive avec compartiment voyageurs suivie de son wagon voyageurs. Les plate round 2x2 red représentent des fenêtres rondes et étanches. Ce MOC est d’inspiration psychédélique mais il ne faut pas fumer des substances illicites pour l’apprécier.
@@ -97,7 +97,7 @@ Ensemble composé d’une locomotive avec compartiment voyageurs suivie de son w
 
 [![](/media/archive/2020/ba8e86b241dea24399faff41.webp)](https://www.freelug.org/IMG/jpg/cp05.jpg)
 
-[Vidéo de la publication d’origine](https://www.freelug.org/IMG/mp4/cp-video.mp4)
+[Voir la vidéo (MP4)](/media/video/cp-video.mp4)
 
 **6\. Rémi L. - Santa Fé Friends** sur la base du Ice Passenger de 2006. Il rend hommage au Santa Fé et au Metro Liner, anciens trains officiel de la gamme Lego. Les toits des wagons sont amovibles, les portes s’ouvrent.
 
@@ -111,7 +111,7 @@ Ensemble composé d’une locomotive avec compartiment voyageurs suivie de son w
 
 [![](/media/archive/2020/fbd0eb14e4544108aa72a64d.webp)](https://www.freelug.org/IMG/jpg/rl05-2.jpg)
 
-[Vidéo de la publication d’origine](https://www.freelug.org/IMG/mp4/rl-video.mp4)
+[Voir la vidéo (MP4)](/media/video/rl-video.mp4)
 
 **7\. Nicolas C. - Petit train rouge avec ses deux wagons**
 
@@ -125,7 +125,7 @@ Ensemble composé d’une locomotive avec compartiment voyageurs suivie de son w
 
 [![](/media/archive/2020/9731f3c725d9427078ddce01.webp)](https://www.freelug.org/IMG/jpg/nc05.jpg)
 
-[Vidéo de la publication d’origine](https://www.freelug.org/IMG/mp4/nc-video.mp4)
+[Voir la vidéo (MP4)](/media/video/nc-video.mp4)
 
 **8\. Nicolas G. - Train Space Police équipé d’un moteur 4,5V**
 
@@ -139,7 +139,7 @@ Ensemble composé d’une locomotive avec compartiment voyageurs suivie de son w
 
 [![](/media/archive/2020/588450ff96ad2b9f4a24d716.webp)](https://www.freelug.org/IMG/jpg/ng05-2.jpg)
 
-[Vidéo de la publication d’origine](https://www.freelug.org/IMG/mp4/ng-video.mp4)
+[Voir la vidéo (MP4)](/media/video/ng-video.mp4)
 
 **9\. Emmanuel B. - Locomotive électrique Marron avec Wagon "combi".**
 
@@ -159,7 +159,7 @@ les bissels sont doublement articulés pour bien fonctionner dans les virages et
 
 [![](/media/archive/2020/939b7ec9be0ac92eb78450fd.webp)](https://www.freelug.org/IMG/jpg/eb05.jpg)
 
-[Vidéo de la publication d’origine](https://www.freelug.org/IMG/mp4/eb-video.mp4)
+[Voir la vidéo (MP4)](/media/video/eb-video.mp4)
 
 **Les heureux gagnants de ce concours sont :  
 1\. Emmanuel B. - Locomotive électrique Marron avec Wagon "combi"** qui remporte les sets LEGO 7848 : Toys’r’us Truck et le set LEGO City People Pack 60134 : Fun in the Park.  

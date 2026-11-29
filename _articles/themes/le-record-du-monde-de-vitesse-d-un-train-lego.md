@@ -25,11 +25,11 @@ Xavier avait construit un TGV, alors pour cette exposition, on fait une ligne dr
 
 On en parle...
 
-[Vidéo de la publication d’origine](https://www.freelug.org/IMG/avi/xavier_tgv_claix2005_01.avi)
+[Voir la vidéo (MP4)](/media/video/xavier_tgv_claix2005_01.mp4)
 
 **TGV Xavier -a**
 
-[Vidéo de la publication d’origine](https://www.freelug.org/IMG/avi/xavier_tgv_claix2005_02.avi)
+[Voir la vidéo (MP4)](/media/video/xavier_tgv_claix2005_02.mp4)
 
 **TGV Xavier - b**
 

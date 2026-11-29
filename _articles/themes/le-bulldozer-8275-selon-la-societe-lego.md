@@ -125,7 +125,7 @@ Ca faisait bien longtemps que la société LEGO ne nous avait pas proposés un m
 
 Une petite vidéo commentée :
 
-[Vidéo de la publication d’origine](https://www.freelug.org/IMG/mov/technicbulldozer.mov)
+[Voir la vidéo (MP4)](/media/video/technicbulldozer.mp4)
 
 **Vidéo commentée (QuickTime 6,5 Mo)**
 
