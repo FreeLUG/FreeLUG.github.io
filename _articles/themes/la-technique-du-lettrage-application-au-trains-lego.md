@@ -291,7 +291,7 @@ et des remerciements plus particuliers à tous les AFOLs [^2-12] cités dans ce
 
 N’hésitez pas à répondre à cet article si vous souhaitez faire partager une réalisation sur le thème du lettrage.
 
-[^2-1]: Didier Enjary, [Trains LEGO® et motifs de décoration : Les motifs diagonaux](http://www.freelug.org/article.php3?id_article=390)
+[^2-1]: Didier Enjary, [Trains LEGO® et motifs de décoration : Les motifs diagonaux](/articles/trains-lego-et-motifs-de-decoration-les-motifs-diagonaux/)
 
 [^2-2]: Jason Railton,[Advanced SNOT](http://www.brickish.org/bi/bi4.PDF), _The Brick Issue #4_, Christmas 2003
 

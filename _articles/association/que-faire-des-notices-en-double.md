@@ -1,7 +1,7 @@
 ---
 title: "Que faire des notices en double ?"
 permalink: "/articles/que-faire-des-notices-en-double/"
-section: "/association/troc/"
+section: "/association/divers/"
 published_at: "2010-01-18T18:32:32Z"
 authors: [ "Frédéric VEUILLOTTE", "Jac" ]
 description: "Un bon moyen pour augmenter son stock de briques, est de fouiner

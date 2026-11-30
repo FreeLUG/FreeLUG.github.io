@@ -10,4 +10,6 @@ source_url: https://freelug.org/spip.php?rubrique4
 
 Informations sur l’association.
 
+Pour rejoindre FreeLUG, consultez [Comment adhérer à l’association FreeLUG](/articles/comment-adherer-a-l-association-freelug/).
+
 L’import des rubriques et articles historiques est en cours.

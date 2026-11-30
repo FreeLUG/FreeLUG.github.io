@@ -203,6 +203,12 @@ rubriques**. Conserver les adresses après publication : elles servent égalemen
 aux relations entre les contenus. Avant de supprimer une rubrique, déplacer
 ses articles et ses sous-rubriques et retirer son éventuel lien de navigation.
 
+Une rubrique sans article daté de 2026, dans son contenu ou celui de ses
+sous-rubriques à tous les niveaux, affiche un avertissement historique sous
+sa présentation. Ce contrôle utilise `published_at` et les relations **Rubrique
+parente**, sans modifier les dates des publications. Le contrôle des vignettes
+vérifie aussi la présence et l’emplacement de cet avertissement.
+
 Les champs historiques sont en lecture seule et restent vides pour les nouveaux
 contenus. Les gabarits HTML dans [_layouts](_layouts/) sont réservés à la mise
 en page, pas à la rédaction.

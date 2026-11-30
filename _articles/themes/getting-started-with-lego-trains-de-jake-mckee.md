@@ -21,9 +21,9 @@ Après une premier "feuilletage", on découvre une grande richesse d’illustrat
 
 Le livre se scinde en deux parties
 
-La première laissera malheureusement les [AFOLs](http://www.freelug.org/article.php3?id_article=128) sur leur faim (descriptions des pièces utiles, des sets officiels). Cette première partie est heureusement aussi la plus courte.
+La première laissera malheureusement les [AFOLs](/articles/liste-d-acronymes/) sur leur faim (descriptions des pièces utiles, des sets officiels). Cette première partie est heureusement aussi la plus courte.
 
-La seconde partie présente trois modèles non officiels ([MOCs](http://www.freelug.org/article.php3?id_article=128)) à travers des notices de montage détaillées mais comportant de nombreuses erreurs (qui toutefois ne sont pas rédhibitoires pour le montage des modèles). C’est assez déçevant.
+La seconde partie présente trois modèles non officiels ([MOCs](/articles/liste-d-acronymes/)) à travers des notices de montage détaillées mais comportant de nombreuses erreurs (qui toutefois ne sont pas rédhibitoires pour le montage des modèles). C’est assez déçevant.
 
 Cette seconde partie est aussi parsemée d’interviews (James Mathis, Steve Barile) et d’astuces : montage SNOT, montages avec le jumper plate, stickers...
 

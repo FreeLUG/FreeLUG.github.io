@@ -15,7 +15,7 @@ source_id: 424
 source_url: "https://www.freelug.org/spip.php?article424"
 ---
 
-Le DCC permet la commande indépendante de plusieurs moteurs en utilisant la même ligne électrique. C’est employé le plus souvent par les modélistes pour piloter les trains sur un réseau. [Pour en savoir plus](http://benoit.bouchez.free.fr/digitrain4.htm). La motorisation des aiguillages 9V Lego a donné lieu déjà a beaucoup de propositions techniques. [Pour en savoir plus](http://www.freelug.org/article.php3?id_article=175). Le pionnier de cette application pour le Lego est [Mark Riley](http://news.lugnet.com/trains/?n=23465), mais la solution que je propose évite toute modification des coûteux aiguillages 9V Lego.
+Le DCC permet la commande indépendante de plusieurs moteurs en utilisant la même ligne électrique. C’est employé le plus souvent par les modélistes pour piloter les trains sur un réseau. [Pour en savoir plus](http://benoit.bouchez.free.fr/digitrain4.htm). La motorisation des aiguillages 9V Lego a donné lieu déjà a beaucoup de propositions techniques. [Pour en savoir plus](/articles/automatiser-les-aiguillages-9v/). Le pionnier de cette application pour le Lego est [Mark Riley](http://news.lugnet.com/trains/?n=23465), mais la solution que je propose évite toute modification des coûteux aiguillages 9V Lego.
 
 La solution proposée ici vise surtout à permettre l’utilisation d’un module DCC pour commander un moteur fixe quequepart le long de la voie ferrée. L’utilisation la plus immédiate est la commande d’un moteur d’aiguillage, mais on peut imaginer commander l’animation de beaucoup de choses telles qu’un manège, un éclairage public, un chantier BTP, etc... selon votre imagination.
 

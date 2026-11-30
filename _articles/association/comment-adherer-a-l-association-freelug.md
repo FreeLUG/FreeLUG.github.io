@@ -9,6 +9,7 @@ authors: [ "Erik \"brickerik\" Amzallag", "Jean-Louis \"JLB\" Bergamo", "Laurent
 description: "Faire partie de l’association FreeLUG vous intéresse ? Voici la
   manière de nous rejoindre officiellement."
 section: "/association/adhesion/"
+archive_notice: false
 ---
 
 Faire partie de l’association FreeLUG vous intéresse ? Voici la manière de nous rejoindre officiellement.

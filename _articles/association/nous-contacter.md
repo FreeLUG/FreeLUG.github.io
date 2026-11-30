@@ -3,7 +3,7 @@ title: "Nous contacter"
 permalink: "/articles/nous-contacter/"
 section: "/association/"
 published_at: "2026-11-28T15:11:49Z"
-authors: [ "Jean-Louis \"JLB\" Bergamo" ]
+authors: [ "Jean-Louis \"JLB\" Bergamo", "Laurent Ellerbach" ]
 description: "Adresses pour contacter l’association FreeLUG."
 source_id: 10
 source_url: "https://www.freelug.org/spip.php?article10"

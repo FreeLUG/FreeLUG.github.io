@@ -212,7 +212,7 @@ Année : 1984
 Réf # : [8779](http://guide.lugnet.com/set/8779)  
 Année : 2004
 
-Ces deux sets sont-ils comparables ? Les deux mettent pourtant en scène une joute médiévale. Le set [8779](http://guide.lugnet.com/set/8779) offre bien sûr plus de jouabilité (pour les enfants) avec les “lanceurs” de chevaux. On remarque ici aussi l’usage disproportionné de [metapièces](http://www.freelug.org/article.php3?id_article=271&recalcul=oui) et aussi de carton. Le thème [Knights’ Kingdom II™](http://guide.lugnet.com/set/?qc=lego/system/castle/knightskingdomii) est en quelque sorte un curieux mélange des thèmes [Espace classique](http://guide.lugnet.com/set/?qc=lego/system/space) et [Moyen Age classique](http://guide.lugnet.com/set/?qc=lego/system/castle) (avec [dernierement](http://www.freelug.org/article.php3?id_article=248) un soupçon de [Bionicle™](http://guide.lugnet.com/set/?qc=lego/technic/bionicle)).
+Ces deux sets sont-ils comparables ? Les deux mettent pourtant en scène une joute médiévale. Le set [8779](http://guide.lugnet.com/set/8779) offre bien sûr plus de jouabilité (pour les enfants) avec les “lanceurs” de chevaux. On remarque ici aussi l’usage disproportionné de [metapièces](/articles/les-metapieces/) et aussi de carton. Le thème [Knights’ Kingdom II™](http://guide.lugnet.com/set/?qc=lego/system/castle/knightskingdomii) est en quelque sorte un curieux mélange des thèmes [Espace classique](http://guide.lugnet.com/set/?qc=lego/system/space) et [Moyen Age classique](http://guide.lugnet.com/set/?qc=lego/system/castle) (avec [dernierement](/articles/nouveautes-knights-kindom/) un soupçon de [Bionicle™](http://guide.lugnet.com/set/?qc=lego/technic/bionicle)).
 
 ## Thème Espace Classique :
 

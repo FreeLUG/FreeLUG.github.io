@@ -25,7 +25,7 @@ Tous, oui, mais... **_ne sont invités que ceux et celles amenant un module_** (
 
 ## Grand Bidule à Balles
 
-Les spécifications du GBB se trouvent **[ici](http://www.freelug.org/article.php3?id_article=362)**.  
+Les spécifications du GBB se trouvent **[ici](/articles/le-grand-bidule-a-balles/)**.  
 Pour mémoire, les points les plus importants à respecter sont (dans l’ordre) :  
 **–** La taille du godet d’entrée (10 briques x 10 briques x 10 briques)  
 **–** La sortie, qui doit pouvoir verser dans le panier d’entrée du module suivant  

@@ -9,7 +9,7 @@ authors: [ "Erik \"brickerik\" Amzallag" ]
 description: "Ce programme permet de générer une page html contenant la liste
   des pièces et des sets Lego que vous recherchez ou que vous proposez. Au sein
   de l’interface, vous saisissez la référence LDraw de la pi"
-section: "/association/troc/"
+section: "/association/divers/"
 ---
 
 Ce programme permet de générer une page html contenant la liste des pièces et des sets Lego que vous recherchez ou que vous proposez.  
@@ -17,7 +17,7 @@ Au sein de l’interface, vous saisissez la référence LDraw de la pièce que v
 
 Il y a également la possibilité de préciser d’autres recherches ou propositions.
 
-La page de recherche ainsi générée peut être placée par les membres sur le site [FreeLUG](/) dans la rubrique [Troc](/association/troc/).
+La page de recherche ainsi générée pouvait être placée par les membres sur le site [FreeLUG](/) dans l’ancienne rubrique Troc, dont les articles sont désormais classés dans [Divers](/association/divers/).
 
 **–** Résolution minimum : 640x480  
 **–** Pour Windows 9x et plus  

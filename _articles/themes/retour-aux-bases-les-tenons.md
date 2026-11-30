@@ -12,9 +12,9 @@ source_url: "https://www.freelug.org/spip.php?article358"
 
 Les tenons sont parties intégrantes des pièces LEGO® : au-delà de leur fonction comment peut-on s’en servir (ou pas).
 
-Nous avons déjà parlé des tenons dans l’article sur les [éléments de liaison](http://www.freelug.org/article.php3?id_article=279)
+Nous avons déjà parlé des tenons dans l’article sur les [éléments de liaison](/articles/etude-de-piece-5-elements-de-liaisons-entre-pieces-lego/)
 
-Mais au-delà de leur utilité fonctionnelle (le montage) que nous avions alors évoquée, ils jouent un rôle dans l’esthétique des maquettes réalisées. Le rôle esthétique peut être apprécié et être mis en avant (ce qui n’est pas évident au départ) ou au contraire on peut souhaiter faire disparaître les tenons que l’on juge disgracieux, [opinion plus répandue à laquelle même la société LEGO cède parfois, par exemple sur le 4404.](http://www.freelug.org/article.php3?id_article=170)
+Mais au-delà de leur utilité fonctionnelle (le montage) que nous avions alors évoquée, ils jouent un rôle dans l’esthétique des maquettes réalisées. Le rôle esthétique peut être apprécié et être mis en avant (ce qui n’est pas évident au départ) ou au contraire on peut souhaiter faire disparaître les tenons que l’on juge disgracieux, [opinion plus répandue à laquelle même la société LEGO cède parfois, par exemple sur le 4404.](/articles/designer-set-4404-land-busters/)
 
 Nous allons aborder les deux cas.
 

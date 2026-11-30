@@ -173,6 +173,6 @@ Liste d’acronymes du monde LEGO [^1]
   
 **X**
 
--   XB : eXtrem Building - Constructions extrêmes, constructions de grandes tailles et/ou constructions réalisées en un temps record. Elles peuvent être aussi bien en System comme la [girafe](http://www.freelug.org/article.php3?id_article=176) réalisé lors de l’animation LEGO® que Technic comme les oeuvres de [TJ Avery](http://www.texbrick.com/). Le montage de l’[ISD](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=60720) par 10 AFOLs en un temps record qui se déroule régulièrement aux Etats-Unis et en Europe relève aussi de l’eXtreme Building.
+-   XB : eXtrem Building - Constructions extrêmes, constructions de grandes tailles et/ou constructions réalisées en un temps record. Elles peuvent être aussi bien en System comme la [girafe](/articles/animation-lego-r-a-la-part-dieu-lyon/) réalisé lors de l’animation LEGO® que Technic comme les oeuvres de [TJ Avery](http://www.texbrick.com/). Le montage de l’[ISD](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=60720) par 10 AFOLs en un temps record qui se déroule régulièrement aux Etats-Unis et en Europe relève aussi de l’eXtreme Building.
 
 [^1]: Cette liste est très largement inspiré de la liste créée par Shiri Dori et disponible à [http://www.lugnet.com/ 88/acronym\_faq/all](http://www.lugnet.com/~88/acronym_faq/all)

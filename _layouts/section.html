@@ -12,6 +12,26 @@ layout: default
       <h1>{{ page.title | escape }}</h1>
     </div>
     <div class="editorial">{{ content }}</div>
+    {% assign has_2026_content = false %}
+    {% assign ancestor_limit = site.sections.size %}
+    {% for article in site.articles %}
+      {% assign publication_year = article.published_at | date: "%Y" %}
+      {% if publication_year == "2026" %}
+        {% assign ancestor = site.sections | where: "permalink", article.section | first %}
+        {% for step in (1..ancestor_limit) %}
+          {% if ancestor.permalink == page.permalink %}
+            {% assign has_2026_content = true %}
+            {% break %}
+          {% endif %}
+          {% if ancestor == nil or ancestor.parent == nil or ancestor.parent == "" %}{% break %}{% endif %}
+          {% assign ancestor = site.sections | where: "permalink", ancestor.parent | first %}
+        {% endfor %}
+      {% endif %}
+      {% if has_2026_content %}{% break %}{% endif %}
+    {% endfor %}
+    {% unless has_2026_content %}
+    <p class="archive-notice">Une rubrique de l’histoire de FreeLUG. Aucun article de cette rubrique ou de ses sous-rubriques n’est daté de 2026 ; les informations et liens correspondent aux dates de publication.</p>
+    {% endunless %}
   </header>
 
   {% if site.data.migration.complete == false and site.data.migration.pending_sections contains page.source_id %}
