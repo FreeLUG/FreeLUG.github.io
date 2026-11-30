@@ -37,7 +37,7 @@ Celui que je dois cité en second est celui sur lequel vous êtes en ce moment 
 
 [FreeLUG](/).
 
-C’est un site communautaire donc assez souvent mis à jour. Vous y trouvez des articles et des brèves (en page d’accueil) mais aussi une [FAW](http://www.freelug.org/rubrique.php3?id_rubrique=68) naissante mais dynamique.
+C’est un site communautaire donc assez souvent mis à jour. Vous y trouvez des articles et des brèves (en page d’accueil) mais aussi une [FAW](/association/faq/) naissante mais dynamique.
 
 Si vous êtes familiarisé avec l’anglais vous trouverez aussi des infos sur ces sites :
 
@@ -83,7 +83,7 @@ Vous pouvez aussi trouver des forums sur
 
 ## Les listes de diffusions
 
-Celles-ci sont généralement réservés aux membres des clubs. FreeLUG propose une liste de diffusion publique [FreeLUG général](http://www.freelug.org/article.php3?id_article=10) sur laquelle vous pouvez participer à des discussions par e-mails.
+Celles-ci sont généralement réservés aux membres des clubs. FreeLUG propose une liste de diffusion publique [FreeLUG général](/articles/nous-contacter/) sur laquelle vous pouvez participer à des discussions par e-mails.
 
 Il existe aussi plusieurs listes sur yahoo groupe dont la plus active est [lego-construction](http://fr.groups.yahoo.com/group/lego-construction/).  
 (Cette liste n’a pas d’affiliation avec la société LEGO®, même si son nom peut le laisser croire)

@@ -21,7 +21,7 @@ Ce document est une traduction/adaptation de "[The Great Ball Contraption](http:
 
 Réaliser une création Mindstorms/Technic (sans notion de compétition) à laquelle des gens de tous niveaux de construction puissent participer. Chaque participant peut construire un (ou plusieurs) module(s). Tous les modules seront assemblés pour former un grand bidule "à la [Rube Goldberg](http://www.rube-goldberg.com/)" ("contraption").
 
-Dans d’autres thèmes, les Adultes Fans de LEGO (AFoLs) ont conçu des standards qui permettent à des personnes de différentes régions de construire des sections qui seront intégrées dans un montage commun. Exemples de tels standards : [Moonbase](http://www.scibrick.org/moonbase/), [Classic Castle](http://www.classic-castle.com/ccc/cccstandard.html)... ou plus près de chez nous [Brickciel](http://www.freelug.org/article.php3?id_article=148).
+Dans d’autres thèmes, les Adultes Fans de LEGO (AFoLs) ont conçu des standards qui permettent à des personnes de différentes régions de construire des sections qui seront intégrées dans un montage commun. Exemples de tels standards : [Moonbase](http://www.scibrick.org/moonbase/), [Classic Castle](http://www.classic-castle.com/ccc/cccstandard.html)... ou plus près de chez nous [Brickciel](/articles/projet-brickciel/).
 
 FreeLUG prévoit d’assembler un Grand Bidule à Balles lors de l’exposition itinérante Freelug de l’été 2005.
 

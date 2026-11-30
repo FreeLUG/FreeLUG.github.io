@@ -33,7 +33,7 @@ L’association FreeLUG participe à l’évènement. Elle sera représentée pa
 
 **Quelques liens**  
 **–** [Le site de l’exposition](http://fanabriques.freelug.org/)  
-**–** [L’article de l’édition 2010](http://www.freelug.org/article.php3?id_article=1157)  
+**–** [L’article de l’édition 2010](/articles/fana-briques-2010/)  
 **–** [Le site de l’association Fanabriques](http://www.fanabriques.fr/)
 
 ## Informations pour les exposants

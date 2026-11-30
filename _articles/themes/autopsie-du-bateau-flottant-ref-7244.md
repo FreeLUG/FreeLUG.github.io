@@ -68,7 +68,7 @@ Est-ce que LEGO® va sortir par la suite d’autres sets avec ces mêmes pièces
 
 ## Le montage :
 
-Le montage est très facile, du fait du nombre important de pièces de grandes dimensions et de [metapièces](http://www.freelug.org/article.php3?id_article=271&recalcul=oui). L’ensemble une fois assemblé est bien rigide et donne une impression de robustesse.
+Le montage est très facile, du fait du nombre important de pièces de grandes dimensions et de [metapièces](/articles/les-metapieces/). L’ensemble une fois assemblé est bien rigide et donne une impression de robustesse.
 
 ![](/media/archive/2005/3e8f883047460c21e7b885da.webp)
 
@@ -118,7 +118,7 @@ Je vais peut-être essayer de combiner ce set avec les éléments radiocommandé
 
 ## Conclusion :
 
--   Ce set, même s’il contient beaucoup de [metapièces](http://www.freelug.org/article.php3?id_article=271&recalcul=oui) et même s’il est un peu “Jack Stonisé” est agréable.
+-   Ce set, même s’il contient beaucoup de [metapièces](/articles/les-metapieces/) et même s’il est un peu “Jack Stonisé” est agréable.
 
 -   C’est le premier bateau flottant système depuis 1999 ce qui est en soi un événement majeur.
 

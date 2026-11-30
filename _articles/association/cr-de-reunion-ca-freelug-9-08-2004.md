@@ -43,7 +43,7 @@ Des infos contradictoires : ILTCO dit que le formulaire de publication d’expo
 
 3 L’ouverture des inscriptions pour le LW
 
-Nous rapellons que les inscriptions au Legoworld sont ouvertes ; voir [l’article sur le sujet](http://www.freelug.org/priv_article.php3?id_article=145). Un coordinateur FreeLUG sera nommé dans les prochains jours.
+Nous rapellons que les inscriptions au Legoworld sont ouvertes ; voir [l’article sur le sujet](/articles/participation-de-freelug-au-legoworld-2004/). Un coordinateur FreeLUG sera nommé dans les prochains jours.
 
 4 Point sur la commande bulk
 

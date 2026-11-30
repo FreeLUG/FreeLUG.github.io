@@ -11,7 +11,7 @@ source_url: "https://www.freelug.org/spip.php?article347"
 
 Une petite revue du modèle n°8436.
 
-J’ai fini de monter le [camion 8436](http://shop.lego.com/product.asp?p=8436&cn=48&d=11&t=5) que Vauban m’a rapporté de Zwolle ([LEGOWORLD 2004](http://www.freelug.org/article.php3?id_article=319)).
+J’ai fini de monter le [camion 8436](http://shop.lego.com/product.asp?p=8436&cn=48&d=11&t=5) que Vauban m’a rapporté de Zwolle ([LEGOWORLD 2004](/articles/legoworld-2004-quelle-fete/)).
 
 Globalement, malgré une petite déception initiale (la maquette n’est pas aussi grosse que j’espérais) j’ai un avis positif sur ce modèle :
 

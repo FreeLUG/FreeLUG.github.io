@@ -18,7 +18,7 @@ source_url: "https://www.freelug.org/spip.php?article607"
 
 La gamme Creator reprend à son compte le concept du « plusieurs en 1 » initié par de nombreuses collections dans le passé (Designer, etc.). Une formidable initiative pour les novices qui permet la réalisation de modèles alternatifs qu’autrefois la société LEGO se contentait de suggérer au verso de ses boîtes. Néanmoins, cette dénomination multi modèles s’avère parfois abusive, tant certaines constructions proposées, « bricolées à l’arrach’ » à partir de la palette de briques du modèle principal, ne sont que de pâles faire-valoir. Qu’en est-il de ce set 4955 ?...
 
-Le second semestre 2007 a vu le référencement de notre marque favorite s’étoffer en prévision des fêtes de fin d’année. [La gamme Creator](http://shop.lego.com/ByTheme/Leaf.aspx?cn=348&d=70), forte de sa popularité, a ainsi fait l’objet d’une attention toute particulière. Bâtiments, engins roulants ou volants... Une déferlante de sets plus alléchants les uns que les autres, dont certains bénéficient de l’intégration du tout récent et prometteur [Power Functions System](http://www.freelug.org/article.php3?id_article=645).
+Le second semestre 2007 a vu le référencement de notre marque favorite s’étoffer en prévision des fêtes de fin d’année. [La gamme Creator](http://shop.lego.com/ByTheme/Leaf.aspx?cn=348&d=70), forte de sa popularité, a ainsi fait l’objet d’une attention toute particulière. Bâtiments, engins roulants ou volants... Une déferlante de sets plus alléchants les uns que les autres, dont certains bénéficient de l’intégration du tout récent et prometteur [Power Functions System](/articles/power-functions-le-nouveau-systeme-electrique-lego/).
 
 ## Le concept du « plusieurs en 1 »
 

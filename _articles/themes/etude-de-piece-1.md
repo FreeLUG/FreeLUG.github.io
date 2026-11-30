@@ -27,7 +27,7 @@ Elle a été produite depuis en 8 couleurs : Les très classiques noir, bleu , 
 
 Ce qui fait de cette pièce une pièce Technic® est la présence des trous latéraux (dans les accoudoirs) qui permettent un [montage](http://library.brickshelf.com/cgi-bin/gallery.cgi?i=15473) avec les différentes chevilles Technic®. Un [montage](http://library.brickshelf.com/cgi-bin/gallery.cgi?i=11824) plus classique par la base 2x3 est aussi possible et même plus souvent utilisé.
 
-Cette pièce est une [métapièce](http://www.freelug.org/article.php3?id_article=271) : on peut utiliser des montages de plusieurs pièces pour modéliser les sièges. Voici des exemples
+Cette pièce est une [métapièce](/articles/les-metapieces/) : on peut utiliser des montages de plusieurs pièces pour modéliser les sièges. Voici des exemples
 
 ![](/media/archive/2004/9594ec9e46cd9a05c8fad7fa.webp)
 

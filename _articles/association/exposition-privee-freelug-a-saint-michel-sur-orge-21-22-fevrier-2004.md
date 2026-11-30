@@ -42,7 +42,7 @@ Banban, Loys et Didier E. sont arrivés ensemble. Outre le matériel ferroviaire
 
 ![](/media/archive/2004/d58e8c607ad83f6dbcf84120.webp)
 
-Philippe "Frogleap" est venu avec sa grue jaune, rendue parfaitement fonctionnelle grâce aux [Manas](http://www.peeron.com/inv/parts/23325c01). Comme lors de l’expo de [Bourguoin Jallieu](http://www.freelug.org/article.php3?id_article=207), elle a fait le bonheur des grutiers en herbe qui ont mis les piles à rude épreuve.
+Philippe "Frogleap" est venu avec sa grue jaune, rendue parfaitement fonctionnelle grâce aux [Manas](http://www.peeron.com/inv/parts/23325c01). Comme lors de l’expo de [Bourguoin Jallieu](/articles/exposition-de-bourgoin-jallieu/), elle a fait le bonheur des grutiers en herbe qui ont mis les piles à rude épreuve.
 
 ![](/media/archive/2004/b597c21bc8394f764c3ca1dd.webp)
 

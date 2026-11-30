@@ -26,7 +26,7 @@ Un différentiel est composé
 
 ![](/media/archive/2005/8cee09be6e03013e9b62de0e.png)
 
-La 6573 est plus compacte et dispose de deux couronnes d’entraînement (de taille différente - 16 et 24 dents) alors que la 73071 présentait une seule couronne (28 dents). Cette seconde cage possède aussi une gorge circulaire latérale crantée identique à celle présente sur la roue dentée folle (pièce #6542), utilisable avec le manchon de sélection (#6539) que nous avions présenté dans l’[article](http://www.freelug.org/article.php3?id_article=340) sur les boite à vitesse.
+La 6573 est plus compacte et dispose de deux couronnes d’entraînement (de taille différente - 16 et 24 dents) alors que la 73071 présentait une seule couronne (28 dents). Cette seconde cage possède aussi une gorge circulaire latérale crantée identique à celle présente sur la roue dentée folle (pièce #6542), utilisable avec le manchon de sélection (#6539) que nous avions présenté dans l’[article](/articles/etude-de-piece-8-boites-de-vitesse/) sur les boite à vitesse.
 
 ![](/media/archive/2005/7765695e0688d878c7371586.webp)
 

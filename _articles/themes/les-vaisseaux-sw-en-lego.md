@@ -133,7 +133,7 @@ Sans oublier la Death Star (UCS : [10143](http://guide.lugnet.com/set/10143))
 
 Notons deux absents de marque : La [Barge de Jabba](http://www.starwars.com/databank/vehicle/sailbarge/index.html) et le [SandCrawler](http://www.starwars.com/databank/vehicle/sandcrawler/index.html)même si nous gardons espoir de les voir apparaître dans les futurs catalogues LEGO®.
 
-La liste totalise donc plus de 36 modèles différents. On note que les modèles ["minis"](http://www.freelug.org/article.php3?id_article=376) existent pour la plupart aussi en modèle System ou UCS.
+La liste totalise donc plus de 36 modèles différents. On note que les modèles ["minis"](/articles/les-minis-un-succes-discret/) existent pour la plupart aussi en modèle System ou UCS.
 
 **Liens**
 

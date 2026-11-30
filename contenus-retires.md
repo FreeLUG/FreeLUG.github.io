@@ -42,7 +42,24 @@ Ces six anciennes entrées ne contenaient qu’un avertissement indiquant que le
 | --- | --- | --- | --- |
 | Charte d’utilisation de photos.freelug.org | 18 novembre 2004 | Anciennes règles du service de galerie photos retirées du site. | [Article 320 sur l’ancien site](https://freelug.org/spip.php?article320) |
 
+## Pages de troc retirées le 30 novembre 2026
+
+| Publication | Date de publication | Motif du retrait | Référence historique |
+| --- | --- | --- | --- |
+| Page d’échange de GUNTER | 20 mars 2006 | Ancienne page personnelle d’échange, supprimée à la demande de maintenance. | [Article 89 sur l’ancien site](https://freelug.org/spip.php?article89) |
+| Page de recherche de JLB | 2 mai 2003 | Ancienne liste personnelle de pièces et sets recherchés, supprimée à la demande de maintenance. | [Article 47 sur l’ancien site](https://www.freelug.org/spip.php?article47) |
+
+Ces pages sont supprimées sans redirection ; leurs identifiants SPIP et leurs références dans les profils d’auteurs sont retirés.
+
+## Rubrique Troc supprimée le 30 novembre 2026
+
+La rubrique Troc ([rubrique 23 de l’ancien site](https://freelug.org/spip.php?rubrique23)) est supprimée sans redirection. Ses deux articles restants, [Brick’n’Troc](_articles/association/brick-n-troc.md) et [Que faire des notices en double ?](_articles/association/que-faire-des-notices-en-double.md), sont regroupés dans Association → Divers. Leurs adresses, dates de publication et crédits sont conservés.
+
 ## Pages conservées et mises à jour
+
+### Correction du 30 novembre 2026
+
+- [Cellule traduction](_articles/association/cellule-traduction.md) : la reformulation historique est conservée, mais la date d’origine (24 mars 2005) et le seul auteur d’origine (Didier ENJARY) sont rétablis. La sélection du profil de Laurent Ellerbach est corrigée en conséquence.
 
 - [Comment adhérer à l’association FreeLUG](_articles/association/comment-adherer-a-l-association-freelug.md) : le lien d’inscription pointe désormais vers le [formulaire d’adhésion](https://adherents.freelug.org/adherer/FreeLUG). Les raisons de rejoindre l’association et les explications sur la cotisation ont été conservées.
 - [Qui est qui ?](_articles/association/qui-est-qui.md) : la composition du conseil d’administration, du bureau et les responsabilités attribuées ont été mises à jour d’après le [compte rendu de la réunion du 16 avril 2026](https://forum.freelug.org/t/cr-de-la-reunion-du-16-avril-2026/3414).

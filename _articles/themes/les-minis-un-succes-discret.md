@@ -90,4 +90,4 @@ Enfin, récemment, s’est terminé le concours [LegoFactory](http://www.lego.co
 
 ...et puis comme chacun le sait, tout ce qui est petit est joli :-).
 
-[^1]: Echelle inférieure à l’échelle minifig. On voit la que l’on devrait parler non pas de "minis" mais de "micros". D’ailleurs, si vous êtes lecteur de Lugnet, vous retrouverez les minis dans la rubrique [build.micro-scale](http://news.lugnet.com/build/microscale/). Voir aussi l’[article sur les échelles](http://www.freelug.org/article.php3?id_article=272)
+[^1]: Echelle inférieure à l’échelle minifig. On voit la que l’on devrait parler non pas de "minis" mais de "micros". D’ailleurs, si vous êtes lecteur de Lugnet, vous retrouverez les minis dans la rubrique [build.micro-scale](http://news.lugnet.com/build/microscale/). Voir aussi l’[article sur les échelles](/articles/echelles-des-maquettes-lego/)

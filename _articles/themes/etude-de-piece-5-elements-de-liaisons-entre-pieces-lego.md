@@ -103,7 +103,7 @@ Cet ensemble de pièces permet de transmettre un mouvement à distance à l’ai
 
 _Les petites dents inusitées_
 
-Comme nous l’avons vu dans [Etude de pièce #4](http://www.freelug.org/article.php3?id_article=301) , ces pièces sont aujour’hui en grande partie disparue à cause de leur fragilité.
+Comme nous l’avons vu dans [Etude de pièce #4](/articles/etude-de-piece-4/) , ces pièces sont aujour’hui en grande partie disparue à cause de leur fragilité.
 
 **Autres**
 

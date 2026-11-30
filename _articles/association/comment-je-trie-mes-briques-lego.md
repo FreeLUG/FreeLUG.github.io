@@ -78,7 +78,7 @@ Ben oui il faut trier :
 **–** Les emballages  
 **–** Les stickers
 
-Pour les notices c’est bien simple : elles sont archivées dans des boites qui partent au garage, à la cave ou au grenier !! En effet avec ma connection internet je le consulte [en ligne](http://www.freelug.org/article.php3?id_article=220) directement.
+Pour les notices c’est bien simple : elles sont archivées dans des boites qui partent au garage, à la cave ou au grenier !! En effet avec ma connection internet je le consulte [en ligne](/articles/ou-puis-je-me-procurer-des-instructions-de-montage-lego-officiels/) directement.
 
 Pour les emballages cartons c’est bien souvent "l’aplatissage" et la mise au grenier. Cetrtains sont utilisés pour le stockage des pièces, tout comme les barils plastiques.
 

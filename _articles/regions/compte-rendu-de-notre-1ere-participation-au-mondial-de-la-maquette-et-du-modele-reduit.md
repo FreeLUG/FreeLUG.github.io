@@ -51,7 +51,7 @@ C’est en Novembre lors de la préparation du salon Expométrique, que j’ai c
 
 Là encore notre démarche a été bien accueillie et un premier rendez-vous avec Bruno Saunier, responsable de la section jeune au sein de la FFMF, nous a permis de définir les grandes lignes de notre participation.
 
-Dès lors, le projet Mondial a démarré et nous nous sommes vite retrouvés à une douzaine de volontaires, pour la plupart déjà rodés depuis [l’exposition d’Orléans](http://www.freelug.org/article.php3?id_article=323), pour donner vie à ce beau projet.
+Dès lors, le projet Mondial a démarré et nous nous sommes vite retrouvés à une douzaine de volontaires, pour la plupart déjà rodés depuis [l’exposition d’Orléans](/articles/exposition-modelisme-ferroviaire-amfc-orleans-2004/), pour donner vie à ce beau projet.
 
 Pour se démarquer un peu de ce qui avait été fait à Orléans, j’ai souhaité que ce réseau soit pour nous l’opportunité de tester différentes techniques :  
 **–** Une zone en coulisse pour préparer la composition des trains afin de jouer sur la diversité des rames.  

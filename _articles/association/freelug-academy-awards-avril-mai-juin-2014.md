@@ -95,7 +95,7 @@ Quelle brique peut s’emboiter parfaitement sur le dessus d’une brique Quatro
 -   C – Une brique Duplo 2x4
 
 La réponse était B, une brique Duplo 2x2. La brique Modulex n’est emboitable sur aucun autre type de brique. La brique Duplo 2x4 ne s’adapte pas non plus aux briques Quatro. Ceci est principalement dû à la plaque de rigidification entre les tubes.  
-[http://www.freelug.org/spip.php?article372](/articles/system-duplo-and-quatro/)
+[/articles/system-duplo-and-quatro/](/articles/system-duplo-and-quatro/)
 
 2ème question :  
 Voici une photo représentant l’entrée d’un parc Legoland. De quel parc s’agit-il ?
