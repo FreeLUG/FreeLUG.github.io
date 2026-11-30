@@ -160,8 +160,8 @@ PierreC - Tribolego
 
 ## Galeries de photos
 
-[Galerie de Pierre Laurenge](http://photos.freelug.org/main.php/v/pierrel/exposition/festiludis/)
+[Galerie de Pierre Laurenge](/galeries/c358a6bb1f07c44cf0884c41/)
 
-[Galerie de Pierre Charles](http://photos.freelug.org/main.php/v/Pierre_13/St+Marcel+2008/)
+[Galerie de Pierre Charles](/galeries/b1ba25a897b5895a0efe3089/)
 
 [Galerie de Jean-Gérald Villari](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=330168)

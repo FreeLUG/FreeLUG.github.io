@@ -64,5 +64,5 @@ _Clotilde_
 
 ## Galeries photos
 
-**–** [Galerie de Samuel](http://photos.freelug.org/main.php/v/samuel/Lorraine+2010/)  
-**–** [Galerie d’Erik](http://photos.freelug.org/main.php/v/brickerik/expositions/2010/Saizerais/)
+**–** [Galerie de Samuel](/galeries/c189b11ce75e0e2f11a334ed/)  
+**–** [Galerie d’Erik](/galeries/1e672582f90c309f31c2f659/)

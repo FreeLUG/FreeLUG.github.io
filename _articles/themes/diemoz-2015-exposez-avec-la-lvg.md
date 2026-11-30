@@ -69,7 +69,7 @@ Tous les modules train 9V devront être au gabarit 10 tenons minimum (Un module 
 
 N’hésitez pas à poser vos questions si vous en avez.
 
-[Plan de base de la LGV](http://photos.freelug.org/main.php/v/dhuot/Dossier_LGV/PlanBase/)
+[Plan de base de la LGV](/galeries/5c2618b713c84bd08f681edd/)
 
 **Vous voulez battre le record :**
 

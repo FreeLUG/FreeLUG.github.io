@@ -25,6 +25,6 @@ Pendant les 2 jours, j’ai fait la pub pour notre prochain salon en mai 2010, l
 
 Prochain salon : la Foire Sainte Catherine à Mespaul , dimanche 26 juillet, on attend 7000 visiteurs.
 
-[Galerie de photos de Tréflez](http://photos.freelug.org/main.php/v/barr__/expositions/2009/Treflez2009/). Regardez bien deux photos qui vous rappelleront une boîte LEGO.
+[Galerie de photos de Tréflez](/galeries/3ae404222d5373326cd2dcac/). Regardez bien deux photos qui vous rappelleront une boîte LEGO.
 
 Jean-Marc

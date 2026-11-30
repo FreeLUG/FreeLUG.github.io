@@ -39,6 +39,6 @@ A 18 h, j’ai commencé le démontage du diorama.
 
 En conclusion, très bonne fréquentation, 2000 visiteurs payants et 3000 enfants, très bon plateau du modélisme, accueil très chaleureux pour mes LEGO, un moment très fort avec un jeune handicapé qui ne demandait qu’à jouer avec moi, il m’a chaudement remercié... sans oublier Gaelle l’affol locale.
 
-[Photos et coupure de presse d’Ouest France](http://photos.freelug.org/main.php/v/barr__/expositions/2011/sene/)
+[Photos et coupure de presse d’Ouest France](/galeries/28a5be0a1a2b83259a1e8073/)
 
 Prochain salon : [Salon des collections à la Chapelle des Fougeretz (35) , 6 février 2011](/articles/salon-des-collections-a-la-chapelle-des-fougeretz-35-6-fevrier-2011/) avec la team breizh.

@@ -40,4 +40,4 @@ et une carte postale qui reprend la photo de la couverture et qui montre le mont
 
 Cette réalisation m’avait marqué à l’époque, pour sa ressemblance avec celle du set, sa taille impressionnante, le tout réalisé en briques de base. Seules les roues (pneus et jantes) ne sont pas en briques LEGO.
 
-J’ai mis les scans des documents dans [ma galerie](http://photos.freelug.org/main.php/v/Bug_s/divers/8880/)
+J’ai mis les scans des documents dans [ma galerie](/galeries/8fec2dc2f89ccb94feef137c/)

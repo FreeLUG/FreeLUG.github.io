@@ -130,6 +130,6 @@ _Brigitte et Alain les Normands_
 
 ## Galeries photos
 
-**–** [Galerie de Jean-Marc](http://photos.freelug.org/main.php/v/barr__/expositions/2012/tonnerre/)  
-**–** [Galerie de Sebastien](http://photos.freelug.org/main.php/v/sebhamon/2012/Brest+2012/)  
-**–** [Galerie d’Erik - installation](http://photos.freelug.org/main.php/v/brickerik/expositions/2012/TonnerreBriques/)
+**–** [Galerie de Jean-Marc](/galeries/4fa6695cb3a41901a360bad5/)  
+**–** [Galerie de Sebastien](/galeries/b09f4b7877368b68137ae8ff/)  
+**–** [Galerie d’Erik - installation](/galeries/e280af0f1bb9b59bec10a669/)

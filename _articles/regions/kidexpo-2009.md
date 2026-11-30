@@ -139,9 +139,9 @@ Merci à QDM même s’il trouve qu’il n’a pas assez fait. Car moi je me dem
 
 ## Galerie photos
 
-**–** [Galerie de Jean-Marc](http://photos.freelug.org/main.php/v/barr__/expositions/2009/Kidexpo2009/)  
-**–** [Galerie d’Erik](http://photos.freelug.org/main.php/v/brickerik/expositions/2009/Kidexpo2009/)  
-**–** [Galerie de Benco](http://photos.freelug.org/main.php/v/benparsy/Kid-Expo2009/)  
-**–** [Galerie de Christophe](http://photos.freelug.org/main.php/v/tottoff/Kidexpo/Kidexpo/)  
-**–** [Galerie de Sébastien](http://photos.freelug.org/main.php/v/sebhamon/Kidexpo+2009/)  
-**–** [Galerie de Didier](http://photos.freelug.org/main.php/v/La-Gallerie-de-qdm/Expositions/2009-Kidexpo/Exposition/)
+**–** [Galerie de Jean-Marc](/galeries/881c0cd7bf01d60099e71f0f/)  
+**–** [Galerie d’Erik](/galeries/46eab902f794a886bdf55733/)  
+**–** [Galerie de Benco](/galeries/bcd35fbffbd7f6b441ce404c/)  
+**–** [Galerie de Christophe](/galeries/d32b12a67f98426f451f3017/)  
+**–** [Galerie de Sébastien](/galeries/ef5b5948f3fefbb054c63b1b/)  
+**–** [Galerie de Didier](/galeries/5ec03b1bba37c4ab79dd904d/)

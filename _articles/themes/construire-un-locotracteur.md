@@ -21,7 +21,7 @@ Il peut être de plusieurs types, c’est suivant le genre de matériel à tract
 
 **Tracteur de manoeuvres**
 
-En général, les locotracteurs ont un aspect caractéristique, un capot, la cabine, et puis un autre capot, des fois plus petit, des fois identique. Il faut penser que, pour la manoeuvre des wagons, surtout en marchandises, le conducteur a besoin de visibilité, pour ne pas créer d’accident, en tamponnant des rames trop violemment. Il circule sur des voies déjà occupées. Alors qu’en ligne, elles sont libres. Pour des exemples, voir la [galerie de "Charlie"](http://photos.freelug.org/main.php/v/Charlie/Essai/yoyo/).
+En général, les locotracteurs ont un aspect caractéristique, un capot, la cabine, et puis un autre capot, des fois plus petit, des fois identique. Il faut penser que, pour la manoeuvre des wagons, surtout en marchandises, le conducteur a besoin de visibilité, pour ne pas créer d’accident, en tamponnant des rames trop violemment. Il circule sur des voies déjà occupées. Alors qu’en ligne, elles sont libres. Pour des exemples, voir la [galerie de "Charlie"](/galeries/02002f0f660b4fe94a586424/).
 
 ![](/media/archive/2010/e04b4ef6edadab730f8a3a44.webp)
 

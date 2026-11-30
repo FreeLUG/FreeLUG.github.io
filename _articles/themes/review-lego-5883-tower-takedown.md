@@ -69,4 +69,4 @@ Nous retrouvons le ptéranodon dans des sets consacrés à "Jurassic World" cett
 Je suis passionné par tout ce qui roule mais je fais aussi en sorte d’acheter des boites qui contiennent des animaux et pour celle-là nous sommes bien servi avec ce beau spécimen de diapside volant . La tête est magnifiquement articulée. Par contre, vous l’aurez compris, le scooter des mers va vite être démonté pour rejoindre le stock.
 
 La galerie avec toutes les photos :  
-[https://photos.freelug.org/main.php/v/JAC/review/5883/](https://photos.freelug.org/main.php/v/JAC/review/5883/)
+[/galeries/45169fb8d3a008f7b60f4124/](/galeries/45169fb8d3a008f7b60f4124/)

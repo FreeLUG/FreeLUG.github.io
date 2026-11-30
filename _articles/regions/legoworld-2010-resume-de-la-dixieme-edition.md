@@ -277,12 +277,12 @@ Merci à Erik pour l’organisation et aux copains pour les bons moments passés
 
 ## Les liens vers les galeries photos
 
-**–** [Photos d’Eric](http://photos.freelug.org/main.php/v/f1tvf/expositions/legoworld2010/)  
+**–** [Photos d’Eric](/galeries/83fafa8566d0330414f93724/)  
 **–** [Photos de Jérémy](http://cid-c7c201d465957006.skydrive.live.com/browse.aspx/.res/C7C201D465957006!4688)  
-**–** [Photos d’Erik](http://photos.freelug.org/main.php/v/brickerik/expositions/2010/Legoworld/)  
-**–** [Photos de Jean-Marc](http://photos.freelug.org/main.php/v/barr__/expositions/2010/Legoworld/)  
-**–** [Photos de Christophe](http://photos.freelug.org/main.php/v/Tof92/LEGO-WORLD+2010/)  
-**–** [Photos de Laurent](http://photos.freelug.org/main.php/v/LaurentT/Expositions/Legoworld2010/)
+**–** [Photos d’Erik](/galeries/6d56b1b52a3f67d25df79568/)  
+**–** [Photos de Jean-Marc](/galeries/c9f3298e421f677fa5a09cac/)  
+**–** [Photos de Christophe](/galeries/aa675d4c8700999df09e4464/)  
+**–** [Photos de Laurent](/galeries/619f0351c13ac8dad232b5f6/)
 
 ## Le mot de la fin
 

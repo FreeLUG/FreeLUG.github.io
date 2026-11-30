@@ -37,4 +37,4 @@ Nous remercions les membres de l’[AMU31](https://www.amu31.com/) pour leur exc
 
 Rendez-vous en 2017 ? Très probablement ! ;-)
 
-[Galerie](http://photos.freelug.org/main.php/v/Vic/LUNION+2015/)
+[Galerie](/galeries/5c4e1be0f4ee40425f66518d/)

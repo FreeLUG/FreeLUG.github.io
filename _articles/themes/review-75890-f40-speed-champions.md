@@ -78,4 +78,4 @@ Pour ma version finale, j’ai choisi le montage course, avec les phares fumés 
 J’aime bien cette gamme de voitures. Certes, on peut reprocher l’étroitesse du poste de conduite qui permet d’installer seulement une seule minifig, puis aussi l’empilage de pièces colorées à certains endroits et les planches d’autocollants conséquentes sur certaines références. Mais certains montages valent le détour notamment pour les avants et arrières, de plus la voiture est très reconnaissable au final.
 
 Lien vers toutes les photos :  
-[https://photos.freelug.org/main.php/v/JAC/review/SpeedChampion/75890/](https://photos.freelug.org/main.php/v/JAC/review/SpeedChampion/75890/)
+[/galeries/2b54a14e1dccd68c4f228fb0/](/galeries/2b54a14e1dccd68c4f228fb0/)

@@ -65,7 +65,7 @@ L’article de presse paru dans le journal La Montagne, édition Creuse, du 22 m
 
 Un exemple de fiche que les visiteurs pouvaient consulter, ici la faucheuse.
 
-[![](/media/archive/2012/0d6f949d19b7a4ebc92a955a.svg)](http://photos.freelug.org/main.php/v/Timivox/Exposition+Bourganeuf/ "HTML - 25.4 kio")
+[![](/media/archive/2012/0d6f949d19b7a4ebc92a955a.svg)](/galeries/c30d76c216ea7f7768b001f0/ "HTML - 25.4 kio")
 
 **Galerie photos**
 

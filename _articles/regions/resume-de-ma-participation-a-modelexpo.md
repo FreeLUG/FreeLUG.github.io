@@ -35,6 +35,6 @@ Dimanche matin, j’ai fait un tour du salon, j’ai rencontré un gars de Poiti
 
 A 19h, fermeture, démontage, et soirée chez un ami qui m’a hébergé. En conclusion, très beau salon, beaucoup de créations mais complexe trop grand, il faut courir partout, pas de prix...
 
-[Galerie photos](http://photos.freelug.org/main.php/v/barr__/expositions/2010/ModelExpo/)
+[Galerie photos](/galeries/9e015ecaa7dcb2b90200e6e9/)
 
 _Votre serviteur breton_

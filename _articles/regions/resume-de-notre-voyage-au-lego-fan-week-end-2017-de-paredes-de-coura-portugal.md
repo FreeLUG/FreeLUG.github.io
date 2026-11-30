@@ -88,7 +88,7 @@ Le fait d’être un petit groupe (seulement 3 au final) nous a permis de nous m
 
 Nous avons aussi pu profiter du voyage (plutôt que de faire la route d’une traite, parfois de nuit, pour Zwolle ou Skaerbaek) pour découvrir deux pays, de façon improvisée (recherche des hôtels directement sur place), avec une météo des plus agréables.
 
-[Galerie photos](http://photos.freelug.org/main.php/v/brickerik/expositions/2017/Paredes/)
+[Galerie photos](/galeries/698c96cf0e098e4dc862ed5c/)
 
 _Le mot de Laurent_
 

@@ -101,8 +101,8 @@ Passés la déconvenue du confinement de la salle assez réduite et à peine ass
 
 Et ce qu’il y a de bien à l’AG, c’est qu’il y en a pour tout le monde...
 
-[Les petits](http://photos.freelug.org/main.php/v/legophil/AG2008/AG-2008_081.JPG.html), [les grands](http://photos.freelug.org/main.php/v/legophil/AG2008/AG-2008_086.JPG.html), [seul](http://photos.freelug.org/main.php/v/legophil/AG2008/AG-2008_060.JPG.html)  
-(euh oui vraiment seul apparemment, mais fais pas cette tête Jean-Marc on est pas loin ! :o)) ), [à deux](http://photos.freelug.org/main.php/v/legophil/AG2008/AG-2008_082.JPG.html) [ou en groupe !](http://photos.freelug.org/main.php/v/legophil/AG2008/AG-2008_080.JPG.html)
+[Les petits](/media/archive/2008/gallery-bdfce08a4b2494d6587e5b05.webp), [les grands](/media/archive/2008/gallery-efd3b67abe1c2b6e71c26825.webp), [seul](/media/archive/2008/gallery-0dcff8a1e22ae85a36b14e56.webp)  
+(euh oui vraiment seul apparemment, mais fais pas cette tête Jean-Marc on est pas loin ! :o)) ), [à deux](/media/archive/2008/gallery-93b1e004a19b5104d0ae91f0.webp) [ou en groupe !](/media/archive/2008/gallery-f8c72256b849ed710c534ae2.webp)
 
 En résumé, un bon moment qui passe très vite et laisse tout juste le temps de voir tout ce qu’il y a à voir, de discuter des différentes créations de chacun selon ses intérêts, d’assister aux différentes animations...
 
@@ -121,7 +121,7 @@ Galerie de photos :
 **–** [Photos de LeGnome](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=304020)  
 **–** [Photos de Daniela et Sylvain](http://gallery2.freelug.org/main.php/v/Daniela+et+Sylv1/2008-AG/)  
 **–** [Photos de Gilles](http://gallery2.freelug.org/main.php/v/gmifr/AG+2008/)  
-**–** [Photos de Richard L.](http://photos.freelug.org/main.php/v/Charlie/AG2008/)  
-**–** [Photos de Phil-C](http://photos.freelug.org/main.php/v/legophil/AG2008/)  
+**–** [Photos de Richard L.](/galeries/4842fa7e9da6d65ee9630a44/)  
+**–** [Photos de Phil-C](/galeries/393d9400b4f59987ac67f056/)  
 **–** [Photos de Sebastien](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=305013)  
 **–** [Photos de Pierrick](http://gallery2.freelug.org/main.php/v/-PZ/AG+2008/)

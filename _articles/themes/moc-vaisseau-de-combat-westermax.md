@@ -44,4 +44,4 @@ Le rendu final est magnifique, enfin à mon goût, bien sûr. Le cadre est très
 
 A voir si c’est reparti pour être exposé dans ma salle de jeux pendant 20 ans !
 
-[Lien vers la galerie photo](https://photos.freelug.org/main.php/v/JAC/MOC/Vaisseaux/autre/westermax/)
+[Lien vers la galerie photo](/galeries/2bbdeeec0ade75435054d664/)

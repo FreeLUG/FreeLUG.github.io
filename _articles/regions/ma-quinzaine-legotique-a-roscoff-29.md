@@ -47,8 +47,8 @@ A la suite de cette réception, j’ai officialisé mon accord pour les fêtes d
 
 En conclusion, malgré un couac avec l’Education Nationale, j’ai passé une quinzaine légotique très positive, me voilà prêt pour de nouvelles aventures en Bretagne, Parigné, Laval et Cholet.
 
-**–** [Galerie photos](http://photos.freelug.org/main.php/v/barr__/expositions/2011/quinzaineroscoff/)  
-**–** [Coupure de presse](http://photos.freelug.org/main.php/v/barr__/presse/quinzaineroscoff/)
+**–** [Galerie photos](/galeries/1d0a78d1846171cfc4716c5d/)  
+**–** [Coupure de presse](/galeries/01043d839cc67d2a3021f503/)
 
 _Jean-Marc_
 

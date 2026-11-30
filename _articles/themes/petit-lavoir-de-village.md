@@ -66,7 +66,7 @@ La représentation de l’eau est un peu simpliste. Sur que si je devais refaire
 
 **Ma construction en briques**
 
-[Galerie photos](http://photos.freelug.org/main.php/v/JAC/MOC/Diorama/Lavoir-01/)
+[Galerie photos](/galeries/0d0cd88e6c07efd8a63ed5e7/)
 
 [![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/Notice.zip "Zip - 6 kio")
 

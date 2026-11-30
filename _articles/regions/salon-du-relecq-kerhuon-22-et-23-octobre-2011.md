@@ -69,4 +69,4 @@ FLASH !...le salon est d’accord pour doubler la surface de 2011...FLASH !
 
 _Jean-Marc_
 
-[Galerie photos](http://photos.freelug.org/main.php/v/barr__/expositions/2011/relecq/)
+[Galerie photos](/galeries/753059f0c6122552f1cfdf85/)

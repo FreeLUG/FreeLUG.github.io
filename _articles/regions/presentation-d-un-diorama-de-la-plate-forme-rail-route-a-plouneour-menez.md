@@ -52,6 +52,6 @@ Merci à Damien d’être venu en voisin et d’avoir proposé un essai de train
 
 Ci-joint mes photos
 
-[http://photos.freelug.org/main.php/v/barr\_\_/expositions/2012/plouneour/](http://photos.freelug.org/main.php/v/barr__/expositions/2012/plouneour/)
+[http://photos.freelug.org/main.php/v/barr\_\_/expositions/2012/plouneour/](/galeries/35a45ed084be753b664f45be/)
 
 Jean-Marc Barré

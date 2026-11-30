@@ -64,6 +64,6 @@ Une représentation en plan, une de face et une de côté et voilà les trois vu
 
 **Vapeur 3WIDE notice de montage**
 
-Retrouvez la notice et la liste des pièces de cette petite loco vapeur en 3 tenons de large en meilleure définition sur la [galerie FreeLUG](http://photos.freelug.org/main.php/v/Charlie/ATAT/Vapeur/)
+Retrouvez la notice et la liste des pièces de cette petite loco vapeur en 3 tenons de large en meilleure définition sur la [galerie FreeLUG](/galeries/34504bce32cba168e2b85eb7/)
 
 Maintenant à vous de jouer et à vos crayons !!!!

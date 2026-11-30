@@ -11,7 +11,7 @@ source_url: "https://www.freelug.org/spip.php?article470"
 
 Compte-rendu de l’Assemblée Générale du 18 Février 2006
 
-_La présentation faite pendant l’Assemblée Générale est disponible dans la galerie FreeLUG : [http://photos.freelug.org/v/FreeLUG/Documents/AG2006/](http://photos.freelug.org/v/FreeLUG/Documents/AG2006/)_ . Attention, il ne s’agit pas de la version corrigée pendant l’assemblée, celle-ci ayant été perdue.
+_La présentation faite pendant l’Assemblée Générale est disponible dans la galerie FreeLUG : [/galeries/2c00ac855d4a4ed6572d28be/](/galeries/2c00ac855d4a4ed6572d28be/)_ . Attention, il ne s’agit pas de la version corrigée pendant l’assemblée, celle-ci ayant été perdue.
 
 ## Ordre du jour
 

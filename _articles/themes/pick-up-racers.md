@@ -32,4 +32,4 @@ Il a fait très bonne figure au milieu des autres constructions et je remercie l
 
 [![](/media/archive/2015/c8ee5d0c80b8aaa9b475e141.webp)](/media/archive/2015/original-9eec4703a82297028d22ce72.webp)
 
-[Sa galerie pour plus de photos](http://photos.freelug.org/main.php/v/JAC/Concour/Diemoz2015/)
+[Sa galerie pour plus de photos](/galeries/87b70905fe3ebaaa18531173/)

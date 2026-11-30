@@ -93,5 +93,5 @@ Nous tenons à remercier tous les participants et en particulier la programmatri
 
 Pour conclure : Vivement l’édition 2010 !!!!!
 
-**–** [Galerie de Pierrick](http://photos.freelug.org/main.php/v/-PZ/Exposition/port+le+09/)  
-**–** [Galerie de Jean-Yves](http://photos.freelug.org/main.php/v/JY+BROT/port+leucate/)
+**–** [Galerie de Pierrick](/galeries/4977d3f3f36269b7caba2a71/)  
+**–** [Galerie de Jean-Yves](/galeries/5b74ea6765b0be164b57e6f0/)

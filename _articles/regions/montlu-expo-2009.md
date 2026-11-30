@@ -55,4 +55,4 @@ Pierre - Tribolego
 
 ## Galerie photos
 
-**–** [Galerie de Jac](http://photos.freelug.org/main.php/v/JAC/Exposition/Expositions2009/MontluExo-2009/)
+**–** [Galerie de Jac](/galeries/aecfb49a76f9d31e98707775/)

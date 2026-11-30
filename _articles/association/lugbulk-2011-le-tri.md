@@ -76,7 +76,7 @@ C’est sans compter le temps passé à enregistrer les voeux de chaque particip
 Du coup, étant donné le volume atteint par cette commande, nos règles d’accès au LUGBulk évolueront très probablement pour la commande suivante.
 
 **Galeries photos :**  
-**–** [http://photos.freelug.org/main.php/...](http://photos.freelug.org/main.php/v/FreeLUG/Promotions_speciales/lugbulk2011/)
+**–** [http://photos.freelug.org/main.php/...](/galeries/43c57184a0d9b2ac3a6b9769/)
 
 **Précédents bulk**  
 **–** [LUGBULK de février 2010](/articles/lugbulk-de-fevrier-2010/)  

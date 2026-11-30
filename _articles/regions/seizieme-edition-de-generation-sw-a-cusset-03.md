@@ -113,10 +113,10 @@ _JAT_
 
 Les galeries de photos
 
--   [JAC](http://photos.freelug.org/main.php/v/JAC/Exposition/2014/SW/)
+-   [JAC](/galeries/d245f42643184231a624da4d/)
 
 -   [SamLr](https://www.flickr.com/photos/111555352@N04/with/13994009478/)
 
--   [Tribolego](http://photos.freelug.org/main.php/v/Pierre_13/Expos/2014/Cusset2014/)
+-   [Tribolego](/galeries/f913fd0573b91166d2cdad8e/)
 
--   [Mamy Danny](http://photos.freelug.org/main.php/v/dannylou/expos/expos_001_001/)
+-   [Mamy Danny](/galeries/61a3f8d45dbd6ebf50f3a36c/)

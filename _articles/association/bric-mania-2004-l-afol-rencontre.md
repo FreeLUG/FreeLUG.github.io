@@ -58,4 +58,4 @@ Didier
 
 Galeries de photos sur Bric’Mania :
 
-[Galerie 1](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=91316), [Galerie 2](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=91895), [Galerie 3](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=92021), [Galerie 4](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=91862), [Galerie 5](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=92479), [Galerie 6](http://photos.freelug.org/main.php/v/FreeLUG/Evennements/Bricmania_2004/), [Galerie 7](http://photos.freelug.org/main.php/v/Chimere/BricMania-2004/)
+[Galerie 1](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=91316), [Galerie 2](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=91895), [Galerie 3](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=92021), [Galerie 4](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=91862), [Galerie 5](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=92479), [Galerie 6](/galeries/5de1d9fb90964535d2db7ce9/), [Galerie 7](/galeries/ba562fc60f17bb402fbc6c65/)

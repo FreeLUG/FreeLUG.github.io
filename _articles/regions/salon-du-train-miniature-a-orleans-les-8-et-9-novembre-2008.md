@@ -19,7 +19,7 @@ Comme les éditions antérieures, la surface couverte sera d’environ 4500 m2, 
 Ce salon couvre tous les types de modélisme ferroviaire, toutes les échelles, un choix de professionnels et de commerçants permettant de découvrir les nouveautés et la promotion du modélisme.
 
 FreeLUG participera à cette exposition les 8 et 9 novembre en apportant de quoi monter un réseau occupant un espace d’environ 11m par 10m. Le tout rien qu’en LEGO !  
-Vous pouvez vous faire une idée de ce qui se prépare en consultant [le plan](http://photos.freelug.org/main.php/v/Frogleap/ExpositionsLego/2008-AMFC-Orleans/) concocté par les participants. Bref, on devrait bien s’amuser à monter tout ça et intéresser le public qui viendra voir le spectacle, en espérant que vous y serez !
+Vous pouvez vous faire une idée de ce qui se prépare en consultant [le plan](/galeries/bcf8c8732e5123fa7fd6a315/) concocté par les participants. Bref, on devrait bien s’amuser à monter tout ça et intéresser le public qui viendra voir le spectacle, en espérant que vous y serez !
 
 Le parc des expositions de la ville d’Orléans possède tous les atouts favorables à ce type de manifestation, parking et accès facile par tramway direct avec les gares d’Orléans et de Fleury-Les-Aubrais.
 

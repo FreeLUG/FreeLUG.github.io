@@ -31,6 +31,6 @@ J’ai rencontré des passionnés, j’ignore s’ils ont adhéré par la suite.
 
 En conclusion, bon weekend agréable
 
-[Galerie photos](http://photos.freelug.org/main.php/v/barr__/expositions/2011/ploulech/)
+[Galerie photos](/galeries/25d5be692a8ab5e03ef7cdf0/)
 
 _Jean-Marc_

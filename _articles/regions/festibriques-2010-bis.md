@@ -173,11 +173,11 @@ Pour finir... une expo qui devient incontournable dans le paysage Afol français
 
 ## Galerie photos
 
-[JAC](http://photos.freelug.org/main.php/v/JAC/Exposition/Expositions2010/FestibriquesBis/)
+[JAC](/galeries/695ce7b17bd6850b2b86defe/)
 
-[DanSto](http://photos.freelug.org/main.php/v/DanSto/Evenements/Festi_2010_bis/)
+[DanSto](/galeries/663503d05f83f63ba9441918/)
 
-[Pierrolego](http://photos.freelug.org/main.php/v/pierrel/exposition/2010/festibis/)
+[Pierrolego](/galeries/a28a6cd06987a8aca6481996/)
 
 ## Vidéos
 

@@ -112,7 +112,7 @@ _Erik_
 
 ## Galeries photos
 
-**–** [Galerie de Jean-Marc](http://photos.freelug.org/main.php/v/barr__/expositions/2011/LaChapelleFougeretz/)  
-**–** [Galerie de Laurent](http://photos.freelug.org/main.php/v/Laurent+B/La+Chapelle+des+Fougeretz/)  
-**–** [Galerie de Cyril](http://photos.freelug.org/main.php/v/DURGE/MANIFESTATIONS/La+chapelle+des+fougeretz/)  
-**–** [Galerie d’Erik](http://photos.freelug.org/main.php/v/brickerik/expositions/2011/LaChapelleFougeretz/)
+**–** [Galerie de Jean-Marc](/galeries/d5c68a1b2abc7e2fe5b1b5e5/)  
+**–** [Galerie de Laurent](/galeries/97a68afc4dd7705d512b794c/)  
+**–** [Galerie de Cyril](/galeries/659bd82e2a24c41141fa7788/)  
+**–** [Galerie d’Erik](/galeries/5a3133136e28bb23ec038ca7/)

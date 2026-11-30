@@ -128,4 +128,4 @@ En plus d’une partie du personnel de LEGO France, des organisateurs de Kidexpo
 
 A 31,60m du sol, le vent souffle et avec le soleil couché, il fait froid !
 
-[Toutes les photos](http://photos.freelug.org/main.php/v/brickerik/expositions/2011/Kidexpo/Tour/)
+[Toutes les photos](/galeries/be3e5621c6c4192503c812a3/)

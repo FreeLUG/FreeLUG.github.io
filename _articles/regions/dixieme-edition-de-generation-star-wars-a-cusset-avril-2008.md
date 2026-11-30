@@ -132,5 +132,5 @@ PierreC
 Galeries de photos :  
 **–** [Phenix21000](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=316506)  
 **–** [Gilles Micheletti](http://gallery2.freelug.org/main.php/v/gmifr/CUSSET/)  
-**–** [Pierre Laurenge](http://photos.freelug.org/main.php/v/pierrel/exposition/Cusset+avril+2008/)  
+**–** [Pierre Laurenge](/galeries/0fbbbf6c929a0e1ad06d2e47/)  
 **–** [JAC](http://gallery.freelug.org/main.php/v/JAC/Exposition/SW-2008_001/)

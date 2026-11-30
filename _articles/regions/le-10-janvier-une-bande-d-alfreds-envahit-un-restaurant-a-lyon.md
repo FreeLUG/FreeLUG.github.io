@@ -187,8 +187,8 @@ Encore merci et rendez-vous en septembre.
 
 ## Galerie de photos
 
-**–** [Photos d’Erik](http://photos.freelug.org/main.php/v/brickerik/expositions/2009/BrasserieLyon2009)  
-**–** [Photos de Jac](http://photos.freelug.org/main.php/v/JAC/Exposition/Expositions2009/Repas-Lyon/)  
-**–** [Photos de Daniela](http://photos.freelug.org/main.php/v/Daniela+et+Sylv1/Lyon+10+janvier+2009/)  
-**–** [Photos de Pierrick](http://photos.freelug.org/main.php/v/-PZ/rencontre/lyon+le+10-01-09/)  
-**–** [Photos de Daniel](http://photos.freelug.org/main.php/v/rigal_daniel/REPAS_LYON/)
+**–** [Photos d’Erik](/galeries/a13d330a0b713045662fe81a/)  
+**–** [Photos de Jac](/galeries/15c245c6482d16230f7684ef/)  
+**–** [Photos de Daniela](/galeries/7a97bd294bb26e6eb832577e/)  
+**–** [Photos de Pierrick](/galeries/404aaedad4d49851cb191aba/)  
+**–** [Photos de Daniel](/galeries/1447a9374faea7dbf8dbab64/)

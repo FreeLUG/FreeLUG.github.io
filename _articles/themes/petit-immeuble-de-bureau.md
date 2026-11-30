@@ -60,4 +60,4 @@ L’ascenseur dessert uniquement le quatrième étage, c’est à dire le bas de
 
 C’est avec plaisir que j’ai pu présenter cet immeuble dans diverses expositions. Il a participé au début du [quartier des affaires](/articles/le-quartier-des-affaires-freelug/). On peut dire qu’il est temps qu’il prenne sa retraite et qu’il laisse la place à ses grands frères...
 
-[Galerie photo](http://photos.freelug.org/main.php/v/JAC/MOC/Batiment/maison-immeuble/immeubleblanc/).
+[Galerie photo](/galeries/e030b4e2c1d4717e21ce4afe/).

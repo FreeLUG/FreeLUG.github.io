@@ -58,7 +58,7 @@ Ronan
 
 * * *
 
-**–** [Photos de Jean-Marc](http://photos.freelug.org/main.php/v/barr__/expositions/2009/Theix/)  
-**–** [Photos de Ronan](http://photos.freelug.org/main.php/v/ronan/nov09/)  
+**–** [Photos de Jean-Marc](/galeries/1f7e8744baffd47efbe491b6/)  
+**–** [Photos de Ronan](/galeries/9415dc56adf1115dc499b268/)  
 **–** [Le blog des 24h](http://24hdujeu.over-blog.com/)  
 **–** [Leurs photos](http://24hdujeu.over-blog.com/album-1514118.html)

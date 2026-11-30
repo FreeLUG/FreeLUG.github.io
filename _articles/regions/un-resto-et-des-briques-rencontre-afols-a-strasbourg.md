@@ -68,4 +68,4 @@ Enfin, tandis que les chaises s’empilaient déjà sur les tables à l’autre 
 
 ...en attendant la grande rencontre de Fana’briques !
 
-[Les photos de la soirée](http://photos.freelug.org/main.php/v/legophil/resto-afols-310807/)
+[Les photos de la soirée](/galeries/1b487e7208b33705684bef34/)

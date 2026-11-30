@@ -47,4 +47,4 @@ Un tas de choses exposées, du City, du Technic, du Bionicle, du seventies (par 
 
 ## Galeries photos
 
-[Photos d’Erik](http://photos.freelug.org/main.php/v/brickerik/expositions/2011/Saizerais/)
+[Photos d’Erik](/galeries/b5afebf19b8efa38572232e4/)

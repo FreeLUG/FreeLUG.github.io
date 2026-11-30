@@ -60,4 +60,4 @@ Par contre, la minifig-meunier peut faire pivoter le toit comme elle le souhaite
 
 **Sac de farine contre sac de blé !**
 
-[Galerie photo.](http://photos.freelug.org/main.php/v/JAC/Concour/MoulinRef2010/)
+[Galerie photo.](/galeries/943de3a7d6508956e7e3b497/)

@@ -78,7 +78,7 @@ Deuxième défi au cours de cette présentation à la presse de présenter les d
 
 Le deuxième bateau est le Marie Chriso II. Ils ont été exposés plus de deux mois au musée de la pêche, récupérés juste à temps avant mon hospitalisation.
 
-[Voici le lien vers mon album photo sur la galerie FreeLUG](http://photos.freelug.org/main.php/v/Bonnet+rouge/Gallois+Didier_002/)
+[Voici le lien vers mon album photo sur la galerie FreeLUG](/galeries/27c31a8285db2312289c27be/)
 
 J’ai passé deux jours fatigants après un si court repos après l’hôpital, mais quel plaisir d’être avec d’autres AFOL’s et pouvoir montrer que l’on peut faire beaucoup de chose avec des briques LEGO standards ELTEP (En LEGO Tout Est Possible)
 
@@ -165,7 +165,7 @@ L’équipe d’exposants :
 
 ## galeries de photos
 
-**–** [Rémi B](http://photos.freelug.org/main.php/v/Bug_s/Expo/BEVLS12/) /  
-**–** [Cédric](http://photos.freelug.org/main.php/v/maitresoda/veneux+2012/)  
-**–** [Daniela](http://photos.freelug.org/main.php/v/Daniela+et+Sylv1/Expositions/2012/Briqu+Expo+Veneux+2012/Exposition/)  
-**–** [Erik](http://photos.freelug.org/main.php/v/brickerik/expositions/2012/BE_Veneux/)
+**–** [Rémi B](/galeries/8c3bd34983826091ae5583d2/) /  
+**–** [Cédric](/galeries/82e2fb7b1796c75333af33b8/)  
+**–** [Daniela](/galeries/40432545f76d75d2d480e3df/)  
+**–** [Erik](/galeries/5fd68d0ae394cfa175c0fa90/)

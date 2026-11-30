@@ -130,4 +130,4 @@ Je ne sais pas si cette review vous donnera l’envie d’acheter de set, mais e
 
 **Pierre**
 
-[Galerie Photo](http://photos.freelug.org/main.php/v/Pierre_13/Reviews/21304/)
+[Galerie Photo](/galeries/28e271d086fa6c910e8fd8cc/)

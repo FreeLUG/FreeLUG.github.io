@@ -65,7 +65,7 @@ On notera de nouveaux autocollants au bas des wagons qui apportent une touche de
 
 En résumé, j’ai apprécié le nombre de wagons et de véhicules. Je regrette juste un montage un peu rapide et facile.
 
-[Plus de photos dans ma galerie](http://photos.freelug.org/main.php/v/chatpin/7898/).
+[Plus de photos dans ma galerie](/galeries/6adef434140baaea9cbca5bf/).
 
 ![](/media/archive/2006/8e11be67bf1ceecdf73d5123.webp)
 

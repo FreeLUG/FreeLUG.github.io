@@ -207,11 +207,11 @@ Et enfin Brigitte qui proposait un coin construction
 * * *
 
 **Galeries photos**  
-**–** [Jean-Marc](http://photos.freelug.org/main.php/v/barr__/expositions/2010/stmartin/)  
-**–** [Ronan](http://photos.freelug.org/main.php/v/ronan/Saint-Martin-des-Champs/)  
-**–** [Erik](http://photos.freelug.org/main.php/v/brickerik/expositions/2010/saintmartin/)  
-**–** [Ghislain](http://photos.freelug.org/main.php/v/Dagobot/expo_saint_Martin_2010/)  
-**–** [Pierre](http://photos.freelug.org/main.php/v/pierrel/exposition/2010/stmartin10/)  
+**–** [Jean-Marc](/galeries/1ca11b1af92ea044ef67321b/)  
+**–** [Ronan](/galeries/a4b2868582945d95973e2484/)  
+**–** [Erik](/galeries/fc291b9c0ad7114390c2dc46/)  
+**–** [Ghislain](/galeries/29ba94216d12c603d746c5b0/)  
+**–** [Pierre](/galeries/8029e48853d5823f693080e7/)  
 **–** [Paul](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=432574)  
 **–** [Topic sur Legopirate](http://www.legopirate.fr/forum/phpBB3/viewtopic.php?p=131638#p131638)  
 **–** [Topic sur SeTechnic](http://www.setechnic.com/Forum/topic3107.html)

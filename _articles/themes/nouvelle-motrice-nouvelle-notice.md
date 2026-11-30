@@ -22,7 +22,7 @@ Depuis Pascal a retravaillé cette création et un an plus tard (février 2005) 
 Comme vous le constatez ce nouvel habit fait la part belle à des couleurs plus ou moins inhabituelles en LEGO® : le marron et surtout l’orange.
 
 C’était là un objet de choix pour créer une notice qui vous permettra de remonter chez vous cette maquette, notice disponible sur [Brickshelf](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=119428)  
-et [FreeLUG](http://photos.freelug.org/main.php/v/6studs/BB63000/).
+et [FreeLUG](/galeries/b11e27a3f333e14303e1aaa5/).
 
 ![](/media/archive/2005/bfd065c40d5ca3b31aeb7599.webp)
 

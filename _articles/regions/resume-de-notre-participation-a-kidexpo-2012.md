@@ -48,4 +48,4 @@ Quelques jeux LEGO Games étaient en démonstration dans l’espace jeux de soci
 
 ## Galeries Photos
 
-**–** [Christophe](http://photos.freelug.org/main.php/v/tottoff/Expositions/Kidexpo+2012/)
+**–** [Christophe](/galeries/1aa93fb0eb3bebf3cf7a92d9/)

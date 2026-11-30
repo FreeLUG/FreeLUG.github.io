@@ -31,4 +31,4 @@ Les catalogues LEGO sont partis comme des petits pains, j’ai répondu aux ques
 
 A 18h, démontage du stand, les organisateurs étaient satisfaits, la recette de cette journée servira à financer en partie les recours judiciaires pour retarder l’ouverture de la décharge.
 
-[Galerie photos](http://photos.freelug.org/main.php/v/barr__/expositions/2012/plourin/)
+[Galerie photos](/galeries/1d8eaa5f61e66b9ef31247d5/)

@@ -47,6 +47,6 @@ Et enfin le décollage :
 
 ![](/media/archive/2012/b2222a318efdf883cdc80c20.webp)
 
-Le lien vers la galerie de [toutes mes photos.](http://photos.freelug.org/main.php/v/JAC/Concour/L13N17/)
+Le lien vers la galerie de [toutes mes photos.](/galeries/ba3744e4b3a0768eb36d42c4/)
 
 Pour surveiller la suite du concours c’est [ici](http://www.brickpirate.net/forum/phpBB3/viewtopic.php?f=50&t=11468), il y a beaucoup de thèmes différents abordés.

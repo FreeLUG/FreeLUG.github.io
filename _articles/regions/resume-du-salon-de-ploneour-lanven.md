@@ -31,7 +31,7 @@ J’ai présenté en avant première un nouveau bateau, un patrouilleur des Affa
 
 En conclusion,les organisateurs ont été ravis de notre prestation, vive Plonéour-Lanvern 2012.
 
-**–** [Galerie photos](http://photos.freelug.org/main.php/v/barr__/expositions/2009/Ploneour2009/)  
+**–** [Galerie photos](/galeries/8617ecd24bb56ec5335ec59e/)  
 **–** [Article dans Ouest France](http://www.ouest-france.fr/actu/actuLocale_-Le-Festival-du-modelisme-tient-sa-place-_29174-avd-20090606-56180075_actuLocale.Htm)
 
 jean-marc

@@ -107,6 +107,6 @@ manque Daniela, Samuel et Denis parti dans les briques ou les mocs...
 
 ## Galerie photos
 
-**–** [Photos d’Eric](http://photos.freelug.org/main.php/v/f1tvf/expositions/skaerbaek2012/)  
-**–** [Photos de Sébastien](http://photos.freelug.org/main.php/v/sebhamon/2012/Skaerbaek/)  
-**–** [Photos d’Erik](http://photos.freelug.org/main.php/v/brickerik/expositions/2012/Skaerbaek/)
+**–** [Photos d’Eric](/galeries/3ceeb5330dcbfab50931193f/)  
+**–** [Photos de Sébastien](/galeries/12d1f3fe6486495d72f833bd/)  
+**–** [Photos d’Erik](/galeries/7e2768c42f7a7d945f215de0/)

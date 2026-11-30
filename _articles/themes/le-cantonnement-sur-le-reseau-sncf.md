@@ -129,4 +129,4 @@ J’ai reproduit un signal qui peut être placé en pleine voie et qui comporte 
 
 **Notice de construction d’un signal 4 feux.**
 
-[Galerie photos de mon signal en briques](http://photos.freelug.org/main.php/v/JAC/MOC/Train/Signal4feux/)
+[Galerie photos de mon signal en briques](/galeries/a6d94cb0e1c6bc286f61bfad/)

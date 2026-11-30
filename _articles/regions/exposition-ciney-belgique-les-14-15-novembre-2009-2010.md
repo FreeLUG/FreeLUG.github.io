@@ -57,4 +57,4 @@ Ce qui m’a frappé et touché à Ciney, c’était le fait de ne pas avoir eu 
 
 Ainsi j’avais placé un Wall-E à hauteur des yeux des enfants, qui s’empressaient de tirer la main de leur parent pour leur dire "_Regarde, c’est Wall-E !!!_"
 
-[Les photos de ce week end](http://photos.freelug.org/main.php/v/Charlie/CINEY/).
+[Les photos de ce week end](/galeries/d192fb7f365942fbd121e14b/).

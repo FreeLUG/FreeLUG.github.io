@@ -50,5 +50,5 @@ En conclusion, le public a été conquis par nos LEGO, beaucoup de convivialité
 
 Jean-marc, qui a ramassé des capsules de champagne pour la suite de la collection de ma regrettée femme (plus de 450 capsules différentes à ce jour).
 
-**–** [Photos du salon](http://photos.freelug.org/main.php/v/barr__/expositions/2010/tinqueux/)  
+**–** [Photos du salon](/galeries/a1da8e7276092120e56fb48f/)  
 **–** [Topic sur SeTechnic](http://www.setechnic.com/Forum/topic3087.html)

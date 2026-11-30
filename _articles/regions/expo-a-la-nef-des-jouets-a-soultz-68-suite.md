@@ -42,6 +42,6 @@ Je voudrais également remercier toute l’équipe de la Nef des Jouets pour l�
 
 L’exposition ne fait que commencer !
 
-Vous pouvez retrouvez d’[autres informations sur cette exposition](/regions/alsace/) sur notre site, et bien sûr plein de photos dans la [galerie](http://photos.freelug.org/main.php/v/samrotule/).
+Vous pouvez retrouvez d’[autres informations sur cette exposition](/regions/alsace/) sur notre site, et bien sûr plein de photos dans la [galerie](/galeries/d009e0c25dee2b284d2cd378/).
 
 A suivre...

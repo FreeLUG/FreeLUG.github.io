@@ -92,10 +92,10 @@ La seule règle est l’interdiction à un module de lever la balle pour la tran
 
   
 **Pour plus d’information ou pour voir des exemples de modules :**  
-**–** [exemple d’un module de base](http://photos.freelug.org/main.php/v/-PZ/moc/techball/)  
+**–** [exemple d’un module de base](/galeries/e56d7332a2c6cef37f8596e0/)  
 **–** [exemple de module "style chantier"](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=286519)  
 **–** [présentation du Tech-ball sur le blog "La Mounière"](http://mouniere.blogspot.com/2008/03/techball-un-lego-sport-qui-grandit.html)  
 **–** [présentation d’un module sur "blogotechnic"](http://blogotechnic.blogspot.com/2008/07/moc-techball.html)  
-**–** [module de Nicolas](http://photos.freelug.org/main.php/v/nicolas_carel/TechBall/)  
+**–** [module de Nicolas](/galeries/7d040c932cc1e9cf3829ecc7/)  
 **–** [module de Nico de Strasbourg](http://lego.nico.free.fr/lego-techball.htm)  
 **–** [le topic Techball sur SeTechnic](http://www.setechnic.com/Forum/topic753.html)

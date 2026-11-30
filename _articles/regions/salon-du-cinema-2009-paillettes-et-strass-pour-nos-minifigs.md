@@ -137,4 +137,4 @@ Pour finir, merci à Jean-Louis de m’avoir hébergé durant ce salon et un gra
 
 ## Photos
 
-**–** [Photos d’Erik](http://photos.freelug.org/main.php/v/brickerik/expositions/2009/SalonCinema2009)
+**–** [Photos d’Erik](/galeries/36e07dd100e2b1588f11ebb9/)

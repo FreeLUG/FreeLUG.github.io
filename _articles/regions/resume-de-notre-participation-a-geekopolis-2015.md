@@ -33,4 +33,4 @@ LEGO avait également mis à disposition l’animation Dark Vador, personnage av
 
 Encore un joli succès pour notre stand !
 
-[Quelques photos supplémentaires](http://photos.freelug.org/main.php/v/brickerik/expositions/2015/Geekopolis/)
+[Quelques photos supplémentaires](/galeries/5afdf592591a1d8350345957/)

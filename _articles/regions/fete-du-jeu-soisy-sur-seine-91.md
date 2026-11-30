@@ -58,7 +58,7 @@ La mairie, grâce à un questionnaire à remplir remis lors de la sortie, a comp
 
 ## Photos et vidéos
 
-**–** [Mes photos](http://photos.freelug.org/main.php/v/FreeLUG/Animations/2011/Soisy_2011/)  
+**–** [Mes photos](/galeries/15b2b5d88573cf6615ca603a/)  
 **–** [Mes vidéos](http://photos.freelug.org/main.php/v/gmifr/Expositions/2011/Soisy2011/videos/)  
 **–** [Photos par la ville](http://www.soisysurseine.fr/spip.php?article833)  
 **–** [Présentation de la manifestation](http://www.soisysurseine.fr/spip.php?article826&var_recherche=jeux)  

@@ -61,4 +61,4 @@ Laurent
 
 * * *
 
-[Galerie photo](http://photos.freelug.org/main.php/v/Chimere/StRambert2013/)
+[Galerie photo](/galeries/1f32d3c80f499f586c6e1751/)

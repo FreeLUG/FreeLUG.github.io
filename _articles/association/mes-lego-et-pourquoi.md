@@ -25,13 +25,13 @@ Après avoir nettoyé et trié mes pièces LEGO, je décide de remonter des mod�
 
 Comme à l’époque je ne savais pas encore que Bricklink existait, je faisais mes achats de pièces sur Ebay, le plus souvent par lots de 10kg, à des prix variant entre 8 et 14 euros le kilo. J’achetais aussi des sets que je n’avais pas eu dans ma jeunesse (set de 150 à 300 euros).
 
-A force d’acheter des LEGO, je devais stocker et trier toujours plus. Parfois je remontais les sets inclus dans les lots de pièces. Au bout d’un an et demi, j’avais une belle collection de LEGO m’obligeant à trier avec plusieurs systèmes de stockage. A chaque fois, le même problème se présentait : soit trop petit, soit trop grand. ([Voir photo stockage](http://photos.freelug.org/main.php/v/Tof92/Stockage/)).
+A force d’acheter des LEGO, je devais stocker et trier toujours plus. Parfois je remontais les sets inclus dans les lots de pièces. Au bout d’un an et demi, j’avais une belle collection de LEGO m’obligeant à trier avec plusieurs systèmes de stockage. A chaque fois, le même problème se présentait : soit trop petit, soit trop grand. ([Voir photo stockage](/galeries/125e37d83d0ba31e27a6ae48/)).
 
 ![](/media/archive/2008/32a571ebc30868a7c1d734d0.webp)
 
 L’année suivante de la découverte de FreeLUG, je me suis enfin inscrit sur la liste d’information de l’association. Je suis repassé au salon l’année suivante pour aller directement voir le stand FreeLUG, toujours avec des yeux d’enfants (ceux qu’on a quand on ouvre une boîte LEGO).
 
-Puis un jour, sur la liste générale, tombe une invitation pour un pique-nique dans le parc André Citroën à Paris. C’est à cette occasion que je fais la connaissance de Qdm (Didier) avec sa famille, de Brickerik (Erik), de Gyclore (Manu) avec sa famille, de Philo avec sa femme et d’un autre fan de LEGO. Tous avaient amené une création (sauf moi) que j’ai pu apprécier, dont [la fourmi, la fusée et le ventilateur](http://photos.freelug.org/main.php/v/FreeLUG/Evennements/PiqueNique2007/).
+Puis un jour, sur la liste générale, tombe une invitation pour un pique-nique dans le parc André Citroën à Paris. C’est à cette occasion que je fais la connaissance de Qdm (Didier) avec sa famille, de Brickerik (Erik), de Gyclore (Manu) avec sa famille, de Philo avec sa femme et d’un autre fan de LEGO. Tous avaient amené une création (sauf moi) que j’ai pu apprécier, dont [la fourmi, la fusée et le ventilateur](/galeries/ef4c866f3342551cf42509ce/).
 
 ![](/media/archive/2008/9ed748a391d5b555bb3c978a.webp)
 

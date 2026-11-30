@@ -16,7 +16,7 @@ Depuis très longtemps, j’avais un rêve fou, créer une boîte LEGO de A à Z
 
 Jusqu’à ce jour de Septembre 2003, ou je décide d’aller voir une course de camions au circuit de Charade en Auvergne. J’ai suivi les débuts où les pilotes étaient routiers la semaine et prenaient leur camion pour les faire tourner sur un circuit le week-end. Mais, depuis, les règles ont bien changé et aujourd’hui, ce sont de vrais bolides qui foncent sur les circuit européens, avec des contraintes de courses dont une vitesse maximale de 160 km/h. Cette vitesse doit être impressionnante dans une cabine d’un "truck" de 5,5 tonnes poussé par un moteur dépassant parfois les 1000 ch. Certains côtoient même des Porsche à l’accélération !
 
-Donc, malgré la pluie battante, je me suis baladé dans le paddock, l’accès étant libre aux visiteurs. J’ai pris pas mal de photos de tous ces camions si extraordinaires et si uniques. De retour chez moi je regarde les clichés que j’ai pris et je constate que je peux lire une adresse internet sur un beau Volvo aux couleurs rouge vifs. J’écris un petit mail de sympathie et sans aucune arrière-pensée, je présente mon diorama de courses de camions que j’exposai à l’époque. Vous pouvez voir les photos que j’ai pris lors de [l’exposition à Nohanent en 2007](http://photos.freelug.org/main.php/v/JAC/Exposition/Expositions2007/Nohanent-2007/).
+Donc, malgré la pluie battante, je me suis baladé dans le paddock, l’accès étant libre aux visiteurs. J’ai pris pas mal de photos de tous ces camions si extraordinaires et si uniques. De retour chez moi je regarde les clichés que j’ai pris et je constate que je peux lire une adresse internet sur un beau Volvo aux couleurs rouge vifs. J’écris un petit mail de sympathie et sans aucune arrière-pensée, je présente mon diorama de courses de camions que j’exposai à l’époque. Vous pouvez voir les photos que j’ai pris lors de [l’exposition à Nohanent en 2007](/galeries/e0eb11e388ca1e3540546955/).
 
 ![](/media/archive/2013/3316685eb40054dff8e8f113.webp)
 
@@ -62,11 +62,11 @@ Aujourd’hui, au vu du système des échanges de briques existant et des vendeu
 
 ## Liens
 
-Attention, le site "Lego-JAC-créations n’existe plus. Ma [galerie de créations](http://photos.freelug.org/main.php/v/JAC/) est maintenant sur le site FreeLUG.
+Attention, le site "Lego-JAC-créations n’existe plus. Ma [galerie de créations](/galeries/e08839e8ab7524e75f64399b/) est maintenant sur le site FreeLUG.
 
 [Le team TCS](http://s300232766.onlinehome.fr/index.html)
 
-[Le camion de course en LEGO](http://photos.freelug.org/main.php/v/JAC/Notices/TCS/)
+[Le camion de course en LEGO](/galeries/f4974c23f71154a0e6bc4338/)
 
 Plus de photos sur les courses de camions et tout les résultats :  
 [Les camions.com](http://www.lescamions.com/)

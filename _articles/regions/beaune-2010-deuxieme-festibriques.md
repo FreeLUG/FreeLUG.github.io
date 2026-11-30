@@ -179,10 +179,10 @@ _Romuald/Ramoutcho\_7387 de SeTechnic_
 
 ## Galerie photos
 
-**–** [Galerie de Jac](http://photos.freelug.org/main.php/v/JAC/Exposition/Expositions2010/Festibriques/)  
-**–** [Galerie de Xavier](http://photos.freelug.org/main.php/v/XavierD/Expo+Beaune/)  
-**–** [Galerie de Daniel](http://photos.freelug.org/main.php/v/DanSto/Evenements/Festibriques_2010/)  
-**–** [Galerie de Pierrolego](http://photos.freelug.org/main.php/v/pierrel/exposition/2010/festibriques/)  
+**–** [Galerie de Jac](/galeries/d2a4c8fe674eb9050051486d/)  
+**–** [Galerie de Xavier](/galeries/d6119c0bdc6022bf8f157e1c/)  
+**–** [Galerie de Daniel](/galeries/f819c6270472c4cac2729bcb/)  
+**–** [Galerie de Pierrolego](/galeries/10682fb4f1bd4fde89ac5a2a/)  
 **–** [Galerie photos de Fenix21000](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=419390)  
 **–** [Galerie de Ramoutcho (SeTechnic)](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=421332)
 

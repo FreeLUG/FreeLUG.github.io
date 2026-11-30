@@ -119,4 +119,4 @@ A part les autocollants à poser et les quelques défauts que j’ai signalés, 
 
 [![](/media/archive/2021/8b3585d172bd25f759a70de0.webp)](/media/archive/2021/original-eacafb65c3cc72dcfd273f93.webp)
 
-[Toutes les photos du montage](https://photos.freelug.org/main.php/v/JAC/review/SpeedChampion/76899/)
+[Toutes les photos du montage](/galeries/0336d48cf627c45d2812a808/)

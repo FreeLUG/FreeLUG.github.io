@@ -34,7 +34,7 @@ Une seule participation par personne.
 
 Les participants donnent autorisation de publication de leurs photos de participation sur les sites (et leurs extensions) :
 
-[Galerie FreeLUG FAA](http://photos.freelug.org/main.php/v/FreeLUG/FAA/)
+[Galerie FreeLUG FAA](/galeries/01b2bf0e28ebbb5e20fa35b3/)
 
 [Site FreeLUG](/)
 

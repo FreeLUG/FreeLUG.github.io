@@ -29,7 +29,7 @@ En fin d’après-midi, il y a eu 2 personnes de FreeLUG qui sont passées me vo
 
 Merci à tous les visiteurs.
 
-[Galerie photos](http://photos.freelug.org/main.php/v/davidkurys/expo-brick-isdoise2012/)
+[Galerie photos](/galeries/705b246521b73c944ee0f969/)
 
 _A bientôt pour une nouvelle exposition_
 

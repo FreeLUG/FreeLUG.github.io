@@ -125,4 +125,4 @@ Si on prend l’échelle du 1/16e :
 
 Pour finir, si vous êtes fan de cette Ferrari, vous pouvez y aller, vous ne serez pas déçus, il y a de très beaux détails rendus, des montages bien faits pour un résultat qui tient la route, c’est le cas de le dire.
 
-[Toutes les photos dans ma galerie](https://photos.freelug.org/main.php/v/JAC/review/Creator/10248/)
+[Toutes les photos dans ma galerie](/galeries/41448eeb56d81ce12e5d2da4/)

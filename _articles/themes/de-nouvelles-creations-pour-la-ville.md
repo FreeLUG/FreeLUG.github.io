@@ -18,10 +18,10 @@ Maintenant vous pouvez rajouter deux nouvelles créations que nous avons tenu à
 
 |  |  |
 | --- | --- |
-| Un taxi Londonien (London Cab) | [<IMG SRC="http://photos.freelug.org/galleries/MOC/Notices/thumbnail/TN-london\_cab.jpg" ALT="Taxi londonien">](http://photos.freelug.org/main.php/v/FreeLUG/MOC/Notices/london_cab.jpg.html) |
-| Un taxi New Yorkais (NY Cab) | [<IMG SRC="http://photos.freelug.org/galleries/MOC/Notices/thumbnail/TN-New\_york\_city\_cab.jpg" ALT="Taxi New-yorkais">](http://photos.freelug.org/main.php/v/6studs/BI/album49/new_york_city_cab.jpg.html) |
+| Un taxi Londonien (London Cab) | [<IMG SRC="/media/archive/2003/gallery-c770d0ad8f546143e5f51207.webp" ALT="Taxi londonien">](/media/archive/2003/gallery-c770d0ad8f546143e5f51207.webp) |
+| Un taxi New Yorkais (NY Cab) | [<IMG SRC="/media/archive/2003/gallery-598d16086021612dbf9ce815.webp" ALT="Taxi New-yorkais">](/media/archive/2003/gallery-2f9873207a71ed8dd9f8a6e6.webp) |
 
-Vous les trouverez dans la section photo (sous-répertoire notice) : [http://photos.freelug.org/main.php/v/FreeLUG/MOC/Notices/](http://photos.freelug.org/main.php/v/FreeLUG/MOC/Notices/)
+Vous les trouverez dans la section photo (sous-répertoire notice) : [/galeries/a335964610bace098768828b/](/galeries/a335964610bace098768828b/)
 
 Le taxi londonien s’accompagne de stickers "taxi" présent sur la notice.  
 Le taxi new yorkais s’accompagne de stickers qui peuvent être placés sur le toit blanc et qui  

@@ -40,6 +40,6 @@ En conclusion, que du positif !
 
 Merci à la famille Le Berre venue en visiteurs.
 
-[Galerie photos](http://photos.freelug.org/main.php/v/barr__/expositions/2011/treflez/)
+[Galerie photos](/galeries/cfa2d61cefcdcec0691ba942/)
 
 _Jean-Marc_

@@ -11,7 +11,7 @@ source_url: "https://www.freelug.org/spip.php?article1574"
 
 Pour notre cinquième participation pour ce salon bisannuel, nous avons présenté un diorama de 24 m par 1,5 m. Pour cette édition nous avons retracé la ligne Orléans - Rouen avec certains points marquants le long du tracé.
 
-Le plan du réseau est visible ici [http://photos.freelug.org/main.php/...](http://photos.freelug.org/main.php/v/sebhamon/Evenements2012/Orleans2012/).
+Le plan du réseau est visible ici [http://photos.freelug.org/main.php/...](/galeries/e3e05f2ba893394bee2b1517/).
 
 Voici donc une présentation de chacun des modules.
 
@@ -173,7 +173,7 @@ _Daniela_
 * * *
 
 Pour ma deuxième expérience à Orléans, il y a eu une très belle organisation et de très belle réalisation de la part de tous les exposants.  
-[http://photos.freelug.org/main.php/v/davidkurys/orleans2012/DSCF2030.JPG.html](http://photos.freelug.org/main.php/v/davidkurys/orleans2012/DSCF2030.JPG.html)  
+[/media/archive/2010/gallery-9cd787ce6a0e4e0811b0a619.webp](/media/archive/2010/gallery-9cd787ce6a0e4e0811b0a619.webp)  
 Je suis impatient de participer à la prochaine édition.
 
 Merci a tous, pour ce superbe week-end.
@@ -210,9 +210,9 @@ _Denis_
 
 ## Galerie photos
 
-**–** [Sébastien](http://photos.freelug.org/main.php/v/sebhamon/2012/orleans/)  
-**–** [David](http://photos.freelug.org/main.php/v/davidkurys/orleans2012/)  
-**–** [Erik](http://photos.freelug.org/main.php/v/brickerik/expositions/2012/Orleans/)  
-**–** [Gilles](http://photos.freelug.org/main.php/v/gmifr/Expositions/2012/Orleans_2012/Preparation/)  
-**–** [Denis](http://photos.freelug.org/main.php/v/dlaurencon/Expo/Orleans+2012/)  
+**–** [Sébastien](/galeries/f3b6d9151f07a0f7713c7eb1/)  
+**–** [David](/galeries/fa99f0500127466314a0abe6/)  
+**–** [Erik](/galeries/a6ad4b2a7e29a391bce8622b/)  
+**–** [Gilles](/galeries/0510affaf3dad9a2b7005af0/)  
+**–** [Denis](/galeries/28ecac0e6d5ffab67d9a423a/)  
 **–** [Pascal](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=517750)

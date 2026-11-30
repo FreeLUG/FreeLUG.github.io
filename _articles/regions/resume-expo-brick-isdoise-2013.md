@@ -87,7 +87,7 @@ Ce qui a permis de faire rêver petits et grands.
 
 Merci à tous les visiteurs pour cette fabuleuse journée.
 
-[Galerie photos](http://photos.freelug.org/main.php/v/davidkurys/expo-brick-isdoise2013/)
+[Galerie photos](/galeries/0b1b5e409c9e4e9eb7306514/)
 
 _A bientôt pour une nouvelle exposition_.
 

@@ -34,7 +34,7 @@ Petit bémol, les salons dans le Finistère connaissent une baisse inquiétante 
 
 J’ai pensé à Médérick pour les maquettes de bateaux très particuliers, à Jac pour un truck
 
-[Galerie de photos](http://photos.freelug.org/main.php/v/barr__/expositions/saintmartin2008/)
+[Galerie de photos](/galeries/d6bf0c5727641d356ed64274/)
 
 JEAN MARC et RONAN très contents du salon
 

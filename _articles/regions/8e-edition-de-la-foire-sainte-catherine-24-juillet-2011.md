@@ -81,4 +81,4 @@ A bientôt tout le monde, pour de nouvelles aventures, puisque ma présence à l
 
 _LaurentB & Bruno_
 
-[Galerie photos](http://photos.freelug.org/main.php/v/barr__/expositions/2011/catherine/)
+[Galerie photos](/galeries/e3607c4c8b9e63450922056d/)

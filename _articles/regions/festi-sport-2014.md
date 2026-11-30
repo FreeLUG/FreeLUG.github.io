@@ -24,7 +24,7 @@ Un espace construction avec les briques jaunes, Technic et Mindstorms et du Tech
 
 Il n’y a pas eu de match, ils ont beaucoup apprécié l’activité sur la journée. L’année dernière une mosaïque avait été construite. Il y a eu beaucoup d’enfants, Théo du club de St Martin-des-Champs était avec moi.
 
-[http://photos.freelug.org/main.php/...](http://photos.freelug.org/main.php/v/dam29/expo/sport/)
+[http://photos.freelug.org/main.php/...](/galeries/de95d036e05dc216d7aba798/)
 
 site du foyer Laïque  
 [http://www.flsm.infini.fr/](http://www.flsm.infini.fr/)

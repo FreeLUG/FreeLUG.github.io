@@ -83,7 +83,7 @@ Petite comparaison de l’ensemble.
 
 Bon, commençons tout de suite par poser les repères : 30 ans séparent les deux boîtes. Mais ce sont trente années sans bus dans la gamme City. On a bien eu [quelques cars pour équipes de foot en 2000](http://www.brickset.com/search/?query=3404-3407) mais rien dédié au transport public, si on fait exception du très particulier [Magicobus de la gamme Harry Potter](http://www.brickset.com/detail/?Set=4755-1), dédié au _transport d’urgence pour sorcières et sorciers en perdition_.
 
-Alors forcément, on ne cherchera pas à comparer les deux. Si le 379 a tout le charme de la gamme LEGOLAND de l’époque, il proposait une vraie station de bus plutôt qu’un simple abri (abri pouvant compléter le [Triffouillis](http://photos.freelug.org/main.php/v/FreeLUG/Triffouillis/Abribus/)) avec les accessoires indispensables (horloge, tableau d’horaires et même panneau routier), tous manquants à son successeur.
+Alors forcément, on ne cherchera pas à comparer les deux. Si le 379 a tout le charme de la gamme LEGOLAND de l’époque, il proposait une vraie station de bus plutôt qu’un simple abri (abri pouvant compléter le [Triffouillis](/galeries/644a1e3e3a352c9da5fbac4f/)) avec les accessoires indispensables (horloge, tableau d’horaires et même panneau routier), tous manquants à son successeur.
 
 ![](/media/archive/2010/4362a41a864126816a9a5741.webp)
 

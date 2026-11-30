@@ -30,4 +30,4 @@ Christophe et Jean-Louis sont venus en simples visiteurs et sont repartis les br
 
 Nos quelques photos :  
 **–** [Guss](http://guss.teammu.com/modules/extgallery/public-album.php?id=50)  
-**–** [Erik](http://photos.freelug.org/main.php/v/brickerik/expositions/2008/maxitoys2008/)
+**–** [Erik](/galeries/075396557977bd31938b2ab1/)

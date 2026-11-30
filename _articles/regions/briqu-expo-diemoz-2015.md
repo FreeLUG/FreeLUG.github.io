@@ -247,6 +247,6 @@ Didier
 
 * * *
 
-[Photos de Didier](http://photos.freelug.org/main.php/v/6studs/Expos/Diemoz2015/)
+[Photos de Didier](/galeries/ea8af096d00317ccacb4cce7/)
 
-[Photos de JAC](http://photos.freelug.org/main.php/v/JAC/Exposition/2015/BriquexpoDiemoz/)
+[Photos de JAC](/galeries/2dd447ca68142f38b8135901/)

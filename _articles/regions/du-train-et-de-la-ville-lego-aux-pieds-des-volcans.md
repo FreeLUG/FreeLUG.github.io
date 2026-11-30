@@ -122,6 +122,6 @@ _PierroLego_
 
 ## Galerie photos
 
-**–** [Galerie photos de Jérôme "JAC"](http://photos.freelug.org/main.php/v/JAC/Exposition/2012/Chamaliere/)  
-**–** [Galerie photos de PierroLego](http://photos.freelug.org/main.php/v/pierrel/exposition/2012/chamalieres/)  
-**–** [Galerie photos de Philippe "frogleap"](http://photos.freelug.org/main.php/v/Frogleap/ExpositionsLego/Chamalieres2012/)
+**–** [Galerie photos de Jérôme "JAC"](/galeries/a98de4f697c850f17b09a3f1/)  
+**–** [Galerie photos de PierroLego](/galeries/dd33ca7be06492064e5a30d4/)  
+**–** [Galerie photos de Philippe "frogleap"](/galeries/6f9f98374c99de13c22bcf3f/)

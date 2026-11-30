@@ -86,5 +86,5 @@ Et ptet à la prochaine..?
 **Galeries photos :**
 
 -   [Galerie de Fred "Phoenix"](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=498852)
--   [Galerie de PierreC "Tribolego"](http://photos.freelug.org/main.php/v/Pierre_13/Expos/2012/Migennes/)
--   [Gelrie d’Erik](http://photos.freelug.org/main.php/v/brickerik/expositions/2012/migennes/)
+-   [Galerie de PierreC "Tribolego"](/galeries/8d70b34df8f5275d390105ac/)
+-   [Gelrie d’Erik](/galeries/c06ebf5045fa5e4dacf1b856/)

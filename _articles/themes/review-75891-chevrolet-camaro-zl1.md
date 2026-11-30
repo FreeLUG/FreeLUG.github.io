@@ -72,4 +72,4 @@ Voilà ma version finale avec les trains de roues élargis. Ca rajoute une stabi
 
 En conclusion, on reste sur une construction Speed Champion, assez vite assemblée et très jouable, comme une vraie voiture. C’est simple et solide. On est encore envahi d’autocollants, il faut s’y coller ! L’arceau est bien prévu, il reste bien en place et se relève pour sortir la minifig. On ne fait pas le plein à chaque instant, si, ah bon.
 
-[Toutes les photos](https://photos.freelug.org/main.php/v/JAC/review/SpeedChampion/75891/)
+[Toutes les photos](/galeries/0073507d7a33d5ace0d29a7f/)

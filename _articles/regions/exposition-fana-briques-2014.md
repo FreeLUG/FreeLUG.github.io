@@ -101,4 +101,4 @@ A l’année prochaine !
 
 Galerie photos :
 
-[Photos d’Eric](http://photos.freelug.org/main.php/v/f1tvf/expositions/fana2014/)
+[Photos d’Eric](/galeries/e09d97937d4d8ce94d0f3daa/)

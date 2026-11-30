@@ -328,10 +328,10 @@ Bravo à tous !!
 
 **Galerie photos**
 
-[JAC](http://photos.freelug.org/main.php/v/JAC/Exposition/2013/Diemoz/)
+[JAC](/galeries/e295a2c028dde6d5da0e2e38/)
 
-[CoLego](http://photos.freelug.org/main.php/v/nicolas_carel/expo_diemoz_2013/)
+[CoLego](/galeries/846faffaa53c1df4b619c93f/)
 
-[Yannoch06](http://photos.freelug.org/main.php/v/yannoch06/BE+Diemoz+2013/)
+[Yannoch06](/galeries/b40fceeae73bd930adf65939/)
 
-[Chimere](http://photos.freelug.org/main.php/v/Chimere/BriquexpoDiemoz2013/)
+[Chimere](/galeries/99de3c02be73ccf24c8b1c4a/)

@@ -37,7 +37,7 @@ Le Constructeur, quant à lui, s’engage à construire le modèle avec ses prop
 
 Depuis que je vis en Chine, il m’est arrivé à plusieurs reprises de participer à distance à différentes rencontres :
 
-**Un minigolf pour l’exposition Saint Rambert 2007** (Constructeur : Loys et Denis. Voir [la galerie de Loys](http://photos.freelug.org/main.php/v/Chimere/Minigolf/) pour plus de photos)
+**Un minigolf pour l’exposition Saint Rambert 2007** (Constructeur : Loys et Denis. Voir [la galerie de Loys](/galeries/a743e645b3542f3b70fe123c/) pour plus de photos)
 
 ![](/media/archive/2012/d2efd0a49841e8ac9034235a.webp)
 

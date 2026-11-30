@@ -26,4 +26,4 @@ Prochaine visite : [forum des associations à Saint Martin des Champs](/article
 
 Jean-Marc
 
-[Photos avec la journée du petit breton chez les cousins de la marine et du chemin de fer](http://photos.freelug.org/main.php/v/barr__/expositions/2009/Mespaul2009/)
+[Photos avec la journée du petit breton chez les cousins de la marine et du chemin de fer](/galeries/a8e0015d38821042185b2b91/)

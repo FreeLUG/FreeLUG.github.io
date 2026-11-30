@@ -29,4 +29,4 @@ A l’année prochaine !
 
 * * *
 
-[Voir les photos de Frogleap](http://photos.freelug.org/main.php/v/Frogleap/ExpositionsLego/Chamalieres2013/)
+[Voir les photos de Frogleap](/galeries/d759dc71d7da0e4d200d557e/)

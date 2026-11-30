@@ -34,7 +34,7 @@ Superbe sculpture réalisée par Daniel. Alors ! C’est pour quand le baskette
 
 ![](/media/archive/2009/32b3697e978a0dad604bd02c.webp)
 
-[Les photos de Marc K.](http://photos.freelug.org/main.php/v/marckl/plobsheim2009)
+[Les photos de Marc K.](/galeries/7ff4fa780ef8e36be0482374/)
 
 Le [petit film de Daniel du layout de Plobsheim](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=377220) est visible sur brickshelf.
 

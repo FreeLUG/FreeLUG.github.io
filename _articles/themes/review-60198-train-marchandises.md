@@ -203,4 +203,4 @@ Vous aurez sûrement compris que je reste un fan du système "PFS", surtout pour
 -   Durée du système de commande "PFS" de 2006 à 2018 : 12 ans. En sachant tout de même que pour l’instant les pièces sont encore disponible sur le s@h.
 
 Toutes les photos et plus dans la galerie de montage :  
-[https://photos.freelug.org/main.php/v/JAC/review/train/60198/](https://photos.freelug.org/main.php/v/JAC/review/train/60198/)
+[/galeries/740a314a3229b5b99ac847d1/](/galeries/740a314a3229b5b99ac847d1/)

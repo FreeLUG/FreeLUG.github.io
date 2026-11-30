@@ -32,7 +32,7 @@ L’expo qui a duré 8 jours sous surveillance de la mairie, a reçu quelques 20
 
 Mme Trait m’a également offert un reportage et interview par le journal régional La Montagne qui devait être sur mes réalisations, et fut en fait sur moi et mes briques, une page entière et un encart sur la une. Je n’ai pas oublié FreeLUG, voir ci-dessous.
 
-voici donc sur ma galerie [toutes les photos](http://photos.freelug.org/main.php/v/dannylou/expos/2013_001/).
+voici donc sur ma galerie [toutes les photos](/galeries/593a38e0c26cac9b9dc71a80/).
 
 Mamy Danny
 

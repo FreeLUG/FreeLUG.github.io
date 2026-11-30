@@ -23,4 +23,4 @@ Le Finistère est décidément un département riche en salons de qualité -7- �
 
 Prochain rendez vous : Salon national de Lorient les 18 et 19 Novembre.
 
-[Galerie de photos](http://photos.freelug.org/main.php/v/barr__/brest/)
+[Galerie de photos](/galeries/25bfff4e320c83335f62f277/)

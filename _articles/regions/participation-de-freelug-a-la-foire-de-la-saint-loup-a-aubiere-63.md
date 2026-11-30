@@ -77,10 +77,10 @@ Et surtout, un grand merci et bravo à Philippe, pour son accueil, la gestion de
 
 ## Galerie photo
 
-[JAC](http://photos.freelug.org/main.php/v/JAC/Exposition/2014/Aubiere/)
+[JAC](/galeries/e67c967431905c2bb9990739/)
 
-[mamy danny](http://photos.freelug.org/main.php/v/dannylou/expos/Aubiere+2014++st+Loup/)
+[mamy danny](/galeries/c6d3c949cce0dd6c003ce9e9/)
 
-[Frogleap](http://photos.freelug.org/main.php/v/Frogleap/ExpositionsLego/Aubiere2014/)
+[Frogleap](/galeries/9b3e4d12a3c2a589754ef853/)
 
-[Timivox](http://photos.freelug.org/main.php/v/Timivox/Aubiere+2014/)
+[Timivox](/galeries/7fca40442ce96c755cd189f7/)

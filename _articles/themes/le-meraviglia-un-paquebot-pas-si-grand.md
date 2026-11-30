@@ -67,4 +67,4 @@ Finalement c’est comme ça qu’il est le mieux présentable à mon gout ! Il
 [![](/media/archive/2018/5a2a0a26ea4fa482cfa5b88c.webp)](/media/archive/2018/original-332891d63e5a91239ba625e6.webp)
 
 La galerie complète :  
-[40227 Meraviglia](http://photos.freelug.org/main.php/v/JAC/review/40227/)
+[40227 Meraviglia](/galeries/accfcc42c7727f55c293b590/)

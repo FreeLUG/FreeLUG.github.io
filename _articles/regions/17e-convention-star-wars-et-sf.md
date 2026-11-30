@@ -109,5 +109,5 @@ _Pierre / Tribolego_
 
 ## Galerie photos
 
-**–** [JAC](http://photos.freelug.org/main.php/v/JAC/Exposition/2015/Cusset/)  
-**–** [Mamy danny](http://photos.freelug.org/main.php/v/dannylou/expos/expos_001_002/)
+**–** [JAC](/galeries/559989ecb13202ba596b1654/)  
+**–** [Mamy danny](/galeries/1f8988425d8129476dac2582/)

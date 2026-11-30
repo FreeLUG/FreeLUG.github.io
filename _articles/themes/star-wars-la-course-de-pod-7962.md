@@ -103,4 +103,4 @@ Beaucoup de personnages pour ce set mais moins que dans la version de 1999 qui c
 
 Malgré les quelques points négatifs, cette boîte me plait beaucoup, je recommande...
 
-Pour plus de photos, voir la [galerie](http://photos.freelug.org/main.php/v/JAC/review/7962/).
+Pour plus de photos, voir la [galerie](/galeries/a59aa9a54669a0c25f51654d/).

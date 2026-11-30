@@ -77,6 +77,6 @@ Kit Fisto et Pierrolego
 
 * * *
 
-**–** [Galerie JAC](http://photos.freelug.org/main.php/v/JAC/Exposition/Expositions2009/Pouilly-2009/)  
-**–** [Galerie Pierrolego](http://photos.freelug.org/main.php/v/pierrel/exposition/pouilly/)  
-**–** [Galerie Kit Fisto](http://photos.freelug.org/main.php/v/Kit+Fisto/Expo/Pouilly2009/)
+**–** [Galerie JAC](/galeries/0a5a8fb106c9f0550151eb3f/)  
+**–** [Galerie Pierrolego](/galeries/6eb2a91de9cd4bae6a816d76/)  
+**–** [Galerie Kit Fisto](/galeries/8f7ee1e21e83f770942dc0df/)

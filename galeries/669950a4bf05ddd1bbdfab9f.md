@@ -1,0 +1,52 @@
+---
+"layout": "gallery"
+"title": "Triffouillis"
+"permalink": "/galeries/669950a4bf05ddd1bbdfab9f/"
+"description": "Photos archivées de l’album Triffouillis."
+"source_url": "https://photos.freelug.org/FreeLUG/Triffouillis/"
+"children":
+  - "title": "toilettes"
+    "url": "/galeries/6465bebcbb6f37b354a71fb5/"
+  - "title": "SapinNoel"
+    "url": "/galeries/267e6472cfb234797892db54/"
+  - "title": "Poubelle"
+    "url": "/galeries/62b36b7397667c73b0509826/"
+  - "title": "PoteauElectrique"
+    "url": "/galeries/d0547118ee4cf166d155f102/"
+  - "title": "PiqueNique"
+    "url": "/galeries/15d18cade3048c8e2fb95869/"
+  - "title": "panneaupublicitaire"
+    "url": "/galeries/1d921968977540e096d2fbf1/"
+  - "title": "monumentauxmorts"
+    "url": "/galeries/2e42ad7c7e1782daea49bc69/"
+  - "title": "Lampadaire"
+    "url": "/galeries/9a9c671b19419c23d6187e8c/"
+  - "title": "Fontaine"
+    "url": "/galeries/e60cc410ffb9b12a47027e6b/"
+  - "title": "filedattente"
+    "url": "/galeries/9ea0e4577f7698cf7905ddba/"
+  - "title": "feutricolore"
+    "url": "/galeries/0ce46ecfb46bffca13a5bf6c/"
+  - "title": "cabinetelephonique"
+    "url": "/galeries/fb1822b0ca3b2dbe4884660b/"
+  - "title": "BorneIncendie"
+    "url": "/galeries/e90960e440a324434dedc34d/"
+  - "title": "barbecue"
+    "url": "/galeries/b688cacf3c737b779baf1be3/"
+  - "title": "banc"
+    "url": "/galeries/6321536d52aca70099e28193/"
+  - "title": "bacafleurs"
+    "url": "/galeries/d379788463d1bc81811164d2/"
+  - "title": "Abribus"
+    "url": "/galeries/644a1e3e3a352c9da5fbac4f/"
+"photos":
+  - "title": "triffouillis_logo"
+    "image": "/media/archive/2010/gallery-1da874f73e210d3e630970aa.webp"
+    "width": 150
+    "height": 150
+"articles":
+  - "title": "Du Triffouillis dans la galerie FreeLUG"
+    "url": "/articles/du-triffouillis-dans-la-galerie-freelug/"
+---
+
+Copies locales des photos de cet album, optimisées pour le web sans recadrage. Les légendes d’origine sont conservées.

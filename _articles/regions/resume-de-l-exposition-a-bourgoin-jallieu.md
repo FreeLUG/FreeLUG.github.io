@@ -121,9 +121,9 @@ Anio.
 ## Galeries de photos
 
 **–** [Photos de Loys](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=372036)  
-**–** [Photos de Pierre LAURENGE](http://photos.freelug.org/main.php/v/pierrel/exposition/bj09/)  
-**–** [Photos de Jérôme/JAC](http://photos.freelug.org/main.php/v/JAC/Exposition/Expositions2009/BourgoinJ-2009/)  
-**–** [Photos de Nicolas](http://photos.freelug.org/main.php/v/nicolas_carel/Bourgoin2009/)  
+**–** [Photos de Pierre LAURENGE](/galeries/8b686c8bbcbd3bd5c8fbf473/)  
+**–** [Photos de Jérôme/JAC](/galeries/cff06f7400b258c6ce569f66/)  
+**–** [Photos de Nicolas](/galeries/4bc67337e287184016eb3ed5/)  
 **–** [Photos de Denis](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=369755)  
 **–** [Photos d’Anio](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=365745)  
 **–** [Le résumé (avec vidéos) par les membres du forum SeTechnic](http://www.setechnic.com/Forum/topic1422-15.html)

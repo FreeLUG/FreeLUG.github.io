@@ -35,7 +35,7 @@ Jean-Louis avait également amené son diorama de la plate-forme d’Endor ainsi
 
 Durant les quatre jours, nous avons également eu l’occasion de construire quelques boîtes de la gamme StarWars que nous avons ajoutées au fil du temps.
 
-Autant dire que les StarWars ont toujours du succès, surtout que nous avions [à proximité un grand AT-AT](http://photos.freelug.org/main.php/v/JLB/Kultima2008/JLB-P1040581.JPG.html) et une [501ème](http://www.501frenchgarrison.com/) jamais très loin et toujours disponible pour une photo avec leur version Minifig.
+Autant dire que les StarWars ont toujours du succès, surtout que nous avions [à proximité un grand AT-AT](/media/archive/2008/gallery-f9dd27fc3fb69f4f776e8d38.webp) et une [501ème](http://www.501frenchgarrison.com/) jamais très loin et toujours disponible pour une photo avec leur version Minifig.
 
 ![](/media/archive/2008/d2198048e6a17663e2c58161.webp)
 
@@ -57,7 +57,7 @@ C’est Erik qui a fait tout feu tout flamme avec ce très beau volcan crachant 
 
 ![](/media/archive/2008/7fb684c2a3f95027511a6bdc.webp)
 
-Le village de Manu recélait de scènes savoureuses où l’humour [côtoyait le gore](http://photos.freelug.org/main.php/v/brickerik/expositions/kultiverse2008/P7040103.JPG.html), voir le second degré parfois situé au-dessous de la ceinture.
+Le village de Manu recélait de scènes savoureuses où l’humour [côtoyait le gore](/media/archive/2008/gallery-711060efe87992b0ed9e807d.webp), voir le second degré parfois situé au-dessous de la ceinture.
 
 ![](/media/archive/2008/d92c89681d2065556c398ed9.webp)
 
@@ -106,9 +106,9 @@ Mais la Japan Expo, c’est surtout son ambiance essentiellement offerte par les
 ## Galeries de photos
 
 Les galerie photos :  
-**–** [Erik](http://photos.freelug.org/main.php/v/brickerik/expositions/2008/kultiverse2008/)  
-**–** [Didier](http://photos.freelug.org/main.php/v/La-Gallerie-de-qdm/Expositions/2008-Kultiverse/)  
-**–** [Manu](http://photos.freelug.org/main.php/v/Gyclore/Expositions/Kultima/Expo/)  
-**–** [JLB](http://photos.freelug.org/main.php/v/JLB/Kultima2008/)
+**–** [Erik](/galeries/40607a035fb6249a49b653c9/)  
+**–** [Didier](/galeries/b3b11940e0c2be7edc4b436c/)  
+**–** [Manu](/galeries/f83bc851f3e214c13420874d/)  
+**–** [JLB](/galeries/f2bc25d67a6bd40acec6850d/)
 
 La vidéo tournée par [Amalgamez](http://www.amalgamez.com/), vidéastes amateurs et indépendants : [http://www.dailymotion.com/mrkey/vi...](http://www.dailymotion.com/mrkey/video/x68f23_japan-expo-2008-episode4hobbies_webcam)

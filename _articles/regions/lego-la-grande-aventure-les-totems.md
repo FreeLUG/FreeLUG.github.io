@@ -273,6 +273,6 @@ Un article à venir pour un peu plus de détails sur l’avant-première car cel
 
 GILLES :
 
-DEAUVILLE :[http://photos.freelug.org/main.php/...](http://photos.freelug.org/main.php/v/gmifr/Expositions/2013/wb/)
+DEAUVILLE :[http://photos.freelug.org/main.php/...](/galeries/24ebbfc0e182717cafefca53/)
 
-PARIS :[http://photos.freelug.org/main.php/...](http://photos.freelug.org/main.php/v/gmifr/Expositions/2014/2014_LaGrandeAventure/AvantPremiere/)
+PARIS :[http://photos.freelug.org/main.php/...](/galeries/965027cea6613b18a50c5227/)

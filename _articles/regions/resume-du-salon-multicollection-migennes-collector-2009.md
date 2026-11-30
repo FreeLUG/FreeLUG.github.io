@@ -39,7 +39,7 @@ Vraiment un grand merci pour l’accueil de Fred, mais surtout à Audrey et Maxi
 **Quatre fous de SF et de LEGO !!**
 
 Une très belle alliance aussi entre Festibrique et FreeLUG pour présenter quelque chose de grandiose. Visitez nos galeries :  
-**–** [PierreL/PierroLego](http://photos.freelug.org/main.php/v/pierrel/exposition/migennes/)  
-**–** [Jérôme/JAC](http://photos.freelug.org/main.php/v/JAC/Exposition/Expositions2009/SW-2009/)  
+**–** [PierreL/PierroLego](/galeries/72728f637a01be958e8b30d3/)  
+**–** [Jérôme/JAC](/galeries/7eb57efc73c399f63e3ef128/)  
 **–** [Fred/Fenix21000](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=371337)  
-**–** [PierreC/Tribolego](http://photos.freelug.org/main.php/v/Pierre_13/Migennes2009/)
+**–** [PierreC/Tribolego](/galeries/2ca8cc8526179dc051232334/)

@@ -55,6 +55,6 @@ Plutôt dans l’esprit de mes tests de vitesse, le premier tracé du réseau co
 
 Les réseaux en extérieur, ce n’est pas une première, il en existe des tas et à toutes les échelles. Mais le construire en LEGO et le laisser en permanence dehors, ce n’est pas courant. Grâce à lui, aujourd’hui, je peux faire circuler mes trains quand je le souhaite sans rien gêner dans la maison et consacrer la pièce LEGO seulement à la construction.
 
-Le réseau est toujours en construction car il évolue au fur et à mesure des idées que j’ai et des échanges lors des jeux à plusieurs. Pour suivre son évolution, c’est par là : [Sur le réseau extérieur](http://photos.freelug.org/main.php/v/JAC/JouMOC/voiexterieure/)
+Le réseau est toujours en construction car il évolue au fur et à mesure des idées que j’ai et des échanges lors des jeux à plusieurs. Pour suivre son évolution, c’est par là : [Sur le réseau extérieur](/galeries/25db05b22f44dbbe724e64b3/)
 
 Pour un très bon tracé de la voie, référez-vous à l’article paru il y a quelques temps maintenant et qui aide bien : [Bien concevoir un circuit de trains en exposition](/articles/bien-concevoir-un-circuit-de-trains-en-exposition/)

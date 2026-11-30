@@ -23,11 +23,11 @@ Après avoir défini l’espace de chacun à l’aide de Track-designer ([voir p
 
 Un début de ce que pouvait donner 5m\*3m a été réalisé dans le salon.
 
-[![](/media/archive/2004/b01a72c0d4eaa2afe4f62bac.webp)](http://photos.freelug.org/main.php/v/FreeLUG/Expositions_parcs/Betton_2003/1764_GF_ville.jpg.html)
+[![](/media/archive/2004/b01a72c0d4eaa2afe4f62bac.webp)](/media/archive/2004/gallery-f82e5e4925a4df2e1a0d8d71.webp)
 
 Dès le vendredi après-midi, Gael et Fran commencaient à installer la table centrale. Cette installation a continué le samedi matin avec l’arrivée de Pascal, Erik, Etienne, Ronan et tardivement de Pascal et Mederick. En parallèle la vitrine a également été remplie avec des modèles anciens (merci Pascal et Erik).
 
-[![](/media/archive/2004/5c17757514a4171b7062df52.webp)](http://photos.freelug.org/main.php/v/FreeLUG/Expositions_parcs/Betton_2003/1770_GF_vitrine.jpg.html)
+[![](/media/archive/2004/5c17757514a4171b7062df52.webp)](/media/archive/2004/gallery-e74b974d7e5730450200635e.webp)
 
 Dès l’ouvertue à 14h, une foule nombreuse envahit la salle d’exposition. Les trains qui tournent attirent trés vite les regards. Petits et grands sont émerveillés et restent scotchés devant, surtout les plus jeunes ;).
 
@@ -35,7 +35,7 @@ Pascal ayant eu la bonne idée de cacher 10 minifigs de StormTroopers dans le de
 
 Nombreux adultes s’arretent pour discuter avec nous sur notre stand à côté de la grande table et regardent les Space-Classic en disant "celui la je l’avais" ... mais aucun n’a voulu nous les donner ... Les mamans des grands enfants les gardent pour leur petits enfants :)
 
-[![](/media/archive/2004/b207b28b80ab02ffde412fbc.webp)](http://photos.freelug.org/main.php/v/FreeLUG/Expositions_parcs/Betton_2003/1879_GF_space_classic.jpg.html)
+[![](/media/archive/2004/b207b28b80ab02ffde412fbc.webp)](/media/archive/2004/gallery-23611a6428f826f14e4425e3.webp)
 
 Dimanche rebelotte de visiteurs, avec cette fois un commentaire, "ma mère est venue hier et nous a tout de suite téléphoné pour que l’on vienne voir avec les enfants". Effectivement le salon de Betton est connu pour ses poupées, et la présence de LEGO a plu aux grands parents qui se sont empressés de prevenir leur famille.
 
@@ -43,4 +43,4 @@ Côté organisation, rien à redire, un animateur fort sympathique mettait de l�
 
 Bref un trés bon week end.
 
-Les [photos](http://photos.freelug.org/main.php/v/FreeLUG/Expositions_parcs/Betton_2003/) sur FreeLUG
+Les [photos](/galeries/dacec2a6a755056635ab6838/) sur FreeLUG

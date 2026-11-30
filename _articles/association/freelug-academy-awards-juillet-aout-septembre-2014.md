@@ -75,9 +75,9 @@ Votes exprimés : 10
 
 Mickbatto, auteur de la photo 10, remporte donc ce concours et, de ce fait, un lot de 5 LEGO Minifigures®
 
-[Lien](http://photos.freelug.org/main.php/v/FreeLUG/FAA/juillet-aout2014/Stephane+B/) vers l’album de Stéphane B.
+[Lien](/galeries/eebceb542b4e6610ef7d70bd/) vers l’album de Stéphane B.
 
-[Lien](http://photos.freelug.org/main.php/v/FreeLUG/FAA/juillet-aout2014/Mickbatto/) vers l’album de Mickbatto
+[Lien](/galeries/46b19e64ec00c0a9a8ab8d1a/) vers l’album de Mickbatto
 
 **Concours mensuel de septembre**
 

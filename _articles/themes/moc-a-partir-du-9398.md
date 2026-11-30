@@ -163,6 +163,6 @@ Il va falloir que je reprenne ma copie, au chapitre des modifications à apporte
 **–** Remplacement des boitiers de piles par des batteries (à acheter, snif).  
 **–** Modifier la carrosserie pour lui donner une allure plus personnelle.
 
-[Plus d’images](http://photos.freelug.org/main.php/v/-PZ/moc/6x6/)
+[Plus d’images](/galeries/6efd587da124713bbd01d360/)
 
 _Une affaire à suivre..._

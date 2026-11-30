@@ -93,6 +93,6 @@ JAC/Jérôme T
 
 * * *
 
-**–** [Galerie de JAC](http://photos.freelug.org/main.php/v/JAC/Exposition/Expositions2009/SW-Cusset-2009/)  
-**–** [Galerie de Pierrolego](http://photos.freelug.org/main.php/v/pierrel/divers/cusset09/)  
+**–** [Galerie de JAC](/galeries/49f6b65a9baeeab700595589/)  
+**–** [Galerie de Pierrolego](/galeries/82da9900430d3ae20692a44b/)  
 **–** [Notre participation en 2008](/articles/dixieme-edition-de-generation-star-wars-a-cusset-avril-2008/)

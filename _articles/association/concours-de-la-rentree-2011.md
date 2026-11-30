@@ -24,6 +24,6 @@ Un avis de réception vous sera renvoyé.
 
 Vous avez jusqu’au 30 septembre 2011 pour envoyer vos créations. Le vote aura lieu entre le 3 et le 21 octobre. Le gagnant sera dévoilé le 23 octobre. Tous les membres de FreeLUG peuvent participer. Une seule proposition par personne. L’ensemble des adhérents pourra ensuite participer au vote.
 
-[Les photos sont exposées dans la galerie des concours FreeLUG](http://photos.freelug.org/main.php/v/FreeLUG/Concours/BobaFett/PersonnagesCelebres/).
+[Les photos sont exposées dans la galerie des concours FreeLUG](/galeries/0a5f87dfafc0da657f8c5b2e/).
 
 Il y a bien sûr des lots exclusifs à gagner...

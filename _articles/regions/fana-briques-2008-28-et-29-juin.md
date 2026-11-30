@@ -85,7 +85,7 @@ _Voir le règlement complet "Record TGV" :_
 
 Philippe « Frogleap » vous propose de réaliser un Lay-out LEGO piloté en DCC.
 
-L’idée : Chaque participant (aucune connaissance DCC n’est nécessaire) amène trains, décors (ville, maisons, forêts, etc.) afin de monter le TGR. A la manière [d’Orléans](http://photos.freelug.org/main.php/v/Frogleap/ExpositionsLego/2008-AMFC-Orleans/), Philippe centralise les inscriptions et se charge de réaliser le projet de lay-out. Inscriptions auprès de Philippe avant le 15 avril : frogleap chez wanadoo.fr (remplacer chez par @)
+L’idée : Chaque participant (aucune connaissance DCC n’est nécessaire) amène trains, décors (ville, maisons, forêts, etc.) afin de monter le TGR. A la manière [d’Orléans](/galeries/bcf8c8732e5123fa7fd6a315/), Philippe centralise les inscriptions et se charge de réaliser le projet de lay-out. Inscriptions auprès de Philippe avant le 15 avril : frogleap chez wanadoo.fr (remplacer chez par @)
 
 ## Les Jeux Olympiques
 

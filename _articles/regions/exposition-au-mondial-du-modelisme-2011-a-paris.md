@@ -63,4 +63,4 @@ Donc pour que nous soyons un peu plus nombreux pour la réalisation du diorama l
 
 ## Galerie photos
 
-**–** [Galerie d’Eric](http://photos.freelug.org/main.php/v/f1tvf/expositions/mondial2011/)
+**–** [Galerie d’Eric](/galeries/c5efdcdb561848ac23283a88/)

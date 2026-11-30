@@ -36,6 +36,6 @@ J’ai eu de nombreux contacts, informé le public pour les futurs salons locaux
 
 Merci à Damien de Brest d’avoir passé quelques heures avec moi.
 
-[Mes photos](http://photos.freelug.org/main.php/v/barr__/expositions/2012/leclerc/).
+[Mes photos](/galeries/f8ef73db231fd63b15028402/).
 
 jean marc

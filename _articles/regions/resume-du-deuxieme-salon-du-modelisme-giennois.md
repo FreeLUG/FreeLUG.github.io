@@ -28,4 +28,4 @@ Merci à tous,
 
 David KURYS
 
-[Galerie photos](http://photos.freelug.org/main.php/v/davidkurys/gien2011/)
+[Galerie photos](/galeries/a75893377fd0aa144aeb8c51/)

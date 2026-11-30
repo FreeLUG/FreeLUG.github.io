@@ -86,8 +86,8 @@ _Jean-Marc Barré_
 
 ## Galeries photos
 
-**–** [Photos Brigitte EURY](http://photos.freelug.org/main.php/v/EURY/agneaux/)  
-**–** [Photos Jérôme Weiss](http://photos.freelug.org/main.php/v/Jerominus/Agneaux2012/)  
+**–** [Photos Brigitte EURY](/galeries/c721312468759b23ec210b8d/)  
+**–** [Photos Jérôme Weiss](/galeries/95871fc246dfb2a8d21ed7da/)  
 **–** [Site de la médiathèque d’Agneaux](http://www.agneaux.fr/fr/mediatheque/liens-de-la-mediatheque/default.asp)  
 **–** [Album de photos de la médiathèque](http://www.facebook.com/media/set/?set=a.10150731402024872.420794.142434244871&type=1&bef=10150767570559872)
 

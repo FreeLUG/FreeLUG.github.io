@@ -311,8 +311,8 @@ A bientôt.
 
 ## Galeries de photos
 
-**–** [Galerie de Daniela](http://photos.freelug.org/main.php/v/Daniela+et+Sylv1/Expositions/2009+la+Ville+du+Bois_001/)  
-**–** [Galerie de DenisL](http://photos.freelug.org/main.php/v/dlaurencon/Expo/LVDB+2009/Photos/)  
-**–** [Galerie de Sébastien](http://photos.freelug.org/main.php/v/sebhamon/La+Ville+Du+Bois+2009/)  
-**–** [Galerie d’Erik](http://photos.freelug.org/main.php/v/brickerik/expositions/2009/LaVilleDuBois/)  
-**–** [Galerie de Gilles](http://photos.freelug.org/main.php/v/gmifr/Expositions/LVB_2009/)
+**–** [Galerie de Daniela](/galeries/79cb1639dd2f239423d6c5a7/)  
+**–** [Galerie de DenisL](/galeries/b076b3ecb49d81237bb31fcf/)  
+**–** [Galerie de Sébastien](/galeries/bd6664b646d3b48e5d14fd44/)  
+**–** [Galerie d’Erik](/galeries/3e7556a0b5464089b84599b9/)  
+**–** [Galerie de Gilles](/galeries/70aba257b2bdbad66041fe3b/)

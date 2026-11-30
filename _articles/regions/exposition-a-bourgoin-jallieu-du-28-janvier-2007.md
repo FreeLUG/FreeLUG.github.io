@@ -42,4 +42,4 @@ En conclusion, j’aime beaucoup ces "petites expos". Il n’y a pas le stress d
 
 **–** [Photo de Loys "Chimere" Bailly](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=231011)
 
-**–** [Photo de Didier "6StudS" Enjary](http://photos.freelug.org/main.php/v/6studs/Expos/Bourgoin2007/)
+**–** [Photo de Didier "6StudS" Enjary](/galeries/c1734ffaaa650d03de1a534d/)

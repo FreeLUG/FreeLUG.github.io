@@ -45,5 +45,5 @@ Notre stand a eu beaucoup de succès. Tous ce qui était présenté a reçu les 
 
 Nous sommes prêts pour une nouvelle édition, si les "Héritiers de la Force" nous accepte une fois de plus.
 
-[Galerie photo de Jac](https://photos.freelug.org/main.php/v/JAC/Exposition/2019/GeneSW/)  
+[Galerie photo de Jac](/galeries/6241de5e7b622e6b062b0d9f/)  
 [Reportage vidéo de Dimitri (Geekme3)](https://www.youtube.com/watch?v=_y8VKKmgav4)

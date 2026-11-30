@@ -25,7 +25,7 @@ Je discute beaucoup avec les personnes de la Fédération...
 Je représenterai le TGV à Cholet avec son diorama pour impressionner le jury très friand de ça. Notons au passage que mon club de la maquette dont je suis vice-président, a récolté 12 médailles sur 15 modèles inscrits (5 OR, 2 ARGENT, 5 BRONZE) COCORICOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO !!!!!!!!  
 Nous ferons mieux la prochaine fois .
 
-[Galerie de photos](http://photos.freelug.org/main.php/v/barr__/expositions/crozon2008/)
+[Galerie de photos](/galeries/c5796b201233377a966be92f/)
 
 Prochains salons  
 **–** à Carantec le week-end prochain où j’expose quelques bateaux ;  

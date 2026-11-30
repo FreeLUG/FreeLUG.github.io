@@ -130,7 +130,7 @@ Notre fatigue et les km du retour ont été plus légers. Nous étions heureux d
 
 _Brigitte et Alain Eury de Normandie_
 
-[Nos photos de l’atelier enfant](http://photos.freelug.org/main.php/v/EURY/PLUVIGNER12/)
+[Nos photos de l’atelier enfant](/galeries/05fbe3228196940b4aeb6456/)
 
 * * *
 
@@ -154,7 +154,7 @@ Amicalement
 
 _jean marc_
 
-[Mes photos](http://photos.freelug.org/main.php/v/barr__/expositions/2012/pluvigner/)
+[Mes photos](/galeries/1c5c36215d79dd2188ee0e79/)
 
 * * *
 

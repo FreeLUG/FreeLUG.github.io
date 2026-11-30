@@ -41,4 +41,4 @@ Il m’était possible aussi de le rendre tout lisse, grâce à des pièces sans
 
 Le plus important dans des réductions de ce genre c’est d’arriver à garder un air de famille. C’est à dire de faire en sorte que le bâtiment se reconnaisse. On ne peut pas prendre des côtes et compter le nombre de fenêtre. Il faut essayer de trouver les bonnes proportions. C’est ce qui m’a plu dans cette reproduction.
 
-[Galerie photos.](http://photos.freelug.org/main.php/v/JAC/MOC/Batiment/Batimentdeville/titarche/)
+[Galerie photos.](/galeries/9e04363eb8325b025df9a131/)

@@ -71,7 +71,7 @@ Nous avions préparé un petit réseau que les enfants pouvaient compléter avec
 
 [![](/media/archive/2015/b96618c286bc749c9b15d328.webp)](/media/archive/2015/original-8cfdaf694483e2afe8b14ee6.webp)
 
-Vous pouvez visualiser d’autres photos sur ma [galerie](http://photos.freelug.org/main.php/v/Waga/Expos/2014/Orleans/).
+Vous pouvez visualiser d’autres photos sur ma [galerie](/galeries/df4413232564ddef045d8c62/).
 
 L’ambiance entre Freelugiens a été très sympathique comme d’habitude même si nous n’étions pas souvent avec vous sur le stand car bien occupés avec les plus petits.
 

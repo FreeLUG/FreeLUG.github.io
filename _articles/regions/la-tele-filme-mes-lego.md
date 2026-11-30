@@ -31,5 +31,5 @@ J’ai prévenu mes collègues s’ils souhaitaient ou pas être filmés, appare
 
 Le tournage a pris fin vers 16h, Mr Le Brun, impressionné par mon organisation et ma gentillesse, a repris le train à Quimper pour Paris avec 5 cassettes de 40 mn en 2 jours pour... 5mn de reportage.
 
-**–** [Photos du tournage et du restolego](http://photos.freelug.org/main.php/v/barr__/rencontres/tournage2010/)  
-**–** [Revue de presse](http://photos.freelug.org/main.php/v/barr__/presse/tournage082010/)
+**–** [Photos du tournage et du restolego](/galeries/72a69d302dbaf00042ebe8a5/)  
+**–** [Revue de presse](/galeries/df6e1d5662ada80ab881e8e2/)

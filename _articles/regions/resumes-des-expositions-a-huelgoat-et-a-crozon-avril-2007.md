@@ -25,7 +25,7 @@ Cette manifestation fut l’occasion pour moi d’inaugurer enfin la ligne de mo
 
 Pour la première fois, j’ai du monter mon réseau en 6 heures pile ( de 8h à 14h , entretiens avec les médias compris).
 
-[Photos, notamment de la rampe et du triple aiguillage](http://photos.freelug.org/main.php/v/barr__/expositions/Huelgoat2007/)
+[Photos, notamment de la rampe et du triple aiguillage](/galeries/ea0b2373826f96751efa8768/)
 
 * * *
 
@@ -37,6 +37,6 @@ Aprés Huelgoat, le Legoman breton (les journalistes m’appellent ainsi) est al
 
 J’ai croisé des clubs de Grenoble, Melun et un Afol indépendant de Douarnenez qui connaissent bien FreeLUG. Prochains rendez vous : Douarnenez et Ploulec’h en mai.
 
-[Photos du remorqueur](http://photos.freelug.org/main.php/v/barr__/expositions/crozon2007/)
+[Photos du remorqueur](/galeries/c920f79ad86af1fa261a0611/)
 
 Votre serviteur morlaisien qui va devoir acheter une vitrine pour ses coupes et médailles...

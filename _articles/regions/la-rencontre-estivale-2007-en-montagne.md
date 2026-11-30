@@ -184,7 +184,7 @@ JAC
 ## Photos de la rencontre
 
 Photos :  
-**–** [Galerie de Philo](http://photos.freelug.org/main.php/v/philo/album/)  
-**–** [Galerie de Loys](http://photos.freelug.org/main.php/v/Chimere/REF2007/)  
-**–** [Galerie d’Erik](http://photos.freelug.org/main.php/v/brickerik/expositions/2007/REF2007/)  
-**–** [Galerie de Jac](http://photos.freelug.org/main.php/v/JAC/Exposition/REF-2007/)
+**–** [Galerie de Philo](/galeries/fd48020d2c898c17f420641d/)  
+**–** [Galerie de Loys](/galeries/f6c0539e9633f0185bea9304/)  
+**–** [Galerie d’Erik](/galeries/d40dd9f49a10c7ccedad73d9/)  
+**–** [Galerie de Jac](/galeries/f5cab2a699bcfbad28a5a4f7/)

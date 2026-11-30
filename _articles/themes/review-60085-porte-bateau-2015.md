@@ -106,4 +106,4 @@ En conclusion un beau modèle et sympa à construire. Des heures de jeu en persp
 Mais je ne regrette pas mon achat rien que pour le fun de l’ensemble...
 
 Un lien vers sa galerie pour peut-être un jour des photos de jeu et de test de flottaison.  
-**–** [60085](http://photos.freelug.org/main.php/v/JAC/review/60085/)
+**–** [60085](/galeries/7529e5b92e47e074e7ae583d/)

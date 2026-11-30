@@ -170,4 +170,4 @@ Voilà ce que l’on peut dire dans un premier temps de l’alternative décalco
 
 ![](/media/archive/2009/5558adc6b08e4da40093e123.webp)
 
-Quelques [exemples sont visibles dans ma galerie](http://photos.freelug.org/main.php/v/legophil/perso/decals/) avant d’envisager un article plus complet expliquant la mise en oeuvre et les possibilités de la décalcomanie appliquée au LEGO.
+Quelques [exemples sont visibles dans ma galerie](/galeries/bf92dc37d20a67e6e2c33f31/) avant d’envisager un article plus complet expliquant la mise en oeuvre et les possibilités de la décalcomanie appliquée au LEGO.

@@ -66,7 +66,7 @@ Bien sûr, le StarWars était de la partie. Jean-Louis a ressorti sa base Echo d
 
 ![](/media/archive/2009/e72e41e6df8be23cfb581f41.webp)
 
-Nous avons également à nouveau profité de la présence de la 501ième, de la Rebel Legion et des décors de la Belgian Costume Division pour [agrandir notre série de minifigs/costumes](http://photos.freelug.org/main.php/v/guss/evenements/JE2009/Lego/Star+Wars+Delirium/). Pas moins de 14 paires !
+Nous avons également à nouveau profité de la présence de la 501ième, de la Rebel Legion et des décors de la Belgian Costume Division pour [agrandir notre série de minifigs/costumes](/galeries/48f9ef11cd87cf273281a938/). Pas moins de 14 paires !
 
 ![](/media/archive/2009/c418e95099fcf6ce76984837.webp)
 
@@ -108,6 +108,6 @@ Enfin, on ne pourra pas terminer ce résumé sans souhaiter toutes nos félicita
 
 ## Galeries photos
 
-**–** [Galerie d’Erik](http://photos.freelug.org/main.php/v/brickerik/expositions/2009/JapanExpo2009/)  
-**–** [Galerie de Guss](http://photos.freelug.org/main.php/v/guss/evenements/JE2009/)  
-**–** [Galerie de Christophe](http://photos.freelug.org/main.php/v/Tof92/Kultima+2009/)
+**–** [Galerie d’Erik](/galeries/23db7736a56e7668d3b104d0/)  
+**–** [Galerie de Guss](/galeries/e45ac805256bd8a2a109358a/)  
+**–** [Galerie de Christophe](/galeries/954aaba557cbba56733b1df0/)

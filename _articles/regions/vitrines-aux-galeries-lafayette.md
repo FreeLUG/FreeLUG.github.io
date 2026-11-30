@@ -50,7 +50,7 @@ LEGO proposait également des vitrines sur le thème SW, WorldRacer, ToyStory ou
 
 [![](/media/archive/2010/c2393b26fef8cad6d89adbbf.webp)](/media/archive/2010/original-383629d7af7a6e92c0fea1fd.webp)
 
-**–** [La galerie d’Erik](http://photos.freelug.org/main.php/v/brickerik/expositions/2010/GaLaf/)  
+**–** [La galerie d’Erik](/galeries/563cb81426dd0202067a02ab/)  
 **–** [La galerie de Jérémy](http://cid-c7c201d465957006.photos.live.com/browse.aspx/Lego%20-%20Galerie%20Lafayette%202010)
 
 Nous en avons également profité pour mesurer précisément [les dimensions de la vitrine](http://wiki.freelug.org/tiki-index.php?page=VitrineMicroShow) pour le jour où l’opération serait renouvelée.
