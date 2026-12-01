@@ -57,6 +57,8 @@ Après `bundle exec jekyll build`, exécuter `node scripts/check-site-links.mjs`
 et `node scripts/check-article-previews.mjs`. Ces vérifications tournent aussi
 dans le workflow GitHub Pages.
 
+### Utiliser Pages CMS
+
 1. Commiter et pousser les fichiers sur GitHub.
 2. Ouvrir [app.pagescms.org](https://app.pagescms.org) et se connecter avec GitHub.
 3. Autoriser l’application GitHub Pages CMS pour `FreeLUG/FreeLUG.github.io`.
@@ -73,7 +75,42 @@ les articles dans `_articles/association/`, `_articles/regions/` ou
 [_data/navigation.yml](_data/navigation.yml), le schéma de l’éditeur dans
 [.pages.yml](.pages.yml) et les images téléversées dans [media](media/).
 Conserver `layout: home` dans les métadonnées de la page.
-La sélection du forum est éditoriale : elle n’est pas synchronisée automatiquement.
+Les encarts du forum sont générés statiquement à partir des sujets publics,
+sans appel JavaScript à Discourse ni dépendance aux autorisations CORS.
+
+### Actualités du forum
+
+L’accueil et les rubriques associées affichent jusqu’à quatre sujets récents,
+classés par date de création, avec leur titre et un lien vers la discussion.
+La correspondance explicite entre rubriques, catégories et tags publics est dans
+[_data/forum_sections.yml](_data/forum_sections.yml). Les catégories incluent
+leurs sous-catégories ; les tags d’une même correspondance sont réunis sans
+doublons. Aucune correspondance n’est déduite automatiquement du titre ou du
+chemin d’une rubrique. Les anciennes régions sont explicitement associées
+aux régions actuelles qui les englobent : par exemple, Alsace et Lorraine
+reprennent Grand Est, et Midi-Pyrénées reprend Occitanie. Les sujets proposés
+peuvent donc concerner un périmètre plus large que celui de l’ancienne région.
+Les tags spécialisés proches sont regroupés lorsque cela est pertinent :
+Creator avec Icons, Castle avec les univers médiévaux et les sous-thèmes
+spatiaux avec Espace. Les rubriques sans rapprochement pertinent restent
+sans encart.
+
+Exécuter `node scripts/sync-forum.mjs` avant Jekyll pour actualiser
+[_data/forum.json](_data/forum.json). Le workflow le fait à chaque construction
+et quotidiennement vers 05 h 20 UTC sur la branche principale. Le cliché
+versionné permet aussi une construction locale sans réseau ; sa date est
+affichée dans les encarts. Une erreur HTTP, une limite de requêtes ou une
+réponse invalide interrompt explicitement l’actualisation, sans remplacer le
+dernier cliché par une sélection vide. Aucun accès authentifié ni contenu
+réservé aux adhérents n’est utilisé. Les sujets épinglés sont exclus.
+
+La vignette utilise l’image du sujet ou la première image exploitable de son
+premier message, hors avatars, emoji et icônes de sites. Ces images restent
+chargées depuis leur hébergement HTTPS : une balise image n’a pas besoin de
+CORS. Sans image, l’encart affiche le logo de la rubrique, ou celui de FreeLUG
+sur l’accueil. Les textes des messages ne sont pas publiés dans le cliché.
+Après construction, `node scripts/check-forum-topics.mjs` vérifie les cartes,
+les liens et les images de repli.
 
 Les vues des collections dans [.pages.yml](.pages.yml) utilisent `view.sort`
 comme liste de champs et `view.default.sort` / `view.default.order` pour le tri

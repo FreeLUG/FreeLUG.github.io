@@ -37,23 +37,6 @@ content:
           - name: url
             label: Lien vers le forum
             type: string
-      - name: highlights
-        label: Sélection du forum
-        type: object
-        list: true
-        fields:
-          - name: title
-            label: Titre
-            type: string
-          - name: category
-            label: Rubrique
-            type: string
-          - name: description
-            label: Description
-            type: text
-          - name: url
-            label: Lien vers la discussion
-            type: string
       - name: membership_title
         label: Titre du bloc adhésion
         type: string

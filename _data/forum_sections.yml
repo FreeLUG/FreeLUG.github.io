@@ -1,0 +1,137 @@
+count: 4
+sections:
+  /: {}
+  /association/:
+    categories: [7]
+  /association/decouvrir/:
+    categories: [15]
+  /association/divers/:
+    categories: [7]
+  /association/reunions-evenements/assemblees-generales/:
+    tags: [assemblée-générale]
+  /association/participer/:
+    categories: [13, 14, 16]
+  /association/au-sujet-des-expositions/:
+    categories: [13, 14]
+  /association/concours-et-challenges/:
+    categories: [16]
+  /association/adhesion/adherents/:
+    categories: [15]
+  /association/faq/:
+    categories: [17]
+  /regions/:
+    categories: [13, 14]
+  /regions/alsace/:
+    tags: [grand-est]
+  /regions/aquitaine/:
+    tags: [nouvelle-aquitaine]
+  /regions/auvergne/:
+    tags: [auvergne-rhône-alpes]
+  /regions/basse-normandie/:
+    tags: [normandie]
+  /regions/bourgogne/:
+    tags: [bourgogne-franche-comté]
+  /regions/bretagne/:
+    tags: [bretagne]
+  /regions/centre/:
+    tags: [centre-val-de-loire]
+  /regions/champagne-ardenne/:
+    tags: [grand-est]
+  /regions/etranger/:
+    tags: [danemark, belgique, italie, portugal, pays-bas, espagne, suisse]
+  /regions/franche-comte/:
+    tags: [bourgogne-franche-comté]
+  /regions/haute-normandie/:
+    tags: [normandie]
+  /regions/ile-de-france/:
+    tags: [ile-de-france]
+  /regions/languedoc-roussillon/:
+    tags: [occitanie, cor-occitanie]
+  /regions/limousin/:
+    tags: [nouvelle-aquitaine]
+  /regions/lorraine/:
+    tags: [grand-est]
+  /regions/midi-pyrenees/:
+    tags: [occitanie, cor-occitanie]
+  /regions/nord/:
+    tags: [hauts-de-france]
+  /regions/pays-de-la-loire/:
+    tags: [pays-de-la-loire]
+  /regions/p-a-c-a/:
+    tags: [provence-alpes-côte-dazur]
+  /regions/picardie/:
+    tags: [hauts-de-france]
+  /regions/poitou-charente/:
+    tags: [nouvelle-aquitaine]
+  /regions/rhone-alpes/:
+    tags: [auvergne-rhône-alpes, cor-teamrhonealpes]
+  /themes/:
+    categories: [6]
+  /themes/ressources/:
+    categories: [12, 17]
+  /themes/ressources/questions-lego/:
+    categories: [17]
+  /association/divers/astuces/:
+    categories: [17]
+  /themes/cad/:
+    categories: [12]
+  /themes/moc/:
+    categories: [11]
+  /themes/adventurers-pharaoh-s-quest/:
+    tags: [adventurers, pharaohs-quest]
+  /themes/architecture/:
+    tags: [architecture]
+  /themes/atlantis/:
+    tags: [atlantis]
+  /themes/bionicle-hero-factory/:
+    tags: [bionicle, hero-factory]
+  /themes/designer-creator/:
+    tags: [creator, creator-expert, icons]
+  /themes/espace/:
+    tags: [space, blacktron, classic-space, futuron, insectoids, m-tron, space-police]
+  /themes/exo-force/:
+    tags: [exo-force]
+  /themes/friends/:
+    tags: [friends]
+  /themes/harry-potter/:
+    tags: [harry-potter]
+  /themes/ideas-cuusoo/:
+    tags: [ideas]
+  /themes/jeux-de-societe/:
+    tags: [games]
+  /themes/jurassic-world-dino/:
+    tags: [jurassic-world, dino, dino-2010]
+  /themes/mindstorms/:
+    tags: [mindstorms]
+  /themes/modular/:
+    tags: [modular]
+  /themes/moyen-age-castle/:
+    tags: [castle, forestmen, vikings, the-lord-of-the-rings]
+  /themes/nexo-knights/:
+    tags: [nexo-knights]
+  /themes/ninjago/:
+    tags: [ninjago]
+  /themes/pirates/:
+    tags: [pirates, pirates-of-the-caribbean, imperial-guards]
+  /themes/power-miners/:
+    tags: [power-miners]
+  /themes/speed-champions-racers-ferrari-speed-racer/:
+    tags: [speed-champions, racers, cars]
+  /themes/sports/:
+    tags: [sports]
+  /themes/star-wars/:
+    tags: [star-wars]
+  /themes/stop-motion/:
+    tags: [brickfilm]
+  /themes/super-heros/:
+    tags: [super-heroes, marvel]
+  /themes/technic/:
+    tags: [technic, power-functions, powered-up, électronique, bidule-a-balles]
+  /themes/the-lego-movie/:
+    tags: [the-lego-movie]
+  /themes/train/:
+    tags: [trains]
+  /themes/ville-city/:
+    tags: [city]
+  /themes/western-the-lone-ranger/:
+    tags: [western, the-lone-ranger]

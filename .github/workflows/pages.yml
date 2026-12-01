@@ -6,6 +6,8 @@ on:
   pull_request:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    - cron: "20 5 * * *"
 
 permissions:
   contents: read
@@ -42,6 +44,9 @@ jobs:
           npm ci --ignore-scripts
           npm test
 
+      - name: Refresh public forum topics
+        run: node scripts/sync-forum.mjs
+
       - name: Build with Jekyll
         uses: actions/jekyll-build-pages@v1
         with:
@@ -58,6 +63,9 @@ jobs:
 
       - name: Check section thumbnails
         run: node scripts/check-section-thumbnails.mjs
+
+      - name: Check static forum cards
+        run: node scripts/check-forum-topics.mjs
 
       - name: Upload Pages artifact
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'

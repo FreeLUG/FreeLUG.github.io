@@ -1,0 +1,1927 @@
+{
+  "updated_at": "2026-12-01T21:05:18.361Z",
+  "count": 4,
+  "sections": {
+    "/": {
+      "url": "https://forum.freelug.org/latest?order=created",
+      "topics": [
+        {
+          "id": 3917,
+          "title": "Train de passager à grande vitesse 60536",
+          "url": "https://forum.freelug.org/t/3917",
+          "category": "Autour des briques LEGO",
+          "published_at": "2026-12-01T15:06:27.314Z",
+          "image": "https://www.bricktastic.nl/wp-content/uploads/2026/11/LEGO-City-60536-High-Speed-Electric-Passenger-Train.webp"
+        },
+        {
+          "id": 3914,
+          "title": "Les différents trains suisses de la ligne de la Bernina",
+          "url": "https://forum.freelug.org/t/3914",
+          "category": "Créations",
+          "published_at": "2026-11-30T07:56:00.350Z",
+          "image": null
+        },
+        {
+          "id": 3909,
+          "title": "L'Endurance, encore un set détourné",
+          "url": "https://forum.freelug.org/t/3909",
+          "category": "Créations",
+          "published_at": "2026-11-29T12:57:30.696Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/3X/e/8/e8399d07b7973ddb06911f92076f5a4b154fec86_2_1024x768.jpeg"
+        },
+        {
+          "id": 3908,
+          "title": "Utiliser du 12V sur un circuit 9V",
+          "url": "https://forum.freelug.org/t/3908",
+          "category": "Autour des briques LEGO",
+          "published_at": "2026-11-28T23:00:16.696Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/3X/b/a/baa24a15e75f0146915cb92937bf0617d33e48a8_2_1024x768.jpeg"
+        }
+      ]
+    },
+    "/association/": {
+      "url": "https://forum.freelug.org/c/communaute/7",
+      "topics": [
+        {
+          "id": 3906,
+          "title": "Le debriqueur d'or",
+          "url": "https://forum.freelug.org/t/3906",
+          "category": "Expositions & Rencontres",
+          "published_at": "2026-11-26T14:34:42.128Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/3X/3/1/310f5ee891531323eb3aa9c4a8d98d9ceaf2b855_2_768x1024.jpeg"
+        },
+        {
+          "id": 3901,
+          "title": "CR de la Briqu'Expo St-Jory 2026",
+          "url": "https://forum.freelug.org/t/3901",
+          "category": "Expositions & Rencontres",
+          "published_at": "2026-11-21T13:22:05.017Z",
+          "image": null
+        },
+        {
+          "id": 3899,
+          "title": "Nouvelle passionnée, heureuse de rejoindre FreeLug",
+          "url": "https://forum.freelug.org/t/3899",
+          "category": "Membres",
+          "published_at": "2026-11-20T17:14:14.072Z",
+          "image": null
+        },
+        {
+          "id": 3898,
+          "title": "Retour en Images et en Briques sur l'Exposition Monistrol en Briques (novembre 2026)",
+          "url": "https://forum.freelug.org/t/3898",
+          "category": "Expositions & Rencontres",
+          "published_at": "2026-11-20T06:39:27.914Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/3X/e/9/e9e60da22575394ec0089713bf51c53a3ce54ec8_2_721x1024.jpeg"
+        }
+      ]
+    },
+    "/association/decouvrir/": {
+      "url": "https://forum.freelug.org/c/membres/15",
+      "topics": [
+        {
+          "id": 3899,
+          "title": "Nouvelle passionnée, heureuse de rejoindre FreeLug",
+          "url": "https://forum.freelug.org/t/3899",
+          "category": "Membres",
+          "published_at": "2026-11-20T17:14:14.072Z",
+          "image": null
+        },
+        {
+          "id": 3839,
+          "title": "Présentation Max 2.0",
+          "url": "https://forum.freelug.org/t/3839",
+          "category": "Membres",
+          "published_at": "2026-10-29T15:40:25.139Z",
+          "image": null
+        },
+        {
+          "id": 3778,
+          "title": "Présentation LeChoq",
+          "url": "https://forum.freelug.org/t/3778",
+          "category": "Membres",
+          "published_at": "2026-10-06T18:39:30.748Z",
+          "image": null
+        },
+        {
+          "id": 3746,
+          "title": "Présentation DanSto",
+          "url": "https://forum.freelug.org/t/3746",
+          "category": "Membres",
+          "published_at": "2026-09-21T10:40:44.193Z",
+          "image": "https://live.staticflickr.com/732/31658539160_43efaf3bdc_b.jpg"
+        }
+      ]
+    },
+    "/association/divers/": {
+      "url": "https://forum.freelug.org/c/communaute/7",
+      "topics": [
+        {
+          "id": 3906,
+          "title": "Le debriqueur d'or",
+          "url": "https://forum.freelug.org/t/3906",
+          "category": "Expositions & Rencontres",
+          "published_at": "2026-11-26T14:34:42.128Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/3X/3/1/310f5ee891531323eb3aa9c4a8d98d9ceaf2b855_2_768x1024.jpeg"
+        },
+        {
+          "id": 3901,
+          "title": "CR de la Briqu'Expo St-Jory 2026",
+          "url": "https://forum.freelug.org/t/3901",
+          "category": "Expositions & Rencontres",
+          "published_at": "2026-11-21T13:22:05.017Z",
+          "image": null
+        },
+        {
+          "id": 3899,
+          "title": "Nouvelle passionnée, heureuse de rejoindre FreeLug",
+          "url": "https://forum.freelug.org/t/3899",
+          "category": "Membres",
+          "published_at": "2026-11-20T17:14:14.072Z",
+          "image": null
+        },
+        {
+          "id": 3898,
+          "title": "Retour en Images et en Briques sur l'Exposition Monistrol en Briques (novembre 2026)",
+          "url": "https://forum.freelug.org/t/3898",
+          "category": "Expositions & Rencontres",
+          "published_at": "2026-11-20T06:39:27.914Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/3X/e/9/e9e60da22575394ec0089713bf51c53a3ce54ec8_2_721x1024.jpeg"
+        }
+      ]
+    },
+    "/association/reunions-evenements/assemblees-generales/": {
+      "url": "https://forum.freelug.org/tag/assembl%C3%A9e-g%C3%A9n%C3%A9rale",
+      "topics": [
+        {
+          "id": 3406,
+          "title": "Assemblée Générale du 28 et 29 mars 2026 – Retour sur un week-end réussi",
+          "url": "https://forum.freelug.org/t/3406",
+          "category": "Expositions & Rencontres",
+          "published_at": "2026-04-06T18:13:54.722Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/2X/e/ed21b6db458e83523c4b35011b0ed18c359aa98b_2_1024x576.jpeg"
+        }
+      ]
+    },
+    "/association/participer/": {
+      "url": "https://forum.freelug.org/categories",
+      "topics": [
+        {
+          "id": 3906,
+          "title": "Le debriqueur d'or",
+          "url": "https://forum.freelug.org/t/3906",
+          "category": "Expositions & Rencontres",
+          "published_at": "2026-11-26T14:34:42.128Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/3X/3/1/310f5ee891531323eb3aa9c4a8d98d9ceaf2b855_2_768x1024.jpeg"
+        },
+        {
+          "id": 3901,
+          "title": "CR de la Briqu'Expo St-Jory 2026",
+          "url": "https://forum.freelug.org/t/3901",
+          "category": "Expositions & Rencontres",
+          "published_at": "2026-11-21T13:22:05.017Z",
+          "image": null
+        },
+        {
+          "id": 3898,
+          "title": "Retour en Images et en Briques sur l'Exposition Monistrol en Briques (novembre 2026)",
+          "url": "https://forum.freelug.org/t/3898",
+          "category": "Expositions & Rencontres",
+          "published_at": "2026-11-20T06:39:27.914Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/3X/e/9/e9e60da22575394ec0089713bf51c53a3ce54ec8_2_721x1024.jpeg"
+        },
+        {
+          "id": 3882,
+          "title": "CR Exposition LEGO à St Bonnet près Riom (63)",
+          "url": "https://forum.freelug.org/t/3882",
+          "category": "Expositions & Rencontres",
+          "published_at": "2026-11-12T21:55:50.757Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/3X/0/e/0ed286b40b8ba002dcfca3558764bd6fe05c6336_2_576x1024.jpeg"
+        }
+      ]
+    },
+    "/association/au-sujet-des-expositions/": {
+      "url": "https://forum.freelug.org/categories",
+      "topics": [
+        {
+          "id": 3906,
+          "title": "Le debriqueur d'or",
+          "url": "https://forum.freelug.org/t/3906",
+          "category": "Expositions & Rencontres",
+          "published_at": "2026-11-26T14:34:42.128Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/3X/3/1/310f5ee891531323eb3aa9c4a8d98d9ceaf2b855_2_768x1024.jpeg"
+        },
+        {
+          "id": 3901,
+          "title": "CR de la Briqu'Expo St-Jory 2026",
+          "url": "https://forum.freelug.org/t/3901",
+          "category": "Expositions & Rencontres",
+          "published_at": "2026-11-21T13:22:05.017Z",
+          "image": null
+        },
+        {
+          "id": 3898,
+          "title": "Retour en Images et en Briques sur l'Exposition Monistrol en Briques (novembre 2026)",
+          "url": "https://forum.freelug.org/t/3898",
+          "category": "Expositions & Rencontres",
+          "published_at": "2026-11-20T06:39:27.914Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/3X/e/9/e9e60da22575394ec0089713bf51c53a3ce54ec8_2_721x1024.jpeg"
+        },
+        {
+          "id": 3882,
+          "title": "CR Exposition LEGO à St Bonnet près Riom (63)",
+          "url": "https://forum.freelug.org/t/3882",
+          "category": "Expositions & Rencontres",
+          "published_at": "2026-11-12T21:55:50.757Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/3X/0/e/0ed286b40b8ba002dcfca3558764bd6fe05c6336_2_576x1024.jpeg"
+        }
+      ]
+    },
+    "/association/concours-et-challenges/": {
+      "url": "https://forum.freelug.org/c/communaute-concours/16",
+      "topics": [
+        {
+          "id": 3878,
+          "title": "Concours de création - Halloween Stack - Résultats",
+          "url": "https://forum.freelug.org/t/3878",
+          "category": "Concours",
+          "published_at": "2026-11-11T19:27:38.101Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/3X/8/b/8b2a07cb058fc368315a22aa596bd7d79cadc32d_2_768x1024.jpeg"
+        },
+        {
+          "id": 3876,
+          "title": "Concours de création - Halloween Habitats - Résultats",
+          "url": "https://forum.freelug.org/t/3876",
+          "category": "Concours",
+          "published_at": "2026-11-11T19:01:59.701Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/3X/e/0/e0684bba419fc0146ba668f68ad2f8b940e2b8a0_2_768x1024.jpeg"
+        },
+        {
+          "id": 3854,
+          "title": "Concours de création - Halloween Stack - Participations et Votes",
+          "url": "https://forum.freelug.org/t/3854",
+          "category": "Concours",
+          "published_at": "2026-10-31T10:09:36.229Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/3X/1/2/12e2e69ab02f4cb0462bb3e761bfd171ac9f5ed1_2_768x1024.jpeg"
+        },
+        {
+          "id": 3853,
+          "title": "Concours de création - Halloween Habitats - Participations et Votes",
+          "url": "https://forum.freelug.org/t/3853",
+          "category": "Concours",
+          "published_at": "2026-10-31T09:58:49.243Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/3X/a/3/a3fc8dcae86bbbb5942fd964fa1073e826dad537_2_768x1024.jpeg"
+        }
+      ]
+    },
+    "/association/adhesion/adherents/": {
+      "url": "https://forum.freelug.org/c/membres/15",
+      "topics": [
+        {
+          "id": 3899,
+          "title": "Nouvelle passionnée, heureuse de rejoindre FreeLug",
+          "url": "https://forum.freelug.org/t/3899",
+          "category": "Membres",
+          "published_at": "2026-11-20T17:14:14.072Z",
+          "image": null
+        },
+        {
+          "id": 3839,
+          "title": "Présentation Max 2.0",
+          "url": "https://forum.freelug.org/t/3839",
+          "category": "Membres",
+          "published_at": "2026-10-29T15:40:25.139Z",
+          "image": null
+        },
+        {
+          "id": 3778,
+          "title": "Présentation LeChoq",
+          "url": "https://forum.freelug.org/t/3778",
+          "category": "Membres",
+          "published_at": "2026-10-06T18:39:30.748Z",
+          "image": null
+        },
+        {
+          "id": 3746,
+          "title": "Présentation DanSto",
+          "url": "https://forum.freelug.org/t/3746",
+          "category": "Membres",
+          "published_at": "2026-09-21T10:40:44.193Z",
+          "image": "https://live.staticflickr.com/732/31658539160_43efaf3bdc_b.jpg"
+        }
+      ]
+    },
+    "/association/faq/": {
+      "url": "https://forum.freelug.org/c/faq/17",
+      "topics": [
+        {
+          "id": 3590,
+          "title": "Alimenter un moteur PFS M en 5V ?",
+          "url": "https://forum.freelug.org/t/3590",
+          "category": "FAQ & Ressources",
+          "published_at": "2026-07-24T20:32:23.411Z",
+          "image": null
+        },
+        {
+          "id": 3347,
+          "title": "Aménagement Lego Room",
+          "url": "https://forum.freelug.org/t/3347",
+          "category": "FAQ & Ressources",
+          "published_at": "2026-02-28T10:08:48.742Z",
+          "image": "https://forum.freelug.org/uploads/default/original/2X/e/ec8b4209d6042421ec005e25517acd174c9e33cf.png"
+        },
+        {
+          "id": 3262,
+          "title": "LEGOLAND DEUTSCHLAND : conseils et astuces 2026 / Préparez votre voyage !",
+          "url": "https://forum.freelug.org/t/3262",
+          "category": "FAQ & Ressources",
+          "published_at": "2026-01-02T20:12:35.631Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/2X/9/972290970d8e8412c566bc9dc6c809baf8be70f1_2_1024x574.jpeg"
+        },
+        {
+          "id": 3034,
+          "title": "FreeLUG et la FFMF",
+          "url": "https://forum.freelug.org/t/3034",
+          "category": "FAQ & Ressources",
+          "published_at": "2025-10-06T21:30:34.234Z",
+          "image": null
+        }
+      ]
+    },
+    "/regions/": {
+      "url": "https://forum.freelug.org/categories",
+      "topics": [
+        {
+          "id": 3906,
+          "title": "Le debriqueur d'or",
+          "url": "https://forum.freelug.org/t/3906",
+          "category": "Expositions & Rencontres",
+          "published_at": "2026-11-26T14:34:42.128Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/3X/3/1/310f5ee891531323eb3aa9c4a8d98d9ceaf2b855_2_768x1024.jpeg"
+        },
+        {
+          "id": 3901,
+          "title": "CR de la Briqu'Expo St-Jory 2026",
+          "url": "https://forum.freelug.org/t/3901",
+          "category": "Expositions & Rencontres",
+          "published_at": "2026-11-21T13:22:05.017Z",
+          "image": null
+        },
+        {
+          "id": 3898,
+          "title": "Retour en Images et en Briques sur l'Exposition Monistrol en Briques (novembre 2026)",
+          "url": "https://forum.freelug.org/t/3898",
+          "category": "Expositions & Rencontres",
+          "published_at": "2026-11-20T06:39:27.914Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/3X/e/9/e9e60da22575394ec0089713bf51c53a3ce54ec8_2_721x1024.jpeg"
+        },
+        {
+          "id": 3882,
+          "title": "CR Exposition LEGO à St Bonnet près Riom (63)",
+          "url": "https://forum.freelug.org/t/3882",
+          "category": "Expositions & Rencontres",
+          "published_at": "2026-11-12T21:55:50.757Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/3X/0/e/0ed286b40b8ba002dcfca3558764bd6fe05c6336_2_576x1024.jpeg"
+        }
+      ]
+    },
+    "/regions/alsace/": {
+      "url": "https://forum.freelug.org/tag/grand-est",
+      "topics": [
+        {
+          "id": 3154,
+          "title": "Compte Rendu Fanabriques 2025",
+          "url": "https://forum.freelug.org/t/3154",
+          "category": "Expositions & Rencontres",
+          "published_at": "2025-11-14T18:52:46.204Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/2X/3/3506be6c1c3bf106fe0d2da8eb13f28e7cec071a_2_1024x768.jpeg"
+        }
+      ]
+    },
+    "/regions/aquitaine/": {
+      "url": "https://forum.freelug.org/tag/nouvelle-aquitaine",
+      "topics": [
+        {
+          "id": 3692,
+          "title": "Présentation Lifepath",
+          "url": "https://forum.freelug.org/t/3692",
+          "category": "Membres",
+          "published_at": "2026-09-02T21:20:23.964Z",
+          "image": null
+        },
+        {
+          "id": 2155,
+          "title": "[33] \"ENTRE 2 BRIQUES\" 09-10/11/24 Camblanes et Meynac (périphérie de bordeaux)",
+          "url": "https://forum.freelug.org/t/2155",
+          "category": "Expositions & Rencontres",
+          "published_at": "2024-07-18T20:35:18.375Z",
+          "image": "https://forum.freelug.org/uploads/default/original/2X/6/6e12653a3f71b96d738fbd180d1ece8369d58491.png"
+        },
+        {
+          "id": 1626,
+          "title": "Retour sur l'Exposition de SAUCATS des 11 & 12 Mars 2023",
+          "url": "https://forum.freelug.org/t/1626",
+          "category": "Expositions & Rencontres",
+          "published_at": "2023-10-27T18:45:45.666Z",
+          "image": null
+        },
+        {
+          "id": 1491,
+          "title": "Retour sur la REF de Blasimon 2023",
+          "url": "https://forum.freelug.org/t/1491",
+          "category": "Expositions & Rencontres",
+          "published_at": "2023-08-08T20:38:31.300Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/2X/d/d79255f7cdbbb44c3e6ac8d75654b5f4131c3e50_2_489x1024.jpeg"
+        }
+      ]
+    },
+    "/regions/auvergne/": {
+      "url": "https://forum.freelug.org/tag/auvergne-rh%C3%B4ne-alpes",
+      "topics": [
+        {
+          "id": 3898,
+          "title": "Retour en Images et en Briques sur l'Exposition Monistrol en Briques (novembre 2026)",
+          "url": "https://forum.freelug.org/t/3898",
+          "category": "Expositions & Rencontres",
+          "published_at": "2026-11-20T06:39:27.914Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/3X/e/9/e9e60da22575394ec0089713bf51c53a3ce54ec8_2_721x1024.jpeg"
+        },
+        {
+          "id": 3882,
+          "title": "CR Exposition LEGO à St Bonnet près Riom (63)",
+          "url": "https://forum.freelug.org/t/3882",
+          "category": "Expositions & Rencontres",
+          "published_at": "2026-11-12T21:55:50.757Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/3X/0/e/0ed286b40b8ba002dcfca3558764bd6fe05c6336_2_576x1024.jpeg"
+        },
+        {
+          "id": 3833,
+          "title": "Exposition LEGO à Saint-Bonnet",
+          "url": "https://forum.freelug.org/t/3833",
+          "category": "Expositions & Rencontres",
+          "published_at": "2026-10-27T20:29:56.138Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/3X/3/a/3a060ff67223f4c6ab94d3ad426817405e4d6bd3_2_767x1024.jpeg"
+        },
+        {
+          "id": 3820,
+          "title": "Compte rendu de Jouez l'été à Villeurbanne en juillet 2026",
+          "url": "https://forum.freelug.org/t/3820",
+          "category": "Expositions & Rencontres",
+          "published_at": "2026-10-22T18:20:53.175Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/3X/0/a/0a6fcade5a36351d152a2873499ec50bb060a94f_2_768x1024.jpeg"
+        }
+      ]
+    },
+    "/regions/basse-normandie/": {
+      "url": "https://forum.freelug.org/tag/normandie",
+      "topics": [
+        {
+          "id": 3753,
+          "title": "Exposition Le Havre Mangakaï Festival, 1ère édition",
+          "url": "https://forum.freelug.org/t/3753",
+          "category": "Expositions & Rencontres",
+          "published_at": "2026-09-24T17:30:34.243Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/3X/0/1/019be95582c9ca1962e6d60c3faa28f3420090ae_2_819x1024.jpeg"
+        },
+        {
+          "id": 3510,
+          "title": "200 ans de caserne des pompiers d'ETRETAT",
+          "url": "https://forum.freelug.org/t/3510",
+          "category": "Expositions & Rencontres",
+          "published_at": "2026-06-08T18:06:55.919Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/3X/9/4/945e0cbc09ec73d74938dd9a0a60a1ba33e2f3c0_2_724x1024.jpeg"
+        },
+        {
+          "id": 3509,
+          "title": "Le Grand Retro Show",
+          "url": "https://forum.freelug.org/t/3509",
+          "category": "Expositions & Rencontres",
+          "published_at": "2026-06-08T17:47:30.349Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/3X/2/4/240d789091c82b88f309d54ee594ab46822c0719_2_723x1024.jpeg"
+        },
+        {
+          "id": 3360,
+          "title": "3ème édition Japan North Con au Havre",
+          "url": "https://forum.freelug.org/t/3360",
+          "category": "Expositions & Rencontres",
+          "published_at": "2026-03-13T09:01:16.035Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/2X/b/bc556597076a75a96e01f05e8d7899395926a1fd_2_1024x535.jpeg"
+        }
+      ]
+    },
+    "/regions/bourgogne/": {
+      "url": "https://forum.freelug.org/tag/bourgogne-franche-comt%C3%A9",
+      "topics": [
+        {
+          "id": 297,
+          "title": "Exposition Lug Est - Brickadelle",
+          "url": "https://forum.freelug.org/t/297",
+          "category": "Expositions & Rencontres",
+          "published_at": "2022-04-20T18:24:30.391Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/1X/f1c9d1ca18b6c3d1b02b6286a9779257607b0014_2_1024x405.jpeg"
+        }
+      ]
+    },
+    "/regions/bretagne/": {
+      "url": "https://forum.freelug.org/tag/bretagne",
+      "topics": [
+        {
+          "id": 3756,
+          "title": "CR participation à Din'en Brick",
+          "url": "https://forum.freelug.org/t/3756",
+          "category": "Expositions & Rencontres",
+          "published_at": "2026-09-24T22:29:35.170Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/3X/2/5/256329182419e483435f518bff4f50ce798696a9_2_1024x768.jpeg"
+        },
+        {
+          "id": 3501,
+          "title": "Salon Lego de Baud ( 56 ) 30 et 31 mai 2026",
+          "url": "https://forum.freelug.org/t/3501",
+          "category": "Expositions & Rencontres",
+          "published_at": "2026-06-02T20:46:49.612Z",
+          "image": "https://img.youtube.com/vi/UoUUAqO03yI/maxresdefault.jpg"
+        },
+        {
+          "id": 3468,
+          "title": "Salon de Saint Renan 2026",
+          "url": "https://forum.freelug.org/t/3468",
+          "category": "Expositions & Rencontres",
+          "published_at": "2026-05-14T20:36:07.842Z",
+          "image": "https://img.youtube.com/vi/kAv31yIPOd4/maxresdefault.jpg"
+        },
+        {
+          "id": 3391,
+          "title": "Animation festi'sport-2026-Brest",
+          "url": "https://forum.freelug.org/t/3391",
+          "category": "Expositions & Rencontres",
+          "published_at": "2026-03-29T09:43:59.847Z",
+          "image": "https://forum.freelug.org/uploads/default/original/2X/a/af987ecba230e2d765a9ac4bdc1f31ac53bb17ec.jpeg"
+        }
+      ]
+    },
+    "/regions/centre/": {
+      "url": "https://forum.freelug.org/tag/centre-val-de-loire",
+      "topics": [
+        {
+          "id": 3728,
+          "title": "Diorama City Space pour SIMM2024 à Orléans",
+          "url": "https://forum.freelug.org/t/3728",
+          "category": "Créations",
+          "published_at": "2026-09-14T19:55:43.042Z",
+          "image": "https://live.staticflickr.com/65535/55528468616_f9a6cebfd4_w.jpg"
+        },
+        {
+          "id": 3532,
+          "title": "Expo lego téléthon à saint doulchard",
+          "url": "https://forum.freelug.org/t/3532",
+          "category": "Expositions & Rencontres",
+          "published_at": "2026-06-27T10:31:10.943Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/2X/5/5a411045174bbe46b4021a9a39162525e30fed54_2_724x1024.jpeg"
+        },
+        {
+          "id": 3067,
+          "title": "Expo olivet 25-26 octobre",
+          "url": "https://forum.freelug.org/t/3067",
+          "category": "Expositions & Rencontres",
+          "published_at": "2025-10-25T14:03:30.080Z",
+          "image": "https://forum.freelug.org/uploads/default/original/2X/7/7470f0377aae689fb13cd08d0978e25dc737606b.webp"
+        },
+        {
+          "id": 3036,
+          "title": "Exposition médiathèque saint doulchard",
+          "url": "https://forum.freelug.org/t/3036",
+          "category": "Expositions & Rencontres",
+          "published_at": "2025-10-07T10:02:36.866Z",
+          "image": null
+        }
+      ]
+    },
+    "/regions/champagne-ardenne/": {
+      "url": "https://forum.freelug.org/tag/grand-est",
+      "topics": [
+        {
+          "id": 3154,
+          "title": "Compte Rendu Fanabriques 2025",
+          "url": "https://forum.freelug.org/t/3154",
+          "category": "Expositions & Rencontres",
+          "published_at": "2025-11-14T18:52:46.204Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/2X/3/3506be6c1c3bf106fe0d2da8eb13f28e7cec071a_2_1024x768.jpeg"
+        }
+      ]
+    },
+    "/regions/etranger/": {
+      "url": "https://forum.freelug.org/categories",
+      "topics": [
+        {
+          "id": 3242,
+          "title": "Legoland Hotel Billund",
+          "url": "https://forum.freelug.org/t/3242",
+          "category": "Communauté",
+          "published_at": "2025-12-24T09:44:29.245Z",
+          "image": "https://img.youtube.com/vi/FybrST-DZGg/maxresdefault.jpg"
+        },
+        {
+          "id": 1634,
+          "title": "Mon voyage a Billund",
+          "url": "https://forum.freelug.org/t/1634",
+          "category": "Communauté",
+          "published_at": "2023-10-30T07:49:09.043Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/2X/5/53a6099dd2f6aeea68c884c27e555fd684e97e3c_2_1024x576.jpeg"
+        },
+        {
+          "id": 1625,
+          "title": "Résumé de l'exposition à Spa Francorchamps 21-22 octobre 2023",
+          "url": "https://forum.freelug.org/t/1625",
+          "category": "Expositions & Rencontres",
+          "published_at": "2023-10-26T15:14:01.015Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/2X/8/8aa4d322a6bbd15fa179752e003101b77c414c27_2_1024x576.jpeg"
+        }
+      ]
+    },
+    "/regions/franche-comte/": {
+      "url": "https://forum.freelug.org/tag/bourgogne-franche-comt%C3%A9",
+      "topics": [
+        {
+          "id": 297,
+          "title": "Exposition Lug Est - Brickadelle",
+          "url": "https://forum.freelug.org/t/297",
+          "category": "Expositions & Rencontres",
+          "published_at": "2022-04-20T18:24:30.391Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/1X/f1c9d1ca18b6c3d1b02b6286a9779257607b0014_2_1024x405.jpeg"
+        }
+      ]
+    },
+    "/regions/haute-normandie/": {
+      "url": "https://forum.freelug.org/tag/normandie",
+      "topics": [
+        {
+          "id": 3753,
+          "title": "Exposition Le Havre Mangakaï Festival, 1ère édition",
+          "url": "https://forum.freelug.org/t/3753",
+          "category": "Expositions & Rencontres",
+          "published_at": "2026-09-24T17:30:34.243Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/3X/0/1/019be95582c9ca1962e6d60c3faa28f3420090ae_2_819x1024.jpeg"
+        },
+        {
+          "id": 3510,
+          "title": "200 ans de caserne des pompiers d'ETRETAT",
+          "url": "https://forum.freelug.org/t/3510",
+          "category": "Expositions & Rencontres",
+          "published_at": "2026-06-08T18:06:55.919Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/3X/9/4/945e0cbc09ec73d74938dd9a0a60a1ba33e2f3c0_2_724x1024.jpeg"
+        },
+        {
+          "id": 3509,
+          "title": "Le Grand Retro Show",
+          "url": "https://forum.freelug.org/t/3509",
+          "category": "Expositions & Rencontres",
+          "published_at": "2026-06-08T17:47:30.349Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/3X/2/4/240d789091c82b88f309d54ee594ab46822c0719_2_723x1024.jpeg"
+        },
+        {
+          "id": 3360,
+          "title": "3ème édition Japan North Con au Havre",
+          "url": "https://forum.freelug.org/t/3360",
+          "category": "Expositions & Rencontres",
+          "published_at": "2026-03-13T09:01:16.035Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/2X/b/bc556597076a75a96e01f05e8d7899395926a1fd_2_1024x535.jpeg"
+        }
+      ]
+    },
+    "/regions/ile-de-france/": {
+      "url": "https://forum.freelug.org/tag/ile-de-france",
+      "topics": [
+        {
+          "id": 3870,
+          "title": "CR de la Briqu'Expo Villiers-sur-Orge 2026",
+          "url": "https://forum.freelug.org/t/3870",
+          "category": "Expositions & Rencontres",
+          "published_at": "2026-11-09T12:50:59.944Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/3X/c/f/cf76521f1557d59c2bfa3e51a2104db762b42235_2_768x1024.jpeg"
+        },
+        {
+          "id": 3770,
+          "title": "CR de la Briqu'Expo Castanet 2026",
+          "url": "https://forum.freelug.org/t/3770",
+          "category": "Briqu'Expo & Briqu'Convention",
+          "published_at": "2026-10-03T08:41:20.450Z",
+          "image": null
+        },
+        {
+          "id": 3768,
+          "title": "CR Exposition Devecey 2026",
+          "url": "https://forum.freelug.org/t/3768",
+          "category": "Expositions & Rencontres",
+          "published_at": "2026-10-02T14:59:30.848Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/3X/1/4/14121db3907925a8c501b7251656bbf379599aa3_2_771x1024.jpeg"
+        },
+        {
+          "id": 3758,
+          "title": "CR Expo Lumière sur la brique - Montargis",
+          "url": "https://forum.freelug.org/t/3758",
+          "category": "Expositions & Rencontres",
+          "published_at": "2026-09-25T00:27:23.201Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/3X/f/d/fd8f981c6fd40f74c92c6cec6548121e1cf96160_2_768x1024.jpeg"
+        }
+      ]
+    },
+    "/regions/languedoc-roussillon/": {
+      "url": "https://forum.freelug.org/categories",
+      "topics": [
+        {
+          "id": 3906,
+          "title": "Le debriqueur d'or",
+          "url": "https://forum.freelug.org/t/3906",
+          "category": "Expositions & Rencontres",
+          "published_at": "2026-11-26T14:34:42.128Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/3X/3/1/310f5ee891531323eb3aa9c4a8d98d9ceaf2b855_2_768x1024.jpeg"
+        },
+        {
+          "id": 3901,
+          "title": "CR de la Briqu'Expo St-Jory 2026",
+          "url": "https://forum.freelug.org/t/3901",
+          "category": "Expositions & Rencontres",
+          "published_at": "2026-11-21T13:22:05.017Z",
+          "image": null
+        },
+        {
+          "id": 3873,
+          "title": "CR de notre articipation au festival \"Heros Batisseurs\" 2026",
+          "url": "https://forum.freelug.org/t/3873",
+          "category": "Expositions & Rencontres",
+          "published_at": "2026-11-11T16:45:05.633Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/3X/d/9/d9b1020b2797b028eb84fd6be6acb20458ab968f_2_1024x682.jpeg"
+        },
+        {
+          "id": 3859,
+          "title": "CR de notre atelier de création de St-Jory 2026",
+          "url": "https://forum.freelug.org/t/3859",
+          "category": "Expositions & Rencontres",
+          "published_at": "2026-11-03T16:23:10.450Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/3X/6/1/610c73c76e3248f2ba38460e6abd606941354498_2_1024x682.jpeg"
+        }
+      ]
+    },
+    "/regions/limousin/": {
+      "url": "https://forum.freelug.org/tag/nouvelle-aquitaine",
+      "topics": [
+        {
+          "id": 3692,
+          "title": "Présentation Lifepath",
+          "url": "https://forum.freelug.org/t/3692",
+          "category": "Membres",
+          "published_at": "2026-09-02T21:20:23.964Z",
+          "image": null
+        },
+        {
+          "id": 2155,
+          "title": "[33] \"ENTRE 2 BRIQUES\" 09-10/11/24 Camblanes et Meynac (périphérie de bordeaux)",
+          "url": "https://forum.freelug.org/t/2155",
+          "category": "Expositions & Rencontres",
+          "published_at": "2024-07-18T20:35:18.375Z",
+          "image": "https://forum.freelug.org/uploads/default/original/2X/6/6e12653a3f71b96d738fbd180d1ece8369d58491.png"
+        },
+        {
+          "id": 1626,
+          "title": "Retour sur l'Exposition de SAUCATS des 11 & 12 Mars 2023",
+          "url": "https://forum.freelug.org/t/1626",
+          "category": "Expositions & Rencontres",
+          "published_at": "2023-10-27T18:45:45.666Z",
+          "image": null
+        },
+        {
+          "id": 1491,
+          "title": "Retour sur la REF de Blasimon 2023",
+          "url": "https://forum.freelug.org/t/1491",
+          "category": "Expositions & Rencontres",
+          "published_at": "2023-08-08T20:38:31.300Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/2X/d/d79255f7cdbbb44c3e6ac8d75654b5f4131c3e50_2_489x1024.jpeg"
+        }
+      ]
+    },
+    "/regions/lorraine/": {
+      "url": "https://forum.freelug.org/tag/grand-est",
+      "topics": [
+        {
+          "id": 3154,
+          "title": "Compte Rendu Fanabriques 2025",
+          "url": "https://forum.freelug.org/t/3154",
+          "category": "Expositions & Rencontres",
+          "published_at": "2025-11-14T18:52:46.204Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/2X/3/3506be6c1c3bf106fe0d2da8eb13f28e7cec071a_2_1024x768.jpeg"
+        }
+      ]
+    },
+    "/regions/midi-pyrenees/": {
+      "url": "https://forum.freelug.org/categories",
+      "topics": [
+        {
+          "id": 3906,
+          "title": "Le debriqueur d'or",
+          "url": "https://forum.freelug.org/t/3906",
+          "category": "Expositions & Rencontres",
+          "published_at": "2026-11-26T14:34:42.128Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/3X/3/1/310f5ee891531323eb3aa9c4a8d98d9ceaf2b855_2_768x1024.jpeg"
+        },
+        {
+          "id": 3901,
+          "title": "CR de la Briqu'Expo St-Jory 2026",
+          "url": "https://forum.freelug.org/t/3901",
+          "category": "Expositions & Rencontres",
+          "published_at": "2026-11-21T13:22:05.017Z",
+          "image": null
+        },
+        {
+          "id": 3873,
+          "title": "CR de notre articipation au festival \"Heros Batisseurs\" 2026",
+          "url": "https://forum.freelug.org/t/3873",
+          "category": "Expositions & Rencontres",
+          "published_at": "2026-11-11T16:45:05.633Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/3X/d/9/d9b1020b2797b028eb84fd6be6acb20458ab968f_2_1024x682.jpeg"
+        },
+        {
+          "id": 3859,
+          "title": "CR de notre atelier de création de St-Jory 2026",
+          "url": "https://forum.freelug.org/t/3859",
+          "category": "Expositions & Rencontres",
+          "published_at": "2026-11-03T16:23:10.450Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/3X/6/1/610c73c76e3248f2ba38460e6abd606941354498_2_1024x682.jpeg"
+        }
+      ]
+    },
+    "/regions/nord/": {
+      "url": "https://forum.freelug.org/tag/hauts-de-france",
+      "topics": [
+        {
+          "id": 3166,
+          "title": "Compte Rendu Expo Imagin’en Brick",
+          "url": "https://forum.freelug.org/t/3166",
+          "category": "Expositions & Rencontres",
+          "published_at": "2025-11-18T00:08:10.590Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/2X/d/d1d32b1816f937339bb9c17d3eb17611bced3156_2_1024x768.jpeg"
+        },
+        {
+          "id": 2757,
+          "title": "CR du 2ème Salon de la Brique à Hem (59)",
+          "url": "https://forum.freelug.org/t/2757",
+          "category": "Expositions & Rencontres",
+          "published_at": "2025-05-02T13:23:59.574Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/2X/0/0d9739684e0884f26ed495e43bafd13e398f6058_2_724x1024.jpeg"
+        },
+        {
+          "id": 2709,
+          "title": "Bilan \"Tous en Briques!\"- Chaulnes 2025",
+          "url": "https://forum.freelug.org/t/2709",
+          "category": "Expositions & Rencontres",
+          "published_at": "2025-04-17T07:38:35.011Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/2X/9/9de91bf899fd8bb5ac0d9ae198b7805b47311605_2_768x1024.jpeg"
+        },
+        {
+          "id": 2680,
+          "title": "Series Mania - Lille - 22 au 28 mars 2025",
+          "url": "https://forum.freelug.org/t/2680",
+          "category": "Expositions & Rencontres",
+          "published_at": "2025-04-03T11:19:46.171Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/2X/c/cc79796bc6688916063f440c63e5f65787baf360_2_1024x1024.jpeg"
+        }
+      ]
+    },
+    "/regions/pays-de-la-loire/": {
+      "url": "https://forum.freelug.org/tag/pays-de-la-loire",
+      "topics": [
+        {
+          "id": 3296,
+          "title": "Salon lego de la Baconnière 2026 (53240)",
+          "url": "https://forum.freelug.org/t/3296",
+          "category": "Expositions & Rencontres",
+          "published_at": "2026-01-29T12:01:48.701Z",
+          "image": null
+        },
+        {
+          "id": 2953,
+          "title": "Salon lego de Saint Berthevin ( 53 ) 23et 24 aout 2025",
+          "url": "https://forum.freelug.org/t/2953",
+          "category": "Expositions & Rencontres",
+          "published_at": "2025-08-22T07:36:41.878Z",
+          "image": "https://glabrique.fr/wp-content/uploads/2025/05/affiche-A3-new-logo-scaled.png"
+        },
+        {
+          "id": 2671,
+          "title": "Darkbaron, darklego",
+          "url": "https://forum.freelug.org/t/2671",
+          "category": "Membres",
+          "published_at": "2025-03-31T17:37:52.144Z",
+          "image": null
+        },
+        {
+          "id": 2106,
+          "title": "Salon de Saint Berthevin prés de Laval les 24 et 25 aout 2024",
+          "url": "https://forum.freelug.org/t/2106",
+          "category": "Expositions & Rencontres",
+          "published_at": "2024-06-24T07:53:07.808Z",
+          "image": "https://forum.freelug.org/uploads/default/original/2X/5/57e62e289705ed4eda4216e6d48f98f71095f6bf.jpeg"
+        }
+      ]
+    },
+    "/regions/p-a-c-a/": {
+      "url": "https://forum.freelug.org/tag/provence-alpes-c%C3%B4te-dazur",
+      "topics": []
+    },
+    "/regions/picardie/": {
+      "url": "https://forum.freelug.org/tag/hauts-de-france",
+      "topics": [
+        {
+          "id": 3166,
+          "title": "Compte Rendu Expo Imagin’en Brick",
+          "url": "https://forum.freelug.org/t/3166",
+          "category": "Expositions & Rencontres",
+          "published_at": "2025-11-18T00:08:10.590Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/2X/d/d1d32b1816f937339bb9c17d3eb17611bced3156_2_1024x768.jpeg"
+        },
+        {
+          "id": 2757,
+          "title": "CR du 2ème Salon de la Brique à Hem (59)",
+          "url": "https://forum.freelug.org/t/2757",
+          "category": "Expositions & Rencontres",
+          "published_at": "2025-05-02T13:23:59.574Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/2X/0/0d9739684e0884f26ed495e43bafd13e398f6058_2_724x1024.jpeg"
+        },
+        {
+          "id": 2709,
+          "title": "Bilan \"Tous en Briques!\"- Chaulnes 2025",
+          "url": "https://forum.freelug.org/t/2709",
+          "category": "Expositions & Rencontres",
+          "published_at": "2025-04-17T07:38:35.011Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/2X/9/9de91bf899fd8bb5ac0d9ae198b7805b47311605_2_768x1024.jpeg"
+        },
+        {
+          "id": 2680,
+          "title": "Series Mania - Lille - 22 au 28 mars 2025",
+          "url": "https://forum.freelug.org/t/2680",
+          "category": "Expositions & Rencontres",
+          "published_at": "2025-04-03T11:19:46.171Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/2X/c/cc79796bc6688916063f440c63e5f65787baf360_2_1024x1024.jpeg"
+        }
+      ]
+    },
+    "/regions/poitou-charente/": {
+      "url": "https://forum.freelug.org/tag/nouvelle-aquitaine",
+      "topics": [
+        {
+          "id": 3692,
+          "title": "Présentation Lifepath",
+          "url": "https://forum.freelug.org/t/3692",
+          "category": "Membres",
+          "published_at": "2026-09-02T21:20:23.964Z",
+          "image": null
+        },
+        {
+          "id": 2155,
+          "title": "[33] \"ENTRE 2 BRIQUES\" 09-10/11/24 Camblanes et Meynac (périphérie de bordeaux)",
+          "url": "https://forum.freelug.org/t/2155",
+          "category": "Expositions & Rencontres",
+          "published_at": "2024-07-18T20:35:18.375Z",
+          "image": "https://forum.freelug.org/uploads/default/original/2X/6/6e12653a3f71b96d738fbd180d1ece8369d58491.png"
+        },
+        {
+          "id": 1626,
+          "title": "Retour sur l'Exposition de SAUCATS des 11 & 12 Mars 2023",
+          "url": "https://forum.freelug.org/t/1626",
+          "category": "Expositions & Rencontres",
+          "published_at": "2023-10-27T18:45:45.666Z",
+          "image": null
+        },
+        {
+          "id": 1491,
+          "title": "Retour sur la REF de Blasimon 2023",
+          "url": "https://forum.freelug.org/t/1491",
+          "category": "Expositions & Rencontres",
+          "published_at": "2023-08-08T20:38:31.300Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/2X/d/d79255f7cdbbb44c3e6ac8d75654b5f4131c3e50_2_489x1024.jpeg"
+        }
+      ]
+    },
+    "/regions/rhone-alpes/": {
+      "url": "https://forum.freelug.org/categories",
+      "topics": [
+        {
+          "id": 3898,
+          "title": "Retour en Images et en Briques sur l'Exposition Monistrol en Briques (novembre 2026)",
+          "url": "https://forum.freelug.org/t/3898",
+          "category": "Expositions & Rencontres",
+          "published_at": "2026-11-20T06:39:27.914Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/3X/e/9/e9e60da22575394ec0089713bf51c53a3ce54ec8_2_721x1024.jpeg"
+        },
+        {
+          "id": 3882,
+          "title": "CR Exposition LEGO à St Bonnet près Riom (63)",
+          "url": "https://forum.freelug.org/t/3882",
+          "category": "Expositions & Rencontres",
+          "published_at": "2026-11-12T21:55:50.757Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/3X/0/e/0ed286b40b8ba002dcfca3558764bd6fe05c6336_2_576x1024.jpeg"
+        },
+        {
+          "id": 3833,
+          "title": "Exposition LEGO à Saint-Bonnet",
+          "url": "https://forum.freelug.org/t/3833",
+          "category": "Expositions & Rencontres",
+          "published_at": "2026-10-27T20:29:56.138Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/3X/3/a/3a060ff67223f4c6ab94d3ad426817405e4d6bd3_2_767x1024.jpeg"
+        },
+        {
+          "id": 3820,
+          "title": "Compte rendu de Jouez l'été à Villeurbanne en juillet 2026",
+          "url": "https://forum.freelug.org/t/3820",
+          "category": "Expositions & Rencontres",
+          "published_at": "2026-10-22T18:20:53.175Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/3X/0/a/0a6fcade5a36351d152a2873499ec50bb060a94f_2_768x1024.jpeg"
+        }
+      ]
+    },
+    "/themes/": {
+      "url": "https://forum.freelug.org/c/lego/6",
+      "topics": [
+        {
+          "id": 3917,
+          "title": "Train de passager à grande vitesse 60536",
+          "url": "https://forum.freelug.org/t/3917",
+          "category": "Autour des briques LEGO",
+          "published_at": "2026-12-01T15:06:27.314Z",
+          "image": "https://www.bricktastic.nl/wp-content/uploads/2026/11/LEGO-City-60536-High-Speed-Electric-Passenger-Train.webp"
+        },
+        {
+          "id": 3914,
+          "title": "Les différents trains suisses de la ligne de la Bernina",
+          "url": "https://forum.freelug.org/t/3914",
+          "category": "Créations",
+          "published_at": "2026-11-30T07:56:00.350Z",
+          "image": null
+        },
+        {
+          "id": 3909,
+          "title": "L'Endurance, encore un set détourné",
+          "url": "https://forum.freelug.org/t/3909",
+          "category": "Créations",
+          "published_at": "2026-11-29T12:57:30.696Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/3X/e/8/e8399d07b7973ddb06911f92076f5a4b154fec86_2_1024x768.jpeg"
+        },
+        {
+          "id": 3908,
+          "title": "Utiliser du 12V sur un circuit 9V",
+          "url": "https://forum.freelug.org/t/3908",
+          "category": "Autour des briques LEGO",
+          "published_at": "2026-11-28T23:00:16.696Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/3X/b/a/baa24a15e75f0146915cb92937bf0617d33e48a8_2_1024x768.jpeg"
+        }
+      ]
+    },
+    "/themes/ressources/": {
+      "url": "https://forum.freelug.org/categories",
+      "topics": [
+        {
+          "id": 3590,
+          "title": "Alimenter un moteur PFS M en 5V ?",
+          "url": "https://forum.freelug.org/t/3590",
+          "category": "FAQ & Ressources",
+          "published_at": "2026-07-24T20:32:23.411Z",
+          "image": null
+        },
+        {
+          "id": 3347,
+          "title": "Aménagement Lego Room",
+          "url": "https://forum.freelug.org/t/3347",
+          "category": "FAQ & Ressources",
+          "published_at": "2026-02-28T10:08:48.742Z",
+          "image": "https://forum.freelug.org/uploads/default/original/2X/e/ec8b4209d6042421ec005e25517acd174c9e33cf.png"
+        },
+        {
+          "id": 3262,
+          "title": "LEGOLAND DEUTSCHLAND : conseils et astuces 2026 / Préparez votre voyage !",
+          "url": "https://forum.freelug.org/t/3262",
+          "category": "FAQ & Ressources",
+          "published_at": "2026-01-02T20:12:35.631Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/2X/9/972290970d8e8412c566bc9dc6c809baf8be70f1_2_1024x574.jpeg"
+        },
+        {
+          "id": 3114,
+          "title": "Logiciel ou appli pour ville",
+          "url": "https://forum.freelug.org/t/3114",
+          "category": "CAO",
+          "published_at": "2025-11-09T15:56:23.968Z",
+          "image": null
+        }
+      ]
+    },
+    "/themes/ressources/questions-lego/": {
+      "url": "https://forum.freelug.org/c/faq/17",
+      "topics": [
+        {
+          "id": 3590,
+          "title": "Alimenter un moteur PFS M en 5V ?",
+          "url": "https://forum.freelug.org/t/3590",
+          "category": "FAQ & Ressources",
+          "published_at": "2026-07-24T20:32:23.411Z",
+          "image": null
+        },
+        {
+          "id": 3347,
+          "title": "Aménagement Lego Room",
+          "url": "https://forum.freelug.org/t/3347",
+          "category": "FAQ & Ressources",
+          "published_at": "2026-02-28T10:08:48.742Z",
+          "image": "https://forum.freelug.org/uploads/default/original/2X/e/ec8b4209d6042421ec005e25517acd174c9e33cf.png"
+        },
+        {
+          "id": 3262,
+          "title": "LEGOLAND DEUTSCHLAND : conseils et astuces 2026 / Préparez votre voyage !",
+          "url": "https://forum.freelug.org/t/3262",
+          "category": "FAQ & Ressources",
+          "published_at": "2026-01-02T20:12:35.631Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/2X/9/972290970d8e8412c566bc9dc6c809baf8be70f1_2_1024x574.jpeg"
+        },
+        {
+          "id": 3034,
+          "title": "FreeLUG et la FFMF",
+          "url": "https://forum.freelug.org/t/3034",
+          "category": "FAQ & Ressources",
+          "published_at": "2025-10-06T21:30:34.234Z",
+          "image": null
+        }
+      ]
+    },
+    "/association/divers/astuces/": {
+      "url": "https://forum.freelug.org/c/faq/17",
+      "topics": [
+        {
+          "id": 3590,
+          "title": "Alimenter un moteur PFS M en 5V ?",
+          "url": "https://forum.freelug.org/t/3590",
+          "category": "FAQ & Ressources",
+          "published_at": "2026-07-24T20:32:23.411Z",
+          "image": null
+        },
+        {
+          "id": 3347,
+          "title": "Aménagement Lego Room",
+          "url": "https://forum.freelug.org/t/3347",
+          "category": "FAQ & Ressources",
+          "published_at": "2026-02-28T10:08:48.742Z",
+          "image": "https://forum.freelug.org/uploads/default/original/2X/e/ec8b4209d6042421ec005e25517acd174c9e33cf.png"
+        },
+        {
+          "id": 3262,
+          "title": "LEGOLAND DEUTSCHLAND : conseils et astuces 2026 / Préparez votre voyage !",
+          "url": "https://forum.freelug.org/t/3262",
+          "category": "FAQ & Ressources",
+          "published_at": "2026-01-02T20:12:35.631Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/2X/9/972290970d8e8412c566bc9dc6c809baf8be70f1_2_1024x574.jpeg"
+        },
+        {
+          "id": 3034,
+          "title": "FreeLUG et la FFMF",
+          "url": "https://forum.freelug.org/t/3034",
+          "category": "FAQ & Ressources",
+          "published_at": "2025-10-06T21:30:34.234Z",
+          "image": null
+        }
+      ]
+    },
+    "/themes/cad/": {
+      "url": "https://forum.freelug.org/c/cao/12",
+      "topics": [
+        {
+          "id": 3114,
+          "title": "Logiciel ou appli pour ville",
+          "url": "https://forum.freelug.org/t/3114",
+          "category": "CAO",
+          "published_at": "2025-11-09T15:56:23.968Z",
+          "image": null
+        },
+        {
+          "id": 2818,
+          "title": "Logiciel Studio",
+          "url": "https://forum.freelug.org/t/2818",
+          "category": "CAO",
+          "published_at": "2025-05-31T16:45:04.271Z",
+          "image": null
+        },
+        {
+          "id": 2420,
+          "title": "Je deviens fou, à l'aide",
+          "url": "https://forum.freelug.org/t/2420",
+          "category": "CAO",
+          "published_at": "2024-12-10T21:41:01.956Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/2X/a/a24c8eba2617e28c78b7e1ad734f6d1833ecc89b_2_1024x768.jpeg"
+        }
+      ]
+    },
+    "/themes/moc/": {
+      "url": "https://forum.freelug.org/c/creations/11",
+      "topics": [
+        {
+          "id": 3914,
+          "title": "Les différents trains suisses de la ligne de la Bernina",
+          "url": "https://forum.freelug.org/t/3914",
+          "category": "Créations",
+          "published_at": "2026-11-30T07:56:00.350Z",
+          "image": null
+        },
+        {
+          "id": 3909,
+          "title": "L'Endurance, encore un set détourné",
+          "url": "https://forum.freelug.org/t/3909",
+          "category": "Créations",
+          "published_at": "2026-11-29T12:57:30.696Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/3X/e/8/e8399d07b7973ddb06911f92076f5a4b154fec86_2_1024x768.jpeg"
+        },
+        {
+          "id": 3897,
+          "title": "MOC SBB Ta 251",
+          "url": "https://forum.freelug.org/t/3897",
+          "category": "Créations",
+          "published_at": "2026-11-19T23:18:57.165Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/3X/3/d/3d2af91b574b922debc780d6f353b443bc1ff9d0_2_1024x576.webp"
+        },
+        {
+          "id": 3885,
+          "title": "Pas de tir fusée lunaire",
+          "url": "https://forum.freelug.org/t/3885",
+          "category": "Créations",
+          "published_at": "2026-11-13T16:07:11.474Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/3X/d/d/dddd194260931f2ef1525677dec4c5ae3a614c2b_2_577x1024.jpeg"
+        }
+      ]
+    },
+    "/themes/adventurers-pharaoh-s-quest/": {
+      "url": "https://forum.freelug.org/categories",
+      "topics": []
+    },
+    "/themes/architecture/": {
+      "url": "https://forum.freelug.org/tag/architecture",
+      "topics": [
+        {
+          "id": 3394,
+          "title": "Cathédrale Notre Dame de Paris et Cathédrale Sainte Croix d'Orléans : un set LEGO à vocation opérationnelle",
+          "url": "https://forum.freelug.org/t/3394",
+          "category": "Créations",
+          "published_at": "2026-03-30T20:35:24.215Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/2X/1/1bdfe6939935234ee6a3d22d69a9aa1dfc353143_2_768x1024.jpeg"
+        },
+        {
+          "id": 2632,
+          "title": "Impression tile Architecture (Super-Briques)",
+          "url": "https://forum.freelug.org/t/2632",
+          "category": "Autour des briques LEGO",
+          "published_at": "2025-03-21T17:53:29.670Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/2X/a/ae4081b72e289572a980307658e3e80b64f626fb_2_1024x720.jpeg"
+        },
+        {
+          "id": 2252,
+          "title": "Pésentation Lelieb",
+          "url": "https://forum.freelug.org/t/2252",
+          "category": "Membres",
+          "published_at": "2024-09-14T14:49:49.696Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/2X/2/2900425203ea234016bf44d3c40fb395347f5c61_2_1024x724.jpeg"
+        },
+        {
+          "id": 2052,
+          "title": "La pyramide de Gizeh",
+          "url": "https://forum.freelug.org/t/2052",
+          "category": "Créations",
+          "published_at": "2024-05-30T17:37:10.475Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/2X/d/d665a21f6a1a9227807110b43998f33c92ca3560_2_1024x576.jpeg"
+        }
+      ]
+    },
+    "/themes/atlantis/": {
+      "url": "https://forum.freelug.org/tag/atlantis",
+      "topics": []
+    },
+    "/themes/bionicle-hero-factory/": {
+      "url": "https://forum.freelug.org/categories",
+      "topics": []
+    },
+    "/themes/designer-creator/": {
+      "url": "https://forum.freelug.org/categories",
+      "topics": [
+        {
+          "id": 3628,
+          "title": "10351: Booknook Sherlock holmes",
+          "url": "https://forum.freelug.org/t/3628",
+          "category": "Revues",
+          "published_at": "2026-08-10T17:27:51.223Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/3X/f/8/f8ea0a25316df02ff43fca9a3055c12a471c3188_2_768x1024.jpeg"
+        },
+        {
+          "id": 3517,
+          "title": "Camion américain 4955",
+          "url": "https://forum.freelug.org/t/3517",
+          "category": "Revues",
+          "published_at": "2026-06-16T21:09:12.715Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/3X/8/b/8b8dcf6f66d6a9cf8190d0a83d4bd4cabf601a4d_2_1023x576.jpeg"
+        },
+        {
+          "id": 1279,
+          "title": "Les polybags chez Action",
+          "url": "https://forum.freelug.org/t/1279",
+          "category": "En boutique",
+          "published_at": "2023-04-11T17:55:26.584Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/2X/3/3e7333d7bddaba7cee7dd30ea1213afff5815c19_2_1024x589.jpeg"
+        },
+        {
+          "id": 829,
+          "title": "Futur set Tour Eiffel 10307",
+          "url": "https://forum.freelug.org/t/829",
+          "category": "Autour des briques LEGO",
+          "published_at": "2022-11-10T14:07:15.407Z",
+          "image": "https://forum.freelug.org/uploads/default/original/2X/d/d329e4ef2092d05452127402d5c561931d52ad70.png"
+        }
+      ]
+    },
+    "/themes/espace/": {
+      "url": "https://forum.freelug.org/categories",
+      "topics": [
+        {
+          "id": 3733,
+          "title": "MOC vaisseau microscale avec pièce du Set n° 77262",
+          "url": "https://forum.freelug.org/t/3733",
+          "category": "Créations",
+          "published_at": "2026-09-16T13:24:09.330Z",
+          "image": "https://live.staticflickr.com/65535/55531863211_7310e1b58c_w.jpg"
+        },
+        {
+          "id": 3732,
+          "title": "MOC vaisseau microscale avec pièce du Set n° 77256",
+          "url": "https://forum.freelug.org/t/3732",
+          "category": "Créations",
+          "published_at": "2026-09-16T13:20:36.958Z",
+          "image": "https://live.staticflickr.com/65535/55531857756_d234d1b554_w.jpg"
+        },
+        {
+          "id": 3728,
+          "title": "Diorama City Space pour SIMM2024 à Orléans",
+          "url": "https://forum.freelug.org/t/3728",
+          "category": "Créations",
+          "published_at": "2026-09-14T19:55:43.042Z",
+          "image": "https://live.staticflickr.com/65535/55528468616_f9a6cebfd4_w.jpg"
+        },
+        {
+          "id": 3212,
+          "title": "Espace, l'ultime frontière",
+          "url": "https://forum.freelug.org/t/3212",
+          "category": "Revues",
+          "published_at": "2025-12-07T12:16:05.112Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/2X/a/a551c2d20eb40ad5938f9fc3c9e2fca61b9e8f4b_2_1024x809.jpeg"
+        }
+      ]
+    },
+    "/themes/exo-force/": {
+      "url": "https://forum.freelug.org/tag/exo-force",
+      "topics": []
+    },
+    "/themes/friends/": {
+      "url": "https://forum.freelug.org/tag/friends",
+      "topics": [
+        {
+          "id": 1279,
+          "title": "Les polybags chez Action",
+          "url": "https://forum.freelug.org/t/1279",
+          "category": "En boutique",
+          "published_at": "2023-04-11T17:55:26.584Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/2X/3/3e7333d7bddaba7cee7dd30ea1213afff5815c19_2_1024x589.jpeg"
+        },
+        {
+          "id": 618,
+          "title": "Turretot Geek Convention 7 est finie",
+          "url": "https://forum.freelug.org/t/618",
+          "category": "Expositions & Rencontres",
+          "published_at": "2022-09-22T16:19:55.723Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/2X/a/a7f23c1c22824b2bea55ff47d036af2ddba9824f_2_768x1024.jpeg"
+        }
+      ]
+    },
+    "/themes/harry-potter/": {
+      "url": "https://forum.freelug.org/tag/harry-potter",
+      "topics": [
+        {
+          "id": 2980,
+          "title": "Exclusivité : Présentation du set 76457 - Village de Pré-au-Lard",
+          "url": "https://forum.freelug.org/t/2980",
+          "category": "Revues",
+          "published_at": "2025-09-01T08:57:53.153Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/2X/a/a986fe8e9760ed5bef44a957379f90bdc841f2fa_2_1024x462.jpeg"
+        },
+        {
+          "id": 2973,
+          "title": "CR de notre participation à l'évènement : Retour à Poudlard",
+          "url": "https://forum.freelug.org/t/2973",
+          "category": "Expositions & Rencontres",
+          "published_at": "2025-08-31T14:42:47.221Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/2X/7/7416f89b3c46c862ba9aaa1a3411aff78accd35a_2_1024x798.jpeg"
+        },
+        {
+          "id": 2361,
+          "title": "Olivet Bricks 2024 (45 Olivet)",
+          "url": "https://forum.freelug.org/t/2361",
+          "category": "Expositions & Rencontres",
+          "published_at": "2024-11-13T20:57:27.431Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/2X/6/65e82036b74da6a3ee331a2d1dfc77cd5138c3ac_2_768x1024.jpeg"
+        },
+        {
+          "id": 1884,
+          "title": "CR de notre participation à Lille Neige - 10 février au 10 mars 2024",
+          "url": "https://forum.freelug.org/t/1884",
+          "category": "Expositions & Rencontres",
+          "published_at": "2024-03-14T15:34:27.968Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/2X/4/432ebb28df97211d8b44c5ad1545c15fcefb7ede_2_1024x1024.jpeg"
+        }
+      ]
+    },
+    "/themes/ideas-cuusoo/": {
+      "url": "https://forum.freelug.org/tag/ideas",
+      "topics": [
+        {
+          "id": 3552,
+          "title": "21370 - E.T. The Extra-Terrestrial",
+          "url": "https://forum.freelug.org/t/3552",
+          "category": "Revues",
+          "published_at": "2026-07-06T08:48:55.246Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/3X/d/c/dcaf042ccf5aeeca5b33d009d895dc233b794a9a_2_1024x1024.jpeg"
+        },
+        {
+          "id": 3508,
+          "title": "21368 - Peanuts : Snoopy's doghouse",
+          "url": "https://forum.freelug.org/t/3508",
+          "category": "Revues",
+          "published_at": "2026-06-07T18:09:22.272Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/3X/9/2/92e6ed03def43e03f22a45bf22480648237cf167_2_807x1024.jpeg"
+        },
+        {
+          "id": 2823,
+          "title": "L'évolution des STIM - Set 21355",
+          "url": "https://forum.freelug.org/t/2823",
+          "category": "Revues",
+          "published_at": "2025-06-03T17:22:10.071Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/2X/b/b9a017b7524c8233ecc89d3e5ec8941eb426a4d9_2_768x1024.jpeg"
+        },
+        {
+          "id": 1320,
+          "title": "E.T. L'Extraterrestre",
+          "url": "https://forum.freelug.org/t/1320",
+          "category": "Créations",
+          "published_at": "2023-04-21T08:48:17.489Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/2X/b/b0b3161bd2eb4eb615a721537face6ca9c6e5394_2_1024x683.jpeg"
+        }
+      ]
+    },
+    "/themes/jeux-de-societe/": {
+      "url": "https://forum.freelug.org/tag/games",
+      "topics": []
+    },
+    "/themes/jurassic-world-dino/": {
+      "url": "https://forum.freelug.org/categories",
+      "topics": []
+    },
+    "/themes/mindstorms/": {
+      "url": "https://forum.freelug.org/tag/mindstorms",
+      "topics": [
+        {
+          "id": 1331,
+          "title": "Comment réparer (ou déjà ouvrir) une batterie NXT ?",
+          "url": "https://forum.freelug.org/t/1331",
+          "category": "Autour des briques LEGO",
+          "published_at": "2023-04-24T13:17:19.822Z",
+          "image": null
+        },
+        {
+          "id": 1078,
+          "title": "Voyage en brick - Le pouliguen",
+          "url": "https://forum.freelug.org/t/1078",
+          "category": "Expositions & Rencontres",
+          "published_at": "2023-02-20T10:56:19.568Z",
+          "image": "https://forum.freelug.org/uploads/default/original/2X/f/fdfcb749dfc81317915eca291e27145999454121.jpeg"
+        },
+        {
+          "id": 1025,
+          "title": "Rubik's Mindstorms",
+          "url": "https://forum.freelug.org/t/1025",
+          "category": "Créations",
+          "published_at": "2023-01-28T10:12:21.616Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/2X/d/d4f52264597f4df53b4984973c63c79ef52738bb_2_771x1024.jpeg"
+        },
+        {
+          "id": 748,
+          "title": "Au revoir mindstoms ?",
+          "url": "https://forum.freelug.org/t/748",
+          "category": "Autour des briques LEGO",
+          "published_at": "2022-10-26T16:29:27.575Z",
+          "image": null
+        }
+      ]
+    },
+    "/themes/modular/": {
+      "url": "https://forum.freelug.org/tag/modular",
+      "topics": [
+        {
+          "id": 3300,
+          "title": "Flynn's Arcade Modular Building",
+          "url": "https://forum.freelug.org/t/3300",
+          "category": "Créations",
+          "published_at": "2026-02-04T14:36:28.176Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/2X/8/8fcb419e917eaefc6499ea0251ff77979b1207b1_2_768x1024.jpeg"
+        }
+      ]
+    },
+    "/themes/moyen-age-castle/": {
+      "url": "https://forum.freelug.org/categories",
+      "topics": [
+        {
+          "id": 3363,
+          "title": "Rivendell étendu",
+          "url": "https://forum.freelug.org/t/3363",
+          "category": "Créations",
+          "published_at": "2026-03-14T10:57:33.990Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/2X/e/e694e089b8e910b3644d9c68aaefeb40bc8c697e_2_1024x768.jpeg"
+        },
+        {
+          "id": 3328,
+          "title": "Château Chambord de François 1er",
+          "url": "https://forum.freelug.org/t/3328",
+          "category": "Créations",
+          "published_at": "2026-02-20T13:57:42.588Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/2X/3/3cd7a61a3f2fd9c4660c58438c92b3e8fdff3f08_2_1024x768.jpeg"
+        },
+        {
+          "id": 3311,
+          "title": "Mes participations au concours Brickscalibur 2025",
+          "url": "https://forum.freelug.org/t/3311",
+          "category": "Créations",
+          "published_at": "2026-02-11T21:50:41.114Z",
+          "image": "https://forum.freelug.org/uploads/default/original/2X/7/78684007dd3c4d7d07608c4fb919793092525dfc.png"
+        },
+        {
+          "id": 2892,
+          "title": "Middle Earth Map - La Carte de la Terre du Milieu",
+          "url": "https://forum.freelug.org/t/2892",
+          "category": "Créations",
+          "published_at": "2025-07-22T12:30:16.485Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/2X/6/60e80f28da83c24d06768ad7a91f1d62a536fa74_2_1024x1024.jpeg"
+        }
+      ]
+    },
+    "/themes/nexo-knights/": {
+      "url": "https://forum.freelug.org/tag/nexo-knights",
+      "topics": []
+    },
+    "/themes/ninjago/": {
+      "url": "https://forum.freelug.org/tag/ninjago",
+      "topics": [
+        {
+          "id": 3738,
+          "title": "Présentation de la bande dessinée Garmadon par Tri Vuong",
+          "url": "https://forum.freelug.org/t/3738",
+          "category": "Autour des briques LEGO",
+          "published_at": "2026-09-19T13:06:06.404Z",
+          "image": "https://forum.freelug.org/uploads/default/original/3X/3/d/3d68a9ace41e984b986816a37babb45032f99c3c.webp"
+        },
+        {
+          "id": 2903,
+          "title": "Sanctuary - Diorama asiatique",
+          "url": "https://forum.freelug.org/t/2903",
+          "category": "Créations",
+          "published_at": "2025-07-28T16:49:03.386Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/2X/f/f7fa2bc7a9bd9153602f115f5c77e0ad00a29b69_2_819x1024.jpeg"
+        },
+        {
+          "id": 1751,
+          "title": "Revue des voiles custom en tissu",
+          "url": "https://forum.freelug.org/t/1751",
+          "category": "Revues",
+          "published_at": "2023-12-29T18:10:03.958Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/2X/2/2f28f954e9a54f0a2dccc07d1f820184c9b9c90b_2_768x1024.jpeg"
+        },
+        {
+          "id": 1580,
+          "title": "Ninjago City Markets / 71799",
+          "url": "https://forum.freelug.org/t/1580",
+          "category": "Revues",
+          "published_at": "2023-10-03T13:51:44.647Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/2X/8/8c7611a5fbfede6a71fc25e06af91cb60fd21108_2_1024x768.jpeg"
+        }
+      ]
+    },
+    "/themes/pirates/": {
+      "url": "https://forum.freelug.org/categories",
+      "topics": [
+        {
+          "id": 2603,
+          "title": "Forteresse de l'Eldorado",
+          "url": "https://forum.freelug.org/t/2603",
+          "category": "Créations",
+          "published_at": "2025-03-10T16:47:33.935Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/2X/a/af807f3589cf137fad053222052ff5f0aa3d5488_2_1024x803.jpeg"
+        },
+        {
+          "id": 1751,
+          "title": "Revue des voiles custom en tissu",
+          "url": "https://forum.freelug.org/t/1751",
+          "category": "Revues",
+          "published_at": "2023-12-29T18:10:03.958Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/2X/2/2f28f954e9a54f0a2dccc07d1f820184c9b9c90b_2_768x1024.jpeg"
+        },
+        {
+          "id": 1696,
+          "title": "Répliques des voiles LEGO",
+          "url": "https://forum.freelug.org/t/1696",
+          "category": "FAQ & Ressources",
+          "published_at": "2023-11-21T10:07:18.718Z",
+          "image": "https://forum.freelug.org/uploads/default/original/2X/2/2cc961b543e6d5f847e830b9320099ff32696a14.jpeg"
+        },
+        {
+          "id": 665,
+          "title": "Présentation - Avocax",
+          "url": "https://forum.freelug.org/t/665",
+          "category": "Membres",
+          "published_at": "2022-10-10T16:46:56.809Z",
+          "image": "https://forum.freelug.org/uploads/default/original/2X/d/d55268e60e68e81313b834bd3937eabe0dbb1c49.png"
+        }
+      ]
+    },
+    "/themes/power-miners/": {
+      "url": "https://forum.freelug.org/tag/power-miners",
+      "topics": []
+    },
+    "/themes/speed-champions-racers-ferrari-speed-racer/": {
+      "url": "https://forum.freelug.org/categories",
+      "topics": [
+        {
+          "id": 3424,
+          "title": "77237 Dodge Challenger SRT Hellcat",
+          "url": "https://forum.freelug.org/t/3424",
+          "category": "Revues",
+          "published_at": "2026-04-23T20:40:53.647Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/2X/5/519e9704fa9951033ab8b86a56c81ed8333d254d_2_1024x576.jpeg"
+        },
+        {
+          "id": 3259,
+          "title": "Présentation de la Dolorean 77256",
+          "url": "https://forum.freelug.org/t/3259",
+          "category": "Revues",
+          "published_at": "2026-01-01T14:27:08.501Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/2X/c/cdf8c969d34177d31c54a12bb886c1925d262a2f_2_1024x662.jpeg"
+        },
+        {
+          "id": 3118,
+          "title": "Présentation MrBleu",
+          "url": "https://forum.freelug.org/t/3118",
+          "category": "Membres",
+          "published_at": "2025-11-10T16:31:21.555Z",
+          "image": null
+        },
+        {
+          "id": 2460,
+          "title": "Mc Laren MP4/4 sérigraphiée",
+          "url": "https://forum.freelug.org/t/2460",
+          "category": "Créations",
+          "published_at": "2024-12-23T16:10:05.858Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/2X/c/cf8207bf72cf1c2c5d05e6b7ced793dbdf4e4ec4_2_1024x768.jpeg"
+        }
+      ]
+    },
+    "/themes/sports/": {
+      "url": "https://forum.freelug.org/tag/sports",
+      "topics": []
+    },
+    "/themes/star-wars/": {
+      "url": "https://forum.freelug.org/tag/star-wars",
+      "topics": [
+        {
+          "id": 3721,
+          "title": "Fondor Haulcraft",
+          "url": "https://forum.freelug.org/t/3721",
+          "category": "Créations",
+          "published_at": "2026-09-14T05:34:21.465Z",
+          "image": "https://img.youtube.com/vi/huaLZqb46aE/maxresdefault.jpg"
+        },
+        {
+          "id": 3720,
+          "title": "Diorama Star Wars - Génération SW de Cusset 2024",
+          "url": "https://forum.freelug.org/t/3720",
+          "category": "Créations",
+          "published_at": "2026-09-13T20:21:16.777Z",
+          "image": "https://live.staticflickr.com/65535/53687993369_399b1e73cb_w.jpg"
+        },
+        {
+          "id": 3705,
+          "title": "Executor super star destroyer ref 75356",
+          "url": "https://forum.freelug.org/t/3705",
+          "category": "Revues",
+          "published_at": "2026-09-10T21:27:47.386Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/3X/7/6/76b8a4ffab361011b54e4649f951430ae751cbaa_2_1024x485.jpeg"
+        },
+        {
+          "id": 3493,
+          "title": "Mandalorian & Grogu",
+          "url": "https://forum.freelug.org/t/3493",
+          "category": "Créations",
+          "published_at": "2026-05-29T10:48:31.748Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/3X/e/9/e9908e0635428392ae7aecc0c86c1867ab12fb2f_2_1024x768.jpeg"
+        }
+      ]
+    },
+    "/themes/stop-motion/": {
+      "url": "https://forum.freelug.org/tag/brickfilm",
+      "topics": [
+        {
+          "id": 2556,
+          "title": "Cérémonie des Brickstars 2025 - 8 Mars 2025 - Paris",
+          "url": "https://forum.freelug.org/t/2556",
+          "category": "Expositions & Rencontres",
+          "published_at": "2025-02-11T20:48:38.362Z",
+          "image": "https://images.weserv.nl/?w=500&h=1000&url=https%3A%2F%2Fuploads.brickfilms.com%2Ffiles%2F1%2F474bbe38-brickstars2024premiereposter.png&output=webp&q=60&il=&l=&t=fit&default=https%3A%2F%2Fbrickfilms.com%2Fblank.gif"
+        }
+      ]
+    },
+    "/themes/super-heros/": {
+      "url": "https://forum.freelug.org/categories",
+      "topics": [
+        {
+          "id": 3707,
+          "title": "Mr Freeze - choix de minifig et de matériel/véhicule associé",
+          "url": "https://forum.freelug.org/t/3707",
+          "category": "Créations",
+          "published_at": "2026-09-11T14:40:09.291Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/3X/a/6/a6387a1c336a6d27fbc7fb03819815014a2399cc_2_1024x768.jpeg"
+        },
+        {
+          "id": 3201,
+          "title": "Freeze Party",
+          "url": "https://forum.freelug.org/t/3201",
+          "category": "Créations",
+          "published_at": "2025-12-04T10:00:29.051Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/2X/9/94c8bbec5af6174bce91a58211c17c38bb37a19b_2_1024x1024.jpeg"
+        },
+        {
+          "id": 1578,
+          "title": "Les griffes en adamantium de Wolverine / 76250",
+          "url": "https://forum.freelug.org/t/1578",
+          "category": "Revues",
+          "published_at": "2023-10-03T13:02:55.618Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/2X/d/dd46624c65fea6a222f3420a571fbe1b607411a3_2_768x1024.jpeg"
+        },
+        {
+          "id": 685,
+          "title": "Retour sur le convention Newcon du Havre",
+          "url": "https://forum.freelug.org/t/685",
+          "category": "Expositions & Rencontres",
+          "published_at": "2022-10-17T14:21:54.635Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/2X/9/989df834119742e46a8cad39dddc9a185b63e357_2_1024x768.jpeg"
+        }
+      ]
+    },
+    "/themes/technic/": {
+      "url": "https://forum.freelug.org/categories",
+      "topics": [
+        {
+          "id": 3590,
+          "title": "Alimenter un moteur PFS M en 5V ?",
+          "url": "https://forum.freelug.org/t/3590",
+          "category": "FAQ & Ressources",
+          "published_at": "2026-07-24T20:32:23.411Z",
+          "image": null
+        },
+        {
+          "id": 3118,
+          "title": "Présentation MrBleu",
+          "url": "https://forum.freelug.org/t/3118",
+          "category": "Membres",
+          "published_at": "2025-11-10T16:31:21.555Z",
+          "image": null
+        },
+        {
+          "id": 2886,
+          "title": "MOD du 42078",
+          "url": "https://forum.freelug.org/t/2886",
+          "category": "Revues",
+          "published_at": "2025-07-18T20:49:51.684Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/2X/d/d34041bf42c5648c6e73f9101f3b1297bd43d583_2_1024x576.jpeg"
+        },
+        {
+          "id": 2252,
+          "title": "Pésentation Lelieb",
+          "url": "https://forum.freelug.org/t/2252",
+          "category": "Membres",
+          "published_at": "2024-09-14T14:49:49.696Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/2X/2/2900425203ea234016bf44d3c40fb395347f5c61_2_1024x724.jpeg"
+        }
+      ]
+    },
+    "/themes/the-lego-movie/": {
+      "url": "https://forum.freelug.org/tag/the-lego-movie",
+      "topics": []
+    },
+    "/themes/train/": {
+      "url": "https://forum.freelug.org/tag/trains",
+      "topics": [
+        {
+          "id": 3917,
+          "title": "Train de passager à grande vitesse 60536",
+          "url": "https://forum.freelug.org/t/3917",
+          "category": "Autour des briques LEGO",
+          "published_at": "2026-12-01T15:06:27.314Z",
+          "image": "https://www.bricktastic.nl/wp-content/uploads/2026/11/LEGO-City-60536-High-Speed-Electric-Passenger-Train.webp"
+        },
+        {
+          "id": 3914,
+          "title": "Les différents trains suisses de la ligne de la Bernina",
+          "url": "https://forum.freelug.org/t/3914",
+          "category": "Créations",
+          "published_at": "2026-11-30T07:56:00.350Z",
+          "image": null
+        },
+        {
+          "id": 3908,
+          "title": "Utiliser du 12V sur un circuit 9V",
+          "url": "https://forum.freelug.org/t/3908",
+          "category": "Autour des briques LEGO",
+          "published_at": "2026-11-28T23:00:16.696Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/3X/b/a/baa24a15e75f0146915cb92937bf0617d33e48a8_2_1024x768.jpeg"
+        },
+        {
+          "id": 3897,
+          "title": "MOC SBB Ta 251",
+          "url": "https://forum.freelug.org/t/3897",
+          "category": "Créations",
+          "published_at": "2026-11-19T23:18:57.165Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/3X/3/d/3d2af91b574b922debc780d6f353b443bc1ff9d0_2_1024x576.webp"
+        }
+      ]
+    },
+    "/themes/ville-city/": {
+      "url": "https://forum.freelug.org/tag/city",
+      "topics": [
+        {
+          "id": 3804,
+          "title": "Inondation et casse lego",
+          "url": "https://forum.freelug.org/t/3804",
+          "category": "Créations",
+          "published_at": "2026-10-13T07:44:13.391Z",
+          "image": null
+        },
+        {
+          "id": 3795,
+          "title": "Make-it-brick : Un espace de maquettes à partager et à construire",
+          "url": "https://forum.freelug.org/t/3795",
+          "category": "Autour des briques LEGO",
+          "published_at": "2026-10-11T18:08:12.245Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/3X/5/4/54b04dd620a68ef23b24b90681950f02766d6bf4_2_1024x584.jpeg"
+        },
+        {
+          "id": 3728,
+          "title": "Diorama City Space pour SIMM2024 à Orléans",
+          "url": "https://forum.freelug.org/t/3728",
+          "category": "Créations",
+          "published_at": "2026-09-14T19:55:43.042Z",
+          "image": "https://live.staticflickr.com/65535/55528468616_f9a6cebfd4_w.jpg"
+        },
+        {
+          "id": 3342,
+          "title": "Mas Provençal",
+          "url": "https://forum.freelug.org/t/3342",
+          "category": "Créations",
+          "published_at": "2026-02-26T15:49:41.951Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/2X/b/b27d45e0481677df25e46c22916d9cc6968fc597_2_1023x576.jpeg"
+        }
+      ]
+    },
+    "/themes/western-the-lone-ranger/": {
+      "url": "https://forum.freelug.org/categories",
+      "topics": [
+        {
+          "id": 2302,
+          "title": "Diorama Western",
+          "url": "https://forum.freelug.org/t/2302",
+          "category": "Créations",
+          "published_at": "2024-10-15T16:26:56.777Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/2X/e/ec98aa3d5949be11d7996031441fa8b24cd3ffd1_2_1024x439.jpeg"
+        },
+        {
+          "id": 2077,
+          "title": "Résumé de la particiaption au salon du modélisme de Riorges (8 et 9 juin 2024)",
+          "url": "https://forum.freelug.org/t/2077",
+          "category": "Expositions & Rencontres",
+          "published_at": "2024-06-10T15:18:36.697Z",
+          "image": "https://forum.freelug.org/uploads/default/optimized/2X/b/b35ed135069790bd05f05344141a12c8168eefe2_2_1024x768.jpeg"
+        },
+        {
+          "id": 276,
+          "title": "First Transcontinentale Railroad 1863-1869 par JMB",
+          "url": "https://forum.freelug.org/t/276",
+          "category": "Créations",
+          "published_at": "2022-04-14T19:40:03.404Z",
+          "image": "https://forum.freelug.org/uploads/default/original/1X/7bc141d6f1602397e41780172e3de004fe4845f7.jpeg"
+        }
+      ]
+    }
+  }
+}

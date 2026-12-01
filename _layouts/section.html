@@ -34,6 +34,8 @@ layout: default
     {% endunless %}
   </header>
 
+  {% include forum-topics.html %}
+
   {% if site.data.migration.complete == false and site.data.migration.pending_sections contains page.source_id %}
   <p class="source-link">Reprise en cours : tous les articles de cette rubrique ne sont pas encore disponibles ici. Les publications restantes sont consultables sur le site historique, dont le lien figure en bas de page.</p>
   {% endif %}
