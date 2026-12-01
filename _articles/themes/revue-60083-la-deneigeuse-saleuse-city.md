@@ -94,7 +94,7 @@ Le système de salage est également mis en place et se raccorde avec la roue de
 [![](/media/archive/2016/b0903df846c826aad7ffa158.webp)](/media/archive/2016/original-a64b218bdb6e19678c2319ad.webp)
 
 On termine par la lame. Elle est à l’image du camion, massive.  
-On comprend les designers de LEGO, la pièce panel round utilisée pour la réaliser est vraiment idéale pour un tel accessoire, elle change des pièces utilisées pour la déneigeuse du set [Winter 10229](https://www.freelug.org/spip.php?article10229). Par contre elle est clairement hors échelle pour un véhicule de cette taille.
+On comprend les designers de LEGO, la pièce panel round utilisée pour la réaliser est vraiment idéale pour un tel accessoire, elle change des pièces utilisées pour la déneigeuse du set [Winter 10229](https://www.bricklink.com/v2/catalog/catalogitem.page?S=10229-1). Par contre elle est clairement hors échelle pour un véhicule de cette taille.
 
 [![](/media/archive/2016/148fc4e4e5ce897c5570777d.webp)](/media/archive/2016/original-32f318d594c94f38027e915d.webp)
 

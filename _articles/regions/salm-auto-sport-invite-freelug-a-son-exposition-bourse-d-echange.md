@@ -31,8 +31,7 @@ Cette année, l’association et tous ses membres auront le plaisir de réunir e
 Cette fois la manifestation est prévue sur deux jours pour l’exposition avec comme à l’habitude la bourse d’échange le dimanche.  
 Plusieurs animations auront lieu au cours de ce week-end, notamment nouveauté de cette année, un grand concours de maquettes et dioramas ! N’hésitez pas à consulter les catégories et le règlement et à vous inscrire, de nombreux lots seront attribués lors de ce concours.
 
-Salm Auto Sport vous invite donc à prendre connaissance du dossier complet disponible en ligne à cette adresse : [http://www.freelug.org/expo\_labroqu...](http://www.freelug.org/expo_labroque_2005/)  
-il reprend toutes les modalités de participation, ainsi que des infos pratiques pour pouvoir nous rejoindre le 1er et le 2 octobre à La Broque pour cet événement.
+Salm Auto Sport avait mis en ligne un dossier complet reprenant toutes les modalités de participation, ainsi que des infos pratiques pour rejoindre l’événement les 1er et 2 octobre à La Broque. Ce dossier n’est plus disponible.
 
 Bonne lecture et rendez-vous à La Broque pour un week-end de passion avec nous.
 

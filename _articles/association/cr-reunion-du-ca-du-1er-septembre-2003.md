@@ -58,9 +58,9 @@ Une fois ce prix convenu on lance un sondage dans nos adhérents pour avoir une 
 
 ## Point sur la newsletter
 
--   [version html](http://www.freelug.org/newsletter.php3?date=2003-08)
+-   version html (non disponible)
 
--   [version pdf](http://www.freelug.org/newsletter_pdf.php3?date=2003-08)
+-   version pdf (non disponible)
 
 Pascal Brugier aimerait qu’on sorte le logo FreeLUG de la bannière ’newsletter’ (pour garder le logo sur fond blanc).
 
@@ -104,7 +104,7 @@ Didier Malon contacte les autres LUG européens pour leur présenter le concours
 ## Point sur la plaquette
 
 Pascal Brugier a fait les modifications typographiques demandées.  
-Après un débat sur le format de la plaquette (visio vs word) il est décidé que la plaquette soit figée dans une version 1.0 actuelle.[article 39](https://www.freelug.org/spip.php?article39)
+Après un débat sur le format de la plaquette (visio vs word) il est décidé que la plaquette soit figée dans une version 1.0 actuelle. L’article 39 n’est plus disponible.
 
 Certains se lanceront dans la réalisation d’une version 2.  
 Marc tentera un export de cette version en publisher.

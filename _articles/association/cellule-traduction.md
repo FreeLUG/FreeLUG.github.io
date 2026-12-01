@@ -22,7 +22,7 @@ Les bénévoles se coordonnaient au moyen d’une liste de diffusion et publiaie
 Parmi les travaux mentionnés lors de la publication initiale, le 24 mars 2005 :
 
 - [Un bref aperçu de l’évolution des minifigs](/articles/un-bref-apercu-de-l-evolution-des-minifigs/), de Bruce Hietbrink ;
-- [Comment éviter le syndrome du Grand Mur Gris](https://www.freelug.org/spip.php?article368), de Bruce Hietbrink ;
+- [Comment éviter le syndrome du Grand Mur Gris](/articles/comment-eviter-le-syndrome-du-grand-mur-gris/), de Bruce Hietbrink ;
 - [Rencontre avec James Mathis](/articles/rencontre-avec-james-mathis/), de LEGO.com ;
 - [System, Duplo and Quatro](/articles/system-duplo-and-quatro/), traduit du français vers l’anglais.
 

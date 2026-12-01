@@ -12,7 +12,7 @@ source_id: 578
 source_url: "https://www.freelug.org/spip.php?article578"
 ---
 
-A l’heure des polémiques qu’engendre [la sortie de l’exceptionnel et fort onéreux Faucon Millenium UCS](https://www.freelug.org/spip.php?breve254), j’ai choisi de vous faire partager le montage d’un set Star Wars original, riche de fonctionnalités... et relativement abordable !
+A l’heure des polémiques qu’engendre la sortie de l’exceptionnel et fort onéreux Faucon Millenium UCS, j’ai choisi de vous faire partager le montage d’un set Star Wars original, riche de fonctionnalités... et relativement abordable !
 
 60 euros. C’est la somme qu’il vous faudra débourser pour acquérir le vaisseau de Boba Fett version 2006 (une première version fut produite par LEGO en 2000, [la référence 7144](http://guide.lugnet.com/set/7144), un autre en 2002 [la référence 7153](http://guide.lugnet.com/set/7153) en livrée Jango Fett, le père de l’autre ! Star Wars... c’est Dallas en apesanteur...), vu dans l’Episode V - "L’empire contre-attaque". On est loin des montants à trois chiffres qui deviennent monnaie courante - c’est le cas de dire :) - chez LEGO dès qu’on évoque la thématique Star Wars.
 

@@ -9,5 +9,3 @@ image: /media/section-icons/map.svg
 ---
 
 Les différentes activités rattachées à l’association, classées par région.
-
-L’import des rubriques et articles historiques est en cours.

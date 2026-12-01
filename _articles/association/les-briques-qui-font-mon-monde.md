@@ -25,7 +25,7 @@ continuer à jouer avec fierté. Il est courant pour nous AFOL d’être traité
 
 Je suis assez fier d’avoir donné le virus à mon fils de 9 ans et à ma fille d’1 an, et j’espère qu’ils seront autant passionnés que moi pour les LEGO ou un autre jouet, cette part de nous que l’on déterre pour se donner la banane de temps en temps.
 
-Voila, que dire de plus, à part que j’ai un site, si vous voulez jetez un oeil : [gwelego.com](https://www.freelug.org/gwelego.com)
+Voila, que dire de plus, à part que j’ai un site, si vous voulez jetez un oeil : gwelego.com
 
 Pour finir, merci de m’accueillir parmi vous, où je vous avoue, je me sens moins seul.
 

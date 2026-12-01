@@ -34,7 +34,7 @@ Le second consiste à utiliser des décors (impression, autocollants), le plus c
 
 Le troisième consiste à choisir des pièces avec une surface structurée pour rappeler un motif connu.
 
-En ce qui concerne la pierre, ces trois points sont fort bien abordés dans l’article du ["syndrome du grand mur gris"](https://www.freelug.org/spip.php?article368).
+En ce qui concerne la pierre, ces trois points sont fort bien abordés dans l’article du ["syndrome du grand mur gris"](/articles/comment-eviter-le-syndrome-du-grand-mur-gris/).
 
 ## Les couleurs
 
@@ -90,7 +90,7 @@ Une des structures de pièces la plus connue est sans doute la version "log" (b�
 
 ![](/media/archive/2010/ee717eeb767f7e5908ca39eb.webp)
 
-En ce qui concerne la pierre je ne peux que vous renvoyer à deux articles : d’abord le ["syndrome du grand mur gris"](https://www.freelug.org/spip.php?article368) déjà cité mais aussi à l’article sur le ["good enough"](/articles/lego-megabloks-et-le-principe-de-good-enough/).
+En ce qui concerne la pierre je ne peux que vous renvoyer à deux articles : d’abord le ["syndrome du grand mur gris"](/articles/comment-eviter-le-syndrome-du-grand-mur-gris/) déjà cité mais aussi à l’article sur le ["good enough"](/articles/lego-megabloks-et-le-principe-de-good-enough/).
 
 Ajoutons qu’il existe une [metapièce](/articles/les-metapieces/) structurée "pierre" : un [encadrement de porte](http://www.bricklink.com/catalogItem.asp?P=40242).
 

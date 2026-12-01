@@ -39,7 +39,7 @@ Une arche de porte est constituée de quatres [briques arrondies](http://peeron.
 
 Comme beaucoup de monde l’avait déjà remarqué, la "grille décorative" au dessus de la porte principale est donc constituée de [skis](http://peeron.com/inv/parts/6120). Alors en fait, ils sont empilés les uns sur les autres avec là aussi une tige flexible qui passe dans le trou présent sur les skis. Il suffit ensuite de maintenir la courbure grace à deux briques rondes à chaque extrémité de la tige.
 
-L’enseigne "Hotel", elle aussi, utilise un montage particulier, le fameux [SNOT](https://www.freelug.org/spip.php?breve198) pour implanter la lettre E. D’ailleurs, le montage des lettres est un excellent travail, qui peut compléter notre article précédemment publié sur [les lettrages en LEGO](/articles/la-technique-du-lettrage-application-au-trains-lego/).
+L’enseigne "Hotel", elle aussi, utilise un montage particulier, le fameux SNOT pour implanter la lettre E. D’ailleurs, le montage des lettres est un excellent travail, qui peut compléter notre article précédemment publié sur [les lettrages en LEGO](/articles/la-technique-du-lettrage-application-au-trains-lego/).
 
 Quand on attaque le second niveau, sachet 2 donc, on ouvre aussi le second livret. Et là... Patatras !!.. Le problème récurrent des couleurs sur les notices revient à pleine charge. En étant sous lumière artificielle, j’ai immanquablement confondu le gris clair avec le beige et le noir avec le marron foncé... Je m’en suis rendu compte seulement parce que je ne trouvais plus les pièces...
 

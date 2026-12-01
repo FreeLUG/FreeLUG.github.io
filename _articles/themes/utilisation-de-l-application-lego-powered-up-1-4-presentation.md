@@ -71,7 +71,7 @@ Il existe une multitude de capteurs (position, mouvement, proximité, couleur, l
 
 **L’actionneur**
 
-Il n’existe qu’un actionneur en dehors du panel de contrôle : la télécommande de train [88010](https://www.freelug.org/\(https://www.bricklink.com/v2/catalog/catalogitem.page?S=88010-1&name=Remote%20Control&category=%5BPower%20Functions%5D%5BPowered%20Up%5D#T=S&O={{ '{%' }}22iconly%22:0}). Elle peut être inclue comme actionneur dans un programme. Cela peut permettre de limiter la vitesse d’un train ou de lancer / intervenir sur un programme sans toucher au panel de contrôle.
+Il n’existe qu’un actionneur en dehors du panel de contrôle : la télécommande de train [88010](https://www.bricklink.com/v2/catalog/catalogitem.page?S=88010-1). Elle peut être inclue comme actionneur dans un programme. Cela peut permettre de limiter la vitesse d’un train ou de lancer / intervenir sur un programme sans toucher au panel de contrôle.
 
 ![](/media/archive/2024/f29e66baa7a17f18539d156f.webp)
 

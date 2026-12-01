@@ -5,12 +5,12 @@ section: "/themes/train/"
 published_at: "2006-10-22T09:59:23Z"
 authors: [ "Didier ENJARY" ]
 description: "Cet article est la version française de l’article paru dans le
-  BrickJournal n°5 (consultez http://www.brickjournal.com)."
+  BrickJournal n°5."
 source_id: 483
 source_url: "https://www.freelug.org/spip.php?article483"
 ---
 
-Cet article est la version française de l’article paru dans le BrickJournal n°5 ([consultez http://www.brickjournal.com](https://www.freelug.org/consultez%20http://www.brickjournal.com)).
+Cet article est la version française de l’article paru dans le BrickJournal n°5.
 
 **Introduction**
 

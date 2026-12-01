@@ -51,4 +51,4 @@ _**5) Afin de mettre l’eau à la bouche aux futurs visiteurs, peux-tu nous dir
 
 Alors pour cette édition 2017, nous serons une vingtaine d’AFOL. Il y aura bien sûr beaucoup de mocs. Il y aura aussi une rétrospective chronologique non exhaustive des différentes gammes LEGO(r). Omnibus souhaitait une interaction avec le public, nous allons donc proposer une mosaïque à monter par les petits et grands, et notre amis Jean-Yves installera son studio stopmotion pour que les enfants puissent créer leur petit film LEGO(r)....
 
-Voilà alors venez nombreux ! Toutes les informations pratiques sont disponibles [ici](http://freelug.org/spip.php?page=evenement&id_article=2543).
+Voilà alors venez nombreux ! Toutes les informations pratiques sont disponibles [ici](/articles/salon-du-jouet-ancien-a-bourgoin-jallieu-38/).

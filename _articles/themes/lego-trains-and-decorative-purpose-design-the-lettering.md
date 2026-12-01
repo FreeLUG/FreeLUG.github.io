@@ -310,4 +310,4 @@ and special thanks to people quoted in this article.
 
 [^2-10]: 1x1 parts can be usefully replaced by 1xn parts
 
-[^2-11]: Larry Pieniazek, [quote from a LUGNET post](https://www.freelug.org/%22http://news.lugnet.com/space/?n=36413), October 2004
+[^2-11]: Larry Pieniazek, [quote from a LUGNET post](https://news.lugnet.com/space/?n=36413), October 2004

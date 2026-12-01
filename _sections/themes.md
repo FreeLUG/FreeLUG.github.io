@@ -9,5 +9,3 @@ source_url: https://freelug.org/spip.php?rubrique17
 ---
 
 Les différents thèmes LEGO. Ces rubriques sont animées par des passionnés de ces thèmes.
-
-L’import des rubriques et articles historiques est en cours.
