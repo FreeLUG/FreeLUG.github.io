@@ -1,7 +1,7 @@
 ---
 title: "Laurent fait des macarons chez Didier"
 permalink: "/articles/laurent-fait-des-macarons-chez-didier/"
-section: "/association/divers/"
+section: "/association/histoire/rencontres/"
 published_at: "2012-05-08T15:52:43Z"
 authors: [ "Didier ENJARY" ]
 description: "Tous les ingrédients sont là : poudre d’amande, sucre glace,

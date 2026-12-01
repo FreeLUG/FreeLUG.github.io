@@ -1,7 +1,7 @@
 ---
 title: "Retour sur le Mondial de la Maquette"
 permalink: "/articles/retour-sur-le-mondial-de-la-maquette/"
-section: "/association/reunions-evenements/"
+section: "/association/histoire/rencontres/"
 published_at: "2006-01-09T15:13:12Z"
 authors: [ "Didier MALON" ]
 description: "Les 23 et 24 Avril 2005, nous nous sommes retrouvés, une poignée

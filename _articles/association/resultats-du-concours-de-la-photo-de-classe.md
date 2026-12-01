@@ -1,7 +1,7 @@
 ---
 title: "Résultats du concours de la photo de classe"
 permalink: "/articles/resultats-du-concours-de-la-photo-de-classe/"
-section: "/association/"
+section: "/association/concours-et-challenges/"
 published_at: "2010-11-09T21:44:25Z"
 authors: [ "Pierrick DAUNY" ]
 description: "Vous êtes fan de minifigs LEGO et vous voulez un rare Boba Fett blanc ?"

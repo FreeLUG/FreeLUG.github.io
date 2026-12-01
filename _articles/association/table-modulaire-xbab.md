@@ -1,7 +1,7 @@
 ---
 title: "Table modulaire ‘xBaB’"
 permalink: "/articles/table-modulaire-xbab/"
-section: "/association/divers/"
+section: "/association/au-sujet-des-expositions/"
 published_at: "2007-08-12T11:34:16Z"
 authors: [ "Denis CDHD", "Xavier Viallefont" ]
 description: "Le but de cet article est de raconter la genèse et le pourquoi de

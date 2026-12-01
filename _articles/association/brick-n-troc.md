@@ -17,7 +17,7 @@ Au sein de l’interface, vous saisissez la référence LDraw de la pièce que v
 
 Il y a également la possibilité de préciser d’autres recherches ou propositions.
 
-La page de recherche ainsi générée pouvait être placée par les membres sur le site [FreeLUG](/) dans l’ancienne rubrique Troc, dont les articles sont désormais classés dans [Divers](/association/divers/).
+La page de recherche ainsi générée pouvait être placée par les membres sur le site [FreeLUG](/) dans l’ancienne rubrique Troc, dont les articles sont désormais classés dans [Vie de la communauté](/association/divers/).
 
 * Résolution minimum : 640x480
 * Pour Windows 9x et plus

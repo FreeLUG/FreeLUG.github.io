@@ -1,7 +1,7 @@
 ---
 title: "La Bric’mania"
 permalink: "/articles/la-bric-mania/"
-section: "/association/reunions-evenements/"
+section: "/association/histoire/rencontres/"
 published_at: "2004-04-15T12:23:34Z"
 authors: [ "Didier ENJARY" ]
 description: "Cet été, FreeLUG vous organise un week-end de Lego, histoire de

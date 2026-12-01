@@ -7,7 +7,7 @@ permalink: "/association/divers/nos-compagnes-et-compagnons/"
 source_url: "https://freelug.org/spip.php?rubrique21"
 description: "Que pensent de notre passion les personnes qui partagent notre vie
   ? Elles ont la parole ici :-)"
-parent: "/association/divers/"
+parent: "/association/adhesion/adherents/"
 ---
 
 Que pensent de notre passion les personnes qui partagent notre vie ? Elles ont la parole ici :-)

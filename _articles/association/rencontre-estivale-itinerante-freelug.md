@@ -1,7 +1,7 @@
 ---
 title: "Rencontre estivale itinérante FreeLUG"
 permalink: "/articles/rencontre-estivale-itinerante-freelug/"
-section: "/association/reunions-evenements/"
+section: "/association/histoire/rencontres/"
 published_at: "2004-10-05T16:22:00Z"
 authors: ["Erik \"brickerik\" Amzallag"]
 description: "Depuis 2003, FreeLUG organise une rencontre estivale chaque année pour permettre aux membres de se retrouver le temps d’un week-end, ou plus... Où se passera la prochaine rencontre ? Peut-être à coté de chez vous ? Et pourquoi pas l’organiser ..."

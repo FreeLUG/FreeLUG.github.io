@@ -1,7 +1,7 @@
 ---
 title: "Exposition StarWars au Toys’R’US de La Défense (92)"
 permalink: "/articles/exposition-starwars-au-toys-r-us-de-la-defense-92/"
-section: "/association/reunions-evenements/"
+section: "/association/histoire/rencontres/"
 published_at: "2005-03-30T14:23:49Z"
 authors: [ "Jean-Louis \"JLB\" Bergamo" ]
 description: "A l’occasion de la sortie des nouveaux sets StarWars(c), nous

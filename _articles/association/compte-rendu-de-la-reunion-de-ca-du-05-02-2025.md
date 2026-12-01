@@ -1,7 +1,7 @@
 ---
 title: "Compte-rendu de la réunion de CA du 05/02/2025"
 permalink: "/articles/compte-rendu-de-la-reunion-de-ca-du-05-02-2025/"
-section: "/association/reunions-evenements/"
+section: "/association/reunions-evenements/reunions-du-conseil-d-administration-de-freelug/"
 published_at: "2025-03-17T08:01:17Z"
 authors: [ "Didier MALON" ]
 description: "Début de séance (21h02)"

@@ -1,7 +1,7 @@
 ---
 title: "L’association FreeLUG"
 permalink: "/articles/l-association-freelug/"
-section: "/association/"
+section: "/association/histoire/"
 published_at: "2002-11-29T23:00:00Z"
 authors: [ "Jean-Louis \"JLB\" Bergamo" ]
 description: "L’association FreeLUG est née de la volonté d’un petit groupe de

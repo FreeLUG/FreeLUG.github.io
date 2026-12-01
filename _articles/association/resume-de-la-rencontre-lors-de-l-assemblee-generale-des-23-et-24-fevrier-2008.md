@@ -2,7 +2,7 @@
 title: "Résumé de la rencontre lors de l’Assemblée Générale des 23 et 24 février 2008"
 permalink: "/articles/resume-de-la-rencontre-lors-de-l-assemblee-generale-des-2\
   3-et-24-fevrier-2008/"
-section: "/association/reunions-evenements/"
+section: "/association/histoire/rencontres/"
 published_at: "2008-05-22T19:25:09Z"
 authors:
   [

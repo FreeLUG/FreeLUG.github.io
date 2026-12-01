@@ -1,7 +1,7 @@
 ---
 title: "Participation de FreeLUG au LEGOWorld 2004"
 permalink: "/articles/participation-de-freelug-au-legoworld-2004/"
-section: "/association/reunions-evenements/"
+section: "/association/histoire/rencontres/"
 published_at: "2004-06-01T09:05:47Z"
 authors: ["Didier MALON","Jean-Louis \"JLB\" Bergamo"]
 description: "Il donc temps de se préparer, car pour les pionniers de l’année dernière, nous avons du un peu improviser. Il est vrai que nous nous étions décidés un peu tard. Cette année comme ceux qui sont venus sont prêts, ceux qui n’était pas venus sont prévenus."

@@ -1,7 +1,7 @@
 ---
 title: "Concours de créations personnelles en briques LEGO à l’AG 2007"
 permalink: "/articles/concours-de-creations-personnelles-en-briques-lego-a-l-ag-2007/"
-section: "/association/reunions-evenements/"
+section: "/association/concours-et-challenges/"
 published_at: "2006-12-02T10:50:23Z"
 authors: [ "Eric \"f1tvf\" Létang" ]
 description: "FreeLUG propose à ses adhérents un concours de créations en

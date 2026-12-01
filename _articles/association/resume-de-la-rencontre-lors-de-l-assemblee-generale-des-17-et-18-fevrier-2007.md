@@ -2,7 +2,7 @@
 title: "Résumé de la rencontre lors de l’Assemblée Générale des 17 et 18 février 2007"
 permalink: "/articles/resume-de-la-rencontre-lors-de-l-assemblee-generale-des-1\
   7-et-18-fevrier-2007/"
-section: "/association/reunions-evenements/"
+section: "/association/histoire/rencontres/"
 published_at: "2007-03-10T08:54:13Z"
 authors:
   [

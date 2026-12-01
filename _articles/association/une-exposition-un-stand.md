@@ -1,7 +1,7 @@
 ---
 title: "Une exposition , un stand"
 permalink: "/articles/une-exposition-un-stand/"
-section: "/association/reunions-evenements/"
+section: "/association/histoire/rencontres/"
 published_at: "2006-03-26T07:54:47Z"
 authors: [ "Eric \"f1tvf\" Létang" ]
 description: "L’organisation d’une exposition passe par la création et

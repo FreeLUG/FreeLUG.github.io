@@ -1,7 +1,7 @@
 ---
 title: "Spéciale 10 ans - rétrospective : 2002"
 permalink: "/articles/speciale-10-ans-retrospective-2002/"
-section: "/association/divers/"
+section: "/association/histoire/"
 published_at: "2013-01-30T19:56:06Z"
 authors: [ "Erik \"brickerik\" Amzallag" ]
 description: "2002, la petite communauté des passionnés de LEGO en France ne se

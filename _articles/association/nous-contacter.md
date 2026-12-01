@@ -13,7 +13,7 @@ Une question sur l’association, l’adhésion ou le site ? Voici comment joind
 
 ## Contact général
 
-La [Foire aux Questions](/association/faq/) et la page [Comment adhérer à l’association FreeLUG](/articles/comment-adherer-a-l-association-freelug/) peuvent déjà répondre à vos questions.
+La rubrique [Aide et contribution](/association/faq/) et la page [Comment adhérer à l’association FreeLUG](/articles/comment-adherer-a-l-association-freelug/) peuvent déjà répondre à vos questions.
 
 Pour toute question sur l’association, son fonctionnement ou une proposition de rencontre, écrivez à [contact@freelug.org](mailto:contact@freelug.org). Précisez l’objet de votre demande et les informations utiles pour vous répondre.
 

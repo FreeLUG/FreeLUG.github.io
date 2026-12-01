@@ -1,7 +1,7 @@
 ---
 title: "Rencontre privée lors du week-end de l’assemblée générale 2006"
 permalink: "/articles/rencontre-privee-lors-du-week-end-de-l-assemblee-generale-2006/"
-section: "/association/reunions-evenements/"
+section: "/association/histoire/rencontres/"
 published_at: "2006-04-27T07:26:37Z"
 authors: [ "Erik \"brickerik\" Amzallag", "Jean-Louis \"JLB\" Bergamo" ]
 description: "En paralèlle de l’assemblée générale qui s’est déroulée le samedi,

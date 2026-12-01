@@ -1,7 +1,7 @@
 ---
 title: "Week-end tri et rangement au local"
 permalink: "/articles/week-end-tri-et-rangement-au-local/"
-section: "/association/"
+section: "/association/histoire/rencontres/"
 published_at: "2017-07-20T13:10:37Z"
 authors:
   [

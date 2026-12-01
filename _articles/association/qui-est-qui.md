@@ -13,7 +13,7 @@ authors:
   ]
 description: "A la demande des adhérents, voici la liste de \"Qui fait quoi ?\"
   au sein de FreeLUG."
-section: "/association/faq/"
+section: "/association/fonctionnement/"
 ---
 
 À la demande des adhérents, voici la liste de "Qui fait quoi ?" au sein de FreeLUG.

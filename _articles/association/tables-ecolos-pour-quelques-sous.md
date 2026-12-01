@@ -1,7 +1,7 @@
 ---
 title: "Tables écolos pour  quelques sous."
 permalink: "/articles/tables-ecolos-pour-quelques-sous/"
-section: "/association/divers/"
+section: "/association/au-sujet-des-expositions/"
 published_at: "2010-11-02T16:54:43Z"
 authors: [ "Gilles Micheletti" ]
 description: "Fabrication de tables modulaires à partir de matériaux de

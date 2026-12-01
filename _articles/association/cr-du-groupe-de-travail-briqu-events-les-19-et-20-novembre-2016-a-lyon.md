@@ -2,7 +2,7 @@
 title: "CR du groupe de travail Briqu’Events les 19 et 20 novembre 2016 à Lyon"
 permalink: "/articles/cr-du-groupe-de-travail-briqu-events-les-19-et-20-novembr\
   e-2016-a-lyon/"
-section: "/association/reunions-evenements/"
+section: "/association/fonctionnement/"
 published_at: "2017-04-04T18:03:49Z"
 authors:
   [

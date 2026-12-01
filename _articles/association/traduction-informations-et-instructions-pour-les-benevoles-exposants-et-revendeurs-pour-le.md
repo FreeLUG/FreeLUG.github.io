@@ -3,7 +3,7 @@ title: "Traduction : \"Informations et instructions pour les bénévoles,
   exposants et revendeurs\" pour le LEGOWORLD 2003"
 permalink: "/articles/traduction-informations-et-instructions-pour-les-benevole\
   s-exposants-et-revendeurs-pour-le/"
-section: "/association/divers/"
+section: "/association/histoire/rencontres/"
 published_at: "2003-07-18T14:20:24Z"
 authors: [ "Didier MALON", "Jean-Louis \"JLB\" Bergamo" ]
 description: "Les coordinateurs sont Paul Koelewijn et Paul Wolters."

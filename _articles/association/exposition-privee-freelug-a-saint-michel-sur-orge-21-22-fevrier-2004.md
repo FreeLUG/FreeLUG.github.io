@@ -2,7 +2,7 @@
 title: "Exposition privée FreeLUG à Saint-Michel sur Orge (21/22 Février 2004)"
 permalink: "/articles/exposition-privee-freelug-a-saint-michel-sur-orge-21-22-f\
   evrier-2004/"
-section: "/association/reunions-evenements/"
+section: "/association/histoire/rencontres/"
 published_at: "2004-02-27T17:53:22Z"
 authors:
   [

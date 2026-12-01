@@ -1,7 +1,7 @@
 ---
 title: "EUROBRICK"
 permalink: "/articles/eurobrick/"
-section: "/association/reunions-evenements/"
+section: "/association/histoire/rencontres/"
 published_at: "2003-11-07T15:54:45Z"
 authors: [ "Didier ENJARY" ]
 description: "LEGO(r)World 2003 a été l’occasion pour l’ensemble des LUGs

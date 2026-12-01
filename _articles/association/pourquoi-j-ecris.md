@@ -9,7 +9,7 @@ authors: [ "Didier ENJARY" ]
 description: "Avertissements Je place cet article dans la partie « adhérents »
   car je souhaite m’exprimer surtout auprès des rédacteurs et rédacteurs
   potentiels (donc uniquement des adhérents). Dans ce qui va suivr"
-section: "/association/"
+section: "/association/divers/"
 ---
 
 **Avertissements**

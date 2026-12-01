@@ -1,7 +1,7 @@
 ---
 title: "FreeLUG à la 6ème édition des E-MAGICIENS à Valencienne"
 permalink: "/articles/freelug-a-la-6eme-edition-des-e-magiciens-a-valencienne/"
-section: "/association/reunions-evenements/"
+section: "/association/histoire/rencontres/"
 published_at: "2004-11-08T16:38:38Z"
 authors: [ "Jean-Louis \"JLB\" Bergamo" ]
 description: "Du 24 au 26 novembre 2004 se déroulera la 6ème édition des

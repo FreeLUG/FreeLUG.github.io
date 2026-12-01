@@ -1,7 +1,7 @@
 ---
 title: "Legoland Windsor"
 permalink: "/articles/legoland-windsor/"
-section: "/association/divers/"
+section: "/association/histoire/rencontres/"
 published_at: "2012-01-19T21:39:10Z"
 authors: [ "Jac", "Pierre LAURENGE" ]
 description: "Description de la visite du parc, avec notre expérience pour ne

@@ -2,7 +2,7 @@
 title: "Participation de FreeLUG au Mondial de la Maquette (23 et 24 Avril 05)"
 permalink: "/articles/participation-de-freelug-au-mondial-de-la-maquette-23-et-\
   24-avril-05/"
-section: "/association/reunions-evenements/"
+section: "/association/histoire/rencontres/"
 published_at: "2005-01-12T23:00:00Z"
 authors:
   [

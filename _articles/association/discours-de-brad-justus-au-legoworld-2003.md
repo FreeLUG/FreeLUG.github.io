@@ -1,7 +1,7 @@
 ---
 title: "Discours de Brad Justus au LegoWorld 2003"
 permalink: "/articles/discours-de-brad-justus-au-legoworld-2003/"
-section: "/association/reunions-evenements/"
+section: "/association/histoire/rencontres/"
 published_at: "2003-10-29T10:50:52Z"
 authors: [ "Didier ENJARY" ]
 description: "Voilà une traduction de la retranscription de la conférence du

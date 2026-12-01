@@ -1,7 +1,7 @@
 ---
 title: "Activités AG 2015"
 permalink: "/articles/activites-ag-2015/"
-section: "/association/reunions-evenements/"
+section: "/association/histoire/rencontres/"
 published_at: "2015-03-08T09:04:23Z"
 authors: [ "Cedric Beaumont", "Denis HAVART", "Erik \"brickerik\" Amzallag", "Waga" ]
 description: "Outre l’Assemblée Générale, le week-end du 28/29 mars sera

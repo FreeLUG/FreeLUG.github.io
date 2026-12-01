@@ -1,7 +1,7 @@
 ---
 title: "Summer Afol’s Days"
 permalink: "/articles/summer-afol-s-days/"
-section: "/association/reunions-evenements/"
+section: "/association/histoire/rencontres/"
 published_at: "2005-05-17T19:37:06Z"
 authors: [ "Nicolas HUYARD" ]
 description: "Après Rennes en 2003 et Grenoble en 2004, cette année Freelug a le

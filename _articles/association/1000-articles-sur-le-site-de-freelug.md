@@ -8,7 +8,7 @@ published_at: "2010-10-06T06:05:51Z"
 authors: [ "Didier ENJARY", "Erik \"brickerik\" Amzallag" ]
 description: "La barre symbolique des 1000 articles publiés sur le site Internet
   de l’association a été franchie, après pratiquement 8 ans d’existence."
-section: "/association/"
+section: "/association/histoire/"
 ---
 
 La barre symbolique des 1000 articles publiés sur le site Internet de l’association a été franchie, après pratiquement 8 ans d’existence.
