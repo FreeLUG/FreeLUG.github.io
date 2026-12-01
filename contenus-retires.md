@@ -57,6 +57,10 @@ La rubrique Troc ([rubrique 23 de l’ancien site](https://freelug.org/spip.php?
 
 ## Pages conservées et mises à jour
 
+### Regroupement du 1er décembre 2026
+
+La rubrique Adhésion (ancienne rubrique 22) est supprimée sans redirection. Sa sous-rubrique [Adhérents](_sections/association-adhesion-adherents.md) dépend désormais directement d’Association, en conservant son adresse publiée. L’article [Comment adhérer à l’association FreeLUG](_articles/association/comment-adherer-a-l-association-freelug.md) est rattaché à Association ; son adresse, sa date et ses auteurs sont inchangés.
+
 ### Correction du 30 novembre 2026
 
 - [Cellule traduction](_articles/association/cellule-traduction.md) : la reformulation historique est conservée, mais la date d’origine (24 mars 2005) et le seul auteur d’origine (Didier ENJARY) sont rétablis. La sélection du profil de Laurent Ellerbach est corrigée en conséquence.

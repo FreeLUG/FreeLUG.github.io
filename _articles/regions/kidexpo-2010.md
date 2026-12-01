@@ -53,5 +53,6 @@ Merci à tous les exposants et leurs épouses qui ont participé à cette réuss
 Merci aussi à tous les Freelugiens qui sont venus nous rendre visite sur le stand.
 
 Nos galeries photos :  
-**–** [Galerie de DenisL](/galeries/adfc5e7e7cb06c8d71d031a0/)  
-**–** [Galerie de Sébastien](/galeries/14de4241576ce2861377b8bd/)
+
+* [Galerie de DenisL](/galeries/adfc5e7e7cb06c8d71d031a0/)
+* [Galerie de Sébastien](/galeries/14de4241576ce2861377b8bd/)

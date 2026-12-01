@@ -41,7 +41,7 @@ Bien sûr il ne pouvait s’occuper de moi qu’épisodiquement quand le service
 
 Video Player
 
-[Vidéo de la publication d’origine](https://www.freelug.org/IMG/asf/Expo_dijon_2007_158.asf)
+[Vidéo de la publication d’origine](/media/archive/documents/b3107f08566a4baa6f47202c.asf)
 
 **mise en place de la banderole Freelug**
 
@@ -61,7 +61,7 @@ Il est 18h15 et il est temps de ranger cet aéroport de 15 mètres. On a mis 1h3
 
 Video Player
 
-[Vidéo de la publication d’origine](https://www.freelug.org/IMG/asf/Expo_dijon_2007_159.asf)
+[Vidéo de la publication d’origine](/media/archive/documents/cb527a2f3d09a463882644cb.asf)
 
 **les 15 mètres**
 
@@ -71,17 +71,17 @@ Je m’accroche dur à ce mouvement... pour cette exposition je vous invite à r
 
 voici les sets mis en valeur :
 
-**–** set 6392 de 1985
+* set 6392 de 1985
 
 ![](/media/archive/2007/8844eb1421ca7cfe9c29018a.webp)
 
-**–** set 6396 de 1990
+* set 6396 de 1990
 
 ![](/media/archive/2007/9dd35bd9c565710b55a9aca8.webp)
 
-**–** [set 6597 de 1995](http://guide.lugnet.com/set/6597)
+* [set 6597 de 1995](http://guide.lugnet.com/set/6597)
 
-**–** [set 7894 de 2006](http://guide.lugnet.com/set/7894)
+* [set 7894 de 2006](http://guide.lugnet.com/set/7894)
 
 Soit au total plus de 100 sets d’exposés. Un article est en cours sur les aéroports de 1985 à 2006.
 
@@ -96,10 +96,11 @@ Leçon du jour : toujours rester cool même quand il y a des imprévus.
 Je dédie cette exposition à Oriana car tout seul le montage et le démontage ainsi que la surveillance auraient été plus durs.
 
 Spécial remerciement :  
-**–** A Jac pour la banderole ;  
-**–** A Fred d’Auxerre pour les plaques ;  
-**–** A l’équipe de Toys’R’Us pour leur sympathie ;  
-**–** A FreeLUG pour son soutien à développer la Bourgogne.
+
+* A Jac pour la banderole ;
+* A Fred d’Auxerre pour les plaques ;
+* A l’équipe de Toys’R’Us pour leur sympathie ;
+* A FreeLUG pour son soutien à développer la Bourgogne.
 
 ## Photos
 

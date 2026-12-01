@@ -16,22 +16,22 @@ En flanant sur le net, on peut trouver par ci par la quelques petites instructio
 
 Le classique du genre en cette saison est le père noël. J’en ai trouvé trois pour vous sur BrickShelf :
 
-**–** [Père noël 1](http://library.brickshelf.com/cgi-bin/gallery.cgi?f=501)  
-**–** [Père noël 2](http://library.brickshelf.com/cgi-bin/gallery.cgi?f=482)  
-**–** [Père noël 3](http://library.brickshelf.com/cgi-bin/gallery.cgi?f=452)
+* [Père noël 1](http://library.brickshelf.com/cgi-bin/gallery.cgi?f=501)
+* [Père noël 2](http://library.brickshelf.com/cgi-bin/gallery.cgi?f=482)
+* [Père noël 3](http://library.brickshelf.com/cgi-bin/gallery.cgi?f=452)
 
 ![](/media/archive/2004/4dcd6cb5cd9ea985d65d45f4.webp)
 
 mais c’est encore mieux si le père noël est accompagné de son rêne :
 
-**–** [Père noël avec rêne 1](http://library.brickshelf.com/cgi-bin/gallery.cgi?f=454)  
-**–** [Père noël avec rêne 2](http://library.brickshelf.com/cgi-bin/gallery.cgi?f=502)
+* [Père noël avec rêne 1](http://library.brickshelf.com/cgi-bin/gallery.cgi?f=454)
+* [Père noël avec rêne 2](http://library.brickshelf.com/cgi-bin/gallery.cgi?f=502)
 
 le bonhomme de neige
 
-**–** [bonhomme de neige 1](http://library.brickshelf.com/cgi-bin/gallery.cgi?i=4641)  
-**–** [bonhomme de neige 2](http://library.brickshelf.com/cgi-bin/gallery.cgi?f=580)  
-**–** [bonhomme de neige 3](http://library.brickshelf.com/cgi-bin/gallery.cgi?f=499)
+* [bonhomme de neige 1](http://library.brickshelf.com/cgi-bin/gallery.cgi?i=4641)
+* [bonhomme de neige 2](http://library.brickshelf.com/cgi-bin/gallery.cgi?f=580)
+* [bonhomme de neige 3](http://library.brickshelf.com/cgi-bin/gallery.cgi?f=499)
 
 est un grand classique ainsi que
 

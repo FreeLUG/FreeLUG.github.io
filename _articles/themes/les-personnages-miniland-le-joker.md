@@ -40,6 +40,6 @@ Deux jambes différentes permettent de donner un peu de vie au Joker. La brique 
 
 Au final, avec ses 45 pièces, le Joker mesure 32 plaques (environ 10,3 cm et 22,6g) soit 1m84 à l’échelle. Comme d’habitude, la notice de montage est disponible ci-dessous.
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/joker.pdf "PDF - 1.8 Mio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/acc5e2cf36683dcc8d9554a9.pdf "PDF - 1.8 Mio")
 
 **Notice du Joker**

@@ -304,11 +304,11 @@ Un ballast type « PennLUG », soient 2 plates, puis le rail et des tiles (1x1
 
 La méthode recommandée pour atteindre cette hauteur consiste à utiliser :
 
-**–** Un module MILS standard dédié aux trains (une plaque de base, une brique, une plaque) avec un rail ballasté type « PennLUG » (soient 2 plaques, puis le rail et des tiles (1x1 et 1x4) pour représenter les traverses)
+* Un module MILS standard dédié aux trains (une plaque de base, une brique, une plaque) avec un rail ballasté type « PennLUG » (soient 2 plaques, puis le rail et des tiles (1x1 et 1x4) pour représenter les traverses)
 
 [![](/media/archive/2021/fda9dcd7865d01cb2b34486c.webp)](/media/archive/2021/original-9778f8d8a616ae5b09bee6a0.webp)
 
-**–** Le tout posé sur une table haute de 31 ” soit 78,74 cm.
+* Le tout posé sur une table haute de 31 ” soit 78,74 cm.
 
 ## 13.0. Sens de circulation
 

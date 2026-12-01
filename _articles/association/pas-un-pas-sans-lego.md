@@ -32,10 +32,12 @@ C’est les vacances c’est la transhumance...
 ## Samedi 10 heures
 
 Arrêt chez mon fils, qui me présente sa copine..(M’en fou de sa copine il en change tous les six mois). - Moi " Ou sont MES LEGO® ? " .....  
-**–** Lui " Tu les prends pas au retour ? "...  
-**–** Viviane " Tu rigoles il a même emmené une boite " en cas de mauvais temps "  
-**–** Moi " Que neni, je les prends maintenant "  
-**–** Lui " Bon je vais les chercher mais je garde ce que j’ai monté "  
+
+* Lui " Tu les prends pas au retour ? "...
+* Viviane " Tu rigoles il a même emmené une boite " en cas de mauvais temps "
+* Moi " Que neni, je les prends maintenant "
+* Lui " Bon je vais les chercher mais je garde ce que j’ai monté "
+
 Il revient avec sa boite à jouets. Elle est dans le même état que 14 ans plus tôt quand il jouait avec.
 
 Et devant le yeux ébahis de sa copine, j’étale le sac lego sur le sol du salon..  
@@ -105,10 +107,12 @@ Un jour d’apéro ... son frère m’avait surnommé Mac Giver... à cause de m
 ## Dimanche 8h (temps pourri)
 
 Petit déjeuné intime  
-**–** " Tas fait fort hier soir " me lance Viviane en souriant...  
-**–** "Oui.. je suis pas passé inaperçu mais t’aurais été déçue du contraire " .. " Et ton kir gratos n’était que meilleur "  
-**–** " Mais Vauban quand même "  
-**–** " Me plait bien moi ce prénom : Vauban ".  
+
+* " Tas fait fort hier soir " me lance Viviane en souriant...
+* "Oui.. je suis pas passé inaperçu mais t’aurais été déçue du contraire " .. " Et ton kir gratos n’était que meilleur "
+* " Mais Vauban quand même "
+* " Me plait bien moi ce prénom : Vauban ".
+
 Et je sors étaler mes lego ® sur la table du jardin..
 
 Heu les amateurs de rando sont dans l’attente du car..  
@@ -119,29 +123,41 @@ Je veux construire un robot avec les pièces de mon fils
 ## Dimanche de Pâques 9 heures
 
 Un œil curieux et malin me regarde à travers la haie mitoyenne...  
-**–** " Salut "...  
+
+* " Salut "...
+
 Silence...  
-**–** " Tu aimes les lego ? "  
+
+* " Tu aimes les lego ? "
+
 Mouvement affirmatif...  
-**–** " Tu veux jouer ? "  
+
+* " Tu veux jouer ? "
+
 Bruit de feuilles  
-**–** " Tu fais quoi ? "  
-**–** " Je joue "  
-**–** " Mais t’es un Papa !!!!! "  
-**–** " Oui.. "  
-**–** " Mais les papa ça joue pas "  
+
+* " Tu fais quoi ? "
+* " Je joue "
+* " Mais t’es un Papa !!!!! "
+* " Oui.. "
+* " Mais les papa ça joue pas "
+
 Je viens de faire connaissance de Guillaume 7 ans.  
 Que répondre a ça.....  
-**–** " Tu aimerais jouer avec ton papa "  
-**–** "J’ai pas de papa "  
+
+* " Tu aimerais jouer avec ton papa "
+* "J’ai pas de papa "
+
 Opppsss ..  
-**–** " Tu veux jouer ? "  
-**–** " Oui !! Qu’est ce tu fait ? "  
-**–** " Je fait Grogneugneu !!! Tu m’aides ? "  
-**–** " C’est quoi un Grogneugneu ? "  
-**–** " Grogneugneu c’est un robot !!! , c’est le nom que je leur donne" (gogol je vous dis)  
-**–** " Ha oui "  
-**–** " Bon alors sers- toi, fait ton Grogneugneu à toi ".  
+
+* " Tu veux jouer ? "
+* " Oui !! Qu’est ce tu fait ? "
+* " Je fait Grogneugneu !!! Tu m’aides ? "
+* " C’est quoi un Grogneugneu ? "
+* " Grogneugneu c’est un robot !!! , c’est le nom que je leur donne" (gogol je vous dis)
+* " Ha oui "
+* " Bon alors sers- toi, fait ton Grogneugneu à toi ".
+
 Son regard et son sourire je vous dis pas ........(putain que la vie est belle)
 
 ## Dimanche 9h 30
@@ -151,14 +167,19 @@ Un montage de base à chenilles,
 Je charge le RCX .  
 Et Guillaume ébahi regarde Grogneugneu évoluer éviter les obstacles...
 
-**–** " Guillaume c’est koi ? "  
+* " Guillaume c’est koi ? "
+
 Pierre 6 ans lâche la main de sa maman (fort jolie) et arrive en courant..  
-**–** " C’est un Grogneugneu " répond Guillaume sur un ton de " Comment tu sais pas ça !!! "...  
+
+* " C’est un Grogneugneu " répond Guillaume sur un ton de " Comment tu sais pas ça !!! "...
+
 Mort de rire...  
-**–** " c’est un robot " j’ajoute...  
-**–** " En lego® ? " demande Pierre  
-**–** " Oui ! Tu as des lego®"  
-**–** " Oui.. Il adore ça " répond sa mère qui s’est approchée "  
+
+* " c’est un robot " j’ajoute...
+* " En lego® ? " demande Pierre
+* " Oui ! Tu as des lego®"
+* " Oui.. Il adore ça " répond sa mère qui s’est approchée "
+
 Sur ce Viviane sort et sent d’instinct que c’est une collègue de l’éducation nationale et les voilà parties à papoter...
 
 Gogol .. Gogol et demi  
@@ -170,70 +191,90 @@ Guillaume !!!!!!!!!! Guillaume !!!!
 Tiens la voisine cherche son rejeton...  
 " Il est là " répondent les deux papoteuses...  
 Une tête parait au dessus de la haie de "bifteck au rhum "...(appellation toute personnelle le nom savant s’approchant phonetiquement).  
-**–** " Mai qu’est- ce que tu fais là "  
-**–** " Je joue au LEGO® " sur un ton de tu vois pas !!!! Non !!! C’est évident quand même....(ha ces mères toutes pareilles)  
-**–** " Ha !!! il vous gène pas " (ton de politesse professionnelle)  
-**–** Viviane " Pas du tout, entre gosses ils s’entendent bien " traduction : mon Gogol de copain.  
+
+* " Mai qu’est- ce que tu fais là "
+* " Je joue au LEGO® " sur un ton de tu vois pas !!!! Non !!! C’est évident quand même....(ha ces mères toutes pareilles)
+* " Ha !!! il vous gène pas " (ton de politesse professionnelle)
+* Viviane " Pas du tout, entre gosses ils s’entendent bien " traduction : mon Gogol de copain.
+
 Bon c’est pas tout je dois aller chercher mon ex-femme et mon fils il vont passer la journée avec nous.. Famille moderne et recomposée..Mon beau fils dort dans la chambre cabine...il nous a rejoint hier soir. (il m’a fait un prêt de longue durée de ses LEGO® spontanément lui).  
 Bon il est temps de ranger les briques et Grogneugneu..  
 Décidément ce tapis lego® est bien pratique...Guillaume fait la tête..  
 Pierre ne dit rien mais sa tête parle pour lui...  
-**–** " Allez jeunes JAYDI (AFOL) on se reverra "
+
+* " Allez jeunes JAYDI (AFOL) on se reverra "
 
 ## Dimanche 11 heures
 
 Je sonne chez mon ex ...surprise surprise un mec ouvre la porte. Pas mal dans le genre aérodrome à mouches... il doit pas enrichir son figaro.  
-**–** " Merde je me suis encore trompé d’étage "  
-**–** " Non, entre " me dis la voix de mon ex venant du fond de l’appart.  
-**–** " Henri mon copain !!! Richard mon ex " dit- elle en guise de présentations, (décidément Vauban me plait de plus en plus  
-**–** " Enchanté "  
-**–** " Enchanté "  
+
+* " Merde je me suis encore trompé d’étage "
+* " Non, entre " me dis la voix de mon ex venant du fond de l’appart.
+* " Henri mon copain !!! Richard mon ex " dit- elle en guise de présentations, (décidément Vauban me plait de plus en plus
+* " Enchanté "
+* " Enchanté "
+
 Et zut j’espère qu’il va pas venir avec nous j’ai réservé que 4 places au restau du club....toujours l’esprit pratique ...  
-**–** " Jean ne vient pas me dit la voix du fond de l’appart, installe- toi j’arrive, je finis de me fringuer "  
+
+* " Jean ne vient pas me dit la voix du fond de l’appart, installe- toi j’arrive, je finis de me fringuer "
+
 Un lego®ange passe pendant que j’entre dans le salon..  
-**–** " heu ... je peux squatter ton pc pour relever mon courrier ? "...ça m’évitera de faire la conversation.  
-**–** " oui oui " me répondent deux voix ..  
+
+* " heu ... je peux squatter ton pc pour relever mon courrier ? "...ça m’évitera de faire la conversation.
+* " oui oui " me répondent deux voix ..
+
 Je m’installe devant le pc allumé et je tape [www.freelug.org](/) .. je veux prendre contact avec mon pot de Lyon..  
 J’ai oublié mon agenda électronique, avec ses num de tel .  
 Bon le chat  
 Avec les habituels forçats de la brique  
 Salut tlm lol  
 Je discute un moment jusqu’à l’apparition de mon ex toute pomponnée...  
-**–** " Tu chattes, je vais le dire à Viviane, que tu dragues "  
-**–** " Elle le sait "  
-**–** " Tu es sur quoi ... ? Tu veux un café ?"  
-**–** " Je suis sur chat d’amateurs de LEGO® "  
-**–** " ha oui ta nouvelle passion, tu te ruines m’a dit Viviane .. "  
-**–** " ho ruiné est un peu exagéré " tiens MSN fonctionne bien entre elles.  
-**–** " 1500 Eu en 2 mois !!! J’appelle ça se ruiner moi "  
+
+* " Tu chattes, je vais le dire à Viviane, que tu dragues "
+* " Elle le sait "
+* " Tu es sur quoi ... ? Tu veux un café ?"
+* " Je suis sur chat d’amateurs de LEGO® "
+* " ha oui ta nouvelle passion, tu te ruines m’a dit Viviane .. "
+* " ho ruiné est un peu exagéré " tiens MSN fonctionne bien entre elles.
+* " 1500 Eu en 2 mois !!! J’appelle ça se ruiner moi "
+
 Mon DM démarre à 10 000 tours (Ndla DM = disque mou (le cerveau) par allusion au DD disque dur)  
 1- penser à changer mon mot de passe sur la connexion de la banque.  
 2- sans compter les 150 Eu des boites de Lyon  
 3- sans compter les 550 Eu de mon portable...  
 Et voyant la tête d’Henri.  
 4- non Henri je suis pas un gogol je suis un AFOL.  
-**–** " Et tu fais quoi avec ces lego® ? "  
-**–** " Des Grogneugneu !!!!! "  
+
+* " Et tu fais quoi avec ces lego® ? "
+* " Des Grogneugneu !!!!! "
+
 Eclat de rire de mon ex qui sait ce qu’est un Grogneugneu,  
 Pensées limpides d’Henri : pimpon.. Pimpon... camisole.. Direction Pierrefeu (ndla : Pierrefeu est l’hôpital psy de la région).  
-**–** " Vous venez avec nous ? " Me tournant vers Henri histoire de faire diversion.  
-**–** " Non "  
-**–** " Non Henri est indisposé, il peut rien avaler "  
+
+* " Vous venez avec nous ? " Me tournant vers Henri histoire de faire diversion.
+* " Non "
+* " Non Henri est indisposé, il peut rien avaler "
+
 Sauvé par le gong, je me voyais mal passer la journée à jouer aux boules (il a une tête de boulomane)  
 J’ai horreur des boules, trop fatiguant pour mon goût, sauf avec quelques copains d’enfance complètement à la masse.  
 Mais avec eux c’est plus de la commedia del arte que de la pétanque.  
 Souvenirs souvenirs Le Grand Henri Salvador ne manque pas de jouer avec eux lors de ses passages dan la région.  
-**–** " et vous Henri vous aimez quoi ? " a part -censuré- mon ex  
-**–** " Henri est un champion de Longue "  
+
+* " et vous Henri vous aimez quoi ? " a part -censuré- mon ex
+* " Henri est un champion de Longue "
+
 (ndla à la Longue ou Jeu Provençal, le bouchon dois se trouver à plus de 20 mètres. Et le tireur fait 3 pas en courant, et le pointeur doit avoir un seul pied dans le Rond à la différence de la pétanque (pieds tanqués : pieds plantés) où tout se joue les pieds dans les ronds. Très spectaculaire et réservé à l’élite des boulomanes. Les parties sont souvent " intéressées ")  
 Bingo si j’avais " intéressé " (parié) j’aurais gagné. Un "Provençal" en plus.. Je hais ce genre de mec. Oui je sais je suis raciste...pour les passions...mais les Hommes bijoutés me font horreur.  
 (ndl’a les joueurs de Longue portent souvent chaînes en or voyantes et médailles du même acabit , elles servent de caution lors des gros " intéressements ").  
-**–** " ho champion s’est exagéré, je suis pas Baldi "(ndla Baldi : Champion légendaire de Toulon, un cousin à ma grand mère).  
+
+* " ho champion s’est exagéré, je suis pas Baldi "(ndla Baldi : Champion légendaire de Toulon, un cousin à ma grand mère).
+
 Allez fais pas ton modeste, je suis sur que t’arrondis tes fins de mois l’été avec les "parigots".
 
 Un lego®ange passe...
 
-**–** " Bon faudrait hisser le cacatois " traduction faut y aller, message codé à l’intention de mon ex, reste de 25 ans de vie commune. Le nom de la voile indiquant le degré d’urgence. Le cacatois étant une voile haute utilisée pour fuir devant un adversaire. Le message est clair. On se barre illico.  
+* " Bon faudrait hisser le cacatois " traduction faut y aller, message codé à l’intention de mon ex, reste de 25 ans de vie commune. Le nom de la voile indiquant le degré d’urgence. Le cacatois étant une voile haute utilisée pour fuir devant un adversaire. Le message est clair. On se barre illico.
+
 Josiane se lève. Ramasse clés, sac et se dirige vers la porte.  
 Je la suis itout. Le sourire aux lèvres éh éh quand même, les bonnes habitudes ne se perdent pas.  
 Henri reste scotché dans le fauteuil.  
@@ -244,7 +285,9 @@ Poignée de main..
 
 Une fois seul ..  
 Et après un long moment de silence.  
-**–** " Des Grogneugneu, ça fait longtemps.. "Murmure Josiane  
+
+* " Des Grogneugneu, ça fait longtemps.. "Murmure Josiane
+
 Souvenirs. Souvenirs...  
 Jean avait 2 ou 3 ans, j’avais acheté un jouet mécanique, un robot de 3 cm, du genre marcheur sur 2 jambes, pensant faire plaisir à mon fils.  
 Il marchait dans un bruit de moteur à ressort (gneugneu). A notre grande stupéfaction, Jean en avait une peur bleue..  
@@ -301,7 +344,9 @@ Je ne le sais que trop bien...
 Je me surprends à fredonner  
 " J’avancerais vers le bar le plus proche, la joie de ma cirrhose " parodiant un cantique célèbre.  
 Adieu Grogneugneu tu naîtras demain ou après demain suivant la forme de mon foie.  
-**–** " Zé remet nous la même chose " traduction Joseph remet la même chose. Dans le coin Zé est le diminutif de Joseph, mais Marcel appelle tous les barman Zé, ça facilite la vie après 5 pastis  
+
+* " Zé remet nous la même chose " traduction Joseph remet la même chose. Dans le coin Zé est le diminutif de Joseph, mais Marcel appelle tous les barman Zé, ça facilite la vie après 5 pastis
+
 Plus pagnolesque que marcel tu meurs. Une figure nationale, faut le voir à l’œuvre les jours d’arrivage(comprenez les jours de début de vacances) à 2 heures du matin quand appelé par les proprio qui découvrent que faute d’avoir payé en temps et heure la facture, le dit Marcel a démonté le compteur. Laissant son num de tel précisant : Appeler à n’importe quelle heure (souligné dans le texte fautes incluses), et cela depuis qu’il a découvert qu’une mère n’avait pu donner le biberon au " Niston " faute d’eau.  
 Tout le quartier profite du spectacle et des jurons. Je soupçonne quelques proprio de volontairement oublier de payer la facture pour filmer en camera cachée la scène. Pour l’un d’eux, j’en suis sur . (,le frère aîné de mon ex), j’ai vu la bande vidéo. Vidéo-gag avec Pagnol en plus. La réalité dépasse la fiction  
 Il est comme ça Marcel...  
@@ -319,11 +364,14 @@ On sort à la queue leu leu. Marcel en tête repoussant les tables de la terrass
 Heureusement la salle du restau est vide. Les randonneurs sont en rando.(s’est le propre des randonneurs d’être en rando)  
 Et à part nous 2 autres couples sont inscrits pour le déjeuner. Et ils sont au bar. (Prudence est mère de sûreté).
 
-**–** " Ho sœurette vois qui j’amène Mac Giver en personne "  
-**–** "Non c’est Mr LEGO ® maintenant "  
+* " Ho sœurette vois qui j’amène Mac Giver en personne "
+* "Non c’est Mr LEGO ® maintenant "
+
 p..... la totale le frère et la sœur contre moi, elle m’a reconnue la garce mais n’a rien dit...  
-**–** " Mr LEGO® qu’est ce que tu dis là "  
-**–** "Il joue avec des LEGO® "  
+
+* " Mr LEGO® qu’est ce que tu dis là "
+* "Il joue avec des LEGO® "
+
 Saint Gogol, plus saint LEGO ®, plus saint Pastis priez pour moi. Tout le Lavandou va être au courant.
 
 Pas un pas sans mes LEGO ® au bout de cent pas plus de LEGO ®  
@@ -332,20 +380,27 @@ Au secours je crains le pire,
 C’est le pire du pire qui arrive (loi de Murphy).  
 Une tape sur le dos qui me fait faire 3 pas en avant, en crachant mes poumons.
 
-**–** "Des LEGO ® à ton age, pourquoi pas au Meccano ®" .
+* "Des LEGO ® à ton age, pourquoi pas au Meccano ®" .
 
-**–** " Parce que ça n’existe plus "  
-**–** " Mais, des LEGOS ® ! Pourquoi ? Qu’est ce que t’y trouve ? " Sur un ton de : Toi, le mac Giver qui m’a sorti plusieurs fois le cul des orties.  
-**–** " Et toi qu’est ce tu trouves dans le Pastis, et ta Sœur dans le chocolat " sur un ton du curé admonestant ses ouailles.  
+* " Parce que ça n’existe plus "
+* " Mais, des LEGOS ® ! Pourquoi ? Qu’est ce que t’y trouve ? " Sur un ton de : Toi, le mac Giver qui m’a sorti plusieurs fois le cul des orties.
+* " Et toi qu’est ce tu trouves dans le Pastis, et ta Sœur dans le chocolat " sur un ton du curé admonestant ses ouailles.
+
 Bon vu la corpulence de la sœur, le chocolat il y a longtemps qu’elle n’en a pas vu la couleur.  
 Je suis pas trop fier de la réplique, comparer les chères briques au pastis, c’est faire injure aux briques, ou au pastis selon le côté où on se trouve. Mais la réplique, aussi primaire soit elle, touche notre homme.  
-**–** " C’est vrais chaque homme a droit à son vice " c’est tout mon Marcel ça, traiter les briques de vice.  
-**–** " Alors ! Comme ça on m’appelle monsieur LEGO ® ".  
-**–** " Non, juste moi, patate pourrit, tu crois que je n’avais pas reconnue ta gueule de métèque, avec ou sans moustaches, avec ou sans dents, tu resteras le mac Giver qui réparait ma bicyclette ".  
+
+* " C’est vrais chaque homme a droit à son vice " c’est tout mon Marcel ça, traiter les briques de vice.
+* " Alors ! Comme ça on m’appelle monsieur LEGO ® ".
+* " Non, juste moi, patate pourrit, tu crois que je n’avais pas reconnue ta gueule de métèque, avec ou sans moustaches, avec ou sans dents, tu resteras le mac Giver qui réparait ma bicyclette ".
+
 Souvenirs souvenirs....(censurés)..  
-**–** " Allez passez à table, sinon je vais prendre racine, et toi va voir ailleurs si j’y suis ".Ouai la Nadine de 14 ans, timide, boulotte, gavée de chocolat a fait place à une ravissante femme de tête. Marcel bat en retraite, la gente féminine est sa croix, il ne sait pas leur résister.  
+
+* " Allez passez à table, sinon je vais prendre racine, et toi va voir ailleurs si j’y suis ".Ouai la Nadine de 14 ans, timide, boulotte, gavée de chocolat a fait place à une ravissante femme de tête. Marcel bat en retraite, la gente féminine est sa croix, il ne sait pas leur résister.
+
 Du coin de l’œil je vois marcel se diriger vers le bar...Nadine fine mouche me souffle  
-**–** " Tu sortiras par la cuisine sinon t’es bon comme la romaine ".sous entendu prépare-toi à la mufflée du siècle..  
+
+* " Tu sortiras par la cuisine sinon t’es bon comme la romaine ".sous entendu prépare-toi à la mufflée du siècle..
+
 Je ne reverrai Marcel que le matin du départ,
 
 ## Dimanche 14 heures
@@ -365,40 +420,60 @@ Il est un peu énervé par ma lenteur mais le cache bien..
 
 Grogneugneu est bien avancé, Pascal piaffe d’impatience, à 6 heures pile il file vers le bar, J’entends vaguement Soif.. Boire.. Bière... il mange souvent les mots le Pascal. Mais de toute manière il n’en prononce pas beaucoup. Je traduis : barmaid blonde là ... avoir 25 ans a des avantages.  
 Pascal n’as pas tourné le coin du bâtiment que Guillaume se faufile à travers la haie. Courageux mais pas téméraire, il a attendu que je sois seul pour faire son apparition. Je cherche parmi les pièces un axe de 6. Grogneugneu dessinateur est posé au bord de la table. Dans son ardeur à m’aider Guillaume le fait tomber. Il se transforme en statue de sel. Grogneugneu gis en deux morceaux sur le sol. Je suis un peu inquiet pour le RCX mais lego ® doit avoir prévu le cas je leur fais confiance.  
-**–** " Alors Grogneugneu on tient plus en place, te voilà dans triste état, on va arranger ça " Gogol complet ...  
+
+* " Alors Grogneugneu on tient plus en place, te voilà dans triste état, on va arranger ça " Gogol complet ...
+
 Instantanément guillaume se détend. Du mode " statue " il passe au mode " petit garçon ", il est soulagé. J’entends la musique de son DM dernier modèle.  
 Bon, il n’a pas vu.  
 c’est pas un vrai papa, il joue aux lego, et voit pas mes bêtises...pppffffffff  
 Le mien cliquette à la recherche du répertoire " comportement envers un enfant de 7 ans ". il est stocké compacté au fin fond, dans les parties rarement employées donc là ou les accès sont les plus longs. Recherche, extraction, décompactage, lecture, sous répertoire " Dolto ", fichier " comment se comporter avec les enfants des autres ".  
-**–** " Tu sais Grogneugneu ne sois pas en colère contre guillaume il l’a pas fait exprès ". he petit jaydi suis pas né de la dernière pluie.  
+
+* " Tu sais Grogneugneu ne sois pas en colère contre guillaume il l’a pas fait exprès ". he petit jaydi suis pas né de la dernière pluie.
+
 Cliquetis chez guillaume.. Zut il a vu,  
-**–** "Alors tu as quel set lego ® Guillaume "  
+
+* "Alors tu as quel set lego ® Guillaume "
+
 Regard étonné du genre : de quoi tu parles...  
 Opppsss  
-**–** " Quelle boite, quel genre de lego ? "  
-**–** " Ici ? "  
-**–** " Ou à la maison "  
-**–** " J’en ai pas apporté, mais à la maison j’ai des voitures rapides et une voiture de course "  
+
+* " Quelle boite, quel genre de lego ? "
+* " Ici ? "
+* " Ou à la maison "
+* " J’en ai pas apporté, mais à la maison j’ai des voitures rapides et une voiture de course "
+
 " Mais j’ai perdu une roue alors.. " sur le ton de : toi t’en as plein....  
 Message reçu 5/5.  
-**–** " On regardera si j’ai celle qui manque " sur le ton de : aujourd’hui peut être, ou alors demain..  
+
+* " On regardera si j’ai celle qui manque " sur le ton de : aujourd’hui peut être, ou alors demain..
+
 Cliquetis du DM de Guillaume, stockage espace vierge, nouveau répertoire, Voisin Gogol nouveau fichier "comportement"  
 Écriture : " a compris pour la roue mais c’est pas gagné "  
-**–** " Vous faites quoi ? "  
+
+* " Vous faites quoi ? "
+
 Pierre vient d’arriver.  
-**–** " Un Grogneugneu " répond Guillaume.  
-**–** " Dessinateur " j’ajoute.  
-**–** " Tiens c’est intéressant çà !! Faudra me montrer "  
+
+* " Un Grogneugneu " répond Guillaume.
+* " Dessinateur " j’ajoute.
+* " Tiens c’est intéressant çà !! Faudra me montrer "
+
 C’est la maman de Pierre, un brune piquante, 35 ans a vue de nez, fort jolie..  
-**–** " J’ai vu ça sur le catalogue Jeulin "  
+
+* " J’ai vu ça sur le catalogue Jeulin "
+
 Alarme ...Jeulin = Educ Nat...gagnons du temps  
-**–** " Bonjour ! Vous êtes prof "  
-**–** " Non, plus maintenant, je suis CPE "  
+
+* " Bonjour ! Vous êtes prof "
+* " Non, plus maintenant, je suis CPE "
+
 Clic clic de mon DM  
 Répertoire Educ. Nat. Fichier acronymes case CPE réponse vide..  
-**–** " CPE ? " zut question de gogol...  
-**–** " Conseillère Principale d’Éducation !!!"  
-**–** " Je m’occupe des projets pédagogiques "  
+
+* " CPE ? " zut question de gogol...
+* " Conseillère Principale d’Éducation !!!"
+* " Je m’occupe des projets pédagogiques "
+
 Alarme ! Alarme ! Ouvrez les purges ! Plongée rapide ! Immersion périscopique ! Gardez la vue pour observations.  
 Cliquetis de DM.   
 Fonction CAS  
@@ -408,8 +483,10 @@ Autre cas -
 Fin de fonction.  
 " Mais là il est 7 h. je vais au ¼ d’heure Provençal, si vous venezpas j’aurai plus de chances de gagner"  
 " je range et j’arrive " je réponds en repliant le sac que je trouve de plus en plus pratique.  
-**–** " Pierre viens !!! "  
-**–** " Nannnnnnn !!! je veux zouer avec Guillaume ".  
+
+* " Pierre viens !!! "
+* " Nannnnnnn !!! je veux zouer avec Guillaume ".
+
 De l’intérieur j’entends des négociations entre Pierre et sa mère. Je ramasse mes clés, mon portefeuille et je sors.  
 Pierre et sa mère, m’attendent mains dans la main.  
 Garde à vous ! Repos ! En avant marche, à droite !. Droite, direction le bar.  
@@ -427,10 +504,12 @@ Au bar trône mon Pascal. Devant un verre de Jaune, tiens c’est nouveau ça. P
 J’hésite à le rejoindre. Un sourire du type viens tu me déranges pas, me donne le feu vert. Ce qu’il ne dit pas en paroles Pascal l’exprime par une multitude de sourires. Beau garçon, qui allie le meilleur des gènes Bruxellois de sa mère et celles du sud-ouest de son père. Pascal est un vrai Astérix, en révolte permanente contre les injustices  
 Si il me trouve Gogol, il le cache bien.  
 Je commande un punch pour moi et le fait resservir.  
-**–** " Mac Giver, ça te va bien" me dit-il. Son sourire me rassure, il y a de la complicité dans la remarque..  
-**–** " Oui, mais dur à porter, Vauban je préfère "  
-**–** " Grogneugneu est fini ? "  
-**–** " Non mais c’est l’heure du pastis "...  
+
+* " Mac Giver, ça te va bien" me dit-il. Son sourire me rassure, il y a de la complicité dans la remarque..
+* " Oui, mais dur à porter, Vauban je préfère "
+* " Grogneugneu est fini ? "
+* " Non mais c’est l’heure du pastis "...
+
 Josiane entre suivie de Viviane.
 
 ## Dimanche 19 heures 15
@@ -443,23 +522,31 @@ Le mec a tout entendu, normal avec le bruit que font les filles dans le fond on 
 " C’est de la très bonne qualité, il est pas usé pourtant je le porte souvent. " un compliment pareil ça mérite bien un apéro.  
 Comme nos verres sont vides. Je fait signe a la serveuse de nous resservir en incluant le verre de mon voisin.  
 Il me tend la main, " Michel "  
-**–** " Richard" et désignant pascal " Pascal mon beau fils, le fils de ma compagne " je précise car par ici beau fils désigne aussi le mari des filles.  
-**–** " ha les lego® ", je regrette presque d’avoir offert le verre, mais son ton neutre, sans trace d’ironie. C’est juste une constatation.  
-**–** " Moi mon truc C’est le foot, l’OM, je suis né a Marseille, mais j’habite la région parisienne " sympa le mec, en trois mots il a tout dit.  
+
+* " Richard" et désignant pascal " Pascal mon beau fils, le fils de ma compagne " je précise car par ici beau fils désigne aussi le mari des filles.
+* " ha les lego® ", je regrette presque d’avoir offert le verre, mais son ton neutre, sans trace d’ironie. C’est juste une constatation.
+* " Moi mon truc C’est le foot, l’OM, je suis né a Marseille, mais j’habite la région parisienne " sympa le mec, en trois mots il a tout dit.
+
 " Moi c’est les legos, je suis né a Toulon et j’habite Marne la Vallée ". Il y a des choses qui rapproche les hommes.  
 Se tournant vers pascal  
-**–** " Donc t’es un copain a Manu " le monde est petit, pensais je. Mais Manu a un réseau relationnel digne le l’opus Dei.  
-**–** " ils sont associés " répondant a la place de Pascal, trop occupé a regarder la BBB.  
-**–** " On est arrivé ce matin pour 15 jours "  
+
+* " Donc t’es un copain a Manu " le monde est petit, pensais je. Mais Manu a un réseau relationnel digne le l’opus Dei.
+* " ils sont associés " répondant a la place de Pascal, trop occupé a regarder la BBB.
+* " On est arrivé ce matin pour 15 jours "
+
 L’alarme Educ Nat. clignote,  
-**–** " Ma femme est instit "  
-**–** " Prof des écoles " je réplique.  
-**–** " Non instit, j’y tient " me répond une voix féminine.  
+
+* " Ma femme est instit "
+* " Prof des écoles " je réplique.
+* " Non instit, j’y tient " me répond une voix féminine.
+
 Je remarque alors un petit bout de femme aux cheveux longs teintés au henné, de la taille de mon nain de jardin. La réplique me plait bien. Décidément les petits bouts de chou sont des femmes de caractère. La sœur de Pascal est prof des écoles. Mais avec son BTS c’est un peu le vilain petit canard au milieu des licenciés et autre universitaires. Je sens que l’on va se voir souvent.  
-**–** " Et vous ? " la question me désarçonne, tout le club sait que je suis gogol, invalide sauf eux.  
-**–** " Moi, je joue aux LEGO ® " et une couche, une, pour la petite instit.  
-**–** " Ça je sais, mais ça nourris pas son homme ".  
-**–** " Non ça le ruine " répond ma Viviane. Toujours aussi espiègle.  
+
+* " Et vous ? " la question me désarçonne, tout le club sait que je suis gogol, invalide sauf eux.
+* " Moi, je joue aux LEGO ® " et une couche, une, pour la petite instit.
+* " Ça je sais, mais ça nourris pas son homme ".
+* " Non ça le ruine " répond ma Viviane. Toujours aussi espiègle.
+
 Présentation... explications...  
 J’apprends que Michel est le patron du comité d’entreprise de la filiale française du numéro 2 de l’informatique mondiale. (soft uniquement). Il attend 100 personnes a partir de mercredi Nouvelle tournée.
 
@@ -473,63 +560,86 @@ Vers minuit, je rejoint Pascal au bar, j’ai envies d’une bière.
 ## Lundi de Pâques 8h 30 temps couvert, température polaire. (Pour le Lavandou)
 
 Je passe un polaire et j’attrape le sac LEGO ®. Le groupe de randonneurs attend l’arrivée du car. Bizarre, normalement il était prévus a 8h. j’ouvre le sac et commence a trier les pièces, j’adore trier, comme je ne suis pas chez moi, j’ai acheter des boites et des sacs de congélation. J’ai découvert des boites a usage unique pas chères, parfaites pour protéger mes chères pièces. Je sent des regards intrigués se poser sur moi. 2 ou 3 randonneurs se sont rapprochés et me regardent œuvrer.  
-**–** " Bonjour, le car a l’air d’être en retard, sans doute à cause de la grève " en effet les chauffeurs de la RMTT (l’équivalant toulonnais de la RATP) sont en grève depuis 10 jours.  
-**–** " Quelle grève ? "  
+
+* " Bonjour, le car a l’air d’être en retard, sans doute à cause de la grève " en effet les chauffeurs de la RMTT (l’équivalant toulonnais de la RATP) sont en grève depuis 10 jours.
+* " Quelle grève ? "
+
 Explications...étonnement.. Grimaces .dans les faits il s’avérera que la compagnie de car a complètement oublié sa prestation. Le cul du berger sentira toujours le thym. Comprenez le sud est fidèle a sa réputation.  
 Le groupe qui me regarde s’est étoffé de quelques nouvelles têtes.  
 Je les sens intrigués, curieux.  
 Désignant les 6 fauteuils en plastiques qui traînent sur la pelouse devant la terrasse ou j’ai placé la table assortie.  
-**–** "Asseyez vous ça mange pas de pain " un peu déconcertés, soit par mon offre, soit par rhétorique, ils hésitent. Comme d’ab c’est un petit bout de choux de la taille de Viviane qui ose la première, aussitôt imitée par les hommes. La glace étant rompue les questions jusque là virtuelles, vont prendre de la consistance.  
-**–** " Que faites vous ?" A la construction grammaticale pret, c’est la même éternelle question.  
+
+* "Asseyez vous ça mange pas de pain " un peu déconcertés, soit par mon offre, soit par rhétorique, ils hésitent. Comme d’ab c’est un petit bout de choux de la taille de Viviane qui ose la première, aussitôt imitée par les hommes. La glace étant rompue les questions jusque là virtuelles, vont prendre de la consistance.
+* " Que faites vous ?" A la construction grammaticale pret, c’est la même éternelle question.
+
 Qui est le gogol là, tu vois pas non je trie.  
-**–** " Je classe les pièces pour les retrouver facilement " sur le ton : C’est évident !. Tu vois pas que je met les mêmes pièces ensemble dans les boites.  
-**–** " Ha j’aimerais que mon fils fasse de même avec les siens. Il en traîne de partout dans sa chambre " ce cris du cœur viens de la jeune femme.  
-**–** " il a quel age ? "  
-**–** " 15 ans, sa chambre est jonchée de LEGO ® " pas si jeune que ça.  
+
+* " Je classe les pièces pour les retrouver facilement " sur le ton : C’est évident !. Tu vois pas que je met les mêmes pièces ensemble dans les boites.
+* " Ha j’aimerais que mon fils fasse de même avec les siens. Il en traîne de partout dans sa chambre " ce cris du cœur viens de la jeune femme.
+* " il a quel age ? "
+* " 15 ans, sa chambre est jonchée de LEGO ® " pas si jeune que ça.
+
 Elle ajoute, il monte un char d’assaut en ce moment.  
 Va de rétro satanas des Megabloc.  
-**–** " C’est du Megabloc, ça !!! Pas du LEGO ®. Ce n’est pas comparable "  
-**–** " Ha bon, pourtant, ça y ressemble !!! " me lance un des randonneur.  
+
+* " C’est du Megabloc, ça !!! Pas du LEGO ®. Ce n’est pas comparable "
+* " Ha bon, pourtant, ça y ressemble !!! " me lance un des randonneur.
+
 Bon vas falloir faire un cour sur les différences entre Megabloc et LEGO ®, le malheur, c’est que à noël, je ne connaissais pas l’existence de Megabloc, j’était comme eux. En plus je n’ai jamais vu de Megabloc autrement que sur les étagères des magasins.  
-**–** " Oui, C’est même compatible, mais la qualité est très différente. " Saint lego priez pour que cette réponse suffise ou pour que le car arrive. Mais st lego reste sourd ou pense peut être que le terrain est propice a recevoir sa parole.  
-**–** " Bof LEGO ® est beaucoup plus cher, et des briques c’est des briques "  
+
+* " Oui, C’est même compatible, mais la qualité est très différente. " Saint lego priez pour que cette réponse suffise ou pour que le car arrive. Mais st lego reste sourd ou pense peut être que le terrain est propice a recevoir sa parole.
+* " Bof LEGO ® est beaucoup plus cher, et des briques c’est des briques "
+
 Respire un grand coup Richard/Vauban/Mac-Giver le combat va commencer.  
-**–** " Oui certes, mais tout dépend de l’usage que vous en faites. " Oyez ! Oyez ! Approchez bonnes gens, le cours vas commencer,  
-**–** " C’est une question de plastique, et de précision des moules. "  
-**–** " Si vos enfants se contentent de monter le modèle et de le poser sur une étagère. Megabloc ou LEGO ® le problème ne se pose pas. Mais si ils montent et démontent les modèles pour faire des constructions issues de leur imagination alors les différences sont criantes " héhe je suis assez fier de ma tirade. S’il te plait mec contente toi de cette explication. Viviane au secours. Mais ni Viviane ni st LEGO ne viennent a mon secours.  
-**–** " Voulez vous préciser ? " la voix différente et la forme de la question, me font lever la tête. Ca sent l’Educ. Nat à plein nez. Une dizaine de personnes foule la pelouse.  
+
+* " Oui certes, mais tout dépend de l’usage que vous en faites. " Oyez ! Oyez ! Approchez bonnes gens, le cours vas commencer,
+* " C’est une question de plastique, et de précision des moules. "
+* " Si vos enfants se contentent de monter le modèle et de le poser sur une étagère. Megabloc ou LEGO ® le problème ne se pose pas. Mais si ils montent et démontent les modèles pour faire des constructions issues de leur imagination alors les différences sont criantes " héhe je suis assez fier de ma tirade. S’il te plait mec contente toi de cette explication. Viviane au secours. Mais ni Viviane ni st LEGO ne viennent a mon secours.
+* " Voulez vous préciser ? " la voix différente et la forme de la question, me font lever la tête. Ca sent l’Educ. Nat à plein nez. Une dizaine de personnes foule la pelouse.
+
 Alerte. Alerte. Plongée rapide, Profondeur maximum, Machine en avant toute...Prendre la route de fuite. Mais bien sur, je suis tanqué sur place. Je devine que la question émane du grand blond a moustaches qui a une forte présence naturelle. Il aurait du faire acteur. Il est prof, ce qui est presque là même chose.  
 Et m..... T’aurais pas pu te taire me souffle une petite voix intérieure. Je touille les pièces, espérant m’en tirer en prenant l’air occupé. Mais le silence s’épaissi, et se prolonge. Les pièces chantent " répond lui répond lui " . le malheur s’est que je sais pas quoi répondre, et je ne veut pas être entraîné dans une polémique. La réponse me vient des pièces que je remue.  
-**–** " Certaines de ces pièces on plus de 20 ans " et saisissant 2 pièces je les assembles.  
-**–** " La qualité de l’assemblage n’a pas bougé malgré les multiples montage/démontage qu’elles ont subit, Chez Megablocs, le plastique adonne, un peu comme une chaussure qui s’adapte a votre pied, résultat les assemblages ne tiennent plus comme ils le devraient et la construction risque de s’écrouler pendant le montage, ou sous son propre poids.". J’allais ajouter " j’ai dis " pour clore la discutions.  
-**–** " Oui c’est vrai j’arrive plus a bouger les bateaux de mon fils, il se déglinguent dés qu’on les touches ".  
+
+* " Certaines de ces pièces on plus de 20 ans " et saisissant 2 pièces je les assembles.
+* " La qualité de l’assemblage n’a pas bougé malgré les multiples montage/démontage qu’elles ont subit, Chez Megablocs, le plastique adonne, un peu comme une chaussure qui s’adapte a votre pied, résultat les assemblages ne tiennent plus comme ils le devraient et la construction risque de s’écrouler pendant le montage, ou sous son propre poids.". J’allais ajouter " j’ai dis " pour clore la discutions.
+* " Oui c’est vrai j’arrive plus a bouger les bateaux de mon fils, il se déglinguent dés qu’on les touches ".
+
 Bon c’est peut être exagérer ce qu’elle dit mais merci Madame.  
 St Lego faite que le car arrive...sinon je vais faire un " chaple " (malheur en patois Toulonnais).  
-**–** " Cela ne me dit toujours pas ce que vous faites avec vos LEGO ® ?, a part les trier !!. " j’aime pas ce blond à moustache.  
-**–** " c’est du LEGO ® technique " c’est un autre randonneur qui répond a ma place.  
-**–** " Oui, je viens de l’acheter d’occasion " z’ont pas besoin de savoir que je suis un père indigne qui fauche les LEGO ® de son fils. Pour sur, là, ils seraient capable de se porter partie civile et de m’envoyer en tôle. On sait jamais avec les employés du " Grand Machin ". au minimum ce serait du "Bourreau d’enfant ".  
+
+* " Cela ne me dit toujours pas ce que vous faites avec vos LEGO ® ?, a part les trier !!. " j’aime pas ce blond à moustache.
+* " c’est du LEGO ® technique " c’est un autre randonneur qui répond a ma place.
+* " Oui, je viens de l’acheter d’occasion " z’ont pas besoin de savoir que je suis un père indigne qui fauche les LEGO ® de son fils. Pour sur, là, ils seraient capable de se porter partie civile et de m’envoyer en tôle. On sait jamais avec les employés du " Grand Machin ". au minimum ce serait du "Bourreau d’enfant ".
+
 Le connaisseur s’approche, et regarde le tapis et son contenu.  
-**–** " Tient je pensais pas qu’on pouvait en acheter d’occasion "  
-**–** " Bonjour, Vous êtes un AFOL ? vous aussi ? " juste histoire de tester le niveau d’implication.  
+
+* " Tient je pensais pas qu’on pouvait en acheter d’occasion "
+* " Bonjour, Vous êtes un AFOL ? vous aussi ? " juste histoire de tester le niveau d’implication.
+
 "AFOL ?..."  
 "Adult Fan of LEGO®. Ou si vous préférez en français Passionné de LEGO® Adulte " gros éclat de rire dans les rangs. Accent provençal à couper au couteau + manque de dents = éclat de rire garanti, j’ai l’habitude et j’évite de prendre un air de gogol.  
 Je poursuis en baissant le ton, pour être juste audible.  
-**–** "Et oui, faut manier Shakespeare si on veux faire du LEGO ®" et le truc de la voix basse marche encore une fois. Tout le monde se tait pour écouter. Vieux truc appris dans la marine.  
-**–** "Non, je suis pas, enfin plus, un passionné" sur un air et je le regrette.  
-**–** "Alors ça reviendra vite." A moins que tu craignes le "qu’en diras t’on".  
-**–** "Parfois fois je songe a ressortir mes boites"  
-**–** "Mais ma femme !!." Soupir " Ne supporte pas"  
-**–** "Oui, problème connu" toi mon pote, je sens que tu vas sortir tes boites une fois les vacances finies. Ou je m’appelle plus Vauban.
+
+* "Et oui, faut manier Shakespeare si on veux faire du LEGO ®" et le truc de la voix basse marche encore une fois. Tout le monde se tait pour écouter. Vieux truc appris dans la marine.
+* "Non, je suis pas, enfin plus, un passionné" sur un air et je le regrette.
+* "Alors ça reviendra vite." A moins que tu craignes le "qu’en diras t’on".
+* "Parfois fois je songe a ressortir mes boites"
+* "Mais ma femme !!." Soupir " Ne supporte pas"
+* "Oui, problème connu" toi mon pote, je sens que tu vas sortir tes boites une fois les vacances finies. Ou je m’appelle plus Vauban.
 
 ## Lundi de pâques 9h30
 
 le car est annulé. Le bruit circule dans le groupe.  
 Bon j’ai perdu la vedette au profit de l’animatrice. Je lui paierait un punch a midi en remerciement.  
 Me tendant la main le futur passionné, ajoute "moi s’est Claude . Et vous Richard Vauban"  
-**–** "Non pas exactement, ce serait plus Richard dit Vauban".  
+
+* "Non pas exactement, ce serait plus Richard dit Vauban".
+
 \-"ha ?" regard inexpressif, mais DM actif,  
 Une randonneuse s’approche.  
-**–** "Bon ils annulent la sortie. Les autres vont faire le sentier des douaniers mais j’ai pas envie"  
+
+* "Bon ils annulent la sortie. Les autres vont faire le sentier des douaniers mais j’ai pas envie"
+
 Claude ne me présente pas, mais je me doute un peu de la raison au regards qu’elle me lance. Je lis les cliquetis de son DM ." Gogol Gogol.  
 Le mien répond educ. Nat. Educ. Nat.  
 Ils s’éloignent sans un mot, mais je sens que je vais pas tarder a revoir Claude.

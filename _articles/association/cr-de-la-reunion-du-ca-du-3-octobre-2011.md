@@ -17,37 +17,44 @@ CR de la réunion du CA du 3 octobre 2011
 _Début de séance : 20h05_
 
 _Présents (11) :_  
-**–** Erik Amzallag  
-**–** Emmanuel Bonnard  
-**–** Pierre Charles  
-**–** Pierrick Dauny  
-**–** Daniela Drost  
-**–** Jérémy Roblin  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Jérôme Teissier  
-**–** Laurent Thevenard  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Emmanuel Bonnard
+* Pierre Charles
+* Pierrick Dauny
+* Daniela Drost
+* Jérémy Roblin
+* Pierre Laurenge
+* Richard Lemeiter
+* Jérôme Teissier
+* Laurent Thevenard
+* Xavier Viallefont
 
 _Ordre du jour :_
 
 -   Expositions et évènements à valider et/ou validés  
-    **–** Proposition d’exposition en 2012 à Donville-les-Bains (Brigitte Eury)  
-    **–** Exposition à Romilly-sur-Seine (10)  
-    **–** Expotrain Étampes (91)  
-    **–** Animation à Drancy
+
+    * Proposition d’exposition en 2012 à Donville-les-Bains (Brigitte Eury)
+    * Exposition à Romilly-sur-Seine (10)
+    * Expotrain Étampes (91)
+    * Animation à Drancy
+
 -   Exposition à la Cite de l’Architecture
 -   Point expo Lorraine
 -   Point Kidexpo
 -   Mise en place de chartes  
-    **–** Charte pour le Bulk  
-    **–** Charte Partenariats  
-    **–** Charte Briqu’Expo
+
+    * Charte pour le Bulk
+    * Charte Partenariats
+    * Charte Briqu’Expo
+
 -   Séries 5 de Minifigs
 -   Concours de créations
 -   Évolution des sites  
-    **–** Site internet FreeLUG  
-    **–** wiki
+
+    * Site internet FreeLUG
+    * wiki
+
 -   Point comptabilité
 -   Publication des fuites concernant les nouveaux sets sur les listes.
 

@@ -23,9 +23,10 @@ Deux boîtes font leur apparition : un petit véhicule et un petit avion.
 ## 7731 : la voiture de la poste
 
 _Résumé :_  
-**–** Nombre de pièces : 66  
-**–** Prix : environ 6 euro  
-**–** Année : 2008
+
+* Nombre de pièces : 66
+* Prix : environ 6 euro
+* Année : 2008
 
 ![](/media/archive/2008/c50d193bb4dd34b2c8308c4f.webp)
 
@@ -54,9 +55,10 @@ Enfin, dernière remarque, la boîte aux lettres est quand même haut perchée, 
 ## 7732 : l’avion de la poste
 
 _Résumé :_  
-**–** Nombre de pièces : 88  
-**–** Prix : environ 12 euro  
-**–** Année : 2008
+
+* Nombre de pièces : 88
+* Prix : environ 12 euro
+* Année : 2008
 
 ![](/media/archive/2008/e89afe0c3cf1c95afc46ffc8.webp)
 

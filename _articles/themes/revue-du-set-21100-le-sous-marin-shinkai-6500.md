@@ -19,13 +19,13 @@ Un utilisateur, Guy, a proposé en décembre 2008 qu’une version LEGO du sous-
 
 ## Présentation de la boîte
 
-**–** Référence : 21100  
-**–** Date de sortie : 17 février 2011  
-**–** Nombre de pièces : 412  
-**–** Prix : 4600 Yen (environ 41 euro)  
-**–** Edition limitée à 10000 exemplaires, vendue exclusivement au Japon  
-**–** Age : 12+  
-**–** [Notice (PDF)](http://cache.lego.com/bigdownloads/buildinginstructions/4641429.pdf)
+* Référence : 21100
+* Date de sortie : 17 février 2011
+* Nombre de pièces : 412
+* Prix : 4600 Yen (environ 41 euro)
+* Edition limitée à 10000 exemplaires, vendue exclusivement au Japon
+* Age : 12+
+* [Notice (PDF)](http://cache.lego.com/bigdownloads/buildinginstructions/4641429.pdf)
 
 ![](/media/archive/2011/dd9376d493b18ca8b0300ff7.webp)
 
@@ -105,7 +105,7 @@ En attendant l’arrivée de ce concept dans d’autres pays, quel sera le proch
 
 ## Liens
 
-**–** [Article BrickJournal sur le set 21100](http://brickjournal.com/view/article/54/)  
-**–** [Page LEGO sur Cuusoo](http://www.cuusoo.com/LEGO/)  
-**–** [Page du voeux pour le sous-marin](http://www.cuusoo.com/LEGO/user/024081/0020/)  
-**–** [Page wikipedia du sous-marin](http://fr.wikipedia.org/wiki/Shinkai_6500)
+* [Article BrickJournal sur le set 21100](http://brickjournal.com/view/article/54/)
+* [Page LEGO sur Cuusoo](http://www.cuusoo.com/LEGO/)
+* [Page du voeux pour le sous-marin](http://www.cuusoo.com/LEGO/user/024081/0020/)
+* [Page wikipedia du sous-marin](http://fr.wikipedia.org/wiki/Shinkai_6500)

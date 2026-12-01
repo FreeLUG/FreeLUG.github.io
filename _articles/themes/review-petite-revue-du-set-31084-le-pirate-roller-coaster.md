@@ -17,11 +17,11 @@ L’actualité de ces deux dernières semaines sur les blogs LEGO faisait la par
 
 [![](/media/archive/2018/13fc26972dacde7bed3f3f1e.webp)](/media/archive/2018/original-9277f58db4153b5b850fefd7.webp)
 
-**–** Référence : 31084  
-**–** Nom : Pirate Roller Coaster  
-**–** Année : 2018  
-**–** Nombre de pièces : 923  
-**–** Prix : 84,99 €
+* Référence : 31084
+* Nom : Pirate Roller Coaster
+* Année : 2018
+* Nombre de pièces : 923
+* Prix : 84,99 €
 
 Classiquement pour la gamme Creator 3-1, la boite propose trois montages différents, dont le principal un Roller Coaster, et deux autres manèges en alternatif, tous sur le thème des Pirates.
 

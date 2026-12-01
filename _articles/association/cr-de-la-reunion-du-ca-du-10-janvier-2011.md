@@ -17,54 +17,59 @@ CR de la réunion du CA du 10 janvier 2011
 _Début de séance : 20h04_
 
 _Présents (9) :_  
-**–** Erik Amzallag  
-**–** Emmanuel Bonnard  
-**–** Pierre Charles  
-**–** Daniela Drost  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Jérôme Teissier  
-**–** Laurent Thevenard  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Emmanuel Bonnard
+* Pierre Charles
+* Daniela Drost
+* Pierre Laurenge
+* Richard Lemeiter
+* Jérôme Teissier
+* Laurent Thevenard
+* Xavier Viallefont
 
 _Excusé (1) :_  
-**–** Pierrick Dauny
+
+* Pierrick Dauny
 
 _Retardataire (1) :_  
-**–** Nicolas Huyard
+
+* Nicolas Huyard
 
 _Ordre du jour :_
 
 -   Le chiffre du jour : 200
 
 -   Expositions validées :  
-    **–** Demande présence FreeLUG au Carrefour de Nice.  
-    **–** Demande d’une deuxième animation en centre pénitencier.  
-    **–** St Rambert 2011.  
-    **–** Fête de l’ail à Cadour.  
-    **–** Plobsheim 2011.  
-    **–** Festi’briques : Exposition 2011.  
-    **–** Invitation au salon toutes collections de La Chapelle des Fougeretz.  
-    **–** Première Brocante Modélisme à Méru.  
-    **–** Exposition à Bolbec (76).
+
+    * Demande présence FreeLUG au Carrefour de Nice.
+    * Demande d’une deuxième animation en centre pénitencier.
+    * St Rambert 2011.
+    * Fête de l’ail à Cadour.
+    * Plobsheim 2011.
+    * Festi’briques : Exposition 2011.
+    * Invitation au salon toutes collections de La Chapelle des Fougeretz.
+    * Première Brocante Modélisme à Méru.
+    * Exposition à Bolbec (76).
 
 -   Autres points :  
-    **–** Liste des expositions 2011.  
-    **–** Fana’briques 2011.  
-    **–** Génération SW à Cusset (03).  
-    **–** Point sur l’exposition FreeLUG à Parigné l’Evêque.  
-    **–** Point Minifig Serie 3.  
-    **–** Brick Journal.  
-    **–** Commande des Calendrier RB 2011.  
-    **–** Conditions LUGBulk 2011.  
-    **–** Badge en briques "FreeLUG".  
-    **–** Bilan Année 2010.  
-    **–** Point comptabilité au 31 décembre 2010.  
-    **–** Projets 2011.  
-    **–** Logo carte de membre.  
-    **–** Point Voyage à Billund.  
-    **–** Nouveau concours pour l’Assemblée Générale.  
-    **–** Commandes groupées envisageables pour 2011.
+
+    * Liste des expositions 2011.
+    * Fana’briques 2011.
+    * Génération SW à Cusset (03).
+    * Point sur l’exposition FreeLUG à Parigné l’Evêque.
+    * Point Minifig Serie 3.
+    * Brick Journal.
+    * Commande des Calendrier RB 2011.
+    * Conditions LUGBulk 2011.
+    * Badge en briques "FreeLUG".
+    * Bilan Année 2010.
+    * Point comptabilité au 31 décembre 2010.
+    * Projets 2011.
+    * Logo carte de membre.
+    * Point Voyage à Billund.
+    * Nouveau concours pour l’Assemblée Générale.
+    * Commandes groupées envisageables pour 2011.
 
 ## Le chiffre du jour : 200
 
@@ -102,9 +107,10 @@ FreeLUG est invitée à l’édition 2011 de Festi’briques.
 Le CA est toujours d’accord pour prêter du matériel associatif pour l’évènement, les demandes de l’organisation devant passer par les participants FreeLUGiens.
 
 -   Vote pour le prêt de matériel :  
-    **–** Pour : 5  
-    **–** Contre : 2  
-    **–** Abstention : 2
+
+    * Pour : 5
+    * Contre : 2
+    * Abstention : 2
 
 Pierre L. et Jérôme sont les coordinateurs FreeLUG pour cet évènement. Ceux-ci feront appel aux volontaires pour que FreeLUG soit bien représentée.
 
@@ -141,10 +147,11 @@ Jérôme se charge de voir avec eux combien de personnes peuvent participer et c
 Le CA a échangé sur la possibilité de proposer l’entrée gratuite aux AFOLs. Les avis sont divisés sur ce sujet.
 
 La proposition retenue concerne uniquement les adhérents FreeLUG :  
-**–** Pour : 3, dont la voix prépondérante du président  
-**–** Contre : 3  
-**–** Abstention : 2  
-**–** Absent : 1
+
+* Pour : 3, dont la voix prépondérante du président
+* Contre : 3
+* Abstention : 2
+* Absent : 1
 
 Il a donc été décidé que les adhérents de FreeLUG venant en visiteur ne payeraient pas l’entrée à l’exposition. Les autres AFOLs étant considérés comme tout autre visiteur.
 

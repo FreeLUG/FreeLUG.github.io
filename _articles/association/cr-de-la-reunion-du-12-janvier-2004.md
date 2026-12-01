@@ -14,18 +14,18 @@ source_url: "https://www.freelug.org/spip.php?article204"
 
 ## ordre du jour
 
-**–** Point sur l’assurance  
-**–** Expo orléans Nov 2004 (accord de participation)  
-**–** Salon du jouet professionnel  
-**–** Appel aux renouvellements cotisations  
-**–** Préparation Assemblée Générale (AG) 2004
+* Point sur l’assurance
+* Expo orléans Nov 2004 (accord de participation)
+* Salon du jouet professionnel
+* Appel aux renouvellements cotisations
+* Préparation Assemblée Générale (AG) 2004
 
 -   réservation salle
 -   préparation ordre du jour de l’AG
 -   courrier électronique et papier pour convocation AG (il faut attendre la date définitive pour la salle)
 -   appel à candidature pour les places au CA ( 4 postes (?) à promouvoir dont 2 à renouveller)
 
-**–** Mode de distribution de l’argent reçu pour l’exposition de betton.
+* Mode de distribution de l’argent reçu pour l’exposition de betton.
 
 ## Séance
 
@@ -84,15 +84,15 @@ Les montants des cotisations sont conservés (15 € adultes et 10 € pour les 
 
 **Assemblée Générale 2004**
 
-**–** Salle : Pascal Brugier rappelera pour l’accord de la salle et verra pour un lien internet (rien de sur). Ajout : la salle est bien réservée pour le weekend du 21 & 22 Février.
+* Salle : Pascal Brugier rappelera pour l’accord de la salle et verra pour un lien internet (rien de sur). Ajout : la salle est bien réservée pour le weekend du 21 & 22 Février.
 
-**–** L’AG se déroulera plutot dans l’après-midi (vers 16h puis aperitif puis repas le soir)
+* L’AG se déroulera plutot dans l’après-midi (vers 16h puis aperitif puis repas le soir)
 
-**–** Le reste du weekend sera consacré à une exposition sympathique entre amoureux de la brique :-)
+* Le reste du weekend sera consacré à une exposition sympathique entre amoureux de la brique :-)
 
-**–** Pascal Brugier prépare rapport moral, Gael Frazier le rapport financier. les secrétaire préparent la convocation (e-mail + courier)
+* Pascal Brugier prépare rapport moral, Gael Frazier le rapport financier. les secrétaire préparent la convocation (e-mail + courier)
 
-**–** Il y aura un appel à candidature car Erik Amzallag et Marc Schickelé sont sortants, ce qui fait 4 postes à pourvoir (2 sortants + 2 postes non encore attribués)
+* Il y aura un appel à candidature car Erik Amzallag et Marc Schickelé sont sortants, ce qui fait 4 postes à pourvoir (2 sortants + 2 postes non encore attribués)
 
 **Mode de distribution de l’argent reçu pour l’expo de betton**
 
@@ -104,6 +104,6 @@ Les 8 exposants sont : Pascal Brugier + Méderick + Pascal Breard + Erik + Gael
 
 **Questions ouvertes**
 
-**–** Question de Didier Malon : Je souhaiterai également avoir un feu vert du CA pour continuer l’action « partenaires freelug » en envoyant la lettre type à la responsable com de chez LEGO France pour les magasins partenaires en proposant de faire l’article pour les points de vente LEGO de la boutique Jouéclub, du Printemps et des Galleries Lafayettes Hausmann.
+* Question de Didier Malon : Je souhaiterai également avoir un feu vert du CA pour continuer l’action « partenaires freelug » en envoyant la lettre type à la responsable com de chez LEGO France pour les magasins partenaires en proposant de faire l’article pour les points de vente LEGO de la boutique Jouéclub, du Printemps et des Galleries Lafayettes Hausmann.
 
 L’accord du CA est donné, mais il faudrait que les accords de partenariat puissent s’étendre aux chaines de magasin sur l’ensemble du territoire et pas seulement localisés à Paris.

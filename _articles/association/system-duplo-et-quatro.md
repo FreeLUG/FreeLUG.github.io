@@ -43,11 +43,11 @@ que descendante :
 
 La compatibilité montante est respectée dans la majorité des cas, alors que de nombreuses exceptions existent à la compatibilité descendante :
 
-**–** Liés au facteur 2 : les briques System de tailles impaires ne sont pas compatibles avec les briques et les plaques Duplo.
+* Liés au facteur 2 : les briques System de tailles impaires ne sont pas compatibles avec les briques et les plaques Duplo.
 
 ![](/media/archive/2005/6c0ed15b2d7f90f6d7151acf.webp)
 
-**–** Les plaques System ne sont pas compatibles avec les briques et les plaques Duplo.
+* Les plaques System ne sont pas compatibles avec les briques et les plaques Duplo.
 
 ![](/media/archive/2005/181879c2a75b89726e929e57.webp)
 
@@ -81,7 +81,7 @@ Elle a existé : C’est la gamme [Modulex](http://www.peeron.com/inv/parts/x70
 
 En parlant de grosses briques, quelques liens sympathiques :
 
-**–** [http://www.bmts.com/ bccook/blocks.htm](http://www.bmts.com/~bccook/blocks.htm)  
-**–** [http://www.brickshelf.com/cgi-bin/gallery.cgi?f=26552](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=26552)  
-**–** [http://www.brickshelf.com/cgi-bin/gallery.cgi?i=77707](http://www.brickshelf.com/cgi-bin/gallery.cgi?i=77707)  
-**–** [http://www.brickshelf.com/cgi-bin/gallery.cgi?i=77708](http://www.brickshelf.com/cgi-bin/gallery.cgi?i=77708)
+* [http://www.bmts.com/ bccook/blocks.htm](http://www.bmts.com/~bccook/blocks.htm)
+* [http://www.brickshelf.com/cgi-bin/gallery.cgi?f=26552](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=26552)
+* [http://www.brickshelf.com/cgi-bin/gallery.cgi?i=77707](http://www.brickshelf.com/cgi-bin/gallery.cgi?i=77707)
+* [http://www.brickshelf.com/cgi-bin/gallery.cgi?i=77708](http://www.brickshelf.com/cgi-bin/gallery.cgi?i=77708)

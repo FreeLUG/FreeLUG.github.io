@@ -61,12 +61,13 @@ La ligne droite fait 30 mètres et la mesure de vitesse se fait sur 10 mètres. 
 ![](/media/archive/2010/e58fbcce67b594c5ce8e9815.webp)
 
 Seconde sortie officielle de tout le système. Il n’y a pas de nouveauté coté voie. Mais coté alimentation électrique et chrono le système est maintenant complètement fiabilisé avec l’expérience de Fana’briques en 2008. La ligne droite fait 27 mètres et la mesure de vitesse se fait sur 7 mètres.  
-**–** 639 : le nombre de runs effectués pendant les 16h d’ouverture de l’exposition. Ca fait quand même un run toutes les minutes et demi pause repas et reconstruction comprises.  
-**–** 29.81 km/h : record de Jac avec son "Truc"  
-**–** 25.59 km/h : record de Pierre avec son 7897 à peine modifié  
-**–** 21.48 km/h : la moyenne des 100 meilleurs runs du weekend  
-**–** au moins 5 : le nombre de fois que chaque concurrent a reconstruit son train à cause d’un freinage tardif ou d’une accélération hâtive.  
-**–** 3 : le nombre de moteurs complètement HS pour tout le weekend. Ce n’est vraiment pas beaucoup vu les chocs électriques qu’ils ont subis
+
+* 639 : le nombre de runs effectués pendant les 16h d’ouverture de l’exposition. Ca fait quand même un run toutes les minutes et demi pause repas et reconstruction comprises.
+* 29.81 km/h : record de Jac avec son "Truc"
+* 25.59 km/h : record de Pierre avec son 7897 à peine modifié
+* 21.48 km/h : la moyenne des 100 meilleurs runs du weekend
+* au moins 5 : le nombre de fois que chaque concurrent a reconstruit son train à cause d’un freinage tardif ou d’une accélération hâtive.
+* 3 : le nombre de moteurs complètement HS pour tout le weekend. Ce n’est vraiment pas beaucoup vu les chocs électriques qu’ils ont subis
 
 Nous avons donc eu deux records de vitesse réelle : Jérôme et son prototype avec 29,81 km/h ; et Pierre et son 7897 boosté avec 25,59 km/h.
 

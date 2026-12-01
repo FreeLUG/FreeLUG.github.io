@@ -18,12 +18,13 @@ Dans la gamme "LEGO City", cela fait quelques années que l’on transporte des 
 Mais avec l’hydrospeed, on passe à une autre catégorie de bateau de course avec le transport d’un engin "in board", moteur dans le bateau [référence 4643](/articles/le-transport-de-l-hydrospeed-4643/). La semi-remorque est tractée par un camion, comme on peut en trouver sur nos routes européennes. La semi-remorque de cette version 2015 est tractée par un gros 4X4 américain, ils peuvent aussi tracter des semi-remorques. Ce qui change tout au niveau du look final. D’ailleurs les couleurs et les habits des pilotes sont là pour le démontrer.
 
 Prix : de 20 à 30 Euros pour cette boite  
-**–** Disponibilité : dans tous les magasins en ce moment.  
-**–** Taille de la boîte : 35,5 X 19 X 9 cm  
-**–** Nombre de pièces : 291  
-**–** Gamme : City  
-**–** Contenu : un 4X4 américain, une remorque, un bateau qui flotte et 2 minifigs.  
-**–** Temps de montage : environ une heure.
+
+* Disponibilité : dans tous les magasins en ce moment.
+* Taille de la boîte : 35,5 X 19 X 9 cm
+* Nombre de pièces : 291
+* Gamme : City
+* Contenu : un 4X4 américain, une remorque, un bateau qui flotte et 2 minifigs.
+* Temps de montage : environ une heure.
 
 Une très belle boite avec sur le devant une photo du modèle en situation, au dos quelques idées de jeu et une aide pour le chargement du bateau de course.
 
@@ -106,4 +107,5 @@ En conclusion un beau modèle et sympa à construire. Des heures de jeu en persp
 Mais je ne regrette pas mon achat rien que pour le fun de l’ensemble...
 
 Un lien vers sa galerie pour peut-être un jour des photos de jeu et de test de flottaison.  
-**–** [60085](/galeries/7529e5b92e47e074e7ae583d/)
+
+* [60085](/galeries/7529e5b92e47e074e7ae583d/)

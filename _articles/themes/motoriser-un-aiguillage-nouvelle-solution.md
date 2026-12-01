@@ -31,8 +31,9 @@ Le tout collé sur deux tiles 2x2 avec un bout de connecteur (de votre choix, ce
 ![](/media/archive/2008/e26347790dd516dc1e5af7c0.webp)
 
 Ensuite on adouci l’aiguillage « version barbare » et c’est là qu’il faut fermer les yeux pour certains : on enlève tout ce qui gène :  
-**–** coupure des deux support du levier jaune  
-**–** coupure de l’arrêt arrière du levier jaune pour se retrouver comme sur la photo suivante :
+
+* coupure des deux support du levier jaune
+* coupure de l’arrêt arrière du levier jaune pour se retrouver comme sur la photo suivante :
 
 ![](/media/archive/2008/4610374fbdd8026b99f6e48f.webp)
 

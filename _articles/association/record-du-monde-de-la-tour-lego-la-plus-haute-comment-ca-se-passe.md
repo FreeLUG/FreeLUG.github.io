@@ -46,13 +46,14 @@ C’est donc deux experts de chez LEGO qui s’assurent de la conformité des mo
 **Différents motifs composent la tour**
 
 Quant aux motifs des modules, libre court à l’imagination des participants. Les enfants en général assemblent sans chercher à faire des motifs, tandis que d’autres réalisent toute sorte de choses. Par exemple, sur la tour à Paris, on pouvait voir :  
-**–** de nombreux drapeaux de pays ;  
-**–** des smileys ;  
-**–** un pacman poursuivant un fantôme ;  
-**–** un logo Apple ;  
-**–** un NXT ;  
-**–** un logo des trains LEGO 9V ;  
-**–** un logo LEGO (évidemment)...
+
+* de nombreux drapeaux de pays ;
+* des smileys ;
+* un pacman poursuivant un fantôme ;
+* un logo Apple ;
+* un NXT ;
+* un logo des trains LEGO 9V ;
+* un logo LEGO (évidemment)...
 
 Chaque participant repartait avec un diplôme.
 

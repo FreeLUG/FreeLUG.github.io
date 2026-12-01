@@ -18,9 +18,10 @@ C’est la trentième édition pour ce Mondial qui s’étendra sur les 22000 m�
 Nous sommes de nouveau invités par la FFMF, qui nous propose une surface d’environ 21 m².
 
 **Informations générales :**  
-**–** Horaires public : du jeudi au dimanche 10h00 à 19h00  
-**–** Nocturne le 18 juin jusqu’à 22 h  
-**–** Entrée : tarif plein : 10 €/jour
+
+* Horaires public : du jeudi au dimanche 10h00 à 19h00
+* Nocturne le 18 juin jusqu’à 22 h
+* Entrée : tarif plein : 10 €/jour
 
 _Les enfants accompagnés de moins de 14 ans accèderont gratuitement au salon._
 

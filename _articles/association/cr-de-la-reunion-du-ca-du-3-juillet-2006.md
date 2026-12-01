@@ -15,25 +15,28 @@ source_url: "https://www.freelug.org/spip.php?article513"
 ## Ordre du jour
 
 Ordre du jour :  
-**–** Point sur la rencontre estivale  
-**–** Accord de participation à l’exposition de modélisme à Crulay les 4 et 5 Novembre  
-**–** Bilan de la rencontre à Rosheim
+
+* Point sur la rencontre estivale
+* Accord de participation à l’exposition de modélisme à Crulay les 4 et 5 Novembre
+* Bilan de la rencontre à Rosheim
 
 _Présents (8) :_  
-**–** Erik Amzallag  
-**–** Jean-Louis Bergamo  
-**–** Pascal Bréard  
-**–** Pascal Brugier  
-**–** Gaël Frazier  
-**–** Philippe Label  
-**–** Eric Letang  
-**–** Marc Schickelé
+
+* Erik Amzallag
+* Jean-Louis Bergamo
+* Pascal Bréard
+* Pascal Brugier
+* Gaël Frazier
+* Philippe Label
+* Eric Letang
+* Marc Schickelé
 
 Excusés (4) :  
-**–** Emmanuel Bonnard  
-**–** Nicolas Huyard  
-**–** Yann Laurent  
-**–** Didier Malon
+
+* Emmanuel Bonnard
+* Nicolas Huyard
+* Yann Laurent
+* Didier Malon
 
 _Début de séance : 20h10_
 

@@ -42,7 +42,7 @@ De construction plus travaillée, la croix en fer forgée est plus compliquée �
 
 **La croix en fer forgé**
 
-[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/Notice-Fer.ldr.zip "Zip - 391 octets")
+[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](/media/archive/documents/a0964d7d11c1c301ddeba89f.zip "Zip - 391 octets")
 
 **Notice "fer forgé"**
 

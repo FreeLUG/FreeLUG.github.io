@@ -17,56 +17,61 @@ CR de la réunion du CA du 5 juillet 2010
 _Début de séance : 20h01_
 
 _Présents (10) :_  
-**–** Erik Amzallag  
-**–** Pierre Charles  
-**–** Pierrick Dauny  
-**–** Daniela Drost  
-**–** Nicolas Huyard  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter (excusé mais arrivé en cours de réunion)  
-**–** Jérôme Teissier  
-**–** Laurent Thevenard  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Pierre Charles
+* Pierrick Dauny
+* Daniela Drost
+* Nicolas Huyard
+* Pierre Laurenge
+* Richard Lemeiter (excusé mais arrivé en cours de réunion)
+* Jérôme Teissier
+* Laurent Thevenard
+* Xavier Viallefont
 
 _Absent (1) :_  
-**–** Emmanuel Bonnard
+
+* Emmanuel Bonnard
 
 _Ordre du jour :_
 
 -   Événements :  
-    **–** Exposition proposée à Parigné-l’Évêque.  
-    **–** Exposition à Saint-Savin (38).  
-    **–** Festival "L’île était une fois" à Nantes.  
-    **–** Animation NXT/RCX Ludothèque Municipale de Bonneuil-Sur-Marne (94).  
-    **–** Animation à Saint-Avertin.
+
+    * Exposition proposée à Parigné-l’Évêque.
+    * Exposition à Saint-Savin (38).
+    * Festival "L’île était une fois" à Nantes.
+    * Animation NXT/RCX Ludothèque Municipale de Bonneuil-Sur-Marne (94).
+    * Animation à Saint-Avertin.
 
 -   Réunion informelle des membres du CA présents à Fanabriques
 
 -   Bilan Fana’briques 2010  
-    **–** Camions Jaunes 3221  
-    **–** Concours Trial Truck  
-    **–** LGV  
-    **–** Article sur Fana’briques pour Brickjournal  
-    **–** Autres remarques
+
+    * Camions Jaunes 3221
+    * Concours Trial Truck
+    * LGV
+    * Article sur Fana’briques pour Brickjournal
+    * Autres remarques
 
 -   Autres points  
-    **–** Trains City PFS 2010  
-    **–** Calendriers RailBricks  
-    **–** Trains RC  
-    **–** Stock de vrac et échange proposé par Jérémy  
-    **–** Bilan comptable  
-    **–** Partenariat PicWic  
-    **–** Vente des invendus de la commande de décembre/janvier  
-    **–** Commande minifig série 1  
-    **–** Commande BrickJournal  
-    **–** Commande Bulk 2010-1  
-    **–** Commande Bulk 2010-2  
-    **–** Achat de plaques de base par l’association  
-    **–** Préparation d’un voyage à Billund  
-    **–** Concours "Darth-Vader Chromé"  
-    **–** Vêtements FreeLUG  
-    **–** Point REF  
-    **–** Réunion Août
+
+    * Trains City PFS 2010
+    * Calendriers RailBricks
+    * Trains RC
+    * Stock de vrac et échange proposé par Jérémy
+    * Bilan comptable
+    * Partenariat PicWic
+    * Vente des invendus de la commande de décembre/janvier
+    * Commande minifig série 1
+    * Commande BrickJournal
+    * Commande Bulk 2010-1
+    * Commande Bulk 2010-2
+    * Achat de plaques de base par l’association
+    * Préparation d’un voyage à Billund
+    * Concours "Darth-Vader Chromé"
+    * Vêtements FreeLUG
+    * Point REF
+    * Réunion Août
 
 ## Évènements
 
@@ -159,8 +164,9 @@ FreeLUG dispose d’un exemplaire de chaque trains RC, remplacés "après bons e
 Jérémy nous propose de procéder à un échange entre les restes des différents vracs de pièces, propriété de l’association, qui sont actuellement stockés chez lui, contre des sets neufs de son propre stock.
 
 _Vote sur le principe :_  
-**–** Pour : 8  
-**–** Contre : 1
+
+* Pour : 8
+* Contre : 1
 
 Le CA décide d’accepter l’offre. Il ne reste plus qu’à décider des modalités de l’échange.
 
@@ -204,9 +210,10 @@ Le prochain LUGBulk sera sans doute pour janvier 2011.
 **Achat de plaques de base par l’association**
 
 Afin de profiter des tarifs avantageux du LugBulk, le CA a décidé de compléter la commande du LugBulk 2010-2 jusqu’au montant maximum autorisé par des plaques de base pour les expositions. Ces plaques pourront être réparties en région :  
-**–** 32 plaques bleues ;  
-**–** 18 plaques tan ;  
-**–** 20 plaques de route droites.
+
+* 32 plaques bleues ;
+* 18 plaques tan ;
+* 20 plaques de route droites.
 
 **Préparation d’un voyage à Billund**
 

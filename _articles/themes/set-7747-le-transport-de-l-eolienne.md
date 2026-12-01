@@ -20,12 +20,12 @@ C’est un designer bien connu chez FreeLUG qui a réalisé ce set. Reconnaissab
 
 Ce set est une exclusivité Shop@Home, mais comme d’autres sets, on peut le trouver dans certaines chaînes de magasins. Personnellement je l’ai acheté dans un JouéClub, mais on peut aussi le trouver dans les Toys’R’Us.
 
-**–** Numéro du set : 7747  
-**–** Nom de la boîte : le transport de l’éolienne  
-**–** Gamme : CITY  
-**–** Nombre de pièces : 444  
-**–** Nombre de minifigs : 2  
-**–** Prix moyen constaté : 60€, [disponible sur le shop](http://shop.lego.com/ByTheme/Product.aspx?p=7747&cn=356&d=9#reviews).
+* Numéro du set : 7747
+* Nom de la boîte : le transport de l’éolienne
+* Gamme : CITY
+* Nombre de pièces : 444
+* Nombre de minifigs : 2
+* Prix moyen constaté : 60€, [disponible sur le shop](http://shop.lego.com/ByTheme/Product.aspx?p=7747&cn=356&d=9#reviews).
 
 ![](/media/archive/2009/63591edeb0cbe275c5458a01.webp)
 

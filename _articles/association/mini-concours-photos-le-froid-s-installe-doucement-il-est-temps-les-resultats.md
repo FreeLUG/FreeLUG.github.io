@@ -123,12 +123,14 @@ Le premier numéro dans l’ordre d’apparition du tirage qui sera annoncé ser
 Pour ce concours, le GFC a décidé de récompenser 3 gagnants au vote en plus du gagnant au tirage au sort, soit 4 gagnants en tout.
 
 Les heureux gagnants de ce concours pour le vote sont :  
-**–** Gaultier O.-G. - "Rennes à louer !" qui remporte le set Ref 76152 - Avengers Wrath of Loki  
-**–** Rémi L. - "Le Père Noël ne passera pas cette année (Citation de Vil Coyote)" qui remporte le set Ref 41390 - Andrea’s Car & Stage  
-**–** Jean-Michel R. - "Décadence Instagramée. #santa #blog #pasdenoel" qui remporte le set Ref 31102 - Fire Dragon
+
+* Gaultier O.-G. - "Rennes à louer !" qui remporte le set Ref 76152 - Avengers Wrath of Loki
+* Rémi L. - "Le Père Noël ne passera pas cette année (Citation de Vil Coyote)" qui remporte le set Ref 41390 - Andrea’s Car & Stage
+* Jean-Michel R. - "Décadence Instagramée. #santa #blog #pasdenoel" qui remporte le set Ref 31102 - Fire Dragon
 
 L’heureux gagnant du tirage au sort est :  
-**–** Mathieu W. - J’en ai marre de chercher les droïdes, je change de métier ! qui remporte le set Ref 11008 - Bricks and Houses
+
+* Mathieu W. - J’en ai marre de chercher les droïdes, je change de métier ! qui remporte le set Ref 11008 - Bricks and Houses
 
 Vous pouvez retrouver la vidéo du tirage [ici](https://www.youtube.com/watch?v=V2OfxRoIGCQ)
 

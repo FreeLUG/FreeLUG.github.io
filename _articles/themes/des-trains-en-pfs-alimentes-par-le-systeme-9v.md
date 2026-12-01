@@ -14,28 +14,28 @@ Voici une des solutions possibles pour continuer à faire rouler nos trains sur 
 
 Pour changer, je ne vais pas exposer ici le moyen de faire fonctionner un train de cette manière. Mais je vais vous présenter cet article sous la forme d’un interview, grâce à la participation de Yann qui s’est trouvé une passion pour tout ce qui peut rouler sur les rails depuis peu. Du coup, lui vient la question de savoir quel système choisir...
 
-**–** Cher tonton Jac63, je t’écris ces quelques mots afin de profiter de ton expérience sur les trains et notamment sur les [prototypes](/articles/trains-prototypes-pour-la-lgv/) pour la [LGV](/articles/construction-de-la-lgv-v-2/).
+* Cher tonton Jac63, je t’écris ces quelques mots afin de profiter de ton expérience sur les trains et notamment sur les [prototypes](/articles/trains-prototypes-pour-la-lgv/) pour la [LGV](/articles/construction-de-la-lgv-v-2/).
 
 -   Bon finalement, je vais laisser tonton parce que c’est rigolo. Par contre, je vais écrire la solution pour l’alimentation, mais rien ne filtrera sur les protos, non mais !
 
-**–** Les moteurs PFS (Power Function System) étant plus abordables et plus faciles à trouver que les bons vieux moteurs 9V, je souhaite utiliser ce type de moteur.
+* Les moteurs PFS (Power Function System) étant plus abordables et plus faciles à trouver que les bons vieux moteurs 9V, je souhaite utiliser ce type de moteur.
 
 J’ai cru comprendre que les moteurs PFS étaient également plus performants.
 
 -   Ah oui, ça c’est clair. Ils sont plus performants que les moteurs RC, qui représentent la première génération de train à commande à infra rouge dans la gamme LEGO. J’ai fait le test moi-même. Mais je n’ai pas fait d’essais entre les moteurs 9V et les moteurs PFS.
 
-**–** Mais par contre je ne veux pas m’embarrasser ni du récepteur, ni de la batterie box.
+* Mais par contre je ne veux pas m’embarrasser ni du récepteur, ni de la batterie box.
 
 -   C’est sûr, ça prend pas mal de place...
 
-**–** Comment puis-je faire ?
+* Comment puis-je faire ?
 
 -   Bien, il faut tout enlever... Nan je rigole, c’est un peu plus compliqué.
 
-**–** J’ai cru comprendre que je pouvais me servir d’un moteur 9V hors d’usage, ce dernier servant au captage du courant des rails pour le transférer dans le moteur PFS.  
-**–** Quelle est la manipulation à effectuer sur le moteur 9V ? Si j’utilise un moteur 9V en état de marche, cette manipulation est elle réversible ?  
-**–** Quelle référence de câble faut il utiliser pour relier la coque du moteur 9V avec le moteur PFS ?  
-**–** Quelle manipulation faut il faire sur le moteur PFS afin de pouvoir injecter plus de 9V de courant et ainsi voir mon proto ridiculiser le tien ?
+* J’ai cru comprendre que je pouvais me servir d’un moteur 9V hors d’usage, ce dernier servant au captage du courant des rails pour le transférer dans le moteur PFS.
+* Quelle est la manipulation à effectuer sur le moteur 9V ? Si j’utilise un moteur 9V en état de marche, cette manipulation est elle réversible ?
+* Quelle référence de câble faut il utiliser pour relier la coque du moteur 9V avec le moteur PFS ?
+* Quelle manipulation faut il faire sur le moteur PFS afin de pouvoir injecter plus de 9V de courant et ainsi voir mon proto ridiculiser le tien ?
 
 -   Oulà, oulà, doucement... Donc comme tu le dis, il s’agit bien de prendre le courant sur des rails LEGO d’ancienne génération. C’est à dire ceux munis de la partie métallique qui transporte le courant, du 9V partout sur le réseau. On alimentera du coup le moteur PFS qui fonctionne aussi en 9V, ou plus !
 

@@ -78,14 +78,16 @@ Il y a généralement 4 sortes de constructeurs lorsqu’ils s’agit de faire d
 [![](/media/archive/2003/7251148556475b018257ec9f.webp)](http://www.brickshelf.com/cgi-bin/gallery.cgi?i=443423) La tour de Johannes Koehler dans les bois solitaires.
 
 **Avantages :**  
-**–** Plus réaliste,  
-**–** Utilise les briques spécialement conçues pour.
+
+* Plus réaliste,
+* Utilise les briques spécialement conçues pour.
 
 **Inconvénients :**  
-**–** Les briques sont plus dur a trouver/plus chères,  
-**–** Utilise beaucoup de briques,  
-**–** Effet d’étagement possible,  
-**–** Arbres verts seulement
+
+* Les briques sont plus dur a trouver/plus chères,
+* Utilise beaucoup de briques,
+* Effet d’étagement possible,
+* Arbres verts seulement
 
 La plupart des arbres sont faciles a construire. D’abord construisez un tronc et des branches. Puis ajoutez le feuillage LEGO© comme vous le souhaitez. Mais si vous ne faites pas attention, vous pouvez être confronté à un effet d’étagement.
 
@@ -133,12 +135,14 @@ Et voici des exemples de Joseph Williams, il utilise des fusils LEGO© comme bra
 [![](/media/archive/2003/c0595855c2e93236fbe6b028.webp)](http://www.brickshelf.com/cgi-bin/gallery.cgi?i=501986) Stonebarrow Keep de Anthony Sava
 
 **Avantages** :  
-**–** Des briques plus communes,  
-**–** Plus de couleurs disponibles
+
+* Des briques plus communes,
+* Plus de couleurs disponibles
 
 **Inconvénients** :  
-**–** Moins réaliste,  
-**–** Un design plus difficile
+
+* Moins réaliste,
+* Un design plus difficile
 
 Faire un arbre en brique est très facile à faire en théorie. Créez un tronc en empilant les briques de la couleur que vous souhaitez. La construction d’arbre en brique deviens difficile lorsqu’il s’agit de faire en sorte que les arbres aient un feuillage irrégulier, ce qui le rend plus réaliste. Les arbres ne grandissent pas en parfaites petites balles vous savez. vous pouvez utiliser seulement des briques, ou des briques et des plaquettes mélangées. Mais il est conseillé d’utiliser uniquement des briques. Voici de bons exemples de Shaun Sullivan :
 

@@ -21,9 +21,10 @@ Suite à un projet Ideas, LEGO commercialise sa version de ce personnage et de q
 [![](/media/archive/2021/cc80e2e52368efb708fd82a4.webp)](/media/archive/2021/original-e9cb172bebb2bbbcaadd47f5.webp)
 
 Résumé de la boite :  
-**–** Référence : 21326  
-**–** Nombre de pièces : 1265  
-**–** Prix à sa commercialisation : 109,99€
+
+* Référence : 21326
+* Nombre de pièces : 1265
+* Prix à sa commercialisation : 109,99€
 
 ## Les minifigs
 

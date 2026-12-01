@@ -15,30 +15,35 @@ CR de la réunion du CA 3 septembre 2007
 ## Ordre du jour
 
 _Ordre du jour :_  
-**–** Point sur la commande des badges.  
-**–** Point sur la galerie FreeLUG.  
-**–** Participation au Festival Kultima.  
-**–** Demande d’accord de Jean-Gérald pour une exposition le 22 septembre 2007 au Toys’R’us de Dijon.  
-**–** Exposition de modélisme ferroviaire qui aura lieu les  
+
+* Point sur la commande des badges.
+* Point sur la galerie FreeLUG.
+* Participation au Festival Kultima.
+* Demande d’accord de Jean-Gérald pour une exposition le 22 septembre 2007 au Toys’R’us de Dijon.
+* Exposition de modélisme ferroviaire qui aura lieu les
+
 3 et 4 novembre à la salle polyvalente de Chamalière.  
-**–** Article sur la préparation des expositions.  
-**–** Financement de l’association.
+
+* Article sur la préparation des expositions.
+* Financement de l’association.
 
 _Présents (11) :_  
-**–** Erik Amzallag  
-**–** Jean-Louis Bergamo  
-**–** Emmanuel Bonnard  
-**–** Pascal Brugier  
-**–** Didier Enjary  
-**–** Nicolas Huyard  
-**–** Eric Létang  
-**–** Didier Malon  
-**–** Gilles Micheletti  
-**–** Marc Schickelé  
-**–** Jérôme Teissier
+
+* Erik Amzallag
+* Jean-Louis Bergamo
+* Emmanuel Bonnard
+* Pascal Brugier
+* Didier Enjary
+* Nicolas Huyard
+* Eric Létang
+* Didier Malon
+* Gilles Micheletti
+* Marc Schickelé
+* Jérôme Teissier
 
 _Excusés (1) :_  
-**–** Gaël Frazier
+
+* Gaël Frazier
 
 _Début de séance : 20h07_
 

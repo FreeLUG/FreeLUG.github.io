@@ -44,9 +44,10 @@ Il faut tout d’abord rappeler le ratio 5:2, 5 plates (à la verticale) = 2 ten
 **Les pièces utiles**
 
 Pour réaliser les 2 décalages, une petite armada de briques spéciales dont on connait la géometrie va être nécessaire :  
-**–** la brique de Erling ou "headlight brick" étudiée par [Didier Enjary](/auteurs/24/) dans son [Etude de pièce - #2](/articles/etude-de-piece-2/) ;  
-**–** le jumper, également étudié par le même Didier dans son [Etude de pièce - #3](/articles/etude-de-piece-3/) ;  
-**–** la charnière de 2 tenons (hinge) (qu’il n’a pas encore eu l’occasion d’étudier :) )
+
+* la brique de Erling ou "headlight brick" étudiée par [Didier Enjary](/auteurs/24/) dans son [Etude de pièce - #2](/articles/etude-de-piece-2/) ;
+* le jumper, également étudié par le même Didier dans son [Etude de pièce - #3](/articles/etude-de-piece-3/) ;
+* la charnière de 2 tenons (hinge) (qu’il n’a pas encore eu l’occasion d’étudier :) )
 
 La _brique de Erling_
 

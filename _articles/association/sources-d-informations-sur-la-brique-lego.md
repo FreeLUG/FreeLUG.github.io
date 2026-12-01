@@ -18,10 +18,10 @@ Le problème avec Internet, c’est qu’il est difficile de s’y retrouver. Es
 
 Tout d’abord il y’a différents types de sources d’informations :
 
-**–** Les sites webs  
-**–** Les forums / newsgroups  
-**–** Les mailing list (listes de diffusions)  
-**–** les salons de discussions (chatrooms)
+* Les sites webs
+* Les forums / newsgroups
+* Les mailing list (listes de diffusions)
+* les salons de discussions (chatrooms)
 
 ## Les sites web
 
@@ -41,33 +41,33 @@ C’est un site communautaire donc assez souvent mis à jour. Vous y trouvez des
 
 Si vous êtes familiarisé avec l’anglais vous trouverez aussi des infos sur ces sites :
 
-**–** [BrickSet](http://www.brickset.com/)  
-**–** [BrickPortal](http://www.brickportal.com/)  
-**–** [From Bricks To Bothans](http://www.fbtb.net/) (orienté thème Star Wars)  
-**–** [Classic Castle](http://www.classic-castle.com/) (orienté thème Médiéval)
+* [BrickSet](http://www.brickset.com/)
+* [BrickPortal](http://www.brickportal.com/)
+* [From Bricks To Bothans](http://www.fbtb.net/) (orienté thème Star Wars)
+* [Classic Castle](http://www.classic-castle.com/) (orienté thème Médiéval)
 
 et puis l’ensemble des sites européens dans leur langue
 
 **Anglais** :
 
-**–** [Brickish](http://www.brickish.org/)
+* [Brickish](http://www.brickish.org/)
 
 **Néerlandais** :
 
-**–** [DeBouwsteen](http://www.debouwsteen.com/)  
-**–** [Lowlug](http://www.lowlug.nl/)
+* [DeBouwsteen](http://www.debouwsteen.com/)
+* [Lowlug](http://www.lowlug.nl/)
 
 **Allemand** :
 
-**–** [1000steine](http://www.festum.de/1000steine/)
+* [1000steine](http://www.festum.de/1000steine/)
 
 **Danois** :
 
-**–** [Byggepladen](http://www.byggepladen.dk/)
+* [Byggepladen](http://www.byggepladen.dk/)
 
 **Diverses langues** :
 
-**–** [Belug](http://www.belug.be/)
+* [Belug](http://www.belug.be/)
 
 ## Les forums / newsgroup
 
@@ -75,11 +75,11 @@ Le principal forum de discussion est [Lugnet](http://www.lugnet.com/) (très maj
 
 Vous pouvez aussi trouver des forums sur
 
-**–** [Eurobricks](http://www.eurobricks.com/forum/index.php)  
-**–** [LEGO Mindstorms](http://mindstorms.lego.com/eng/forums/default.asp)  
-**–** [Bricklink](http://www.bricklink.com/messageList.asp) (plutôt orienté commerce entre particuliers)  
-**–** [Building Instructions Portal](http://www.bricksonthebrain.com/forum/default.asp) (orienté notices de montage personnelles)  
-**–** [1000steine](http://www.festum.de/1000steine/forum/) (le forum des fans allemands)
+* [Eurobricks](http://www.eurobricks.com/forum/index.php)
+* [LEGO Mindstorms](http://mindstorms.lego.com/eng/forums/default.asp)
+* [Bricklink](http://www.bricklink.com/messageList.asp) (plutôt orienté commerce entre particuliers)
+* [Building Instructions Portal](http://www.bricksonthebrain.com/forum/default.asp) (orienté notices de montage personnelles)
+* [1000steine](http://www.festum.de/1000steine/forum/) (le forum des fans allemands)
 
 ## Les listes de diffusions
 
@@ -94,7 +94,8 @@ Sont aussi des sources d’informations plus rapide mais plus aléatoires. Ils s
 
 **En français** :
 
-**–** [FreeLUG](http://www.freelug.info/cgi-bin/cgiirc/irc.cgi)
+* [FreeLUG](http://www.freelug.info/cgi-bin/cgiirc/irc.cgi)
 
 **En allemand** :  
-**–** [1000steine](http://www.festum.de/1000steine/cgi/gtchat/chat.pl)
+
+* [1000steine](http://www.festum.de/1000steine/cgi/gtchat/chat.pl)

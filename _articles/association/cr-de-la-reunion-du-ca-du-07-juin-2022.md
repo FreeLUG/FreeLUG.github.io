@@ -18,31 +18,32 @@ _Début de séance : 20h50_
 
 _Présents (8) :_
 
-**–** Chrystelle Aubin-Maquet  
-**–** Olivier Barbier  
-**–** Emmanuel Bonnard  
-**–** Pierre Charles  
-**–** Sébastien Hamon  
-**–** Richard Lemeiter  
-**–** Didier Malon  
-**–** François Disdier
+* Chrystelle Aubin-Maquet
+* Olivier Barbier
+* Emmanuel Bonnard
+* Pierre Charles
+* Sébastien Hamon
+* Richard Lemeiter
+* Didier Malon
+* François Disdier
 
 _Excusés (4) :_  
-**–** Erik Amzallag  
-**–** Stéphane Paradot  
-**–** Florent Dumenil  
-**–** Jean-Jacques Favot
+
+* Erik Amzallag
+* Stéphane Paradot
+* Florent Dumenil
+* Jean-Jacques Favot
 
 _Absents (0) :_
 
 **Ordre du jour :**
 
-**–** 1. Point sur les Briqu’Expo  
-**–** 2. Demandes diverses (expo, animation...)  
-**–** 3. Point sur la maquette LEGO City  
-**–** 4. Point sur la REF 2022  
-**–** 5. Point sur le LugBulk  
-**–** 6. Questions diverses (commande de vêtements)
+* 1. Point sur les Briqu’Expo
+* 2. Demandes diverses (expo, animation...)
+* 3. Point sur la maquette LEGO City
+* 4. Point sur la REF 2022
+* 5. Point sur le LugBulk
+* 6. Questions diverses (commande de vêtements)
 
 _1\. Point sur les Briqu’Expo :_  
 a. Briqu’Expo Val-de-Loire  
@@ -76,8 +77,9 @@ Didier nous informe que le dossier suit son cours. Les sets provenant de LEGO Fr
 
 _4\. Point sur la REF 2022 :_  
 Pour faire avancer le dossier,  
-**–** Manu doit envoyer un message pour faire un appel  
-**–** Sinon comme l’an dernier, il pourra être organisé des BBQ locaux.
+
+* Manu doit envoyer un message pour faire un appel
+* Sinon comme l’an dernier, il pourra être organisé des BBQ locaux.
 
 _5\. LugBulk :_  
 Le pointage des compléments est en cours suite aux relances faites la veille.  

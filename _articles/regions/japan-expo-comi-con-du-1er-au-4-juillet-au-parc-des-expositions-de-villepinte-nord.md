@@ -19,7 +19,8 @@ L’exposition se déroulera du 1er au 4 juillet 2010 au Parc des Expositions de
 ![](/media/archive/2010/671a07db393837d0dcabbd9c.gif)
 
 Détails pratiques :  
-**–** Site de l’exposition : [www.japan-expo.com](http://www.japan-expo.com/)  
-**–** [Emplacement de parc](http://www.openstreetmap.org/?mlat=48.97162&mlon=2.51825&zoom=15&layers=B000FTF)  
-**–** Prix de l’entrée : entre 9 et 14€ selon le jour.  
-**–** Horaires : 10 11h - 19h
+
+* Site de l’exposition : [www.japan-expo.com](http://www.japan-expo.com/)
+* [Emplacement de parc](http://www.openstreetmap.org/?mlat=48.97162&mlon=2.51825&zoom=15&layers=B000FTF)
+* Prix de l’entrée : entre 9 et 14€ selon le jour.
+* Horaires : 10 11h - 19h

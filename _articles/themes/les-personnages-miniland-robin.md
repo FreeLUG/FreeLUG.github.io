@@ -45,6 +45,6 @@ Au final la figurine mesure 31 plaques de hauteur (environ 10 cm) soit 1m80 à l
 
 Les personnages MINILAND ne sont pas toujours très stables, pensez à leur construire un petit socle.
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/robin.pdf "PDF - 2.2 Mio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/d1f8011e0b65ae30794aca6f.pdf "PDF - 2.2 Mio")
 
 **Notice de Robin**

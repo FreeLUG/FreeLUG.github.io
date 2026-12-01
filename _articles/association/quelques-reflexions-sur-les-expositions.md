@@ -21,9 +21,9 @@ Les "réflexions" qui suivent sont issues, sans aucune prétention, de l’expé
 
 Pour les convaincre de vous accueillir dans une exposition, il est intéressant de développer les points suivants :
 
-**–** sensible à l’argument : "Le LEGO fait le lien entre le jouet et le modélisme"  
-**–** le fait de penser que la présence de LEGO va attirer un public de tous les âges et pas seulement les férus de modélisme  
-**–** les constructions en LEGO sont une forme de modélisme onirique.
+* sensible à l’argument : "Le LEGO fait le lien entre le jouet et le modélisme"
+* le fait de penser que la présence de LEGO va attirer un public de tous les âges et pas seulement les férus de modélisme
+* les constructions en LEGO sont une forme de modélisme onirique.
 
 Le seul véritable problème c’est la surface de table que nous demandons : ça les surprend toujours un peu au début.
 
@@ -43,10 +43,10 @@ Il ne faut pas plus de 3m de large car cela devient très difficile d’accéder
 
 La surface de 15m2 peut être agencée de différentes façons :
 
-**–** moins large et plus long  
-**–** en U  
-**–** en L  
-**–** etc....
+* moins large et plus long
+* en U
+* en L
+* etc....
 
 Mais attention, cela ne sert à rien de demander (et d’obtenir) 30m2 de table si vous ne pouvez en remplir correctement que la moitié : le résultat sera désastreux...
 
@@ -126,10 +126,10 @@ Tout regrouper au même endroit pour ne rien oublier dans la fièvre du départ 
 
 Si cela est possible, il est souvent très utile de pouvoir aller déjà faire un tour à la salle d’exposition. Cela permet :
 
-**–** de vérifier avec l’organisateur qu’il y a bien la surface de table prévue ...  
-**–** de déjà monter et positionner ses tables en sélectionnant celles qui ne sont pas bancales, qui se raccordent à niveau, etc...  
-**–** de repérer les prises de courant (pour les trains etc) et ainsi être sur d’avoir assez de rallonges et de multiprises pour l’installation.  
-**–** de récupérer les (souvent trop rares) barrières de protection des tables si besoin.
+* de vérifier avec l’organisateur qu’il y a bien la surface de table prévue ...
+* de déjà monter et positionner ses tables en sélectionnant celles qui ne sont pas bancales, qui se raccordent à niveau, etc...
+* de repérer les prises de courant (pour les trains etc) et ainsi être sur d’avoir assez de rallonges et de multiprises pour l’installation.
+* de récupérer les (souvent trop rares) barrières de protection des tables si besoin.
 
 Bref, en un mot, d’occuper le terrain pour ne pas avoir de mauvaises surprises au dernier moment...
 
@@ -161,18 +161,19 @@ Ca dépend déjà du type d’exposition et du public attendu.
 
 Par exemple pour une petite exposition (quelques m2 de tables) avec peu de public, les barrières ne semblent pas utiles.  
 Par contre, si il s’agit d’un grande exposition (15, 20 m2 ou plus) et avec beaucoup de public, les barrières sont indispensables :  
-**–** en ménageant un espace entre le public et la table, cela permet aux exposants d’intervenir facilement en cas de problèmes (trains...)  
-**–** évidemment, cela évite les accrochages malheureux et aussi le vol.  
-**–** les enfant peuvent "monter" sur les barrières, et donc mieux voir.
+
+* en ménageant un espace entre le public et la table, cela permet aux exposants d’intervenir facilement en cas de problèmes (trains...)
+* évidemment, cela évite les accrochages malheureux et aussi le vol.
+* les enfant peuvent "monter" sur les barrières, et donc mieux voir.
 
 **Les choses qui tuent**
 
-**–** Laisser en vrac les cartons de transport et autres emballage à la vue de tous (à mettre sous les tables)  
-**–** Se servir de la table d’exposition comme bar.  
-**–** Se servir de la table d’exposition comme aire de pic-nique.  
-**–** Laisser son stand avec personne pour répondre aux visiteurs  
-**–** Présenter des modèles sales  
-**–** Faire et présenter des MOCs constitués de briques en mauvais état (ce qui ne veut pas dire qu’il ne faut utiliser que des briques neuves)
+* Laisser en vrac les cartons de transport et autres emballage à la vue de tous (à mettre sous les tables)
+* Se servir de la table d’exposition comme bar.
+* Se servir de la table d’exposition comme aire de pic-nique.
+* Laisser son stand avec personne pour répondre aux visiteurs
+* Présenter des modèles sales
+* Faire et présenter des MOCs constitués de briques en mauvais état (ce qui ne veut pas dire qu’il ne faut utiliser que des briques neuves)
 
 ![](/media/archive/2004/789a282f358eef03983b3352.webp)
 

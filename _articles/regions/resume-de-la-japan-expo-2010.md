@@ -79,6 +79,6 @@ _Erik_
 
 Mais pour mieux se rendre compte de l’ambiance décalée de la Japan Expo, jetez donc un oeil aux galeries photos. Les images parlent d’elles-mêmes. Si discuter LEGO avec un orc, un stormtrooper, un zombie, ou une princesse sortie d’un manga ne vous effraie pas, n’hésitez pas à nous rejoindre !
 
-**–** [Galerie d’Erik](/galeries/371c6d01f5544015aa7618e2/)  
-**–** [Galerie de Guss](/galeries/dde4edc5af38a992d09bc257/)  
-**–** [Galerie de Jac](/galeries/c2e0aa5143e7abad66325f21/)
+* [Galerie d’Erik](/galeries/371c6d01f5544015aa7618e2/)
+* [Galerie de Guss](/galeries/dde4edc5af38a992d09bc257/)
+* [Galerie de Jac](/galeries/c2e0aa5143e7abad66325f21/)

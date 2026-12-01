@@ -140,11 +140,12 @@ Bravo à Corentin qui remporte le gros lot : la boîte 7945 offerte par le maga
 ## Bilan :
 
 En conclusion, toujours la même joie de se retrouver et de partager notre passion.  
-**–** Merci à tous pour cette nouvelle belle expérience.  
-**–** Merci aux organisateurs du salon.  
-**–** Merci au magasin Oxybul  
-**–** Merci aux visiteurs Freelugiens.  
-**–** Merci aux visiteurs anonymes.
+
+* Merci à tous pour cette nouvelle belle expérience.
+* Merci aux organisateurs du salon.
+* Merci au magasin Oxybul
+* Merci aux visiteurs Freelugiens.
+* Merci aux visiteurs anonymes.
 
 Bienvenue aux nouveaux adhérents qui ont souscrit à l’occasion de cette manifestation.
 
@@ -153,9 +154,10 @@ Nous avons rendez-vous dans deux ans !
 Et un grand merci également à Denis (DenisL) pour nous avoir organisé encore une fois cet évènement de main de maître.
 
 Pour plus de photos :  
-**–** [Photos de Philippe](http://gallery.freelug.org/main.php/v/Frogleap/ExpositionsLego/2007-La-Ville-Du-Bois/)  
-**–** [Photos de Didier](http://gallery.freelug.org/main.php/v/La-Gallerie-de-qdm/Expositions/2007-La+Ville+du+Bois/)  
-**–** [Photos de Sébastien](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=285995)  
-**–** [Photos de Jérémy](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=286494)  
-**–** [Photos de Denis](/galeries/da045c2c83f2832f2198d081/)  
-**–** [Photos de Philo](/galeries/11069f0ae047cb93aab05415/)
+
+* [Photos de Philippe](http://gallery.freelug.org/main.php/v/Frogleap/ExpositionsLego/2007-La-Ville-Du-Bois/)
+* [Photos de Didier](http://gallery.freelug.org/main.php/v/La-Gallerie-de-qdm/Expositions/2007-La+Ville+du+Bois/)
+* [Photos de Sébastien](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=285995)
+* [Photos de Jérémy](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=286494)
+* [Photos de Denis](/galeries/da045c2c83f2832f2198d081/)
+* [Photos de Philo](/galeries/11069f0ae047cb93aab05415/)

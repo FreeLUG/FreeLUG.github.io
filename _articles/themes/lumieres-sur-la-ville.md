@@ -39,7 +39,7 @@ Nous aurons donc besoin :
 
 Pour les briques, je vous renvoie vers le fichier pdf ci-joint qui liste les références et quantités de briques nécessaires à la réalisation d’un lampadaire.
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/lampadaires.pdf "PDF - 120 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/950b5369815a07296961230f.pdf "PDF - 120 kio")
 
 **Inventaire pour lampadaire**
 

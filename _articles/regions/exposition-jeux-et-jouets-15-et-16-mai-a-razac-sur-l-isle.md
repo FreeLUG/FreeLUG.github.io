@@ -12,9 +12,9 @@ source_url: "https://www.freelug.org/spip.php?article1100"
 
 Pour la troisième année consécutive, l’association _les GRANDS Z’ENFANTS_ organise une exposition de Jeux et de Jouets.
 
-**–** Nom : A la Croisée des Jouets - 3ème Edition  
-**–** Lieu : Razac-sur-l’Isle (24) à 10 km de Périgueux sur la RN 89 en direction de Bordeaux  
-**–** Date :
+* Nom : A la Croisée des Jouets - 3ème Edition
+* Lieu : Razac-sur-l’Isle (24) à 10 km de Périgueux sur la RN 89 en direction de Bordeaux
+* Date :
 
 -   Le samedi 15 mai de 9h à 18h
 -   Le dimanche 16 mai de 8h à 18h

@@ -14,28 +14,30 @@ CR de la réunion du CA du 06 septembre 2022
 
 ## Ordre du jour
 
-**–** Point d’avancement sur les Briqu’Expo  
-**–** Commande de vêtements FreeLUG  
-**–** Responsable CoR Occitanie  
-**–** Point Mondial de l’Auto
+* Point d’avancement sur les Briqu’Expo
+* Commande de vêtements FreeLUG
+* Responsable CoR Occitanie
+* Point Mondial de l’Auto
 
 _Début de séance : 20h40_
 
 _Présents (10) :_  
-**–** Erik Amzallag  
-**–** Chrystelle Aubin-Maquet  
-**–** Olivier Barbier  
-**–** Emmanuel Bonnard  
-**–** Pierre Charles  
-**–** Jean-Jacques Favot  
-**–** Sébastien Hamon  
-**–** Richard Lemeiter  
-**–** Didier Malon  
-**–** Stéphane Paradot
+
+* Erik Amzallag
+* Chrystelle Aubin-Maquet
+* Olivier Barbier
+* Emmanuel Bonnard
+* Pierre Charles
+* Jean-Jacques Favot
+* Sébastien Hamon
+* Richard Lemeiter
+* Didier Malon
+* Stéphane Paradot
 
 _Excusés (2) :_  
-**–** François Disdier  
-**–** Florent Dumenil
+
+* François Disdier
+* Florent Dumenil
 
 _Ordre du jour :_
 

@@ -77,10 +77,11 @@ Il doit y avoir sous la dalle un espace de 3 briques minimum pour le passage des
 ![](/media/archive/2012/7d4cd06e46261d353963b452.webp)
 
 Ce qui du bas vers le haut donne l’empilage suivant :  
-**–** une plaque de base : typiquement de 48x48 ;  
-**–** deux briques de hauteur pour ménager un espace ;  
-**–** une brique de hauteur pour faire les liaisons entre les briques de hauteur ;  
-**–** et posée par dessus tout cela la plaque de base de votre construction.
+
+* une plaque de base : typiquement de 48x48 ;
+* deux briques de hauteur pour ménager un espace ;
+* une brique de hauteur pour faire les liaisons entre les briques de hauteur ;
+* et posée par dessus tout cela la plaque de base de votre construction.
 
 ## Les buildings, tours, gratte-ciels, etc.
 

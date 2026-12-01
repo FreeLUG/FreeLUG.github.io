@@ -18,35 +18,35 @@ _Début de séance : 20h45_
 
 _Présents (7) :_
 
-**–** Erik Amzallag  
-**–** Xavier Viallefont  
-**–** Xavier Claudel  
-**–** Pierrick Francou  
-**–** Sébastien Hamon  
-**–** Philippe Label  
-**–** Philippe Zytka
+* Erik Amzallag
+* Xavier Viallefont
+* Xavier Claudel
+* Pierrick Francou
+* Sébastien Hamon
+* Philippe Label
+* Philippe Zytka
 
 _Excusés (5) :_
 
-**–** Pierre Charles  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Alexis Philippot  
-**–** Jérôme Teissier
+* Pierre Charles
+* Pierre Laurenge
+* Richard Lemeiter
+* Alexis Philippot
+* Jérôme Teissier
 
 _Absents (0) :_
 
 _Ordre du jour :_
 
-**–** Point Expositions  
-**–** Expo de Puteaux  
-**–** Point Briqu’ Event  
-**–** Point REF  
-**–** Point Bulk  
-**–** Point carte de membres, sticker et goodies  
-**–** Retour mail Sébastien et Pierrick  
-**–** Point CoR si besoin  
-**–** Point adhérent
+* Point Expositions
+* Expo de Puteaux
+* Point Briqu’ Event
+* Point REF
+* Point Bulk
+* Point carte de membres, sticker et goodies
+* Retour mail Sébastien et Pierrick
+* Point CoR si besoin
+* Point adhérent
 
 ## Expositions
 

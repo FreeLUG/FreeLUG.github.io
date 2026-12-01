@@ -31,11 +31,11 @@ Que dire, si ce n’est que la société LEGO a encore du pain sur la planche en
 Les lecteurs les plus assidus du site auront remarqué l’affection que je porte aux sets de cette gamme qui privilégie la création en briques fondamentales, quasi exempte de méta pièces. Du « LEGO originel » en quelque sorte. Ainsi, c’est avec impatience que je guette la commercialisation de chaque nouvelle référence.  
 Laissez-moi donc vous présenter ce nouveau set 4955.
 
-**–** Référence : 4955 - Le camion (Big Rig)  
-**–** Nombre de pièces : 550 ([inventaire Peeron](http://www.peeron.com/inv/sets/4955-1))  
-**–** Tranche d’âge théorique : 7 à 12 ans  
-**–** Année de commercialisation : 2007 (2ème semestre)  
-**–** Prix moyen constaté : 29,99 Euro ; ([disponible sur le Shop@Home](http://shop.lego.com/ByTheme/Product.aspx?p=4955&cn=348&d=70))
+* Référence : 4955 - Le camion (Big Rig)
+* Nombre de pièces : 550 ([inventaire Peeron](http://www.peeron.com/inv/sets/4955-1))
+* Tranche d’âge théorique : 7 à 12 ans
+* Année de commercialisation : 2007 (2ème semestre)
+* Prix moyen constaté : 29,99 Euro ; ([disponible sur le Shop@Home](http://shop.lego.com/ByTheme/Product.aspx?p=4955&cn=348&d=70))
 
 ## La boîte
 

@@ -17,33 +17,37 @@ CR de la réunion du CA du 1er juin 2009
 _Début de séance : 20h04_
 
 _Présents (8) :_  
-**–** Erik Amzallag  
-**–** Emmanuel Bonnard  
-**–** Pierre Charles  
-**–** Pierrick Dauny  
-**–** Gaël Frazier  
-**–** Richard Lemeiter  
-**–** Jérôme Teissier  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Emmanuel Bonnard
+* Pierre Charles
+* Pierrick Dauny
+* Gaël Frazier
+* Richard Lemeiter
+* Jérôme Teissier
+* Xavier Viallefont
 
 _Présent en fin de réunion (1) :_  
-**–** Didier Malon
+
+* Didier Malon
 
 _Excusés (3) :_  
-**–** Jean-Louis Bergamo  
-**–** Nicolas Huyard  
-**–** Marc Schickelé
+
+* Jean-Louis Bergamo
+* Nicolas Huyard
+* Marc Schickelé
 
 _Ordre du jour :_  
-**–** Participation à une exposition à Ciney (Belgique)  
-**–** Point sur les badges et briques gravées  
-**–** Point sur la lettre de remerciements  
-**–** Point sur le remboursement des frais Salon du cinéma  
-**–** Demande de numéro SIRET  
-**–** Annonce Vente LEGO par 1000Steine  
-**–** Nomination des membres pour la mise à jour des statuts  
-**–** Point sur la commande des nappes ignifugées  
-**–** Décision sur le poster StarWars
+
+* Participation à une exposition à Ciney (Belgique)
+* Point sur les badges et briques gravées
+* Point sur la lettre de remerciements
+* Point sur le remboursement des frais Salon du cinéma
+* Demande de numéro SIRET
+* Annonce Vente LEGO par 1000Steine
+* Nomination des membres pour la mise à jour des statuts
+* Point sur la commande des nappes ignifugées
+* Décision sur le poster StarWars
 
 ## Participation à une exposition à Ciney (Belgique)
 

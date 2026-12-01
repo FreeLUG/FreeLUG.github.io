@@ -13,8 +13,9 @@ source_url: "https://www.freelug.org/spip.php?article996"
 Une gare c’est un bâtiment voyageurs et tous les "à côté" : poubelles, panneaux indicateurs... En voici une petite description.
 
 Suite des articles sur la Gare de Fay aux Loges :  
-**–** [Article 1](/articles/la-gare-de-fay-aux-loges-partie-1/)  
-**–** [Article 2](/articles/la-gare-de-fay-aux-loges-partie-2/)
+
+* [Article 1](/articles/la-gare-de-fay-aux-loges-partie-1/)
+* [Article 2](/articles/la-gare-de-fay-aux-loges-partie-2/)
 
 Les lampadaires sont très simples, ils viennent de la gamme Fabuland. Je ne m’y attarderais pas plus.
 

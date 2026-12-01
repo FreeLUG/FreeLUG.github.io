@@ -22,33 +22,35 @@ Ici, LEGO nous donne la possibilité de construire non pas un, mais deux sets !
 Le **TLO-BA** est une reprise [des canonnières TIO-BA](/articles/7676-republic-attack-gunship/), en tout point similaire, hormis l’espace de chargement destiné habituellement aux soldats qui est remplacé par un vide destiné quant à lui à recevoir des hexapodes AT-TE ou encore des AT-OT. Elle n’a été conçue que pour déposer rapidement ces hexapodes, c’est pourquoi elle ne possède qu’un faible armement.
 
 _Fiche technique :_  
-**–** Constructeur : Ingénierie Lourde de Rothana (filiale locale des chantiers de Kuat)  
-**–** Modèle : Canonnière à répulseurs TLO/BA  
-**–** Dimensions : L. 17,4m ; envergure 17m ; h. 6,1m  
-**–** Vitesse max. : 600 km/h environ  
-**–** Capacité d’emport : un hexapode AT-TE ou AT-OT  
-**–** Equipage : 1 pilote, 1 copilote/canonnier  
-**–** Armement : 2 lance-missiles ainsi que 4 rayons laser
+
+* Constructeur : Ingénierie Lourde de Rothana (filiale locale des chantiers de Kuat)
+* Modèle : Canonnière à répulseurs TLO/BA
+* Dimensions : L. 17,4m ; envergure 17m ; h. 6,1m
+* Vitesse max. : 600 km/h environ
+* Capacité d’emport : un hexapode AT-TE ou AT-OT
+* Equipage : 1 pilote, 1 copilote/canonnier
+* Armement : 2 lance-missiles ainsi que 4 rayons laser
 
 L’**AT-OT Walker** est un hexapode qui a pour principale fonction le transport de troupes clones. Grâce à l’absence de toit, il permet d’emporter un plus grand nombre de clones. Cependant cela le rend plus vulnérable, c’est pourquoi il est généralement accompagné d’un AT-TE.
 
 _Fiche technique :_  
-**–** Constructeur : Ingénierie Lourde de Rothana (filiale locale des chantiers de Kuat)  
-**–** Modèle : AT-OT Walker  
-**–** Dimensions : L. 14,3m ; h. 5,8m  
-**–** Propulsion : 8 pattes articulées  
-**–** Capacité d’emport : 34 soldats clones, voire plus si ceux-ci se tiennent debout  
-**–** Equipage : 1 pilote, 4 canonniers  
-**–** Armement : 4 canons laser
+
+* Constructeur : Ingénierie Lourde de Rothana (filiale locale des chantiers de Kuat)
+* Modèle : AT-OT Walker
+* Dimensions : L. 14,3m ; h. 5,8m
+* Propulsion : 8 pattes articulées
+* Capacité d’emport : 34 soldats clones, voire plus si ceux-ci se tiennent debout
+* Equipage : 1 pilote, 4 canonniers
+* Armement : 4 canons laser
 
 ## Description du set
 
-**–** Numéro du set : 10195  
-**–** Nom de la boîte : le Republic Dropship avec l’ AT-OT Walker  
-**–** Gamme : Star Wars  
-**–** Nombre de pièces : 1758  
-**–** Nombre de Minifigs : 8  
-**–** Prix moyen constaté : 260 euros
+* Numéro du set : 10195
+* Nom de la boîte : le Republic Dropship avec l’ AT-OT Walker
+* Gamme : Star Wars
+* Nombre de pièces : 1758
+* Nombre de Minifigs : 8
+* Prix moyen constaté : 260 euros
 
 ![](/media/archive/2010/d7e78def3ace33dc52eab746.webp)
 
@@ -192,7 +194,7 @@ Ca fait une sacré belle "bête".
 
 Bien évidement ce set nous propose une grande jouabilité.
 
-**–** Tout d’abord, comme dans le Republic Gunship, il y a sous la cabine de pilotage un compartiment comprenant du matériel de guerre...
+* Tout d’abord, comme dans le Republic Gunship, il y a sous la cabine de pilotage un compartiment comprenant du matériel de guerre...
 
 ![](/media/archive/2010/8032eadd966a9a5e55261e06.webp)
 
@@ -200,7 +202,7 @@ Bien évidement ce set nous propose une grande jouabilité.
 
 Ici, c’est une petite base de lancement de missile mobile que l’on peut donc utiliser au cas où...
 
-**–** Voici la poignée avec laquelle on porte la canonnière...
+* Voici la poignée avec laquelle on porte la canonnière...
 
 ![](/media/archive/2010/8cf735667487d31f2ffb3a1b.webp)
 
@@ -208,13 +210,13 @@ Ici, c’est une petite base de lancement de missile mobile que l’on peut donc
 
 Elle est plutôt bien faite, on n’a pas peur de la prendre par là, et aucune pièce ne nous reste dans les mains quand on repose le tout.
 
-**–** Sur l’AT-OT on trouve la barre Technic par laquelle on accroche ensuite la canonnière.
+* Sur l’AT-OT on trouve la barre Technic par laquelle on accroche ensuite la canonnière.
 
 ![](/media/archive/2010/3a69b14b1002da804349af17.webp)
 
 **l’attache sur l’ AT-OT**
 
-**–** Voici donc le système d’attache sous la canonnière. C’est avec un élastique et quelques axes Technic que le tout fonctionne !
+* Voici donc le système d’attache sous la canonnière. C’est avec un élastique et quelques axes Technic que le tout fonctionne !
 
 Tout d’abord quand il est ouvert, prêt à recevoir un hexapode.
 
@@ -250,10 +252,12 @@ Il est bien évidement compatible avec le set [7675](http://www.peeron.com/inv/s
 
 ## Conclusion
 
-**–** Encore que du bonheur à construire un set de cette taille.  
-**–** On a tout de suite envie de le prendre en main et de s’amuser avec en faisant voler le Republic Dropship avec l’ AT-OT en dessous, à toute vitesse ! et ça tient !  
+* Encore que du bonheur à construire un set de cette taille.
+* On a tout de suite envie de le prendre en main et de s’amuser avec en faisant voler le Republic Dropship avec l’ AT-OT en dessous, à toute vitesse ! et ça tient !
+
  ;-D  
-**–** Un très gros bon point pour le fait de la compatibilité avec le set 7675 l’AT-TE Walker. De belle perspective de mise en scène différente.  
-**–** En ce qui concerne les Minifigs, 8 soldats clones, il n’en fallait pas moins.  
-**–** 260€... cher... mais faisons une légère comparaison : set [7676](http://www.peeron.com/inv/sets/7676-1) Republic Attack Gunship (130€ avec un peu plus de 1000 pièces) + set [7675](http://www.peeron.com/inv/sets/7675-1) AT-TE Walker (100€ avec 800 pièces) = set 10195 Republic Dropship avec l’ AT-OT Walker pour 260€ et prés de 1800 pièces... bon ben c’est le juste prix alors ! ;-)  
-**–** Pour conclure, un très beau set, superbe à mettre dans une bataille de clones/droides. Merci à l’équipe de designers LEGO de compléter cette gamme Star Wars déjà bien remplie :-D
+
+* Un très gros bon point pour le fait de la compatibilité avec le set 7675 l’AT-TE Walker. De belle perspective de mise en scène différente.
+* En ce qui concerne les Minifigs, 8 soldats clones, il n’en fallait pas moins.
+* 260€... cher... mais faisons une légère comparaison : set [7676](http://www.peeron.com/inv/sets/7676-1) Republic Attack Gunship (130€ avec un peu plus de 1000 pièces) + set [7675](http://www.peeron.com/inv/sets/7675-1) AT-TE Walker (100€ avec 800 pièces) = set 10195 Republic Dropship avec l’ AT-OT Walker pour 260€ et prés de 1800 pièces... bon ben c’est le juste prix alors ! ;-)
+* Pour conclure, un très beau set, superbe à mettre dans une bataille de clones/droides. Merci à l’équipe de designers LEGO de compléter cette gamme Star Wars déjà bien remplie :-D

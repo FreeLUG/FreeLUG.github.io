@@ -14,10 +14,10 @@ source_url: "https://www.freelug.org/spip.php?article287"
 
 ## Ordre du jour
 
-**–** Point sur Bricmania (dernière ligne droite)  
-**–** Point commande bulk (si quelque chose de nouveau par rapport au dernier point de Pascal)  
-**–** Point sponsoring  
-**–** Achat d’une plastifieuse (qui ?)
+* Point sur Bricmania (dernière ligne droite)
+* Point commande bulk (si quelque chose de nouveau par rapport au dernier point de Pascal)
+* Point sponsoring
+* Achat d’une plastifieuse (qui ?)
 
 ## Séance
 
@@ -52,7 +52,7 @@ Il reste à déterminer le repas du samedi soir, mais cela depend de la météo,
 
 Commentaires de Pascal Brugier :
 
-**–** Concernant la commande BUlk 1.1
+* Concernant la commande BUlk 1.1
 
 Après les problèmes connus ces derniers jours (problème de minimum de 100 pièces et achat par lot de 50), ainsi que du format informatique, j’ai commandé sur mon compte les pièces complémentaires à 0.05 et 0.10 pour arriver à 50.
 
@@ -65,7 +65,7 @@ Ils sont en train de la préparer
 
 La facture va revenir par la Grande Bretagne en fonction des pièces indisponibles.
 
-**–** Concernant la commande Bulk 2.0
+* Concernant la commande Bulk 2.0
 
 La liste des pièces est complète.  
 La demande de prix part demain.

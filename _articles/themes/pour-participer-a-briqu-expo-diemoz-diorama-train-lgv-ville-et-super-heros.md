@@ -17,12 +17,14 @@ source_url: "https://www.freelug.org/spip.php?article1570"
 L’exposition Briqu’Expo Diemoz aura lieu les 14 et 15 septembre 2013 à Diemoz (20km à l’est de Lyon).
 
 Ouverture au public :  
-**–** samedi 14 septembre 2013 11h – 18h00  
-**–** dimanche 15 septembre 10h – 16h30
+
+* samedi 14 septembre 2013 11h – 18h00
+* dimanche 15 septembre 10h – 16h30
 
 La date limite d’inscription des exposants est le 30 juin 2013.  
-**–** l’[inscription à l’exposition doit impérativement être faite via le wiki](http://wiki.freelug.org/Briqu%27Expo+Diemoz+2013) pour les membres de FreeLUG, ou en prenant contact avec Yannick Vignat (yannick.vignat@club-internet.fr) et en remplissant le formulaire qui sera envoyé à la demande par le coordinateur.  
-**–** le nombre d’exposants est limité à 40.
+
+* l’[inscription à l’exposition doit impérativement être faite via le wiki](http://wiki.freelug.org/Briqu%27Expo+Diemoz+2013) pour les membres de FreeLUG, ou en prenant contact avec Yannick Vignat (yannick.vignat@club-internet.fr) et en remplissant le formulaire qui sera envoyé à la demande par le coordinateur.
+* le nombre d’exposants est limité à 40.
 
 Dans ce cadre général, BàB participe avec la LGV V2b dont ce sera la seule sortie en 2013. Et comme les autres fois, l’ensemble des tables de la zone LGV sont mises à la disposition de FreeLUG et autres associations pour le diorama train ville et super héros.
 
@@ -32,8 +34,9 @@ La salle sera mise à disposition dès le vendredi 13 au matin (afin d’install
 Toutes les installations doivent être terminées pour l’ouverture au public le samedi 14 à 11h00.
 
 Les coordinateurs :  
-**–** Coordinateur FreeLUG : Xavier Viallefont  
-**–** Coordinateur Layout LGV : Denis Huot
+
+* Coordinateur FreeLUG : Xavier Viallefont
+* Coordinateur Layout LGV : Denis Huot
 
 _Thème :_
 

@@ -17,10 +17,10 @@ L’univers sous-marin est un thème récurrent chez LEGO depuis les années 90.
 
 Une fois n’est pas coutume, c’est un set à quelques euro que j’ai choisi de mettre à l’honneur. En espérant que certains d’entre vous, embourbés dans la surenchère de briques ou de mots seront sensibles à la magie de ces petites boîtes minimalistes qui firent mon bonheur d’enfant.
 
-**–** Référence 7770 - Le chasseur de trésor sous-marin  
-**–** Année 2007  
-**–** 75 pièces - 1 minifig  
-**–** 5,99 Euro (disponible sur le Shop@Home)
+* Référence 7770 - Le chasseur de trésor sous-marin
+* Année 2007
+* 75 pièces - 1 minifig
+* 5,99 Euro (disponible sur le Shop@Home)
 
 ## Petit mais costaud !
 

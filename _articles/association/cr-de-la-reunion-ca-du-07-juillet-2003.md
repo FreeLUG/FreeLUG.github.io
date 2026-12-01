@@ -22,34 +22,41 @@ source_url: "https://www.freelug.org/spip.php?article126"
 
 ## Ordre du jour
 
-**–** "Petit matériel d’expo" : doit on acheter du petit materiel d’exposition ?  
-**–** Ajout de dernière minute par Gaël ’khan’ Frazier : Cas des "potentiels adhérents" qui veulent devenir adhérent "juste" pour avoir les promos.  
-**–** point sur les demandes de devis d’assurance  
-**–** point sur la generation automatique de la newsletter/lettre  
+* "Petit matériel d’expo" : doit on acheter du petit materiel d’exposition ?
+* Ajout de dernière minute par Gaël ’khan’ Frazier : Cas des "potentiels adhérents" qui veulent devenir adhérent "juste" pour avoir les promos.
+* point sur les demandes de devis d’assurance
+* point sur la generation automatique de la newsletter/lettre
+
 d’information  
-**–** carte d’adherents (nous avons robopolis qui font des reduc sur  
+
+* carte d’adherents (nous avons robopolis qui font des reduc sur
+
 presentation de la carte d’adherent => necessite) : quelle format ? comment les faisons nous ?  
-**–** creation d’une liste freelug-adherents reserve aux adherents et  
+
+* creation d’une liste freelug-adherents reserve aux adherents et
+
 permettant les disucssion entre adherents uniquement. pour ou contre ?  
-**–** redaction d’un reglement interieur (qui et quand) ?  
-**–** Concernant les promos : nous attendons la réception d’un nouveau lot de boites MAERSK.D’ou trois questions :
+
+* redaction d’un reglement interieur (qui et quand) ?
+* Concernant les promos : nous attendons la réception d’un nouveau lot de boites MAERSK.D’ou trois questions :
 
 -   Définition du prix de vente de la boîtes par rapport au prix  
     d’achat et d’expédition aux membres ?
 -   Définition du nombre de boîtes autorisée (Une ou deux) histoire de faire durée le plaisir ?
 -   Définition du prix de vente de cette boîtes lors des salons (sivente possible) aux visiteurs ?
 
-**–** Question de Didier Malon :étude d’une ouverture de compte bancaire aux US (ou d’un compte en devise en France, mais là je crois qu’il y a des frais). Un compte en dollars nous permettrai d’engranger les cotisations des membres francophones (ou qui aspirent à le devenir !) et de régler facilement les achats aux états unis pour les membres du club, le compte CCP servant à alimenter le compte aux US. De mémoire je crois qu’il doit même y avoir des possibilités pour s’ouvrir un compte aux US via internet et tout ça gratuitement. Par contre les virements en devises risquent de faire l’objet d’une commission banquaire, mais je ne crois pas que La Poste soit la plus mal placée sur  
+* Question de Didier Malon :étude d’une ouverture de compte bancaire aux US (ou d’un compte en devise en France, mais là je crois qu’il y a des frais). Un compte en dollars nous permettrai d’engranger les cotisations des membres francophones (ou qui aspirent à le devenir !) et de régler facilement les achats aux états unis pour les membres du club, le compte CCP servant à alimenter le compte aux US. De mémoire je crois qu’il doit même y avoir des possibilités pour s’ouvrir un compte aux US via internet et tout ça gratuitement. Par contre les virements en devises risquent de faire l’objet d’une commission banquaire, mais je ne crois pas que La Poste soit la plus mal placée sur
+
 ce sujet.
 
 **Les sujets qui ont été abordés lors de cette réunion sont :**
 
-**–** "Petit matériel d’expo" : doit-on acheter du petit matériel d’exposition ?  
-**–** Cas des "potentiels adhérents" qui veulent devenir adhérent "juste" pour avoir les promos.  
-**–** Point sur les demandes de devis d’assurance.  
-**–** Point sur la génération automatique de la newsletter/lettre d’information.  
-**–** Carte d’adhérents  
-**–** Création d’une liste freelug-adherents réservée aux adhérents
+* "Petit matériel d’expo" : doit-on acheter du petit matériel d’exposition ?
+* Cas des "potentiels adhérents" qui veulent devenir adhérent "juste" pour avoir les promos.
+* Point sur les demandes de devis d’assurance.
+* Point sur la génération automatique de la newsletter/lettre d’information.
+* Carte d’adhérents
+* Création d’une liste freelug-adherents réservée aux adhérents
 
 ## Présents
 

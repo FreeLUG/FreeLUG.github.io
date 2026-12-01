@@ -46,11 +46,12 @@ aidé par de petits accessoires très pratiques pour faire des cadres :
 ![](/media/archive/2010/8cfa8f5fbadc9a012275f9d3.webp)
 
 Après j’ai fixé les pieds,  
-**–** position sortie
+
+* position sortie
 
 ![](/media/archive/2010/1314d59a494ea86edd39de3c.webp)
 
-**–** position rentrée
+* position rentrée
 
 ![](/media/archive/2010/2e97fb4c619e85e141c5d9f7.webp)
 

@@ -15,30 +15,33 @@ CR de la réunion du CA du 5 mai 2008
 ## Ordre du jour
 
 _Ordre du jour :_  
-**–** Demande d’accord de participation à une exposition de modélisme au musée du train de Mulhouse.  
-**–** Partenariat avec le magasin Jouet Land d’Aubière  
-**–** Validation de l’exposition Festi’briques à Beaune  
-**–** Point sur la REF  
-**–** Critères de nominations des Ambassadeurs LEGO  
-**–** Point sur les nappes ignifugées  
-**–** Point sur le statut des achats groupés  
-**–** Point sur le Pick-a-Brick des GL
+
+* Demande d’accord de participation à une exposition de modélisme au musée du train de Mulhouse.
+* Partenariat avec le magasin Jouet Land d’Aubière
+* Validation de l’exposition Festi’briques à Beaune
+* Point sur la REF
+* Critères de nominations des Ambassadeurs LEGO
+* Point sur les nappes ignifugées
+* Point sur le statut des achats groupés
+* Point sur le Pick-a-Brick des GL
 
 _Présents (11) :_  
-**–** Erik Amzallag  
-**–** Jean-Louis Bergamo  
-**–** Emmanuel Bonnard  
-**–** Pascal Brugier  
-**–** Nicolas Huyard  
-**–** Richard Lemeiter  
-**–** Didier Malon  
-**–** Marc Schickelé  
-**–** Jérôme Teissier  
-**–** Xavier Viallefont  
-**–** Jean-Gérald Villari
+
+* Erik Amzallag
+* Jean-Louis Bergamo
+* Emmanuel Bonnard
+* Pascal Brugier
+* Nicolas Huyard
+* Richard Lemeiter
+* Didier Malon
+* Marc Schickelé
+* Jérôme Teissier
+* Xavier Viallefont
+* Jean-Gérald Villari
 
 _Excusés (1) :_  
-**–** Gaël Frazier
+
+* Gaël Frazier
 
 Début de séance : 20h05
 
@@ -64,8 +67,9 @@ Les propositions retenues sont les suivantes :
 2.  achat du lot total par l’association pour revente lors d’expositions
 
 Vote :  
-**–** 3 voix pour la proposition 1  
-**–** 7 voix pour la proposition 2
+
+* 3 voix pour la proposition 1
+* 7 voix pour la proposition 2
 
 Il est donc décidé d’acheter le lot. La revente est envisagée lors de l’exposition Fana’briques.
 

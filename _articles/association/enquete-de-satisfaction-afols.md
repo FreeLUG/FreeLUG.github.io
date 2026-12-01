@@ -36,16 +36,17 @@ L’écran suivant vous permet de préciser les axes d’amélioration que vous 
 **Ecran 2**
 
 La liste propose les options suivantes :  
-**–** Je trouve qu’il y a trop d’inconsistance dans les coloris des briques.  
-**–** Les produits LEGO les plus populaires sont toujours en rupture de stock.  
-**–** La compagnie LEGO devrait proposer une plus grande variété de thèmes  
-**–** Le S@H [^1] devrait proposer plus d’exclusivités à l’attention des AFOLs [^2]  
-**–** Les boîtes de construction devraient être plus complexes  
-**–** Je pense que les prix des produits LEGO sont trop élevés  
-**–** Je me sens concerné par le fait que la qualité des produits n’est plus aussi bonne que ce qu’elle devrait être  
-**–** La compagnie LEGO devrait être plus attentive aux retours des AFOLs  
-**–** J’aimerais une plus grande variété dans l’offre Pick A Brick [^3]  
-**–** Les trains 9V me manquent fortement
+
+* Je trouve qu’il y a trop d’inconsistance dans les coloris des briques.
+* Les produits LEGO les plus populaires sont toujours en rupture de stock.
+* La compagnie LEGO devrait proposer une plus grande variété de thèmes
+* Le S@H [^1] devrait proposer plus d’exclusivités à l’attention des AFOLs [^2]
+* Les boîtes de construction devraient être plus complexes
+* Je pense que les prix des produits LEGO sont trop élevés
+* Je me sens concerné par le fait que la qualité des produits n’est plus aussi bonne que ce qu’elle devrait être
+* La compagnie LEGO devrait être plus attentive aux retours des AFOLs
+* J’aimerais une plus grande variété dans l’offre Pick A Brick [^3]
+* Les trains 9V me manquent fortement
 
 ![](/media/archive/2008/737298a3044336acff44c678.webp)
 

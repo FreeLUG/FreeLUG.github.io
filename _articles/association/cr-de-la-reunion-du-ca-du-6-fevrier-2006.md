@@ -15,29 +15,32 @@ CR de la réunion du CA du 6 Février 2006
 ## Ordre du jour
 
 _Ordre du jour_  
-**–** Point sur le bulk  
-**–** Préparation de l’Assemblée Générale (ordre du jour, repas, etc,)  
-**–** Point sur la réunion estivale  
-**–** Accord de participation à l’exposition de Deuil La Barre  
-**–** Accord de participation à la convention organisée par PLUG  
-**–** Point sur les vêtements  
-**–** Que faire des modèles offerts par LEGO ?
+
+* Point sur le bulk
+* Préparation de l’Assemblée Générale (ordre du jour, repas, etc,)
+* Point sur la réunion estivale
+* Accord de participation à l’exposition de Deuil La Barre
+* Accord de participation à la convention organisée par PLUG
+* Point sur les vêtements
+* Que faire des modèles offerts par LEGO ?
 
 _Présents(10)_  
-**–** Erik Amzallag  
-**–** Loys Bailly  
-**–** Emmanuel Bonnard  
-**–** Pascal Breard  
-**–** Pascal Brugier  
-**–** Gaël Frazier  
-**–** Philippe Label  
-**–** Yann Laurent  
-**–** Didier Malon  
-**–** Marc Schickelé
+
+* Erik Amzallag
+* Loys Bailly
+* Emmanuel Bonnard
+* Pascal Breard
+* Pascal Brugier
+* Gaël Frazier
+* Philippe Label
+* Yann Laurent
+* Didier Malon
+* Marc Schickelé
 
 _Excusés(2)_  
-**–** Jean-Louis Bergamo  
-**–** Nicolas Huyard
+
+* Jean-Louis Bergamo
+* Nicolas Huyard
 
 _Début de séance : 20h10_
 
@@ -47,11 +50,11 @@ Les derniers remboursements ont été effectués. Trois personnes n’ont toujou
 
 ## Préparation de l’Assemblée Générale
 
-**–** Préparation des diapositives : Pascal doit les terminer pour la fin de la semaine afin d’être validées et communiquées aux adhérents.
+* Préparation des diapositives : Pascal doit les terminer pour la fin de la semaine afin d’être validées et communiquées aux adhérents.
 
-**–** Ordre du jour de l’Assemblée Générale : déménagement du siège social, discussion sur l’adhésion famille
+* Ordre du jour de l’Assemblée Générale : déménagement du siège social, discussion sur l’adhésion famille
 
-**–** Repas : des courses seront réalisées par Pascal pour le buffet du samedi et dimanche midi. Il est prévu de faire livrer des pizzas pour samedi soir.
+* Repas : des courses seront réalisées par Pascal pour le buffet du samedi et dimanche midi. Il est prévu de faire livrer des pizzas pour samedi soir.
 
 ## Point sur la réunion estivale
 

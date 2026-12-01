@@ -15,27 +15,30 @@ CR de la réunion du CA du 2 février 2009
 ## Ordre du jour
 
 _Ordre du jour :_  
-**–** Impression de cartes de visite FreeLUG  
-**–** Validation des diapositives AG  
-**–** Fana’briques 2009  
-**–** Lot PàB  
-**–** Candidatures REF  
-**–** Représentation AG FFMF
+
+* Impression de cartes de visite FreeLUG
+* Validation des diapositives AG
+* Fana’briques 2009
+* Lot PàB
+* Candidatures REF
+* Représentation AG FFMF
 
 _Présents (9) :_  
-**–** Erik Amzallag  
-**–** Emmanuel Bonnard  
-**–** Pierre Charles  
-**–** Nicolas Huyard  
-**–** Richard Lemeiter  
-**–** Didier Malon  
-**–** Marc Schickelé  
-**–** Jérôme Teissier  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Emmanuel Bonnard
+* Pierre Charles
+* Nicolas Huyard
+* Richard Lemeiter
+* Didier Malon
+* Marc Schickelé
+* Jérôme Teissier
+* Xavier Viallefont
 
 _Excusé (1) :_  
-**–** Jean-Louis Bergamo  
-**–** Gaël Frazier
+
+* Jean-Louis Bergamo
+* Gaël Frazier
 
 _Début de la séance : 20h07_
 
@@ -50,8 +53,9 @@ Cette exposition aura lieu les 16 et 17 mai 2009 à Poully les Nonains, à côt�
 Conformément à notre [résolution du 5 janvier 2009](/articles/cr-de-la-reunion-du-ca-du-5-janvier-2009/), nous décidons la réalisation de cartes visite.
 
 Le contenu de la carte est validé, et les cartes seront commandées chez VistaPrint.  
-**–** Quantité : 5000, qui seront réparties en région pendant l’AG  
-**–** Prix : 95,99 € hors frais de port (amputé sur le budget publicité)
+
+* Quantité : 5000, qui seront réparties en région pendant l’AG
+* Prix : 95,99 € hors frais de port (amputé sur le budget publicité)
 
 ## Soutien à Fana’briques
 
@@ -75,10 +79,10 @@ Le CA approuve la présence d’adhérents à l’AG de la FFMF, surtout que ceu
 
 ## Validation diapositives AG 2009
 
-**–** Validation du principe d’élection des membres du CA : 4 élus et 2 nommés.  
-**–** La proposition de modification du règlement intérieur est validée ([cf CR du 8 octobre 2008](/articles/cr-de-la-reunion-du-ca-du-6-octobre-2008/))  
-**–** Questions diverses : les réponses du CA sont complétées et approuvées.  
-**–** Gardiennage : nous rappelons les règles concernant le gardiennage. Elles seront communiquées aux personnes intéressées.
+* Validation du principe d’élection des membres du CA : 4 élus et 2 nommés.
+* La proposition de modification du règlement intérieur est validée ([cf CR du 8 octobre 2008](/articles/cr-de-la-reunion-du-ca-du-6-octobre-2008/))
+* Questions diverses : les réponses du CA sont complétées et approuvées.
+* Gardiennage : nous rappelons les règles concernant le gardiennage. Elles seront communiquées aux personnes intéressées.
 
 La séance s’achève par quelques points divers. Une dernière réunion avant l’AG est planifiée pour le 16 février.
 

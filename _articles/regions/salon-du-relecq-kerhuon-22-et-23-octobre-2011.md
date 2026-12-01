@@ -51,10 +51,11 @@ Pour Laurent, sa fabuleuse collection de bateaux.
 Le stand Technic a brillé par son absence pour raison professionnelle et familiale.
 
 Pour moi :  
-**–** le Bourbon Entreprise,  
-**–** la barge animée de l’ile de Batz,  
-**–** un simple réseau de train d’une vingtaine de mètres avec mes rames de conteneurs et la rame de secours SNCF,  
-**–** mes locomotives allemandes et un TER Bretagne sans stickers.
+
+* le Bourbon Entreprise,
+* la barge animée de l’ile de Batz,
+* un simple réseau de train d’une vingtaine de mètres avec mes rames de conteneurs et la rame de secours SNCF,
+* mes locomotives allemandes et un TER Bretagne sans stickers.
 
 J’ai laissé Laurent étaler sa flotte qui a reçu un prix du jury.
 

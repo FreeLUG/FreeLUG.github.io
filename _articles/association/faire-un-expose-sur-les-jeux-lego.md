@@ -83,16 +83,17 @@ En **1959**, le département de recherche et de développement, nommé Futura co
 En **1962**, la société LEGO s’implante également sur le marché asiatique en ouvrant ses ventes à Singapour, Hong Kong et au Japon. La filiale australienne est ouverte. Des ventes démarrent également au Maroc.
 
 **1963** marque également une nouvelle évolution technologique : L’acétate de cellulose précédemment utilisé pour la fabrication est remplacé par de l’ABS [^5]. Les briques sont désormais plus solides et les couleurs sont plus uniformes [^6]. Godtfred Kirk Christiansen définit les produits selon 10 caractéristiques :  
-**–** Possibilités de jeu illimitées,  
-**–** Pour les filles, comme pour les garçons,  
-**–** Pour n’importe quel âge (NDR : à noter qu’après 1963 des normes se sont mises en place pour réglementer les jouets et leur utilisation en fonction des tranches d’âge. La société LEGO commercialise maintenant des gammes de produits adaptés à chaque tranche d’âge),  
-**–** Pour jouer toute l’année,  
-**–** Pour jouer sainement et calmement,  
-**–** Pour jouer pendant des heures,  
-**–** Pour développer l’imagination et la créativité,  
-**–** Plus de LEGO = plus de plaisir,  
-**–** Des possibilités d’extension,  
-**–** De la qualité jusqu’aux plus petits détails.
+
+* Possibilités de jeu illimitées,
+* Pour les filles, comme pour les garçons,
+* Pour n’importe quel âge (NDR : à noter qu’après 1963 des normes se sont mises en place pour réglementer les jouets et leur utilisation en fonction des tranches d’âge. La société LEGO commercialise maintenant des gammes de produits adaptés à chaque tranche d’âge),
+* Pour jouer toute l’année,
+* Pour jouer sainement et calmement,
+* Pour jouer pendant des heures,
+* Pour développer l’imagination et la créativité,
+* Plus de LEGO = plus de plaisir,
+* Des possibilités d’extension,
+* De la qualité jusqu’aux plus petits détails.
 
 En **1964**, en complément des boîtes d’éléments de bases, sortent les premiers modèles livrés avec une notice d’assemblage. Les premières ventes sont mises en place au moyen et proche orient. L’usine de fabrication de Hohenwehenstedt, en Allemagne, est ouverte.
 
@@ -156,11 +157,12 @@ L’année **2001** voit le retour de la compagnie LEGO aux bénéfices [^9] et
 
 En **2002** la marque DUPLO® est remplacée par la gamme LEGO EXPLORE®.  
 Les modèles les plus vendus en 2002 sont dans l’ordre d’importance :  
-**–** BIONICLE®  
-**–** LEGO Harry Potter™  
-**–** LEGO EXPLORE®  
-**–** LEGO Star Wars™  
-**–** LEGO Racers®
+
+* BIONICLE®
+* LEGO Harry Potter™
+* LEGO EXPLORE®
+* LEGO Star Wars™
+* LEGO Racers®
 
 En **2003**, la compagnie LEGO reçoit un témoignage de la profonde estime de fanatiques francophones. C’est en effet en 2003, que voit le jour notre association FreeLUG, qui a pour objectif de faire partager au plus grand nombre notre passion pour les jeux LEGO® et qui s’est efforcée au travers de cet article de vous présenter quelques étapes importantes de la vie de la société LEGO.
 
@@ -168,20 +170,20 @@ Nous espérons bien, chez FreeLUG, que l’histoire ne fait que commencer et que
 
 ## Quelques données chiffrées
 
-**–** Tous les enfants du monde passent 5 milliards d’heures par an à jouer aux jeux LEGO® !  
-**–** Avec 2 briques LEGO® à 8 tenons on peut réaliser 24 combinaisons d’assemblage différentes, avec 3 briques on obtient 1 060 combinaisons, avec 6 briques c’est plus de 102 millions (102 091 500) et avec 8 briques le nombre est quasiment illimité !  
-**–** Depuis 1949, la compagnie LEGO a fabriqué plus de 327 milliards d’éléments !  
-**–** Toutes les 7 secondes, un jeu LEGO® est vendu quelque part dans le monde !  
-**–** Le nombre moyen de briques LEGO® possédé par chaque habitant de la planète est de 52 !  
-**–** En l’an 2000, la compagnie LEGO a fabriqué 306 millions de pneus, ce qui fait d’elle le plus gros fabricant de pneus au monde !  
-**–** Mis bout à bout, l’ensemble des boîtes vendues ces 10 dernières années permettrait de relier Londres à Perth en Australie !  
-**–** Le site web [www.LEGO.com](http://www.lego.com/) reçoit plus de 3 millions de visiteurs par mois, chacun passant 48,5 minutes en moyenne à explorer le site !  
-**–** Le plus grand modèle visible au parc de Windsor est le Technosaurus qui a été réalisé à l’aide de plus d’un million de briques LEGO®. Et le plus petit, vraisemblablement un pigeon, sur la représentation de Trafalgar Square !  
-**–** En empilant tous les masques des BIONICLE™ fabriqués depuis 2001, on obtiendrait la hauteur de 1388 tours Eiffel !  
-**–** Le moulage des pièces s’effectue avec une tolérance de 2/1000ème de millimètre [^10].  
-**–** Le coût du moule ayant servi en 1951 à la réalisation du tracteur LEGO® était de 32 000 Couronnes danoises, alors qu’à l’époque le tracteur réel ne coûtait que 15 000 Couronnes.  
-**–** Depuis 1990, le mot "LEGO" figure dans le dictionnaire de l’Oxford Concise (8ème édition).  
-**–** Quand l’alpiniste coréen Young Ho gravit le mont Everest en 1987, il a laissé derrière lui, dans la neige, un jeu LEGO®
+* Tous les enfants du monde passent 5 milliards d’heures par an à jouer aux jeux LEGO® !
+* Avec 2 briques LEGO® à 8 tenons on peut réaliser 24 combinaisons d’assemblage différentes, avec 3 briques on obtient 1 060 combinaisons, avec 6 briques c’est plus de 102 millions (102 091 500) et avec 8 briques le nombre est quasiment illimité !
+* Depuis 1949, la compagnie LEGO a fabriqué plus de 327 milliards d’éléments !
+* Toutes les 7 secondes, un jeu LEGO® est vendu quelque part dans le monde !
+* Le nombre moyen de briques LEGO® possédé par chaque habitant de la planète est de 52 !
+* En l’an 2000, la compagnie LEGO a fabriqué 306 millions de pneus, ce qui fait d’elle le plus gros fabricant de pneus au monde !
+* Mis bout à bout, l’ensemble des boîtes vendues ces 10 dernières années permettrait de relier Londres à Perth en Australie !
+* Le site web [www.LEGO.com](http://www.lego.com/) reçoit plus de 3 millions de visiteurs par mois, chacun passant 48,5 minutes en moyenne à explorer le site !
+* Le plus grand modèle visible au parc de Windsor est le Technosaurus qui a été réalisé à l’aide de plus d’un million de briques LEGO®. Et le plus petit, vraisemblablement un pigeon, sur la représentation de Trafalgar Square !
+* En empilant tous les masques des BIONICLE™ fabriqués depuis 2001, on obtiendrait la hauteur de 1388 tours Eiffel !
+* Le moulage des pièces s’effectue avec une tolérance de 2/1000ème de millimètre [^10].
+* Le coût du moule ayant servi en 1951 à la réalisation du tracteur LEGO® était de 32 000 Couronnes danoises, alors qu’à l’époque le tracteur réel ne coûtait que 15 000 Couronnes.
+* Depuis 1990, le mot "LEGO" figure dans le dictionnaire de l’Oxford Concise (8ème édition).
+* Quand l’alpiniste coréen Young Ho gravit le mont Everest en 1987, il a laissé derrière lui, dans la neige, un jeu LEGO®
 
 ## Votre part du travail
 

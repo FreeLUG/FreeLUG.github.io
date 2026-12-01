@@ -22,23 +22,24 @@ Lors des réunions du Conseil d’Administration (CA) de Freelug, il a été dé
 ## Qu’est ce que le dossier doit comporter ?
 
 Voici une liste des points auxquels il faut penser et qu’il serait souhaitable d’avoir dans le dossier (non exhaustif) :  
-**–** le lieu géographique,  
-**–** les dates (un week end, voir plus),  
-**–** description de la salle : plan, taille, cout, gardiennage, équipement (cuisine, frigo, accès Internet),  
-**–** organisateur(s),  
-**–** possibilité de logement (camping, auberge de jeunesse, chez soi, chez des amis, hôtel),  
-**–** accès (train, voiture, avion, etc.),  
-**–** repas, pique nique etc.,  
-**–** animations aussi bien LEGOtiques que non LEGO pour les conjoints (femmes, petites amies, enfants),  
-**–** proposition de nom(s) pour la rencontre.
+
+* le lieu géographique,
+* les dates (un week end, voir plus),
+* description de la salle : plan, taille, cout, gardiennage, équipement (cuisine, frigo, accès Internet),
+* organisateur(s),
+* possibilité de logement (camping, auberge de jeunesse, chez soi, chez des amis, hôtel),
+* accès (train, voiture, avion, etc.),
+* repas, pique nique etc.,
+* animations aussi bien LEGOtiques que non LEGO pour les conjoints (femmes, petites amies, enfants),
+* proposition de nom(s) pour la rencontre.
 
 **Commentaires :**
 
-**–** Il semble être préférable d’être à plusieurs pour organiser l’évènement afin de se répartir les taches.  
-**–** Le logement est un point important car un cout trop élevé freinera certains. Si vous avez la possibilité de faire coucher du monde chez vous, voir chez des amis, c’est évidement une solution à privilégier. De même pour le logement en camping, il y a souvent des lieux "spécial groupe" qui permettent de réduire le cout et surtout de faire un peu plus de bruit sans gêner les autres campeurs.  
-**–** Il semble important d’avoir la possibilité de visites en dehors des animations LEGO dans la salle, cela permet aux familles/couples de venir plus facilement (ie. convaincre le conjoint qui ne joue pas forcément au LEGO). Sur les deux précédentes éditions, plusieurs familles ont pris une semaine de vacances sur le lieu.  
-**–** Pour les repas, avoir une petite cuisine dans la salle est un plus, mais pas indispensable. Prévoir aussi des achats en gros pour avoir des boissons en permanence dans la salle. Un pique-nique a été réalisé, et très apprécié ! mais une autre solution est toujours possible ;)  
-**–** Dans la logique de ce qui a été dit précédemment, il faut garder à l’esprit que tous les membres de l’association doivent pouvoir venir. Il semble crucial de limiter les couts dans les repas, le logement etc, de façon à pouvoir accueillir un maximum de personnes et de familles. Nous devons penser à tous lors de la préparation de l’évènement.
+* Il semble être préférable d’être à plusieurs pour organiser l’évènement afin de se répartir les taches.
+* Le logement est un point important car un cout trop élevé freinera certains. Si vous avez la possibilité de faire coucher du monde chez vous, voir chez des amis, c’est évidement une solution à privilégier. De même pour le logement en camping, il y a souvent des lieux "spécial groupe" qui permettent de réduire le cout et surtout de faire un peu plus de bruit sans gêner les autres campeurs.
+* Il semble important d’avoir la possibilité de visites en dehors des animations LEGO dans la salle, cela permet aux familles/couples de venir plus facilement (ie. convaincre le conjoint qui ne joue pas forcément au LEGO). Sur les deux précédentes éditions, plusieurs familles ont pris une semaine de vacances sur le lieu.
+* Pour les repas, avoir une petite cuisine dans la salle est un plus, mais pas indispensable. Prévoir aussi des achats en gros pour avoir des boissons en permanence dans la salle. Un pique-nique a été réalisé, et très apprécié ! mais une autre solution est toujours possible ;)
+* Dans la logique de ce qui a été dit précédemment, il faut garder à l’esprit que tous les membres de l’association doivent pouvoir venir. Il semble crucial de limiter les couts dans les repas, le logement etc, de façon à pouvoir accueillir un maximum de personnes et de familles. Nous devons penser à tous lors de la préparation de l’évènement.
 
 ## Autres points pouvant être pris en considération
 

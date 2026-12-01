@@ -28,12 +28,14 @@ Cette année le thème est : Rêves d’enfants... et de parents !
 Sur notre atelier, nous proposerons divers décors dans lesquels le public réalisera de petits Brickfilms.
 
 L’atelier se déroule en 2 temps :  
-**–** le matin, un même groupe de 4 à 6 personnes réalisera un film durant les 4 jours, ce film sera sonorisé par un ingénieur du son lors d’un autre atelier ;  
-**–** l’après midi, l’atelier est libre, le public anime à sa guise dans les décors présents.
+
+* le matin, un même groupe de 4 à 6 personnes réalisera un film durant les 4 jours, ce film sera sonorisé par un ingénieur du son lors d’un autre atelier ;
+* l’après midi, l’atelier est libre, le public anime à sa guise dans les décors présents.
 
 ## Informations générales
 
 _Pour les adhérents FreeLUG :_  
-**–** Le festival se déroule du jeudi au dimanche, mais il est possible de participer selon vos disponibilités  
-**–** Le festival nous loge, et rembourse tous les frais (déplacement, nourriture). Le nombre de participants est fixé à 4 personnes (le logement est toutefois négociable si une famille entière fait le déplacement).  
-**–** Si vous êtes intéressé, veuillez vous [inscrire sur le wiki](http://wiki.freelug.org/tiki-index.php?page=Port+Leucate) avant le 20 septembre.
+
+* Le festival se déroule du jeudi au dimanche, mais il est possible de participer selon vos disponibilités
+* Le festival nous loge, et rembourse tous les frais (déplacement, nourriture). Le nombre de participants est fixé à 4 personnes (le logement est toutefois négociable si une famille entière fait le déplacement).
+* Si vous êtes intéressé, veuillez vous [inscrire sur le wiki](http://wiki.freelug.org/tiki-index.php?page=Port+Leucate) avant le 20 septembre.

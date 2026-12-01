@@ -17,31 +17,33 @@ CR de la réunion du CA du 3 septembre 2013
 _Début de séance : 20h44_
 
 _Présents (9) :_  
-**–** Erik Amzallag  
-**–** Emmanuel Bonnard  
-**–** Pierre Charles  
-**–** Daniela Drost  
-**–** Richard Lemeiter  
-**–** Jérémy Roblin  
-**–** Philippe Label  
-**–** Xavier Viallefont  
-**–** Jean-Claude Petit
+
+* Erik Amzallag
+* Emmanuel Bonnard
+* Pierre Charles
+* Daniela Drost
+* Richard Lemeiter
+* Jérémy Roblin
+* Philippe Label
+* Xavier Viallefont
+* Jean-Claude Petit
 
 _Excusés (3) :_  
-**–** Pierre Laurenge  
-**–** Sébastien Hamon  
-**–** Jérôme Teissier
+
+* Pierre Laurenge
+* Sébastien Hamon
+* Jérôme Teissier
 
 _Ordre du jour :_
 
-**–** BRIQU’Expos  
-**–** Commandes Groupées  
-**–** Vêtements FreeLUG  
-**–** COR72  
-**–** Point Comptabilité  
-**–** Attestation d’assurance FreeLUG  
-**–** Commande de briques jaunes  
-**–** Date de la prochaine réunion du CA
+* BRIQU’Expos
+* Commandes Groupées
+* Vêtements FreeLUG
+* COR72
+* Point Comptabilité
+* Attestation d’assurance FreeLUG
+* Commande de briques jaunes
+* Date de la prochaine réunion du CA
 
 ## BRIQU’Expo
 
@@ -80,10 +82,11 @@ L’association va renouveler le même principe pour la série 11, sous réserve
 Les deux Pierre préparent l’article et le bon de commande pour gérer la vente par correspondance des goodies spécial 10 ans.
 
 Pour ceux qui l’ignorent encore, nous avons préparé 4 goodies pour l’anniversaire de l’association :  
-**–** tour de cou FreeLUG (offert à tout les adhérents)  
-**–** brique sérigraphiée spéciale 10 ans (offert à tout les adhérents)  
-**–** Mug Logo 10 ans sérigraphie Gold  
-**–** Minifigs homme et femme spéciales 10 ans
+
+* tour de cou FreeLUG (offert à tout les adhérents)
+* brique sérigraphiée spéciale 10 ans (offert à tout les adhérents)
+* Mug Logo 10 ans sérigraphie Gold
+* Minifigs homme et femme spéciales 10 ans
 
 Restez attentifs, vous recevrez bientôt un mail à ce sujet.
 
@@ -101,9 +104,10 @@ Le nom du COR couvrant la Sarthe et ses environs n’est pas encore connu. Les m
 Notre réflexion sur la possibilité d’un report de budget sur plusieurs années pour un projet à long terme (3 ans maximum) du CoR en est au stade de réflexion suivant, qui tient en trois points.
 
 Les 50% des surplus de BE peuvent :  
-**–** Être utilisés au fur et à mesure des besoins,  
-**–** Être épargnés,  
-**–** Le COR ne peut pas prétendre à disposer des 50% des surplus de BE qu’il n’a pas (pas d’avance, pas de crédit).
+
+* Être utilisés au fur et à mesure des besoins,
+* Être épargnés,
+* Le COR ne peut pas prétendre à disposer des 50% des surplus de BE qu’il n’a pas (pas d’avance, pas de crédit).
 
 ## Point Comptabilité
 

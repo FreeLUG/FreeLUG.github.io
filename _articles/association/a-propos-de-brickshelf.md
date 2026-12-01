@@ -22,8 +22,9 @@ Sur ce site on y trouve une [galerie](http://www.brickshelf.com/cgi-bin/recent.c
 Pour créer votre galerie vous avez juste besoin d’une adresse électronique (email) et [de vous inscrire](http://www.brickshelf.com/cgi-bin/newuser.cgi)
 
 _Notes :_  
-**–** Une fois inscrit ici, vous pourrez aussi profiter des services gratuits de [http://www.maj.com](http://www.maj.com/) pour stocker vos photos autres que LEGO®  
-**–** Vous pouvez créer autant de galeries que vous avez d’adresses électroniques.
+
+* Une fois inscrit ici, vous pourrez aussi profiter des services gratuits de [http://www.maj.com](http://www.maj.com/) pour stocker vos photos autres que LEGO®
+* Vous pouvez créer autant de galeries que vous avez d’adresses électroniques.
 
 ## Comment ajouter des photos sur BrickShelf ?
 
@@ -36,9 +37,10 @@ Puis, dans votre galerie, cliquez sur _"upload"_ : une nouvelle page s’affich
 Enfin cliquez sur _"upload"_
 
 _Note :_  
-**–** Prenez soin de limiter la taille de vos photos (800 pixels de large, quelques dizaines de Ko) si possible. Le service est gratuit, il ne faut pas abuser de l’espace disque et faciliter la consultation de vos photos.  
-**–** Dans le même esprit, nettoyez de temps en temps vos galeries des photos devenues inutiles  
-**–** Les membres de FreeLUG disposent aussi d’un service de stockage de photos sur FreeLUG.
+
+* Prenez soin de limiter la taille de vos photos (800 pixels de large, quelques dizaines de Ko) si possible. Le service est gratuit, il ne faut pas abuser de l’espace disque et faciliter la consultation de vos photos.
+* Dans le même esprit, nettoyez de temps en temps vos galeries des photos devenues inutiles
+* Les membres de FreeLUG disposent aussi d’un service de stockage de photos sur FreeLUG.
 
 ## Comment télécharger encore plus de photos ?
 

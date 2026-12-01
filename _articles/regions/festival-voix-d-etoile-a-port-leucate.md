@@ -93,5 +93,5 @@ Nous tenons à remercier tous les participants et en particulier la programmatri
 
 Pour conclure : Vivement l’édition 2010 !!!!!
 
-**–** [Galerie de Pierrick](/galeries/4977d3f3f36269b7caba2a71/)  
-**–** [Galerie de Jean-Yves](/galeries/5b74ea6765b0be164b57e6f0/)
+* [Galerie de Pierrick](/galeries/4977d3f3f36269b7caba2a71/)
+* [Galerie de Jean-Yves](/galeries/5b74ea6765b0be164b57e6f0/)

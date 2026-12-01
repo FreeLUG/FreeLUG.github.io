@@ -15,33 +15,37 @@ CR de la réunion du CA du 4 Décembre 2006
 ## Ordre du jour
 
 _Ordre du jour :_  
-**–** Préparation Assemblée Générale 2007  
-**–** Achat de sacs congélation pour emballer le vrac qui sera remis aux adhérents  
-**–** Budget pour l’achat de nappes ignifugées  
-**–** Demande d’accord de participation à l’exposition de Pithiviers les 10 et 11 Mars 2007  
-**–** Demande d’accord de participation à une exposition à Quissac les 26 et 27 Mai 2007  
-**–** Proposition de la FFMF pour organiser avec eux en Juin un stage LEGO pour de jeunes ferrovipathes  
-**–** Demande de sponsoring auprès de LEGO pour le Salon de la Maquette  
-**–** Fanabriques 2007  
-**–** Musée de l’Air et de l’Espace
+
+* Préparation Assemblée Générale 2007
+* Achat de sacs congélation pour emballer le vrac qui sera remis aux adhérents
+* Budget pour l’achat de nappes ignifugées
+* Demande d’accord de participation à l’exposition de Pithiviers les 10 et 11 Mars 2007
+* Demande d’accord de participation à une exposition à Quissac les 26 et 27 Mai 2007
+* Proposition de la FFMF pour organiser avec eux en Juin un stage LEGO pour de jeunes ferrovipathes
+* Demande de sponsoring auprès de LEGO pour le Salon de la Maquette
+* Fanabriques 2007
+* Musée de l’Air et de l’Espace
 
 _Présents (7) :_  
-**–** Erik Amzallag  
-**–** Emmanuel Bonnard  
-**–** Pascal Brugier  
-**–** Gaël Frazier  
-**–** Eric Letang  
-**–** Didier Malon  
-**–** Philippe Label
+
+* Erik Amzallag
+* Emmanuel Bonnard
+* Pascal Brugier
+* Gaël Frazier
+* Eric Letang
+* Didier Malon
+* Philippe Label
 
 _Excusés (2) :_  
-**–** Jean-Louis Bergamo  
-**–** Nicolas Huyard
+
+* Jean-Louis Bergamo
+* Nicolas Huyard
 
 _Absents (3) :_  
-**–** Yann Laurent  
-**–** Marc Schickelé  
-**–** Pascal Bréard
+
+* Yann Laurent
+* Marc Schickelé
+* Pascal Bréard
 
 _Début de séance : 20h10_
 

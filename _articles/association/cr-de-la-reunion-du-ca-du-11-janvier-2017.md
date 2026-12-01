@@ -17,26 +17,28 @@ CR de la réunion du CA du 11 Janvier 2017
 _Début de séance : 20h30_
 
 _Présents (10) :_  
-**–** Erik Amzallag  
-**–** Antoine Clément-Larosière  
-**–** Arnaud Gindre  
-**–** Daniela Drost  
-**–** Sébastien Hamon  
-**–** Philippe Label  
-**–** Pierre Laurenge  
-**–** Jérôme Teissier  
-**–** Xavier Viallefont  
-**–** Yannick Vignat
+
+* Erik Amzallag
+* Antoine Clément-Larosière
+* Arnaud Gindre
+* Daniela Drost
+* Sébastien Hamon
+* Philippe Label
+* Pierre Laurenge
+* Jérôme Teissier
+* Xavier Viallefont
+* Yannick Vignat
 
 _Excusés (2) :_  
-**–** Pierre Charles  
-**–** Richard Lemeiter
+
+* Pierre Charles
+* Richard Lemeiter
 
 _Ordre du jour :_
 
-**–** Expositions  
-**–** Reconduction FAA  
-**–** Point Briqu’Event
+* Expositions
+* Reconduction FAA
+* Point Briqu’Event
 
 -   BC Villeurbanne
 -   BE Montdidier
@@ -44,15 +46,15 @@ _Ordre du jour :_
 -   BE Veneux les Sablons
 -   BE Toulouse
 
-**–** Histoire en briques / devenir des œuvres  
-**–** REF 2017  
-**–** CoR
+* Histoire en briques / devenir des œuvres
+* REF 2017
+* CoR
 
 -   Souhait des CoR déjà en place
 -   Demande d’information pour un CoR Toulousain
 
-**–** Préparation AG  
-**–** Point adhérent
+* Préparation AG
+* Point adhérent
 
 ## Expositions
 
@@ -64,15 +66,15 @@ L’organisation des concours regroupe quelques adhérents qui choisissent les t
 
 ## Point Briqu’Event
 
-**–** Briqu’Convention Villeurbanne, les préparatifs continuent sans problème, pour l’édition 2017.
+* Briqu’Convention Villeurbanne, les préparatifs continuent sans problème, pour l’édition 2017.
 
-**–** Briqu’Expo Montdidier, l’édition 2017 est en préparation. Les organisateurs réfléchissent pour la date à présenter sur le planning de location de la salle.
+* Briqu’Expo Montdidier, l’édition 2017 est en préparation. Les organisateurs réfléchissent pour la date à présenter sur le planning de location de la salle.
 
-**–** Briqu’Expo Lyon, les préparatifs avancent avec une équipe bien dynamique et motivée. FreeLUG a réglé la cotisation d’assurance pour l’exposition.
+* Briqu’Expo Lyon, les préparatifs avancent avec une équipe bien dynamique et motivée. FreeLUG a réglé la cotisation d’assurance pour l’exposition.
 
-**–** Briqu’Expo Veneux les Sablons, l’organisation met en place le système de recrutement des exposants.
+* Briqu’Expo Veneux les Sablons, l’organisation met en place le système de recrutement des exposants.
 
-**–** Briqu’Event Toulouse, nouvel événement dans le planning des Briqu’Events FreeLUG. Les organisateurs travaillent pour l’instant sur le type d’événement à proposer Briqu’Expo ou Briqu’Convention.
+* Briqu’Event Toulouse, nouvel événement dans le planning des Briqu’Events FreeLUG. Les organisateurs travaillent pour l’instant sur le type d’événement à proposer Briqu’Expo ou Briqu’Convention.
 
 ## Histoire en briques / devenir des œuvres
 
@@ -84,8 +86,8 @@ Nous sommes en discussion avec Simon P sur les modalités d’accueil de la mair
 
 ## CoR
 
-**–** Souhait des CoR déjà en place, nous n’avons pas reçu de demande précise pour l’année qui vient de s’écouler. Seul "Voldecor" a fait quelques dépenses.  
-**–** Demande d’information pour un CoR Toulousain. Les membres de la région de Toulouse nous ont demandé des informations pour la création d’un nouveau CoR, l’étude est en cours.
+* Souhait des CoR déjà en place, nous n’avons pas reçu de demande précise pour l’année qui vient de s’écouler. Seul "Voldecor" a fait quelques dépenses.
+* Demande d’information pour un CoR Toulousain. Les membres de la région de Toulouse nous ont demandé des informations pour la création d’un nouveau CoR, l’étude est en cours.
 
 ## Préparation AG
 

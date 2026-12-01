@@ -40,7 +40,7 @@ Elles sont une petite centaine :
 
 ![](/media/archive/2017/cd8ffc0d4541b96c631bf0a1.webp)
 
-**–** des plaques 2x8 et 8x8 ainsi que de nombreuses briques 2x2. Elles servent à créer des supports et plateformes permettant le maintien des plaques cartonnées entre elles par l’intermédiaire des encoches.
+* des plaques 2x8 et 8x8 ainsi que de nombreuses briques 2x2. Elles servent à créer des supports et plateformes permettant le maintien des plaques cartonnées entre elles par l’intermédiaire des encoches.
 
 ![](/media/archive/2017/becfc17f631cffaa19eed921.webp)
 
@@ -48,7 +48,7 @@ Combinées avec des briques pentues et des petites plaques trapèzes, elles perm
 
 ![](/media/archive/2017/a475afbf21fe04b0dfe7af9b.webp)
 
-**–** des pièces variées permettant de construire de petites créations pour habiller le décor : feu tricolore, boîte à lettre, barrières, plots, lampadaire, parasol...
+* des pièces variées permettant de construire de petites créations pour habiller le décor : feu tricolore, boîte à lettre, barrières, plots, lampadaire, parasol...
 
 ![](/media/archive/2017/5ec583076fa38e3d2795907b.webp)
 

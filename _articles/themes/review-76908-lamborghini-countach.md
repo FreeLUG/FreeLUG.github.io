@@ -19,11 +19,12 @@ Notre firme de briques de construction danoise nous propose un modèle entièrem
 La Lamborghini Countach est je pense un des modèles le plus connu de la marque. Sa coupe anguleuse et douce à la fois a marqué son temps. On la reconnait même après quelques lifting.
 
 Les informations principales :  
-**–** Année de sortie 2022 ;  
-**–** Prix 19,99 €, sur le Shop, à l’heure où j’écris cet article ;  
-**–** 2 sachets numérotés ;  
-**–** 257 pièces et une minifig ;  
-**–** Temps de montage environ 1h.
+
+* Année de sortie 2022 ;
+* Prix 19,99 €, sur le Shop, à l’heure où j’écris cet article ;
+* 2 sachets numérotés ;
+* 257 pièces et une minifig ;
+* Temps de montage environ 1h.
 
 **La boite et son contenu**
 

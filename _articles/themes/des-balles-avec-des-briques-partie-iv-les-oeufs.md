@@ -61,12 +61,12 @@ Les classeurs (OpenOffice et Excel) ci-après contiennent les feuilles de calcul
 
 Notez bien que le cercle est un cas particulier d’ellipse pour lequel les deux axes ont la même dimension.
 
-[![](/media/archive/2012/a2154a8921cffe95fc3bd958.svg)](https://www.freelug.org/IMG/ods/DomeCreatorEllipse.ods "OpenDocument Spreadsheet - 55 kio")
+[![](/media/archive/2012/a2154a8921cffe95fc3bd958.svg)](/media/archive/documents/b888fb58c3ebcbff3ec36099.ods "OpenDocument Spreadsheet - 55 kio")
 
-[![](/media/archive/2012/e5b5e142e24fa16fe6ca2ffd.svg)](https://www.freelug.org/IMG/xls/DomeCreatorEllipse.xls "Excel - 634 kio")
+[![](/media/archive/2012/e5b5e142e24fa16fe6ca2ffd.svg)](/media/archive/documents/7e89130565490898e66c703d.xls "Excel - 634 kio")
 
 * * *
 
-**–** [Des balles avec des briques. Partie I : les dômes](/articles/des-balles-avec-des-briques-partie-i-les-domes/)  
-**–** [Des balles avec des briques. Partie II : la sphère](/articles/des-balles-avec-des-briques-partie-ii-la-sphere/)  
-**–** [Des balles avec des briques. Partie III : les fruits.](/articles/des-balles-avec-des-briques-partie-iii-les-fruits/)
+* [Des balles avec des briques. Partie I : les dômes](/articles/des-balles-avec-des-briques-partie-i-les-domes/)
+* [Des balles avec des briques. Partie II : la sphère](/articles/des-balles-avec-des-briques-partie-ii-la-sphere/)
+* [Des balles avec des briques. Partie III : les fruits.](/articles/des-balles-avec-des-briques-partie-iii-les-fruits/)

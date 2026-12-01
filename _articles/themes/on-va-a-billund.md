@@ -26,11 +26,12 @@ Et comme une equipe de chevaliers se bats pour une Dame, Lady Annie Hurbain vien
 **Et en face y’a qui ?**
 
 Les equipes suivantes sont egalement inscrites :  
-**–** Steve Hassenplug (USA)  
-**–** Mario Ferrari (IT)  
-**–** David Rodrigues (Ecole esiea FR)  
-**–** David Schilling (?)  
-**–** Equipe Danoise
+
+* Steve Hassenplug (USA)
+* Mario Ferrari (IT)
+* David Rodrigues (Ecole esiea FR)
+* David Schilling (?)
+* Equipe Danoise
 
 Soit 6 equipes au total.
 

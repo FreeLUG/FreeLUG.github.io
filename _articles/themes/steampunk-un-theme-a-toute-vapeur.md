@@ -61,14 +61,16 @@ Le Steampunk trouve son inspiration dans de nombreux domaines, comme les romans 
 ## Webographie
 
 Voici une petite liste de liens se rapportant au sujet :  
-**–** [Wikipedia:Steampunk](http://fr.wikipedia.org/wiki/Steampunk)  
-**–** [Brickwiki:Steampunk](http://brickwiki.org/index.php?title=Steampunk)  
-**–** [BrikJournal 3 (Winter 2005, page 32)](http://www.brickjournal.com/)
+
+* [Wikipedia:Steampunk](http://fr.wikipedia.org/wiki/Steampunk)
+* [Brickwiki:Steampunk](http://brickwiki.org/index.php?title=Steampunk)
+* [BrikJournal 3 (Winter 2005, page 32)](http://www.brickjournal.com/)
 
 Toutes les images sont issues de [galeries Brickshelf, accessibles avec une recherche sur le mot-clé Steampunk](http://www.brickshelf.com/cgi-bin/search.cgi?q=steampunk&stype=dfic).  
-**–** [http://www.brickshelf.com/cgi-bin/g...](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=187584)  
-**–** [http://www.brickshelf.com/cgi-bin/g...](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=324261)  
-**–** [http://www.brickshelf.com/cgi-bin/g...](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=299268)  
-**–** [http://www.brickshelf.com/cgi-bin/g...](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=254046)  
-**–** [http://www.brickshelf.com/cgi-bin/g...](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=257047)  
-**–** [http://reasonablyclever.com/lego/fa...](http://reasonablyclever.com/lego/falcon/3.html)
+
+* [http://www.brickshelf.com/cgi-bin/g...](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=187584)
+* [http://www.brickshelf.com/cgi-bin/g...](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=324261)
+* [http://www.brickshelf.com/cgi-bin/g...](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=299268)
+* [http://www.brickshelf.com/cgi-bin/g...](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=254046)
+* [http://www.brickshelf.com/cgi-bin/g...](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=257047)
+* [http://reasonablyclever.com/lego/fa...](http://reasonablyclever.com/lego/falcon/3.html)

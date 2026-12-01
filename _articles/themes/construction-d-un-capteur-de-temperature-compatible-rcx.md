@@ -21,7 +21,7 @@ Le capteur de température LEGO® est à la fois très cher et très difficile �
 
 Ce genre de capteur est habituellement construit à partir d’une résistance spéciale dont la valeur décroit avec l’augmentation de température ("CTN", résistance à coefficient de température négatif). Restait à déterminer la valeur de base de cette résistance ainsi que son coefficient de variation en fonction de la température. Une visite sur le site de [Michael Gasperi](http://www.plazaearth.com/usr/gasperi/temp.htm) m’a appris que la résistance du capteur LEGO est de 12KOhm à 25°. Mais, fait-il observer, cette valeur est peu courante et il est probable qu’il s’agisse d’une CTN de 10KOhm mise en série avec une résistance fixe de 2.2KOhm. Il suggère également un coefficient de variation élevé, de l’ordre de 4000K.
 
-J’ai donc acheté deux modèles de CTN chez [Radiospares](https://www.radiospares.fr/), une [BC-Components 2322-640-63103](http://www.freelug.org/IMG/pdf/ThBC.pdf) (ref. Radiospares 176-7782) et une [Murata NTSA0XV103FE1B0](http://www.freelug.org/IMG/pdf/ctn-murata.pdf) (ref. Radiospares 164-6269). Après leur avoir ajouté une résistance de 2.2KOhm en série, j’ai relevé les températures affichées par le RCX en fonction de la température réelle, mesurée à l’aide d’un thermomètre à thermocouple.
+J’ai donc acheté deux modèles de CTN chez [Radiospares](https://www.radiospares.fr/), une [BC-Components 2322-640-63103](/media/archive/documents/53f2fb0befba1f63e2dd71f8.pdf) (ref. Radiospares 176-7782) et une [Murata NTSA0XV103FE1B0](/media/archive/documents/0d584384b593f149e68e1155.pdf) (ref. Radiospares 164-6269). Après leur avoir ajouté une résistance de 2.2KOhm en série, j’ai relevé les températures affichées par le RCX en fonction de la température réelle, mesurée à l’aide d’un thermomètre à thermocouple.
 
 ![](/media/archive/2003/7203954a8df55afe7d9df7e7.webp)
 
@@ -29,7 +29,7 @@ Bingo ! à moins de 1°C près sauf en limites extrêmes (le RCX n’affiche la
 
 ![](/media/archive/2003/d436c5ea035cbffc13c6523a.gif)
 
-J’ai ensuite trouvé dans le document de Kekoa Proudfoot ["RCX internals"](http://graphics.stanford.edu/~kekoa/rcx/) la [section de programme](http://www.freelug.org/IMG/txt/convtemp.txt) utilisé dans le RCX pour convertir en température la valeur brute retournée par le capteur. En effectuant ce calcul à partir des valeurs fournies dans les documentations des CTN BC et Murata, j’ai obtenu un excellent accord.
+J’ai ensuite trouvé dans le document de Kekoa Proudfoot ["RCX internals"](http://graphics.stanford.edu/~kekoa/rcx/) la [section de programme](/media/archive/documents/9fcbf009517e2d921c48be11.txt) utilisé dans le RCX pour convertir en température la valeur brute retournée par le capteur. En effectuant ce calcul à partir des valeurs fournies dans les documentations des CTN BC et Murata, j’ai obtenu un excellent accord.
 
 ![](/media/archive/2003/8c29fa3e60dd655557b4340e.gif)
 
@@ -42,24 +42,26 @@ La théorie et l’expérimentation valident donc le choix des composants...
 Il ne reste plus qu’à construire le capteur, voici comment j’ai procédé (mais bien sûr d’autres méthodes éventuellement plus simples peuvent être utilisées !)
 
 Matériel nécessaire :  
-**–** Brique 2x4  
-**–** Plaque 2x4  
-**–** 1/2 câble LEGO  
-**–** CTN, j’ai utilisé la Murata plus petite  
-**–** désistance de 2.2KOhm  
-**–** deux morceaux de tube de laiton de 4mm (quincaillerie), un de 1cm et un de 4cm  
-**–** un morceau de gaine thermorétractable assez gros pour s’adapter à l’extérieur du tube  
-**–** du fil de câblage fin, de la soudure, de la gaine fine pour isoler les fils  
-**–** de la colle epoxy rapide (Araldite) et cyanoacrylique (Super-Glue)
+
+* Brique 2x4
+* Plaque 2x4
+* 1/2 câble LEGO
+* CTN, j’ai utilisé la Murata plus petite
+* désistance de 2.2KOhm
+* deux morceaux de tube de laiton de 4mm (quincaillerie), un de 1cm et un de 4cm
+* un morceau de gaine thermorétractable assez gros pour s’adapter à l’extérieur du tube
+* du fil de câblage fin, de la soudure, de la gaine fine pour isoler les fils
+* de la colle epoxy rapide (Araldite) et cyanoacrylique (Super-Glue)
 
 ![](/media/archive/2003/735668bfe2f188633ca84acc.webp)
 
 Outillage :  
-**–** Perceuse sur colonne  
-**–** forêt de 4 mm  
-**–** fraise de 8 mm  
-**–** petite lime carrée  
-**–** et bien sûr, fer à souder, pinces coupantes...
+
+* Perceuse sur colonne
+* forêt de 4 mm
+* fraise de 8 mm
+* petite lime carrée
+* et bien sûr, fer à souder, pinces coupantes...
 
 * * *
 
@@ -100,14 +102,14 @@ Philo
 
 **Annexes**
 
-[![](/media/archive/2003/3e760d4a4240eed322729c52.svg)](https://www.freelug.org/IMG/txt/convtemp.txt "Texte - 1 kio")
+[![](/media/archive/2003/3e760d4a4240eed322729c52.svg)](/media/archive/documents/9fcbf009517e2d921c48be11.txt "Texte - 1 kio")
 
 **Code de la conversion de température du RCX**
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/ThBC.pdf "PDF - 155.7 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/53f2fb0befba1f63e2dd71f8.pdf "PDF - 155.7 kio")
 
 **Documentation de la Thermistance BC-Components**
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/ctn-murata.pdf "PDF - 64.5 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/0d584384b593f149e68e1155.pdf "PDF - 64.5 kio")
 
 **Documentation de la Thermistance Murata**

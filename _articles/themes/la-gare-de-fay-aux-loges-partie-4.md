@@ -13,9 +13,10 @@ source_url: "https://www.freelug.org/spip.php?article1193"
 Dans cette dernière partie, description du fonctionnement des signaux mécaniques.
 
 Suite et fin des articles sur la Gare de Fay aux Loges :  
-**–** [Article 1, l’abri de quai](/articles/la-gare-de-fay-aux-loges-partie-1/)  
-**–** [Article 2, le bâtiment](/articles/la-gare-de-fay-aux-loges-partie-2/)  
-**–** [Article 3, accessoires de la petite gare](/articles/la-gare-de-fay-aux-loges-partie-3/)
+
+* [Article 1, l’abri de quai](/articles/la-gare-de-fay-aux-loges-partie-1/)
+* [Article 2, le bâtiment](/articles/la-gare-de-fay-aux-loges-partie-2/)
+* [Article 3, accessoires de la petite gare](/articles/la-gare-de-fay-aux-loges-partie-3/)
 
 La gare de Fay aux Loges, en plus d’être pour moi une gare rurale mythique, à cause de la maquette d’Alain Pras, voir l’article 1, a été la base de mon installation de signaux mécaniques.
 
@@ -59,7 +60,7 @@ La notice fournie à cet article est celle du double signal implanté à un peu 
 
 Notice de construction du signal avec MLCad
 
-[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/Signal.zip "Zip - 3.4 kio")
+[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](/media/archive/documents/767daf575366908a43728761.zip "Zip - 3.4 kio")
 
 **Montage du signal**
 
@@ -69,6 +70,6 @@ Merci à vous pour le suivi de ces quatre articles, bien étalés dans le temps 
 
 ## Galerie photos
 
-**–** [La gare en briques LEGO](/galeries/6b21a266673d371935608558/),  
-**–** [Fay aux Loges](http://fr.wikipedia.org/wiki/Fay-aux-Loges),  
-**–** [Les signaux mécaniques français](http://www.carreweb.fr/european-railway-signalling-server/stfr/smfr_fr.html).
+* [La gare en briques LEGO](/galeries/6b21a266673d371935608558/),
+* [Fay aux Loges](http://fr.wikipedia.org/wiki/Fay-aux-Loges),
+* [Les signaux mécaniques français](http://www.carreweb.fr/european-railway-signalling-server/stfr/smfr_fr.html).

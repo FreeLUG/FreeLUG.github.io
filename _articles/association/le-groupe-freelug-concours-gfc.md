@@ -30,11 +30,11 @@ C’est également un moyen de faire découvrir ses créations, son univers, ses
 
 ## Les règles du GFC :
 
-**–** Le GFC est composé de 6 membres au maximum, tous majeurs  
-**–** Le GFC s’impose une mixité des genres, et donc il ne peut y avoir plus de 5 membre de même « sexe »  
-**–** Le GFC ne peut contenir qu’un membre du CA  
-**–** La/le responsable du GFC ne peut être membre du CA (sauf si aucun membre hors CA ne veut en prendre la responsabilité)  
-**–** Les membres du GFC peuvent participer aux concours créatifs, sous réserve de ne pas faire partie du jury
+* Le GFC est composé de 6 membres au maximum, tous majeurs
+* Le GFC s’impose une mixité des genres, et donc il ne peut y avoir plus de 5 membre de même « sexe »
+* Le GFC ne peut contenir qu’un membre du CA
+* La/le responsable du GFC ne peut être membre du CA (sauf si aucun membre hors CA ne veut en prendre la responsabilité)
+* Les membres du GFC peuvent participer aux concours créatifs, sous réserve de ne pas faire partie du jury
 
 ## Le système de vote du GFC :
 
@@ -55,10 +55,11 @@ Pour les tirages au sort, nous attribuerons à chaque participant restant (qui n
 
 Les lots ne seront pas envoyés (sauf cas vraiment très exceptionnel).  
 Plusieurs façon pour les récupérer :  
-**–** Lors d’une rencontre FreeLUG en prévenant à l’avance : AG, exposition, etc. ;  
-**–** Lors de la récupération du LugBulk ;  
-**–** Par l’intermédiaire des responsables des CoR si vous êtes membres d’un CoR ;  
-**–** etc.
+
+* Lors d’une rencontre FreeLUG en prévenant à l’avance : AG, exposition, etc. ;
+* Lors de la récupération du LugBulk ;
+* Par l’intermédiaire des responsables des CoR si vous êtes membres d’un CoR ;
+* etc.
 
 * * *
 

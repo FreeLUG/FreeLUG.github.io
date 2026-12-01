@@ -17,33 +17,35 @@ CR de la réunion du CA du 11 mai 2016
 _Début de séance : 20h45_
 
 _Présents (10) :_  
-**–** Erik Amzallag  
-**–** Pierre Charles  
-**–** Antoine Clément-Larosière  
-**–** Arnaud Gindre  
-**–** Daniela Drost  
-**–** Sébastien Hamon  
-**–** Philippe Label  
-**–** Richard Lemeiter nous rejoint a 21h (après le 1er vote)  
-**–** Xavier Viallefont  
-**–** Yannick Vignat
+
+* Erik Amzallag
+* Pierre Charles
+* Antoine Clément-Larosière
+* Arnaud Gindre
+* Daniela Drost
+* Sébastien Hamon
+* Philippe Label
+* Richard Lemeiter nous rejoint a 21h (après le 1er vote)
+* Xavier Viallefont
+* Yannick Vignat
 
 _Excusés (2) :_  
-**–** Pierre Laurenge  
-**–** Jérôme Teissier
+
+* Pierre Laurenge
+* Jérôme Teissier
 
 _Absents (0) :_
 
 _Ordre du jour :_
 
-**–** Exposition animation validées  
-**–** FreeLUG 2.0 ;  
-**–** Versailles ;  
-**–** Point Briqu’Events ;  
-**–** Point REF  
-**–** Point du stock de l’association ;  
-**–** Défraiement expositions non organisées par FreeLUG ;  
-**–** Point membres.
+* Exposition animation validées
+* FreeLUG 2.0 ;
+* Versailles ;
+* Point Briqu’Events ;
+* Point REF
+* Point du stock de l’association ;
+* Défraiement expositions non organisées par FreeLUG ;
+* Point membres.
 
 ## Expositions
 
@@ -51,7 +53,7 @@ L’association FreeLUG a été invitée par l’intermédiaire de Yann Laurent 
 
 Pour rappel, la participation de FreeLUG aux expositions suivantes avait été validée par le CA avant la réunion :
 
-**–** Salon du Vampire les 17 et 18 Septembre 2016 à la maison Ravier dans le 7ème arrondissement de Lyon.
+* Salon du Vampire les 17 et 18 Septembre 2016 à la maison Ravier dans le 7ème arrondissement de Lyon.
 
 Enfin, des discussions sont en cours avec le Maire adjoint de Cabourg pour une éventuelle exposition en Février 2017. La date de la prochaine AG n’étant pas fixée à ce jour, il faudra s’assurer que les deux événements ne tombent pas le même week-end.
 
@@ -68,24 +70,24 @@ Un accord avec la Mairie devrait être rapidement trouvé.
 
 ## Briqu’Events
 
-**–** BC Villeurbanne
+* BC Villeurbanne
 
 Nous sommes en attente du bilan financier en cours de finalisation.
 
-**–** BE Combrailles
+* BE Combrailles
 
 La clôture comptable de l’événement est à 70%. L’organisation est en attente de factures provenant des fournisseurs.
 
-**–** BE Montdidier
+* BE Montdidier
 
 Nous sommes en attente d’informations de Christophe.  
 A un mois de l’événement, une dizaine d’exposants sont inscrits sur le Wiki, la communication a commencé et le partenariat avec PicWic reconduit.
 
-**–** BE Veneux-les-Sablons
+* BE Veneux-les-Sablons
 
 Le Wiki va être initié. Une trentaine d’exposants sont déjà intéressés pour participer à l’événement. Il risque cette année encore d’y avoir plus de demandes que de places.
 
-**–** BE Lomme
+* BE Lomme
 
 L’organisation a reçu les premiers flyers ce jour et la distribution va commencer ce week-end sur l’exposition de Ch’tiLUG.  
 La convention est en cours de rédaction.  
@@ -93,7 +95,7 @@ Le Wiki a été créé ainsi qu’une page internet dédiée.
 Le plan de la salle est finalisé, et le budget prévisionnel devrait être fait à la prochaine réunion.  
 Il reste à créer une page Facebook et a écrire les articles sur le site de FreeLUG pour faire apparaître l’événement dans le calendrier.
 
-**–** BE Toulouse
+* BE Toulouse
 
 Denis Havart travaille sur le dossier de communication et recherche toujours une salle pour accueillir l’événement.
 

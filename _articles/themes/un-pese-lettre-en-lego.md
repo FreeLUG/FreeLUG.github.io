@@ -67,13 +67,13 @@ En première approximation, un "tenon" de brique Technic pèse donc environ 0.35
 
 ## Précision
 
-**–** une enveloppe nue a été pesée équivalente à une brique Technic 1x14, soit 4.9g. Le poids de l’enveloppe sur la balance de laboratoire : 4.5g. C’est une erreur faible en valeur absolue (0.4g) mais forte en valeur relative (10%). Toutefois, ce poids est en dessous de la valeur cible minimum (20g).
+* une enveloppe nue a été pesée équivalente à une brique Technic 1x14, soit 4.9g. Le poids de l’enveloppe sur la balance de laboratoire : 4.5g. C’est une erreur faible en valeur absolue (0.4g) mais forte en valeur relative (10%). Toutefois, ce poids est en dessous de la valeur cible minimum (20g).
 
-**–** un gâteau (que j’ai mangé après l’avoir pesé - 30g), a été pesé équivalent à 2x16 + 3x14 + 1x 12 = 30,3g. Une erreur de 1% seulement !
+* un gâteau (que j’ai mangé après l’avoir pesé - 30g), a été pesé équivalent à 2x16 + 3x14 + 1x 12 = 30,3g. Une erreur de 1% seulement !
 
-**–** Un objet de 70g a été évalué à 72.1g. (3% d’erreur)
+* Un objet de 70g a été évalué à 72.1g. (3% d’erreur)
 
-**–** Un colis de 183g a été évalué à 175g. (environ 4.5% d’erreur)
+* Un colis de 183g a été évalué à 175g. (environ 4.5% d’erreur)
 
 Je n’ai donc pour le moment pas beaucoup de recul sur la précision de mon pèse-lettre mais les premiers éléments, avec des erreurs inférieures à 5%, sont très encourageants.
 

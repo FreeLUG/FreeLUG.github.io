@@ -15,14 +15,15 @@ CR de la réunion du bureau du 04 janvier 2022
 _Début de séance : 20h50_
 
 _Présents (8) :_  
-**–** Erik Amzallag  
-**–** Chrystelle Aubin-Maquet  
-**–** Olivier Barbier  
-**–** Emmanuel Bonnard  
-**–** Pierre Charles  
-**–** Xavier Claudel  
-**–** Sébastien HAMON  
-**–** Richard Lemeiter
+
+* Erik Amzallag
+* Chrystelle Aubin-Maquet
+* Olivier Barbier
+* Emmanuel Bonnard
+* Pierre Charles
+* Xavier Claudel
+* Sébastien HAMON
+* Richard Lemeiter
 
 _Excusés (0) :_
 
@@ -30,12 +31,12 @@ _Absents (0) :_
 
 _Ordre du jour :_
 
-**–** Expos : point sur les préparations d’expositions/animations en cours  
-**–** Point sur les Briqu’Expo  
-**–** Assemblée Générale  
-**–** REF  
-**–** Point compta  
-**–** Questions diverses
+* Expos : point sur les préparations d’expositions/animations en cours
+* Point sur les Briqu’Expo
+* Assemblée Générale
+* REF
+* Point compta
+* Questions diverses
 
 ## Expos point sur les préparations d’expositions/animations en cours
 

@@ -22,8 +22,9 @@ Nous serons une quinzaine de participants provenant bien sûr de Rhône-Alpes, m
 La taille de notre table d’exposition sera assez grande (30m), d’où l’implantation d’une ligne grande vitesse pour le TGV. Il semble que l’année 2007 soit une année des records de vitesse en matière de TGV... Affaire à suivre !!!
 
 Les horaires d’ouverture sont :  
-**–** Samedi 20 octobre : 13h - 19h  
-**–** Dimanche 21 octobre : 9h - 18h
+
+* Samedi 20 octobre : 13h - 19h
+* Dimanche 21 octobre : 9h - 18h
 
 Pour toutes informations complémentaire, il existe une [page wiki](http://wiki.ipsyn.net/tiki-index.php?page=Salon+du+Jouet+-+Lyon2007)
 

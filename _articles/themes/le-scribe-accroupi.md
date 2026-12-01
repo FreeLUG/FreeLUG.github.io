@@ -45,7 +45,7 @@ Voici enfin le modèle "en vrai", placé dans son écrin respectant très largem
 
 Vous retrouverez la notice détaillée complète ci-dessous sous forme d’un fichier pdf. Je suis d’autant plus content de la partager qu’elle a déjà inspiré un autre constructeur pour la création d’un bouddha.
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/ScribeAccroupi.pdf "PDF - 2.9 Mio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/a5c1158e105bfbb6a597f724.pdf "PDF - 2.9 Mio")
 
 **Scribe Accroupi**
 

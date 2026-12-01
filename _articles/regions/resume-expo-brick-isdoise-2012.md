@@ -19,13 +19,14 @@ En fin d’après-midi, il y a eu 2 personnes de FreeLUG qui sont passées me vo
 ![](/media/archive/2012/833d602953441d1409ae94b4.webp)
 
 **Remerciements :**  
-**–** Au CA de FreeLUG, pour la banderole LEGO et d’avoir accepté la mise en avant de l’association FreeLUG.  
-**–** Au comité des fêtes de Isdes, pour nous autoriser d’exposer et nous trouver une salle.  
-**–** A la famille Goberville d’Orléans, de nous avoir mis a notre disposition du matériel (rails de train, plaques de base, transfos de train...).  
-**–** Au JouéClub de Gien pour nous avoir fourni une affiche JouéClub et de s’être mis en contact avec LEGO FRANCE.  
-**–** A LEGO FRANCE, pour nous avoir fourni catalogues, cadeaux pour les enfants...  
-**–** A Philippe Label et Sébastien Hamon, de m’avoir aidé et soutenu à ma charge pénible et déprimante de tout ranger dans les cartons.  
-**–** A mon père Vincent Kurys, d’avoir voulu rentrer dans l’association FreeLUG, pour pouvoir m’aider dans mes expositions.
+
+* Au CA de FreeLUG, pour la banderole LEGO et d’avoir accepté la mise en avant de l’association FreeLUG.
+* Au comité des fêtes de Isdes, pour nous autoriser d’exposer et nous trouver une salle.
+* A la famille Goberville d’Orléans, de nous avoir mis a notre disposition du matériel (rails de train, plaques de base, transfos de train...).
+* Au JouéClub de Gien pour nous avoir fourni une affiche JouéClub et de s’être mis en contact avec LEGO FRANCE.
+* A LEGO FRANCE, pour nous avoir fourni catalogues, cadeaux pour les enfants...
+* A Philippe Label et Sébastien Hamon, de m’avoir aidé et soutenu à ma charge pénible et déprimante de tout ranger dans les cartons.
+* A mon père Vincent Kurys, d’avoir voulu rentrer dans l’association FreeLUG, pour pouvoir m’aider dans mes expositions.
 
 Merci à tous les visiteurs.
 

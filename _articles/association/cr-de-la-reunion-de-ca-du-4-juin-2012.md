@@ -17,34 +17,36 @@ CR de la réunion des 4 et 11 juin 2012
 _Début de séance : le 4 Juin à 20h30_
 
 _Présents (10) :_  
-**–** Erik Amzallag  
-**–** Emmanuel Bonnard  
-**–** Sébastien Hamon  
-**–** Daniela Drost  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Jérémy Roblin  
-**–** Jérôme Teissier  
-**–** Xavier Viallefont  
-**–** Jean-Claude Petit
+
+* Erik Amzallag
+* Emmanuel Bonnard
+* Sébastien Hamon
+* Daniela Drost
+* Pierre Laurenge
+* Richard Lemeiter
+* Jérémy Roblin
+* Jérôme Teissier
+* Xavier Viallefont
+* Jean-Claude Petit
 
 _Excusés (2) :_  
-**–** Pierre Charles  
-**–** Philippe Label
+
+* Pierre Charles
+* Philippe Label
 
 _Ordre du jour :_
 
-**–** Expositions  
-**–** Bilan Briqu’Expo Parigné l’Évêque 2012  
-**–** Briqu’Expo Veneux-les-Sablons 2012, point d’avancement.  
-**–** Bénéfices des Briqu’Expo, répartition, réflexion.  
-**–** Point sur la REF 2012.
+* Expositions
+* Bilan Briqu’Expo Parigné l’Évêque 2012
+* Briqu’Expo Veneux-les-Sablons 2012, point d’avancement.
+* Bénéfices des Briqu’Expo, répartition, réflexion.
+* Point sur la REF 2012.
 
 ## Expositions
 
-**–** Fête du train dans la ville de Miramas (13) le 13 octobre 2012  
-**–** Animation à l’école de Saint Mars-sous-Ballon (72) le 29/05/2012  
-**–** Animation/Exposition à la ludothèque de Lannion (22)
+* Fête du train dans la ville de Miramas (13) le 13 octobre 2012
+* Animation à l’école de Saint Mars-sous-Ballon (72) le 29/05/2012
+* Animation/Exposition à la ludothèque de Lannion (22)
 
 ## Bilan Briqu’Expo Parigné l’Évêque
 
@@ -75,32 +77,35 @@ _Fin de séance : 22h00_
 _Début de la séance du 11 Juin : 20h30_
 
 _Présents (10) :_  
-**–** Erik Amzallag  
-**–** Pierre Charles  
-**–** Sébastien Hamon  
-**–** Daniela Drost  
-**–** Philippe Label  
-**–** Pierre Laurenge  
-**–** Jérémy Roblin  
-**–** Jérôme Teissier  
-**–** Xavier Viallefont  
-**–** Jean-Claude Petit
+
+* Erik Amzallag
+* Pierre Charles
+* Sébastien Hamon
+* Daniela Drost
+* Philippe Label
+* Pierre Laurenge
+* Jérémy Roblin
+* Jérôme Teissier
+* Xavier Viallefont
+* Jean-Claude Petit
 
 _Excusés (1) :_  
-**–** Richard Lemeiter
+
+* Richard Lemeiter
 
 _Absent (1) :_  
-**–** Emmanuel Bonnard
+
+* Emmanuel Bonnard
 
 _Ordre du jour :_
 
-**–** Commandes groupées : Commandes des boîtes, point livraison ; Minifig série 7 ; Point Bulk.  
-**–** Gestion du prêt de matériel.  
-**–** Prêt de matériel pour le mondial.  
-**–** Création d’une liste débat.  
-**–** Comptabilité.  
-**–** Assurances, point sur le devis reçu.  
-**–** Réunion extraordinaire des membres du CA
+* Commandes groupées : Commandes des boîtes, point livraison ; Minifig série 7 ; Point Bulk.
+* Gestion du prêt de matériel.
+* Prêt de matériel pour le mondial.
+* Création d’une liste débat.
+* Comptabilité.
+* Assurances, point sur le devis reçu.
+* Réunion extraordinaire des membres du CA
 
 ## Commandes groupées
 

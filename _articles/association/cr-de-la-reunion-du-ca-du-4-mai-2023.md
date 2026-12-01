@@ -15,28 +15,30 @@ CR de la réunion du CA du 4 mai 2023
 _Ouverture de la réunion du CA : 20h47_
 
 _Présents :_  
-**–** Erik  
-**–** Manu  
-**–** Chrystelle (procuration à Olivier en cours de séance)  
-**–** Pierre (Retard annoncé, arrivée 21h30)  
-**–** Richard  
-**–** Olivier  
-**–** Jean-Jacques  
-**–** François  
-**–** Sébastien  
-**–** Stéphane  
-**–** Didier
+
+* Erik
+* Manu
+* Chrystelle (procuration à Olivier en cours de séance)
+* Pierre (Retard annoncé, arrivée 21h30)
+* Richard
+* Olivier
+* Jean-Jacques
+* François
+* Sébastien
+* Stéphane
+* Didier
 
 _Absent_  
-**–** Florent
+
+* Florent
 
 ## Validation des comptes-rendus :
 
-**–** CR du mois d’Avril  
-**–** CR du mois de Mars — à publier  
-**–** CR de l’AG — à publier  
-**–** CR manquants décembre — à publier, janvier, février  
-**–** Annonce officielle de la composition et des postes du CA faite sur ALL 4/4/2023
+* CR du mois d’Avril
+* CR du mois de Mars — à publier
+* CR de l’AG — à publier
+* CR manquants décembre — à publier, janvier, février
+* Annonce officielle de la composition et des postes du CA faite sur ALL 4/4/2023
 
 Les CR de décembre et mars sont publiés, les CR manquants vont être publiés au plus vite.
 
@@ -46,14 +48,14 @@ Les CR publiés sur le site en partie adhérents vont être aussi mis en ligne s
 
 Manu propose de valider l’ensemble des expo/animation en lot (8 voix pour)
 
-**–** St Denis en Val (45), 3-4 Juin Génération Multivers (Chrystelle)
+* St Denis en Val (45), 3-4 Juin Génération Multivers (Chrystelle)
 
 ## Validation Expo / Animations
 
-**–** 7-8 Octobre Expo ferroviaire Damville (27)  
-**–** 24 juin - Rive-de-Gier Fête du jeu (42)  
-**–** Les 30 ans de l’arrivée du TGV à Arras – du vendredi 26 mai midi au dimanche 28 mai soir  
-**–** Fête du train à Spontin – expo du 12 au 15 Aout –
+* 7-8 Octobre Expo ferroviaire Damville (27)
+* 24 juin - Rive-de-Gier Fête du jeu (42)
+* Les 30 ans de l’arrivée du TGV à Arras – du vendredi 26 mai midi au dimanche 28 mai soir
+* Fête du train à Spontin – expo du 12 au 15 Aout –
 
 Pour Arras, exposition d’une gare avec sa ville. Pour Spontin, exposition d’une gare avec ville et mosaïque.
 
@@ -75,9 +77,10 @@ Des adhérents nous remontent le fait que depuis l’adoption du forum, ils pass
 Erik nous rappelle les règles d’utilisation de la liste ALL (communication réservée au CA vers les adhérents) et que c’est au responsable suivi Expo/BE/Animation/REF/COR de faire passer les informations sur les différentes expo et animations validées par le CA
 
 Un rappel va être envoyé aux adhérents concernant l’inscription au forum. A la suite de ce rappel, le CA a débattu sur l’action à mener :  
-**–** inscription d’office au forum - 3 votes pour  
-**–** les adhérents ne faisant pas la démarche ne recevront plus les informations passées via le forum - 5 votes pour  
-**–** 2 abstentions
+
+* inscription d’office au forum - 3 votes pour
+* les adhérents ne faisant pas la démarche ne recevront plus les informations passées via le forum - 5 votes pour
+* 2 abstentions
 
 Erik se charge de la relance
 
@@ -119,11 +122,12 @@ Le CA attend un retour de la réunion du COR Nord du dimanche 7 mai pour un éve
 
 ## Questions diverses
 
-**–** Olivier fait la demande de Goodies 20 ans supplémentaires pour les nouveaux membres du COR Nord. Les Goodies seront à retirer au local lors du transfert de matériel pour l’expo d’Haubourdin.
+* Olivier fait la demande de Goodies 20 ans supplémentaires pour les nouveaux membres du COR Nord. Les Goodies seront à retirer au local lors du transfert de matériel pour l’expo d’Haubourdin.
 
-**–** Résiliation des membres n’ayant pas renouvelés à ce jour après relance : 57 personnes  
+* Résiliation des membres n’ayant pas renouvelés à ce jour après relance : 57 personnes
+
 Richard effectue la résiliation, nous sommes à ce jour 320 adhérents.
 
-**–** Un livret d’accueil, merci Jean-jacques, va être mis en ligne sur le forum et un lien vers celui-ci sera joint au mail d’accueil des nouveaux adhérents
+* Un livret d’accueil, merci Jean-jacques, va être mis en ligne sur le forum et un lien vers celui-ci sera joint au mail d’accueil des nouveaux adhérents
 
 _Fin de séance : 22h22_

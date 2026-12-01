@@ -13,10 +13,10 @@ source_url: "https://www.freelug.org/spip.php?article1165"
 
 Pour livrer les boîtes LEGO dans les magasins Toy’R’us, TLC a dérivé le set 3221. De couleur jaune à l’origine, le camion passe au blanc et bleu.
 
-**–** Référence : 7848  
-**–** Nom : Le camion LEGO City "Toys’R’us"  
-**–** Nombre de pièces : 355  
-**–** Prix : 29,90€ chez Toys’R’us (exclusivité)
+* Référence : 7848
+* Nom : Le camion LEGO City "Toys’R’us"
+* Nombre de pièces : 355
+* Prix : 29,90€ chez Toys’R’us (exclusivité)
 
 Pour rappel, le modèle de "série" (réf [3221](http://www.brickset.com/detail/?Set=3221-1)) comporte 278 pièces et est au prix de 24.90€ sur le LegoShop.
 
@@ -33,17 +33,19 @@ La boîte est composée de 4 sachets et 2 notices, 2 plaques (6x16), une plaque 
 ![](/media/archive/2010/50415d8ab3d4ca5fa7a98a17.webp)
 
 Le montage s’effectue en trois grandes étapes :  
-**–** Le tracteur (2 sachets, notice 1)  
-**–** La remorque (1 sachet, 2 plaques, notice 1)  
-**–** Le magasin (1 sachet, 1 plaque de base, notice 2)
+
+* Le tracteur (2 sachets, notice 1)
+* La remorque (1 sachet, 2 plaques, notice 1)
+* Le magasin (1 sachet, 1 plaque de base, notice 2)
 
 ## Montage du tracteur
 
 ![](/media/archive/2010/0565a827ddbd67f057495a3e.webp)
 
 Le montage du tracteur se fait en 2 parties :  
-**–** Le châssis (sachet 1)  
-**–** La cabine (sachet2)
+
+* Le châssis (sachet 1)
+* La cabine (sachet2)
 
 Le montage du tracteur commence par le montage de la minifig du chauffeur.
 
@@ -58,20 +60,23 @@ Remarque : les clignotants de couleur orange sont plus foncés que dans les aut
 ![](/media/archive/2010/8d1847ad0c1f9a78732ed9de.webp)
 
 En haut :  
-**–** Plate 1x1 orange (TrDkOrange) du set 7848.
+
+* Plate 1x1 orange (TrDkOrange) du set 7848.
 
 En bas :  
-**–** Plate 1x1 et slope 1x1 2/3 orange (TrDkOrange) issues des sets 7641 et 7945
+
+* Plate 1x1 et slope 1x1 2/3 orange (TrDkOrange) issues des sets 7641 et 7945
 
 L’étape 18 comporte 7 sous étapes pour construire les pontons latéraux. La particularité est que la notice propose de monter les deux pontons de façon identique (X2), ce qui provoque une dissymétrie une fois placés sur le châssis. J’ai directement modifié le montage pour retrouver cette symétrie.
 
 ![](/media/archive/2010/b605b6930bc73bf5f9fd1ad6.webp)
 
 Après l’étape 18 le châssis est terminé, on passe donc au montage de la cabine. Celle-ci bien que simple de conception est plutôt bien agencée :  
-**–** Poste de pilotage  
-**–** Tablette pour le café  
-**–** Couchette  
-**–** Télévision
+
+* Poste de pilotage
+* Tablette pour le café
+* Couchette
+* Télévision
 
 ![](/media/archive/2010/cd757f23858a8fe8784900c4.webp)
 
@@ -94,10 +99,11 @@ Voila pour le tracteur :
 ## Montage de la remorque
 
 La remorque est de conception relativement simple :  
-**–** 2 plaques de 6x16 pour le plancher  
-**–** Des panels (4 par coté) de 6x1x5 et des portes de 3x1x4 pour les cotés  
-**–** Deux portes 3x1x4 pour l’arrière  
-**–** Un panel pour l’avant
+
+* 2 plaques de 6x16 pour le plancher
+* Des panels (4 par coté) de 6x1x5 et des portes de 3x1x4 pour les cotés
+* Deux portes 3x1x4 pour l’arrière
+* Un panel pour l’avant
 
 Des traverses en 2x6 plates viennent renforcer la structure.
 
@@ -129,22 +135,26 @@ Le magasin, particularité de ce set par rapport au set 3221, représente un Toy
 ![](/media/archive/2010/1ad23ca0574a2885cc18af02.webp)
 
 Il est composé de :  
-**–** 1 panel blanc avec 2 grilles bleues par coté  
-**–** 1 porte 4x1x6 et 2 fenêtres 4x1x6 sur la face avant  
-**–** 2 présentoirs, un tonneau et une caisse à l’intérieur  
-**–** 2 minifigs (une vendeuse et un enfant)
+
+* 1 panel blanc avec 2 grilles bleues par coté
+* 1 porte 4x1x6 et 2 fenêtres 4x1x6 sur la face avant
+* 2 présentoirs, un tonneau et une caisse à l’intérieur
+* 2 minifigs (une vendeuse et un enfant)
 
 ![](/media/archive/2010/eb9a79c99751597685a2f6a6.webp)
 
 Présentoir LEGO :  
-**–** la caisse  
-**–** un tonneau :  
+
+* la caisse
+* un tonneau :
+
 — 1 sabre,  
 — 1 fusil  
 — 1 épée
 
 Présentoir jouet :  
-**–** une voiture RC et un aéroglisseur
+
+* une voiture RC et un aéroglisseur
 
 ![](/media/archive/2010/b177af21029c4b18c5b76fb4.webp)
 
@@ -161,27 +171,28 @@ Le camion est sympa à monter, la cabine est bien détaillée, le magasin bien q
 Le magasin peut parfaitement s’intégrer à une ville format minifig (même taille que la pizzeria, marchand de cycles...).
 
 J’ai cependant quatre petites remarques :  
-**–** Le camion et sa remorque sont un peu longs pour les routes des plaques de base  
-**–** Les roues du camion sont un peu petites par rapport au reste (c’est plus des roues de camionnette ou de 4x4)  
-**–** Les portes de la remorque sont plus petites que les panels et obligent à mettre une brick (1x6x1) au dessus  
-**–** Très peu de boîtes LEGO à livrer (9 boîtes dans le set 3221 et 3 dans celui-ci)
+
+* Le camion et sa remorque sont un peu longs pour les routes des plaques de base
+* Les roues du camion sont un peu petites par rapport au reste (c’est plus des roues de camionnette ou de 4x4)
+* Les portes de la remorque sont plus petites que les panels et obligent à mettre une brick (1x6x1) au dessus
+* Très peu de boîtes LEGO à livrer (9 boîtes dans le set 3221 et 3 dans celui-ci)
 
 Les pièces en plus dans le set :
 
 ![](/media/archive/2010/4e9ead4bebfd8af0027d8296.webp)
 
   
-**–** 2 plates rondes noires  
-**–** 3 plates rondes tr rouges  
-**–** 1 plate ronde tr orange  
-**–** 1 plate ronde tr blanches  
-**–** 1 plate carrée tr blanche  
-**–** 2 slopes tr blanches  
-**–** 1 slope gris claire  
-**–** 1 épée
+* 2 plates rondes noires
+* 3 plates rondes tr rouges
+* 1 plate ronde tr orange
+* 1 plate ronde tr blanches
+* 1 plate carrée tr blanche
+* 2 slopes tr blanches
+* 1 slope gris claire
+* 1 épée
 
 La planche d’autocollant :
 
-[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/autocollant.zip "Zip - 2.7 Mio")
+[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](/media/archive/documents/a5908f46ed5eb0acad3873cb.zip "Zip - 2.7 Mio")
 
 **La planche d’autocollant**

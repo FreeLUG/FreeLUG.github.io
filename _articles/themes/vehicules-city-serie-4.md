@@ -149,9 +149,10 @@ Voilà pour cette série sur les véhicules agricoles. J’espère qu’elle vou
 Merci pour vos précédents commentaires, n’hésitez pas à en laisser d’autres.
 
 Pour les séries précédentes, c’est par ici :  
-**–** [Série 1](/articles/vehicules-city-serie-1/)  
-**–** [Série 2 (véhicules utilitaires)](/articles/vehicules-city-serie-2/)  
-**–** [Série 3 (pompiers)](/articles/vehicules-city-serie-3/)
+
+* [Série 1](/articles/vehicules-city-serie-1/)
+* [Série 2 (véhicules utilitaires)](/articles/vehicules-city-serie-2/)
+* [Série 3 (pompiers)](/articles/vehicules-city-serie-3/)
 
 A bientôt
 

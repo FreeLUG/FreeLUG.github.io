@@ -122,6 +122,6 @@ _PierroLego_
 
 ## Galerie photos
 
-**–** [Galerie photos de Jérôme "JAC"](/galeries/a98de4f697c850f17b09a3f1/)  
-**–** [Galerie photos de PierroLego](/galeries/dd33ca7be06492064e5a30d4/)  
-**–** [Galerie photos de Philippe "frogleap"](/galeries/6f9f98374c99de13c22bcf3f/)
+* [Galerie photos de Jérôme "JAC"](/galeries/a98de4f697c850f17b09a3f1/)
+* [Galerie photos de PierroLego](/galeries/dd33ca7be06492064e5a30d4/)
+* [Galerie photos de Philippe "frogleap"](/galeries/6f9f98374c99de13c22bcf3f/)

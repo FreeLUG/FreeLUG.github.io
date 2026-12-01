@@ -33,9 +33,9 @@ Les spécialistes des techniques de construction, comme le SNOT, se rappelleront
 
 Il existe également une autre unité, que les personnes pratiquant la modélisation sur ordinateur à partir de la bibliothèque LDraw doivent connaitre, la LDU (LDraw Unit). Il s’agit de l’unité de mesure de base des pièces LDRAW.
 
-**–** Largeur/profondeur d’une brique = 20 LDU ;  
-**–** Hauteur d’une brique = 24 LDU ;  
-**–** Largeur d’un tenon = 12 LDU.
+* Largeur/profondeur d’une brique = 20 LDU ;
+* Hauteur d’une brique = 24 LDU ;
+* Largeur d’un tenon = 12 LDU.
 
 Il en découle que la hauteur d’une plate est égale à 8 LDU.
 
@@ -69,9 +69,10 @@ David Eaton a réalisé un petit disque en carton, le Legometer, qui permet de f
 ## Les échelles
 
 Le sujet des échelles a déjà été traité dans plusieurs articles sur FreeLUG :  
-**–** [Echelles des maquettes LEGO®](/articles/echelles-des-maquettes-lego/)  
-**–** [1/42,5 - Echelle applicable pour les trains et les villes LEGO®](/articles/1-42-5-echelle-applicable-pour-les-trains-et-les-villes-lego/)  
-**–** [6 contre 8](/articles/6-contre-8/)
+
+* [Echelles des maquettes LEGO®](/articles/echelles-des-maquettes-lego/)
+* [1/42,5 - Echelle applicable pour les trains et les villes LEGO®](/articles/1-42-5-echelle-applicable-pour-les-trains-et-les-villes-lego/)
+* [6 contre 8](/articles/6-contre-8/)
 
 Si leurs auteurs choisissent une échelle comprise entre 1/40 et 1/45, David Eaton laisse le choix aux utilisateurs de son outil de conversion en ligne de paramétrer leur préférence.
 

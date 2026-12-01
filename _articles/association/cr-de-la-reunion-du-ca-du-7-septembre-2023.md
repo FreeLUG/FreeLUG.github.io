@@ -15,19 +15,21 @@ CR de la réunion du CA du 7 septembre 2023
 _Début de séance : 20h34_
 
 _Présents (9) :_  
-**–** Erik Amzallag  
-**–** Chrystelle Aubin-Maquet  
-**–** Olivier Barbier  
-**–** Emmanuel Bonnard  
-**–** Pierre Charles  
-**–** Sébastien Hamon  
-**–** Didier Malon  
-**–** Stéphane Paradot  
-**–** Richard Lemeiter
+
+* Erik Amzallag
+* Chrystelle Aubin-Maquet
+* Olivier Barbier
+* Emmanuel Bonnard
+* Pierre Charles
+* Sébastien Hamon
+* Didier Malon
+* Stéphane Paradot
+* Richard Lemeiter
 
 _Absents (2) :_  
-**–** François Disdier  
-**–** Florent Dumenil
+
+* François Disdier
+* Florent Dumenil
 
 _Ordre du jour :_
 
@@ -35,10 +37,12 @@ _Ordre du jour :_
 -   Validation du CR de Juillet et des CR manquants, (CR en partie rédaction du site)
 -   Définition d’un budget pour achat de caisses pour les briques mosaïques du COR Occitanie.
 -   COR Nord  
-    **–** Animateur du COR : recherche nouvel animateur  
-    **–** Vote d’un budget pour l’achat de caisses de transport pour remplacer les caisses appartenant à Olivier  
-    **–** Budget prévisionnel pour le retour des animations et Lots propre au COR en cas de dissolution  
-    **–** Budget prévisionnel pour stockage du retour des briques stockées chez Olivier hors COR (City 1, Histoire en briques, Minotaurus,...)
+
+    * Animateur du COR : recherche nouvel animateur
+    * Vote d’un budget pour l’achat de caisses de transport pour remplacer les caisses appartenant à Olivier
+    * Budget prévisionnel pour le retour des animations et Lots propre au COR en cas de dissolution
+    * Budget prévisionnel pour stockage du retour des briques stockées chez Olivier hors COR (City 1, Histoire en briques, Minotaurus,...)
+
 -   Validation de la convention Octogône - COR RA (reconduction)
 -   Questions en séance
 

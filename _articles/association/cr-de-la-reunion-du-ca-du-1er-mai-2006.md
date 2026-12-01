@@ -14,34 +14,39 @@ CR de la réunion du CA du 1er Mai 2006
 
 ## Ordre du jour
 
-**–** Bilan sur le salon de la maquette  
-**–** Point sur la rencontre estivale  
-**–** Demande pour une exposition de trains à Quincy sous Sénart (91) les 16 et 17 Septembre.  
-**–** Accord de principe pour l’animation Pic Wic de Rennes  
-**–** Invitation à participer du 13 au 15 Octobre 2006 à  
+* Bilan sur le salon de la maquette
+* Point sur la rencontre estivale
+* Demande pour une exposition de trains à Quincy sous Sénart (91) les 16 et 17 Septembre.
+* Accord de principe pour l’animation Pic Wic de Rennes
+* Invitation à participer du 13 au 15 Octobre 2006 à
+
 une exposition de trains en Hollande à Den Bosch  
-**–** Demande d’animation pour le Télethon à Attichy  
-**–** Demande d’accord de participation à une exposition à Cournon d’Auvergne, près de Clermont-Ferrand, les 25 et 26 Novembre 2006 organisée par le club de modélisme ferroviaire de Chamalière.  
-**–** Demande d’accord de participation à une exposition à Cournon d’Auvergne en Mars 2007  
-**–** Fabrication d’écussons brodés FreeLUG
+
+* Demande d’animation pour le Télethon à Attichy
+* Demande d’accord de participation à une exposition à Cournon d’Auvergne, près de Clermont-Ferrand, les 25 et 26 Novembre 2006 organisée par le club de modélisme ferroviaire de Chamalière.
+* Demande d’accord de participation à une exposition à Cournon d’Auvergne en Mars 2007
+* Fabrication d’écussons brodés FreeLUG
 
 _Présents (8)_  
-**–** Erik Amzallag  
-**–** Jean-Louis Bergamo  
-**–** Emmanuel Bonnard  
-**–** Pascal Brugier  
-**–** Gaël Frazier  
-**–** Nicolas Huyard  
-**–** Eric Letang  
-**–** Didier Malon
+
+* Erik Amzallag
+* Jean-Louis Bergamo
+* Emmanuel Bonnard
+* Pascal Brugier
+* Gaël Frazier
+* Nicolas Huyard
+* Eric Letang
+* Didier Malon
 
 _Excusé (1)_  
-**–** Philippe Label
+
+* Philippe Label
 
 _Absents (3)_  
-**–** Pascal Breard  
-**–** Marc Schickelé  
-**–** Yann Laurent
+
+* Pascal Breard
+* Marc Schickelé
+* Yann Laurent
 
 _Début de séance : 20h08_
 

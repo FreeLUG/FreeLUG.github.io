@@ -67,9 +67,10 @@ Le nombre de membre du CA est fixé à 12. Tout le monde est d’accord.
 
 **Rappel** : le CA sera composé de 12 membres, qui vont  
 élire le bureau composé de 6 administrateurs :  
-**–** président et vice président  
-**–** secrétaire général et secrétaire adjoint  
-**–** trésorier et trésorier adjoint
+
+* président et vice président
+* secrétaire général et secrétaire adjoint
+* trésorier et trésorier adjoint
 
 **Rappel des statuts**  :  
 Le conseil d’administration se réunit au moins une  
@@ -82,7 +83,8 @@ Les réunions font l’objet d’un procès-verbal.
 **2.2 - vote sur le rapport moral**  
 Modifications à apporter au rapport moral rédigé par  
 le président :  
-**–** enlever la notion de région dans la slide 18, ok pour tous. Idem pour toutes les autres slides.
+
+* enlever la notion de région dans la slide 18, ok pour tous. Idem pour toutes les autres slides.
 
 La forme de la présentation du rapport moral (jusqu’à la slide 27) est acceptée par tous.
 
@@ -102,9 +104,9 @@ Gael.
 
 **Discussion à prevoir lors des prochaines réunions du CA**
 
-**–** Tarifs spéciaux (familles nombreuses, autres….)  
-**–** News letter pour les personnes non connectées au net.  
-**–** T-shirts
+* Tarifs spéciaux (familles nombreuses, autres….)
+* News letter pour les personnes non connectées au net.
+* T-shirts
 
 Remarque de Pascal Brugier sur ces points :  
 a - ne pas véritablement être d’accord sur des membres gratuits, sauf si des super collaborateurs ;  

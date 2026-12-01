@@ -113,13 +113,15 @@ Pour comparer, voici les deux autres modèles de grue mobile déjà produits par
 [![](/media/archive/2014/df58298267a89358b58a2627.webp)](/media/archive/2014/original-a5a9c75b426e049c31b2465a.webp)
 
 **Points forts**  
-**–** Un réel plaisir à construire avec le souci des concepteurs de coller à la réalité. Bref, que du plaisir !  
-**–** Un modèle qui va donner envie de se remettre à construire et de se replonger dans le bain.  
-**–** Je pense que ce modèle va susciter de nouvelles passions.
+
+* Un réel plaisir à construire avec le souci des concepteurs de coller à la réalité. Bref, que du plaisir !
+* Un modèle qui va donner envie de se remettre à construire et de se replonger dans le bain.
+* Je pense que ce modèle va susciter de nouvelles passions.
 
 **Points faibles**  
-**–** Le déploiement des deux parties téléscopiques du bras n’est pas si impressionnant !  
-**–** Il n’est pas possible de contrôler individuellement les vérins des stabilisateurs !  
-**–** La corde fournie pour ce modèle est trop courte de quelques cm !
+
+* Le déploiement des deux parties téléscopiques du bras n’est pas si impressionnant !
+* Il n’est pas possible de contrôler individuellement les vérins des stabilisateurs !
+* La corde fournie pour ce modèle est trop courte de quelques cm !
 
 Rémi Lancien (Darkbaron)

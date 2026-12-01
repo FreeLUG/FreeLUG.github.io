@@ -43,12 +43,13 @@ La soirée a débuté sur les coups des 17h par la vente aux enchères organisé
 ![](/media/archive/2009/a783e8217b7f65bde3334f99.webp)
 
 Puis les Alfred se sont rassemblés sur le buffet. Ils étaient nombreux et, tout comme nous, ont rencontré de nouvelles personnes et bien discuté ensemble. L’un d’eux a cherché à séduire Alfredine en lui offrant une rose, tandis qu’un Jedi s’en prenait au pauvre stormtrooper. Bien qu’aucune concertation n’a été faite sur la réalisation des Alfreds, la plupart d’entre eux ont pu trouver leur pair :  
-**–** Alfredine et son prétendant à la rose  
-**–** un soldat castle et le fou du roi  
-**–** un pirate aux allures de vampire avec une Alfredine plutôt sombre  
-**–** un Jedi et un stormtrooper  
-**–** deux ouvriers  
-**–** puis en vrac un clown, un pompier, un joueur de foot, un nageur.
+
+* Alfredine et son prétendant à la rose
+* un soldat castle et le fou du roi
+* un pirate aux allures de vampire avec une Alfredine plutôt sombre
+* un Jedi et un stormtrooper
+* deux ouvriers
+* puis en vrac un clown, un pompier, un joueur de foot, un nageur.
 
 ![](/media/archive/2009/fb95179218ba08375fa0d25e.webp)
 
@@ -187,8 +188,8 @@ Encore merci et rendez-vous en septembre.
 
 ## Galerie de photos
 
-**–** [Photos d’Erik](/galeries/a13d330a0b713045662fe81a/)  
-**–** [Photos de Jac](/galeries/15c245c6482d16230f7684ef/)  
-**–** [Photos de Daniela](/galeries/7a97bd294bb26e6eb832577e/)  
-**–** [Photos de Pierrick](/galeries/404aaedad4d49851cb191aba/)  
-**–** [Photos de Daniel](/galeries/1447a9374faea7dbf8dbab64/)
+* [Photos d’Erik](/galeries/a13d330a0b713045662fe81a/)
+* [Photos de Jac](/galeries/15c245c6482d16230f7684ef/)
+* [Photos de Daniela](/galeries/7a97bd294bb26e6eb832577e/)
+* [Photos de Pierrick](/galeries/404aaedad4d49851cb191aba/)
+* [Photos de Daniel](/galeries/1447a9374faea7dbf8dbab64/)

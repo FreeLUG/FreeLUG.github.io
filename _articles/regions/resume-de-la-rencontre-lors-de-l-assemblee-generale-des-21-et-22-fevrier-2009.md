@@ -24,8 +24,9 @@ Comme tous les ans en cette période, l’Assemblée Générale FreeLUG est l’
 ## Concours de MOC
 
 Le concours de création de cette année imposait deux contraintes :  
-**–** un maximum de 100 pièces ;  
-**–** une seule couleur de pièces autorisées.
+
+* un maximum de 100 pièces ;
+* une seule couleur de pièces autorisées.
 
 ![](/media/archive/2009/ac5e12bea98fd92ab1d12ce0.webp)
 
@@ -56,9 +57,10 @@ Les matchs se sont déroulés en 2 mi-temps de 2 minutes avec changement de camp
 ![](/media/archive/2009/8782c0aa3944069c06e2b7b5.webp)
 
 Le Podium :  
-**–** 1° Bastien et Pierrick.  
-**–** 2° Gaël et Manu.  
-**–** 3° Erik et Xavier (Équipe présidentielle).
+
+* 1° Bastien et Pierrick.
+* 2° Gaël et Manu.
+* 3° Erik et Xavier (Équipe présidentielle).
 
 A noter la présence d’un enfant de sept ans sur la plus haute marche du podium.
 
@@ -67,10 +69,11 @@ Les 4 meilleurs joueurs se sont vu remettre un sac de diverses pièces Technic.
 [Pour rappel, les règles du Techball](/articles/reglement-de-la-competition-de-techball/)
 
 A noter les prochain tournoi :  
-**–** les 2 et 3 mai lors du WE dans le Gard V3 ;  
-**–** les 28 et 29 Juin a Fanabrique ;  
-**–** en juillet lors de la REF ;  
-**–** les 9 et 10 novembre lors de l’exposition de St Rambert.
+
+* les 2 et 3 mai lors du WE dans le Gard V3 ;
+* les 28 et 29 Juin a Fanabrique ;
+* en juillet lors de la REF ;
+* les 9 et 10 novembre lors de l’exposition de St Rambert.
 
 **Le mot de NICO :**
 
@@ -159,13 +162,13 @@ En fait c’était une petite famille de JOE, avec quelques briques à l’éche
 
 ## Galeries photos
 
-**–** [Galerie d’Erik](/galeries/954e6955803b1e082bc19391/)  
-**–** [Galerie d’Eric](/galeries/0142b3e4095af0970d910337/)  
-**–** [Galerie de Jean-Marc](/galeries/73ee9feaabeea3cc70896bf4/)  
-**–** [Galerie de Jac](/galeries/c2673e0595236c98835c5ae7/)  
-**–** [Galerie de Jean-Yves](/galeries/36965095243b508af1a038fb/)  
-**–** [Galerie de Christophe](/galeries/93a4ba30543fd074abc80d5f/)  
-**–** [Galerie de Xavier D.](/galeries/96995a86709b81fb21caaf8b/)  
-**–** [Galerie de Philo](/galeries/2e8e526bf73fbc7f6e23acae/)  
-**–** [Galerie de Richard](/galeries/0fff9cfe45def8310887687f/)  
-**–** [Galerie de DenisL](/galeries/d0f41e91f285d458ce5e8847/)
+* [Galerie d’Erik](/galeries/954e6955803b1e082bc19391/)
+* [Galerie d’Eric](/galeries/0142b3e4095af0970d910337/)
+* [Galerie de Jean-Marc](/galeries/73ee9feaabeea3cc70896bf4/)
+* [Galerie de Jac](/galeries/c2673e0595236c98835c5ae7/)
+* [Galerie de Jean-Yves](/galeries/36965095243b508af1a038fb/)
+* [Galerie de Christophe](/galeries/93a4ba30543fd074abc80d5f/)
+* [Galerie de Xavier D.](/galeries/96995a86709b81fb21caaf8b/)
+* [Galerie de Philo](/galeries/2e8e526bf73fbc7f6e23acae/)
+* [Galerie de Richard](/galeries/0fff9cfe45def8310887687f/)
+* [Galerie de DenisL](/galeries/d0f41e91f285d458ce5e8847/)

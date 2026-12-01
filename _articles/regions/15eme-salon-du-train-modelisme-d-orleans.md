@@ -16,13 +16,15 @@ Pour la septième édition consécutive, l’AMFC invite FreeLUG au 15ème Salon
 L’exposition aura lieu les 11, 12 et 13 novembre au parc des expositions d’Orléans (45).
 
 Les horaires d’ouverture sont les suivants :  
-**–** vendredi 10 H à 19 H  
-**–** samedi 10 H à 19 H  
-**–** dimanche 10 H à 18 H
+
+* vendredi 10 H à 19 H
+* samedi 10 H à 19 H
+* dimanche 10 H à 18 H
 
 Tarifs :  
-**–** Adultes : 6€  
-**–** Enfants de 6 à 16 ans) : 3.50 €  
-**–** Enfants de moins 6 ans : gratuit
+
+* Adultes : 6€
+* Enfants de 6 à 16 ans) : 3.50 €
+* Enfants de moins 6 ans : gratuit
 
 [![](/media/archive/f226b5be2df6ad5289826a4f.jpg)](/media/archive/f226b5be2df6ad5289826a4f.jpg)

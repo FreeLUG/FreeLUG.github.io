@@ -34,27 +34,31 @@ Le Cis propose un hébergement :
 Tarifs par personne par nuit petit déjeuner inclus
 
 **Douche/WC :**  
-**–** 1 lit 32€  
-**–** 2 lits 19,5€  
-**–** 3 lits 16,5€
+
+* 1 lit 32€
+* 2 lits 19,5€
+* 3 lits 16,5€
 
 **Lavabo :**  
-**–** 1 lit 21€  
-**–** 2 lits 15,5€
+
+* 1 lit 21€
+* 2 lits 15,5€
 
 **Le Cis propose une restauration :**  
-**–** Repas (entrée + plat + dessert) 8,8€ par personne  
-**–** Supplément boisson 1,9€
+
+* Repas (entrée + plat + dessert) 8,8€ par personne
+* Supplément boisson 1,9€
 
 **Au programme de ce week-end :**  
-**–** une rampe infernale Version 2  
-**–** Le concours de réalisation d’un pont le plus solide et le plus léger  
-**–** Le projet Brickciel  
-**–** un petit concours Mindstorm  
-**–** un GBB (revision ici : [Goûter "Grand Bidule à Balles"](/articles/gouter-grand-bidule-a-balles/) )  
-**–** Draft,  
-**–** présentation des techniques de constructions  
-**–** et bien d’autres choses vous seront présentées durant ce week-end.
+
+* une rampe infernale Version 2
+* Le concours de réalisation d’un pont le plus solide et le plus léger
+* Le projet Brickciel
+* un petit concours Mindstorm
+* un GBB (revision ici : [Goûter "Grand Bidule à Balles"](/articles/gouter-grand-bidule-a-balles/) )
+* Draft,
+* présentation des techniques de constructions
+* et bien d’autres choses vous seront présentées durant ce week-end.
 
 Le samedi soir un diner sera organisé à l’extérieur du centre dans un restaurant de la ville.
 

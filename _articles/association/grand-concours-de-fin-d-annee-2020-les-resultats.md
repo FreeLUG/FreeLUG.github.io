@@ -79,11 +79,13 @@ L’ensemble Lego Paradisa 6419b "Le ranch des petits rennes au nez rouge" rése
 Les bâtiments sont confortables et fonctionnels. Pour l’arrivée du Père Noël, ils se sont parés de tous les décors de la fête. Un magnifique sapin de Noël entièrement décoré trône sur l’ensemble.  
 Les enfants peuvent nourrir les chevaux et les rennes avec d’appétissantes carottes, conduire le sulky, la voiture 4x4 et sa remorque et même le traîneau du Père Noël lui-même !  
 Ce set inclut  
-**–** 3 figurines LEGO avec leurs habits d’hiver  
-**–** la figurine du Père Noël lui-même  
-**–** 3 véhicules décorés  
-**–** 1 sapin de Noël décoré  
-**–** des guirlandes électriques  
+
+* 3 figurines LEGO avec leurs habits d’hiver
+* la figurine du Père Noël lui-même
+* 3 véhicules décorés
+* 1 sapin de Noël décoré
+* des guirlandes électriques
+
 et bien, sûr, des toits enneigés et des plaques de neige
 
 Les enfants vont adorer imaginer toutes sortes de jeux avec la famille des rennes et leurs soigneurs, sans oublier le Père Noël lui-même !  
@@ -220,13 +222,14 @@ Une splendide chouette des neiges et un lièvre arctique se mêlent à cette pet
 Il n’y a plus besoin de lances, un sucre d’orge géant orne désormais l’entrée dissimulée de l’arbre, et les torches apportent une chaleureuse lumière.  
 Le bonhomme de neige porte, lui aussi un chapeau digne de Robin Des Bois.  
 Ce set comprend :  
-**–** 1 arbre cachette, couvert de neige, de plus de 24cm de haut, il s’ouvre et dévoile un intérieur douillet  
-**–** 2 compagnons de la forêt chaudement habillés  
-**–** 1 chouette  
-**–** 1 lièvre  
-**–** 3 paquets cadeaux  
-**–** 1 bonhomme de neige constitué de 7 pièces  
-**–** L’arbre inclut 10 éléments de feuillage en une rare couleur blanche
+
+* 1 arbre cachette, couvert de neige, de plus de 24cm de haut, il s’ouvre et dévoile un intérieur douillet
+* 2 compagnons de la forêt chaudement habillés
+* 1 chouette
+* 1 lièvre
+* 3 paquets cadeaux
+* 1 bonhomme de neige constitué de 7 pièces
+* L’arbre inclut 10 éléments de feuillage en une rare couleur blanche
 
 [![](/media/archive/2021/d957d431a324381445cee6ee.webp)](/media/archive/2021/original-f1198e9964c910d59d64ca37.webp)
 
@@ -291,10 +294,12 @@ Nombre de pièces du set d’origine : 508
 **_Description :_**  
 Suis le Père Noël dans sa tournée nocturne de distribution des cadeaux, alors qu’il parcourt le ciel au volant de sa Cadillac Laponia 1959 intérieur cuir vegan. Eh oui, il a mis des rennes dans le moteur de son bolide MRY-XMAS qui fend les airs, le froid, et la neige !  
 Comprend 4 figurines de l’équipage :  
-**–** le Père Noël est doté de son sac-à-"K"dos tendance (mais de grande contenance), de sa lampe torche, et de son thermos de tchaï latte bio.  
-**–** la Mère Noël prépare des gâteaux à la cannelle (meilleurs que ceux du géant suédois) grâce au four mobile afin d’encourager l’équipage et d’en offrir aux enfants.  
-**–** le lutin Sifflemug (toujours assoiffé) est en liaison radio avec la base polaire pour organiser la tournée.  
-**–** le lutin Chipebretzel (toujours affamé) est bien outillé pour réparer les soucis mécaniques de la Cadillac.  
+
+* le Père Noël est doté de son sac-à-"K"dos tendance (mais de grande contenance), de sa lampe torche, et de son thermos de tchaï latte bio.
+* la Mère Noël prépare des gâteaux à la cannelle (meilleurs que ceux du géant suédois) grâce au four mobile afin d’encourager l’équipage et d’en offrir aux enfants.
+* le lutin Sifflemug (toujours assoiffé) est en liaison radio avec la base polaire pour organiser la tournée.
+* le lutin Chipebretzel (toujours affamé) est bien outillé pour réparer les soucis mécaniques de la Cadillac.
+
 Le véhicule MRY-XMAS est équipé d’appareils de communication radio et satellite pour ne rater aucune cheminée, et de rangements de toit pour la réserve à cadeaux. Le sucre d’orge producteur de froid fait tomber la neige à la demande pour un 24 décembre très gla-glamour. En cas d’embouteillage, les gyrophares et les sirènes hypnotisent les noctambules pour faire place au Père Noël. Pour passer encore plus inaperçu, un feuillage couvrant furtif peut faire passer la Cadillac pour un sapin (sans abus de vin chaud)."
 
 [![](/media/archive/2021/723d0f31eecebb8e9a70b0e0.jpg)](/media/archive/2021/original-1542f220f188f3f4f75f1a6e.webp)

@@ -17,32 +17,33 @@ CR de la réunion du CA du 01 Août 2018
 _Début de séance : 20h46_
 
 _Présents (9) :_  
-**–** Pierre Charles  
-**–** Xavier Viallefont  
-**–** Sébastien Hamon  
-**–** Jérôme Teissier  
-**–** Philippe Label  
-**–** Pierre Laurenge  
-**–** Philippe Zytka  
-**–** Xavier Claudel  
-**–** Pierrick Francou
+
+* Pierre Charles
+* Xavier Viallefont
+* Sébastien Hamon
+* Jérôme Teissier
+* Philippe Label
+* Pierre Laurenge
+* Philippe Zytka
+* Xavier Claudel
+* Pierrick Francou
 
 _Excusés (3) :_
 
-**–** Erik Amzallag  
-**–** Richard Lemeiter  
-**–** Alexis Philippot
+* Erik Amzallag
+* Richard Lemeiter
+* Alexis Philippot
 
 _Absents (0) :_
 
 _Ordre du jour :_
 
-**–** Expositions  
-**–** Point Briqu’Events  
-**–** Point sur les affiches des BE  
-**–** Bilan REF 2018  
-**–** Point minifig et commande HP  
-**–** Point adhérents
+* Expositions
+* Point Briqu’Events
+* Point sur les affiches des BE
+* Bilan REF 2018
+* Point minifig et commande HP
+* Point adhérents
 
 ## Expositions
 

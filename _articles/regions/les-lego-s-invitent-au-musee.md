@@ -21,10 +21,10 @@ Après validation, j’ai donc cherché des AFOL pour m’aider dans cette tache
 
 Suite au discussion avec le musée, nous avons proposé 4 parties distinctes
 
-**–** Une partie exposition de modèles Tehcnic (en sets, en MOC ou en MOD).  
-**–** Une partie en city avec la gamme de LEGO de 2013.  
-**–** Un atelier de construction libre avec des briques jaunes.  
-**–** Une mosaïque sur le thème de l’agriculture
+* Une partie exposition de modèles Tehcnic (en sets, en MOC ou en MOD).
+* Une partie en city avec la gamme de LEGO de 2013.
+* Un atelier de construction libre avec des briques jaunes.
+* Une mosaïque sur le thème de l’agriculture
 
 Après ma visite lors de l’exposition de Frenchbrick à Mennecy les 30 avril et 1er mai, j’ai pu faire la connaissance de Benoît VERNET, AFOL et travaillant dans le monde agricole. Après vérification de sa disponibilité, c’est avec plaisir qu’il a accepté mon invitation avec ces modèles Technic.
 
@@ -62,7 +62,7 @@ Voici quelques photos de notre exposition :
 
 Article paru dans l’Écho Républicain
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/ER_Compa_Lego_20160605_7.pdf "PDF - 277.9 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/b1e8ee226eef2c3b6ae5498f.pdf "PDF - 277.9 kio")
 
 **Article écho républicain**
 

@@ -73,12 +73,12 @@ Lors de cette manifestation, nous privilégierons les tentatives sérieuses pour
 
 **Et quelques vidéos**
 
-**–** [L17 - Lego 4511 et 7938 on LGV at Fanabriques 2012](http://youtu.be/CG8Aylz1ilo)  
-**–** [L16 - With Thalys on LGV - Fanabriques 2012](http://youtu.be/Cg6ePn1A8ag)  
-**–** [L15 - Thalys on LGV - Fanabriques 2012](http://youtu.be/MslLOjbq4tM)  
-**–** [L14 - The prototypes on the LGV](http://youtu.be/nGqqN-XHz_I)  
-**–** [L13 - AGV Italo - Fanabriques 2012](http://youtu.be/IR1FmjCy868)  
-**–** [L11 - Thalys and LGV Fanabriques 2010](http://youtu.be/5DZnSroTRLA)  
-**–** [L05- Train Thalys Festi2011](http://youtu.be/641Q0nafjBU)  
-**–** [L04- Train Octan fast Legnome](http://youtu.be/6LNnC0hf3Ts)  
-**–** [L03- Lego 4511 run on LGV](http://youtu.be/D2Nms2_hzXc)
+* [L17 - Lego 4511 et 7938 on LGV at Fanabriques 2012](http://youtu.be/CG8Aylz1ilo)
+* [L16 - With Thalys on LGV - Fanabriques 2012](http://youtu.be/Cg6ePn1A8ag)
+* [L15 - Thalys on LGV - Fanabriques 2012](http://youtu.be/MslLOjbq4tM)
+* [L14 - The prototypes on the LGV](http://youtu.be/nGqqN-XHz_I)
+* [L13 - AGV Italo - Fanabriques 2012](http://youtu.be/IR1FmjCy868)
+* [L11 - Thalys and LGV Fanabriques 2010](http://youtu.be/5DZnSroTRLA)
+* [L05- Train Thalys Festi2011](http://youtu.be/641Q0nafjBU)
+* [L04- Train Octan fast Legnome](http://youtu.be/6LNnC0hf3Ts)
+* [L03- Lego 4511 run on LGV](http://youtu.be/D2Nms2_hzXc)

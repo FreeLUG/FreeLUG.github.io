@@ -16,13 +16,14 @@ En attendant ma commande Peek&Poke avec le reste de la gamme, je vous propose d�
 ## La boîte
 
 Résumé :  
-**–** Référence : 7305  
-**–** Nom : L’attaque du scarabée  
-**–** Nombre de pièces : 44  
-**–** Minifig : 1  
-**–** Prix : 4,90 euro  
-**–** Gamme : Pharaoh’s Quest  
-**–** Année : 2011
+
+* Référence : 7305
+* Nom : L’attaque du scarabée
+* Nombre de pièces : 44
+* Minifig : 1
+* Prix : 4,90 euro
+* Gamme : Pharaoh’s Quest
+* Année : 2011
 
 ![](/media/archive/2011/dc6cb3c055ec951adfd0a11b.webp)
 

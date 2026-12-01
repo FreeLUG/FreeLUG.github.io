@@ -30,9 +30,10 @@ Comment est constitué le sapin ? Il est constitué d’une base métallique de
 [![](/media/archive/2021/0b9dd5f22b0dd8b17c3ada6f.webp)](/media/archive/2021/original-9cc2d296e3e2d853aa9210c4.webp)
 
 Le sapin en chiffre c’est :  
-**–** 7 mètres de hauteur, ce qui en fait le sapin le plus grand de France en pièces LEGO  
-**–** Plus de 150000 briques (quasiment 160000).  
-**–** 12 heures de construction.
+
+* 7 mètres de hauteur, ce qui en fait le sapin le plus grand de France en pièces LEGO
+* Plus de 150000 briques (quasiment 160000).
+* 12 heures de construction.
 
 Pour faire participer les enfants au maximum, les décorations ont été faites en briques 2x4, on peut y voir des cœurs, des anges, des bougies, des boules de neige bleues. Certains enfants ont même fait des décorations plus élaborées pour les reconnaître sur le sapin.
 

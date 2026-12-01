@@ -62,8 +62,9 @@ Pierrolego/Pierre LAURENGE
 ## Bonjour de la bordure extérieure.
 
 Repérée par une sonde espionne près de Cusset (coin pourtant paumé... :-) ), la base de Hoth fut attaquée deux jours durant ! Les yeux rivés sur cette base les visiteurs ont vu que la seule limite avec la brique LEGO c’est :  
-**–** son imagination ;  
-**–** son nombre de pièces.
+
+* son imagination ;
+* son nombre de pièces.
 
 Ma crainte durant ces deux jours fut la chaleur... et oui exposer une base de la planète de glace c’est risqué quand le soleil est de retour !
 
@@ -130,7 +131,8 @@ PierreC
 ## Liens vers les photos
 
 Galeries de photos :  
-**–** [Phenix21000](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=316506)  
-**–** [Gilles Micheletti](http://gallery2.freelug.org/main.php/v/gmifr/CUSSET/)  
-**–** [Pierre Laurenge](/galeries/0fbbbf6c929a0e1ad06d2e47/)  
-**–** [JAC](http://gallery.freelug.org/main.php/v/JAC/Exposition/SW-2008_001/)
+
+* [Phenix21000](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=316506)
+* [Gilles Micheletti](http://gallery2.freelug.org/main.php/v/gmifr/CUSSET/)
+* [Pierre Laurenge](/galeries/0fbbbf6c929a0e1ad06d2e47/)
+* [JAC](http://gallery.freelug.org/main.php/v/JAC/Exposition/SW-2008_001/)

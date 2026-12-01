@@ -15,29 +15,32 @@ CR de la réunion du CA du 9 Janvier 2006
 ## Ordre du jour
 
 _Ordre du jour_  
-**–** Point sur la balance du bulk  
-**–** Point sur notre participation au salon de la maquette  
-**–** Préparation de l’Assemblée Générale  
-**–** Point sur la réunion estivale  
-**–** Choix du logo de la carte de membre 2006  
-**–** Participation à la convention de jeu organisée par le CJSD à Grenoble  
-**–** Point sur les vêtements
+
+* Point sur la balance du bulk
+* Point sur notre participation au salon de la maquette
+* Préparation de l’Assemblée Générale
+* Point sur la réunion estivale
+* Choix du logo de la carte de membre 2006
+* Participation à la convention de jeu organisée par le CJSD à Grenoble
+* Point sur les vêtements
 
 _Présents(10)_  
-**–** Erik Amzallag  
-**–** Loys Bailly  
-**–** Jean-Louis Bergamo  
-**–** Emmanuel Bonnard  
-**–** Pascal Brugier  
-**–** Gaël Frazier  
-**–** Philippe Label  
-**–** Yann Laurent  
-**–** Didier Malon  
-**–** Marc Schickelé
+
+* Erik Amzallag
+* Loys Bailly
+* Jean-Louis Bergamo
+* Emmanuel Bonnard
+* Pascal Brugier
+* Gaël Frazier
+* Philippe Label
+* Yann Laurent
+* Didier Malon
+* Marc Schickelé
 
 _Excusés(2)_  
-**–** Pascal Breard  
-**–** Nicolas Huyard
+
+* Pascal Breard
+* Nicolas Huyard
 
 _Début de séance : 20h10_
 

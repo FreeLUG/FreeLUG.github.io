@@ -23,22 +23,25 @@ Le magasin Maxi Toys de Brétigny est situé dans la zone d’activité de Maiso
 **Vue générale du magasin**
 
 Pour y accéder :  
-**–** Il faut prendre la Francillienne (N104) et sortir entre Evry et Montlhéry à la sortie indiquée _ZI de Brétigny_.  
-**–** Prendre ensuite la D19 en direction d’Arpajon, passer devant le Centre d’Essais en Vol.  
-**–** En arrivant au rond point où se trouve le centre commercial Auchan, il faut touner à droite.  
-**–** Passer devant le centre commercial et continuer tout droit après le rond point.  
-**–** Passer entre les restaurants Quick et Mc Donalds et au deuxième rond point, prendre la rue la plus à gauche.  
-**–** L’entrée du parking se situe sur la droite après quelques dizaines de mètres.
+
+* Il faut prendre la Francillienne (N104) et sortir entre Evry et Montlhéry à la sortie indiquée _ZI de Brétigny_.
+* Prendre ensuite la D19 en direction d’Arpajon, passer devant le Centre d’Essais en Vol.
+* En arrivant au rond point où se trouve le centre commercial Auchan, il faut touner à droite.
+* Passer devant le centre commercial et continuer tout droit après le rond point.
+* Passer entre les restaurants Quick et Mc Donalds et au deuxième rond point, prendre la rue la plus à gauche.
+* L’entrée du parking se situe sur la droite après quelques dizaines de mètres.
 
 Le magasin est ouvert tous les jours :  
-**–** Les Lundi, Mardi, Jeudi et Vendredi de 10h à 12h30 et de 14h à 19h.  
-**–** Les Mercredi et Samedi, sans interruption de 10h à 19h.  
-**–** Le Dimanche de 14h à 19h.
+
+* Les Lundi, Mardi, Jeudi et Vendredi de 10h à 12h30 et de 14h à 19h.
+* Les Mercredi et Samedi, sans interruption de 10h à 19h.
+* Le Dimanche de 14h à 19h.
 
 Merci de vous référer au site officiel de [Maxi Toys](http://www.maxitoys.com/) pour prendre connaissance des coordonnées officielles (téléphone et fax) de ce point de vente.
 
 Adresse postale :  
-**–** Maxi Toys - ZAC Maison Neuve - 91220 BRETIGNY S/ORGE
+
+* Maxi Toys - ZAC Maison Neuve - 91220 BRETIGNY S/ORGE
 
 ## Le rayon des jeux LEGO®
 

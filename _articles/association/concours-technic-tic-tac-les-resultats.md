@@ -50,7 +50,7 @@ Les participations sont présentées dans l’ordre de réception.
 
 Pour les plus curieux, voici le Making-Of :
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/making-of_01.pdf "PDF - 377.1 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/eb4142fe0fe813a3ee3bc1bf.pdf "PDF - 377.1 kio")
 
 * * *
 
@@ -87,8 +87,9 @@ Pour les plus curieux, voici le Making-Of :
 Devant la qualité des réalisations proposés, le GFC a décidé de récompenser le premier et le second.
 
 **Les heureux gagnants de ce concours sont :**  
-**–** **01 - Philippe H. (Philo) - "Santa Clock"** qui remporte le set LEGO **Ref 42093 - Chevrolet Corvette ZR1**  
-**–** **02 - Thomas B. - "Un Père Noël renversant"** qui remporte le set LEGO **Ref 31095 - Fairground Carousel**
+
+* **01 - Philippe H. (Philo) - "Santa Clock"** qui remporte le set LEGO **Ref 42093 - Chevrolet Corvette ZR1**
+* **02 - Thomas B. - "Un Père Noël renversant"** qui remporte le set LEGO **Ref 31095 - Fairground Carousel**
 
 **Classement :**  
 1\. Philippe H. (Philo) (26 points)  

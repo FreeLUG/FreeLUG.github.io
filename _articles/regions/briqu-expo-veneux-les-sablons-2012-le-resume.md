@@ -165,7 +165,7 @@ L’équipe d’exposants :
 
 ## galeries de photos
 
-**–** [Rémi B](/galeries/8c3bd34983826091ae5583d2/) /  
-**–** [Cédric](/galeries/82e2fb7b1796c75333af33b8/)  
-**–** [Daniela](/galeries/40432545f76d75d2d480e3df/)  
-**–** [Erik](/galeries/5fd68d0ae394cfa175c0fa90/)
+* [Rémi B](/galeries/8c3bd34983826091ae5583d2/) /
+* [Cédric](/galeries/82e2fb7b1796c75333af33b8/)
+* [Daniela](/galeries/40432545f76d75d2d480e3df/)
+* [Erik](/galeries/5fd68d0ae394cfa175c0fa90/)

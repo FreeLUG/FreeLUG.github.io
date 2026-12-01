@@ -13,11 +13,12 @@ source_url: "https://www.freelug.org/spip.php?article615"
 Résumé de ma participation au Salon de la Maquette à Plonévez Porzay, les 19 et 21 mai 2007.
 
 Salut les AFOLS,  
-**–** Combien de temps mettez vous pour monter votre réseau ?  
-**–** Combien de temps pour le démontage ?  
-**–** Avez vous un camion ? Non, une GOLF.  
-**–** Est-ce que vous démontez pièce par pièce ?  
-**–** etc.
+
+* Combien de temps mettez vous pour monter votre réseau ?
+* Combien de temps pour le démontage ?
+* Avez vous un camion ? Non, une GOLF.
+* Est-ce que vous démontez pièce par pièce ?
+* etc.
 
 Telles étaient les questions fréquemment posées lors de la dernière édition du Salon de la Maquette à Plonévez Porzay, prés de Douarnenez, le week-end dernier.
 

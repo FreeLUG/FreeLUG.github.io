@@ -17,42 +17,43 @@ CR de la réunion du CA du 10 mai 2017
 _Début de séance : 20h47_
 
 _Présents (9) :_  
-**–** Erik Amzallag  
-**–** Pierre Charles  
-**–** Antoine Clément-Larosière  
-**–** Pierrick Francou  
-**–** Daniela Drost  
-**–** Sébastien Hamon  
-**–** Philippe Label  
-**–** Richard Lemeiter  
-**–** Yannick Vignat
+
+* Erik Amzallag
+* Pierre Charles
+* Antoine Clément-Larosière
+* Pierrick Francou
+* Daniela Drost
+* Sébastien Hamon
+* Philippe Label
+* Richard Lemeiter
+* Yannick Vignat
 
 _Excusés (3) :_
 
-**–** Pierre Laurenge  
-**–** Jérôme Teissier  
-**–** Xavier Viallefont
+* Pierre Laurenge
+* Jérôme Teissier
+* Xavier Viallefont
 
 _Ordre du jour :_
 
-**–** Expositions validées  
-**–** Briqu’Event
+* Expositions validées
+* Briqu’Event
 
 -   Briqu’Convention Villeurbanne
 -   Briqu’Expo Lyon
 -   Briqu’Expo Veneux-Les Sablons
 -   Briqu’Expo Toulouse
 
-**–** Nappes  
-**–** Tours de cou  
-**–** Nouveau site internet  
-**–** Local Rhône Alpes / Auvergne  
-**–** Validation des expositions  
-**–** LUGBulk  
-**–** REF  
-**–** Prévision week-end de rangement au local d’Orléans  
-**–** Comité Régionaux (mise à jour territoire et adhérents)  
-**–** Point adhérents
+* Nappes
+* Tours de cou
+* Nouveau site internet
+* Local Rhône Alpes / Auvergne
+* Validation des expositions
+* LUGBulk
+* REF
+* Prévision week-end de rangement au local d’Orléans
+* Comité Régionaux (mise à jour territoire et adhérents)
+* Point adhérents
 
 ## Expositions
 
@@ -62,17 +63,21 @@ Nous sommes de nouveau invité à participer à l’exposition de Fontaines sur 
 
 ## Briqu’Events
 
-**–** Briqu’Convention Villeurbanne :  
+* Briqu’Convention Villeurbanne :
+
 Pierre L, étant absent, nous a fait part par mail du bilan de cette nouvelle édition. Quelques 1171 visiteurs sont venus. Le chiffre est moins élevé que l’édition précédent mais suffisant pour satisfaire les 2 associations organisatrices. Il semble que cela soit du à un problème de distribution de flyers sur le campus de l’INSA. Le résultat financier est positif et sera donc partagé comme prévu entre FreeLUG et l’association des étudiants de l’INSA à parts égales.
 
-**–** Briqu’Expo Lyon  
+* Briqu’Expo Lyon
+
 Antoine nous fait part de l’avancement de l’organisation :  
 La prévente des entrées doit entrer en vigueur le week-end suivant cette réunion. Et les organisateurs vont profiter du salon "Super Demain" pour continuer la promotion de l’événement.
 
-**–** Briqu’Expo Veneux - Les Sablons  
+* Briqu’Expo Veneux - Les Sablons
+
 Daniela nous informe que les exposants et vendeurs de la dernière édition veulent revenir. Elle en a pris note mais regarde également si des nouveaux exposants peuvent être intégrés ou pas. La promotion a été commencée en assistant à l’exposition de Puissance Brick à Montereau Fault Yonne (77) et va continuer avec l’exposition de French’brick à Villabé (91). Richard demande à ce qu’un pré bilan comptable soit fait cette année pour anticiper les questions de budget et trésorerie.
 
-**–** Briqu’Expo Toulouse  
+* Briqu’Expo Toulouse
+
 Daniela continue pour nous faire part des difficultés d’organisation pour ce nouvel événement en région toulousaine. Le souci vient de l’INSA de Toulouse qui est plus fébrile que celle de Villeurbanne dans l’organisation d’une telle exposition.
 
 ## Nappes

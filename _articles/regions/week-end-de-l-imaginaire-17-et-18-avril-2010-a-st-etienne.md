@@ -29,8 +29,11 @@ FreeLUG présentera un diorama Castle et Star Wars.
 Nous proposerons aussi au public de découvrir les nouveaux jeux de sociétés LEGO.
 
 Donc si vous êtes intéressé par le jeu, venez nous voir !  
-**–** Le site de l’association organisatrice :  
+
+* Le site de l’association organisatrice :
+
 [les nocturnes foreziennes](http://www.nocturnes-foreziennes.org/)  
-**–** [Résumé de notre participation en 2009](/articles/36-heures-de-lego-non-stop-a-saint-etienne/)
+
+* [Résumé de notre participation en 2009](/articles/36-heures-de-lego-non-stop-a-saint-etienne/)
 
 ![](/media/archive/2010/a33baa86255889df05e539ea.webp)

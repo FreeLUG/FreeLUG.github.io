@@ -52,7 +52,8 @@ Une présentation sous forme de diapositives PowerPoint sert de support à la pr
 
 Le conseil d’administration provisoire était composé des membres suivants :
 
-**–** Le bureau  
+* Le bureau
+
 Président : Pascal BRUGIER  
 Vice Président : Loys BAILLY  
 Trésorier : Gaël FRAZIER  
@@ -60,7 +61,8 @@ Trésorier adjoint : Marc SHICKELE
 Secrétaire général : Yann LAURENT  
 Secrétaire adjoint : Jean-Louis BERGAMO
 
-**–** Autres membres :  
+* Autres membres :
+
 Jean-baptiste PEAQUIN  
 Pascal BREARD  
 Gilles Michelletti  
@@ -117,25 +119,25 @@ FreeLUG remercie Jérôme TEISSIER pour son investissement dans la liste de diff
 
 Enumération des différentes activités de l’association depuis sa création :
 
-**–** Création de l’association
+* Création de l’association
 
 L’association a été créée le 18 février 2003 avec parution au Journal Officiel le 26 avril. Le président n’a pas encore reçu l’exemplaire correspondant du JO.  
 L’annonce peut être retrouvée sur le site du JO ([http://www.journal-officiel.gouv.fr/](http://www.journal-officiel.gouv.fr/))  
 Le compte rendu de l’AG sera envoyé en préfecture après approbation par le CA.
 
-**–** Création d’une boite postale
+* Création d’une boite postale
 
 FREELUG  
 Boite postale 3  
 91241 SAINT MICHEL SUR ORGE CEDEX
 
-**–** Ouverture du Compte CCP
+* Ouverture du Compte CCP
 
 L’ouverture est en cours. La publication au JO était indispensable. Le rendez-vous est pris pour le samedi 24 mai.
 
 NdR : depuis la tenue de l’AG, le compte a été ouvert
 
-**–** Montant de la cotisation pour 2003
+* Montant de la cotisation pour 2003
 
 Le montant a été fixé, et voté par les membres temporaires du CA.  
 10 euros pour les membres âgés de moins de 16 ans.  
@@ -144,7 +146,7 @@ Tout don est accepté.
 
 La question des membres gratuits sera rediscutée par le CA lors de prochaines réunions.
 
-**–** Choix du Logo de l’association
+* Choix du Logo de l’association
 
 Le logo a été choisi par vote par les membres temporaires du CA.  
 FreeLUG tient tout particulièrement à remercier Eric Druon pour sa contribution majeur dans la création du [logo](http://photos.freelug.org/diapo.php?cat=4&expand=all).
@@ -153,7 +155,7 @@ FreeLUG tient tout particulièrement à remercier Eric Druon pour sa contributio
 
 ## Activités traditionnelles
 
-**–** Visite à Londres le 5 mars 2003 de Pascal BRUGIER et Gaël FRAZIER :
+* Visite à Londres le 5 mars 2003 de Pascal BRUGIER et Gaël FRAZIER :
 
 Pourquoi ? Car un nombre important de service LEGO est installé à Londres (et qu’on ne trouve pas en France) et le président temporaire, Pascal BRUGIER a régulièrement des relations avec le Service Commercial (SC) à Londres. Aujourd’hui, peu de services de la compagnie restent localisés en France, quelques commerciaux seulement.
 
@@ -163,16 +165,16 @@ Le compte rendu détaillé de cette réunion est disponible sur :
 
 La responsable marketing est régulièrement tenue au courant par email des activités de l’association (salons etc...) par Gaël FRAZIER
 
-**–** Vente de sets promotionnel Velux et Maersk
+* Vente de sets promotionnel Velux et Maersk
 
 FreeLUG tient à remercier Pascal BRUGIER pour son implication dans la recherche de ces promotions.
 
-**–** Compétition de sumo
+* Compétition de sumo
 
 Organisée par Jean-Louis BERGAMO et Philippe HURBAIN  
 Voir [Competition SUMO](/articles/competition-sumo/)
 
-**–** Exposition de Bourgoin, en Rhône-Alpes
+* Exposition de Bourgoin, en Rhône-Alpes
 
 Participation à l’exposition organisée par Loys BAILLY alors que l’association n’était pas encore créée. De très bonnes retombées au niveau régional.
 
@@ -180,7 +182,7 @@ FreeLUG tient à remercier les organisateurs, et les membres de FreeLUG impliqu�
 
 Voir [Expo de Bourgoin : compte-rendu](/articles/expo-de-bourgoin-compte-rendu/)
 
-**–** Exposition de Plobsheim, en Alsace
+* Exposition de Plobsheim, en Alsace
 
 Participation à l’exposition organisée par Marc SHICKELE et Fabien Bontemps
 
@@ -188,7 +190,7 @@ FreeLUG tient à remercier les organisateurs, et les membres de FreeLUG impliqu�
 
 Voir [Expo Plobsheim 5 et 6 avril 2003](/articles/expo-plobsheim-5-et-6-avril-2003/)
 
-**–** Visite en groupe du salon de la maquette à Paris
+* Visite en groupe du salon de la maquette à Paris
 
 FreeLUG tient à remercier Fabien Bontemps pour l’organisation de la logistique sur Paris.
 
@@ -198,23 +200,23 @@ NB : nous avons deux membres belges, un suisse, et un potentiellement américai
 
 ## Activités à venir
 
-**–** Exposition à la tour du Pin, en Rhône-Alpes
+* Exposition à la tour du Pin, en Rhône-Alpes
 
 Voir [Expo - la Tour du Pin](/articles/expo-la-tour-du-pin/)
 
-**–** Plaquette à finaliser
+* Plaquette à finaliser
 
 Une première version est déjà disponible. Voir avec Pascal BRUGIER ou Yann LAURENT.
 
-**–** Lettre d’information à formaliser
+* Lettre d’information à formaliser
 
 Des discussions sont en cours sur le format, la destination et la périodicité de la lettre.
 
-**–** Legoworld 2003
+* Legoworld 2003
 
 Cet événement est organisé par l’association hollandaise à Zwolle en octobre 2003. Des discussions sont en cours sur la forme de la participation de l’association à cet événement.
 
-**–** Visite du parc Legoland en grand Bretagne.
+* Visite du parc Legoland en grand Bretagne.
 
 Pourquoi la Grande Bretagne ?  
 En raison de nos contacts déjà établis à Londres avec le service commercial de Lego.  
@@ -222,15 +224,15 @@ En raison d’une maîtrise plus importante de l’anglais par les membres de Fr
 
 ## Autres expositions à venir ?
 
-**–** Au musée de l’air début 2004
+* Au musée de l’air début 2004
 
 L’association du musée de l’air serait intéressée par l’exposition des modèles de LEGO ayant trait à l’aéronautique. Pascal BRUGIER nous détaille les intérêts et avantages de cette exposition.
 
-**–** Commune de Betton a cote de Rennes en novembre.
+* Commune de Betton a cote de Rennes en novembre.
 
 Gaël FRAZIER nous tient au courant de ses contacts.
 
-**–** Schirmeck (à 40km à l’ouest de Strasbourg) le 22 juin
+* Schirmeck (à 40km à l’ouest de Strasbourg) le 22 juin
 
 Marc SHICKELE nous tient au courant de ses contacts.
 
@@ -301,14 +303,16 @@ Le rapport moral est approuvé à l’unanimité. cf le [Resultat du vote](http:
 
 ## Rapport financier
 
-**–** [Base de calcul](http://photos.freelug.org/photo.php?num=28&cat=24&expand=all)  
-**–** [Produits](http://photos.freelug.org/photo.php?num=29&cat=24&expand=all)  
-**–** [Charges](http://photos.freelug.org/photo.php?num=30&cat=24&expand=all)  
-**–** [Résultats](http://photos.freelug.org/photo.php?num=31&cat=24&expand=all)  
-**–** [Actif](http://photos.freelug.org/photo.php?num=32&cat=24&expand=all)  
+* [Base de calcul](http://photos.freelug.org/photo.php?num=28&cat=24&expand=all)
+* [Produits](http://photos.freelug.org/photo.php?num=29&cat=24&expand=all)
+* [Charges](http://photos.freelug.org/photo.php?num=30&cat=24&expand=all)
+* [Résultats](http://photos.freelug.org/photo.php?num=31&cat=24&expand=all)
+* [Actif](http://photos.freelug.org/photo.php?num=32&cat=24&expand=all)
+
 Les charges prévues sont actuellement inférieures ce que nous avons déjà en caisse. I.e., le budget est déjà valable même si nous n’atteignons pas 50 adhérents
 
-**–** [passif](http://photos.freelug.org/photo.php?num=33&cat=24&expand=all)  
+* [passif](http://photos.freelug.org/photo.php?num=33&cat=24&expand=all)
+
 La notion de membre fondateur a été évoquée et devra être discuté au sein du CA.
 
 ## Question réponses sur le rapport moral :
@@ -336,7 +340,8 @@ Le rapport financier est approuvé à l’unanimité.[resultat du vote](http://g
 
 ## Autres remarques et/ou questions :
 
-**–** Certains se sont plaints d’un manque d’ouverture du CA dans ses décisions.  
+* Certains se sont plaints d’un manque d’ouverture du CA dans ses décisions.
+
 Remarque : il serait judicieux que des discussions soient ouvertes à tous les adhérents avant de prendre des décisions, afin que les adhérents ne se sentent mis à l’écart des choix de l’association.
 
 L’AG est close le jeudi 22 mai a 22h30

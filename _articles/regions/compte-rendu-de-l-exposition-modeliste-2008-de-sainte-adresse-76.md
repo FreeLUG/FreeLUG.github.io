@@ -100,5 +100,6 @@ Un grand merci au responsable du magasin Toys’r’Us de Montivilliers, qui nou
 * * *
 
 _Galeries de photos :_  
-**–** [Photos de Pierre](/galeries/d0ddb8212d34317dac324f10/)  
-**–** [Photos de Pascal](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=350872)
+
+* [Photos de Pierre](/galeries/d0ddb8212d34317dac324f10/)
+* [Photos de Pascal](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=350872)

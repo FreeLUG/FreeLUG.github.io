@@ -53,25 +53,28 @@ La réponse a déjà été donnée par Erik dans l’ancien article « Comment j
 **Quelques statistiques**
 
 _Visites :_  
-**–** 2,5 millions de visites depuis le début, environ 1000 par jour actuellement.
+
+* 2,5 millions de visites depuis le début, environ 1000 par jour actuellement.
 
 _Articles les plus consultés, dans l’ordre décroissant :_  
-**–** [Erreurs Notices de montage Visorak BIONICLE](/articles/erreurs-notices-de-montage-visorak-bionicle/) (et oui, Bionicle en premier ! )  
-**–** [Montage commenté du nouveau Faucon Millenium (4504)](/articles/montage-commente-du-nouveau-faucon-millenium-4504/)  
-**–** [Maxi Toys Brétigny (91) - Partenaire FreeLUG](/articles/maxi-toys-bretigny-91-partenaire-freelug/)  
-**–** [Set 8455 : Le tractopelle](https://freelug.org/spip.php?article139)  
-**–** [Nous contacter](/articles/nous-contacter/)  
-**–** [Où puis-je me procurer des instructions de montage LEGO® officiels ?](/articles/ou-puis-je-me-procurer-des-instructions-de-montage-lego-officiels/)  
-**–** [Les vaisseaux SW en LEGO®](/articles/les-vaisseaux-sw-en-lego/)  
-**–** [LEGO® trains and decorative purpose design : the lettering](/articles/lego-trains-and-decorative-purpose-design-the-lettering/)  
-**–** [Montage commenté du Cloud City (N°10123)](/articles/montage-commente-du-cloud-city-n-10123/)  
-**–** [Le Mondial du Modélisme 2007 au jour le jour](/articles/le-mondial-du-modelisme-2007-au-jour-le-jour/)
+
+* [Erreurs Notices de montage Visorak BIONICLE](/articles/erreurs-notices-de-montage-visorak-bionicle/) (et oui, Bionicle en premier ! )
+* [Montage commenté du nouveau Faucon Millenium (4504)](/articles/montage-commente-du-nouveau-faucon-millenium-4504/)
+* [Maxi Toys Brétigny (91) - Partenaire FreeLUG](/articles/maxi-toys-bretigny-91-partenaire-freelug/)
+* [Set 8455 : Le tractopelle](https://freelug.org/spip.php?article139)
+* [Nous contacter](/articles/nous-contacter/)
+* [Où puis-je me procurer des instructions de montage LEGO® officiels ?](/articles/ou-puis-je-me-procurer-des-instructions-de-montage-lego-officiels/)
+* [Les vaisseaux SW en LEGO®](/articles/les-vaisseaux-sw-en-lego/)
+* [LEGO® trains and decorative purpose design : the lettering](/articles/lego-trains-and-decorative-purpose-design-the-lettering/)
+* [Montage commenté du Cloud City (N°10123)](/articles/montage-commente-du-cloud-city-n-10123/)
+* [Le Mondial du Modélisme 2007 au jour le jour](/articles/le-mondial-du-modelisme-2007-au-jour-le-jour/)
 
 _Les auteurs aux 100+ articles :_  
-**–** [Erik](/auteurs/2/), 265 articles (dont une bonne soixantaine de compte rendus de réunion de CA)  
-**–** [Didier E](/auteurs/24/), 168 articles  
-**–** [Jean-Louis](/auteurs/1/), 144 articles  
-**–** [Jac](/auteurs/16/), 125 articles
+
+* [Erik](/auteurs/2/), 265 articles (dont une bonne soixantaine de compte rendus de réunion de CA)
+* [Didier E](/auteurs/24/), 168 articles
+* [Jean-Louis](/auteurs/1/), 144 articles
+* [Jac](/auteurs/16/), 125 articles
 
 Mais la vrai statistique intéressante, c’est celle qui dit que les deux tiers des adhérents sont coauteurs sur au moins un article. Ce qui veut dire que cette très grande majorité a, soit rédigé une fois un article sur le thème de nos petites briques, soit participé à une rencontre/exposition. Des membres actifs donc !
 

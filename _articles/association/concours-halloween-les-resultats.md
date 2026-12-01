@@ -71,12 +71,13 @@ Ne s’ouvre que le 31 octobre au soir, et qui sait ce qui en sortira... ???
 **5\. Charles F. "Orange Electric Tower"**  
 Pour les couleurs et le choix des pièces, le début fut fastidieux, puis l’inspiration est venue : l’idée d’une éolienne et sa machinerie en sous-sol ; au fil du processus, cela est devenu une tour avec une turbine à vent à son sommet.  
 Je la décompose comme suit :  
-**–** Etage 1, Chambre du Space Man Orange  
-**–** Etage 2, Chambre à coucher de Cat Woman, maitresse SM dans son donjon  
-**–** Etage 3, Sculpture urbaine ou emblème publicitaire…  
-**–** Etage 4, Machinerie, gestion technique  
-**–** Etage 5 ,Machinerie, une sorte de condensateur, accumulateur  
-**–** Etage 6, Toit avec mat en son centre, Turbine à vent
+
+* Etage 1, Chambre du Space Man Orange
+* Etage 2, Chambre à coucher de Cat Woman, maitresse SM dans son donjon
+* Etage 3, Sculpture urbaine ou emblème publicitaire…
+* Etage 4, Machinerie, gestion technique
+* Etage 5 ,Machinerie, une sorte de condensateur, accumulateur
+* Etage 6, Toit avec mat en son centre, Turbine à vent
 
 [![](/media/archive/2020/a5a8b075c0f11c1bed08727f.webp)](/media/archive/2020/original-1b24da80fe93b8424ce4726d.webp)
 

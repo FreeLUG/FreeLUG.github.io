@@ -34,10 +34,11 @@ Le FreeLUGien est quant à lui intéressé tout d’abord par l’accueil qui lu
 Un des premiers services que nous attendons est donc de pouvoir trouver, à l’instant où nous déciderons de notre achat, le modèle que nous avons préalablement sélectionné. Certains revendeurs n’hésitent donc pas à nous réserver nos modèles préférés et à nous informer des arrivages des nouvelles séries.
 
 Le deuxième service est évidemment le prix et ce service sur le prix peut s’obtenir de différentes façons :  
-**–** Remise spécifiques aux adhérents  
-**–** Priorité sur les promotions et les fins de série  
-**–** Conditions particulières sur l’achat d’invendus  
-**–** Dispositifs de fidélisation attractifs
+
+* Remise spécifiques aux adhérents
+* Priorité sur les promotions et les fins de série
+* Conditions particulières sur l’achat d’invendus
+* Dispositifs de fidélisation attractifs
 
 ## Les opportunités d’un partenariat
 
@@ -54,8 +55,9 @@ Et puis ponctuellement, je sais que certains de nos membres sont prêts à faire
 FreeLUG est une association à but non lucratif, il est donc totalement exclus que les services susceptibles d’être rendus par FreeLUG fassent l’objet d’une transaction commerciale quelconque. Il n’y aura jamais de tarification des prestations susceptibles d’être offertes par FreeLUG vis à vis d’un revendeur.
 
 Certes, il est prévu que les adhérents puissent faire des dons à l’association, mais aucun marchandage ne saurait impliquer l’association ou un adhérent vis à vis d’un revendeur :  
-**–** En clair, un revendeur, peut tout à fait devenir adhérent de FreeLUG et verser une cotisation du montant qu’il souhaite (en respectant le montant minimum), cela ne lui confère aucun droit supplémentaire par rapport à n’importe quel autre adhérent.  
-**–** Autre exemple, si un adhérent propose de faire une annonce sur une liste de diffusion d’une promotion sur des invendus annoncée par un revendeur partenaire, cela ne garantit en rien le revendeur que les membres de FreeLUG vont écouler son stock d’invendus.
+
+* En clair, un revendeur, peut tout à fait devenir adhérent de FreeLUG et verser une cotisation du montant qu’il souhaite (en respectant le montant minimum), cela ne lui confère aucun droit supplémentaire par rapport à n’importe quel autre adhérent.
+* Autre exemple, si un adhérent propose de faire une annonce sur une liste de diffusion d’une promotion sur des invendus annoncée par un revendeur partenaire, cela ne garantit en rien le revendeur que les membres de FreeLUG vont écouler son stock d’invendus.
 
 A l’inverse, un revendeur, qui pour une raison quelconque ne souhaiterait plus assurer de rôle de promotion de l’association, peut suspendre à tout moment le partenariat. Il va de soit que toute suspension du partenariat par l’une des parties entraine évidemment la réciprocité de cette suspension par l’autre partie.
 
@@ -72,11 +74,12 @@ Ce courrier indique clairement qu’aucun engagement ne lie chacune des parties 
 Il est donc demandé aux membres qui souhaiteraient promouvoir un revendeur de leur connaissance, de présenter aux membres du CA les informations nécessaire à leur prise de décision.
 
 A savoir :  
-**–** Raison sociale du revendeur,  
-**–** Nom et coordonnées du responsable,  
-**–** Adresse,  
-**–** Horaire d’ouverture,  
-**–** Nature des prestations offertes aux adhérents (sur présentation de la carte) ou aux clients se recommandant de FreeLUG.
+
+* Raison sociale du revendeur,
+* Nom et coordonnées du responsable,
+* Adresse,
+* Horaire d’ouverture,
+* Nature des prestations offertes aux adhérents (sur présentation de la carte) ou aux clients se recommandant de FreeLUG.
 
 ETAPE 2 - CONTACT
 
@@ -99,10 +102,11 @@ Afin d’éviter une certaine désorganisation, il est souhaitable, de faire con
 Le CA désignera donc pour chaque mise en place d’un partenariat, le membre FreeLUG qui servira de point de contact entre l’association et le revendeur.
 
 Ce point de contact prendra à sa charge :  
-**–** La réalisation des articles présentant le revendeur et l’élaboration des messages promotionnels le concernant,  
-**–** La diffusion auprès du revendeur des plaquettes d’information de FreeLUG et du FreeLUG mag (diffusion limitée à 1 exemplaire),  
-**–** La coordination des actions spécifiques mises en place dans le cadre du partenariat (affichage, animation, promotions des expositions),  
-**–** Les conseils éventuels à apporter au revendeur concernant les difficultés de montage de certains modèles, leur attractivité au sein de l’association, les besoins spécifiques des membres de FreeLUG.
+
+* La réalisation des articles présentant le revendeur et l’élaboration des messages promotionnels le concernant,
+* La diffusion auprès du revendeur des plaquettes d’information de FreeLUG et du FreeLUG mag (diffusion limitée à 1 exemplaire),
+* La coordination des actions spécifiques mises en place dans le cadre du partenariat (affichage, animation, promotions des expositions),
+* Les conseils éventuels à apporter au revendeur concernant les difficultés de montage de certains modèles, leur attractivité au sein de l’association, les besoins spécifiques des membres de FreeLUG.
 
 Il va de soi que toute publication fait l’objet de la modération habituelle et que le point de contact qui assure un rôle primordial dans les relations entre FreeLUG et le revendeur ne saurait prendre une quelconque responsabilité outrepassant son rôle au sein de l’association.
 
@@ -117,8 +121,9 @@ La diffusion des informations commerciales (offres saisonnières, promotions) s�
 Attention de respecter les règles internes concernant la diffusion d’information soit générales, soit exclusivement réservées aux adhérents.
 
 S’assurer également de l’acceptation par le revendeur de la diffusion de toute information :  
-**–** L’article de présentation sera d’abord tiré sur papier et présenté au revendeur avant publication.  
-**–** La diffusion d’informations commerciales, doit faire l’objet d’un document courrier ou fax adressé par le revendeur à son point de contact. Un exemplaire du mail diffusant l’information sera retourné au revendeur.
+
+* L’article de présentation sera d’abord tiré sur papier et présenté au revendeur avant publication.
+* La diffusion d’informations commerciales, doit faire l’objet d’un document courrier ou fax adressé par le revendeur à son point de contact. Un exemplaire du mail diffusant l’information sera retourné au revendeur.
 
 FreeLUG ne peut couvrir aucune responsabilité concernant la diffusion d’information fausse ou erronnée. Le point de contact sera le seul responsable de ses écrits, il convient donc de bien avoir l’aval du revendeur avant de diffuser des informations.
 

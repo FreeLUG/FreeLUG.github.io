@@ -30,5 +30,6 @@ Prochain rendez vous : Relecq Kerhuon prés de Brest (21 et 22 Octobre) avant L
 Merci à Rémi, Patrick, Fabien, et autres dont je ne sais plus leurs prénoms pour leur passage à Cholet.
 
 Galeries de photos :  
-**–** [Photos de Rémi](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=167736)  
-**–** [Photos de Fabien](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=210540)
+
+* [Photos de Rémi](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=167736)
+* [Photos de Fabien](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=210540)

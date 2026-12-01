@@ -15,43 +15,46 @@ CR de la réunion du CA des 8 et 9 mars 2025
 CR de la réunion du CA des 8 et 9 mars 2025
 
 Présents (6) :  
-**–** Erik AMZALLAG  
-**–** Emmanuel BONNARD  
-**–** Nicolas CHARNAY  
-**–** Sébastien HAMON  
-**–** Stéphane PARADOT  
-**–** Nicolas WEEGER
+
+* Erik AMZALLAG
+* Emmanuel BONNARD
+* Nicolas CHARNAY
+* Sébastien HAMON
+* Stéphane PARADOT
+* Nicolas WEEGER
 
 Excusés (1) :  
-**–** Didier MALON
+
+* Didier MALON
 
 Absent (1) :  
-**–** François DISDIER
+
+* François DISDIER
 
 Ordre du jour pour le week-end :
 
-**–** Communications sur nos expositions / animations  
-**–** Nouvelles règles d’accession au Bulk  
-**–** Préparation de l’Assemblée Générale  
-**–** Avenir des Comités Régionaux en perdition  
-**–** Récompenses des adhérents ayant participés aux constructions de fleurs pour la maison du Danemark.  
-**–** Mise à jour de l’application de gestion des boîtes.
+* Communications sur nos expositions / animations
+* Nouvelles règles d’accession au Bulk
+* Préparation de l’Assemblée Générale
+* Avenir des Comités Régionaux en perdition
+* Récompenses des adhérents ayant participés aux constructions de fleurs pour la maison du Danemark.
+* Mise à jour de l’application de gestion des boîtes.
 
 _Avant le début de la réunion, un point est fait sur différentes demandes d’adhérents :_
 
-**–** Validation de la participation de FreeLUG à la Japan Touch de Lyon les 17 et 18 mai 2025  
-**–** Validation de la participation de FreeLUG à la médiathèque de Saint Doulchard (18) octobre / novembre 2025  
-**–** Validation de la participation de FreeLUG à un atelier mosaïque à Jouarre (77) du 10 au 14 décembre 2025  
-**–** Le CA refuse 2 demandes de participation car les demandes ne rentrent pas dans nos buts associatifs.
+* Validation de la participation de FreeLUG à la Japan Touch de Lyon les 17 et 18 mai 2025
+* Validation de la participation de FreeLUG à la médiathèque de Saint Doulchard (18) octobre / novembre 2025
+* Validation de la participation de FreeLUG à un atelier mosaïque à Jouarre (77) du 10 au 14 décembre 2025
+* Le CA refuse 2 demandes de participation car les demandes ne rentrent pas dans nos buts associatifs.
 
-**–** Validation du prêt de matériels (passe câble) à l’association Briques Mulsanne (pour rappel plusieurs de leurs adhérents sont également adhérents de FreeLUG)
+* Validation du prêt de matériels (passe câble) à l’association Briques Mulsanne (pour rappel plusieurs de leurs adhérents sont également adhérents de FreeLUG)
 
-**–** Validation de la prise en charge du budget de la galette des rois pour le CoR Occitanie dans leur budget  
-**–** Validation de dépenses de briques en provenance du Store de Toulouse sur le budget du CoR Occitanie
+* Validation de la prise en charge du budget de la galette des rois pour le CoR Occitanie dans leur budget
+* Validation de dépenses de briques en provenance du Store de Toulouse sur le budget du CoR Occitanie
 
-**–** Attente du retour de certains adhérents pour le renouvellement de la cotisation FFMF
+* Attente du retour de certains adhérents pour le renouvellement de la cotisation FFMF
 
-**–** La livraison de la commande de vêtements est prévue pour la mi-mars.
+* La livraison de la commande de vêtements est prévue pour la mi-mars.
 
 **Communication autour de nos participations aux expositions/animations :**
 
@@ -68,8 +71,9 @@ Nicolas W se propose pour établir une ébauche et la partager.
 Manu nous faire savoir qu’il a discuté avec plusieurs présidents d’autres associations fans de LEGO pour connaître leurs exigences pour accéder au Bulk. Il en ressort que FreeLUG est relativement trop souple.
 
 Afin de contrer cette souplesse, nous décidons de fixer les règles suivantes, applicables pour le futur Bulk 2026 et après diffusion des informations lors de l’Assemblée Générale de 2025.  
-**–** Chaque adhérent souhaitant participer devra obtenir un minimum de 400 points.  
-**–** Chaque membre supplémentaire pour une famille rajoutera 100 points de plus par personne.
+
+* Chaque adhérent souhaitant participer devra obtenir un minimum de 400 points.
+* Chaque membre supplémentaire pour une famille rajoutera 100 points de plus par personne.
 
 Les points pourront être obtenus comme suit et ou choix :
 
@@ -93,23 +97,29 @@ Dès l’an prochain, il y aura une prise en comte de ces points pour le choix e
 
 **Préparation de l’Assemblée Générale 2025**
 
-**–** Goodies 2025 :  
+* Goodies 2025 :
+
 Plusieurs propositions sont faites et celle retenue est la création d’un porte clés en briques 2x4 blanches avec notre logo imprimé sur chacune des grandes faces
 
-**–** Membres à l’honneur 2025 :  
+* Membres à l’honneur 2025 :
+
 Plusieurs propositions sont faites. Le CA a retenu Laurent ELLERBACH et Lionel TOSAN pour leur création de nombreux topics de MOC sur le forum.  
 Didier et Erik arrêtant leur action au sein du CA seront mis à l’honneur, notamment Erik pour ses 22 années de présence au CA.
 
-**–** Logo de la carte de membre :  
+* Logo de la carte de membre :
+
 Il est décidé avec concertation du responsable GFC que le logo sera le MOC gagnant du concours de création de caisses à savons - concours lancé pour la prochaine assemblée générale.
 
-**–** Ventilation de la comptabilité :  
+* Ventilation de la comptabilité :
+
 Avec l’aide des trésoriers, nous faisons un point sur la comptabilité de l’association pour 2024. Il y a 22749,62 € à répartir pour avoir un équilibre entre l’actif et le passif.
 
-**–** Vente de cartons de pièces issues d’Histoires en Briques :  
+* Vente de cartons de pièces issues d’Histoires en Briques :
+
 Comme lors de la REF, le CA propose aux adhérents présents et représentés d’acquérir un carton de pièces (vrac) et inconnues de 3 kg au prix de 10 €. Cette vente est réservée aux personnes n’ayant pas pu bénéficier de celle organisée pour la REF 2025. Pour les représentés, cela est fait uniquement sur consignes de ces derniers.
 
-**–** Création d’un nouveau CoR  
+* Création d’un nouveau CoR
+
 Faisant suite à la distribution de sets en 2024 pour lancer un CoR en Normandie, les adhérents locaux sont motivés et demandent la création d’un CoR regroupant les départements 14, 27 et 76. Les secrétaires réceptionnent les demandes pour vérifier que cela correspondent aux statuts des CoR.
 
 Le nom sera CoR Moran et le responsable : Serge DALLET
@@ -122,10 +132,11 @@ Nicolas C profite de ce point pour proposer de nouvelles règles sur le budget r
 En relisant les statuts actuels des CoR, il n’est fait aucunement point de la perte du budget au bout de 2 ans sans nouvelle rentrée d’argent. Nicolas a donc repris les anciennes comptabilités et a identifié que l’ensemble des CoR actuels dispose encore de budget pour leurs activités.
 
 Les budgets sont les suivants :  
-**–** CoR Massif Central : 680,44 €  
-**–** CoR Nord MacLeod : 246,29 €  
-**–** CoR Occitanie : 1898,30 €  
-**–** CoR Team Rhône Alpes FreeLUG : 1127.88 €
+
+* CoR Massif Central : 680,44 €
+* CoR Nord MacLeod : 246,29 €
+* CoR Occitanie : 1898,30 €
+* CoR Team Rhône Alpes FreeLUG : 1127.88 €
 
 Ce restant de budget permettra peut être de relancer ces CoR en perdition. Toutefois, lors de la ventilation du budget de l’association, nous avons décidé d’octroyer 2000 € pour des activités régionales en appui s’il le faut.
 

@@ -15,24 +15,25 @@ CR de la réunion du CA des 24 et 25 Février 2018
 ## Ordre du jour
 
 _Présents (9) :_  
-**–** Erik Amzallag  
-**–** Pierrick Francou  
-**–** Sébastien Hamon  
-**–** Philippe Label  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Jérôme Teissier (uniquement le samedi)  
-**–** Xavier Viallefont  
-**–** Yannick Vignat (uniquement le samedi)
+
+* Erik Amzallag
+* Pierrick Francou
+* Sébastien Hamon
+* Philippe Label
+* Pierre Laurenge
+* Richard Lemeiter
+* Jérôme Teissier (uniquement le samedi)
+* Xavier Viallefont
+* Yannick Vignat (uniquement le samedi)
 
 _Excusés (2) :_
 
-**–** Pierre Charles  
-**–** Daniela Drost
+* Pierre Charles
+* Daniela Drost
 
 _Ordre du jour :_
 
-**–** Outils informatique
+* Outils informatique
 
 -   Cloud
 -   Outil pour les réunions mensuelles
@@ -41,11 +42,11 @@ _Ordre du jour :_
 -   Facebook
 -   Forum
 
-**–** Point Briqu’Events et politique des expositions  
-**–** Processus de validation des expositions  
-**–** Budget 2018  
-**–** Règle de participation Lugbulk  
-**–** Organisation Assemblée Générale
+* Point Briqu’Events et politique des expositions
+* Processus de validation des expositions
+* Budget 2018
+* Règle de participation Lugbulk
+* Organisation Assemblée Générale
 
 _Samedi 24 février_  
 _Début de séance : 10h17_

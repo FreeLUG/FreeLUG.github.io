@@ -63,7 +63,8 @@ Informations sur l’événement :
 Organisé par L’association [LUG’Est](https://www.facebook.com/lugestfc/?fref=ts) à l’espace Rives du Doubs, à Doubs (25300) les 13 et 14 mai 2017.
 
 Animations prévues :  
-**–** Jeux de construction, tombola, boites à gagner...
+
+* Jeux de construction, tombola, boites à gagner...
 
 Horaires :
 

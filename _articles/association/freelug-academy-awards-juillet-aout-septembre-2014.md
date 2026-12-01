@@ -44,20 +44,23 @@ Mickbatto a proposé une escapade en Bretonie.
 Stéphane B. a fait voyager ses minifigs en Auvergne et en Vendée.
 
 Deux prix composés de minifigs étaient mis en jeu pour ce concours :  
-**–** le prix de l’album le plus original.  
-**–** le prix de la photo coup de cœur.
+
+* le prix de l’album le plus original.
+* le prix de la photo coup de cœur.
 
 Le jury était composé de :  
-**–** 11 membres de la FAA ne participant pas au concours ;  
-**–** 5 membres FreeLUG ne participant pas au concours.
+
+* 11 membres de la FAA ne participant pas au concours ;
+* 5 membres FreeLUG ne participant pas au concours.
 
 Voici le résultat des votes que nous avons effectués :
 
 Prix de l’album le plus original
 
 Votes exprimés : 10  
-**–** Stéphane : 9 voix  
-**–** Mickbatto : 1 voix
+
+* Stéphane : 9 voix
+* Mickbatto : 1 voix
 
 [![](/media/archive/2014/aa5f9477ee98b7fd4ff26bea.webp)](/media/archive/2014/original-3ee0ecec34de914ff1d3ae48.webp)
 
@@ -65,11 +68,12 @@ Stéphane remporte donc ce concours et, de ce fait, un lot de 5 LEGO Minifigures
 
 Prix de la photo coup de coeur :  
 Votes exprimés : 10  
-**–** Photo 3 : 1 voix  
-**–** Photo 4 : 1 voix  
-**–** Photo 5 : 3 voix  
-**–** Photo 6 : 1 voix  
-**–** Photo 10 : 4 voix
+
+* Photo 3 : 1 voix
+* Photo 4 : 1 voix
+* Photo 5 : 3 voix
+* Photo 6 : 1 voix
+* Photo 10 : 4 voix
 
 ![](/media/archive/2014/3dbbefd1c162e6f68cf3a27c.webp)
 
@@ -115,15 +119,17 @@ Le kiosque de Laurent C. :
 [![](/media/archive/2014/b5bae222ef345dbf19646d8c.webp)](/media/archive/2014/original-63486ad79a4ae95dcf757900.webp)
 
 Le jury était composé de :  
-**–** 11 membres de la FAA ne participant pas au concours ;  
-**–** 0 membres FreeLUG ne participant pas au concours.
+
+* 11 membres de la FAA ne participant pas au concours ;
+* 0 membres FreeLUG ne participant pas au concours.
 
 et voici le résultat des votes que nous avons effectués :
 
 Votes exprimés : 6  
-**–** Le kiosque de Laurent : 4 voix  
-**–** La station de vélo de Thomas : 1 voix  
-**–** Le grand passage à niveau de Sodamaître : 1 voix
+
+* Le kiosque de Laurent : 4 voix
+* La station de vélo de Thomas : 1 voix
+* Le grand passage à niveau de Sodamaître : 1 voix
 
 Laurent C. remporte donc ce concours et, de ce fait, un lot de 500 grammes de pièces diverses neuves (ou quasi neuves).
 
@@ -145,14 +151,16 @@ Et Scrat1982 (membre FAA) a proposé une église :
 [![](/media/archive/2014/ccdebbc8f21e960b3f9c8dfd.webp)](/media/archive/2014/original-fd1704b1174c460a2846d175.webp)
 
 Le jury était composé de :  
-**–** 10 membres de la FAA ne participant pas au concours ;  
-**–** 2 membres FreeLUG ne participant pas au concours.
+
+* 10 membres de la FAA ne participant pas au concours ;
+* 2 membres FreeLUG ne participant pas au concours.
 
 et voici le résultat des votes que nous avons effectués :
 
 Votes exprimés : 7  
-**–** Denis Ha. : 4 voix  
-**–** Scrat1982 : 3 voix
+
+* Denis Ha. : 4 voix
+* Scrat1982 : 3 voix
 
 Denis Ha. remporte donc ce concours et, de ce fait, un lot de trois sets city.
 
@@ -170,11 +178,12 @@ La Bretagne est souvent décriée car, soit disant, il pleut tout le temps.
 Il s’agissait donc d’imaginer ce dicton ou son contraire, sur une vignette 16x16.
 
 5 participants ayant comme décompte de point  
-**–** Thomas D. : 104 pts  
-**–** Serge D. : 94 pts  
-**–** Pierre C. : 91 pts  
-**–** Pascal B. : 83 pts  
-**–** Sasha Th. : hors concours
+
+* Thomas D. : 104 pts
+* Serge D. : 94 pts
+* Pierre C. : 91 pts
+* Pascal B. : 83 pts
+* Sasha Th. : hors concours
 
 Membres du Jury : "JAC", Géraldine, "Jul-boy" et "Bibou"
 
@@ -188,15 +197,16 @@ Cette année, Darth Vador, Emmet, Bilbo, Olivia, Donatello et toutes les autres 
 guider, vous deviez construire un phare sur la base d’un thème ayant déjà été commercialisé par The LEGO Group.
 
 9 participants ayant comme décompte de point  
-**–** Pierrick D : 125 pts  
-**–** Thomas D. : 123 pts  
-**–** Sébastien H. : 92 pts  
-**–** Pascal B. : 89 pts  
-**–** Pierre C. : 84 pts  
-**–** Médérik G. : 74 pts  
-**–** Gilles B. : 71 pts  
-**–** Sasha Th. : 64 pts  
-**–** Anaïs Th. : 49 pts
+
+* Pierrick D : 125 pts
+* Thomas D. : 123 pts
+* Sébastien H. : 92 pts
+* Pascal B. : 89 pts
+* Pierre C. : 84 pts
+* Médérik G. : 74 pts
+* Gilles B. : 71 pts
+* Sasha Th. : 64 pts
+* Anaïs Th. : 49 pts
 
 Membres du Jury : Yann , Rémi L., Jean Yves B., Mickael E. et un bulletin sans nom (mais ne participant au concours)
 

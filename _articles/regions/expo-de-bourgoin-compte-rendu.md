@@ -28,13 +28,14 @@ Et voila le jibouille qui arrive donc avec un énorme coffre sur un chariot à r
 "Euh... Ah oui, volontier !..."  
 J’arrive à sa voiture ; du train plein la banquette arrière et plein le coffre ! Là je me suis dit :" Whaou !.. Avec tout ça, on va se la donner un maximum..." J’étais super enthousiaste.  
 Et allez ! On est parti pour tout installer :  
-**–** une base lunaire de 15 plaques 32\*32 avec des sets de 1978 entre autre.  
-**–** un reseau train 9v de 5m de long sur 2m de large, avec 5 locos et 25 wagons.  
-**–** un petit réseau train 12v en cercle avec le TGV (??).  
-**–** quelques rails et deux locos 4,5 v.  
-**–** un monorail MOC  
-**–** des modèles Star Wars dont deux collectors.  
-**–** deux supercars technic.
+
+* une base lunaire de 15 plaques 32\*32 avec des sets de 1978 entre autre.
+* un reseau train 9v de 5m de long sur 2m de large, avec 5 locos et 25 wagons.
+* un petit réseau train 12v en cercle avec le TGV (??).
+* quelques rails et deux locos 4,5 v.
+* un monorail MOC
+* des modèles Star Wars dont deux collectors.
+* deux supercars technic.
 
 **L’ouverture**  
 Le dimanche, je suis arrivé avec Bobsup, qui nous a donc rejoint, pour l’ouverture de l’expo à 8h. Alors certe, nous étions un peu décalés avec nos modèles spaciaux par rapport au thème de l’expo qui était le jouet ancien, mais rapellons nous que la brique Lego existe depuis la fin des années 50, et que pour beaucoup de papas de maintenant, ça devient un jouet de leur enfance, et ça reveille la nostalgie...

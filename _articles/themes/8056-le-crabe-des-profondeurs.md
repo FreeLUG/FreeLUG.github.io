@@ -10,10 +10,10 @@ source_id: 1080
 source_url: "https://www.freelug.org/spip.php?article1080"
 ---
 
-**–** Référence : 8056  
-**–** Nom : Le crabe des profondeurs  
-**–** Nombre de pièces : 68  
-**–** Prix : 7,50 euro sur le [S@H](http://shop.lego.com/ByTheme/Product.aspx?p=8056&cn=616&d=70)
+* Référence : 8056
+* Nom : Le crabe des profondeurs
+* Nombre de pièces : 68
+* Prix : 7,50 euro sur le [S@H](http://shop.lego.com/ByTheme/Product.aspx?p=8056&cn=616&d=70)
 
 Contrairement aux boîtes du [Guerrier Manta](/articles/8073-le-guerrier-manta/) ou du [propulseur sous-marin](/articles/8072-le-propulseur-sous-marin/), la boîte du crabe indique d’emblée la présence d’une clé de l’ancienne cité de l’Atlantis ainsi que sa couleur, ici orange.
 

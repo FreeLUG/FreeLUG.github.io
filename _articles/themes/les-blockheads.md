@@ -21,7 +21,7 @@ Le concept est proche de celui de CubeDude d’Angus MacLane mais les personnage
 
 L’articulation employée est celle des Mixels, de type "towball and socket" (rotules) : un pièce avec une boule et une autre avec un réceptacle. Ce type de connexion est ancienne mais la version Mixel présente un frottement important permettant de figer une position.
 
-Les articulations "Mixel" ([1](http://alpha.bricklink.com/pages/clone/catalogitem.page?P=14704&idColor=86#T=C&C=86),[2](http://alpha.bricklink.com/pages/clone/catalogitem.page?P=15456&idColor=86#T=C&C=86),[3](http://alpha.bricklink.com/pages/clone/catalogitem.page?P=14417&idColor=85#T=C&C=85)) sont montées au centre du personnage en montage SNOT, laissant entre le corps et la tête un espace d’environ une plaque d’épaisseur. Les techniques et pièces SNOT étant nombreuses il n’y a pas de solution unique pour ce montage. Vous pouvez vous reporter à [ce document](http://freelug.org/IMG/pdf/LivreTechniquesAvancees.pdf) (un peu ancien) pour vous familiariser avec les techniques SNOT.
+Les articulations "Mixel" ([1](http://alpha.bricklink.com/pages/clone/catalogitem.page?P=14704&idColor=86#T=C&C=86),[2](http://alpha.bricklink.com/pages/clone/catalogitem.page?P=15456&idColor=86#T=C&C=86),[3](http://alpha.bricklink.com/pages/clone/catalogitem.page?P=14417&idColor=85#T=C&C=85)) sont montées au centre du personnage en montage SNOT, laissant entre le corps et la tête un espace d’environ une plaque d’épaisseur. Les techniques et pièces SNOT étant nombreuses il n’y a pas de solution unique pour ce montage. Vous pouvez vous reporter à [ce document](/media/archive/documents/d7a8536c510549b508dedddc.pdf) (un peu ancien) pour vous familiariser avec les techniques SNOT.
 
 ![](/media/archive/2015/2845f8002ad0264dc3cddebd.webp)
 
@@ -49,6 +49,6 @@ En français :
 
 ## Documents joints
 
--   **[GuideLine.pdf](https://www.freelug.org/IMG/pdf/GuideLine.pdf "Télécharger PDF - 426 kio")**
+-   **[GuideLine.pdf](/media/archive/documents/5d066fdd3bf52088d7baf6df.pdf "Télécharger PDF - 426 kio")**
     
     20 septembre 2015 \- PDF - 426 kio

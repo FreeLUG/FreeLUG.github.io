@@ -41,15 +41,15 @@ Les modules sont construits autour du NXT, sans beaucoup se préoccuper des cont
 
 Les deux modules sont construits avec les éléments des boîtes [8527](http://www.peeron.com/inv/sets/8527-1) et [8547](http://www.peeron.com/inv/sets/8547-1), sauf pour les postes de pilotage qui sont des rescapés des boîtes [Space Classic](http://www.peeron.com/inv/theme/LEGO/SYSTEM/Space/Classic) de mon enfance.
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/atabot-module.pdf "PDF - 3.7 Mio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/3d44b604464c5cb0fc046ab0.pdf "PDF - 3.7 Mio")
 
 **Instructions - module**
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/atabot-cabine.pdf "PDF - 1.4 Mio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/932701b849d21ea229f35385.pdf "PDF - 1.4 Mio")
 
 **Instructions - cabine de pilotage**
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/atabot-buts.pdf "PDF - 631.2 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/51df7f19722ea204860a2483.pdf "PDF - 631.2 kio")
 
 **Instructions - montants des buts**
 

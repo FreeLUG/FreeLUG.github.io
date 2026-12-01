@@ -24,5 +24,5 @@ Nous avons fait 850 entrées et avons des pistes pour améliorer une future édi
 
 ## Galeries photos
 
-**–** [Photos de Gilles](/galeries/2c6edd644eebe0ed24984c11/)  
-**–** [Photos d’Erik](/galeries/3ada3d1d45dca8607dee012e/)
+* [Photos de Gilles](/galeries/2c6edd644eebe0ed24984c11/)
+* [Photos d’Erik](/galeries/3ada3d1d45dca8607dee012e/)

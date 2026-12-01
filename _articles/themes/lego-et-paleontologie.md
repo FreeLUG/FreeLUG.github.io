@@ -20,13 +20,13 @@ Cependant le dinosaure est un animal "neuf" chez LEGO. Il apparaît seulement en
 
 ## DUPLO Dinosaure
 
-**–** le brachiosaure (le lézard à bras - sans doute le plus grand dinosaure herbivore, plus grand encore que le fameux diplodocus),
+* le brachiosaure (le lézard à bras - sans doute le plus grand dinosaure herbivore, plus grand encore que le fameux diplodocus),
 
 ![](/media/archive/2007/993790d991fdcbcdea78873c.webp)
 
-**–** le ptéranodon (aile sans dent - un des plus grands ptérosaures, reptiles volants),  
-**–** le tyrannosaure (T-rex - le lézard tyran étant le plus grand carnivore de son temps)  
-**–** et le tricératops (tête à trois cornes est un herbivore).
+* le ptéranodon (aile sans dent - un des plus grands ptérosaures, reptiles volants),
+* le tyrannosaure (T-rex - le lézard tyran étant le plus grand carnivore de son temps)
+* et le tricératops (tête à trois cornes est un herbivore).
 
 Certes les couleurs LEGO peuvent sembler manquer de réalisme. En fait, nous ne connaissons les dinosaures qu’à travers des fossiles et il est impossible de prouver quelles étaient leurs couleurs réelles ;-).
 
@@ -36,11 +36,11 @@ Les DUPLO sont sympathiques, mais ils sont très grossiers. La sortie en 2000 d�
 
 Dans cette série, les dinosaures sont au format "System" et constitués d’une à quelques pièces :
 
-**–** Un [tyrannosaure](http://www.bricklink.com/catalogItem.asp?P=30457c01)  
-**–** avec son [bébé](http://www.bricklink.com/catalogItem.asp?P=x92)  
-**–** un [tricératops](http://www.bricklink.com/catalogItem.asp?P=4465c01),  
-**–** un [ptéranodon](http://www.bricklink.com/catalogItem.asp?P=30478)  
-**–** et un [stégosaure](http://www.bricklink.com/catalogItem.asp?P=stegc01).
+* Un [tyrannosaure](http://www.bricklink.com/catalogItem.asp?P=30457c01)
+* avec son [bébé](http://www.bricklink.com/catalogItem.asp?P=x92)
+* un [tricératops](http://www.bricklink.com/catalogItem.asp?P=4465c01),
+* un [ptéranodon](http://www.bricklink.com/catalogItem.asp?P=30478)
+* et un [stégosaure](http://www.bricklink.com/catalogItem.asp?P=stegc01).
 
 ![](/media/archive/2007/17375c82ed27aeeed806cde9.gif)
 
@@ -56,37 +56,37 @@ Le [6719](http://guide.lugnet.com/set/6719) :
 
 ![](/media/archive/2007/6a53253c22fe4a01e0d1af39.webp)
 
-**–** Platéosaure (le lézard plat),  
-**–** Diplodocus,  
-**–** Brachiosaure,  
-**–** Plesiosaure (qui ressemblerait au monstre du Loch Ness).
+* Platéosaure (le lézard plat),
+* Diplodocus,
+* Brachiosaure,
+* Plesiosaure (qui ressemblerait au monstre du Loch Ness).
 
 Le [6720](http://guide.lugnet.com/set/6720) :
 
 ![](/media/archive/2007/bbc649ddcf842011b413cb51.webp)
 
-**–** Tyrannosaure,  
-**–** Parasaurolophus (typique avec sa crête derrière le crane) ,  
-**–** Spinosaure (lézard épineux),  
-**–** Ouranosaure (lézard courageux).
+* Tyrannosaure,
+* Parasaurolophus (typique avec sa crête derrière le crane) ,
+* Spinosaure (lézard épineux),
+* Ouranosaure (lézard courageux).
 
 Le [6721](http://guide.lugnet.com/set/6721.9) :
 
 ![](/media/archive/2007/d77e0847c0e6c0ba81e310e5.webp)
 
-**–** Mosasaurus (lézard de la Meuse, reptile marin),  
-**–** Postosuchus (surnommé "crocodile qui court"),  
-**–** Iguanodon (dent d’iguane - un herbivore sympathique),  
-**–** Dimetrodon (ancêtre des premiers mammifères).
+* Mosasaurus (lézard de la Meuse, reptile marin),
+* Postosuchus (surnommé "crocodile qui court"),
+* Iguanodon (dent d’iguane - un herbivore sympathique),
+* Dimetrodon (ancêtre des premiers mammifères).
 
 et le [6722](http://guide.lugnet.com/set/6722) (bêtes à cornes) :
 
 ![](/media/archive/2007/43cf589bceedd22676fb40ca.webp)
 
-**–** Styracosaurus (avec de nombreuses cornes),  
-**–** Triceratops (bien connu),  
-**–** Centrosaurus (lézard à pointe),  
-**–** Camarasaure (le seul sans corne dans ce set).
+* Styracosaurus (avec de nombreuses cornes),
+* Triceratops (bien connu),
+* Centrosaurus (lézard à pointe),
+* Camarasaure (le seul sans corne dans ce set).
 
 Faire 4 modèles avec un jeu de pièces aussi réduit est exceptionnel. Ceci s’explique par le fait que les "dinosaures" se ressemblent, et qu’en conséquence les différences entre modèles sont parfois réduites à la plus simple expression : une simple interversion entre membres antérieurs et postérieurs pour le diplodocus et le brachiosaure ou encore une crête dorsale en plus pour l’ouranosaure qui le distingue de l’iguanodon.
 
@@ -95,9 +95,10 @@ Une conséquence de l’utilisation d’éléments interchangeables est que les 
 On remarque aussi que les couleurs employées, peu courantes dans l’univers LEGO, sont plus "réalistes". Ces couleurs que nous appelons dans le jargon des "sand" (sand green, sand blue) sont désaturées, mois clinquantes.
 
 Enfin dans cette gamme, on trouve :  
-**–** des animaux terrestres ou marins mais aucuns volants,  
-**–** des bipèdes et quadrupèdes,  
-**–** des herbivores et des carnivores.
+
+* des animaux terrestres ou marins mais aucuns volants,
+* des bipèdes et quadrupèdes,
+* des herbivores et des carnivores.
 
 Les bipèdes ne sont, par nature, pas très stables. Le couvercle de la boîte, servant de socle, permet de leur fournir la stabilité nécessaire ([comme l’a bloggué Virginie](http://brick-a-pickwick.over-blog.com/article-12348215.html)).
 
@@ -176,15 +177,17 @@ En 1995, le [Control Center II](http://www.bricklink.com/catalogItemPic.asp?S=84
 Le set Designer "Prehistoric creatures" [4507](http://www.peeron.com/inv/sets/4507-1) est très intéressant aussi car il vous permet de reconstituer, en plus de l’indétrônable tyrannosaure, un ptéranodon, un diplodocus ou un stégosaure.
 
 Des petits sets plus fantaisistes comme :  
-**–** le X-pod [4418](http://guide.lugnet.com/set/4418)  
-**–** ou les Creator [7604](http://guide.lugnet.com/set/7604)  
-**–** et [7605](http://guide.lugnet.com/set/7605) tout trois de 2006  
-**–** le Designer set [7219](http://www.bricklink.com/catalogItem.asp?S=7219-1) de 2004  
-**–** ainsi que le calendrier de l’avent 2002 (4524) et ses [modèles](http://www.bricklink.com/catalogItemPic.asp?S=4524-11) de dinosaures.
+
+* le X-pod [4418](http://guide.lugnet.com/set/4418)
+* ou les Creator [7604](http://guide.lugnet.com/set/7604)
+* et [7605](http://guide.lugnet.com/set/7605) tout trois de 2006
+* le Designer set [7219](http://www.bricklink.com/catalogItem.asp?S=7219-1) de 2004
+* ainsi que le calendrier de l’avent 2002 (4524) et ses [modèles](http://www.bricklink.com/catalogItemPic.asp?S=4524-11) de dinosaures.
 
 Pour être complet rappelons aussi ces produits confidentiels :  
-**–** le livret d’activité DACTA 9702 ["dino motorisé"](http://www.bricklink.com/catalogItemPic.asp?B=9702b4) de 1993  
-**–** le [Dino mosaic](http://www.bricklink.com/catalogItemPic.asp?S=k34432-1)
+
+* le livret d’activité DACTA 9702 ["dino motorisé"](http://www.bricklink.com/catalogItemPic.asp?B=9702b4) de 1993
+* le [Dino mosaic](http://www.bricklink.com/catalogItemPic.asp?S=k34432-1)
 
 ## Conclusion
 
@@ -195,10 +198,11 @@ Rien de parfait dans toutes ces gammes. Ma préférence va à la plus réaliste 
 ## Crédits photographiques
 
 Les photos utilisées ici à titre d’illustration sont issues de :  
-**–** [Guide Lugnet](http://guide.lugnet.com/)  
-**–** [Peeron](http://www.peeron.com/)  
-**–** [Bricklink](http://www.bricklink.com/)  
-**–** [Galerie Brickshelf de PepaQuin](http://www.brickshelf.com/cgi-bin/gallery.cgi?m=PepaQuin)
+
+* [Guide Lugnet](http://guide.lugnet.com/)
+* [Peeron](http://www.peeron.com/)
+* [Bricklink](http://www.bricklink.com/)
+* [Galerie Brickshelf de PepaQuin](http://www.brickshelf.com/cgi-bin/gallery.cgi?m=PepaQuin)
 
 et restent la propriété de leurs auteurs.
 

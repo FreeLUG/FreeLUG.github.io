@@ -41,8 +41,8 @@ Plaque de base 24x40
 
 En remontant dans le temps, on découvre les "ancêtres" de nos plaques de base "modernes" :
 
-**–** [912](http://www.peeron.com/inv/parts/912) : 1968  
-**–** [811](http://www.peeron.com/inv/parts/811) : 1968
+* [912](http://www.peeron.com/inv/parts/912) : 1968
+* [811](http://www.peeron.com/inv/parts/811) : 1968
 
 Elles ont la particularité de ne pas être entièrement recouverte de tenons. Seules des zones prédéterminées pour servir de base au montage du modèle en sont pourvues. Le placement des briques en est facilité.
 
@@ -60,7 +60,7 @@ Notons le retour d’une de ces plaques, la [367](http://www.peeron.com/inv/part
 
 Plus proche de nous, il existe une grande variété de plaques de base, chacune avec leur particularité :
 
-**–** [les routes](http://www.peeron.com/cgi-bin/invcgis/psearch?query=baseplate+road+&limit=parts&anyword=0) sont un standard qui évolue régulièrement mais toujours dans l’idée de représenter les rues d’une villes ou les pistes d’atterissages.
+* [les routes](http://www.peeron.com/cgi-bin/invcgis/psearch?query=baseplate+road+&limit=parts&anyword=0) sont un standard qui évolue régulièrement mais toujours dans l’idée de représenter les rues d’une villes ou les pistes d’atterissages.
 
 ![](/media/archive/2005/48b0e499d121938b2c4e7e74.webp)
 
@@ -70,13 +70,13 @@ On retrouve régulièrement des routes droites, des carrefours ou intersections,
 
 Mis à part [cette ancienne plaque originale](http://www.peeron.com/inv/parts/x1460px1) (1970) ce sont toujours des plaques de base 32x32.
 
-**–** [les patterned](http://www.peeron.com/inv/parts/30225px3) - décorées - sont simplement des plaques de bases imprimées tout comme le sont certaines briques. Les impressions peuvent être des plus simples aux plus colorées.
+* [les patterned](http://www.peeron.com/inv/parts/30225px3) - décorées - sont simplement des plaques de bases imprimées tout comme le sont certaines briques. Les impressions peuvent être des plus simples aux plus colorées.
 
 ![](/media/archive/2005/4ae8f2d8694126bace246116.webp)
 
-**–** La plaque de base [déchirée](http://www.peeron.com/inv/parts/30606px1) est une nouveauté de ce siècle (depuis 2000) et permet par exemple de simuler les effets d’un tremblement de terre.
+* La plaque de base [déchirée](http://www.peeron.com/inv/parts/30606px1) est une nouveauté de ce siècle (depuis 2000) et permet par exemple de simuler les effets d’un tremblement de terre.
 
-**–** Les "raised" - en relief - présentent des élévations. Elles ont pour avantage de permettre de créer des montages donnant une impression de volume avec peu de pièces. Les raised sont souvent décorées, et font partie des plus grandes plaques de base (32x32 et 32x48).
+* Les "raised" - en relief - présentent des élévations. Elles ont pour avantage de permettre de créer des montages donnant une impression de volume avec peu de pièces. Les raised sont souvent décorées, et font partie des plus grandes plaques de base (32x32 et 32x48).
 
 ![](/media/archive/2005/455ae29318069db963c15a08.webp)
 
@@ -97,12 +97,12 @@ Ce sont les plaques les plus simples, ont pourrait dire "normalisées", aux bord
 
 ![](/media/archive/2005/76e8e15dd8ab4f2b08947430.webp)
 
-**–** La 48x48 ([4186](http://www.peeron.com/inv/parts/4186)), uniquement grise est courante car elle est disponible en tant qu’accessoire (elle est aussi incluse dans les sets "mosaïque").
+* La 48x48 ([4186](http://www.peeron.com/inv/parts/4186)), uniquement grise est courante car elle est disponible en tant qu’accessoire (elle est aussi incluse dans les sets "mosaïque").
 
 On regrettait depuis 2000 l’absence de la couleur bleue de ces plaques de bases, dans le but de représenter les plans d’eau. La 32x32 est réapparue dans [un set Spiderman](http://guide.lugnet.com/set/4856) en 2004 et elle est depuis 2005 en vente en tant qu’accessoire.
 
-**–** La 24x24 ([x1193](http://www.peeron.com/inv/parts/x1193)) , grise, datant de 1992, n’est pas considéré comme standard à cause de sa rareté.  
-**–** La 50x50 ([782](http://www.peeron.com/inv/parts/782)), n’est apparue qu’une fois en 1965 (grise).
+* La 24x24 ([x1193](http://www.peeron.com/inv/parts/x1193)) , grise, datant de 1992, n’est pas considéré comme standard à cause de sa rareté.
+* La 50x50 ([782](http://www.peeron.com/inv/parts/782)), n’est apparue qu’une fois en 1965 (grise).
 
 **Les plaques de bases populaires**
 

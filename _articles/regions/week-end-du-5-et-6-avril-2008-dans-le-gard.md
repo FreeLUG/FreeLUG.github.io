@@ -48,11 +48,12 @@ Créature effrayante comme vous pouvez le voir :
 
 Ce fût un très bon week-end et je suis prêt à réorganiser une rencontre dés que l’occasion se présentera.  
 Je souhaite remercier toutes les personnes qui ont participé soit :  
-**–** Didier et sa famille,  
-**–** Sylvain, Sabine et Mia,  
-**–** Jean-Yves et sa famille,  
-**–** Jérome et K2000,  
-**–** Ma famille.
+
+* Didier et sa famille,
+* Sylvain, Sabine et Mia,
+* Jean-Yves et sa famille,
+* Jérome et K2000,
+* Ma famille.
 
 Pierrick / PZ
 
@@ -61,10 +62,11 @@ Pierrick / PZ
 ## Le mot des participants
 
 Oh on a pas fait que ça, en vrac :  
-**–** lâché de voiture R/C LEGO (ça fonce ces trucs là, merci Jérôme !)  
-**–** trampoline, football, frisbee  
-**–** un chouette moment avec le cerf-volant (plus de 50 m de haut), et un bon moment à le récupérer dans l’arbre aussi :-)  
-**–** repas, apéro, repas, apéro, repas, apéro... :-))
+
+* lâché de voiture R/C LEGO (ça fonce ces trucs là, merci Jérôme !)
+* trampoline, football, frisbee
+* un chouette moment avec le cerf-volant (plus de 50 m de haut), et un bon moment à le récupérer dans l’arbre aussi :-)
+* repas, apéro, repas, apéro, repas, apéro... :-))
 
 Pour le BeurkLAPIN, je l’aurais plutôt appelé LapinBlok, c’était pas du LEGO - plus difficile à construire, d’où ma langue tirée et cette photo atroce ;-)
 

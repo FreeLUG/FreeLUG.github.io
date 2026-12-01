@@ -53,10 +53,10 @@ Un concours avait évidement été organisé pour l’occasion :
 
 Les gagnants ont été :
 
-**–** 1er prix 21308 Adventure Time (Didier) (vous pourrez retrouver tous les [détails du MOC dans cet article](/articles/le-scribe-accroupi/))  
-**–** 2ème prix 31062 Le robot explorateur (Sylvain)  
-**–** 3ème prix 31058 Le dinosaure féroce (Xavier)  
-**–** 4éme prix 31043 Transport de l’hélicoptère (Rudolph)
+* 1er prix 21308 Adventure Time (Didier) (vous pourrez retrouver tous les [détails du MOC dans cet article](/articles/le-scribe-accroupi/))
+* 2ème prix 31062 Le robot explorateur (Sylvain)
+* 3ème prix 31058 Le dinosaure féroce (Xavier)
+* 4éme prix 31043 Transport de l’hélicoptère (Rudolph)
 
 [![](/media/archive/2017/3d58d2b73b53fc131d74e4ac.webp)](/media/archive/2017/original-039a528cc5ba9445d4679420.webp)
 

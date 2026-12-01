@@ -32,40 +32,40 @@ D’autres [couleurs](http://www.peeron.com/inv/colortable/4070?ip=0) apparaisse
 
 Cette pièce présente des particularités :
 
-**–** Le tenon latéral est creux ce qui permet d’y insérer des barres.
+* Le tenon latéral est creux ce qui permet d’y insérer des barres.
 
 ![](/media/archive/2004/e8008ed4c2f29a8074474e28.webp)
 
   
-**–** Elle présente deux orientations perpendiculaires qui permettent de développer ce que les anglophones nomment le montage SNOT (montage dans lesquels les tenons sont orientés ailleurs que vers le haut).
+* Elle présente deux orientations perpendiculaires qui permettent de développer ce que les anglophones nomment le montage SNOT (montage dans lesquels les tenons sont orientés ailleurs que vers le haut).
 
 ![](/media/archive/2004/ab9a62a1432210056ebb8749.webp)
 
 ![](/media/archive/2004/cacf47c6ae758db565a41ef3.webp)
 
   
-**–** Le placement du tenon latéral en retrait est calculé : la brique est épaisse comme 4/5 d’une brique classique ce qui correspond parfaitement à la hauteur de 2 plaques.
+* Le placement du tenon latéral en retrait est calculé : la brique est épaisse comme 4/5 d’une brique classique ce qui correspond parfaitement à la hauteur de 2 plaques.
 
 ![](/media/archive/2004/f10ad43320805cc2f1f78d95.webp)
 
 Vous pourrez créer avec cette pièce :
 
-**–** Des calandres de véhicules
+* Des calandres de véhicules
 
 ![](/media/archive/2004/968afe44a8c84cbb0c024248.webp)
 
   
-**–** Des parois à claire-voie
+* Des parois à claire-voie
 
 ![](/media/archive/2004/e61573c4bf37c02c20c65044.webp)
 
   
-**–** Des supports pour les accessoires minifigs
+* Des supports pour les accessoires minifigs
 
 ![](/media/archive/2004/35bb38dcbee2043f3974b51c.webp)
 
   
-**–** et bien d’autres choses
+* et bien d’autres choses
 
 Cette pièce peut éventuellement être remplacées par celles-ci :
 

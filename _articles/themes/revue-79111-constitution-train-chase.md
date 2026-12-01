@@ -15,11 +15,11 @@ Un nouveau train hors de la gamme City/Expert, ce n’est pas courant. Après [l
 
 ## Résumé
 
-**–** Référence : 79111  
-**–** Nom : Constitution Train Chase  
-**–** Nombre de pièces : 699  
-**–** Année de sortie : 2013  
-**–** Prix : 99,99 €
+* Référence : 79111
+* Nom : Constitution Train Chase
+* Nombre de pièces : 699
+* Année de sortie : 2013
+* Prix : 99,99 €
 
 ## Le contenu
 

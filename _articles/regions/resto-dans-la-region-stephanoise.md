@@ -37,15 +37,18 @@ Le menu :
 19€/pers. hors boissons
 
 _Entrée :_  
-**–** Duo de Chèvre et Fourme Toastés en Salade  
-**–** Salade Océane (salade verte, moules, crevettes, saumon mariné)
+
+* Duo de Chèvre et Fourme Toastés en Salade
+* Salade Océane (salade verte, moules, crevettes, saumon mariné)
 
 _Plats :_  
-**–** Filet de Sébaste au Beurre Blanc  
-**–** Confit de canard
+
+* Filet de Sébaste au Beurre Blanc
+* Confit de canard
 
 _Desserts :_  
-**–** Entremet au Chocolat
+
+* Entremet au Chocolat
 
 Il y a un menu enfant pour 5,50€/pers.
 
@@ -59,9 +62,13 @@ Voir la [page wiki](http://wiki.ipsyn.net/tiki-index.php?page=Resto+Afol+sur+Sai
 
 ## Le programme prévisionnel
 
-**–** Amenez votre MOC sur le thème du Triffouillis des briques du moment !  
-**–** un draft est aussi organisé avec [la boîte 6743](http://shop.lego.com/ByTheme/Product.aspx?p=6743&cn=348&d=70).  
+* Amenez votre MOC sur le thème du Triffouillis des briques du moment !
+* un draft est aussi organisé avec [la boîte 6743](http://shop.lego.com/ByTheme/Product.aspx?p=6743&cn=348&d=70).
+
 Le but d’un draft est simple. Chaque participant amène une boîte LEGO neuve, içi la boîte 6743. Toutes les boîtes sont ouvertes, puis mélangées et triées par type de pièces. Enfin, chacun des participants choisit un tas de briques, chacun son tour, jusqu’à la fin quand il n’y a plus de briques à distribuer !  
-**–** Les membres de FreeLUG bénéficient de 5% de remise sur le rayon LEGO au [King Jouet de Saint Etienne Monthieu](http://www.king-jouet.com/magasins/details.htm?mag_guid=00974ffe5a1c4a049f8147573d7b651d).  
+
+* Les membres de FreeLUG bénéficient de 5% de remise sur le rayon LEGO au [King Jouet de Saint Etienne Monthieu](http://www.king-jouet.com/magasins/details.htm?mag_guid=00974ffe5a1c4a049f8147573d7b651d).
+
 La remise ne s’effectuera que sur présentation de votre carte d’adhérent. Vous avez le droit d’y faire un saut ! :-D  
-**–** Ne pas oublier d’amener sa bonne humeur ! :-)
+
+* Ne pas oublier d’amener sa bonne humeur ! :-)

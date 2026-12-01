@@ -41,16 +41,20 @@ Les engrenages à 90° réalisés avec les knobs sont comparables a ceux réalis
 [![](/media/archive/2014/8dcd4e4c86fff5ac31292b35.png)](/media/archive/2014/original-fa92f309a3e6eca44c01aa04.png)
 
 L’avantage principal des knobs est sont fort engrènement. De celui-ci découle les qualités suivantes :  
-**–**  Un transfert de couple important ;  
-**–**  Pas de saut de dents et autre craquement. Les engrenages à base de knobs bloquent mais ne sautent pas ;  
+
+* Un transfert de couple important ;
+* Pas de saut de dents et autre craquement. Les engrenages à base de knobs bloquent mais ne sautent pas ;
+
 La géométrie des pièces leurs confère aussi des avantages. Les knobs permettent entre autre :  
-**–**  De réaliser des engrenage avec des angles différents de 0° et 90° (voir § différents montage) ;  
-**–**  De s’engrener sur les Technic bush ou des Technic pin.
+
+* De réaliser des engrenage avec des angles différents de 0° et 90° (voir § différents montage) ;
+* De s’engrener sur les Technic bush ou des Technic pin.
 
 Les inconvénients proviennent principalement de la géométrie. Parmi eux on peut citer :  
-**–**  Gros encombrement pour 4 dents seulement ;  
-**–**  N’existe qu’en un seul diamètre (pas de rapport de réduction possible) ;  
-**–**  Dans les engrenages droit, fonctionnement avec de légers à-coups
+
+* Gros encombrement pour 4 dents seulement ;
+* N’existe qu’en un seul diamètre (pas de rapport de réduction possible) ;
+* Dans les engrenages droit, fonctionnement avec de légers à-coups
 
 ## **Différents montages**
 
@@ -93,8 +97,9 @@ Cet assemblage permet avec un seul moteur d’alimenter séquentiellement 6 sort
 
 Cette pièce ne sert pas que dans les montages Technic.  
 Sa géométrie lui permet des incursions dans les autres gammes :  
-**–** Base artic [6575](http://www.bricklink.com/catalogItem.asp?S=6575-1) support antennes radar  
-**–** Exoforce châssis de robot
+
+* Base artic [6575](http://www.bricklink.com/catalogItem.asp?S=6575-1) support antennes radar
+* Exoforce châssis de robot
 
 ![](/media/archive/2014/e5b9a31bd1f2b89584909d0a.webp)
 
@@ -104,7 +109,7 @@ Si vous ne l’avez pas encore, n’hésitez plus, quelque soit vos montages, ad
 
 ## Documents joints
 
--   **[![](/media/archive/2014/cdcba47513603193a3f91a6d.webp)transmission mono directive](https://www.freelug.org/IMG/pdf/Transmission_mono.pdf "Télécharger PDF - 1 Mio")**
+-   **[![](/media/archive/2014/cdcba47513603193a3f91a6d.webp)transmission mono directive](/media/archive/documents/7f62138a2a94af54f5bf957f.pdf "Télécharger PDF - 1 Mio")**
     
     3 septembre 2014 \- PDF - 1 Mio
     

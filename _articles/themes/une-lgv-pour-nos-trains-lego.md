@@ -79,9 +79,10 @@ Pour la voie elle même, sur les 35 mètres de la longueur totale, il y a 15 mè
 ## Et la suite ?
 
 Pour l’instant le record a été établi à Saint-Rambert mais avec toutes les discussions que nous y avons eu, cela donne des idées pour encore améliorer les choses pour :  
-**–** la mesure des temps de passage (cellules de passage plus pratique que les aimants) ;  
-**–** l’alimentation électrique (encore ++) ;  
-**–** la LGV (plus grande longueur de LGV en rail code 250 y compris les virages, rayon de courbure augmenté et avec dévers...).
+
+* la mesure des temps de passage (cellules de passage plus pratique que les aimants) ;
+* l’alimentation électrique (encore ++) ;
+* la LGV (plus grande longueur de LGV en rail code 250 y compris les virages, rayon de courbure augmenté et avec dévers...).
 
 Tout cela sera à découvrir en direct lors de Fana’briques 2010 pour aller encore plus vite en vitesse pure sur 10m et avec un nouveau challenge ’sur un tour’ complet.
 

@@ -90,9 +90,9 @@ _LaurentT_
 
 ## Galerie photos
 
-**–** [Jérôme/JAC](/galeries/91129e22fe22fe310b79b4ce/)  
-**–** [Laurent](/galeries/f12b92598d23d54d285959ea/)  
-**–** [Pierrolego](/galeries/b4d69bf35cf0e7d68327862b/)  
-**–** [Le site des Nocturnes Foréziennes](http://www.nocturnes-foreziennes.org/)
+* [Jérôme/JAC](/galeries/91129e22fe22fe310b79b4ce/)
+* [Laurent](/galeries/f12b92598d23d54d285959ea/)
+* [Pierrolego](/galeries/b4d69bf35cf0e7d68327862b/)
+* [Le site des Nocturnes Foréziennes](http://www.nocturnes-foreziennes.org/)
 
 [^1]: [Résumé de notre première participation en 2009](/articles/36-heures-de-lego-non-stop-a-saint-etienne/)

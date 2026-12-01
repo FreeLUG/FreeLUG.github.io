@@ -29,5 +29,6 @@ Christophe et Jean-Louis sont venus en simples visiteurs et sont repartis les br
 ## Photos
 
 Nos quelques photos :  
-**–** [Guss](http://guss.teammu.com/modules/extgallery/public-album.php?id=50)  
-**–** [Erik](/galeries/075396557977bd31938b2ab1/)
+
+* [Guss](http://guss.teammu.com/modules/extgallery/public-album.php?id=50)
+* [Erik](/galeries/075396557977bd31938b2ab1/)

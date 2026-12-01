@@ -22,18 +22,20 @@ A la vue des premières images non officielles parues sur le Net en Octobre 2005
 ## Fiches techniques
 
 Set [7891](http://guide.lugnet.com/set/7891)  
-**–** Année : 2006  
-**–** Nombre de pièces : 148  
-**–** Prix : 12,99€
+
+* Année : 2006
+* Nombre de pièces : 148
+* Prix : 12,99€
 
 ![](/media/archive/2006/70ededdfec15c0cb31637a9c.webp)
 
 **3 sachets et le chassis**
 
 Set [6440](http://guide.lugnet.com/set/6440)  
-**–** Année : 1991  
-**–** Nombre de pièces : 84  
-**–** Prix (Lugnet) : 27,50$
+
+* Année : 1991
+* Nombre de pièces : 84
+* Prix (Lugnet) : 27,50$
 
 De taille de boîte identique, la nouvelle version compte presque deux fois plus de pièces pour un prix deux fois moindre.
 
@@ -63,9 +65,10 @@ La première différence, flagrante, est la couleur. Blanc et rouge pour l’anc
 La seconde, est la disparition du système Son et Lumière. Dommage de ne plus avoir un camion pompier qui puisse rouler sirène hurlante et gyrophares allumés, mais cela contribue essentiellement à la différence de prix des deux sets. Le 7891 se rattrape avec quantité de pièces en bleu transparent.
 
 Le 7891 ne dispose que d’une minifig contre deux pour son ainé. D’une façon générale, le 7891 semble moins bien équipé que son prédécesseur :  
-**–** absence du tuyau, un comble pour un camion pompier ;  
-**–** canon à eau simple contre un double équipé d’un projecteur ;  
-**–** simple essieu à l’arrière contre un double, mais on gagne les jolis passages de roues.
+
+* absence du tuyau, un comble pour un camion pompier ;
+* canon à eau simple contre un double équipé d’un projecteur ;
+* simple essieu à l’arrière contre un double, mais on gagne les jolis passages de roues.
 
 Côté outillage, on retrouve à peu près la même chose : bouteilles à oxygène, haches, extincteurs...
 

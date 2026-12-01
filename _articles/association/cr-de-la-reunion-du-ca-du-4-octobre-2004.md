@@ -15,36 +15,38 @@ source_url: "https://www.freelug.org/spip.php?article308"
 
 ## Ordre du jour
 
-**–** Publications des votes dans le CR des réunions (applications immédiate ou pas)  
-**–** Point sur le LEGOWorld  
-**–** Point sur le LEGO Festival  
-**–** Accord pour Valencienne (atelier Mindstorms).  
-**–** Maintien du calendrier sur le site de FreeLUG  
-**–** Question sur BricMania 2005
+* Publications des votes dans le CR des réunions (applications immédiate ou pas)
+* Point sur le LEGOWorld
+* Point sur le LEGO Festival
+* Accord pour Valencienne (atelier Mindstorms).
+* Maintien du calendrier sur le site de FreeLUG
+* Question sur BricMania 2005
 
 -   est-ce que l’exposition annuelle itinérante s’appelle BM \[oui/non\]
 -   Loys veut-il continuer à organiser une exposition annuelle à grenoble \[oui/non\]
 
-**–** Point sur l’incident lors de l’exposition Quai Des Ludes.  
-**–** Les Achats collectifs : FreeLUG doit-il intervenir dedans ?  
-**–** Discussion : "doit-on continuer à exposer dans des magasins ?"
+* Point sur l’incident lors de l’exposition Quai Des Ludes.
+* Les Achats collectifs : FreeLUG doit-il intervenir dedans ?
+* Discussion : "doit-on continuer à exposer dans des magasins ?"
 
 ## Séance
 
 Présents (9) :  
-**–** Gael Frazier  
-**–** Marc Schickelé  
-**–** Loys Bailly  
-**–** Erik Amzallag  
-**–** Philippe Label  
-**–** Yann Laurent  
-**–** Gilles Micheletti  
-**–** Didier Malon  
-**–** Jean-Louis Bergamo
+
+* Gael Frazier
+* Marc Schickelé
+* Loys Bailly
+* Erik Amzallag
+* Philippe Label
+* Yann Laurent
+* Gilles Micheletti
+* Didier Malon
+* Jean-Louis Bergamo
 
 Excusés (2) :  
-**–** Pascal Bréard  
-**–** Pascal Brugier
+
+* Pascal Bréard
+* Pascal Brugier
 
 _Début de séance : 20h10_
 
@@ -66,7 +68,8 @@ Des visiteurs à l’animation au PicWic du 25/26 Septembre ont fait remarquer u
 
 ## BricMania 2005
 
-**–** Est-ce que l’exposition annuelle itinérante s’appelle BricMania ?  
+* Est-ce que l’exposition annuelle itinérante s’appelle BricMania ?
+
 Le CA laisse à Loys le nom BricMania pour l’exposition à Grenoble.  
 ( 7 non, 1 oui, 1 abstention )
 

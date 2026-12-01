@@ -66,15 +66,15 @@ Il est aussi recommandé que les modules de type 1b aient un débit encore plus 
 
 Cette définition permet beaucoup de souplesse. La distance entre l’arrière du module et les entrées/sorties ne doit pas dépasser 32 tenons, car lorsque le Grand bidule à Balles est assemblé, il peut être placé contre un mur, et ceci permet d’avoir une distance au mur uniforme.
 
-**–** La distance devant le panier d’entrée n’est pas limitée, mais il est recommandé que le module soit plus large que profond.
+* La distance devant le panier d’entrée n’est pas limitée, mais il est recommandé que le module soit plus large que profond.
 
-**–** Le débit de 1 balle par seconde peut sembler rapide, mais c’est nécessaire afin d’éviter que les balles ne s’accumulent à l’entrée d’un module lent. Le rythme réel est probablement plus faible, de l’ordre de 2 balles toutes les 3 secondes.
+* Le débit de 1 balle par seconde peut sembler rapide, mais c’est nécessaire afin d’éviter que les balles ne s’accumulent à l’entrée d’un module lent. Le rythme réel est probablement plus faible, de l’ordre de 2 balles toutes les 3 secondes.
 
-**–** Il n’y a pas actuellement de norme fixant l’interconnexion des modules ensemble. La plupart (mais pas tous) les modules seront construits sur une plaque de base, et on suppose que ces plaques pourront être reliées ensemble.
+* Il n’y a pas actuellement de norme fixant l’interconnexion des modules ensemble. La plupart (mais pas tous) les modules seront construits sur une plaque de base, et on suppose que ces plaques pourront être reliées ensemble.
 
-**–** Il semble que les _chenilles de tank_ du kit Mindstorms fassent un parfait tapis roulant pour monter les balles en haut d’une petite colline... **EN FAIT, NON !**
+* Il semble que les _chenilles de tank_ du kit Mindstorms fassent un parfait tapis roulant pour monter les balles en haut d’une petite colline... **EN FAIT, NON !**
 
-**–** Une autre suggestion : Beaucoup de modules contrôlés par RCX attendent le remplissage d’une section avant de la vider puis d’enchaîner sur plusieurs mouvements, et enfin de revenir à l’état "attente" . En fait, c’est une bonne idée de placer cette attente à la fin de la séquence. De cette façon si le module est arrêté tandis que les modules précédents fonctionnent, la première chose qu’il fera sera de se vider, au lieu d’attendre le débordement avant de décharger.
+* Une autre suggestion : Beaucoup de modules contrôlés par RCX attendent le remplissage d’une section avant de la vider puis d’enchaîner sur plusieurs mouvements, et enfin de revenir à l’état "attente" . En fait, c’est une bonne idée de placer cette attente à la fin de la séquence. De cette façon si le module est arrêté tandis que les modules précédents fonctionnent, la première chose qu’il fera sera de se vider, au lieu d’attendre le débordement avant de décharger.
 
 Voir [Grand Bidule à Balles : Casser les règles](/articles/grand-bidule-a-balles-casser-les-regles/)
 
@@ -86,10 +86,10 @@ Pour faire un module utilisant un seul moteur et fonctionnant à un débit minim
 
 Les moteurs Mindstorms standard fonctionnent à environ 360 tours/minute, soit 6 tours par seconde. Voici quelques chiffres bruts :
 
-**–** Si le moteur est connecté par une roue dentée 8 dents à une 24 dents, cela fait 2 cycles par secondes.  
-**–** De 8 vers 40 dents, 1,2 cycle/seconde.  
-**–** D’une vis sans fin vers une 24 dents, 0,25 cycle/seconde : prévoir le transport d’au moins 4 balles par cycle.  
-**–** D’une vis sans fin vers une 8 dents, 0,75 cycle/seconde.
+* Si le moteur est connecté par une roue dentée 8 dents à une 24 dents, cela fait 2 cycles par secondes.
+* De 8 vers 40 dents, 1,2 cycle/seconde.
+* D’une vis sans fin vers une 24 dents, 0,25 cycle/seconde : prévoir le transport d’au moins 4 balles par cycle.
+* D’une vis sans fin vers une 8 dents, 0,75 cycle/seconde.
 
 **NDT :** les 6 tours par seconde supposent un moteur peu ou pas chargé. S’il y a beaucoup de frottements dans votre module, prenez plutôt une base de 3 ou 4 tours/seconde à la sortie moteur.
 
@@ -106,11 +106,11 @@ Si vous êtes intéressé par cette construction mais que vous n’avez pas de b
 Voici quelques images et videos réalisées par Steve Hassenplug lors de rassemblements préliminaires :  
 (Les videos, hébergées sur Brickshelf, peuvent ne pas être disponibles temporairement afin de limiter la bande passante du site).
 
-**–** [Vue d’ensemble](http://www.teamhassenplug.org/GBC/GBCpreview.JPG)
+* [Vue d’ensemble](http://www.teamhassenplug.org/GBC/GBCpreview.JPG)
 
-**–** [Galerie Brickshelf](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=111180)
+* [Galerie Brickshelf](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=111180)
 
-**–** [Videos](http://www.brickshelf.com/gallery/Hassenplug/GBC/Video/)
+* [Videos](http://www.brickshelf.com/gallery/Hassenplug/GBC/Video/)
 
 * * *
 
@@ -120,9 +120,9 @@ Des idées sur ce que vous pouvez construire ? [Voici une liste, préparée par
 
 ## Autres :
 
-**–** Brian Alano a répertorié d’autres sources intéressantes [ici](http://www.lugnet.com/%7E1048/GBC_Index) (en Anglais). (NDT : je recommande particulièrement ce [site](http://www.kugelbahn.info/deutsch/haupt/rauf.html). Bien qu’en Allemand, ses images et animations sont très parlantes).  
-**–** [Modules GBB par David Koudys](http://sparky.i989.net/mmisc4.htm)  
-**–** [Modules GBB par Philo](http://philohome.com/gbc/gbc.htm)
+* Brian Alano a répertorié d’autres sources intéressantes [ici](http://www.lugnet.com/%7E1048/GBC_Index) (en Anglais). (NDT : je recommande particulièrement ce [site](http://www.kugelbahn.info/deutsch/haupt/rauf.html). Bien qu’en Allemand, ses images et animations sont très parlantes).
+* [Modules GBB par David Koudys](http://sparky.i989.net/mmisc4.htm)
+* [Modules GBB par Philo](http://philohome.com/gbc/gbc.htm)
 
 * * *
 

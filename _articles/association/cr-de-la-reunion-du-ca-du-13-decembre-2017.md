@@ -17,43 +17,46 @@ CR de la réunion du CA du 13 Décembre 2017
 _Début de séance : 21h16_
 
 _Présents (6) :_  
-**–** Erik Amzallag  
-**–** Philippe Label  
-**–** Pierre Laurenge  
-**–** Jérôme Teissier  
-**–** Xavier Viallefont  
-**–** Yannick Vignat
+
+* Erik Amzallag
+* Philippe Label
+* Pierre Laurenge
+* Jérôme Teissier
+* Xavier Viallefont
+* Yannick Vignat
 
 _Excusés (6) :_  
-**–** Pierre Charles  
-**–** Antoine Clément-Larosière  
-**–** Pierrick Francou  
-**–** Daniela Drost  
-**–** Sébastien Hamon  
-**–** Richard Lemeiter
+
+* Pierre Charles
+* Antoine Clément-Larosière
+* Pierrick Francou
+* Daniela Drost
+* Sébastien Hamon
+* Richard Lemeiter
 
 _Absents (0) :_
 
 _Ordre du jour :_  
-**–** Expositions.  
-**–** Point Briqu’Events :
+
+* Expositions.
+* Point Briqu’Events :
 
 -   BE Combrailles
 -   BE Lomme
 -   BE Veneux
 -   BC Villeurbanne
 
-**–** Point Comités Régionaux :
+* Point Comités Régionaux :
 
 -   Nord (nom du nouveau coordinateur / responsable)
 -   Massif-Central
 -   VoldeCor
 
-**–** Nouveaux badges.  
-**–** Préparatifs pour les postes à remplacer au CA.  
-**–** Site internet.  
-**–** Outil de gestions des adhérents.  
-**–** Point adhérent.
+* Nouveaux badges.
+* Préparatifs pour les postes à remplacer au CA.
+* Site internet.
+* Outil de gestions des adhérents.
+* Point adhérent.
 
 ## Expositions
 

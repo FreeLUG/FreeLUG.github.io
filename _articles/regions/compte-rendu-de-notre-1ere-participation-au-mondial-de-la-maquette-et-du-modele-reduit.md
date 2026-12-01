@@ -54,17 +54,19 @@ Là encore notre démarche a été bien accueillie et un premier rendez-vous ave
 Dès lors, le projet Mondial a démarré et nous nous sommes vite retrouvés à une douzaine de volontaires, pour la plupart déjà rodés depuis [l’exposition d’Orléans](/articles/exposition-modelisme-ferroviaire-amfc-orleans-2004/), pour donner vie à ce beau projet.
 
 Pour se démarquer un peu de ce qui avait été fait à Orléans, j’ai souhaité que ce réseau soit pour nous l’opportunité de tester différentes techniques :  
-**–** Une zone en coulisse pour préparer la composition des trains afin de jouer sur la diversité des rames.  
-**–** La mise en oeuvre du DCC.  
-**–** L’utilisation d’une base en Styrodur pour donner du relief.  
-**–** Et l’introduction d’automatismes pour déclencher _via_ un RCX le départ des trains.
+
+* Une zone en coulisse pour préparer la composition des trains afin de jouer sur la diversité des rames.
+* La mise en oeuvre du DCC.
+* L’utilisation d’une base en Styrodur pour donner du relief.
+* Et l’introduction d’automatismes pour déclencher _via_ un RCX le départ des trains.
 
 Toutes ces techniques ont connu des réussites plus ou moins marquantes sur lesquelles il convient de dresser le bilan.
 
 D’une façon générale, nous avons retrouvé les problèmes déjà rencontrés sur les expositions précédentes, à savoir :  
-**–** tables pas tout à fait aux dimensions escomptées ;  
-**–** écarts lors de l’assemblage, car le design virtuel et les échanges d’informations ne remplacent pas une répétition préalable ;  
-**–** échecs dans la mise en oeuvre de certaines réalisations, car le montage final réserve toujours son lot de surprises de dernière minute qu’il n’est pas évident de corriger.
+
+* tables pas tout à fait aux dimensions escomptées ;
+* écarts lors de l’assemblage, car le design virtuel et les échanges d’informations ne remplacent pas une répétition préalable ;
+* échecs dans la mise en oeuvre de certaines réalisations, car le montage final réserve toujours son lot de surprises de dernière minute qu’il n’est pas évident de corriger.
 
 Quoiqu’il en soit le montage de la structure et la mise en place du réseau ont pu démarrer le vendredi vers 13h pour se terminer le samedi matin, juste avant l’arrivée du public (avec quand même un petit dodo entre 23h et 8h du matin).
 
@@ -120,8 +122,10 @@ Les deux jours de salon se sont fort bien déroulés, avec de nombreux :
 Bref, des contacts chaleureux et plein d’émerveillement.
 
 En contrepartie, je déplore personnellement deux avaries principales :  
-**–** une fontaine un peu trop énergique qui éclabousse et provoque à la fin de la première journée une légère inondation ;  
-**–** le moteur de la tour panoramique rend l’âme après de nombreuses heures de bons et loyaux services.  
+
+* une fontaine un peu trop énergique qui éclabousse et provoque à la fin de la première journée une légère inondation ;
+* le moteur de la tour panoramique rend l’âme après de nombreuses heures de bons et loyaux services.
+
 Autant dire rien par rapport à l’immense bonheur d’être parmi les pionniers du Mondial. La barre a été placée haute pour une première fois. Prêts pour les prochains challenges ?
 
 ## Point de vue de Loys (Chimere)

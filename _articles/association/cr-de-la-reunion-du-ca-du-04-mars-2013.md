@@ -23,25 +23,27 @@ CR de la réunion du CA du 04 mars 2013
 _Début de séance : 20h40_
 
 _Présents (10) :_  
-**–** Erik Amzallag  
-**–** Emmanuel Bonnard  
-**–** Sébastien Hamon  
-**–** Daniela Drost  
-**–** Philippe Label  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Jean-Claude Petit  
-**–** Jérémy Roblin  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Emmanuel Bonnard
+* Sébastien Hamon
+* Daniela Drost
+* Philippe Label
+* Pierre Laurenge
+* Richard Lemeiter
+* Jean-Claude Petit
+* Jérémy Roblin
+* Xavier Viallefont
 
 _Excusés (2) :_  
-**–** Pierre Charles  
-**–** Jérôme Teissier
+
+* Pierre Charles
+* Jérôme Teissier
 
 _Ordre du jour :_
 
-**–** Expositions  
-**–** Préparation AG
+* Expositions
+* Préparation AG
 
 -   Appel à candidature au CA
 -   Modification des statuts
@@ -50,26 +52,27 @@ _Ordre du jour :_
 -   Point sur les goodies
 -   Autre ?
 
-**–** Logo carte de membres  
-**–** Nom de domaine pour les Briqu’Expo  
-**–** Point création du premier CoR  
-**–** Point BE  
-**–** Don d’une photocopieuse  
-**–** Etat d’avancement de l’envoi des lots par Erik  
-**–** Commandes groupées
+* Logo carte de membres
+* Nom de domaine pour les Briqu’Expo
+* Point création du premier CoR
+* Point BE
+* Don d’une photocopieuse
+* Etat d’avancement de l’envoi des lots par Erik
+* Commandes groupées
 
 -   MFs
 -   Boites
 
-**–** Point comptabilité  
-**–** Ventilation des vitrines  
-**–** Stock surplus Bulk
+* Point comptabilité
+* Ventilation des vitrines
+* Stock surplus Bulk
 
 ## Expositions
 
 Nous avons validé la participation de FreeLUG aux manifestations suivantes :  
-**–** Exposition de modèles agricole en LEGO Technic au Compa de Chartres (28)  
-**–** Animation à la ludothèque de Cardon Blanc (33)
+
+* Exposition de modèles agricole en LEGO Technic au Compa de Chartres (28)
+* Animation à la ludothèque de Cardon Blanc (33)
 
 Nous avons également été contactés pour la réalisation d’une mosaïque sur le thème de la mer et pour une exposition sur le thème de l’antiquité au Baux de Provence (13).
 

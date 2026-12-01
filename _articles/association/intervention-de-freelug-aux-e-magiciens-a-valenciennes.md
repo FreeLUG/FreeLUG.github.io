@@ -61,13 +61,14 @@ L’intérêt porté, notemment par les enseignants, montre une autre dimension 
 Nous sommes donc fort satisfait de ces 3 jours et remercions Cyril et toute l’équipe de la CCI de Valenciennes de nous avoir invité.
 
 Petits points à conserver/corriger pour le futur :  
-**–** attention à la lumière, les gros spots génèrent des Infra-Rouges qui perturbent les tours IR des Mindstorms.  
-**–** prévoir de la place suffisante sur les tables pour mettre la piste.  
-**–** groupes de 2 voir 3 personnes, plus c’est moins intéressant pour les participants.  
-**–** avoir les robots montés car sinon 1h30 c’est un peu court, surtout lorsque le groupe n’a que 2 personnes.  
-**–** prévoir une bannière FreeLUG pour concurrencer les autres entreprises ;)  
-**–** PC relié à Internet pour montrer d’autres sites.  
-**–** refaire le CD "freelug" avec les maj pour XP/HyperThread (le CD contenait la "carcasse" du programme, BrickCC).
+
+* attention à la lumière, les gros spots génèrent des Infra-Rouges qui perturbent les tours IR des Mindstorms.
+* prévoir de la place suffisante sur les tables pour mettre la piste.
+* groupes de 2 voir 3 personnes, plus c’est moins intéressant pour les participants.
+* avoir les robots montés car sinon 1h30 c’est un peu court, surtout lorsque le groupe n’a que 2 personnes.
+* prévoir une bannière FreeLUG pour concurrencer les autres entreprises ;)
+* PC relié à Internet pour montrer d’autres sites.
+* refaire le CD "freelug" avec les maj pour XP/HyperThread (le CD contenait la "carcasse" du programme, BrickCC).
 
 Gallerie de photos : [http://gallery.freelug.org/Emagicie...](http://gallery.freelug.org/Emagiciens2004)
 
@@ -75,4 +76,4 @@ Documents :
 
 |  |  |  |
 | --- | --- | --- |
-| [![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Initiation_a_la_robotique.pdf "PDF - 327.4 kio") **Initiation a la robotique** apprentissage pas a pas de la programmation des RCX via NQC. | [![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/corrections.pdf "PDF - 12.1 kio") **Corrections des programmes** Une facon de faire les programmations demander dans le document d’initiation. | [![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Liste_de_liens.pdf "PDF - 76.6 kio") **Liste de liens relatifs a la robotique Mindstorms** Liens sur les LEGO et sur la robotique |
+| [![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/4169e6118d02cfdff17b3622.pdf "PDF - 327.4 kio") **Initiation a la robotique** apprentissage pas a pas de la programmation des RCX via NQC. | [![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/8ee1605a02fa3e5b82b93220.pdf "PDF - 12.1 kio") **Corrections des programmes** Une facon de faire les programmations demander dans le document d’initiation. | [![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/056f1171ec5d79256ebb47d9.pdf "PDF - 76.6 kio") **Liste de liens relatifs a la robotique Mindstorms** Liens sur les LEGO et sur la robotique |

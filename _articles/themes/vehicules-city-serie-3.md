@@ -120,9 +120,10 @@ Je me suis légèrement trompé dans la conception du container. La porte de cel
 Voilà donc pour cette série 3. J’espère qu’elle vous a plu. N’hésitez pas dire ce que vous en pensez.
 
 Pour la prochaine série de véhicules CITY, je vais vous laisser choisir entre plusieurs possibilités. Qu’est ce que vous voulez voir comme véhicules ?  
-**–** Choix 1 : Série Camions  
-**–** Choix 2 : Série Véhicules agricoles  
-**–** Choix 3 : Série spécial Unimog
+
+* Choix 1 : Série Camions
+* Choix 2 : Série Véhicules agricoles
+* Choix 3 : Série spécial Unimog
 
 J’attends vos réponses ! La série 4 paraîtra en mai.
 

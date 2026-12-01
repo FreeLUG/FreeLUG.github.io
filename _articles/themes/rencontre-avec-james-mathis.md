@@ -18,8 +18,9 @@ source_url: "https://www.freelug.org/spip.php?article361"
 Traduction du portrait de [James Mathis sur le site officiel LEGO](http://www.lego.com/eng/trains/legoengineers/profiles.asp?id=jm)
 
 Visitez :  
-**–** [http://www.lego.com](http://www.lego.com/)  
-**–** [http://www.lego.com/eng/trains/legoengineers/](http://www.lego.com/eng/trains/legoengineers/)
+
+* [http://www.lego.com](http://www.lego.com/)
+* [http://www.lego.com/eng/trains/legoengineers/](http://www.lego.com/eng/trains/legoengineers/)
 
 Merci à James Mathis et à Jake McKee pour leur aimable autorisation.
 

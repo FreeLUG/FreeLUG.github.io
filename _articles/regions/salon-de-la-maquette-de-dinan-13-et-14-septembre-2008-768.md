@@ -13,5 +13,6 @@ source_url: "https://www.freelug.org/spip.php?article768"
 Jean-Marc sera présent au salon national de la maquette et du modèle réduit de Dinan, les 13 et 14 septembre 2008.
 
 Horaires du salon :  
-**–** samedi 13 : de 14h00 à 19h00  
-**–** dimanche 14 : de 10h00 à 18h00
+
+* samedi 13 : de 14h00 à 19h00
+* dimanche 14 : de 10h00 à 18h00

@@ -18,11 +18,12 @@ C’était un week-end très agréable, un peu arrosé hélas mais avec beaucoup
 ![](/media/archive/2012/dc5b183d81d7720151da3ffb.webp)
 
 Remerciements :  
-**–** au président de l’AGMR, Monsieur Dureville A.  
-**–** à toute la famille Goberville  
-**–** à Monsieur Kurys V.  
-**–** au CA de FreeLUG  
-**–** au JouéClub de Gien
+
+* au président de l’AGMR, Monsieur Dureville A.
+* à toute la famille Goberville
+* à Monsieur Kurys V.
+* au CA de FreeLUG
+* au JouéClub de Gien
 
 Merci à tous,
 

@@ -30,12 +30,13 @@ Le train ’du record’ a mis environ 30 minutes pour réaliser le tour complet
 ![](/media/archive/2012/d2f50d45cec8805e605e73ef.webp)
 
 Les galeries d’images ici :  
-**–** [Chapeau](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=1102)  
-**–** [17/08/2000 AM](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=1104)  
-**–** [17/08/2000 PM](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=1105)  
-**–** [18/08/2000](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=1128)  
-**–** [19/08/2000 (day of record)](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=1137)  
-**–** [20/08/2000](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=1144)
+
+* [Chapeau](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=1102)
+* [17/08/2000 AM](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=1104)
+* [17/08/2000 PM](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=1105)
+* [18/08/2000](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=1128)
+* [19/08/2000 (day of record)](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=1137)
+* [20/08/2000](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=1144)
 
 ## Autriche : 1190.88 m (3907 ft) le 9 octobre 2011
 
@@ -101,9 +102,10 @@ La plus longue voie monorail a été construite pas les membres de [NELUG](http:
 
 La première chose qui vient à l’esprit et que tout cela est assez confus.  
 Le Guinness n’a pas une catégorie particulière pour LEGO et les trois derniers records purement LEGO ont été réalisés sur 3 types de rails différents :  
-**–** tous les rails en 9V,  
-**–** mixte rails 9V et rails ’RC’,  
-**–** rails bleus dit rails 4,5V.
+
+* tous les rails en 9V,
+* mixte rails 9V et rails ’RC’,
+* rails bleus dit rails 4,5V.
 
 A partir de là, il y a plusieurs pistes différentes pour continuer sur la voie des records :
 
@@ -116,12 +118,13 @@ A partir de là, il y a plusieurs pistes différentes pour continuer sur la voie
 \==> Pas encore fait, mais forcément plus de 1500 mètres
 
 **3- enfin des record LEGO par catégorie de rails :**  
-**–** 9V ==> plus de 1019 mètres  
-**–** RC ==> à faire  
-**–** Bleu 4,5V ==> plus de 1500 mètres  
-**–** Bleu 12V ==> à faire  
-**–** Gris 12V==> à faire  
-**–** Monorail ==> plus de 222,5 mètres
+
+* 9V ==> plus de 1019 mètres
+* RC ==> à faire
+* Bleu 4,5V ==> plus de 1500 mètres
+* Bleu 12V ==> à faire
+* Gris 12V==> à faire
+* Monorail ==> plus de 222,5 mètres
 
 **4- indoor ou outdoor ?**
 

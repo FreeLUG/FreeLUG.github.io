@@ -179,12 +179,12 @@ _Romuald/Ramoutcho\_7387 de SeTechnic_
 
 ## Galerie photos
 
-**–** [Galerie de Jac](/galeries/d2a4c8fe674eb9050051486d/)  
-**–** [Galerie de Xavier](/galeries/d6119c0bdc6022bf8f157e1c/)  
-**–** [Galerie de Daniel](/galeries/f819c6270472c4cac2729bcb/)  
-**–** [Galerie de Pierrolego](/galeries/10682fb4f1bd4fde89ac5a2a/)  
-**–** [Galerie photos de Fenix21000](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=419390)  
-**–** [Galerie de Ramoutcho (SeTechnic)](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=421332)
+* [Galerie de Jac](/galeries/d2a4c8fe674eb9050051486d/)
+* [Galerie de Xavier](/galeries/d6119c0bdc6022bf8f157e1c/)
+* [Galerie de Daniel](/galeries/f819c6270472c4cac2729bcb/)
+* [Galerie de Pierrolego](/galeries/10682fb4f1bd4fde89ac5a2a/)
+* [Galerie photos de Fenix21000](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=419390)
+* [Galerie de Ramoutcho (SeTechnic)](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=421332)
 
 ## Vidéos
 

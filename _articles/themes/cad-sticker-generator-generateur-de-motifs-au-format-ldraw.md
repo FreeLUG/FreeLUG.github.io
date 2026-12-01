@@ -25,8 +25,10 @@ Le premier est tout d’abord le format de l’image. Ce doit être une image au
 Le nom de fichier en sortie est limité à 8 caractères.
 
 L’échelle de conversion par défaut est à peu près la suivante :  
-**–** 18px pour une largeur d’un tenon  
-**–** 21px pour une hauteur de brique  
+
+* 18px pour une largeur d’un tenon
+* 21px pour une hauteur de brique
+
 Mais le logiciel permet d’ajuster la taille de l’image (hauteur uniquement, la largeur restant proportionnelle à la hauteur).
 
 Sticker Generator permet également de gérer la transparence avec une tolérance sur la couleur souhaitée (le blanc par défaut).

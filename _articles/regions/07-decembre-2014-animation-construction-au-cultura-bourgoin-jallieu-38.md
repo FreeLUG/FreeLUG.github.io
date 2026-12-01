@@ -19,13 +19,13 @@ A cette occasion, toute l’équipe a mis en place les ateliers habituels :
 
 **Atelier construction**
 
-**–** Stand de briques. Pour l’occasion, les enfants pouvaient proposer des constructions pour un grand concours. En fin de journée, un jury allait élire et récompenser les plus belles constructions par tranche d’âge.
+* Stand de briques. Pour l’occasion, les enfants pouvaient proposer des constructions pour un grand concours. En fin de journée, un jury allait élire et récompenser les plus belles constructions par tranche d’âge.
 
 [![](/media/archive/2015/6a7569042cdb0626a634822b.webp)](/media/archive/2015/original-8692a9bf417b27c67657871e.webp)
 
 **Construction des enfants**
 
-**–** Un gros stand de Duplo, qui a toujours du succès auprès des plus jeunes.
+* Un gros stand de Duplo, qui a toujours du succès auprès des plus jeunes.
 
 Cette animation était également l’occasion de présenter en avant-première le teaser pour la prochaine [BRIQU’Expo Diemoz](http://www.briquexpodiemoz.com/)
 

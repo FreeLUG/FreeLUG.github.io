@@ -17,32 +17,39 @@ CR de la réunion du CA du 10 mai 2022
 _Début de séance : 20h45_
 
 _Présents (10) :_  
-**–** Erik Amzallag  
-**–** Chrystelle Aubin-Maquet  
-**–** Olivier Barbier  
-**–** Emmanuel Bonnard  
-**–** Pierre Charles  
-**–** Florent Dumenil  
-**–** Jean-Jacques Favot  
-**–** Sébastien Hamon  
-**–** Richard Lemeiter  
-**–** Didier Malon
+
+* Erik Amzallag
+* Chrystelle Aubin-Maquet
+* Olivier Barbier
+* Emmanuel Bonnard
+* Pierre Charles
+* Florent Dumenil
+* Jean-Jacques Favot
+* Sébastien Hamon
+* Richard Lemeiter
+* Didier Malon
 
 _Excusés (2) :_  
-**–** François Disdier  
-**–** Stéphane Paradot  
+
+* François Disdier
+* Stéphane Paradot
+
 _Absents (0) :_
 
 _Ordre du jour :_
 
-**–** Point Briqu’Expo  
-**–** Demande de prise en charge de parking Japan Touch.  
-**–** Demande de prise en charge d’une collation pour l’exposition de La Côte Saint  
+* Point Briqu’Expo
+* Demande de prise en charge de parking Japan Touch.
+* Demande de prise en charge d’une collation pour l’exposition de La Côte Saint
+
 André.  
-**–** Lancement des groupes de travaux pour 2022 (Statut des CoR, Réseaux  
+
+* Lancement des groupes de travaux pour 2022 (Statut des CoR, Réseaux
+
 sociaux, Devenir du site)  
-**–** Point adhésion (dernière relance avant résiliation ?)  
-**–** Questions diverses
+
+* Point adhésion (dernière relance avant résiliation ?)
+* Questions diverses
 
 ## Point Briqu’Expo
 

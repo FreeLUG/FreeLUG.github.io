@@ -195,8 +195,9 @@ Merci à tous et à bientôt peut être.
 ## Galeries de photos
 
 Quelques galeries :  
-**–** [Eric](/galeries/489c1da031e1e20a0f94fe80/)  
-**–** [Erik](/galeries/716139b9320fbcf8e6e7e9ba/)  
-**–** [Manu](/galeries/f7ec874b7c9f6460b0e356d2/)  
-**–** [Jérémy](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=295498)  
-**–** [Thomas](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=281909)
+
+* [Eric](/galeries/489c1da031e1e20a0f94fe80/)
+* [Erik](/galeries/716139b9320fbcf8e6e7e9ba/)
+* [Manu](/galeries/f7ec874b7c9f6460b0e356d2/)
+* [Jérémy](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=295498)
+* [Thomas](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=281909)

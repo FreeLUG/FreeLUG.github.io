@@ -51,7 +51,8 @@ Au niveau des frais pour 4 jours, hormis le déplacement, comptez 100 euros pour
 Merci au club danois Byggepladen et à Jan Beyer pour l’organisation.
 
 **Photos sur le net :**  
-**–** _J.Bartosch_ [http://www.brickshelf.com/cgi-bin/g...](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=344989)  
-**–** _Luca Junventino_ [http://www.brickshelf.com/cgi-bin/g...](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=344403)
+
+* _J.Bartosch_ [http://www.brickshelf.com/cgi-bin/g...](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=344989)
+* _Luca Junventino_ [http://www.brickshelf.com/cgi-bin/g...](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=344403)
 
 Thierry

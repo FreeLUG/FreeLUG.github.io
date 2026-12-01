@@ -17,26 +17,30 @@ CR de la réunion du CA du 1er août 2011
 _Début de séance : 20h10_
 
 _Présents (8) :_  
-**–** Emmanuel Bonnard  
-**–** Pierre Charles  
-**–** Daniela Drost  
-**–** Jérémy Roblin  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Jérôme Teissier  
-**–** Laurent Thevenard
+
+* Emmanuel Bonnard
+* Pierre Charles
+* Daniela Drost
+* Jérémy Roblin
+* Pierre Laurenge
+* Richard Lemeiter
+* Jérôme Teissier
+* Laurent Thevenard
 
 _Excusés (3) :_  
-**–** Erik Amzallag  
-**–** Pierrick Dauny  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Pierrick Dauny
+* Xavier Viallefont
 
 _Ordre du jour :_
 
 -   Expositions et évènements  
-    **–** Proposition d’animation dans un séminaire à Lyon en septembre  
-    **–** Proposition d’exposition LEGO à La Glacerie (50), en novembre / décembre 2011  
-    **–** Exposition à Avignon
+
+    * Proposition d’animation dans un séminaire à Lyon en septembre
+    * Proposition d’exposition LEGO à La Glacerie (50), en novembre / décembre 2011
+    * Exposition à Avignon
+
 -   Bilan REF 2011
 -   Cité de l’Architecture
 -   Exposition à Nancy (Expo Lorraine)

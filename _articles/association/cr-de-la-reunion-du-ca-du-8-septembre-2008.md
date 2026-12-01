@@ -15,32 +15,35 @@ CR de la réunion du CA du 8 septembre 2008
 ## Ordre du jour
 
 _Ordre du jour :_  
-**–** Demande d’accord de participation à la Chibi Japan Expo du 31 octobre au 2 novembre  
-**–** Demande d’accord de participation à Bourgoin Jallieu, le dimanche 25 janvier 2009  
-**–** Demande d’accord de participation à la 14e exposition organisée par le club de modelisme de St Rambert, 7 & 8 novembre 2009  
-**–** Point sur la cotisation FFMF  
-**–** Point sur KidExpo.  
-**–** Point sur les nappes  
-**–** Proposition de réalisation de minifigs de Pierrick  
-**–** Réalisation de badges FreeLUG  
-**–** Procédure pour le logo de la carte adhérent  
-**–** Choix de dates pour l’AG 2009  
-**–** Nomination d’un remplaçant pour Jean-Gérald
+
+* Demande d’accord de participation à la Chibi Japan Expo du 31 octobre au 2 novembre
+* Demande d’accord de participation à Bourgoin Jallieu, le dimanche 25 janvier 2009
+* Demande d’accord de participation à la 14e exposition organisée par le club de modelisme de St Rambert, 7 & 8 novembre 2009
+* Point sur la cotisation FFMF
+* Point sur KidExpo.
+* Point sur les nappes
+* Proposition de réalisation de minifigs de Pierrick
+* Réalisation de badges FreeLUG
+* Procédure pour le logo de la carte adhérent
+* Choix de dates pour l’AG 2009
+* Nomination d’un remplaçant pour Jean-Gérald
 
 _Présents (10) :_  
-**–** Erik Amzallag  
-**–** Jean-Louis Bergamo  
-**–** Emmanuel Bonnard  
-**–** Pascal Brugier  
-**–** Nicolas Huyard  
-**–** Richard Lemeiter  
-**–** Didier Malon  
-**–** Marc Schickelé  
-**–** Jérôme Teissier  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Jean-Louis Bergamo
+* Emmanuel Bonnard
+* Pascal Brugier
+* Nicolas Huyard
+* Richard Lemeiter
+* Didier Malon
+* Marc Schickelé
+* Jérôme Teissier
+* Xavier Viallefont
 
 _Excusés (1) :_  
-**–** Gaël Frazier
+
+* Gaël Frazier
 
 _Début de la réunion : 20h03_
 
@@ -89,9 +92,10 @@ Pour l’année 2009, il est proposé que le thème du logo soit laissé libre. 
 ## Choix de dates pour l’AG 2009
 
 Les vacances scolaires sont les suivantes :  
-**–** zone A : 7 février - 23février  
-**–** zone B : 21 février - 9 mars  
-**–** zone C : 14 février - 2 mars
+
+* zone A : 7 février - 23février
+* zone B : 21 février - 9 mars
+* zone C : 14 février - 2 mars
 
 Le week-end du 21/22 février est donc le week-end commun aux trois zones. Pascal se charge de la réservation de la salle. Il est évoqué la possibilité de chercher une salle plus grande, Pascal se renseigne.
 

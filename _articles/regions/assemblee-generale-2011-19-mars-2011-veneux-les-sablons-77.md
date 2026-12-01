@@ -16,4 +16,3 @@ Les adhérents sont conviés à se rendre à l’Assemblée Générale 2011, à 
 
 L’assemblée générale à proprement parlé débutera à 15h00.
 
-[Retrouvez la convocation dans la zone adhérents](http://www.freelug.org/priv_article.php3?id_article=1286)

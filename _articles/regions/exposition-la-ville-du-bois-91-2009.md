@@ -278,7 +278,7 @@ Il a remporté le gros lot offert par le Magasin Oxybul de Ballainvilliers : Le
 
 **Antoine et son premier prix - Bravo !**
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Liste_des_gagnants_du_concours_LVDB_2009.pdf "PDF - 153.5 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/7ef1696793bf6b0e6591ac49.pdf "PDF - 153.5 kio")
 
 **Liste des gagants du concours**
 
@@ -311,8 +311,8 @@ A bientôt.
 
 ## Galeries de photos
 
-**–** [Galerie de Daniela](/galeries/79cb1639dd2f239423d6c5a7/)  
-**–** [Galerie de DenisL](/galeries/b076b3ecb49d81237bb31fcf/)  
-**–** [Galerie de Sébastien](/galeries/bd6664b646d3b48e5d14fd44/)  
-**–** [Galerie d’Erik](/galeries/3e7556a0b5464089b84599b9/)  
-**–** [Galerie de Gilles](/galeries/70aba257b2bdbad66041fe3b/)
+* [Galerie de Daniela](/galeries/79cb1639dd2f239423d6c5a7/)
+* [Galerie de DenisL](/galeries/b076b3ecb49d81237bb31fcf/)
+* [Galerie de Sébastien](/galeries/bd6664b646d3b48e5d14fd44/)
+* [Galerie d’Erik](/galeries/3e7556a0b5464089b84599b9/)
+* [Galerie de Gilles](/galeries/70aba257b2bdbad66041fe3b/)

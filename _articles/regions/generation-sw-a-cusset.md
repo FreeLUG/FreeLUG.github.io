@@ -129,6 +129,6 @@ Rendez-vous l’année prochaine, les 30 avril et 1er mai 2011, pour la 13ème �
 
 ## Galerie photos
 
-**–** [Galerie de JAC](/galeries/75f4ed3878634228f1ec7d6d/)  
-**–** [Galerie Fenix](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=430174)  
-**–** [Galerie de Pierrolego](/galeries/514a69c6743facf5d148471b/)
+* [Galerie de JAC](/galeries/75f4ed3878634228f1ec7d6d/)
+* [Galerie Fenix](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=430174)
+* [Galerie de Pierrolego](/galeries/514a69c6743facf5d148471b/)

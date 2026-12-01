@@ -21,15 +21,16 @@ Tous les logiciels requis se trouvaient dans l’installateur complet des outils
 ## Modélisation du modèle
 
 Tout d’abord, il vous faut modéliser votre créations avec [Mlcad](http://www.lm-software.com/mlcad/) [^1], sans oublier d’inclure les étapes de constructions. Pour se faire, 3 boutons à connaitre :  
-**–** Bouton Etape, Permet de séparer les étapes de constructions.
+
+* Bouton Etape, Permet de séparer les étapes de constructions.
 
 ![](/media/archive/2004/200077d61706ae2e1b491e70.webp)
 
-**–** Bouton Rotation, pour tourner la vue pendant la construction afin de pouvoir positionner les piéces plus facilement.
+* Bouton Rotation, pour tourner la vue pendant la construction afin de pouvoir positionner les piéces plus facilement.
 
 ![](/media/archive/2004/5cf96c3f52d277d461e52b80.webp)
 
-**–** Bouton Fin de rotation, pour revenir à la position de départ.
+* Bouton Fin de rotation, pour revenir à la position de départ.
 
 ![](/media/archive/2004/9afc2d336119d77c92d46e19.webp)
 
@@ -37,16 +38,17 @@ Tout d’abord, il vous faut modéliser votre créations avec [Mlcad](http://www
 
 -   Note : Pour ce tutorial, vous pouvez utiliser le fichier exemple, comprenant un modèle MLcad avec les étapes de constructions et de rotations.
     
-    [![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/Fichier_exemple.zip "Zip - 583 octets")
+    [![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](/media/archive/documents/1b7a723bcf06a278fa58c001.zip "Zip - 583 octets")
     
     **Fichier Exemple**
     
 
 Démarrez Lpub, puis ouvrez le fichier Mlcad créé. ("File —> Open Ldraw File").  
 Choisissez ensuite les paramètres suivants :  
-**–** Sur l’onglet L3p, Sélectionnez "Model —> Render quality" et choisissez "High".  
-**–** Sur l’onglet POV, allez sur "Rendering —> Quality" et sélectionnez "Media and Radiosity (medium)". Si votre plan est long, laissez le paramètre "Media and Radiosity (low)".  
-**–** Sur l’onglet "Building Instructions —> Steps" rentrez les valeurs ci-dessous :
+
+* Sur l’onglet L3p, Sélectionnez "Model —> Render quality" et choisissez "High".
+* Sur l’onglet POV, allez sur "Rendering —> Quality" et sélectionnez "Media and Radiosity (medium)". Si votre plan est long, laissez le paramètre "Media and Radiosity (low)".
+* Sur l’onglet "Building Instructions —> Steps" rentrez les valeurs ci-dessous :
 
 ![](/media/archive/2004/86a126811aa2cdebdf46d47e.webp)
 

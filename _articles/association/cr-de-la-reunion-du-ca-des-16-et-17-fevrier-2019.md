@@ -35,23 +35,23 @@ _Absents (0)_
 
 _Ordre du jour_
 
-**–** Goodies / vêtements / badges  
-**–** LUGBULK  
-**–** Investissement 2019  
-**–** Point triannuel sur les COR Massif-Central, VoldeCor et CorNord McLeod  
-**–** Inventaire minifigs restantes  
-**–** Rôle des membres du CA  
-**–** RGDP  
-**–** Bulkevent / Briqu’Event  
-**–** Point sur l’adhérent en divergence  
-**–** Utilisation forum, réseaux sociaux  
-**–** Budget  
-**–** Préparation AG  
-**–** Remontées des adhérents
+* Goodies / vêtements / badges
+* LUGBULK
+* Investissement 2019
+* Point triannuel sur les COR Massif-Central, VoldeCor et CorNord McLeod
+* Inventaire minifigs restantes
+* Rôle des membres du CA
+* RGDP
+* Bulkevent / Briqu’Event
+* Point sur l’adhérent en divergence
+* Utilisation forum, réseaux sociaux
+* Budget
+* Préparation AG
+* Remontées des adhérents
 
 ## Goodies / vêtements / badges
 
-**–** Goodies
+* Goodies
 
 Le goodie de l’année sera un Ecocup. Nous optons pour que leur capacité soit de 33 cl.
 
@@ -71,7 +71,8 @@ Nous prévoyons un achat de 1500 Ecocups pour satisfaire à la fois le goodie et
 
 Pierrick s’en occupe. Date butoir 1er mars pour livraison AG.
 
-**–** Vêtements  
+* Vêtements
+
 Nous avons reçu un devis de la part d’un adhérent, mais nous trouvons les prix excessifs. Nous déclinons cette offre. Toutefois nous avons fait une demande de devis auprès du fournisseur qui nous a réalisé la dernière série. Nous attendons son retour.
 
 Pierrick va voir également de son côté pour un troisième devis.
@@ -80,7 +81,7 @@ Afin de ne pas avoir de stock a gérer, nous optons pour une précommande.
 
 Nous proposons d’aller vite pour une livraison pour l’AG.
 
-**–** Badges
+* Badges
 
 Comme évoqué dans nos CR de réunions précédents, il va sûrement nous falloir trouver un autre imprimeur.
 
@@ -92,7 +93,7 @@ Il y a 168 inscrits pour cette édition 2019
 
 FreeLUG va acheter des briques 2x2 pour continuer à compléter le stock pour les mosaïques.
 
-**–** Que faire pour le pourcentage d’erreur de comptages qui n’est plus anticipé par LEGO ?
+* Que faire pour le pourcentage d’erreur de comptages qui n’est plus anticipé par LEGO ?
 
 Après discussion, il est décidé que nous allons rajouter 5% par item commandé et que le coût sera pris en charge par les adhérents commandant au BULK.
 
@@ -114,18 +115,22 @@ de nouvelles nappes.
 
 Comme prévu dans nos statuts, nous arrivons au terme de la première période triennale de création des CoR. Nous validons leur continuité comme suit :
 
-**–** Massif central  
+* Massif central
+
 Reconduction oui avec détachement de la Haute Vienne où nous n’avons plus d’adhérent : vote unanimité.
 
-**–** CorMacLeod  
+* CorMacLeod
+
 Reconduction oui avec une proposition au responsable de faire un mail aux adhérents de la Somme pour être rattachés : vote unanimité.
 
-**–** VoldeCor  
+* VoldeCor
+
 Reconduction oui avec Proposition au responsable de faire un mail aux adhérents de la Drôme pour être rattachés : vote unanimité.
 
 Dans la suite des Comités Régionaux, nous parlons d’une éventuelle fédération. Cela mûrit dans les esprit surtout au vu de l’activité grandissante de certains CoR comme VoldeCor. Toutefois, nous constatons qu’il est encore trop tôt. Discussion sur le compte rendu du VoldeCor suite à leur réunion bilan annuel.
 
-**–** Budget des CoR  
+* Budget des CoR
+
 Remarque du VoldeCor de prévoir dans les lignes de trésorerie une visibilité sur le budget disponible selon les statuts.
 
 Réponse : oui c’est faisable, les trésoriers vont voir pour faire une diapo à l’AG sur ce sujet.
@@ -199,10 +204,11 @@ Les trésoriers nous font une proposition de budget qui sera présenté à l’A
 ## Préparation AG
 
 Les membres sortants sont :  
-**–** Erik  
-**–** Richard  
-**–** Pierre L  
-**–** Xavier C
+
+* Erik
+* Richard
+* Pierre L
+* Xavier C
 
 A date nous n’avons pas encore été sollicités par d’éventuels volontaires pour rejoindre le CA.
 
@@ -216,11 +222,11 @@ Comme tous les ans il sera procédé à la remise d’un set pour le MOC de l’
 
 Uniquement 2 adhérents ont remonté des questions aux secrétaires en vu de cette réunion.
 
-**–** Yannick S : Pourquoi ne pas augmenter le nombre de membres du CA au delà des 12 actuellement car semble-t-il, il y a plus de candidats que de postes à pourvoir et qu’il y a du travail.
+* Yannick S : Pourquoi ne pas augmenter le nombre de membres du CA au delà des 12 actuellement car semble-t-il, il y a plus de candidats que de postes à pourvoir et qu’il y a du travail.
 
 Réponse : Cela se décide en Assemblée Générale Extraordinaire et cela ne peut pas être organisé au dernier moment. Selon les années nous avons déjà vu que le nombre de candidats peinait à correspondre au nombre de poste à pourvoir. Nous sommes 12, et avec les nouveaux fonctionnement nous n’identifions pas de nécessité. Toutefois, nous avons la possibilité de coopter un adhérent volontaire si nous le jugeons nécessaire.
 
-**–** Anonyme : Il y a un manque de communication de la part du CA envers les adhérents, impression que certaines informations sont cachées.
+* Anonyme : Il y a un manque de communication de la part du CA envers les adhérents, impression que certaines informations sont cachées.
 
 Réponse : Il est difficile de répondre, car selon d’autres adhérents il y a trop de mails / topics qui circulent, et cela noierait l’information. Ce manque de communication ressenti varie d’un personne à l’autre. Nous n’avons rien à cacher au CA. Certes il y a eu du retard dans les CR mais c’est uniquement une question de temps disponible pour les bénévoles. Nous espérons corriger cela rapidement.
 

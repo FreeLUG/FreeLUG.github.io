@@ -15,10 +15,10 @@ Chevrolet prépare des "Camaros" spéciales pour les courses de stock cars aux E
 
 Les courses de stock car aux Etats Unis, ce n’est pas la même chose qu’en France. Ici, les courses ont lieu sur de la terre avec des voitures très simplifiées. Mais là bas, c’est sur un circuit très simple comme un anneau, que l’on va faire concourir les pilotes à des vitesses phénoménales. Il y a beaucoup de concurrents, il y a toujours un risque de carambolage. Je me souviens de ces courses avec Tom Cruise dans _Jours de tonnerre_ et puis il y a eu les dessins animés _Cars_. Mais c’est surtout le jeu _Daytona_ sur Saturn de SEGA qui m’a marqué.
 
-**–** Disponibilité : elle fait partie des nouveautés début 2019. Elle est donc encore en vente à l’heure où j’écris cet article, au prix de 14,99€.  
-**–** Nombre de pièces : 193  
-**–** Nombre de minifigs : 1  
-**–** Temps de montage : environ une demi-heure.
+* Disponibilité : elle fait partie des nouveautés début 2019. Elle est donc encore en vente à l’heure où j’écris cet article, au prix de 14,99€.
+* Nombre de pièces : 193
+* Nombre de minifigs : 1
+* Temps de montage : environ une demi-heure.
 
 Les sets "Speed Champions sont montés assez vite. Le plus long étant de poser les autocollants.
 

@@ -15,26 +15,29 @@ CR de la réunion du CA du 3 mars 2008
 ## Ordre du jour
 
 _Ordre du jour :_  
-**–** Dixième exposition Star Wars à Cusset  
-**–** Invitation à une exposition à Rueil-Malmaison  
-**–** Point sur la Rencontre Estivale FreeLUG  
-**–** Sponsoring LEGOWorld  
-**–** Nappe et tissus ignifugés  
-**–** Demande de banderole FreeLUG pour la Bourgogne
+
+* Dixième exposition Star Wars à Cusset
+* Invitation à une exposition à Rueil-Malmaison
+* Point sur la Rencontre Estivale FreeLUG
+* Sponsoring LEGOWorld
+* Nappe et tissus ignifugés
+* Demande de banderole FreeLUG pour la Bourgogne
 
 _Présents (9) :_  
-**–** Erik Amzallag  
-**–** Jean-Louis Bergamo  
-**–** Pascal Brugier  
-**–** Gaël Frazier  
-**–** Nicolas Huyard  
-**–** Didier Malon  
-**–** Marc Schickelé  
-**–** Jérôme Teissier  
-**–** Jean-Gérald Villari
+
+* Erik Amzallag
+* Jean-Louis Bergamo
+* Pascal Brugier
+* Gaël Frazier
+* Nicolas Huyard
+* Didier Malon
+* Marc Schickelé
+* Jérôme Teissier
+* Jean-Gérald Villari
 
 _Excusé (1) :_  
-**–** Emmanuel Bonnard
+
+* Emmanuel Bonnard
 
 _Début de séance : 20H07_
 

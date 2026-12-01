@@ -35,9 +35,10 @@ Reprenons. Le 30 avril a donc eu lieu un événement Star Wars dans tous les LEG
 En quoi consistait l’événement ? Je veux dire mis à part le fait d’avoir le magasin pour nous tous seuls avec des chouquettes et des jus de fruits au PaB.
 
 Déjà cela marquait l’ouverture des offres qui vont durer jusqu’au 7 mai à savoir :  
-**–** 10% de réduction sur la totalité de la gamme LEGO Star Wars ( à l’exception du set 75098).  
-**–** Le polybag 30602 First Order Stormtrooper offert pour toute commande d’au moins 55 €.  
-**–** Le poster LEGO Star Wars : The Force Awakens offert pour toute commande d’un produit de la gamme LEGO Star Wars.
+
+* 10% de réduction sur la totalité de la gamme LEGO Star Wars ( à l’exception du set 75098).
+* Le polybag 30602 First Order Stormtrooper offert pour toute commande d’au moins 55 €.
+* Le poster LEGO Star Wars : The Force Awakens offert pour toute commande d’un produit de la gamme LEGO Star Wars.
 
 ![](/media/archive/2016/e04d8370e0f234c606018dd4.webp)
 

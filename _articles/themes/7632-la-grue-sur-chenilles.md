@@ -18,10 +18,11 @@ Première grue du genre dans la gamme City, cet engin est une nouveauté attendu
 ![](/media/archive/2008/b3416c02878150c9ec095d50.webp)
 
 _Résumé :_  
-**–** Nombre de pièces : 481  
-**–** Prix : environ 50 euro  
-**–** Année : 2009  
-**–** Gamme : City Construction
+
+* Nombre de pièces : 481
+* Prix : environ 50 euro
+* Année : 2009
+* Gamme : City Construction
 
 La boîte, de taille convenable, met en avant la grue portant une paroi d’immeuble et annonce la hauteur maximale de la flèche : 41cm. Point d’extravagance au niveau du design, l’emballage reste dans le standard de la gamme City.
 

@@ -22,8 +22,9 @@ Remarque : Il y a un intrus (Lequel ?)
 [![](/media/archive/2008/a6279eca3260ad02fb6d21c5.webp)](/media/archive/2008/original-f5dfc50cb2d22bc4d3d72451.webp)
 
 La notice n’a pas la qualité habituelle :  
-**–** Papier standard  
-**–** Impression en noir et blanc
+
+* Papier standard
+* Impression en noir et blanc
 
 ![](/media/archive/2008/dd34794b035a522220c4627f.webp)
 

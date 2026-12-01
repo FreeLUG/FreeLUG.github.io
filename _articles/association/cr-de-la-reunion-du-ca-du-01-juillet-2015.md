@@ -17,34 +17,36 @@ CR de la réunion du CA du 01 Juillet 2015
 _Début de séance : 21h10_
 
 _Présents (10) :_  
-**–** Erik Amzallag  
-**–** Daniela Drost  
-**–** Sébastien Hamon  
-**–** Philippe Label  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Jérôme Teissier  
-**–** Xavier Viallefont  
-**–** Yannick Vignat  
-**–** Lucie Vigreux
+
+* Erik Amzallag
+* Daniela Drost
+* Sébastien Hamon
+* Philippe Label
+* Pierre Laurenge
+* Richard Lemeiter
+* Jérôme Teissier
+* Xavier Viallefont
+* Yannick Vignat
+* Lucie Vigreux
 
 _Excusés (1) :_  
-**–** Pierre Charles
+
+* Pierre Charles
 
 _Absents (0) :_
 
 _Ordre du jour :_
 
-**–** Validation expositions / animations  
-**–** Point sur le LEGO show case  
-**–** Point Briqu’Events  
-**–** Point préparation REF  
-**–** Choix du badge  
-**–** Point Local de stockage  
-**–** LUG support pour la BE de Lille  
-**–** Point Lugbulk  
-**–** Point comptabilité  
-**–** Point adhésion
+* Validation expositions / animations
+* Point sur le LEGO show case
+* Point Briqu’Events
+* Point préparation REF
+* Choix du badge
+* Point Local de stockage
+* LUG support pour la BE de Lille
+* Point Lugbulk
+* Point comptabilité
+* Point adhésion
 
 ## Expositions
 
@@ -62,15 +64,15 @@ Nous décidons de laisser chaque store choisir le participant et demandons juste
 
 ## Point Briqu’Events
 
-**–** Lancement officiel de la Briqu’Expo Lomme qui aura lieu en 2016.
+* Lancement officiel de la Briqu’Expo Lomme qui aura lieu en 2016.
 
-**–** Briqu’Expo Montdidier, Christophe prépare le bilan de l’édition 2015. Nous patientons pour faire la ventilation des recettes.
+* Briqu’Expo Montdidier, Christophe prépare le bilan de l’édition 2015. Nous patientons pour faire la ventilation des recettes.
 
-**–** La préparation de la Briqu’Expo Diemoz suit son cours. Quelques petits problèmes à régler, mais dans l’ensemble cela se déroule bien. Les billets sont en prévente pour éviter une longue file d’attente. Il y a 65 exposants/vendeurs inscrits.
+* La préparation de la Briqu’Expo Diemoz suit son cours. Quelques petits problèmes à régler, mais dans l’ensemble cela se déroule bien. Les billets sont en prévente pour éviter une longue file d’attente. Il y a 65 exposants/vendeurs inscrits.
 
-**–** Pour Veneux Les Sablons la préparation suit également son cours. Il faut gérer les inscriptions des exposants en fonction de la taille de la salle.
+* Pour Veneux Les Sablons la préparation suit également son cours. Il faut gérer les inscriptions des exposants en fonction de la taille de la salle.
 
-**–** Pour La Ville du Bois, nous avons environ 20 exposants inscrits.
+* Pour La Ville du Bois, nous avons environ 20 exposants inscrits.
 
 ## Point préparation REF
 

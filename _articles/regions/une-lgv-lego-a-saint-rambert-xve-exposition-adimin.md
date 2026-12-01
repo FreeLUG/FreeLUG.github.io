@@ -85,13 +85,14 @@ J’ai beaucoup apprécié ce week-end d’exposition, qui m’a donné envie de
 * * *
 
 Aie Aie Aie c’est allé très vite !!! Alors quelques chiffres pour bien fixer les esprits.  
-**–** 74 : le nombre de tables à monter avant de pouvoir faire joujou. :-(  
-**–** 639 : le nombre de runs effectués pendant les 16h d’ouverture de l’exposition. Ca fait quand même un run toutes les minutes et demi pause repas et reconstruction comprises.  
-**–** 29.81 km/h : record de Jac avec son "Truc"  
-**–** 25.59 km/h : record de Pierre avec son 7897 à peine modifié  
-**–** 21.48 km/h : la moyenne des 100 meilleurs runs du weekend  
-**–** au moins 5 : le nombre de fois que chaque concurrent a reconstruit son train à cause d’un freinage tardif ou d’une accélération hâtive.  
-**–** 3 : le nombre de moteurs complètement HS pour tout le weekend. C’est vraiment pas beaucoup vu les chocs électriques qu’ils ont subis :-)
+
+* 74 : le nombre de tables à monter avant de pouvoir faire joujou. :-(
+* 639 : le nombre de runs effectués pendant les 16h d’ouverture de l’exposition. Ca fait quand même un run toutes les minutes et demi pause repas et reconstruction comprises.
+* 29.81 km/h : record de Jac avec son "Truc"
+* 25.59 km/h : record de Pierre avec son 7897 à peine modifié
+* 21.48 km/h : la moyenne des 100 meilleurs runs du weekend
+* au moins 5 : le nombre de fois que chaque concurrent a reconstruit son train à cause d’un freinage tardif ou d’une accélération hâtive.
+* 3 : le nombre de moteurs complètement HS pour tout le weekend. C’est vraiment pas beaucoup vu les chocs électriques qu’ils ont subis :-)
 
 Voila un weekend bien réussi et vivement le prochain avec encore quelques mètres de plus pour aller encore plus vite.
 
@@ -204,8 +205,9 @@ Et à très vite !
 Comme mes prédécesseurs l’ont dit, le week-end a été très agréable, aussi bien coté accueil que visiteur.
 
 J’ai basé ma participation sur un concept : « Espace de liberté » - j’en ai donc offert trois :  
-**–** Le premier derrière le stand où une caisse de vrac a permis à certains AFOLs et KFOLs de construire pendant le week-end ;  
-**–** Le second sur le diorama a permis à quelques uns d’entre nous de créer plusieurs scènes ;
+
+* Le premier derrière le stand où une caisse de vrac a permis à certains AFOLs et KFOLs de construire pendant le week-end ;
+* Le second sur le diorama a permis à quelques uns d’entre nous de créer plusieurs scènes ;
 
 ![](/media/archive/2009/f19c787e8d8bb94b9c661dd2.webp)
 
@@ -213,7 +215,7 @@ J’ai basé ma participation sur un concept : « Espace de liberté » - j�
 
 En rouge, les éléments qui sont apparu au cours du week-end
 
-**–** Et enfin le troisième en bout de ligne droite, un jardin doux et ombragé permettait aux trains de se détendre paisiblement devant le Taj Mahal.
+* Et enfin le troisième en bout de ligne droite, un jardin doux et ombragé permettait aux trains de se détendre paisiblement devant le Taj Mahal.
 
 ![](/media/archive/2009/9fdce1e920a8f072940bc74f.webp)
 
@@ -302,18 +304,18 @@ People !
 
 ## Coupures de presse
 
-**–** [L’article dans le Dauphiné.](http://www.ledauphine.com/index.jspz?article=218791)  
-**–** [Aujourd’hui en France du 2009/11/09](/media/archive/2009/gallery-369dc923e1d6212d75693830.jpg)
+* [L’article dans le Dauphiné.](http://www.ledauphine.com/index.jspz?article=218791)
+* [Aujourd’hui en France du 2009/11/09](/media/archive/2009/gallery-369dc923e1d6212d75693830.jpg)
 
 ## Galeries photos
 
-**–** [Galerie de Xavier Duvert](/galeries/9af152ceb03abcd2f2250492/)  
-**–** [Galerie d’Erik](/galeries/a547bb10816a754171d756a1/)  
-**–** [Galerie de Nicolas Carel](/galeries/8b9efbee889fbc0e0c57efcd/)  
-**–** [Galerie de Daniel Stoeffler](/galeries/c2e4cb91f353e0c40911219e/)  
-**–** [Galerie de Sébastien Hamon](/galeries/3af33aab12d60768935c9b90/)  
-**–** [Galerie de Pierrik](/galeries/f4b6e2fd400ce081caaf22a3/)  
-**–** [Galerie de JAC](/galeries/a09db7077c7e12f24d6b23bb/)  
-**–** [Galerie de Daniel&Justin](/galeries/ef9e4d0179844858ac9ff834/)  
-**–** [Galerie de Pierrolego](/galeries/595a8bf1f8c1b1ac3d0664ca/)  
-**–** [Résumé sur le site de Fanabriques](http://fanabriques.free.fr/index.php?conect=&action=articles&catid=2&scatid=&artid=64)
+* [Galerie de Xavier Duvert](/galeries/9af152ceb03abcd2f2250492/)
+* [Galerie d’Erik](/galeries/a547bb10816a754171d756a1/)
+* [Galerie de Nicolas Carel](/galeries/8b9efbee889fbc0e0c57efcd/)
+* [Galerie de Daniel Stoeffler](/galeries/c2e4cb91f353e0c40911219e/)
+* [Galerie de Sébastien Hamon](/galeries/3af33aab12d60768935c9b90/)
+* [Galerie de Pierrik](/galeries/f4b6e2fd400ce081caaf22a3/)
+* [Galerie de JAC](/galeries/a09db7077c7e12f24d6b23bb/)
+* [Galerie de Daniel&Justin](/galeries/ef9e4d0179844858ac9ff834/)
+* [Galerie de Pierrolego](/galeries/595a8bf1f8c1b1ac3d0664ca/)
+* [Résumé sur le site de Fanabriques](http://fanabriques.free.fr/index.php?conect=&action=articles&catid=2&scatid=&artid=64)

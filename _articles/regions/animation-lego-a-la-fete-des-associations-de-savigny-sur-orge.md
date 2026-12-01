@@ -16,9 +16,10 @@ C’est par un week-end ensoleillé que s’est déroulée la fête des associat
 Cette année, la fédération de parents d’élèves dont je fais également partie (la [FCPE](http://www.fcpe.asso.fr/) ), était à la recherche d’une idée d’animation pour inciter petits et grands à venir nous rendre visite. C’est tout naturellement, que j’ai suggéré l’idée des LEGO®, qui s’est rapidement imposée comme un exellent moyen pour rendre notre stand attractif. Les LEGO® permettent de marquer notre intérêt pour les jeunes et illustrent l’apport que le jeu peut offrir quant au développement des capacités psychomotrices des enfants.
 
 L’animation comportait trois éléments :  
-**–** Une exposition statique de modèles du commerce,  
-**–** Un concours, où il fallait deviner le nombre de pièces du Baron Rouge (réf. 10024),  
-**–** Un atelier de briques DUPLO® où les plus jeunes pouvaient venir mettre la main à la pâte.
+
+* Une exposition statique de modèles du commerce,
+* Un concours, où il fallait deviner le nombre de pièces du Baron Rouge (réf. 10024),
+* Un atelier de briques DUPLO® où les plus jeunes pouvaient venir mettre la main à la pâte.
 
 A l’issue des deux journées de cette manifestation, mes collègues parents d’élèves étaient tous très satisfaits de la fréquentation reccord que notre site a connu.
 

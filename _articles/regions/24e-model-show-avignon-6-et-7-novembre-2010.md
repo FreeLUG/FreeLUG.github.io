@@ -24,9 +24,10 @@ Quand on pense au sud, on pense au soleil hors là, ce fût brouillard et grisai
 L’exposition au parc des expostions d’Avignon, je la connais, j’y étais allé en visiteur quand j’étais au lycée. Je ne me souviens plus en qu’elle année c’était et puis aussi je n’en ai pas l’envie. Toujours est-il qu’il a fallut patienter jusqu’à la 24e pour pouvoir y participer.
 
 Le 24e Model Show d’Avignon en quelque chiffres :  
-**–** Surface du hall d’exposition 7000m²  
-**–** 50 stands, sans compter les boursiers  
-**–** 6000 visiteurs pour cette session 2010
+
+* Surface du hall d’exposition 7000m²
+* 50 stands, sans compter les boursiers
+* 6000 visiteurs pour cette session 2010
 
 Le voyage s’est très bien passé. Il faut dire que c’est un itinéraire que je commence à connaître. L’installation débute dés le vendredi par le montage des tables BaB. Comme d’habitude, j’ai oublié une des pièces pour mon tourne vis et j’ai encore tout du faire à la main. Mais ça c’est tout de même bien passé.
 
@@ -70,5 +71,5 @@ _Pierre L./Pierrolego_
 
 ## Galerie des photos
 
-**–** [JAC](/galeries/e703b1f48abe78841821028d/)  
-**–** [Pierrolego](/galeries/16609902739f4ba0f67e5a2f/)
+* [JAC](/galeries/e703b1f48abe78841821028d/)
+* [Pierrolego](/galeries/16609902739f4ba0f67e5a2f/)

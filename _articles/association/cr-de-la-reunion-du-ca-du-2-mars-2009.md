@@ -17,72 +17,84 @@ CR de la réunion du CA du 2 mars 2009
 _Début de réunion : 20h04_
 
 _Présents (11) :_  
-**–** Erik Amzallag  
-**–** Jean-Louis Bergamo  
-**–** Pierre Charles  
-**–** Pierrick Dauny  
-**–** Gaël Frazier  
-**–** Nicolas Huyard  
-**–** Richard Lemeiter  
-**–** Didier Malon(que pour le début de la réunion)  
-**–** Marc Schickelé  
-**–** Jérôme Teissier  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Jean-Louis Bergamo
+* Pierre Charles
+* Pierrick Dauny
+* Gaël Frazier
+* Nicolas Huyard
+* Richard Lemeiter
+* Didier Malon(que pour le début de la réunion)
+* Marc Schickelé
+* Jérôme Teissier
+* Xavier Viallefont
 
 _Absent (1) :_  
-**–** Emmanuel Bonnard
+
+* Emmanuel Bonnard
 
 _Ordre du jour :_  
-**–** Évènements validés  
-**–** Partenariat Pic-Wic de Gennevilliers (92)  
-**–** Bilan vente des Minifigs FreeLUG  
-**–** Bilan adhésions à ce jour  
-**–** Bilan Badges  
-**–** Bilan PaB  
-**–** Cartes de membres  
-**–** Cartes de visites  
-**–** Mise en évidence sur le site web de nos différents partenariats  
-**–** Droit de vote des personnes morales  
-**–** Proposition de 1001Bricks, sur la publicité FreeLUG  
-**–** Refonte des statuts et du règlement intérieur
+
+* Évènements validés
+* Partenariat Pic-Wic de Gennevilliers (92)
+* Bilan vente des Minifigs FreeLUG
+* Bilan adhésions à ce jour
+* Bilan Badges
+* Bilan PaB
+* Cartes de membres
+* Cartes de visites
+* Mise en évidence sur le site web de nos différents partenariats
+* Droit de vote des personnes morales
+* Proposition de 1001Bricks, sur la publicité FreeLUG
+* Refonte des statuts et du règlement intérieur
 
 ## Évènements validés
 
 **Salon du Modélisme à Pontivy (56)**  
-**–** Date : 7 et 8 Mars  
-**–** Coordinateur FreeLUG : Jean-Marc BARRE
+
+* Date : 7 et 8 Mars
+* Coordinateur FreeLUG : Jean-Marc BARRE
 
 **Salon du Modélisme à Pont-Pean près de Rennes (35)**  
-**–** Date : 28 et 29 Mars  
-**–** Coordinateur FreeLUG : Jean-Marc BARRE
+
+* Date : 28 et 29 Mars
+* Coordinateur FreeLUG : Jean-Marc BARRE
 
 **Exposition à Mouscron (Belgique)**  
-**–** Date : du 11 au 14 Avril  
-**–** Coordinateur FreeLUG : Jean-Marc BARRE et Richard "Charlie" LEMEITER
+
+* Date : du 11 au 14 Avril
+* Coordinateur FreeLUG : Jean-Marc BARRE et Richard "Charlie" LEMEITER
 
 **Exposition à Saint Romain de Popey (69)**  
-**–** Date : 25 et 26 Avril  
-**–** Si vous êtes intéressé contactez Didier "SixStudS" ENJARY
+
+* Date : 25 et 26 Avril
+* Si vous êtes intéressé contactez Didier "SixStudS" ENJARY
 
 **Exposition à Palladuc (63)**  
-**–** Date : 26 Avril  
-**–** Coordinateur FreeLUG : Jérôme "JAC" TEISSIER
+
+* Date : 26 Avril
+* Coordinateur FreeLUG : Jérôme "JAC" TEISSIER
 
 **1er Festival de Modélisme à Plonéour Lanvern (29)**  
-**–** Date : 30 et 31 Mai  
-**–** Coordinateur FreeLUG : Jean-Marc BARRE
+
+* Date : 30 et 31 Mai
+* Coordinateur FreeLUG : Jean-Marc BARRE
 
 **Salon de Cholet (49)**  
-**–** Date : 24 et 25 Octobre  
-**–** Coordinateur FreeLUG : Jean-Marc BARRE
+
+* Date : 24 et 25 Octobre
+* Coordinateur FreeLUG : Jean-Marc BARRE
 
 **Festival du Film d’Animation de Port-Leucate (11)**  
-**–** Date : du 29 Octobre au 1er Novembre  
-**–** Coordinateur FreeLUG : Jean-Yves BROT
+
+* Date : du 29 Octobre au 1er Novembre
+* Coordinateur FreeLUG : Jean-Yves BROT
 
 **Salon des passionnés La Ville du Bois (91)**  
-**–** Date : 14 et 15 Novembre  
-**–** Coordinateur FreeLUG : Denis LAURENCON
+
+* Date : 14 et 15 Novembre
+* Coordinateur FreeLUG : Denis LAURENCON
 
 ## Partenariat Pic-Wic de Gennevilliers (92)
 
@@ -93,9 +105,10 @@ La vitrine du rayon est disponible du 23 mars 2009 au 18 avril 2009. Christophe 
 ## Bilan vente des Minifigs FreeLUG
 
 Sur les 100 Minifigs :  
-**–** 87 ont été commandées ;  
-**–** 81 ont été livrées ;  
-**–** il en reste donc 6 à livrer et 13 à vendre.
+
+* 87 ont été commandées ;
+* 81 ont été livrées ;
+* il en reste donc 6 à livrer et 13 à vendre.
 
 ## Bilan adhésions à ce jour
 
@@ -143,9 +156,10 @@ La rubrique des partenariats va être remise à jour.
 En l’absence de précision dans les statuts et le règlement intérieur, une personne avait demandé, avant l’AG, si les personnes morales avaient droit de vote.
 
 Le CA a délibéré avant l’AG, par mail, pour définir si un adhérent « personne morale » a ou non le droit de vote au court de l’AG :  
-**–** Contre : 5 voix  
-**–** Pour : 5 voix (dont la voix prépondérante du président) (= 6)  
-**–** Nul : 1 voix (hors délais de vote)
+
+* Contre : 5 voix
+* Pour : 5 voix (dont la voix prépondérante du président) (= 6)
+* Nul : 1 voix (hors délais de vote)
 
 Le pour l’emporte donc à 6 contre 5. La mention devra être explicite dans les statuts ou dans le règlement intérieur (voir le point Refonte des statuts et du règlement intérieur)
 
@@ -156,9 +170,10 @@ La boutique Bricklink 1001bricks nous propose de promouvoir FreeLUG à travers s
 Il nous a proposé, par exemple, de glisser une carte de visite dans toutes les prochaines commandes passées par un acheteur français.
 
 Après débat lors de la réunion, le CA a décidé de fournir à Sylvain une petite plaquette contenant le calendrier des évènements FreeLUG à venir plutôt que des cartes de visite et répond donc favorablement à cette idée. Le calendrier offre une meilleure approche et est destinée à tout type d’acheteur, régulier tel un AFOL ou occasionnel tel le père de famille qui pourra amener ses enfants voir une exposition.  
-**–** Pour : 8 voix ;  
-**–** Contre : 1 voix ;  
-**–** Abstention : 2 voix.
+
+* Pour : 8 voix ;
+* Contre : 1 voix ;
+* Abstention : 2 voix.
 
 ## Refonte des statuts et du règlement intérieur
 

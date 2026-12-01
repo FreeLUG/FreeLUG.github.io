@@ -23,10 +23,10 @@ Comme la première série des mini starwars, le concept Xpodien vous incite à c
 
 ![](/media/archive/2004/eaadf1663212894dd7ad3c8a.webp)
 
-**–** X-Pod Bleu : 1 combinaison  
-**–** X-Pod Rouge : 2 combinaisons  
-**–** X-Pod Vert : 2 combinaisons  
-**–** X-Pod Jaune : 3 combinaisons
+* X-Pod Bleu : 1 combinaison
+* X-Pod Rouge : 2 combinaisons
+* X-Pod Vert : 2 combinaisons
+* X-Pod Jaune : 3 combinaisons
 
 Si bien que si vous achetez les Vert, Jaune et Rouge en premier, rien ne vous pousse à acheter le Bleu...  
 Le vilain Jaune qui à piqué une place au Bleu méritera donc d’être ouvert en dernier !
@@ -39,10 +39,11 @@ En ouvrant l’emballage on a l’heureuse surprise de voir la notice glissée �
 Les pièces sont dans un seul sachet plastique à trou (pour éviter que les briques n’étouffent comme chacun sait).
 
 J’ai compté sommairement (après avoir réunies les pièces qui vont ensembles, comme les deux parties des hinge brick) :  
-**–** X-Pod Bleu : 29 pièces  
-**–** X-Pod Jaune : 33 pièces  
-**–** X-Pod Rouge : 45 pièces  
-**–** X-Pod Vert : 47 pièces
+
+* X-Pod Bleu : 29 pièces
+* X-Pod Jaune : 33 pièces
+* X-Pod Rouge : 45 pièces
+* X-Pod Vert : 47 pièces
 
 Le Bleu est encore une fois bon dernier de la classe...
 

@@ -17,45 +17,46 @@ CR de la réunion du CA du 12 Mai 2014
 _Début de séance : 20h40_
 
 _Présents (08) :_  
-**–** Pierre Charles  
-**–** Daniela Drost  
-**–** Sébastien Hamon  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Jérôme Teissier  
-**–** Xavier Viallefont  
-**–** Lucie Vigreux
+
+* Pierre Charles
+* Daniela Drost
+* Sébastien Hamon
+* Pierre Laurenge
+* Richard Lemeiter
+* Jérôme Teissier
+* Xavier Viallefont
+* Lucie Vigreux
 
 _Excusés (3) :_
 
-**–** Erik Amzallag  
-**–** Jean-Claude Petit  
-**–** Philippe Label
+* Erik Amzallag
+* Jean-Claude Petit
+* Philippe Label
 
 _Ordre du jour :_
 
-**–** Expositions  
-**–** Questions de nos adhérents :
+* Expositions
+* Questions de nos adhérents :
 
 -   Alain Rénier sur le douzième membre du CA
 -   Gilles Bordier sur un prêt de matériel
 
-**–** Commandes groupées :
+* Commandes groupées :
 
 -   Bulk
 -   Autres
 
-**–** Briqu’Events (Expos et Convention)
+* Briqu’Events (Expos et Convention)
 
 -   BE Mulsanne
 -   BE Montdidier
 -   Autres BE si infos
 -   BC Villeurbanne
 
-**–** Goodies  
-**–** 2.0 et FAA  
-**–** Point Comptabilité  
-**–** Point adhésions
+* Goodies
+* 2.0 et FAA
+* Point Comptabilité
+* Point adhésions
 
 ## Expositions
 

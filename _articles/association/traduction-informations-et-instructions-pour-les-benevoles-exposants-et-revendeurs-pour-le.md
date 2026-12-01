@@ -15,7 +15,7 @@ source_url: "https://www.freelug.org/spip.php?article127"
 
 Les coordinateurs sont **Paul Koelewijn** et **Paul Wolters**.
 
-**–** Chargé de la communication avec De Bouwsteen _(Note Du Traducteur : le club de nos amis hollandais)_ :
+* Chargé de la communication avec De Bouwsteen _(Note Du Traducteur : le club de nos amis hollandais)_ :
 
 ![](/media/archive/2003/1e55ab6e39520ae35ddb5ff2.webp)
 
@@ -24,7 +24,7 @@ tel +31(0)644 038 897
 tel @home ’ +31(0)251 232 002 2  
 Email : paullego at wanadoo.nl
 
-**–** Chargé de la communication avec LEGO et IJsselhallen _(NDT : vraisemblablement l’administration du salon : hallen = salon, hall)_ :
+* Chargé de la communication avec LEGO et IJsselhallen _(NDT : vraisemblablement l’administration du salon : hallen = salon, hall)_ :
 
 ![](/media/archive/2003/7e10b6a140218f71d89a82d7.webp)
 
@@ -41,7 +41,7 @@ Email : paulwolter at home.nl
 
 Les premières tâches identifiées sont :
 
-**–** **Assistance au club**
+* **Assistance au club**
 
 -   Surveillance des MOCs
 -   Donner les informations au public, tel que le nom du concepteur, les techniques d’architecture utilisées, etc...,
@@ -52,7 +52,7 @@ Les premières tâches identifiées sont :
 -   Fonctionnement de la salle de projection,
 -   Relève des équipes,
 
-**–** **Assistance de la compagnie LEGO**
+* **Assistance de la compagnie LEGO**
 
 -   Aire de construction :
 
@@ -243,7 +243,7 @@ et
 
 ## Photos des précédents événements :
 
-**–** 2002 :
+* 2002 :
 
 -   [http://www.vanree.net/ javanree/fotoalbum/lego/legoworld\_2002/](http://www.vanree.net/~javanree/fotoalbum/lego/legoworld_2002/) ;Jan-Albert van Ree
 -   [http://www.vanree.net/ kmeijaard/fotoalbum/legoworld\_2002](http://www.vanree.net/~kmeijaard/fotoalbum/legoworld_2002) ;Klaas Meijaard
@@ -260,7 +260,7 @@ et
 -   [http://home.planet.nl/ priem046/legofoto.html](http://home.planet.nl/~priem046/legofoto.html)
 -   [http://home.planet.nl/ priem046/legoworld1.html](http://home.planet.nl/~priem046/legoworld1.html)
 
-**–** 2001 :
+* 2001 :
 
 -   [http://www.brickshelf.com/cgi-bin/gallery.cgi?f=12149](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=12149)
 -   [http://www.brickshelf.com/cgi-bin/gallery.cgi?f=7664](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=7664)

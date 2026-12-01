@@ -95,9 +95,10 @@ Voilà pour ce qui est de la description de cet ouvrage.
 La version simple de ce livre est normalement identique à l’exception de la couverture qui n’est pas cartonnée et bien évidement des petits plus...
 
 Un petit mot tout de même sur les prix :  
-**–** 22,90 euros pour la version simple  
-**–** 39,90 euros pour la version premium  
-**–** à rajouter les frais de port bien entendu.
+
+* 22,90 euros pour la version simple
+* 39,90 euros pour la version premium
+* à rajouter les frais de port bien entendu.
 
 Je ne regrette en rien d’avoir choisi cette version premium. Les trois suppléments en valent la peine. On l’apprécie encore plus le fait qu’elle soit cartonnée, cela fait que c’est un vrai ouvrage de référence et non un simple catalogue.
 

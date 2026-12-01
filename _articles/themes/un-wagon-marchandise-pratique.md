@@ -18,8 +18,9 @@ Si on construit les locomotives en 8 tenons de large, il faut aussi que ce qui e
 Ma [BB 67020](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=209565) avait besoin de quelques wagons à tracter. J’ai donc construit un wagon couvert à portes coulissantes, un wagon citerne, un wagon de transport de bois (que je ne sors pas souvent) et un wagon tombereau. Tous sont montés sur boggies car ils sont assez longs. Ils pèsent aussi bien lourds et du coup, avec 3 wagons, le train est suffisamment chargé, malheureusement.
 
 Mon préféré étant le wagon tombereau, c’est ce dernier que je vais vous décrire dans ces quelques lignes. Il a une double utilité :  
-**–** il sert pour le réseau en étant tracté par ma locomotive ;  
-**–** il permet de transporter des pièces de décorations.
+
+* il sert pour le réseau en étant tracté par ma locomotive ;
+* il permet de transporter des pièces de décorations.
 
 Un wagon tombereau dans la réalité sert justement à transporter toute sorte de choses sans aucune distinction. Il est constitué de parois un peu hautes et de portes latérales. Il est soit à essieux, soit à boggie, en fonction de sa longueur mais aussi de sa capacité de charge à laquelle il peut être affecté.
 
@@ -41,6 +42,6 @@ J’ai choisi ce wagon comme exemple. On peut très bien se servir d’un autre 
 
 [Liens wikipédia "wagon tombereau"](http://fr.wikipedia.org/wiki/Wagon-tombereau)
 
-[![](/media/archive/2011/3f2a89141f3a673ecd8dcf93.webp)](https://www.freelug.org/IMG/zip/WagonTombero.ldr.zip "Zip - 546 octets")
+[![](/media/archive/2011/3f2a89141f3a673ecd8dcf93.webp)](/media/archive/documents/41009cbdd437c962181af888.zip "Zip - 546 octets")
 
 **Fichier MLCad.**

@@ -43,10 +43,11 @@ En fait, le timer s’arrête lorsque le niveau sonore baisse, c’est à dire l
 Du coup, il suffit de comparer T1-T0 (=ordre) à une table.
 
 Exemple :  
-**–** Si 0 < ordre < 500 ms, alors effectuer telle action  
-**–** Si 500 ms < ordre < 1 s, alors effectuer telle autre action  
-**–** Si 1s < ordre < 1,5 s, alors effectuer encore telle autre action.  
-**–** etc.
+
+* Si 0 < ordre < 500 ms, alors effectuer telle action
+* Si 500 ms < ordre < 1 s, alors effectuer telle autre action
+* Si 1s < ordre < 1,5 s, alors effectuer encore telle autre action.
+* etc.
 
 Voici, ci-dessous, un programme en RobotC (_à copier/coller directement dans RobotC, qui remettra en forme_) qui met en pratique cette théorie. Dans ce programme, vous verrez qu’en fonction de la longueur de votre ordre, un numéro s’affiche sur l’écran.
 
@@ -190,6 +191,6 @@ task main()
 
 ## Documents joints
 
--   **[6\_-\_commandes\_vocales.c](https://www.freelug.org/IMG/c/6_-_commandes_vocales.c "Télécharger C source - 6 kio")**
+-   **[6\_-\_commandes\_vocales.c](/media/archive/documents/42ed728f5e008f8a057995ef.c "Télécharger C source - 6 kio")**
     
     12 septembre 2010 \- C source - 6 kio

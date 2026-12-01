@@ -31,7 +31,7 @@ Ils doivent avoir une taille maximum de 20cmx16cmx14cm (soit un rectangle de 25 
 
 Les modules ne doivent contenir que des pièces LEGO d’origine (non modifiées).
 
-[![](/media/archive/2009/15e18150a3781c1bf8dbfce9.webp)](https://www.freelug.org/IMG/pdf/Techball.pdf "PDF - 2.2 Mio")
+[![](/media/archive/2009/15e18150a3781c1bf8dbfce9.webp)](/media/archive/documents/2e3c3736c6ae72da838d82e7.pdf "PDF - 2.2 Mio")
 
 **Notice de montage d’un exemple de module**
 
@@ -56,8 +56,9 @@ Après chaque but, les modules sont remis à leur position initiale et la balle 
 A la mi-temps, les équipes changent de coté du terrain.
 
 Le match prend fin quand :  
-**–** une équipe a marqué plus de 3 buts de plus que ses adversaires ;  
-**–** les 2 mi-temps sont finies.
+
+* une équipe a marqué plus de 3 buts de plus que ses adversaires ;
+* les 2 mi-temps sont finies.
 
 En cas d’égalité à la fin des 2 mi-temps, le match continue jusqu’à ce que l’une des 2 équipes marque un but (_mort subite_).
 
@@ -76,8 +77,9 @@ Si une équipe menant au score bloque volontairement les modules adverses de fa�
 ![](/media/archive/2009/c8455c14e2c45b5413dd4e4e.webp)
 
 En fonction du nombre de participants, ce serra :  
-**–** soit poules (sélection du premier ou des 2 premiers) puis phase finale à élimination directe ;  
-**–** ou une seule grande poule.
+
+* soit poules (sélection du premier ou des 2 premiers) puis phase finale à élimination directe ;
+* ou une seule grande poule.
 
 En phase de poule, une victoire donne 3 points, un nul donne 1 point, une défaite ne donne pas de point.  
 Le classement dans la poule est fonction du nombre de points.
@@ -92,10 +94,11 @@ La seule règle est l’interdiction à un module de lever la balle pour la tran
 
   
 **Pour plus d’information ou pour voir des exemples de modules :**  
-**–** [exemple d’un module de base](/galeries/e56d7332a2c6cef37f8596e0/)  
-**–** [exemple de module "style chantier"](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=286519)  
-**–** [présentation du Tech-ball sur le blog "La Mounière"](http://mouniere.blogspot.com/2008/03/techball-un-lego-sport-qui-grandit.html)  
-**–** [présentation d’un module sur "blogotechnic"](http://blogotechnic.blogspot.com/2008/07/moc-techball.html)  
-**–** [module de Nicolas](/galeries/7d040c932cc1e9cf3829ecc7/)  
-**–** [module de Nico de Strasbourg](http://lego.nico.free.fr/lego-techball.htm)  
-**–** [le topic Techball sur SeTechnic](http://www.setechnic.com/Forum/topic753.html)
+
+* [exemple d’un module de base](/galeries/e56d7332a2c6cef37f8596e0/)
+* [exemple de module "style chantier"](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=286519)
+* [présentation du Tech-ball sur le blog "La Mounière"](http://mouniere.blogspot.com/2008/03/techball-un-lego-sport-qui-grandit.html)
+* [présentation d’un module sur "blogotechnic"](http://blogotechnic.blogspot.com/2008/07/moc-techball.html)
+* [module de Nicolas](/galeries/7d040c932cc1e9cf3829ecc7/)
+* [module de Nico de Strasbourg](http://lego.nico.free.fr/lego-techball.htm)
+* [le topic Techball sur SeTechnic](http://www.setechnic.com/Forum/topic753.html)

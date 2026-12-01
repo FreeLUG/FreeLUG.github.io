@@ -36,6 +36,6 @@ Les briques composant la carrosserie existent dans la plupart des couleurs fonda
 
 Bonne construction avè Mariooo :-)
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/notice_moc_kart.pdf "PDF - 1.6 Mio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/ac3a860bbe82ea0f64cce121.pdf "PDF - 1.6 Mio")
 
 **Notice du kart**

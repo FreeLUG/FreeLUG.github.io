@@ -17,7 +17,8 @@ Miramas en Provence est une ville construite autour du rail. Elle est située au
 L’exposition est organisée par l’Association Provençale de Préservation et d’Animation Ferroviaire et par l’U.A.I.C.F. Miramas. Elle aura lieu au musée du train, qui présente des locomotives ayant circulé sur la région : 141 R, CC 7100, BB 8100, BB 300, du PLM, et une collection de wagons marchandises.
 
 Pour cela, nous avons un emplacement de 5x2m, et nous serons très heureux de vous le présenter durant ce week-end.  
-**–** [A.P.P.A.F.](http://appaf.free.fr/)  
-**–** [Miramas en Provence](http://www.miramas.org/actualites/)
+
+* [A.P.P.A.F.](http://appaf.free.fr/)
+* [Miramas en Provence](http://www.miramas.org/actualites/)
 
 ![](/media/archive/2009/b0b32aaafee1eb665fca22b2.webp)

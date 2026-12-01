@@ -53,22 +53,25 @@ Le gardiennage pour la nuit du samedi au dimanche sera assuré par des volontair
 **Inscriptions**
 
 L’inscription au week-end (que vous veniez juste pour l’AG ou tout le week-end) est obligatoire via [un formulaire en ligne](https://framaforms.org/inscription-assemblee-generale-freelug-2022-1646561612) avant le 20 mars 2022 en confirmant :  
-**–** votre venue à l’AG ;  
-**–** votre intention de manger les samedi midi, samedi soir et/ou dimanche midi sur place.
+
+* votre venue à l’AG ;
+* votre intention de manger les samedi midi, samedi soir et/ou dimanche midi sur place.
 
 En hébergement, il y a à proximité :  
-**–** [B&B Saint-Michel-sur-Orge](https://www.hotel-bb.com/fr/hotel/saint-michel-sur-orge)  
-**–** [Formule 1 Brétigny -sur-Orge](https://all.accor.com/hotel/2432/index.fr.shtml)
+
+* [B&B Saint-Michel-sur-Orge](https://www.hotel-bb.com/fr/hotel/saint-michel-sur-orge)
+* [Formule 1 Brétigny -sur-Orge](https://all.accor.com/hotel/2432/index.fr.shtml)
 
 Vous devez réserver vous-même votre chambre d’hôtel. Vous pourrez trouver également d’autres hôtels dans le secteur.
 
 ## Annexes
 
 _Résumé des dates-clé :_  
-**–** 19 mars 2022 : date limite pour les candidatures au CA ;  
-**–** 20 mars 2022 : date limite pour l’envoi des renouvellements des cotisations (chèque, virement bancaire, Paypal) pour permettre le temps de traitement avant l’AG ;  
-**–** 20 mars 2022 : date limite pour les procuration pour les votes ;  
-**–** 26 mars 2022, 15h00 : Assemblée Générale Ordinaire.
+
+* 19 mars 2022 : date limite pour les candidatures au CA ;
+* 20 mars 2022 : date limite pour l’envoi des renouvellements des cotisations (chèque, virement bancaire, Paypal) pour permettre le temps de traitement avant l’AG ;
+* 20 mars 2022 : date limite pour les procuration pour les votes ;
+* 26 mars 2022, 15h00 : Assemblée Générale Ordinaire.
 
 En espérant vous voir nombreux à l’AG 2022 de FreeLUG,
 

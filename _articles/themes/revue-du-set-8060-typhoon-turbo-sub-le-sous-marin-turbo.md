@@ -18,14 +18,15 @@ La gamme ATLANTIS, lancée en 2010, reprend un scénario déjà vu à plusieurs 
 Mais les héros de cette aventure sont confrontés à des créatures mi-humaines/ mi-créatures-sous-marines... en plus elles sont trop méga-effrayantes... bref
 
 Commençons par la fiche signalétique  
-**–** référence du set : 8060  
-**–** nom : Typhoon Turbo Sub/Le sous-marin turbo  
-**–** année : 2010  
-**–** nombre de pièces : 197  
-**–** minifigs : 2  
-**–** prix (shop LEGO) : 24,90 €  
-**–** âge : 7-14  
-**–** gamme : ATLANTIS
+
+* référence du set : 8060
+* nom : Typhoon Turbo Sub/Le sous-marin turbo
+* année : 2010
+* nombre de pièces : 197
+* minifigs : 2
+* prix (shop LEGO) : 24,90 €
+* âge : 7-14
+* gamme : ATLANTIS
 
 Petite description de la boîte.
 

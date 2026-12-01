@@ -17,36 +17,39 @@ CR de la réunion du CA du 04 décembre 2019
 _Début de séance : 20h37_
 
 _Présents (9) :_  
-**–** Erik Amzallag  
-**–** Xavier Claudel  
-**–** Pierrick Francou  
-**–** Sébastien Hamon  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Jérôme Teissier  
-**–** Xavier Viallefont  
-**–** Philippe Zytka
+
+* Erik Amzallag
+* Xavier Claudel
+* Pierrick Francou
+* Sébastien Hamon
+* Pierre Laurenge
+* Richard Lemeiter
+* Jérôme Teissier
+* Xavier Viallefont
+* Philippe Zytka
 
 _Excusés (1) :_  
-**–** Philippe Label
+
+* Philippe Label
 
 _Absents (1) :_  
-**–** Pierre Charles
+
+* Pierre Charles
 
 _Ordre du jour :_
 
-**–** Expositions  
-**–** Point Briqu’Event  
-**–** Réunion annuelle des membres du CA  
-**–** Point AG  
-**–** Bulk  
-**–** Membres du CA  
-**–** Ambassadeur  
-**–** Matériel  
-**–** Départ Lydie  
-**–** Point goodies/vêtements  
-**–** Point adhérents  
-**–** Point comptabilité
+* Expositions
+* Point Briqu’Event
+* Réunion annuelle des membres du CA
+* Point AG
+* Bulk
+* Membres du CA
+* Ambassadeur
+* Matériel
+* Départ Lydie
+* Point goodies/vêtements
+* Point adhérents
+* Point comptabilité
 
 ## Expositions
 

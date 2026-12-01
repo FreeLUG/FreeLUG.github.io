@@ -21,19 +21,19 @@ Pour remédier à ce problème, une solution toute simple est de placer en fin d
 
 On retrouve dans quelques modèles LEGO un heurtoir, soit car c’est un élément à part entière du modèle, soit on le trouve dans les modèles alternatifs. Ces modèles sont suffisamment robustes.
 
-**–** Set [7745](http://guide.lugnet.com/set/7745) : le heurtoir fait parti des éléments du modèle alternatif.
+* Set [7745](http://guide.lugnet.com/set/7745) : le heurtoir fait parti des éléments du modèle alternatif.
 
 ![](/media/archive/2006/88e4f9929a267e227c2450d9.png)
 
-**–** Livre d’idée [7777](http://guide.lugnet.com/set/7777) : attention, ce heurtoir a été conçu pour les rails 12V, une adaptation est nécessaire pour le rendre compatible avec les rails 9V.
+* Livre d’idée [7777](http://guide.lugnet.com/set/7777) : attention, ce heurtoir a été conçu pour les rails 12V, une adaptation est nécessaire pour le rendre compatible avec les rails 9V.
 
 ![](/media/archive/2006/6f614f4f23e1ccceafba4957.png)
 
-**–** Set [4553](http://guide.lugnet.com/set/4553)
+* Set [4553](http://guide.lugnet.com/set/4553)
 
 ![](/media/archive/2006/e50b0de0bab034f08fa9619e.png)
 
-**–** Set [4512](http://guide.lugnet.com/set/4512) : le heurtoir est employé pour fermer la voie la voie de garage.
+* Set [4512](http://guide.lugnet.com/set/4512) : le heurtoir est employé pour fermer la voie la voie de garage.
 
 ![](/media/archive/2006/47e1ebc00f0bde566461b0f6.png)
 
@@ -41,19 +41,19 @@ On retrouve dans quelques modèles LEGO un heurtoir, soit car c’est un éléme
 
 Tout comme les modèles ci-dessus, les heurtoirs suivants doivent encaisser le choc du train circulant. Une bonne solidité est de mise !
 
-**–** [Modèle de Carsten CaL Luetjens](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=89305)
+* [Modèle de Carsten CaL Luetjens](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=89305)
 
 ![](/media/archive/2006/bc00ed7b5701e0ecf6d34c81.png)
 
 Ce modèle est particulièrement robuste.
 
-**–** [Modèle de Nate Jacobs](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=32201). Ce heurtoir est en plus équipé d’une lumière 9V.
+* [Modèle de Nate Jacobs](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=32201). Ce heurtoir est en plus équipé d’une lumière 9V.
 
 ![](/media/archive/2006/629a2931386a4d8172b885dd.png)
 
 Ce modèle ne dispose pas de tampons, le train vient taper directement dedans.
 
-**–** Mon heurtoir, tel qu’on peut en voir sur nos voies françaises.
+* Mon heurtoir, tel qu’on peut en voir sur nos voies françaises.
 
 ![](/media/archive/2006/f33f847c0ca623b52796d81b.png)
 
@@ -69,7 +69,7 @@ Les heurtoirs dynamiques sont des heurtoirs avec absorbeur de chocs. Cela permet
 
 Ce modèle ne résiste pas très bien à un train rapide, et le design est un peu pauvre.
 
-**–** Mon modèle, qu’on peut voir en terminus de gare, avec les tampons absorbeurs.
+* Mon modèle, qu’on peut voir en terminus de gare, avec les tampons absorbeurs.
 
 ![](/media/archive/2006/7a4e34a279bf0619c84870c4.png)
 
@@ -84,8 +84,9 @@ Cet accessoire ne fait pas vraiment office de heurtoir, mais permet plutôt de r
 **Les feux de repérage**
 
 Si vous souhaitez ajouter une lumière à votre heurtoir, sachez que la signalisation française est la suivante :  
-**–** feu rouge sur les heurtoirs de voie principale (terminus en gare en général) ;  
-**–** feu violet sur les heurtoirs de voie de garage.
+
+* feu rouge sur les heurtoirs de voie principale (terminus en gare en général) ;
+* feu violet sur les heurtoirs de voie de garage.
 
 Vous l’aurez compris, il existe de nombreuses façons de faire des heurtoirs en briques LEGO. En fonction des besoins, vous choisirez un heurtoir esthétique mais peut-être fragile pour une scène statique, tandis que vous opterez pour un heurtoir plus massif si il est utilisé pour arrêter un train lancé à grande vitesse.
 
@@ -101,6 +102,6 @@ Enfin, en bonus je vous propose ce jalon d’arrêt à damier rouge et blanc ave
 
 Retrouvez l’ensemble des fichiers CAD dans l’archive zip suivante :
 
-[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/heurtoirs.zip "Zip - 6 kio")
+[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](/media/archive/documents/70890faf2d05ed6a90b14a9c.zip "Zip - 6 kio")
 
 **Les fichiers CAD des heurtoirs**

@@ -16,12 +16,13 @@ Nous étions trois à nous être déplacés à Ploulec’h, dans les Côtes d’
 Tout d’abord, je suis triplement heureux.
 
 A l’occasion de la nouvelle édition du Salon de la Maquette qui s’est tenue à Ploulec’h (22) sur 3 jours, j’ai eu la joie de recevoir deux FreeLUGiens importants qui m’ont fait l’amitié de venir, et d’exposer leurs modèles au public :  
-**–** Le "Comte Erik de Amzallag", alias Brickerik, Grand Seigneur du Château de Tonquédec qui a réveillé bien des souvenirs chez les gens du coin. Son ensemble médiéval est impressionnant avec beaucoup de prouesses techniques.
+
+* Le "Comte Erik de Amzallag", alias Brickerik, Grand Seigneur du Château de Tonquédec qui a réveillé bien des souvenirs chez les gens du coin. Son ensemble médiéval est impressionnant avec beaucoup de prouesses techniques.
 
 ![](/media/archive/2007/0b8a790c25aa0cbd393e4399.webp)
 
   
-**–** Rémi Lancien, alias Darkbaron, notre concessionnaire "heureux" d’engins agricoles en tout genre, son domaine a connu parfois des discussions interminables et intéressées, pas vrai, Rémi !!!!
+* Rémi Lancien, alias Darkbaron, notre concessionnaire "heureux" d’engins agricoles en tout genre, son domaine a connu parfois des discussions interminables et intéressées, pas vrai, Rémi !!!!
 
 Jean marc, heureux de retrouver son réseau qui a bien fonctionné malgré quelques imperfections au niveau des tables.
 
@@ -56,5 +57,6 @@ Enfin, nous n’avons plus l’exclusivité de vues aériennes puisqu’un dirig
 Erik
 
 Galeries de photos :  
-**–** [Photos de Jean-Marc](/galeries/4ac47011131e0f9daff4482e/)  
-**–** [Photos d’Erik](/galeries/e64c1da913698d4cc43e53a3/)
+
+* [Photos de Jean-Marc](/galeries/4ac47011131e0f9daff4482e/)
+* [Photos d’Erik](/galeries/e64c1da913698d4cc43e53a3/)

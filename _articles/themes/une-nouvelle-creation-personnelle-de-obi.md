@@ -17,4 +17,4 @@ Il s’agit d’un véhicule utilitaire (petite camionnette de livraison) aux co
 
 Et désormais vous trouverez aussi le fichier MLCad (zippé) :
 
-[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/darty.zip "Zip - 786 octets")
+[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](/media/archive/documents/fb8dbe8d0d5ab19e2a1e24e2.zip "Zip - 786 octets")

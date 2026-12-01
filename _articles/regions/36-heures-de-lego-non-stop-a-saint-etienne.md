@@ -117,9 +117,10 @@ _Erik_
 Mes camarades de nuit blanche (j’ai quand même pu placer un peu de sommeil par ci par là) ont bien résumé l’exposition.
 
 Ce fut un réel plaisir de pouvoir manipuler le diorama Castle au cours de ce week-end pour le faire vivre au gré de nos humeurs. Et c’était encore plus gratifiant de voir des visiteurs ou d’autres participants du salon revenir régulièrement juste pour voir les détails qui avaient pu changer ou pour spéculer sur le devenir de telle ou telle scène :  
-**–** _"Mais qui va gagner à la fin ?"_  
-**–** _"Il va leur arriver quoi à ceux là ?"_  
-**–** _"Oh ! regarde où il est allé lui..."_
+
+* _"Mais qui va gagner à la fin ?"_
+* _"Il va leur arriver quoi à ceux là ?"_
+* _"Oh ! regarde où il est allé lui..."_
 
 ![](/media/archive/2009/44d9366da3a0ce806be39a79.webp)
 
@@ -133,6 +134,6 @@ _Pierre C. / Tribolego_
 
 ## Galeries de photos
 
-**–** [Galerie de photos d’Erik](/galeries/eb8df4f977d8c1bb21f1fda4/)  
-**–** [Galerie de photos de Laurent](/galeries/2bc454d1d4974083f4bd9969/)  
-**–** [Galerie de photos de Pierre L.](/galeries/90a664aea57c01c507c486a5/)
+* [Galerie de photos d’Erik](/galeries/eb8df4f977d8c1bb21f1fda4/)
+* [Galerie de photos de Laurent](/galeries/2bc454d1d4974083f4bd9969/)
+* [Galerie de photos de Pierre L.](/galeries/90a664aea57c01c507c486a5/)

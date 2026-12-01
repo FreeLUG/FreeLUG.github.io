@@ -19,36 +19,37 @@ CR de la réunion du CA des 16 Juillet et 5 Août 2014
 _Début de séance : 21h06_
 
 _Présents (7) :_  
-**–** Pierre Charles  
-**–** Sébastien Hamon  
-**–** Philippe Label  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Jean-Claude Petit  
-**–** Jérôme Teissier
+
+* Pierre Charles
+* Sébastien Hamon
+* Philippe Label
+* Pierre Laurenge
+* Richard Lemeiter
+* Jean-Claude Petit
+* Jérôme Teissier
 
 _Excusés (3) :_
 
-**–** Erik Amzallag  
-**–** Lucie Vigreux  
-**–** Daniela Drost
+* Erik Amzallag
+* Lucie Vigreux
+* Daniela Drost
 
 _Absents (1) :_
 
-**–** Xavier Viallefont
+* Xavier Viallefont
 
 _Ordre du jour :_
 
-**–** Expositions  
-**–** Point REF  
-**–** Point Briqu’Events  
-**–** Gestion du matériel (voir la question de JCP)  
-**–** Point Histoire de Briques (expo de Rueil-Malmaison)  
-**–** Exposition Brisy  
-**–** Fans de briques  
-**–** Freelug 2.0  
-**–** Points goodies 2014  
-**–** Point comptabilité
+* Expositions
+* Point REF
+* Point Briqu’Events
+* Gestion du matériel (voir la question de JCP)
+* Point Histoire de Briques (expo de Rueil-Malmaison)
+* Exposition Brisy
+* Fans de briques
+* Freelug 2.0
+* Points goodies 2014
+* Point comptabilité
 
 ## Expositions
 
@@ -103,29 +104,30 @@ Fin première partie, 22h27
 _Début de séance : 20h52_
 
 _Présents (8) :_  
-**–** Erik Amzallag  
-**–** Pierre Charles  
-**–** Daniela Drost  
-**–** Sébastien Hamon  
-**–** Philippe Label  
-**–** Richard Lemeiter  
-**–** Jean-Claude Petit  
-**–** Lucie Vigreux
+
+* Erik Amzallag
+* Pierre Charles
+* Daniela Drost
+* Sébastien Hamon
+* Philippe Label
+* Richard Lemeiter
+* Jean-Claude Petit
+* Lucie Vigreux
 
 _Absents (3) :_
 
-**–** Pierre Laurenge  
-**–** Xavier Viallefont  
-**–** Jérôme Teissier
+* Pierre Laurenge
+* Xavier Viallefont
+* Jérôme Teissier
 
 _Points restant de la précédente réunion_
 
-**–** Gestion du matériel (voir la question de JCP)  
-**–** Exposition Brisy  
-**–** Fans de briques  
-**–** Freelug 2.0  
-**–** Points goodies 2014  
-**–** Point comptabilité
+* Gestion du matériel (voir la question de JCP)
+* Exposition Brisy
+* Fans de briques
+* Freelug 2.0
+* Points goodies 2014
+* Point comptabilité
 
 ## Gestion du matériel (question de Jean-Claude)
 
@@ -144,8 +146,9 @@ En raison du nombre grandissant d’événements que nous organisons (ou co-orga
 ## FreeLUG 2.0
 
 En raison des congés d’été le point n’a pas beaucoup avancé. Lucie nous fait remarquer 2 points tout de même.  
-**–** La difficulté d’avoir accès, en tant que gestionnaire, au site hébergé par Ipsyn (Jean-Louis). Erik et Pierre L se charge d’en parler à Jean-Louis lors du déplacement de FreeLUG à Skaerbaek au Danemark.  
-**–** Un des adhérents va partir vivre à l’étranger et risque de réduire son activité au sein du groupe de travail FreeLUG 2.0.
+
+* La difficulté d’avoir accès, en tant que gestionnaire, au site hébergé par Ipsyn (Jean-Louis). Erik et Pierre L se charge d’en parler à Jean-Louis lors du déplacement de FreeLUG à Skaerbaek au Danemark.
+* Un des adhérents va partir vivre à l’étranger et risque de réduire son activité au sein du groupe de travail FreeLUG 2.0.
 
 ## Points Goodies 2014
 

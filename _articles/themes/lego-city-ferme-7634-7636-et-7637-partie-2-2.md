@@ -17,10 +17,11 @@ source_url: "https://www.freelug.org/spip.php?article884"
 ## La Moissonneuse-batteuse - set 7636
 
 _Résumé :_  
-**–** Nombre de pièces : 365  
-**–** Prix : environ 41 €  
-**–** Année : 2009  
-**–** Gamme : City Ferme
+
+* Nombre de pièces : 365
+* Prix : environ 41 €
+* Année : 2009
+* Gamme : City Ferme
 
 ![](/media/archive/2009/9b478a45de3e7940ee78ee23.webp)
 
@@ -29,9 +30,10 @@ Déjà, sur la photo de la boîte, on s’attend à une jolie construction.
 ![](/media/archive/2009/43918cd6b79d6ba8e74f7a2c.webp)
 
 Comme à son habitude, LEGO a prévu 3 sachets :  
-**–** le premier pour le véhicule  
-**–** le deuxième pour la cabine et le moteur  
-**–** le troisième pour la barre de coupe avec les longs tubes rigides à part, de même que les roues.
+
+* le premier pour le véhicule
+* le deuxième pour la cabine et le moteur
+* le troisième pour la barre de coupe avec les longs tubes rigides à part, de même que les roues.
 
 _A noter que les photos ont été prises par mes deux reporters en herbe qui étaient à la maison avant moi, quand le facteur est passé..._
 
@@ -77,10 +79,11 @@ Encore une réussite dans cette nouvelle gamme LEGO, tant au niveau design qu’
 ## Le tracteur - set 7634
 
 _Résumé :_  
-**–** Nombre de pièces : 78  
-**–** Prix : environ 11 €  
-**–** Année : 2009  
-**–** Gamme : City Ferme
+
+* Nombre de pièces : 78
+* Prix : environ 11 €
+* Année : 2009
+* Gamme : City Ferme
 
 Un AFOL et deux enfants obligent, j’ai dû en commander trois pour ne pas faire de jaloux.
 

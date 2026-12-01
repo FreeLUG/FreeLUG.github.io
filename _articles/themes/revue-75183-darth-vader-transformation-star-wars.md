@@ -18,12 +18,12 @@ Il s’agit ici d’un remake du set [7251](https://brickset.com/sets/7251-1/Dar
 
 Plus imposante que ces prédécesseurs, cette chambre de transformation, dont la jouabilité promise lorgne vers le set 75137 « Carbon Freezing Chamber » et le 75169 « Duel on Naboo », tient-elle ses promesses ? Ouvrons la boite et allons voir ça de plus près.
 
-**–** Set 75183 – Darth Vader Transformation  
-**–** Nbre de pièces : 282  
-**–** Prix : 29,99€  
-**–** Ratio prix/pièce : 10,63 cts/pièce  
-**–** Minifigs : 3  
-**–** Sortie : Juin 2017
+* Set 75183 – Darth Vader Transformation
+* Nbre de pièces : 282
+* Prix : 29,99€
+* Ratio prix/pièce : 10,63 cts/pièce
+* Minifigs : 3
+* Sortie : Juin 2017
 
 [![](/media/archive/2017/9298edfdb05f09317b78f477.webp)](/media/archive/2017/original-c2dfa42a51b68f9a588f9476.webp)
 

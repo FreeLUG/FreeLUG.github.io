@@ -39,22 +39,26 @@ Au dos, des explications dans diverses langues et les mentions légales, le tout
 Je vous sens impatient de connaitre le contenu. Ne tardons pas plus.
 
 **MUJI Circus**  
-**–** Nombre de pièces : 91  
-**–** Feuilles de papier : 6  
-**–** Prix : 28 euro
+
+* Nombre de pièces : 91
+* Feuilles de papier : 6
+* Prix : 28 euro
 
 **MUJI Sea**  
-**–** Nombre de pièces : 91  
-**–** Feuilles de papier : 6  
-**–** Prix : 28 euro
+
+* Nombre de pièces : 91
+* Feuilles de papier : 6
+* Prix : 28 euro
 
 **MUJI Animals**  
-**–** Nombre de pièces : 127  
-**–** Feuilles de papier : 6  
-**–** Prix : 28 euro
+
+* Nombre de pièces : 127
+* Feuilles de papier : 6
+* Prix : 28 euro
 
 **MUJI perforeuse**  
-**–** Prix : 18 euro
+
+* Prix : 18 euro
 
 Et non, il n’y a pas d’erreur sur le prix. Pour l’ensemble, 102 euro, pour un total de 309 pièces LEGO. Un des pires ratios, portant à 33 centimes la brique LEGO en moyenne.
 
@@ -126,7 +130,7 @@ Tant que nos briques ne se transforment pas en papier...
 
 ## En savoir plus
 
-**–** [Le site officiel de MUJI](http://www.muji.com/)  
-**–** [La page consacrée aux sets LEGO sur le site MUJI](http://www.muji.com/lego/)  
-**–** [Le site français MUJI](http://www.muji.fr/)  
-**–** Articles LEGO disponibles aux boutiques Faubourg Saint-Antoine et Francs Bourgeois.
+* [Le site officiel de MUJI](http://www.muji.com/)
+* [La page consacrée aux sets LEGO sur le site MUJI](http://www.muji.com/lego/)
+* [Le site français MUJI](http://www.muji.fr/)
+* Articles LEGO disponibles aux boutiques Faubourg Saint-Antoine et Francs Bourgeois.

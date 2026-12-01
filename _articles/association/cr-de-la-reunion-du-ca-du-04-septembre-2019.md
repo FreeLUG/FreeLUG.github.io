@@ -17,30 +17,32 @@ CR de la réunion du CA du 04 Septembre 2019
 _Début de séance : 20h38_
 
 _Présents (8) :_  
-**–** Xavier Claudel  
-**–** Pierrick Francou  
-**–** Sébastien Hamon  
-**–** Philippe Label  
-**–** Richard Lemeiter  
-**–** Jérôme Teissier  
-**–** Xavier Viallefont  
-**–** Philippe Zytka
+
+* Xavier Claudel
+* Pierrick Francou
+* Sébastien Hamon
+* Philippe Label
+* Richard Lemeiter
+* Jérôme Teissier
+* Xavier Viallefont
+* Philippe Zytka
 
 _Excusé (1) :_
 
-**–** Erik Amzallag
+* Erik Amzallag
 
 _Absents (2) :_  
-**–** Pierre Charles  
-**–** Pierre Laurenge
+
+* Pierre Charles
+* Pierre Laurenge
 
 _Ordre du jour :_
 
-**–** Expositions  
-**–** Point BE  
-**–** Point douzième membre CA  
-**–** Point BULK  
-**–** Point Adhérents
+* Expositions
+* Point BE
+* Point douzième membre CA
+* Point BULK
+* Point Adhérents
 
 ## Expositions
 

@@ -17,30 +17,31 @@ CR de la réunion du CA du 09 Juin 2014
 _Début de séance : 20h50_
 
 _Présents (9) :_  
-**–** Erik Amzallag  
-**–** Daniela Drost  
-**–** Sébastien Hamon  
-**–** Philippe Label  
-**–** Pierre Laurenge  
-**–** Jean-Claude Petit  
-**–** Jérôme Teissier  
-**–** Xavier Viallefont  
-**–** Lucie Vigreux
+
+* Erik Amzallag
+* Daniela Drost
+* Sébastien Hamon
+* Philippe Label
+* Pierre Laurenge
+* Jean-Claude Petit
+* Jérôme Teissier
+* Xavier Viallefont
+* Lucie Vigreux
 
 _Excusés (2) :_
 
-**–** Pierre Charles  
-**–** Richard Lemeiter
+* Pierre Charles
+* Richard Lemeiter
 
 _Ordre du jour :_
 
-**–** Expositions/animations validées  
-**–** Prêt de matériel, mise au point sur procédure  
-**–** Point avancement sur le dépôt des statuts  
-**–** Gestion du groupe Facebook  
-**–** Point Briqu’Events  
-**–** Point comptabilité  
-**–** Point adhérents
+* Expositions/animations validées
+* Prêt de matériel, mise au point sur procédure
+* Point avancement sur le dépôt des statuts
+* Gestion du groupe Facebook
+* Point Briqu’Events
+* Point comptabilité
+* Point adhérents
 
 ## Expositions
 
@@ -52,7 +53,7 @@ L’association FreeLUG a été invitée à participer à une petite exposition 
 
 Nous rappelons que le prêt de matériel se fait pour les expositions/animations qui ont été validées par les membres du CA. Les demandes doivent être postées par la personne intéressée, sur la liste CA, suffisamment à l’avance pour que nous puissions en tenir compte et organiser le transfert de matériel. Afin de faciliter le travail des uns et des autres, le CA propose d’utiliser le fichier ci-dessous
 
-[![](/media/archive/2014/dac7a202e962fd183fbc2d21.svg)](https://www.freelug.org/IMG/xlsx/demande_materiel_FreeLUG_V2.xlsx "Excel - 745.8 kio")
+[![](/media/archive/2014/dac7a202e962fd183fbc2d21.svg)](/media/archive/documents/df133037ed735f63cc640ca2.xlsx "Excel - 745.8 kio")
 
 ## Point avancement sur le dépôt des statuts
 
@@ -86,6 +87,6 @@ Pour toute remarque ou commentaire, merci de contacter le CA : [CA@freelug.org]
 
 ## Documents joints
 
--   **[demande\_materiel\_FreeLUG\_V3.xlsx](https://www.freelug.org/IMG/xlsx/demande_materiel_FreeLUG_V3.xlsx "Télécharger Excel - 1.7 Mio")**
+-   **[demande\_materiel\_FreeLUG\_V3.xlsx](/media/archive/documents/286edbe168de3d9a46560ee4.xlsx "Télécharger Excel - 1.7 Mio")**
     
     12 octobre 2014 \- Excel - 1.7 Mio

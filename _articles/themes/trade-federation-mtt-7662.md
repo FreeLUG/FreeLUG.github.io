@@ -30,10 +30,10 @@ Pour la petite histoire, ce sont les gungans qui gagnèrent la bataille...
 
 **la boite**
 
-**–** Nom de la boite : Trade Federation MTT  
-**–** Numéro de la boite : 7662  
-**–** Nombre de pièces : 1326 pièces  
-**–** Prix : 130 euros
+* Nom de la boite : Trade Federation MTT
+* Numéro de la boite : 7662
+* Nombre de pièces : 1326 pièces
+* Prix : 130 euros
 
 On la trouve sur le [shop@home](http://shop.lego.com/ByTheme/Product.aspx?p=7662&cn=475&d=322) ou dans le commerce.
 
@@ -57,22 +57,23 @@ On voit une petite modification dans l’élaboration des droïdes puisque leurs
 
 **les bras**
 
-**–** Cela est du au fait que désormais les droïdes utilisent les nouveaux pistolets LEGO.  
+* Cela est du au fait que désormais les droïdes utilisent les nouveaux pistolets LEGO.
+
 L’assemblage des droïdes se fait à la chaine puisqu’il y en a 20 au total.
 
-**–** On s’attaque donc à la construction de l’engin. On commence par un châssis.
+* On s’attaque donc à la construction de l’engin. On commence par un châssis.
 
 ![](/media/archive/2007/bbfa3d24b49049b734e88881.webp)
 
 **le châssis**
 
-**–** Et très vite on se rend compte de la taille de la bête.
+* Et très vite on se rend compte de la taille de la bête.
 
 ![](/media/archive/2007/c301b9734268e0215b8c47c6.webp)
 
 **étape 43**
 
-**–** A la fin du premier livre, on voit déjà que la bête prend de la hauteur.
+* A la fin du premier livre, on voit déjà que la bête prend de la hauteur.
 
 ![](/media/archive/2007/dbc9e2f5939931e69a19cad3.webp)
 
@@ -82,7 +83,8 @@ L’assemblage des droïdes se fait à la chaine puisqu’il y en a 20 au total.
 
 **étape 97 et fin**
 
-**–** Après 97 étapes de construction, le TMT est fini.  
+* Après 97 étapes de construction, le TMT est fini.
+
 On pourrait croire qu’il est posé à même le sol, mais en fait il y a 6 roues en dessous qui permettent de le faire avancer sans difficulté.
 
 ![](/media/archive/2007/db67c86f7b2485334f296d74.webp)
@@ -91,7 +93,7 @@ On pourrait croire qu’il est posé à même le sol, mais en fait il y a 6 roue
 
 ## vue d’ensemble
 
-**–** L’armée est prête pour partir en combat contre les gungans.
+* L’armée est prête pour partir en combat contre les gungans.
 
 ![](/media/archive/2007/b69e85131e39796f49a56a78.webp)
 
@@ -101,7 +103,7 @@ On pourrait croire qu’il est posé à même le sol, mais en fait il y a 6 roue
 
 **l’ensemble**
 
-**–** Une multitude d’ouvertures se trouvent sur le TMT.
+* Une multitude d’ouvertures se trouvent sur le TMT.
 
 ![](/media/archive/2007/c1f095220a3f06bf60dacb39.webp)
 
@@ -111,13 +113,13 @@ On pourrait croire qu’il est posé à même le sol, mais en fait il y a 6 roue
 
 **ouvertures derrière**
 
-**–** Le petit transporteur a une multitude de choix de transport : le pilote, les armes, les droïdes ou encore un de communication.
+* Le petit transporteur a une multitude de choix de transport : le pilote, les armes, les droïdes ou encore un de communication.
 
 ![](/media/archive/2007/fbc4b939e0bc8fdad592e6e3.webp)
 
 **le transporteur**
 
-**–** Comme dans le film, on peut faire sortir l’armée de droïdes du ventre du TMT.
+* Comme dans le film, on peut faire sortir l’armée de droïdes du ventre du TMT.
 
 ![](/media/archive/2007/a867f54b8c08be33882c3c73.webp)
 
@@ -133,6 +135,6 @@ On pourrait croire qu’il est posé à même le sol, mais en fait il y a 6 roue
 
 ## Conclusion
 
-**–** Je trouve que cette boite à une grande jouabilité pour les enfants, puisqu’il y a une multitude d’ouvertures du TMT, quatre choix pour le petit transporteur, et quand même une vingtaine de droïdes à préparer pour le combat, ainsi qu’un droïde destroyer.  
-**–** 130 euros c’est cher, mais lorsqu’il est fini, on en a pour notre argent. 41 cm de long, 23 de haut et 15 cm de large.  
-**–** Et n’étant pas particulièrement fan de Star Wars, j’ai comme même eu plaisir à le monter (normal pour des LEGO), et le trouve bien réussi.
+* Je trouve que cette boite à une grande jouabilité pour les enfants, puisqu’il y a une multitude d’ouvertures du TMT, quatre choix pour le petit transporteur, et quand même une vingtaine de droïdes à préparer pour le combat, ainsi qu’un droïde destroyer.
+* 130 euros c’est cher, mais lorsqu’il est fini, on en a pour notre argent. 41 cm de long, 23 de haut et 15 cm de large.
+* Et n’étant pas particulièrement fan de Star Wars, j’ai comme même eu plaisir à le monter (normal pour des LEGO), et le trouve bien réussi.

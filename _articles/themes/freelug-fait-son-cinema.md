@@ -25,21 +25,23 @@ Nous sommes le mercredi 30 Août, il est 11h00 du matin, je suis au milieu de me
 
 "Allo ?
 
-**–** Bonjour, je suis le régisseur du nouveau film de James Huth (passage en mode FreeLUGien cinéphile : James Huth = Serial lover avec la délicieuse Michèle Laroque, film déjà qualifié de déjanté et que j’ai bien aimé et également de Brice de Nice avec Jean Dujardin, que je n’ai toujours pas vu... enfin le film, parce que Jean Dujardin on le voit pratiquement dans tous les films en ce moment)  
-**–** Oui ?  
-**–** Et en fait j’ai un petit service à vous demander ?  
-**–** Oui (excitation grandissante...) ?  
-**–** C’est la boutique LEGO du boulevard des Italiens (merci Ingrid) qui nous a donné vos coordonnées. Notre problème est le suivant : Nous avons besoin de réaliser un château en LEGO pour tourner quelques scènes du film et nous ne savons pas comment faire. On nous a dit que vous pourriez peut être nous aider ?  
-**–** Oui, qu’est-ce que vous voulez faire exactement ?  
-**–** Et bien on voudrait faire un château du style "Princesse au Bois dormant", d’environ 80 cm de haut.  
-**–** Et qu’est-ce que vous avez comme briques ?  
-**–** Et bien on a commencé par acheter un château en Duplo, mais ça ne convenait pas au réalisateur, alors nous sommes retournés à la boutique et nous avons acheté quelques boîtes de vrac, mais ça ne va pas. Nous n’arrivons pas à obtenir ce que nous recherchons.  
-**–** Ok, je vois (encore un challenge où il faut monter un projet en quelques semaines en partant de pratiquement rien...) et vous voudriez que l’on vous aide en vous donnant des idées, éventuellement que l’on vous fasse une notice et vous dise ce que vous pouvez acheter comme briques ?  
-**–** Euh, non, on aimerait que vous veniez construire le château.  
-**–** Bon d’accord, et le tournage il est prévu quand ?  
-**–** Demain matin !  
+* Bonjour, je suis le régisseur du nouveau film de James Huth (passage en mode FreeLUGien cinéphile : James Huth = Serial lover avec la délicieuse Michèle Laroque, film déjà qualifié de déjanté et que j’ai bien aimé et également de Brice de Nice avec Jean Dujardin, que je n’ai toujours pas vu... enfin le film, parce que Jean Dujardin on le voit pratiquement dans tous les films en ce moment)
+* Oui ?
+* Et en fait j’ai un petit service à vous demander ?
+* Oui (excitation grandissante...) ?
+* C’est la boutique LEGO du boulevard des Italiens (merci Ingrid) qui nous a donné vos coordonnées. Notre problème est le suivant : Nous avons besoin de réaliser un château en LEGO pour tourner quelques scènes du film et nous ne savons pas comment faire. On nous a dit que vous pourriez peut être nous aider ?
+* Oui, qu’est-ce que vous voulez faire exactement ?
+* Et bien on voudrait faire un château du style "Princesse au Bois dormant", d’environ 80 cm de haut.
+* Et qu’est-ce que vous avez comme briques ?
+* Et bien on a commencé par acheter un château en Duplo, mais ça ne convenait pas au réalisateur, alors nous sommes retournés à la boutique et nous avons acheté quelques boîtes de vrac, mais ça ne va pas. Nous n’arrivons pas à obtenir ce que nous recherchons.
+* Ok, je vois (encore un challenge où il faut monter un projet en quelques semaines en partant de pratiquement rien...) et vous voudriez que l’on vous aide en vous donnant des idées, éventuellement que l’on vous fasse une notice et vous dise ce que vous pouvez acheter comme briques ?
+* Euh, non, on aimerait que vous veniez construire le château.
+* Bon d’accord, et le tournage il est prévu quand ?
+* Demain matin !
+
 _Passage en mode panique..._  
-**–** Oui alors, ça va être un peu difficile, là, parce que accessoirement je bosse et qu’il va falloir quand même y passer un peu de temps, bon je vais voir ce que je peux faire et je vous rappelle."
+
+* Oui alors, ça va être un peu difficile, là, parce que accessoirement je bosse et qu’il va falloir quand même y passer un peu de temps, bon je vais voir ce que je peux faire et je vous rappelle."
 
 Bon, j’ai un poil romancé notre entretien, pour les besoins du film, mais ça c’est grosso modo passé comme ça.
 

@@ -99,9 +99,9 @@ Due to the rotation, the horizontal bar of the letters are then 1 stud wide and 
 
 Jason Railton’s creations :
 
-**–** [Bolsover](http://www.brickshelf.com/gallery/jjrailton/trains/wagons/bolsover_colliery_01.jpg)  
-**–** [Saxa](http://www.brickshelf.com/gallery/jjrailton/trains/wagons/saxa_salt_01.jpg)  
-**–** Oxo
+* [Bolsover](http://www.brickshelf.com/gallery/jjrailton/trains/wagons/bolsover_colliery_01.jpg)
+* [Saxa](http://www.brickshelf.com/gallery/jjrailton/trains/wagons/saxa_salt_01.jpg)
+* Oxo
 
 ![](/media/archive/b2a3310f16f4d6d22381b40e.jpg)
 
@@ -134,7 +134,7 @@ SNOT techniques [^2-5] allows us to create finer letters so we may duplicate le
 
 **a) Harshbargers’ SNOTized letters**
 
-**–** [Harshbarger](http://www.ericharshbarger.org/lego/fonts.html)
+* [Harshbarger](http://www.ericharshbarger.org/lego/fonts.html)
 
 ![](/media/archive/aead433561afc3baf027394b.gif)
 
@@ -142,7 +142,8 @@ is complete and quite small (3.2 studs) but also quite complicated SNOT mounted.
 
 **b) Bellis’ SNOTized letters**
 
-**–** [Jensen/Bellis/Crawford (JBC)](http://www.brickshelf.com/gallery/sonnich/gallery/alfabet_2high.jpg)  
+* [Jensen/Bellis/Crawford (JBC)](http://www.brickshelf.com/gallery/sonnich/gallery/alfabet_2high.jpg)
+
 is a very small font (2-studs tall) but not complete (B for instance can’t be modeled). The lower case letters model are worth a look.
 
 ![](/media/archive/9d1981578e2f265a70607d82.jpg)
@@ -204,25 +205,25 @@ The famous [Schleim truck](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=73401
 
 **7) Other letters**
 
-**–** Mosaïc letters
+* Mosaïc letters
 
 El caracho [Coca-cola wagon](http://www.brickshelf.com/gallery/Caracho/berlin2003/coca-cola_wagon.jpg)
 
 ![](/media/archive/1e72076b5df4d5d6279949a5.jpg)
 
-**–** Stud-Up Slope Brick Letters
+* Stud-Up Slope Brick Letters
 
 Steve’s [Home Depot](http://www.brickshelf.com/gallery/SEBarile/Buildings/hdlego1.jpg)
 
 ![](/media/archive/761348650a2092fc4d59c794.jpg)
 
-**–** Slope Brick Striping Letters
+* Slope Brick Striping Letters
 
 [VIA engine](http://www.brickshelf.com/gallery/MK-Ultra71/Trains/Locomotives/VIA/via01.jpg) by Mike Kollross
 
 ![](/media/archive/c960ff74196eb3a2a36d80d8.jpg)
 
-**–** Round bricks letters
+* Round bricks letters
 
 Casper Van Nimvegen [ESSO sign Letters](http://www.brickshelf.com/gallery/dickydidier/BricMania/BricMania/casper9.jpg)
 
@@ -284,8 +285,8 @@ Patterned bricks, tiles, and stickers are others answers to the lettering proble
 
 Thanks to :
 
-**–** Erik "Brickerik" Amzallag for sharing his knowledge on building techniques,  
-**–** Rob "Brickmodder" Hendrix for his kind help in translation,
+* Erik "Brickerik" Amzallag for sharing his knowledge on building techniques,
+* Rob "Brickmodder" Hendrix for his kind help in translation,
 
 and special thanks to people quoted in this article.
 

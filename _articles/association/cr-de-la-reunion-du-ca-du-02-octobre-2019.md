@@ -17,18 +17,19 @@ CR de la réunion du CA du 02 Octobre 2019
 _Début de séance : 20h40_
 
 _Présents (12) :_  
-**–** Erik Amzallag  
-**–** Lydie Canard-Lepetit  
-**–** Pierre Charles  
-**–** Xavier Claudel  
-**–** Pierrick Francou  
-**–** Sébastien Hamon  
-**–** Philippe Label  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Jérôme Teissier  
-**–** Xavier Viallefont  
-**–** Philippe Zytka
+
+* Erik Amzallag
+* Lydie Canard-Lepetit
+* Pierre Charles
+* Xavier Claudel
+* Pierrick Francou
+* Sébastien Hamon
+* Philippe Label
+* Pierre Laurenge
+* Richard Lemeiter
+* Jérôme Teissier
+* Xavier Viallefont
+* Philippe Zytka
 
 _Excusés (0) :_
 
@@ -36,17 +37,19 @@ _Absents (0) :_
 
 _Ordre du jour :_
 
-**–** Expositions  
-**–** Briqu’Events  
+* Expositions
+* Briqu’Events
+
 \- BE Wavrin et Histoire en Briques  
 \- BC Villeurbanne  
 \- BE Irigny  
 \- BE Veneux  
-**–** Point Bulk  
-**–** Point matériel  
-**–** AG 2020  
-**–** Goodies 2020  
-**–** Point adhérent
+
+* Point Bulk
+* Point matériel
+* AG 2020
+* Goodies 2020
+* Point adhérent
 
 ## Expositions
 

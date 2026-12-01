@@ -22,10 +22,11 @@ Il contient également de quoi faire une petite fontaine, 2 véhicules et quelqu
 Il est surtout une réédition du set 700/1, un des premiers modèles à inclure la brique avec cylindres internes dont le brevet a été déposé le 28 janvier 1958 !
 
 Résumé :  
-**–** Référence : 10184  
-**–** Année Modèle : 2008  
-**–** Nombre de pièces : 1981  
-**–** Prix S@H (01/08) : 139,99€
+
+* Référence : 10184
+* Année Modèle : 2008
+* Nombre de pièces : 1981
+* Prix S@H (01/08) : 139,99€
 
 [![](/media/archive/2008/1f69d18671eb982828f50117.webp)](/media/archive/2008/original-e850d81a445576f8695308f7.webp)
 
@@ -36,10 +37,11 @@ Le set 10184 comporte donc trois bâtiments à monter, une station service, un h
 La boîte met également en valeur afin de célébrer les 50 ans de la brique, le fait que ce set comprend une lettre de Kjeld Kirk Kristiansen, petit fils du fondateur de l’entreprise LEGO et trois briques "collector" dorées.
 
 Pas de changement, les briques sont regroupées en plusieurs sachets numérotés qui permettront dans l’ordre de réaliser :  
-**–** 1) La station service,  
-**–** 2) Les véhicules et la fontaine,  
-**–** 3) Le cinéma,  
-**–** 4) L’hôtel de ville.
+
+* 1) La station service,
+* 2) Les véhicules et la fontaine,
+* 3) Le cinéma,
+* 4) L’hôtel de ville.
 
 Mais avant de commencer, jetons un coup d’oeil sur cette fameuse lettre du petit fils du fondateur. Elle nous retrace quelques étapes de la vie de la brique depuis sa naissance en 1949, jusqu’à son évolution ultime de 1958, année qui marque l’aboutissement du concept et le départ de la grande aventure que nous célébrons aujourd’hui avec ce set.
 

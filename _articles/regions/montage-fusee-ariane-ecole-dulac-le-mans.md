@@ -68,9 +68,10 @@ Le lendemain, début de l’animation avec la classe des CP. C’est une classe 
 Avant de commencer le montage les élèves assistent à mon exposé sur l’espace.
 
 La fin de l’exposé comporte une partie liée à nos chères briques. Là aussi du vocabulaire (brique, tenon, etc...), de la géométrie (largeur, longueur) et tout ce dont nous pouvons tirer parti. Je teste aussi leurs connaissances en matière de LEGO. Bilan :  
-**–** 100% des élèves connaissent les LEGO  
-**–** 75% des élèves en possèdent  
-**–** un peu plus de 50% des élèves ont déjà monté des LEGO en suivant un plan (ça fait surtout presque 50% qui n’ont jamais lu de plans !!)
+
+* 100% des élèves connaissent les LEGO
+* 75% des élèves en possèdent
+* un peu plus de 50% des élèves ont déjà monté des LEGO en suivant un plan (ça fait surtout presque 50% qui n’ont jamais lu de plans !!)
 
 ![](/media/archive/2012/a88947868d9d91b83970edea.webp)
 

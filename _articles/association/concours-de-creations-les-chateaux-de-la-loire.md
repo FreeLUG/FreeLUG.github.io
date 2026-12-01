@@ -35,9 +35,10 @@ Il faudra respecter le concept de la bordure lisse noir.
 Vous pouvez ramener plusieurs créations (et c’est vivement conseillé !) mais qu’une seule pourra être présentée pour le concours.
 
 Voici les critères :  
-**–** reproduction fidèle (il faut que l’on reconnaisse le château) : 4 points  
-**–** technique de construction et pièces utilisées : 3 points  
-**–** originalité : 3 points
+
+* reproduction fidèle (il faut que l’on reconnaisse le château) : 4 points
+* technique de construction et pièces utilisées : 3 points
+* originalité : 3 points
 
 Soit un total sur 10 points.
 

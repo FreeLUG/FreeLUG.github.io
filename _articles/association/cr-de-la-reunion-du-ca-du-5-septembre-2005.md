@@ -14,58 +14,62 @@ CR de la réunion du CA du 5 Septembre 2005
 
 _Ordre du jour_
 
-**–** Point sur la préparation des futures expositions( LEGOWorld, Claix, La Ville du Bois, La Broque)  
-**–** Point sur le bulk  
-**–** Reflexion et décision pour la proposition de Jean Francois sur les autocollants  
-**–** Décision sur le nombre de banderoles à réaliser à la vue des tarifs  
-**–** Discussion sur la création d’un comité d’organisation des rencontres estivales de FreeLUG  
-**–** Lancement de la campagne de renouvellement des cotisations 2006  
-**–** Point sur les différents lots de pièces récupérées ( ITLCO, et autres )
+* Point sur la préparation des futures expositions( LEGOWorld, Claix, La Ville du Bois, La Broque)
+* Point sur le bulk
+* Reflexion et décision pour la proposition de Jean Francois sur les autocollants
+* Décision sur le nombre de banderoles à réaliser à la vue des tarifs
+* Discussion sur la création d’un comité d’organisation des rencontres estivales de FreeLUG
+* Lancement de la campagne de renouvellement des cotisations 2006
+* Point sur les différents lots de pièces récupérées ( ITLCO, et autres )
 
 _Présents (9)_  
-**–** Erik Amzallag  
-**–** Loys Bailly  
-**–** Pascal Brugier  
-**–** Marc Schickelé  
-**–** Gael Frazier  
-**–** Nicolas Huard  
-**–** Didier Malon  
-**–** Philippe Label  
-**–** Jean Louis Bergamo
+
+* Erik Amzallag
+* Loys Bailly
+* Pascal Brugier
+* Marc Schickelé
+* Gael Frazier
+* Nicolas Huard
+* Didier Malon
+* Philippe Label
+* Jean Louis Bergamo
 
 _Excusés (2)_  
-**–** Yann Laurent  
-**–** Emmanuel Bonnard
+
+* Yann Laurent
+* Emmanuel Bonnard
 
 _Absent (1)_  
-**–** Pascal Bréard
+
+* Pascal Bréard
 
 _Invités (2)_  
-**–** Philippe Chatin  
-**–** Denis Laurençon
+
+* Philippe Chatin
+* Denis Laurençon
 
 _Début de la séance 20h05_
 
 **Point sur la préparation des futures expositions**
 
-**–** La Broque (1er et 2 Octobre 2005), rapporté par Philippe Chatin.
+* La Broque (1er et 2 Octobre 2005), rapporté par Philippe Chatin.
 
 Seuls des membres alsaciens sont pour le moment inscrits :  
 cinq membres de FreeLUG et plusieurs non membres (5/6) sont invités. La clôture officielle des inscriptionsest fixée au 25 Septembre. La surface disponible est de 10 tables, soit 2 x 10 mètres.
 
-**–** Rosheim (1er et 2 JUillet 2006)
+* Rosheim (1er et 2 JUillet 2006)
 
 Marc se charge de faire l’appel aux adhérents.
 
-**–** La Ville du Bois (19 et 20 Novembre 2005), rapporté par Denis Laurençon
+* La Ville du Bois (19 et 20 Novembre 2005), rapporté par Denis Laurençon
 
 Onze membres sont inscrits. La surface mise à disposition de FreeLUG est de 140 m².
 
-**–** LEGOWorld (du 20 au 25 Octobre 2005)
+* LEGOWorld (du 20 au 25 Octobre 2005)
 
 Pour le moment, une petite quinzaine de membres sont inscrits. Une solution de co-voiturage et de location d’une camionnette par les adherents a été retenue. Un diorama global est mis en place, et une animation GBC ainsin qu’un concours de pont seront proposés.
 
-**–** Claix (29 et 30 Octobre 2005)
+* Claix (29 et 30 Octobre 2005)
 
 Il y a sept inscrits pour le moment, mais peut être 9. L’exposition est composée d’un layout et d’une partie statique.
 
@@ -88,9 +92,12 @@ Nous reprenons contact avec Jean-François pour en discuter. Gael en est charge.
 **Décision sur le nombre de banderoles à réaliser à la vue des tarifs**
 
 Rappel des tarifs :  
-**–** Format 0.70x1m Finition 4 oeillets (affiche) 65.41 € ht  
+
+* Format 0.70x1m Finition 4 oeillets (affiche) 65.41 € ht
+
 sept. 05 21:15:51  
-**–** Format 1x3m Finition 8 oeillets (banderole) 190.25€ ht
+
+* Format 1x3m Finition 8 oeillets (banderole) 190.25€ ht
 
 Les quantités retenues sont de deux affiches et deux banderoles (une de chaque modèle). Si nécéssaire, d’autres pourront être réalisées ultérieurement. Ces supports seront distribués en région pour les expositions.
 
@@ -105,8 +112,10 @@ Un appel aux adhérents détaillant les fonctions de ce comité sera prochaineme
 **Lancement de la campagne de renouvellement des cotisations 2006**
 
 Le tarif reste identique :  
-**–** 15 Euro pour les plus de 16 ans  
-**–** 10 Euro pour les moins de 16 ans.  
+
+* 15 Euro pour les plus de 16 ans
+* 10 Euro pour les moins de 16 ans.
+
 Le renouvellement des cotisations commencera dès le 1er Octobre 2005.
 
 **Point sur les différents lots de pièces récupérées ( ITLCO, et autres )**

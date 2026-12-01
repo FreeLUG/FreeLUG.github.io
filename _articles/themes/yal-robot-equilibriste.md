@@ -23,10 +23,10 @@ Yal fonctionne bien avec un éclairage diffus par le haut, mais n’aime pas du 
 
 Voici quelques vidéos montrant Yal en action (Quick Time, 0.5 to 1Mb)
 
-**–** **[Yal debout](http://www.philohome.com/yal/yal_static.mov)** (assez ennuyeux...)  
-**–** **[A vos rangs... fixe ! Repos...](http://www.philohome.com/yal/yal_standup.mov)** [(programme modifié)](http://www.philohome.com/yal/yal2.c)  
-**–** **[Yal peut être déplacé à la main](http://www.philohome.com/yal/yal_push.mov)**  
-**–** **[...ou par une lampe de poche à la lumière atténuée](http://www.philohome.com/yal/yal_light.mov)**
+* **[Yal debout](http://www.philohome.com/yal/yal_static.mov)** (assez ennuyeux...)
+* **[A vos rangs... fixe ! Repos...](http://www.philohome.com/yal/yal_standup.mov)** [(programme modifié)](http://www.philohome.com/yal/yal2.c)
+* **[Yal peut être déplacé à la main](http://www.philohome.com/yal/yal_push.mov)**
+* **[...ou par une lampe de poche à la lumière atténuée](http://www.philohome.com/yal/yal_light.mov)**
 
 * * *
 

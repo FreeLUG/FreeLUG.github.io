@@ -123,10 +123,11 @@ Ni une ni deux, je me rends sur place en début d’année prendre des photos po
 Et puis voilà... Les mois passèrent, et il fallut, comme à chaque fois, que j’attende trois semaines avant l’exposition pour me mettre à construire !
 
 Trois week-ends, trois bâtiments à construire. Ce devrait le faire. Une commande Bricklink et quelques pots de briques du LEGO Store fraichement ouvert à Paris plus tard, j’achève l’ensemble :  
-**–** un bâtiment voyageur ;  
-**–** un silo à grain ;  
-**–** un hangar à marchandise ;  
-**–** quelques détails supplémentaires.
+
+* un bâtiment voyageur ;
+* un silo à grain ;
+* un hangar à marchandise ;
+* quelques détails supplémentaires.
 
 [![](/media/archive/1b1a3450ac4dd9845369dc73.jpg)](/media/archive/1b1a3450ac4dd9845369dc73.jpg)
 
@@ -210,9 +211,9 @@ _Denis_
 
 ## Galerie photos
 
-**–** [Sébastien](/galeries/f3b6d9151f07a0f7713c7eb1/)  
-**–** [David](/galeries/fa99f0500127466314a0abe6/)  
-**–** [Erik](/galeries/a6ad4b2a7e29a391bce8622b/)  
-**–** [Gilles](/galeries/0510affaf3dad9a2b7005af0/)  
-**–** [Denis](/galeries/28ecac0e6d5ffab67d9a423a/)  
-**–** [Pascal](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=517750)
+* [Sébastien](/galeries/f3b6d9151f07a0f7713c7eb1/)
+* [David](/galeries/fa99f0500127466314a0abe6/)
+* [Erik](/galeries/a6ad4b2a7e29a391bce8622b/)
+* [Gilles](/galeries/0510affaf3dad9a2b7005af0/)
+* [Denis](/galeries/28ecac0e6d5ffab67d9a423a/)
+* [Pascal](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=517750)

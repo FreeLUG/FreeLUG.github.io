@@ -15,44 +15,55 @@ CR de la réunion du CA du 1er juin 2023
 _Début de séance : 20h34_
 
 _Présents (9) :_  
-**–** Erik Amzallag  
-**–** Chrystelle Aubin-Maquet  
-**–** Olivier Barbier  
-**–** Emmanuel Bonnard  
-**–** Pierre Charles  
-**–** Sébastien Hamon  
-**–** Didier Malon  
-**–** Stéphane Paradot  
-**–** Richard Lemeiter
+
+* Erik Amzallag
+* Chrystelle Aubin-Maquet
+* Olivier Barbier
+* Emmanuel Bonnard
+* Pierre Charles
+* Sébastien Hamon
+* Didier Malon
+* Stéphane Paradot
+* Richard Lemeiter
 
 _Absents (2) :_  
-**–** François Disdier  
-**–** Florent Dumenil
+
+* François Disdier
+* Florent Dumenil
 
 _Ordre du jour :_
 
 -   Validation CR(s)
 -   Validations Expo / Animations pour inscription CR  
-    **–** Festival du Jeu de Colomiers (31) les 21 et 22 octobre 2023. (Caty et Pierre)  
-    **–** BE Occitanie Le Castenet, 28 et 29 octobre 2023. (Nicolas)
+
+    * Festival du Jeu de Colomiers (31) les 21 et 22 octobre 2023. (Caty et Pierre)
+    * BE Occitanie Le Castenet, 28 et 29 octobre 2023. (Nicolas)
+
 -   Validation Expo / Animations  
-    **–** 23 et 24 septembre 2023, expo modélisme à SAINT CHELY D’APCHER, 48200. Franck
+
+    * 23 et 24 septembre 2023, expo modélisme à SAINT CHELY D’APCHER, 48200. Franck
+
 -   Point sur le suivi des expos
 -   Point sur les publications de nos expo ou participations sur les réseaux sociaux
 -   Comptabilité  
-    **–** Suivi règlement bulk  
-    **–** Suivi bulkevent
+
+    * Suivi règlement bulk
+    * Suivi bulkevent
+
 -   Questions diverses  
-    **–** Demande de remboursement de frais suite à la Japan Touch  
-    **–** Adhésion FFMF  
-    **–** Avenir de la vitrine City  
-    **–** Dotation LEGO Fr 2023
+
+    * Demande de remboursement de frais suite à la Japan Touch
+    * Adhésion FFMF
+    * Avenir de la vitrine City
+    * Dotation LEGO Fr 2023
+
 -   Point d’avancement sur les missions :  
-    **–** Règles d’accessibilité au bulk - Erik, Chrystelle, Manu (validation au CA début juin)  
-    **–** Règles sur l’utilisation des réseaux sociaux - François, Pierre (validation au CA début juin)  
-    **–** Règles d’engagements des frais FreeLUG vers Adhérents - Florent, Richard (validation au CA début juin)  
-    **–** Règles d’utilisation de notre Logo sur les affiches tiers et moyen de communication + charte graphique a mettre à jour, Pierre (validation au CA début juin)  
-    **–** Mise à jour du règlement des COR, financement exceptionnel. Stéphane, Erik (validation au CA début juin)
+
+    * Règles d’accessibilité au bulk - Erik, Chrystelle, Manu (validation au CA début juin)
+    * Règles sur l’utilisation des réseaux sociaux - François, Pierre (validation au CA début juin)
+    * Règles d’engagements des frais FreeLUG vers Adhérents - Florent, Richard (validation au CA début juin)
+    * Règles d’utilisation de notre Logo sur les affiches tiers et moyen de communication + charte graphique a mettre à jour, Pierre (validation au CA début juin)
+    * Mise à jour du règlement des COR, financement exceptionnel. Stéphane, Erik (validation au CA début juin)
 
 * * *
 
@@ -61,12 +72,17 @@ _Ordre du jour :_
 _A l’avenir les CRs seront publiés sur le site et sur le forum de l’association_
 
 -   CRs à finaliser  
-    **–** Janvier et Février
+
+    * Janvier et Février
+
 -   CRs en relecture avant validation définitive  
-    **–** Avril et Mai
+
+    * Avril et Mai
+
 -   CRs en ligne  
-    **–** Mars  
-    **–** AG
+
+    * Mars
+    * AG
 
 * * *
 

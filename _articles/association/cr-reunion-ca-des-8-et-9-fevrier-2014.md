@@ -17,29 +17,30 @@ CR de la réunion du CA du 8 et 9 février 2014
 ## Ordre du jour
 
 _Présents (9) :_  
-**–** Erik AMZALLAG  
-**–** Pierre CHARLES  
-**–** Daniela DROST  
-**–** Sébastien HAMON  
-**–** Philippe LABEL  
-**–** Pierre LAURENGE  
-**–** Richard LEMEITER  
-**–** Jérome TEISSIER  
-**–** Xavier VIALLEFONT
+
+* Erik AMZALLAG
+* Pierre CHARLES
+* Daniela DROST
+* Sébastien HAMON
+* Philippe LABEL
+* Pierre LAURENGE
+* Richard LEMEITER
+* Jérome TEISSIER
+* Xavier VIALLEFONT
 
 _Excusés (2) :_
 
-**–** Jérémy ROBLIN  
-**–** Jean Claude PETIT
+* Jérémy ROBLIN
+* Jean Claude PETIT
 
 _Ordre du jour_
 
-**–** Expositions validées  
-**–** Investissements  
-**–** Relecture des statuts  
-**–** Relecture du règlement intérieur  
-**–** Charte BRIQU’Expo  
-**–** Préparation AG
+* Expositions validées
+* Investissements
+* Relecture des statuts
+* Relecture du règlement intérieur
+* Charte BRIQU’Expo
+* Préparation AG
 
 ## Expositions validées
 
@@ -63,10 +64,10 @@ Suite à la demande faite aux adhérents par Sébastien, la proposition suivante
 
 La distribution des nouvelles nappes se ferait comme suit :
 
-**–** 8 nappes en région Aquitaine soit une longueur totale d’environ 25 m  
-**–** 8 nappes en région Nord-Picardie pour une longueur totale d’environ 25 m  
-**–** 8 nappes en région Pays-de-la-Loire pour une longueur totale d’environ 25 m  
-**–** Redistribution de 8 nappes d’Ile-de-France vers la Bretagne et intégration dans le stock de l’Ile-de-France de 9 nappes.
+* 8 nappes en région Aquitaine soit une longueur totale d’environ 25 m
+* 8 nappes en région Nord-Picardie pour une longueur totale d’environ 25 m
+* 8 nappes en région Pays-de-la-Loire pour une longueur totale d’environ 25 m
+* Redistribution de 8 nappes d’Ile-de-France vers la Bretagne et intégration dans le stock de l’Ile-de-France de 9 nappes.
 
 Afin de continuer le renouvellement du stock, un budget est prévu pour l’achat de 400 m supplémentaire pour 2014.
 
@@ -87,19 +88,19 @@ Gwen JACQUET nous a proposé les services de sa société pour la réalisation d
 
 **Autres investissements en matériels**
 
-**–** Trousses à pharmacie
+* Trousses à pharmacie
 
 Pour des raisons de sécurité dans l’organisation de nos différents événements, nous devons posséder des trousses à pharmacie. Nous proposons que FreeLUG procède au premier achat et par la suite, chaque organisateur d’événements prennent en charge dans son budget organisation le renouvellement du stock.
 
 Nous budgétisons 6 trousses.
 
-**–** Talkie-Walkie
+* Talkie-Walkie
 
 Afin de faciliter l’organisation des nos événements, l’utilisation de talkie-walkie parait incontournable. Jusqu’ à présent nous utilisions ceux de Jérémy ROBLIN. Il nous paraît plus simple que FreeLUG en achète.
 
 Nous budgétisons l’achat de 4 appareils.
 
-**–** Imprimante à badges
+* Imprimante à badges
 
 Afin de redonner un coup de jeunesse à l’édition des cartes membres. nous avons étudié la possibilité de faire cela sur des cartes plastiques blanches (type carte de crédit). Cela nous permettrait de faire les éditions à l’unité et non par planche de carte comme actuellement et de le faire en direct notamment le jour de notre Assemblée Générale.
 

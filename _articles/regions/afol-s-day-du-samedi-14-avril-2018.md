@@ -25,17 +25,18 @@ La seule contrainte était de taille : la création devait mesurer (en tenons) 
 [![](/media/archive/2018/7c0e5d2a9bddaaa6f04a6b56.webp)](/media/archive/2018/original-27d686fec3301286863c1b2b.webp)
 
 Les membres éminents du jury, après la commande des plats et en attendant ceux-ci, ont ainsi décerné les prix (constitués de sets LEGO) :  
-**–** 3e : Valentin Passot
+
+* 3e : Valentin Passot
 
 [![](/media/archive/2018/896cfd8fe96dfb86c7595935.webp)](/media/archive/2018/original-e37ba48a89c1063559db1352.webp)
 
   
-**–** 2e : Loys Bailly
+* 2e : Loys Bailly
 
 [![](/media/archive/2018/69356ed2fb87ccf02facc9c3.webp)](/media/archive/2018/original-69a074fc522df5d888855da5.webp)
 
   
-**–** 1ère : Marine Bailly (sur le thème d’Harry Potter)
+* 1ère : Marine Bailly (sur le thème d’Harry Potter)
 
 [![](/media/archive/2018/7f57af24d7a09f1456520f35.webp)](/media/archive/2018/original-3c8ff1e3ba86fb8e8910562b.webp)
 

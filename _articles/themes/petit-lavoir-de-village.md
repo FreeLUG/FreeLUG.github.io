@@ -68,6 +68,6 @@ La représentation de l’eau est un peu simpliste. Sur que si je devais refaire
 
 [Galerie photos](/galeries/0d0cd88e6c07efd8a63ed5e7/)
 
-[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/Notice.zip "Zip - 6 kio")
+[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](/media/archive/documents/401de800818a7f5fc1a6c7c2.zip "Zip - 6 kio")
 
 **Notice de construction.**

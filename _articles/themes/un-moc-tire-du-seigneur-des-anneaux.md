@@ -21,6 +21,6 @@ Voici une baliste dont se servent les Uruk hai pour attaquer la forteresse du Go
 
 **Baliste-02**
 
-[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/baliste.zip "Zip - 834 octets")
+[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](/media/archive/documents/a77a7b5ffb1af172e32d2b15.zip "Zip - 834 octets")
 
 **Baliste-ldr.zip**

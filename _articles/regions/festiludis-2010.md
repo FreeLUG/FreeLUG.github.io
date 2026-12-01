@@ -59,4 +59,4 @@ _JAC/Jérôme._
 
 ## Galerie photos
 
-**–** [JAC](/galeries/dfd06d6131bb7ede77b1220e/)
+* [JAC](/galeries/dfd06d6131bb7ede77b1220e/)

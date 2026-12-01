@@ -17,20 +17,22 @@ CR de la réunion du CA du 08 novembre 2022
 _Début de séance : 20h45_
 
 _Présents (11) :_  
-**–** Erik Amzallag  
-**–** Chrystelle Aubin-Maquet  
-**–** Olivier Barbier  
-**–** Emmanuel Bonnard  
-**–** Pierre Charles  
-**–** François Disdier  
-**–** Florent Dumenil  
-**–** Jean-Jacques Favot  
-**–** Sébastien Hamon  
-**–** Richard Lemeiter  
-**–** Didier Malon
+
+* Erik Amzallag
+* Chrystelle Aubin-Maquet
+* Olivier Barbier
+* Emmanuel Bonnard
+* Pierre Charles
+* François Disdier
+* Florent Dumenil
+* Jean-Jacques Favot
+* Sébastien Hamon
+* Richard Lemeiter
+* Didier Malon
 
 _Excusés (1) :_  
-**–** Stéphane Paradot
+
+* Stéphane Paradot
 
 _Ordre du jour :_
 

@@ -13,11 +13,13 @@ source_url: "https://www.freelug.org/spip.php?article1829"
 C’est pour le concours des Racers à Diemoz en 2015 que, très inspiré, j’ai eu l’idée de construire ce Pick Up.
 
 Dans les principales règles de ce [concours réservé aux exposants](/articles/briqu-expo-diemoz-le-programme-du-week-end-12-13-septembre-2015/), il fallait garder l’esprit de la série LEGO "Speed Champion". Mais j’avais aussi quelques contraintes personnelle :  
-**–** Les roues larges ;  
-**–** Le gabarit ;  
-**–** Le poste de conduite à l’avant ;  
-**–** les côtés différents ;  
-**–** Une benne pour le moteur...  
+
+* Les roues larges ;
+* Le gabarit ;
+* Le poste de conduite à l’avant ;
+* les côtés différents ;
+* Une benne pour le moteur...
+
 En fait j’avais bien un Pick Up en tête...
 
 Pour le deuxième point, je me suis arrêté juste à temps car j’avais bien démarré sur un bolide en 7 tenons de large. Après avoir relu les règles et tout détruit pour repartir de zéro, j’ai réussi à reproduire l’avant qui me plaisait bien.

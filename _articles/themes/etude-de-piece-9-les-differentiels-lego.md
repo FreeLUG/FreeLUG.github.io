@@ -18,11 +18,11 @@ Un différentiel est composé
 
 1) **d’une cage ou porte-satellite :**
 
-**–** la [73071](http://www.peeron.com/inv/parts/73071) existe depuis 1980 [^1] et a disparu en 1993.
+* la [73071](http://www.peeron.com/inv/parts/73071) existe depuis 1980 [^1] et a disparu en 1993.
 
 ![](/media/archive/2005/5d84162a88202628642a45b5.png)
 
-**–** la [6573](http://www.peeron.com/inv/parts/6573) existe depuis 1994 [^2] (elle remplace en fait purement et simplement la 73071)
+* la [6573](http://www.peeron.com/inv/parts/6573) existe depuis 1994 [^2] (elle remplace en fait purement et simplement la 73071)
 
 ![](/media/archive/2005/8cee09be6e03013e9b62de0e.png)
 
@@ -46,13 +46,13 @@ Les pignons satellites (en fait un seul en ce qui concerne les différentiels LE
 
 En LEGO® c’est le même type de pignon qui remplit les deux fonctions planétaires ou satellites :
 
-**–** le [4143](http://www.peeron.com/inv/parts/4143) fragile (16 dents)
+* le [4143](http://www.peeron.com/inv/parts/4143) fragile (16 dents)
 
 ![](/media/archive/2005/cd79968dc901008556ff6f0b.webp)
 
 a été remplacé en même temps que la cage du différentiel par
 
-**–** le [6589](http://www.peeron.com/inv/parts/6589) (12 dents), plus solide.
+* le [6589](http://www.peeron.com/inv/parts/6589) (12 dents), plus solide.
 
 ![](/media/archive/2005/bcc5d8d7011d1fef1fb62029.webp)
 
@@ -94,8 +94,8 @@ D’ailleurs il est possible de créer un différentiel classique sans les pièc
 
 On peut aussi utiliser un différentiel inter-ponts, notamment dans les véhicules dit 4x4, afin de répartir la puissance du moteur entre les essieux avant et arrière. C’est le cas par exemple dans deux modèles officiels :
 
-**–** 4x4 Off roader [8466](http://guide.lugnet.com/set/8466)  
-**–** Super Car [8880](http://guide.lugnet.com/set/8880)
+* 4x4 Off roader [8466](http://guide.lugnet.com/set/8466)
+* Super Car [8880](http://guide.lugnet.com/set/8880)
 
 [^1]: Dans ["auto chassis"](http://guide.lugnet.com/set/8860)
 

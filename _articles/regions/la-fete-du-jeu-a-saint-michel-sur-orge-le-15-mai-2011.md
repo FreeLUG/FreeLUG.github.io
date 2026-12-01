@@ -45,5 +45,6 @@ Superbe journée et avec le temps qui s’est maintenu au beau, beaucoup de part
 Merci aux organisateurs, pour l’accueil, l’aide et les repas du midi, tous cela a permis à notre fusée de prendre son deuxième envol ;-).
 
 Les liens :  
-**–** [Présentation de la manifestation du site de Saint-Michel-sur-Orge](http://saintmichelsurorge.fr/actualites-mairie/555)  
-**–** [Photos de Thaaz](/galeries/3f718a25c05f1dfdc5c7f9f9/)
+
+* [Présentation de la manifestation du site de Saint-Michel-sur-Orge](http://saintmichelsurorge.fr/actualites-mairie/555)
+* [Photos de Thaaz](/galeries/3f718a25c05f1dfdc5c7f9f9/)

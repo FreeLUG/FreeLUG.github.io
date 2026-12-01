@@ -17,8 +17,9 @@ Cette manifestation se déroule donc ce week end, les 27 et 28 novembre 2004, da
 Quelques membres de Freelug présenteront à cette occasion un reseau train/ville, plus quelques voitures radio-commandées pour aller se défouler sur un circuit...
 
 les horaires d’ouvertures au public sont :  
-**–** samedi de 10h à 19h  
-**–** dimanche de 9h à 18h
+
+* samedi de 10h à 19h
+* dimanche de 9h à 18h
 
 Alors si vous etes dans la region, venez nous faire un coucou  
 à notre stand...

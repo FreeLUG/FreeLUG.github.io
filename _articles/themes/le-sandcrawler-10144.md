@@ -18,27 +18,28 @@ Le [Sandcrawler](http://www.swg1.net/encyclo/voir_fiche_in.php?fiche=368) était
 Les Jawas modifièrent un peu les sandcrawlers, afin qu’ils puissent accueillir un clan complet de Jawas. Aujourd’hui, ils parcourent encore les déserts de Tatooine à la recherche d’épaves ou de droïdes perdus.
 
 Petite fiche technique d’un Sandcrawler :  
-**–** Constructeur : Corporation Minière Corellienne  
-**–** Modèle : excavatrice à chenilles  
-**–** Longueur : 36,8 m  
-**–** Hauteur : 20 m  
-**–** Equipage : environ 50 Jawas  
-**–** Propulsion : moteur à fusion nucléaire  
-**–** Vitesse max. : 30 km/h  
-**–** Autonomie : 2 mois de carburants et de vivres  
-**–** Armement : aucun  
-**–** Cargaison : environ 50 tonnes et 1500 droïdes stockés
+
+* Constructeur : Corporation Minière Corellienne
+* Modèle : excavatrice à chenilles
+* Longueur : 36,8 m
+* Hauteur : 20 m
+* Equipage : environ 50 Jawas
+* Propulsion : moteur à fusion nucléaire
+* Vitesse max. : 30 km/h
+* Autonomie : 2 mois de carburants et de vivres
+* Armement : aucun
+* Cargaison : environ 50 tonnes et 1500 droïdes stockés
 
 Voilà pour la petite histoire du Sandcrawler...
 
 ## Descriptif de la boîte
 
-**–** Numéro de la boîte : 10144  
-**–** Nom de la boîte : Sandcrawler  
-**–** Gamme : Star Wars  
-**–** Nombre de pièces : 1669  
-**–** date de commercialisation : 2005  
-**–** Prix : 169,99 €
+* Numéro de la boîte : 10144
+* Nom de la boîte : Sandcrawler
+* Gamme : Star Wars
+* Nombre de pièces : 1669
+* date de commercialisation : 2005
+* Prix : 169,99 €
 
 Toujours disponible sur le [shop](http://shop.lego.com/ByTheme/Product.aspx?p=10144&cn=240&d=322).
 
@@ -178,7 +179,7 @@ Enfin quelques vues supplémentaires du véhicule utilisé par les Jawas sur Tat
 
 ## Conclusion
 
-**–** C’est encore une belle réalisation de LEGO. Ce véhicule vient compléter la collection Star Wars déjà bien riche.  
-**–** 170 € ça fait comme même cher, même si à la fin on a un gros véhicule avec plusieurs personnages. On paye la licence...  
-**–** Je ne m’attendais pas à le voir aussi large, 24 tenons de large, c’est bien, il y a plus de place à l’intérieur.  
-**–** Que dire de plus si ce n’est que l’on souhaite que l’alliance LEGO et Star Wars continue encore longtemps...
+* C’est encore une belle réalisation de LEGO. Ce véhicule vient compléter la collection Star Wars déjà bien riche.
+* 170 € ça fait comme même cher, même si à la fin on a un gros véhicule avec plusieurs personnages. On paye la licence...
+* Je ne m’attendais pas à le voir aussi large, 24 tenons de large, c’est bien, il y a plus de place à l’intérieur.
+* Que dire de plus si ce n’est que l’on souhaite que l’alliance LEGO et Star Wars continue encore longtemps...

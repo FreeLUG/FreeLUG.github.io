@@ -17,31 +17,34 @@ CR de la réunion du CA du 03 mai 2010
 _Début de séance : 20h05_
 
 _Présents (5) :_  
-**–** Erik Amzallag  
-**–** Emmanuel Bonnard  
-**–** Pierrick Dauny  
-**–** Laurent Thevenard  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Emmanuel Bonnard
+* Pierrick Dauny
+* Laurent Thevenard
+* Xavier Viallefont
 
 _Excusés (6) :_  
-**–** Pierre Charles (représenté par Xavier)  
-**–** Daniela Drost (s’est exprimée par email)  
-**–** Nicolas Huyard  
-**–** Pierre Laurenge (s’est exprimé par email)  
-**–** Richard Lemeiter (s’est exprimé par email, représenté par Erik)  
-**–** Jérôme Teissier
+
+* Pierre Charles (représenté par Xavier)
+* Daniela Drost (s’est exprimée par email)
+* Nicolas Huyard
+* Pierre Laurenge (s’est exprimé par email)
+* Richard Lemeiter (s’est exprimé par email, représenté par Erik)
+* Jérôme Teissier
 
 _Ordre du jour :_  
-**–** Exposition à Sainte-Adresse  
-**–** Exposition à Saint-Chély d’Apcher  
-**–** Expositions Festibriques en 2011  
-**–** Point sur la commande groupée BrickJournal  
-**–** Lieu et date de l’Assemblée Générale 2011  
-**–** Proposition de voyage à Billund en 2011  
-**–** Point Fana’briques  
-**–** Commande groupée numéro 2  
-**–** Point sur l’envoi des cartes de membres  
-**–** Point sur les sweats jaunis
+
+* Exposition à Sainte-Adresse
+* Exposition à Saint-Chély d’Apcher
+* Expositions Festibriques en 2011
+* Point sur la commande groupée BrickJournal
+* Lieu et date de l’Assemblée Générale 2011
+* Proposition de voyage à Billund en 2011
+* Point Fana’briques
+* Commande groupée numéro 2
+* Point sur l’envoi des cartes de membres
+* Point sur les sweats jaunis
 
 ## Points hors réunion
 
@@ -82,8 +85,9 @@ Toutes les options et les coûts doivent être étudiés.
 **Concours LGV**
 
 Le concours est ouvert à tous les participants à Fana’briques. Deux records sont en jeu, pour chacune des catégories (proto/officiel) :  
-**–** record de vitesse, sur la ligne droite ;  
-**–** record de tour.
+
+* record de vitesse, sur la ligne droite ;
+* record de tour.
 
 Nous fournissons des lots pour les vainqueurs.
 

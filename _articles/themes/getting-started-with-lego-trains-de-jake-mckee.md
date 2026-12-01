@@ -31,11 +31,13 @@ L’auteur décrit aussi longuement le cheminement de construction de ses modèl
 
 On notera enfin que certains des éléments composants ce livre sont également disponible sur le net, parfois même mieux développés :
 
-**–** Notice de montage d’une motrice quasi identique (sur le site de l’auteur) : [Bricksonthebrain](http://www.bricksonthebrain.com/instructions/offsite.cfm?linkID=45)  
-**–** Etude de réseau sur [Train depot](http://www.ngltc.org/train_depot/plans.htm)  
-**–** Interview de [James Mathis](http://www.lego.com/eng/trains/legoengineers/profiles.asp?id=jm) et [Steve Barile](http://www.mocpages.com/home.php/65) sur le processus de  
+* Notice de montage d’une motrice quasi identique (sur le site de l’auteur) : [Bricksonthebrain](http://www.bricksonthebrain.com/instructions/offsite.cfm?linkID=45)
+* Etude de réseau sur [Train depot](http://www.ngltc.org/train_depot/plans.htm)
+* Interview de [James Mathis](http://www.lego.com/eng/trains/legoengineers/profiles.asp?id=jm) et [Steve Barile](http://www.mocpages.com/home.php/65) sur le processus de
+
 création  
-**–** [Etude sur le SNOT](http://www.holgermatthes.de/bricks_us/index.htm)
+
+* [Etude sur le SNOT](http://www.holgermatthes.de/bricks_us/index.htm)
 
 Etant donné que c’est, à ma connaissance, le premier livre sur le sujet, je vous recommande l’[achat](http://www.amazon.fr/exec/obidos/ASIN/1593270062/qid%3D1081021207/171-0196445-5294604) de ce livre. Il m’a procuré beaucoup de plaisir aussi bien à la lecture que lors de la création du modèle phare :
 

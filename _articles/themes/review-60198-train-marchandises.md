@@ -17,11 +17,11 @@ Ce train fait partie de la nouvelle gamme sortie pour le deuxième semestre 2018
 
 Puis j’ai aussi l’envie de franciser un peu cette locomotive. Quelques photos passaient sur la toile au moment de sa sortie. Je vais essayer de modifier mon train, comme d’habitude !
 
-**–** Prix environ 200 euros, ce qui donne un rapport de 16cts/pièces. Mais on peut trouver la boite moins chère. Il faut aussi tenir compte de la présence du moteur de train.  
-**–** Disponibilité : Depuis juillet 2018, il est encore en vente à l’heure où j’écris cet article.  
-**–** Nombre de pièces : 1202  
-**–** Nombre de minifigs : 6  
-**–** Temps de montage : environ 2h30.
+* Prix environ 200 euros, ce qui donne un rapport de 16cts/pièces. Mais on peut trouver la boite moins chère. Il faut aussi tenir compte de la présence du moteur de train.
+* Disponibilité : Depuis juillet 2018, il est encore en vente à l’heure où j’écris cet article.
+* Nombre de pièces : 1202
+* Nombre de minifigs : 6
+* Temps de montage : environ 2h30.
 
 La boite est bien pleine. Les sachets bougent beaucoup moins qu’avant dans les boites. On arrive quand même à savoir que ce sont des briques LEGO même avec un papier cadeaux autour.
 

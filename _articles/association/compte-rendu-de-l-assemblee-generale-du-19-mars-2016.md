@@ -19,13 +19,13 @@ _Début de séance 15h08_
 
 ## Ordre du jour
 
-**–** Le mot du Président  
-**–** Rapport Moral  
-**–** Rapport Financier  
-**–** Renouvellement du Conseil d’Administration  
-**–** Comités Régionaux  
-**–** FFMF  
-**–** Questions Réponses
+* Le mot du Président
+* Rapport Moral
+* Rapport Financier
+* Renouvellement du Conseil d’Administration
+* Comités Régionaux
+* FFMF
+* Questions Réponses
 
 ## Décompte des personnes présentes et représentées
 
@@ -61,15 +61,15 @@ Suite à des différends entre la société Epicure et les associations créatri
 
 Il a été décidé de mettre un membre à l’honneur :
 
-**–** Denis LAURENCON pour l’initiative d’organisation d’une Briqu’Expo à La Ville Du Bois (91)
+* Denis LAURENCON pour l’initiative d’organisation d’une Briqu’Expo à La Ville Du Bois (91)
 
 Vote à bulletin secret du rapport moral :
 
-**–** Pour : 105  
-**–** Contre : 2  
-**–** Abstention : 3  
-**–** Nuls : 4  
-**–** Non Exprimé : 3
+* Pour : 105
+* Contre : 2
+* Abstention : 3
+* Nuls : 4
+* Non Exprimé : 3
 
 **Le rapport moral est approuvé à 105 voix contre 2**
 
@@ -81,11 +81,11 @@ Le trésorier présente les différents comptes de FreeLUG. En fin d’exercice 
 
 **Questions**
 
-**–** **Alain R** : Nous avons du matériel en stock issu de dons ou d’achats, quelle est la valeur in fine de ce stock ?
+* **Alain R** : Nous avons du matériel en stock issu de dons ou d’achats, quelle est la valeur in fine de ce stock ?
 
 **Réponse** : Il est impossible de le chiffrer, nous savons que nous ne pouvons pas le vendre donc nous lui attribuons la valeur de 0 €.
 
-**–** **Paul Q** : Qu’est-ce que l’assurance rembourse en cas de perte (vol, incendie...)
+* **Paul Q** : Qu’est-ce que l’assurance rembourse en cas de perte (vol, incendie...)
 
 **Réponse** : C’est une somme globale qui a été déclarée, nous serions remboursés au forfait.
 
@@ -95,11 +95,11 @@ Le trésorier continue avec les prévisions pour 2016, budget établi sur un nom
 
 Vote à bulletin secret du rapport financier :
 
-**–** Pour : 109  
-**–** Contre : 1  
-**–** Abstention : 3  
-**–** Nul : 0  
-**–** Non exprimé : 4
+* Pour : 109
+* Contre : 1
+* Abstention : 3
+* Nul : 0
+* Non exprimé : 4
 
 **Le rapport financier est approuvé à 109 voix contre 1**
 
@@ -110,12 +110,13 @@ _16h15_
 Nous procédons au renouvellement de 5 postes du conseil d’administration (4 pour une durée de 3 ans et 1 pour une durée de 1 an) dont voici les résultats :
 
 Vote à bulletin secret  
-**–** Erik AMZALLAG 107  
-**–** Antoine CLEMENT-LAROSIERE 74  
-**–** Daniela DROST 95  
-**–** Arnaud GINDRE 37  
-**–** Pierre LAURENGE 97  
-**–** Richard LEMEITER 107
+
+* Erik AMZALLAG 107
+* Antoine CLEMENT-LAROSIERE 74
+* Daniela DROST 95
+* Arnaud GINDRE 37
+* Pierre LAURENGE 97
+* Richard LEMEITER 107
 
 Sont élus pour 3 ans : Erik AMZALLAG, Richard LEMEITER, Pierre LAURENGE et Daniela DROST.
 
@@ -153,15 +154,15 @@ Richard explique que FreeLUG est affilié à la FFMF par le biais de l’adhési
 
 **Questions**
 
-**–** **Alain R** : Pourquoi ne voit-on pas de LEGO dans les revues ?
+* **Alain R** : Pourquoi ne voit-on pas de LEGO dans les revues ?
 
 **Réponse** : C’est de la faute de FreeLUG et de ses adhérents, il faut des volontaires pour écrire ces articles.
 
-**–** **Stéphane B** : Quel est le prix de l’adhésion annuelle ?
+* **Stéphane B** : Quel est le prix de l’adhésion annuelle ?
 
 **Réponse** : 9 euros.
 
-**–** **Alain R** : Peut-on participer à un de leur stage, voire en proposer ?
+* **Alain R** : Peut-on participer à un de leur stage, voire en proposer ?
 
 **Réponse** : Oui, nous pouvons, du fait de notre affiliation, d’ailleurs cela a déjà été fait par le passé avec Erik A et Richard L pour la formation à la gestion d’une association.
 
@@ -169,23 +170,23 @@ _16h52_
 
 ## Questions / Réponses
 
-**–** **Benoît** : Pour le site, il est difficile de s’y inscrire.
+* **Benoît** : Pour le site, il est difficile de s’y inscrire.
 
 **Réponse** : Nous prenons note et reverrons cela avec la refonte du site.
 
-**–** **Laurent L** : Est-ce que FreeLUG peut avoir une affluence sur la sortie d’une pièce rare ou non produite dans une couleur, ou y avoir accès ?
+* **Laurent L** : Est-ce que FreeLUG peut avoir une affluence sur la sortie d’une pièce rare ou non produite dans une couleur, ou y avoir accès ?
 
 **Réponse** : Non, seuls les LCP (LEGO Certified Professional) ont accès à des pièces rares du fait de leur obligation de coller leur construction.
 
-**–** **Alexis L** : Y a-t-il des boîtes utilisables en exposition appartenant à l’association ?
+* **Alexis L** : Y a-t-il des boîtes utilisables en exposition appartenant à l’association ?
 
 **Réponse** : Oui, nous avons quelques boîtes mais il est difficile de les conserver du fait du problème de transport. L’expérience de la pratique des prêts nombreux d’une animation à l’autre montre qu’elles se dégradent très vite, ce qui rend leur durée de vie très courte.
 
-**–** **Mickaël G** : Est-ce que le nom de FreeLUG a été déposé à l’INPI ?
+* **Mickaël G** : Est-ce que le nom de FreeLUG a été déposé à l’INPI ?
 
 **Réponse** : Non cela n’a pas été fait. Il faudrait que nous nous y penchions. Quoi qu’il en soit, si un usage abusif devait être constaté, nous pourrions faire valoir nos droits du fait de l’ancienneté notoirement publique de l’association.
 
-**–** **Philippe H** : Qu’est-ce que l’Exposition de Versailles ?
+* **Philippe H** : Qu’est-ce que l’Exposition de Versailles ?
 
 **Réponse** : Il s’agit d’une exposition du même genre qu’Histoire-en-Briques, mais sans interlocuteur intermédiaire. Seules les 2 associations concernées (Frenchbrick et FreeLUG) sont en contact avec la mairie de Versailles, donneuse d’ordre. La société ERC Briques nous seconde pour la fourniture des briques.
 

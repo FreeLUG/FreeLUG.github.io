@@ -18,11 +18,12 @@ Petite erreur du magasin de jouets où je suis passé de façon imprévue, Yoda,
 Du coup, sans hésitation, j’ai pris une des 2 boites disponibles, en profitant au passage de la promo 50% sur la seconde boite (du NinjaGo en l’occurrence).
 
 Quelques chiffres :  
-**–** référence : 75255  
-**–** nombre de pièces : 1771  
-**–** nombre de minifig : 1  
-**–** prix : 99,99€ annoncé, 109,99€ dans le magasin en question  
-**–** année : 2019
+
+* référence : 75255
+* nombre de pièces : 1771
+* nombre de minifig : 1
+* prix : 99,99€ annoncé, 109,99€ dans le magasin en question
+* année : 2019
 
 ## La boite
 

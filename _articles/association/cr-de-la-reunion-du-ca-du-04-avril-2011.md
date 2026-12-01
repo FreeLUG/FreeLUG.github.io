@@ -17,34 +17,38 @@ CR de la réunion du CA du 04 Avril 2011
 _Début de séance : 20h08_
 
 _Présents (10) :_  
-**–** Erik Amzallag  
-**–** Emmanuel Bonnard  
-**–** Pierre Charles  
-**–** Pierrick Dauny  
-**–** Daniela Drost  
-**–** Jérémy Roblin  
-**–** Richard Lemeiter  
-**–** Jérôme Teissier  
-**–** Laurent Thevenard  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Emmanuel Bonnard
+* Pierre Charles
+* Pierrick Dauny
+* Daniela Drost
+* Jérémy Roblin
+* Richard Lemeiter
+* Jérôme Teissier
+* Laurent Thevenard
+* Xavier Viallefont
 
 _Excusés (01) :_  
-**–** Pierre Laurenge
+
+* Pierre Laurenge
 
 _Ordre du jour :_
 
 -   Expositions à valider  
-    **–** Animation RFF  
-    **–** Animation à La Géode (75)  
-    **–** Fonsorbes (33)
+
+    * Animation RFF
+    * Animation à La Géode (75)
+    * Fonsorbes (33)
 
 -   Briqu’expo Parigné l’Evêque :  
-    **–** Prise en compte du repas du vendredi soir  
-    **–** Assurance pour la salle  
-    **–** Briques gravées  
-    **–** Demande des nappes de Rhône Alpes  
-    **–** Demande de give aways à LEGO France  
-    **–** Avoir des lots en plus à faire gagner de LEGO France
+
+    * Prise en compte du repas du vendredi soir
+    * Assurance pour la salle
+    * Briques gravées
+    * Demande des nappes de Rhône Alpes
+    * Demande de give aways à LEGO France
+    * Avoir des lots en plus à faire gagner de LEGO France
 
 -   Listes de discussions
 -   Retour sur l’AG : proposition de faire sur deux WE
@@ -109,9 +113,10 @@ Toutefois, nous rappelons qu’un forum (qui fait passerelle avec la liste de di
 ## Retour sur l’AG
 
 Nous proposons de séparer l’exposition publique du week-end de l’Assemblée Générale. Nous avons la possibilité d’avoir la salle sur deux dates différentes. La mairie de Véneux-les-Sablons nous demande aussi une exposition plus longue sur la durée :  
-**–** 9 votes pour,  
-**–** 1 vote contre,  
-**–** 1 absent.
+
+* 9 votes pour,
+* 1 vote contre,
+* 1 absent.
 
 L’assemblée générale et l’exposition publique seront donc désormais séparées.
 

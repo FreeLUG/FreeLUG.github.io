@@ -71,7 +71,7 @@ Pour cette exposition, n’étant pas très riche en ferme, j’ai juste partici
 
 Encore un bon dimanche de passé.
 
-**–** [La galerie de Daniela :](/galeries/7048238b28801df068be710d/)  
-**–** [La galerie de Gilles (contient juste des photos des 4 techball) :](/galeries/3ded41a1386d42ebbb436c01/)
+* [La galerie de Daniela :](/galeries/7048238b28801df068be710d/)
+* [La galerie de Gilles (contient juste des photos des 4 techball) :](/galeries/3ded41a1386d42ebbb436c01/)
 
 Un bien bon week-end où nous avons pu commencer à parler de l’organisation de notre rencontre lors du futur Salon des Passionnés de La Ville Du Bois (91) mi-novembre 2009.

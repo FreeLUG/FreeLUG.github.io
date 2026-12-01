@@ -28,6 +28,6 @@ Remarquez que les galets arrières sont quant à eux formés d’un petit morcea
 
 ## La notice
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/notice_moc_transpalette.pdf "PDF - 581.9 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/935845560a4c68514857b6c1.pdf "PDF - 581.9 kio")
 
 Bonne construction ;-)

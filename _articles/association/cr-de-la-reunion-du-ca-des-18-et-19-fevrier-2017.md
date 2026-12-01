@@ -29,45 +29,47 @@ CR de la réunion du CA des 18 et 19 février 2017
 _Début de séance : 11h20 le 18 février_
 
 _Présents (10) :_  
-**–** Erik Amzallag  
-**–** Antoine Clément-Larosière  
-**–** Arnaud Gindre  
-**–** Daniela Drost  
-**–** Sébastien Hamon  
-**–** Philippe Label  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Xavier Viallefont  
-**–** Yannick Vignat (présent uniquement le samedi)
+
+* Erik Amzallag
+* Antoine Clément-Larosière
+* Arnaud Gindre
+* Daniela Drost
+* Sébastien Hamon
+* Philippe Label
+* Pierre Laurenge
+* Richard Lemeiter
+* Xavier Viallefont
+* Yannick Vignat (présent uniquement le samedi)
 
 _Excusés (2) :_  
-**–** Pierre Charles  
-**–** Jérôme Teissier
+
+* Pierre Charles
+* Jérôme Teissier
 
 _Ordre du jour :_
 
-**–** Actualité des CoR  
-**–** Actions 2016 non effectués  
-**–** Histoire en Brique  
-**–** Suite de la réunion sur les BE  
-**–** Renouvellement du CA  
-**–** Avenir FreeLUG  
-**–** Cahier des charges pour le nouveau site  
-**–** Préparation AG
+* Actualité des CoR
+* Actions 2016 non effectués
+* Histoire en Brique
+* Suite de la réunion sur les BE
+* Renouvellement du CA
+* Avenir FreeLUG
+* Cahier des charges pour le nouveau site
+* Préparation AG
 
 ## Actualité des CoR
 
-**–** VoldeCoR
+* VoldeCoR
 
 Un restoLEGO est organisé au moins à chaque AFOL Day. Il a y également le tri des minifigs et bien entendu la préparation de la Briqu’Expo Lyon.
 
 Il est prévu l’organisation d’un concours pour le premier anniversaire de ce CoR.
 
-**–** Nord
+* Nord
 
 Un restoLEGO est organisé également à chaque AFOL Day. Pour 2017, il est prévu la construction des modules Techball. Une étude est en cours pour la construction d’un MOC collectif.
 
-**–** Massif-Central
+* Massif-Central
 
 Une animation a été faite dans une école avec les briques vertes 2x4. Sinon la préparation de la Briqu’Expo Combrailles est lancée pour une édition en 2018.
 

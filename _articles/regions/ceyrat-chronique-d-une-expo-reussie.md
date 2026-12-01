@@ -22,7 +22,7 @@ Cela commence le vendredi soir par l’accueil des organisateurs qui nous propos
 
 Enfin, le dimanche matin, un bel article de presse dans "La Montagne" est venu couronner ce grand succès. Ils ont tout compris ces journalistes !! :)
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Page_5.pdf "PDF - 529.8 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/c4c648e264882b48fba2b9db.pdf "PDF - 529.8 kio")
 
 **Article de presse**
 
@@ -105,8 +105,9 @@ Enfin, la phrase de Monsieur le Maire de Ceyrat restera dans nos mémoire, ainsi
 En conclusion, c’est un excellent WE que j’ai passé en votre compagnie. La marche des trains a été impeccable. Celle des bateaux aussi. Nous avons juste regretté de ne pas avoir fait voler un avion... Alors, un grand merci à tous les participants, et visiteurs, JAC.
 
 Galeries de photos :  
-**–** [Photos de Loys](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=238493)  
-**–** [Photos de JAC](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=238736)  
-**–** [Photos de JeanG](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=238288)  
-**–** [Photos de Jean Marc](http://gallery2.freelug.org/main.php/v/barr__/ceyrat/)  
-**–** [Vidéo du système de cantonnement](http://gallery2.freelug.org/main.php/v/Chimere/Cantonnement.MOV.html)
+
+* [Photos de Loys](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=238493)
+* [Photos de JAC](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=238736)
+* [Photos de JeanG](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=238288)
+* [Photos de Jean Marc](http://gallery2.freelug.org/main.php/v/barr__/ceyrat/)
+* [Vidéo du système de cantonnement](http://gallery2.freelug.org/main.php/v/Chimere/Cantonnement.MOV.html)

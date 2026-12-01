@@ -19,53 +19,55 @@ Vu le nombre de membres du CA absents pour la réunion du 3 décembre, celle-ci 
 _Début de séance : 20h40_
 
 _Présents (10) :_  
-**–** Erik Amzallag  
-**–** Emmanuel Bonnard  
-**–** Daniela Drost  
-**–** Sébastien Hamon  
-**–** Philippe Label  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Jean-Claude Petit  
-**–** Jérémy Roblin  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Emmanuel Bonnard
+* Daniela Drost
+* Sébastien Hamon
+* Philippe Label
+* Pierre Laurenge
+* Richard Lemeiter
+* Jean-Claude Petit
+* Jérémy Roblin
+* Xavier Viallefont
 
 _Excusé (2) :_  
-**–** Pierre Charles  
-**–** Jérôme Teissier
+
+* Pierre Charles
+* Jérôme Teissier
 
 _Ordre du jour :_
 
-**–** Expositions et évènements validés  
-**–** Briqu’Expo
+* Expositions et évènements validés
+* Briqu’Expo
 
 -   Veneux
 -   Mulsanne
 -   Diemoz
 
-**–** Célébration des 10 ans
+* Célébration des 10 ans
 
 -   Choix de la brique/panel à graver/sérigraphier pour devis à produire et préparation budget 2013
 -   Polos couleurs ou pas ?
 -   Logo spécial ou pas ?
 -   Autre ?
 
-**–** Choix pour l’assurance 2013  
-**–** Participation Stage FFMF ? - Qui ? - Prise en charge des Frais ?  
-**–** Point comptabilité  
-**–** Point commande
+* Choix pour l’assurance 2013
+* Participation Stage FFMF ? - Qui ? - Prise en charge des Frais ?
+* Point comptabilité
+* Point commande
 
 -   Bulk
 -   MF série 8
 -   MF série 9
 
-**–** Décisions hors réunion
+* Décisions hors réunion
 
 ## Expositions
 
-**–** Bourgoin-Jallieu le 27 janvier 2013,  
-**–** Pithiviers les 16 et 17 mars 2013,  
-**–** Étampes les 13 et 14 avril 2013.
+* Bourgoin-Jallieu le 27 janvier 2013,
+* Pithiviers les 16 et 17 mars 2013,
+* Étampes les 13 et 14 avril 2013.
 
 ## Briqu’expo
 

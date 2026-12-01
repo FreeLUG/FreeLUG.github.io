@@ -17,33 +17,35 @@ CR de la réunion du CA du 08 Mai 2019
 _Début de séance : 20h40_
 
 _Présents (9) :_  
-**–** Erik Amzallag  
-**–** Xavier Viallefont  
-**–** Sébastien Hamon  
-**–** Pierrick Francou  
-**–** Richard Lemeiter  
-**–** Jérome Teissier  
-**–** Philippe Zytka  
-**–** Alexis Philippot  
-**–** Xavier Claudel
+
+* Erik Amzallag
+* Xavier Viallefont
+* Sébastien Hamon
+* Pierrick Francou
+* Richard Lemeiter
+* Jérome Teissier
+* Philippe Zytka
+* Alexis Philippot
+* Xavier Claudel
 
 _Excusés (0) :_
 
 _Absents (3) :_  
-**–** Pierre Charles  
-**–** Pierre Laurenge  
-**–** Philippe Label
+
+* Pierre Charles
+* Pierre Laurenge
+* Philippe Label
 
 _Ordre du jour :_
 
-**–** Expositions  
-**–** Point Brick’Events  
-**–** LEGO Report BC Villeurbanne  
-**–** Responsable CoR Nord  
-**–** Point REF  
-**–** Affiches des expositions LEGO autres que RLUG  
-**–** Problème réception boîtes LEGO FR  
-**–** Point Adhérents
+* Expositions
+* Point Brick’Events
+* LEGO Report BC Villeurbanne
+* Responsable CoR Nord
+* Point REF
+* Affiches des expositions LEGO autres que RLUG
+* Problème réception boîtes LEGO FR
+* Point Adhérents
 
 ## Expositions
 

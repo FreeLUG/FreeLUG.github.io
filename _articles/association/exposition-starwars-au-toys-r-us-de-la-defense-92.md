@@ -21,26 +21,26 @@ Le 2 avril à partir de 00h01. Si vous souhaitez y venir en visiteur, il faut de
 
 ## Où
 
-**–** Toys’R’Us PARIS LA DEFENSE - Centre Commercial " Les Quatre Temps "
+* Toys’R’Us PARIS LA DEFENSE - Centre Commercial " Les Quatre Temps "
 
 ## Quoi
 
-**–** exposition de l’intégralité (ou presque) des sets StarWars(c)  
-**–** exposition de MOC StarWars(c)  
-**–** animation d’un atelier de construction pour les enfants  
-**–** construction d’un ISD par équipe (épreuve de temps).
+* exposition de l’intégralité (ou presque) des sets StarWars(c)
+* exposition de MOC StarWars(c)
+* animation d’un atelier de construction pour les enfants
+* construction d’un ISD par équipe (épreuve de temps).
 
 ## Qui
 
-**–** Francois AICHELBAUM  
-**–** Jean-louis BERGAMO  
-**–** Emmanuel BONNARD  
-**–** Pascal BRUGIER  
-**–** Gael FRAZIER  
-**–** Nicolas HUYARD  
-**–** Eric LETANG  
-**–** Didier MALON , accompagné de Raphaël et Xavier  
-**–** Gilles & Marie-Hélène MICHELETTI  
-**–** Ronan POIRIER
+* Francois AICHELBAUM
+* Jean-louis BERGAMO
+* Emmanuel BONNARD
+* Pascal BRUGIER
+* Gael FRAZIER
+* Nicolas HUYARD
+* Eric LETANG
+* Didier MALON , accompagné de Raphaël et Xavier
+* Gilles & Marie-Hélène MICHELETTI
+* Ronan POIRIER
 
 Quelques details supplémentaires sur le wiki de FreelUG : [http://wiki.ipsyn.net/tiki-index.ph...](http://wiki.ipsyn.net/tiki-index.php?page=Exposition+SW+au+TRU+la+defense)

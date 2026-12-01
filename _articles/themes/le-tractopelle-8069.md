@@ -23,12 +23,13 @@ Les dimensions des dents du godet avant jusqu’au bras replié, entre les stabi
 [![](/media/archive/2010/bc4d482e6d746905ca17d673.webp)](/media/archive/2010/original-06a9de07f9d327c3029e20d9.webp)
 
 Il possède comme on le voit sur la photo encart dans le coin en bas, 2 mouvements manuels qui sont le déploiement des stabilisateurs , et 5 mouvements mécaniques qui sont :  
-**–** Basculement du godet avec la rotation de la cheminée  
-**–** Lever/baisser du bras avec les 12t noirs sur les cotés des mini Linaire Actuator ( mLA )  
-**–** La direction des roues avant sur le centre du toit par le gyrophare (HOG)  
-**–** Rotation gauche/droite du bras par l’axe joiner noir horizontal sur le coin du garde-boue arrière gauche (dans le sens de marche)  
-**–** Montée/descente du bras par la 12t noire sur le toit à droite  
-**–** Lever/baisser de la flèche et le godet qui est associé au même mouvement , est actionné par la 12t noire sur le toit à gauche.
+
+* Basculement du godet avec la rotation de la cheminée
+* Lever/baisser du bras avec les 12t noirs sur les cotés des mini Linaire Actuator ( mLA )
+* La direction des roues avant sur le centre du toit par le gyrophare (HOG)
+* Rotation gauche/droite du bras par l’axe joiner noir horizontal sur le coin du garde-boue arrière gauche (dans le sens de marche)
+* Montée/descente du bras par la 12t noire sur le toit à droite
+* Lever/baisser de la flèche et le godet qui est associé au même mouvement , est actionné par la 12t noire sur le toit à gauche.
 
 Nous reviendrons plus en détail sur les fonctions du set au fil de la revue.
 
@@ -56,27 +57,28 @@ Bon maintenant, rentrons dans le vif du sujet, les mécaniques !
 
 [![](/media/archive/2010/b4ea9b63e1668803ffc4f13e.webp)](/media/archive/2010/original-b8b08be83c8f0191ebd7af88.webp)
 
-**–** La direction, qui part de la HOG, le gyrophare sur le toit, renvoi d’angle par knob/knob sous le siège du conducteur, et une 12t double bevel noir sur une crémaillère de 7t de long.
+* La direction, qui part de la HOG, le gyrophare sur le toit, renvoi d’angle par knob/knob sous le siège du conducteur, et une 12t double bevel noir sur une crémaillère de 7t de long.
 
 Le chargeur avant comporte deux mouvement :  
-**–** montée/descente du bras, se commande par des 12t double bevel noir, l’axe passe à travers deux cotés juste au niveaux des mLA, 20t simple bevel tan/12t simple bevel tan qui articulent les mLA.  
-**–** L’inclinaison du godet se fait par la cheminée sur le capot moteur, il actionne une VSF (vis sans fin)/24t dark gray/12t noir double bevel, qui actionne à son tour un jeu de bielle et biellette (dont la poutre studless de 5t dark bluish gray peut aussi faire office de pédale vue qu’elle sort dans la cabine au niveau des pieds du conducteur) pour retransmettre le mouvement par la poutre de 15t jaune qui est parallèle au bras pour arriver au godet.
+
+* montée/descente du bras, se commande par des 12t double bevel noir, l’axe passe à travers deux cotés juste au niveaux des mLA, 20t simple bevel tan/12t simple bevel tan qui articulent les mLA.
+* L’inclinaison du godet se fait par la cheminée sur le capot moteur, il actionne une VSF (vis sans fin)/24t dark gray/12t noir double bevel, qui actionne à son tour un jeu de bielle et biellette (dont la poutre studless de 5t dark bluish gray peut aussi faire office de pédale vue qu’elle sort dans la cabine au niveau des pieds du conducteur) pour retransmettre le mouvement par la poutre de 15t jaune qui est parallèle au bras pour arriver au godet.
 
 [![](/media/archive/2010/b167139c50a154b2a3bfab9a.webp)](/media/archive/2010/original-d3c683570fbf6abae4da41d7.webp)
 
 [![](/media/archive/2010/d704a31610861df0cd198aad.webp)](/media/archive/2010/original-0498b3e5dd430bca0d787036.webp)
 
-**–** Les deux stabilisateurs sont indépendants du reste, ils sont actionnés par des Technic pole reverser handle, qui verrouillent un jeu de biellette pour assurer l’irréversibilité du mouvement.
+* Les deux stabilisateurs sont indépendants du reste, ils sont actionnés par des Technic pole reverser handle, qui verrouillent un jeu de biellette pour assurer l’irréversibilité du mouvement.
 
 À noter que les pieds des stabilisateurs sont des nouvelles pièces, les mêmes que pour la mini grue 8067 en bout de flèche là où la corde passe.
 
-**–** Rotation du bras gauche/droite se fait par l’axe joiner noir placé à l’horizontal derrière le garde-boue arrière gauche (petit détail, TLG aurait du passer l’axe de part et d’autre de l’engin, pour augmenter encore la jouabilité du set). Celui-ci actionne une VSF/8t qui est prisonnière du châssis du bras rétro. À noter que la VSF est maintenue des deux cotés par la nouvelle pièce.
+* Rotation du bras gauche/droite se fait par l’axe joiner noir placé à l’horizontal derrière le garde-boue arrière gauche (petit détail, TLG aurait du passer l’axe de part et d’autre de l’engin, pour augmenter encore la jouabilité du set). Celui-ci actionne une VSF/8t qui est prisonnière du châssis du bras rétro. À noter que la VSF est maintenue des deux cotés par la nouvelle pièce.
 
 À l’opposé de la manette de rotation du bras qui est à gauche sur le garde-boue mais sur le toit du set à droite.
 
-**–** Montée/descente du bras, la manette 12t double bevel noir qui descend du toit dans le châssis pour arriver sur une 20t double bevel tan/12t noir/renvoie d’angle par 12t noir aussi, nous arrivons sur le cardan du bas qui assure la liaison du mouvement avec le châssis du bras, 12t simple bevel tan/20t simple bevel (roue folle dark bluish gray)/12t simple bevel tan du mLA inférieur.
+* Montée/descente du bras, la manette 12t double bevel noir qui descend du toit dans le châssis pour arriver sur une 20t double bevel tan/12t noir/renvoie d’angle par 12t noir aussi, nous arrivons sur le cardan du bas qui assure la liaison du mouvement avec le châssis du bras, 12t simple bevel tan/20t simple bevel (roue folle dark bluish gray)/12t simple bevel tan du mLA inférieur.
 
-**–** Lever/baisser de la flèche ainsi que du godet qui est associé. La manette est la 12t double bevel noir à gauche également sur le toit qui commande une mécanique identique juste au dessus de la précédente, le cardan est celui du haut et assure la liaison avec le mLA supérieur.
+* Lever/baisser de la flèche ainsi que du godet qui est associé. La manette est la 12t double bevel noir à gauche également sur le toit qui commande une mécanique identique juste au dessus de la précédente, le cardan est celui du haut et assure la liaison avec le mLA supérieur.
 
 [![](/media/archive/2010/3af2c2da7a7ef2edb0c49563.webp)](/media/archive/2010/original-e639241dc07aaccae51aefa2.webp)
 

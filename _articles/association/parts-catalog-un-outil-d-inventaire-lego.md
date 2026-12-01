@@ -18,7 +18,9 @@ Le but principal selon son auteur est la possibilité de comparer deux listes po
 ## Installation
 
 Parts Catalog est téléchargeable gratuitement à l’adresse suivante :  
-**–** [http://www.bong69.com/pages/software.php](http://www.bong69.com/pages/software.php)  
+
+* [http://www.bong69.com/pages/software.php](http://www.bong69.com/pages/software.php)
+
 C’est un logiciel en anglais pour Windows, développé par Bob Kojima. Attention, il vous faut une résolution d’au moins 1024x768. Cet article se base sur la version 0.0.46 de Parts Catalog.
 
 [![](/media/archive/2008/2dac525e0e87787dad887ecd.webp)](/media/archive/2008/original-a1c118833325c9e08dc6d6a4.webp)
@@ -30,8 +32,6 @@ Pour l’installer, pas grand chose à faire, il suffit d’extraire l’archive
 Par défaut, Parts Catalog ne vient pas avec les images des pièces. Vous pouvez toutefois en télécharger une bonne partie depuis les liens indiqués dans le readme.txt de Parts Catalog. Il faut alors les placer dans le répertoire "images" puis dans le sous-répertoire correspondant au type d’images (gif, jpg, png).
 
 ![](/media/archive/2008/6ee795228b535072533326de.webp)
-
-**–** 
 
 [![](/media/archive/2008/ef15412f8d972e6c8cf3c551.webp)](/media/archive/2008/original-e7fb1fd5e724b8bcf54db199.webp)
 
@@ -78,10 +78,11 @@ Pour retirer une pièce, cliquez sur "Delete".
 En cliquant sur "More", vous pouvez précisez quelques informations sur l’inventaire.
 
 Pensez à sauver régulièrement votre travail :) Parts Catalog propose quatre formats d’enregistrement :  
-**–** PRN : format texte avec syntaxe Peeron  
-**–** inv : format texte (les notes et informations complémentaires ne sont pas présentes)  
-**–** csv : format de données séparées par des virgules  
-**–** xls : format Excel (en ligne, les types de pièces, en colonne les couleur, le total en bas pour chaque couleur)
+
+* PRN : format texte avec syntaxe Peeron
+* inv : format texte (les notes et informations complémentaires ne sont pas présentes)
+* csv : format de données séparées par des virgules
+* xls : format Excel (en ligne, les types de pièces, en colonne les couleur, le total en bas pour chaque couleur)
 
 Le format le plus exhaustif est PRN, c’est celui proposé par défaut.
 

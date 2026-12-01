@@ -24,10 +24,11 @@ Le brave Lancelot accepte cette périlleuse quête et s’en va pourfendre le mo
 ## Réalisation du tas de pièces
 
 Il semble logique de posséder :  
-**–** un nombre de pièces dorées conséquent (dans mon exemple, il en faudra au minimum 69)  
-**–** des plates pour réaliser le support  
-**–** une pièce longue et fine pour remettre les pièces d’or qui auraient bougé pendant la réalisation, comme une flamme minifig par exemple.  
-**–** de l’adresse et de la patience ^^
+
+* un nombre de pièces dorées conséquent (dans mon exemple, il en faudra au minimum 69)
+* des plates pour réaliser le support
+* une pièce longue et fine pour remettre les pièces d’or qui auraient bougé pendant la réalisation, comme une flamme minifig par exemple.
+* de l’adresse et de la patience ^^
 
 Voici mon support :
 

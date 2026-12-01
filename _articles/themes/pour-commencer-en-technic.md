@@ -25,14 +25,15 @@ Ce mélange de couleur, qui s’ajoute aux monochromes noir et gris, est cependa
 ![](/media/archive/2006/58a1f5ee4480c86ddd735da6.webp)
 
 C’est un set d’initiation sympathique pour plusieurs raisons.  
-**–** Il est petit donc rapide à monter, chose qu’apprécie toujours les plus jeunes pour pouvoir jouer "immédiatement",  
-**–** la variété de pièces est grande en proportion de la taille de l’engin (121 pièces, 54 différentes), ce qui favorise la créativité,  
-**–** le modèle est fonctionnel (les roues entraînent une prise de force, entraînant elle-même un outil),  
-**–** le modèle alternatif (un "side-car") est tout aussi intéressant pour le jeu.
+
+* Il est petit donc rapide à monter, chose qu’apprécie toujours les plus jeunes pour pouvoir jouer "immédiatement",
+* la variété de pièces est grande en proportion de la taille de l’engin (121 pièces, 54 différentes), ce qui favorise la créativité,
+* le modèle est fonctionnel (les roues entraînent une prise de force, entraînant elle-même un outil),
+* le modèle alternatif (un "side-car") est tout aussi intéressant pour le jeu.
 
 ![](/media/archive/2006/a08900512d7036e5c176b967.webp)
 
-**–** les jeunes constructeurs plus avertis créeront facilement d’autres outils (des herses, des faucheuses, des remorques....) ou bien des modèles légèrement modifiés avec la collection de pièces de leur papa.
+* les jeunes constructeurs plus avertis créeront facilement d’autres outils (des herses, des faucheuses, des remorques....) ou bien des modèles légèrement modifiés avec la collection de pièces de leur papa.
 
 ![](/media/archive/2006/52d3ea0a50afb47f2684ca8c.webp)
 
@@ -42,8 +43,8 @@ C’est un set d’initiation sympathique pour plusieurs raisons.
 
 Quelques liens utiles :
 
-**–** [La notice de montage du tracteur](http://assets.lego.com/bigdownloads/buildinginstructions/4292380.pdf)  
-**–** [La notice de montage du side-car](http://assets.lego.com/bigdownloads/buildinginstructions/4292381.pdf)  
-**–** [Une galerie de photos](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=173930)  
-**–** [Le 8281 sur le site officiel de la société LEGO](http://shop.lego.com/product.asp?p=8281)  
-**–** [Initiez vous au Technic (en anglais)](http://www.lego.com/eng/create/technicdesignschool/)
+* [La notice de montage du tracteur](http://assets.lego.com/bigdownloads/buildinginstructions/4292380.pdf)
+* [La notice de montage du side-car](http://assets.lego.com/bigdownloads/buildinginstructions/4292381.pdf)
+* [Une galerie de photos](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=173930)
+* [Le 8281 sur le site officiel de la société LEGO](http://shop.lego.com/product.asp?p=8281)
+* [Initiez vous au Technic (en anglais)](http://www.lego.com/eng/create/technicdesignschool/)

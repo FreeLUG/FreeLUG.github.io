@@ -136,18 +136,18 @@ Classement :
 Jury enfants et adultes :  
 Exceptionnellement aucun membre du GFC n’a voté car on étaient tous participants donc le jury adhérents a été monté à 12 personnes et était composé de :
 
-**–** Julien S.  
-**–** Stéphane P.  
-**–** Jérôme V.  
-**–** Ève-Elise J.  
-**–** Duy Hai D.  
-**–** Sylvain J.  
-**–** Sébastien M.  
-**–** Stéphane M.  
-**–** Cyriac F.  
-**–** Laurent C.  
-**–** Nadége B.  
-**–** Nathan B.
+* Julien S.
+* Stéphane P.
+* Jérôme V.
+* Ève-Elise J.
+* Duy Hai D.
+* Sylvain J.
+* Sébastien M.
+* Stéphane M.
+* Cyriac F.
+* Laurent C.
+* Nadége B.
+* Nathan B.
 
 * * *
 
@@ -184,7 +184,8 @@ Edit du 14/05/2021 :
 
 C’est donc :  
 **\- A07 - Charles F. qui remporte le set SW Ref 75258 – Anakin’s Podracer – 20th Anniversary Edition  
-**–** A11 - Nicolas W. qui remporte le set Ref 60224 - City- Satellite Service Mission**
+
+* A11 - Nicolas W. qui remporte le set Ref 60224 - City- Satellite Service Mission**
 
 * * *
 

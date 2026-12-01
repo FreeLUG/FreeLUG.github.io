@@ -17,38 +17,41 @@ CR de la réunion du CA du 2 août 2017
 _Début de séance : 20h39_
 
 _Présents (7) :_  
-**–** Erik Amzallag  
-**–** Antoine Clément-Larosière  
-**–** Daniela Drost  
-**–** Sébastien Hamon  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Yannick Vignat
+
+* Erik Amzallag
+* Antoine Clément-Larosière
+* Daniela Drost
+* Sébastien Hamon
+* Pierre Laurenge
+* Richard Lemeiter
+* Yannick Vignat
 
 _Excusés (2) :_  
-**–** Jérôme Teissier  
-**–** Philippe Label
+
+* Jérôme Teissier
+* Philippe Label
 
 _Absents (3) :_  
-**–** Pierre Charles  
-**–** Pierrick Francou  
-**–** Xavier Viallefont
+
+* Pierre Charles
+* Pierrick Francou
+* Xavier Viallefont
 
 _Ordre du jour :_
 
-**–** Expos validées / à valider  
-**–** Point Briqu’Event
+* Expos validées / à valider
+* Point Briqu’Event
 
 -   BE Rhône Alpes
 -   BE Veneux
 -   BE Toulouse
 -   BC Villeurbanne
 
-**–** Bilan REF  
-**–** Nappes  
-**–** Goodies 2018  
-**–** Minifigs  
-**–** Point adhérents
+* Bilan REF
+* Nappes
+* Goodies 2018
+* Minifigs
+* Point adhérents
 
 ## Expositions
 
@@ -56,20 +59,20 @@ L’association FreeLUG a été invitée à participer à une exposition multith
 
 ## Point Briqu’Event
 
-**–** BE Rhône Alpes
+* BE Rhône Alpes
 
 Antoine nous informe d’une mise à jour du budget prévisionnel en lien avec la sécurité et les consultants. Le reste de l’organisation suit son cours. Un reporter du journal "Le Progrès" a interviewé Antoine pour faire la promotion de l’exposition.
 
-**–** BE Veneux
+* BE Veneux
 
 Daniela nous informe que le nombre d’exposants est pourvu. Un achat a été fait auprès de LEGO DK via les dotations et sera absorbé dans le budget.  
 Daniela nous présente également le tableau du budget prévisionnel.
 
-**–** BE Toulouse
+* BE Toulouse
 
 Aucune nouvelle depuis la réunion précédente, il semble que l’édition de la BE 2017 soit clairement compromise.
 
-**–** BC Villeurbanne
+* BC Villeurbanne
 
 Pierre L nous informe que le bilan est fini. Une discussion va voir lieu avec Fabrice sur la suite à donner à la Brique Convention.
 

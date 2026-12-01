@@ -17,41 +17,44 @@ CR de la réunion du CA du 7 Février 2011
 _Début de séance : 20h06_
 
 _Présents (9) :_  
-**–** Erik Amzallag  
-**–** Pierre Charles  
-**–** Pierrick Dauny  
-**–** Daniela Drost  
-**–** Nicolas Huyard  
-**–** Richard Lemeiter  
-**–** Jérôme Teissier  
-**–** Laurent Thevenard  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Pierre Charles
+* Pierrick Dauny
+* Daniela Drost
+* Nicolas Huyard
+* Richard Lemeiter
+* Jérôme Teissier
+* Laurent Thevenard
+* Xavier Viallefont
 
 _Excusés (1) :_  
-**–** Pierre Laurenge
+
+* Pierre Laurenge
 
 _Absents (1) :_  
-**–** Emmanuel Bonnard
+
+* Emmanuel Bonnard
 
 _Ordre du jour :_
 
-**–** Expositions
+* Expositions
 
 -   Animation à Malemort-sur-Corrèze (19)
 -   Animation à Saint-Michel-sur-Orge (91)
 
-**–** Proposition de réalisation de DVD  
-**–** Concours N°2 pour l’AG 2011  
-**–** Logo Carte de Membres  
-**–** Commande MF Série 3  
-**–** Point LUGBulk-2011  
-**–** Stock Brick Journal  
-**–** Fanabriques  
-**–** Préparation de l’AG 2011  
-**–** Un nom pour nos expositions  
-**–** Point sur l’exposition de Parigné l’Evêque  
-**–** Point Voyage à Billund  
-**–** Soutien à Legopirate
+* Proposition de réalisation de DVD
+* Concours N°2 pour l’AG 2011
+* Logo Carte de Membres
+* Commande MF Série 3
+* Point LUGBulk-2011
+* Stock Brick Journal
+* Fanabriques
+* Préparation de l’AG 2011
+* Un nom pour nos expositions
+* Point sur l’exposition de Parigné l’Evêque
+* Point Voyage à Billund
+* Soutien à Legopirate
 
 ## Expositions
 

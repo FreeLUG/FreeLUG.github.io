@@ -161,10 +161,10 @@ Cette exposition m’a également fais prendre conscience de la nécessité d’
 
 ## Galeries de photos
 
-**–** [Galerie de Gilles](/galeries/c645649869d88fe02293c175/)  
-**–** [Galerie d’Erik](/galeries/9744bb903cd41af32e54713f/)  
-**–** [Galerie de Didier](/galeries/97404738e4abf3b992157d9a/)  
-**–** [Galerie de Richard](/galeries/2223d5482551efb9fd95f314/)  
-**–** [Galerie d’Eric](/galeries/1374d98316b0ed5ad2be8fcf/)  
-**–** [Galerie de Daniela](/galeries/9463a717b68770342cd8d402/)  
-**–** [Galerie de Christophe](/galeries/69bd355beb428c660b22762a/)
+* [Galerie de Gilles](/galeries/c645649869d88fe02293c175/)
+* [Galerie d’Erik](/galeries/9744bb903cd41af32e54713f/)
+* [Galerie de Didier](/galeries/97404738e4abf3b992157d9a/)
+* [Galerie de Richard](/galeries/2223d5482551efb9fd95f314/)
+* [Galerie d’Eric](/galeries/1374d98316b0ed5ad2be8fcf/)
+* [Galerie de Daniela](/galeries/9463a717b68770342cd8d402/)
+* [Galerie de Christophe](/galeries/69bd355beb428c660b22762a/)

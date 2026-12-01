@@ -77,6 +77,6 @@ Kit Fisto et Pierrolego
 
 * * *
 
-**–** [Galerie JAC](/galeries/0a5a8fb106c9f0550151eb3f/)  
-**–** [Galerie Pierrolego](/galeries/6eb2a91de9cd4bae6a816d76/)  
-**–** [Galerie Kit Fisto](/galeries/8f7ee1e21e83f770942dc0df/)
+* [Galerie JAC](/galeries/0a5a8fb106c9f0550151eb3f/)
+* [Galerie Pierrolego](/galeries/6eb2a91de9cd4bae6a816d76/)
+* [Galerie Kit Fisto](/galeries/8f7ee1e21e83f770942dc0df/)

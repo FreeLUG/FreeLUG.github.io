@@ -15,7 +15,8 @@ CR de la réunion du CA du 1 décembre 2008
 ## Ordre du jour
 
 _Ordre du jour :_  
-**–** Validation d’expositions :
+
+* Validation d’expositions :
 
 -   Pithiviers Loisirs Passions
 -   Exposition de modélisme ferroviaire à Goussainville
@@ -26,39 +27,43 @@ _Ordre du jour :_
 -   Japan Expo 2009
 -   Position vis à vis de Ceyrat avec participation conjointe de Festi’briques et BaB
 
-**–** Opération badges  
-**–** Vente minifig  
-**–** Plaquettes FreeLUG
+* Opération badges
+* Vente minifig
+* Plaquettes FreeLUG
 
 _Présents (10) :_  
-**–** Erik Amzallag  
-**–** Jean-Louis Bergamo  
-**–** Emmanuel Bonnard  
-**–** Pierre Charles  
-**–** Gaël Frazier  
-**–** Richard Lemeiter  
-**–** Marc Schickelé  
-**–** Jérôme Teissier  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Jean-Louis Bergamo
+* Emmanuel Bonnard
+* Pierre Charles
+* Gaël Frazier
+* Richard Lemeiter
+* Marc Schickelé
+* Jérôme Teissier
+* Xavier Viallefont
 
 _Excusés (2) :_  
-**–** Pascal Brugier  
-**–** Didier Malon
+
+* Pascal Brugier
+* Didier Malon
 
 _Absent (1) :_  
-**–** Nicolas Huyard
+
+* Nicolas Huyard
 
 _Début de la séance : 20h05_
 
 La séance débute avec la présence de Philippe Chatin qui a demandé à pouvoir s’exprimer et expliquer ses propositions suite aux débats sur la liste de discussion adhérente :  
-**–** _sanction contre un adhérent dénigrant en permanence l’action du CA et de l’association_. Réponse du CA : le CA a déjà statué sur ce sujet et communiquera par email la dessus  
-**–** _que toute mise en cause du CA, d’un membre ou du fonctionnement de l’association fasse d’abord l’objet d’un message aux concernés avant publication sur la liste ou qu’il soit créée une liste dédiée à ces débats afin de rendre à la liste de discussion adhérente sa place de lieu de discussion et d’échange._ Réponse du CA : nous avons commencé à en discuter et avons plusieurs pistes :
+
+* _sanction contre un adhérent dénigrant en permanence l’action du CA et de l’association_. Réponse du CA : le CA a déjà statué sur ce sujet et communiquera par email la dessus
+* _que toute mise en cause du CA, d’un membre ou du fonctionnement de l’association fasse d’abord l’objet d’un message aux concernés avant publication sur la liste ou qu’il soit créée une liste dédiée à ces débats afin de rendre à la liste de discussion adhérente sa place de lieu de discussion et d’échange._ Réponse du CA : nous avons commencé à en discuter et avons plusieurs pistes :
 
 -   Limiter voire proscrire les débats sur la liste
 -   Déporter les sujets à polémique sur le wiki, avec création de groupes de travail pour les intéressés, le wiki permettant de consigner les idées et de proposer au final un travail achevé. Une nouvelle version du wiki en français est envisageable.
 -   Réintroduire un outil de vote en ligne, ce qui permettrait de statuer plus rapidement sur certains sujets.
 
-**–** _que toute question posée à l’AG soit défendue par son auteur sur place ou fasse l’objet d’une représentation par un membre, afin d’éviter des débats dans le vide et une perte de temps_. Nous allons réfléchir sur ce point et voir comment il peut être mis en oeuvre.
+* _que toute question posée à l’AG soit défendue par son auteur sur place ou fasse l’objet d’une représentation par un membre, afin d’éviter des débats dans le vide et une perte de temps_. Nous allons réfléchir sur ce point et voir comment il peut être mis en oeuvre.
 
 _Fin de l’intervention de Philippe : 20h43_
 

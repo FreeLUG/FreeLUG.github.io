@@ -17,28 +17,31 @@ CR de la réunion du CA du 02 Décembre 2015
 _Début de séance : 20h45_
 
 _Présents (8) :_  
-**–** Erik Amzallag  
-**–** Daniela Drost  
-**–** Sébastien Hamon  
-**–** Philippe Label  
-**–** Pierre Laurenge  
-**–** Jérôme Teissier  
-**–** Xavier Viallefont  
-**–** Yannick Vignat
+
+* Erik Amzallag
+* Daniela Drost
+* Sébastien Hamon
+* Philippe Label
+* Pierre Laurenge
+* Jérôme Teissier
+* Xavier Viallefont
+* Yannick Vignat
 
 _Excusés (2) :_  
-**–** Richard Lemeiter  
-**–** Pierre Charles
+
+* Richard Lemeiter
+* Pierre Charles
 
 _Absents (1) :_  
-**–** Lucie Vigreux
+
+* Lucie Vigreux
 
 _Ordre du jour :_
 
-**–** Expositions  
-**–** Histoires en Briques  
-**–** Exposition de Versailles  
-**–** Briqu’Events
+* Expositions
+* Histoires en Briques
+* Exposition de Versailles
+* Briqu’Events
 
 -   BE LVDB
 -   BC Villeurbanne
@@ -47,14 +50,14 @@ _Ordre du jour :_
 -   BE Veneux
 -   BE Lille
 
-**–** Avant-première des nouveaux sets  
-**–** Utilisation des vracs issus des Events support  
-**–** Utilisation du rabe des bulks 2015 et précédents  
-**–** Assurance FreeLUG  
-**–** FAA lot du concours annuel  
-**–** Point adhérents  
-**–** Point comptabilité  
-**–** CoR Massif-Central
+* Avant-première des nouveaux sets
+* Utilisation des vracs issus des Events support
+* Utilisation du rabe des bulks 2015 et précédents
+* Assurance FreeLUG
+* FAA lot du concours annuel
+* Point adhérents
+* Point comptabilité
+* CoR Massif-Central
 
 ## Expositions
 

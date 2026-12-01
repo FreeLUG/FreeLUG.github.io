@@ -97,17 +97,17 @@ Un second problème provient de la présence des pistons sur les côtés. Les pi
 
 Le problème peux se résoudre de multiples façons en fonction des configurations.
 
-**–** La société LEGO pour son Emerald Night a choisi de simplement déplacer le problème en décalant les pistons vers le haut et en réduisant celui-ci à sa plus simple expression.
+* La société LEGO pour son Emerald Night a choisi de simplement déplacer le problème en décalant les pistons vers le haut et en réduisant celui-ci à sa plus simple expression.
 
-**–** Nous pouvons aussi choisir d’utiliser des "micro"-roues plutôt que les petites roues classiques. Moins encombrantes, le bissel passe les pistons.
+* Nous pouvons aussi choisir d’utiliser des "micro"-roues plutôt que les petites roues classiques. Moins encombrantes, le bissel passe les pistons.
 
 ![](/media/archive/2013/3884d438404ff6676fc8e7e3.webp)
 
-**–** On peut aussi imaginer d’éclater le bissel, l’essieu le plus proche des roues motrices devenant fixe, l’autre devenant un bissel à essieu simple devant les pistons.
+* On peut aussi imaginer d’éclater le bissel, l’essieu le plus proche des roues motrices devenant fixe, l’autre devenant un bissel à essieu simple devant les pistons.
 
-**–** Il est aussi imaginable d’utiliser des petites roues sans boudin et de créer des bissels fixes, non articulés, au sacrifice du réalisme (mais voit-on dans la réalité des bissels se tordre de façon aussi extrême que sur les courbes LEGO ?).
+* Il est aussi imaginable d’utiliser des petites roues sans boudin et de créer des bissels fixes, non articulés, au sacrifice du réalisme (mais voit-on dans la réalité des bissels se tordre de façon aussi extrême que sur les courbes LEGO ?).
 
-**–** Enfin, il n’est pas interdit d’élargir le gabarit de la locomotive pour donner plus de place aux mouvements du bissel. Cela permet de gagner en outre en réalisme, en perdant toutefois en compatibilité vis-à-vis des réseaux d’exposition.
+* Enfin, il n’est pas interdit d’élargir le gabarit de la locomotive pour donner plus de place aux mouvements du bissel. Cela permet de gagner en outre en réalisme, en perdant toutefois en compatibilité vis-à-vis des réseaux d’exposition.
 
 ## Motorisation
 
@@ -117,13 +117,13 @@ Bien qu’il soit possible de le faire avec des éléments pneumatiques, en LEGO
 
 Il existe deux type de moteurs :
 
-**–** les moteurs dédié aux trains (PFS, 9V)
+* les moteurs dédié aux trains (PFS, 9V)
 
 ![](/media/archive/2013/c32d0b9d4a32bdef95619991.webp)
 
 ![](/media/archive/2013/a57f0ab00b46a2acd348ad69.gif)
 
-**–** et les moteurs PFS Technic comme le XL.
+* et les moteurs PFS Technic comme le XL.
 
 ![](/media/archive/2013/1991d7c5f14f833b1189d0ef.webp)
 
@@ -168,11 +168,12 @@ Cet article est très largement inspiré par les articles parus dans le e-magazi
 Pour finir cet exposé, quelques liens présentant des exemples concrets.
 
 Les galeries de :  
-**–** [Anthony Sava](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=174415)  
-**–** [Benn Coifman](http://www.brickshelf.com/cgi-bin/gallery.cgi?m=zephyr1934)  
-**–** [Cale Leiphart](http://www.flickr.com/photos/steampoweredbricks/)  
-**–** [Carl Greatrix](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=309654)  
-**–** [Steve Barile](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=349239)  
-**–** et n’oublions pas la [141R](http://www.flickr.com/photos/48442477@N04/sets/72157624091535607/) de Richard Lemeiter qui malgré (ou grâce) à son embonpoint est tout simplement superbe.
+
+* [Anthony Sava](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=174415)
+* [Benn Coifman](http://www.brickshelf.com/cgi-bin/gallery.cgi?m=zephyr1934)
+* [Cale Leiphart](http://www.flickr.com/photos/steampoweredbricks/)
+* [Carl Greatrix](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=309654)
+* [Steve Barile](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=349239)
+* et n’oublions pas la [141R](http://www.flickr.com/photos/48442477@N04/sets/72157624091535607/) de Richard Lemeiter qui malgré (ou grâce) à son embonpoint est tout simplement superbe.
 
 [^1]: Les roues rouges sont courantes à l’est - Allemagne, Russie, Chine - alors que le noir prédomine à l’ouest - France, USA...

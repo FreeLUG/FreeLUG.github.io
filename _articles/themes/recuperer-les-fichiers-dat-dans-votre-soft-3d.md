@@ -18,9 +18,9 @@ afin de pouvoir intégrer un objet ou un set complet dans le plus de programmes 
 
 Les formats 3D sont nombreux mais quelques uns, les plus vieux d’ailleurs sont reconnus par la majeure partie des softs 3D, on les considèrent un peu comme des formats standards malgrè qu’ils restent des formats propriétaires.
 
-**–** DXF : autodesk  
-**–** 3DS : autodesk  
-**–** OBJ : Wavefront
+* DXF : autodesk
+* 3DS : autodesk
+* OBJ : Wavefront
 
 Ici je donne volontairement que les trois plus connus, il y en a bien d’autres qui auraient leurs droits de citer comme le WRL (VRML) mais bon c’est un choix...
 

@@ -31,21 +31,22 @@ Nous sommes partis le jeudi matin avec une voiture et un fourgon (quasi vide à 
 Le lendemain, découverte du hall d’exposition : deux grands bâtiments accolés l’un à l’autre où il n’y aura que du LEGO... que du bonheur. Mais lors de la présentation des exposants, petit couac, ils avaient compris qu’il n’y avait qu’un exposant et non 10 mais ça c’est vite arrangé grâce à Daniela.
 
 Nous avons présenté quatre dioramas :  
-**–** Pierre avec son immeuble et les Avengers
+
+* Pierre avec son immeuble et les Avengers
 
 [![](/media/archive/2013/5d3e4fdbdd2792ef1b1be62f.webp)](/media/archive/2013/original-c436cbd8eef9a3125c5bb9e8.webp)
 
 **Immeuble et les Avengers**
 
-**–** Manu avec la maison hantée
+* Manu avec la maison hantée
 
 [![](/media/archive/2013/f02cd692e832e3df5fb97550.jpg)](/media/archive/2013/original-29cd1e07af022b20e03be950.webp)
 
 **la maison hantée**
 
-**–** JLB avec sa base hoth
+* JLB avec sa base hoth
 
-**–** Et nous les autres un diorama collectif représentant la France des années 60
+* Et nous les autres un diorama collectif représentant la France des années 60
 
 [![](/media/archive/2013/5ea0873d1806b9d28f724075.webp)](/media/archive/2013/original-b361a6790817b40c8df664c1.webp)
 
@@ -107,6 +108,6 @@ manque Daniela, Samuel et Denis parti dans les briques ou les mocs...
 
 ## Galerie photos
 
-**–** [Photos d’Eric](/galeries/3ceeb5330dcbfab50931193f/)  
-**–** [Photos de Sébastien](/galeries/12d1f3fe6486495d72f833bd/)  
-**–** [Photos d’Erik](/galeries/7e2768c42f7a7d945f215de0/)
+* [Photos d’Eric](/galeries/3ceeb5330dcbfab50931193f/)
+* [Photos de Sébastien](/galeries/12d1f3fe6486495d72f833bd/)
+* [Photos d’Erik](/galeries/7e2768c42f7a7d945f215de0/)

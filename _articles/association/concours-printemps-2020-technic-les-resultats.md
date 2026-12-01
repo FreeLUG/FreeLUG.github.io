@@ -57,15 +57,16 @@ Merci à toutes et tous et à bientôt pour un nouveau concours !
 * * *
 
 Composition du jury :  
-**–** BORELLY Xavier  
-**–** CHARLES Pierre (GFC)  
-**–** LEJUS Rémi (GFC)  
-**–** LEPETIT Lydie (GFC)  
-**–** MAGAUD Sébastien  
-**–** MOULARD Marie-Laure  
-**–** TARENTO Loïc (GFC)  
-**–** VANNIER Jérôme  
-**–** WEINGAERTNER Mathieu (GFC)
+
+* BORELLY Xavier
+* CHARLES Pierre (GFC)
+* LEJUS Rémi (GFC)
+* LEPETIT Lydie (GFC)
+* MAGAUD Sébastien
+* MOULARD Marie-Laure
+* TARENTO Loïc (GFC)
+* VANNIER Jérôme
+* WEINGAERTNER Mathieu (GFC)
 
 Classement :
 

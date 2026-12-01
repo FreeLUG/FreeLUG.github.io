@@ -88,5 +88,6 @@ Piètre qualité due au mauvais éclairage de mon atelier, en plus de la lenteur
 Voilà qui est fait, j’espère que ce tutoriel vous aura appris et donné envie d’essayer à votre tour, et donc n’hésitez pas à partager vos commentaires si vous voyez des perspectives d’amélioration ou des critiques à formuler. Le plus important pour moi restant de concilier les LEGO Technic avec les System, de façon à enrichir et à animer toujours davantage les constructions harmonieuses et colorées de nos univers de briques.
 
 Lien des vidéos si l’intégration ne s’affiche pas sur votre navigateur :  
-**–** [http://www.youtube.com/watch?v=bA0g...](http://www.youtube.com/watch?v=bA0gXISnxoI&feature=related)  
-**–** [http://www.youtube.com/watch?v=VDw6...](http://www.youtube.com/watch?v=VDw688Gkf38&NR=1)
+
+* [http://www.youtube.com/watch?v=bA0g...](http://www.youtube.com/watch?v=bA0gXISnxoI&feature=related)
+* [http://www.youtube.com/watch?v=VDw6...](http://www.youtube.com/watch?v=VDw688Gkf38&NR=1)

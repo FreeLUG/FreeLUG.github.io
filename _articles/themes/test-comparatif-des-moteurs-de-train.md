@@ -32,7 +32,7 @@ La photo ci-dessus montre le train avec son équipement de mesure.
 
 ## Test à trois voitures
 
-[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/test1.zip "Zip - 147.8 kio")
+[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](/media/archive/documents/943ebacf9899022942d07f86.zip "Zip - 147.8 kio")
 
 **Feuille Excel du test 3 voitures**
 
@@ -72,7 +72,7 @@ La variation de vitesse est de
 
 ## Test à cinq voitures
 
-[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/test2.zip "Zip - 197.1 kio")
+[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](/media/archive/documents/c5fd5dd07217f3176efcff5e.zip "Zip - 197.1 kio")
 
 **Feuille Excel du test 5 voitures**
 

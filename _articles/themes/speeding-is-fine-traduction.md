@@ -85,7 +85,7 @@ Maintenant, vous avez juste à faire rouler vos trains. Un ordinateur avec son l
 
 .... la ligne à grande vitesse est un must lors d’événements et est très bien apprécié à la fois par AFOLs de train et les visiteurs.
 
-**–** /-/-/-/
+* /-/-/-/
 
 Pour en voir plus :
 

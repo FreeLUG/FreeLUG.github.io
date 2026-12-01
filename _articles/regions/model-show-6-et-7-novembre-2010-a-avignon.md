@@ -19,12 +19,14 @@ Le salon est multithème et accueille bon nombre d’exposants, ce qui en fait s
 Cette année, la préférence va un peu plus aux jeux de construction, comme les LEGO bien sûr, mais aussi le Meccano, qui nous suivent souvent sur les expositions.
 
 Pour participer, pas besoin de construire forcément un élément de décor de train, une maquette simple suffit. Donc, n’hésitez pas à vous inscrire sur la page wiki si l’aventure vous tente, avant le 17 octobre.  
-**–** [Inscription](http://wiki.ipsyn.net/tiki-index.php?page=MODEL+SHOW+Avignon)
+
+* [Inscription](http://wiki.ipsyn.net/tiki-index.php?page=MODEL+SHOW+Avignon)
 
 Une bourse d’échange sera aussi sur place pour les deux jours.  
-**–** Ouverture de **10h** à **18h** les deux jours.  
-**–** Prix d’entrée **7** Euros, **5** Euros pour les 6/12 ans.  
-**–** Des invitations à tarif réduit (4 Euros) sont possibles. Il faut prévenir suffisamment à l’avance.
+
+* Ouverture de **10h** à **18h** les deux jours.
+* Prix d’entrée **7** Euros, **5** Euros pour les 6/12 ans.
+* Des invitations à tarif réduit (4 Euros) sont possibles. Il faut prévenir suffisamment à l’avance.
 
 Il est possible d’installer dès le vendredi de 10h à 19h. Le rangement se fera le dimanche soir à partir de 18h30.
 

@@ -17,34 +17,36 @@ CR de la réunion de CA du 14 décembre 2016
 _Début de séance : 20h45_
 
 _Présents (10) :_  
-**–** Erik Amzallag  
-**–** Pierre Charles  
-**–** Antoine Clément-Larosière  
-**–** Daniela Drost  
-**–** Arnaud Gindre  
-**–** Sébastien Hamon  
-**–** Philippe Label  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Pierre Charles
+* Antoine Clément-Larosière
+* Daniela Drost
+* Arnaud Gindre
+* Sébastien Hamon
+* Philippe Label
+* Pierre Laurenge
+* Richard Lemeiter
+* Xavier Viallefont
 
 _Excusés (2) :_  
-**–** Jérôme Teissier  
-**–** Yannick Vignat
+
+* Jérôme Teissier
+* Yannick Vignat
 
 _Absents (0) :_
 
 _Ordre du jour :_
 
-**–** Expositions  
-**–** Œuvre de HeB  
-**–** Point Briqu’Events, Nom de Domaine  
-**–** Planning Events 2017  
-**–** Point FAA  
-**–** REF 2017  
-**–** Préparation AG  
-**–** Nappes et tour de cou  
-**–** Point compta, adhérents
+* Expositions
+* Œuvre de HeB
+* Point Briqu’Events, Nom de Domaine
+* Planning Events 2017
+* Point FAA
+* REF 2017
+* Préparation AG
+* Nappes et tour de cou
+* Point compta, adhérents
 
 ## Expositions
 
@@ -74,10 +76,11 @@ Les noms de domaine ont bien été enregistrés pour l’année 2017.
 ## Planning Events 2017
 
 Voici la liste pour 2017 des Events FreeLUG :  
-**–** Briqu’Convention Villeurbanne le 8 et 9 Avril 2017  
-**–** BE Montdidier 20/21 ou 27/28 Mai 2017  
-**–** BE Rhône-Alpes 2 et 3 Septembre 2017  
-**–** BE Veneux-Les-Sablons (3ème week-end de Septembre 2017)
+
+* Briqu’Convention Villeurbanne le 8 et 9 Avril 2017
+* BE Montdidier 20/21 ou 27/28 Mai 2017
+* BE Rhône-Alpes 2 et 3 Septembre 2017
+* BE Veneux-Les-Sablons (3ème week-end de Septembre 2017)
 
 ## Point FAA
 

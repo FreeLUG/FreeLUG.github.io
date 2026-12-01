@@ -17,33 +17,36 @@ CR de la réunion du CA des 4 et 7 février 2013
 _Début de séance le 4 février à 20h40_
 
 _Présents (9) :_  
-**–** Erik Amzallag  
-**–** Pierre Charles  
-**–** Daniela Drost  
-**–** Philippe Label  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Jérémy Roblin  
-**–** Jérôme Teissier  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Pierre Charles
+* Daniela Drost
+* Philippe Label
+* Pierre Laurenge
+* Richard Lemeiter
+* Jérémy Roblin
+* Jérôme Teissier
+* Xavier Viallefont
 
 _Excusé (1) :_  
-**–** Sébastien Hamon
+
+* Sébastien Hamon
 
 _Absent (2) :_  
-**–** Emmanuel Bonnard  
-**–** Jean-Claude Petit
+
+* Emmanuel Bonnard
+* Jean-Claude Petit
 
 _Ordre du jour :_
 
-**–** Expositions et évènements validés  
-**–** Briqu’Expos
+* Expositions et évènements validés
+* Briqu’Expos
 
 -   Mulsanne
 -   Diemoz
 -   Veneux-les-Sablons
 
-**–** Préparation AG
+* Préparation AG
 
 -   Appel à candidature au CA
 -   Concours : organisation et lots
@@ -52,8 +55,8 @@ _Ordre du jour :_
 -   Planning du week-end
 -   Autre
 
-**–** Exposition de Talence "Fan de Brique LEGO"  
-**–** Salon de St-Berthevin
+* Exposition de Talence "Fan de Brique LEGO"
+* Salon de St-Berthevin
 
 ## Expositions et évènements validés
 
@@ -115,29 +118,32 @@ _Suspension : 22h11_
 _Reprise le 7 Février à 21h00_
 
 _Présents (9) :_  
-**–** Erik Amzallag  
-**–** Pierre Charles  
-**–** Daniela Drost  
-**–** Sébastien Hamon  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Jérémy Roblin  
-**–** Jérôme Teissier  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Pierre Charles
+* Daniela Drost
+* Sébastien Hamon
+* Pierre Laurenge
+* Richard Lemeiter
+* Jérémy Roblin
+* Jérôme Teissier
+* Xavier Viallefont
 
 _Excusé (1) :_  
-**–** Jean-Claude Petit
+
+* Jean-Claude Petit
 
 _Absents (2) :_  
-**–** Philippe Label  
-**–** Emmanuel Bonnard
+
+* Philippe Label
+* Emmanuel Bonnard
 
 _Points restants :_
 
-**–** Proposition de Comité régional (CoR)  
-**–** Budget pour expo Geekopolis (préparation vitrine Micro Show)  
-**–** Politique de prêt du matériel FreeLUG pour des expositions autre que Briqu’Expo  
-**–** Commandes groupées
+* Proposition de Comité régional (CoR)
+* Budget pour expo Geekopolis (préparation vitrine Micro Show)
+* Politique de prêt du matériel FreeLUG pour des expositions autre que Briqu’Expo
+* Commandes groupées
 
 -   MFs
 -   Boites
@@ -145,8 +151,8 @@ _Points restants :_
 -   Stock "pièces en vrac"
 -   Spécial "10 ans"
 
-**–** Point comptabilité  
-**–** Retour sur formation FFMF
+* Point comptabilité
+* Retour sur formation FFMF
 
 ## Proposition de Comité régional (COR)
 

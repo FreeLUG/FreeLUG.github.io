@@ -17,33 +17,38 @@ CR de la réunion du CA du 7 septembre 2009
 _Début de séance : 20h04_
 
 _Présents (6) :_  
-**–** Erik Amzallag  
-**–** Emmanuel Bonnard  
-**–** Pierrick Dauny  
-**–** Marc Schickelé  
-**–** Jérôme Teissier  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Emmanuel Bonnard
+* Pierrick Dauny
+* Marc Schickelé
+* Jérôme Teissier
+* Xavier Viallefont
 
 _Excusés (2) :_  
-**–** Pierre Charles  
-**–** Gaël Frazier
+
+* Pierre Charles
+* Gaël Frazier
 
 _Absents (4) :_  
-**–** Jean-Louis Bergamo  
-**–** Nicolas Huyard  
-**–** Didier Malon  
-**–** Richard Lemeiter
+
+* Jean-Louis Bergamo
+* Nicolas Huyard
+* Didier Malon
+* Richard Lemeiter
 
 _Ordre du jour :_  
-**–** Points hors réunion  
-**–** Point sur l’envoi des briques/badges  
-**–** Point trésorie  
-**–** point LUGBULK
+
+* Points hors réunion
+* Point sur l’envoi des briques/badges
+* Point trésorie
+* point LUGBULK
 
 ## Résumé des points abordés le 3 août
 
 _Présents :_  
-**–** Erik Amzallag, Pierre Charles, Pierrick Dauny, Richard Lemeiter
+
+* Erik Amzallag, Pierre Charles, Pierrick Dauny, Richard Lemeiter
 
 **Demande de prêt de nappes pour Cholet**
 
@@ -51,11 +56,15 @@ Jean-Claude Petit fait une demande de prêt pour les nappes pour l’exposition 
 
 **Validation de participation hors réunion**
 
-**–** _Forum des associations à Saint-Martin des Champs_  
+* _Forum des associations à Saint-Martin des Champs_
+
 21 septembre, par Jean-Marc  
-**–** _stand LEGO à Roscoff dans le cadre de la journée du Patrimoine_  
+
+* _stand LEGO à Roscoff dans le cadre de la journée du Patrimoine_
+
 , par Jean-Marc  
-**–** _Salon de la maquette à Saint-Lô_ 3 et 4 octobre 2009, par Jean-Marc
+
+* _Salon de la maquette à Saint-Lô_ 3 et 4 octobre 2009, par Jean-Marc
 
 **Participation au Festival du train en Rouergue**
 
@@ -63,7 +72,7 @@ FreeLUG est invitée pour la seconde fois à participer au Festival du train en 
 
 **Points trésorie**
 
-**–** vente d’une partie du lot PaB à 1001bricks.
+* vente d’une partie du lot PaB à 1001bricks.
 
 ## Point sur l’envoi des briques/badges
 

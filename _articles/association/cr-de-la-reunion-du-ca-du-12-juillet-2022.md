@@ -15,20 +15,22 @@ CR de la réunion du CA du 12 juillet 2022
 _Début de séance : 20h45_
 
 **Présents (10) :**  
-**–** Erik Amzallag  
-**–** Chrystelle Aubin-Maquet  
-**–** Olivier Barbier  
-**–** Emmanuel Bonnard  
-**–** François Disdier  
-**–** Florent Dumenil  
-**–** Jean-Jacques Favot  
-**–** Sébastien Hamon  
-**–** Didier Malon  
-**–** Stéphane Paradot
+
+* Erik Amzallag
+* Chrystelle Aubin-Maquet
+* Olivier Barbier
+* Emmanuel Bonnard
+* François Disdier
+* Florent Dumenil
+* Jean-Jacques Favot
+* Sébastien Hamon
+* Didier Malon
+* Stéphane Paradot
 
 **Excusés (2) :**  
-**–** Pierre Charles  
-**–** Richard Lemeiter
+
+* Pierre Charles
+* Richard Lemeiter
 
 **Ordre du jour :**
 

@@ -28,42 +28,48 @@ Chaque sujet a été étudié par un groupe de travail de cinq personnes, puis l
 _Début de séance : samedi 28 juillet, 15h_
 
 _Présents (10) :_  
-**–** Erik Amzallag  
-**–** Pierre Charles  
-**–** Sébastien Hamon  
-**–** Daniela Drost  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Jérémy Roblin  
-**–** Philippe Label  
-**–** Xavier Viallefont  
-**–** Jean-Claude Petit
+
+* Erik Amzallag
+* Pierre Charles
+* Sébastien Hamon
+* Daniela Drost
+* Pierre Laurenge
+* Richard Lemeiter
+* Jérémy Roblin
+* Philippe Label
+* Xavier Viallefont
+* Jean-Claude Petit
 
 _Excusés (2) :_  
-**–** Emmanuel Bonnard  
-**–** Jérôme Teissier
+
+* Emmanuel Bonnard
+* Jérôme Teissier
 
 _Ordre du jour :_
 
 _Fonctionnement de l’association :_  
-**–** Siège de l’association  
-**–** Membres d’honneur  
-**–** Comités régionaux  
-**–** Mode de fonctionnement pour répondre aux demandes faites au CA
+
+* Siège de l’association
+* Membres d’honneur
+* Comités régionaux
+* Mode de fonctionnement pour répondre aux demandes faites au CA
 
 _Sujets concernant les rencontres / expositions :_  
-**–** Charte Briqu’Expo  
-**–** Anniversaire 10 ans de FreeLUG  
-**–** REF 2013
+
+* Charte Briqu’Expo
+* Anniversaire 10 ans de FreeLUG
+* REF 2013
 
 _Sujets concernant les commandes :_  
-**–** Choix des boites à commander en commande groupée  
-**–** Choix des pièces à commander en lugbulk  
-**–** Conditions d’accès au lugbulk
+
+* Choix des boites à commander en commande groupée
+* Choix des pièces à commander en lugbulk
+* Conditions d’accès au lugbulk
 
 _Sujets sur les autres activités de l’association :_  
-**–** Gestion du prêt du matériel  
-**–** Dynamique des concours
+
+* Gestion du prêt du matériel
+* Dynamique des concours
 
 ## Siège de l’association
 
@@ -119,10 +125,11 @@ Pour coupler l’anniversaire avec la Rencontre Estivale FreeLUG, nous souhaiton
 
 Chaque année nous proposons une commande groupée en direct auprès de LEGO France ; cela nous fait bénéficier des prix revendeur soit environ 30% de réduction.  
 Chaque année, le choix des boites proposées à la commande n’est pas évidement, et nous devons prendre en compte plusieurs critères :  
-**–** limiter les références différentes (plus il y a de références, plus il y a d’organisation à gérer pour le dispatch, réception...)  
-**–** faire attention au colisage (pour ne pas avoir trop de reste de boites sur les bras)  
-**–** satisfaire l’ensemble des adhérents, donc choisir des sets dans chacune des gammes.  
-**–** couvrir une large fourchette de prix.
+
+* limiter les références différentes (plus il y a de références, plus il y a d’organisation à gérer pour le dispatch, réception...)
+* faire attention au colisage (pour ne pas avoir trop de reste de boites sur les bras)
+* satisfaire l’ensemble des adhérents, donc choisir des sets dans chacune des gammes.
+* couvrir une large fourchette de prix.
 
 Un adhérent s’est fait connaitre auprès du CA pour aider au prochain choix de boites. Dès réception du catalogue 2013, les responsables des commandes groupées prendront contact avec cet adhérent pour le faire participer.
 
@@ -145,8 +152,9 @@ Jean-Claude, responsable du suivi du matériel, remonte les difficultés auxquel
 Aujourd’hui, le matériel est principalement composé de plaques de base, de nappes ignifugées catégorie M1, d’éléments de PLV, de vitrines, d’une sculpture StarWars... (voir les diapositives de l’AG pour plus de détails).
 
 Il y a deux problématiques :  
-**–** savoir où se trouve le matériel associatif à tout instant ;  
-**–** assurer le suivi des demandes de prêt.
+
+* savoir où se trouve le matériel associatif à tout instant ;
+* assurer le suivi des demandes de prêt.
 
 Un outil de réservation va être proposé à l’essai pour voir si cela peut aider au suivi.
 

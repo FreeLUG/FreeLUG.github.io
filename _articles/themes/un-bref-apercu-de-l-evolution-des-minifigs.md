@@ -94,7 +94,7 @@ Aujourd’hui, en [2005](http://guide.lugnet.com/set/7256), apparaissent des min
 
 Avertissement : Je sais que cet article n’est pas exhaustif. J’ai complètement omis les sujets torses imprimés contre stickers, tenons de tête pleins ou évidés, modifications des moules de torses, évolutions des impressions (têtes, torses mais aussi jambes, faces arrières et bras), les minifigs promotionnelles, les figurines non minifigs (droïds de combats, martiens, Jack Stone, etc.), ainsi que la grande variété de visages spécifiques, d’outils, de chapeaux, etc. De nombreuses sources d’informations sur les minifigs existent , parmi lesquelles :
 
-**–** [Minimundo](http://www.minimundo.de/)  
-**–** [La galerie de visages par Brendan](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=24145)  
-**–** [Peeron](http://www.peeron.com/cgi-bin/invcgis/inv/catpic/3626ap01?page=1)  
-**–** [BrickLink](http://www.bricklink.com/catalogTree.asp?itemType=M)
+* [Minimundo](http://www.minimundo.de/)
+* [La galerie de visages par Brendan](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=24145)
+* [Peeron](http://www.peeron.com/cgi-bin/invcgis/inv/catpic/3626ap01?page=1)
+* [BrickLink](http://www.bricklink.com/catalogTree.asp?itemType=M)

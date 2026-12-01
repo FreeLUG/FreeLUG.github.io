@@ -15,22 +15,25 @@ Ordre du jour de la réunion de CA du 7 février.
 _Début de séance : 20h33_
 
 Présents (9) :  
-**–** Erik Amzallag  
-**–** Olivier Barbier  
-**–** Emmanuel Bonnard  
-**–** Pierre Charles  
-**–** Stéphane Paradot  
-**–** Jean-Jacques Favot  
-**–** Sébastien Hamon  
-**–** Richard Lemeiter  
-**–** Didier Malon
+
+* Erik Amzallag
+* Olivier Barbier
+* Emmanuel Bonnard
+* Pierre Charles
+* Stéphane Paradot
+* Jean-Jacques Favot
+* Sébastien Hamon
+* Richard Lemeiter
+* Didier Malon
 
 Excusés (2) :  
-**–** Florent Dumenil  
-**–** Chrystelle Aubin-Maquet
+
+* Florent Dumenil
+* Chrystelle Aubin-Maquet
 
 Absent (1) :  
-**–** François Disdier
+
+* François Disdier
 
 Discord de 20h30 à 22h.
 

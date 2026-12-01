@@ -17,25 +17,29 @@ CR de la réunion du CA du 11 janvier 2021
 _Début de séance : 20h45_
 
 _Présents (6) :_  
-**–** Erik Amzallag  
-**–** Emmanuel Bonnard  
-**–** Xavier Claudel  
-**–** Sébastien Hamon  
-**–** Richard Lemeiter  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Emmanuel Bonnard
+* Xavier Claudel
+* Sébastien Hamon
+* Richard Lemeiter
+* Xavier Viallefont
 
 _En retard (2) :_  
-**–** Philippe Label  
-**–** Pierre Laurenge
+
+* Philippe Label
+* Pierre Laurenge
 
 _Excusés (1) :_  
-**–** Pierre Charles
+
+* Pierre Charles
 
 _Ordre du jour :_  
-**–** AG 2021 et réunion préparatoire du CA  
-**–** Goodies 2021  
-**–** Budget 2021  
-**–** Envoi des lots du GFC
+
+* AG 2021 et réunion préparatoire du CA
+* Goodies 2021
+* Budget 2021
+* Envoi des lots du GFC
 
 _En raison de la faible activité due à la pandémie, le Conseil d’Administration ne s’est pas réuni au mois de décembre 2020. Les éventuels sujets ont été traités par courriel._
 

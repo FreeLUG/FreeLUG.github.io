@@ -15,29 +15,34 @@ CR de la réunion du CA du 5 octobre 2023
 _Début de séance : 20h35_
 
 _Présents (9) :_  
-**–** Erik Amzallag  
-**–** Chrystelle Aubin-Maquet  
-**–** Olivier Barbier  
-**–** Emmanuel Bonnard  
-**–** Pierre Charles  
-**–** Sébastien Hamon  
-**–** Didier Malon  
-**–** Stéphane Paradot
+
+* Erik Amzallag
+* Chrystelle Aubin-Maquet
+* Olivier Barbier
+* Emmanuel Bonnard
+* Pierre Charles
+* Sébastien Hamon
+* Didier Malon
+* Stéphane Paradot
 
 _Excusés (2) :_  
-**–** Richard Lemeiter (représenté par Olivier)  
-**–** Nicolas Charnay (voir point 4)
+
+* Richard Lemeiter (représenté par Olivier)
+* Nicolas Charnay (voir point 4)
 
 _Absents (2) :_  
-**–** François Disdier  
-**–** Florent Dumenil
+
+* François Disdier
+* Florent Dumenil
 
 _Ordre du jour :_
 
 -   Validation du CR de Septembre
 -   Expositions  
-    **–** Projet d’exposition  
-    **–** Participation exposition
+
+    * Projet d’exposition
+    * Participation exposition
+
 -   Demande de Xavier CLAUDEL pour la confection de briques gravées - expo Fontaines sur Saône
 -   Nomination de Nicolas CHARNAY au CA, vote Loomio 7 pour, 1 abstention, 3 non voté
 -   Question de Nicolas au sujet d’un stand de vente de bijoux à base de LEGO
@@ -62,14 +67,15 @@ Quelques animations à prévoir éventuellement pour des dates clés (inaugurati
 le CA donne son accord (Vote : 9 pour)
 
 **Participation exposition (reconduction + validées en séance ou hors séance**  
-**–** 29 et 30 octobre à OLIVET (45) - Joël PERROT  
-**–** 25 et 26 novembre à MAINTENON (28) - Joël PERROT  
-**–** 8, 9 et 10 décembre 2023 à RIORGES salon de Noël - Nicolas GIRIN  
-**–** 2/3 mars 2024 Festival Place aux jeux à Grenoble - Yannick STEVENS  
-**–** 4 février 2024 FONTAINES sur SAÔNE - Xavier CLAUDEL (reconduction)  
-**–** 1er Novembre 2023 animation à VILLENEUVE-TOLOSANE - Caty et Pierre  
-**–** 27 et 28 avril 2024 - Convention SW - Cusset - Jérôme TEISSIER  
-**–** 2 et 3 décembre 2023 à Pierre Bénite 2024 Jacques MOREL
+
+* 29 et 30 octobre à OLIVET (45) - Joël PERROT
+* 25 et 26 novembre à MAINTENON (28) - Joël PERROT
+* 8, 9 et 10 décembre 2023 à RIORGES salon de Noël - Nicolas GIRIN
+* 2/3 mars 2024 Festival Place aux jeux à Grenoble - Yannick STEVENS
+* 4 février 2024 FONTAINES sur SAÔNE - Xavier CLAUDEL (reconduction)
+* 1er Novembre 2023 animation à VILLENEUVE-TOLOSANE - Caty et Pierre
+* 27 et 28 avril 2024 - Convention SW - Cusset - Jérôme TEISSIER
+* 2 et 3 décembre 2023 à Pierre Bénite 2024 Jacques MOREL
 
 * * *
 

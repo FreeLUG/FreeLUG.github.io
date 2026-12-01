@@ -19,16 +19,18 @@ Suite à l’annonce de Pierrick Francou de quitter ses fonctions au sein du CA 
 _Début de séance : 20h40_
 
 _Présents (7) :_  
-**–** Erik Amzallag  
-**–** Pierre Charles  
-**–** Xavier Claudel  
-**–** Philippe Label  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Pierre Charles
+* Xavier Claudel
+* Philippe Label
+* Pierre Laurenge
+* Richard Lemeiter
+* Xavier Viallefont
 
 _Excusé (1) :_  
-**–** Sébastien Hamon
+
+* Sébastien Hamon
 
 Pierrick ayant annoncé lui-même son départ sur la liste de discussion du VoldeCoR, nous la considérons actée puisque rendue publique.  
 Le message pour le bilan de l’AG qui devait être envoyé à l’ensemble des adhérents va être complété par cette annonce.
@@ -36,9 +38,10 @@ Le message pour le bilan de l’AG qui devait être envoyé à l’ensemble des 
 Nous nous retrouvons donc plus qu’à 8 au CA, sur 12 attendus.
 
 Avec le départ de Pierrick et les fonctions qu’il devait couvrir, nous étudions les possibilités qui s’offrent à nous pour y faire face :  
-**–** avertir les adhérents que dans cette situation, l’association se retrouvera en difficulté ;  
-**–** tenter de mettre en place une assemblée générale extraordinaire (AGE) pour une nouvelle élection ;  
-**–** anticiper ce que la crise sanitaire qui arrive et le confinement tout juste annoncé entraînera comme conséquence (moins d’activité, impossibilité de se retrouver en réel pour une AGE...)
+
+* avertir les adhérents que dans cette situation, l’association se retrouvera en difficulté ;
+* tenter de mettre en place une assemblée générale extraordinaire (AGE) pour une nouvelle élection ;
+* anticiper ce que la crise sanitaire qui arrive et le confinement tout juste annoncé entraînera comme conséquence (moins d’activité, impossibilité de se retrouver en réel pour une AGE...)
 
 Erik se charge de préparer la communication.
 

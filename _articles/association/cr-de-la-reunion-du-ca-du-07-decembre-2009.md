@@ -17,47 +17,53 @@ CR de la réunion du CA du 07 décembre 2009
 _Début de séance : 20h10_
 
 _Présents (9) :_  
-**–** Erik Amzallag  
-**–** Emmanuel Bonnard  
-**–** Pierre Charles  
-**–** Pierrick Dauny  
-**–** Gaël Frazier  
-**–** Nicolas Huyard  
-**–** Jérôme Teissier  
-**–** Xavier Viallefont  
-**–** Richard Lemeiter (représenté dans un premier temps par Erik)
+
+* Erik Amzallag
+* Emmanuel Bonnard
+* Pierre Charles
+* Pierrick Dauny
+* Gaël Frazier
+* Nicolas Huyard
+* Jérôme Teissier
+* Xavier Viallefont
+* Richard Lemeiter (représenté dans un premier temps par Erik)
 
 _Excusés (2) :_  
-**–** Didier Malon  
-**–** Jean-Louis Bergamo
+
+* Didier Malon
+* Jean-Louis Bergamo
 
 _Absents (1) :_  
-**–** Marc Schickelé
+
+* Marc Schickelé
 
 _Ordre du jour :_
 
 -   Expositions  
-    **–** Exposition de Cusset, point sur l’avancement  
-    **–** Exposition d’orléans, point sur notre participation  
-    **–** Point pour les frais de Miramas  
-    **–** "Gare aux idées"
+
+    * Exposition de Cusset, point sur l’avancement
+    * Exposition d’orléans, point sur notre participation
+    * Point pour les frais de Miramas
+    * "Gare aux idées"
 
 -   Pour l’Assemblée Générale  
-    **–** Date de l’AG à valider  
-    **–** Salle proposée par Daniela  
-    **–** Concours de locotracteurs  
-    **–** Concours de petit MOC pour l’AG  
-    **–** Loterie lors de l’Assemblée Générale
+
+    * Date de l’AG à valider
+    * Salle proposée par Daniela
+    * Concours de locotracteurs
+    * Concours de petit MOC pour l’AG
+    * Loterie lors de l’Assemblée Générale
 
 -   Autres points  
-    **–** Concours de vignettes SW  
-    **–** Point sur la commande groupée de boîtes chez LEGO  
-    **–** Achat de calendriers RailBricks  
-    **–** Demande de dossier pour la REF 2010  
-    **–** Relance des inscriptions à FreeLUG  
-    **–** Nouvelle adresse  
-    **–** Point sur la Boîte Postale  
-    **–** Point sur les badges
+
+    * Concours de vignettes SW
+    * Point sur la commande groupée de boîtes chez LEGO
+    * Achat de calendriers RailBricks
+    * Demande de dossier pour la REF 2010
+    * Relance des inscriptions à FreeLUG
+    * Nouvelle adresse
+    * Point sur la Boîte Postale
+    * Point sur les badges
 
 ## Expositions
 
@@ -116,13 +122,15 @@ Le CA a décidé des 10 boîtes de LEGO qui seront proposées aux adhérents Fre
 **Achat de calendriers RailBricks**
 
 Le CA a décidé de prendre à sa charge les frais d’envois de la commande groupée de calendriers RailBricks 2010 depuis l’éditeur jusque chez Pierre Laurenge qui coordonne cet achat.  
-**–** Pour : 6  
-**–** Contre : 2  
-**–** Abstention : 1
+
+* Pour : 6
+* Contre : 2
+* Abstention : 1
 
 Le CA a aussi décidé d’acheter 6 calendriers pour l’association.  
-**–** Pour : 8  
-**–** Abstention : 1
+
+* Pour : 8
+* Abstention : 1
 
   
 **Demande de dossier pour la REF 2010**

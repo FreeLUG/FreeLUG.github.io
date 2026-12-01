@@ -109,17 +109,18 @@ Classement :
 4\. Caty et Pierre (Ecrou Papillon) - Landry G. (0 pt)
 
 Composition du jury :  
-**–** Mathieu W. (GFC)  
-**–** Pierre C. (Tribolego) (GFC)  
-**–** Jérôme V.  
-**–** Duy Hai D.  
-**–** Gaultier O-G.  
-**–** Nicolas W.  
-**–** Christophe (Timivox)  
-**–** Ève-Elise J.  
-**–** Maxime D.  
-**–** Stéphane P.  
-**–** Cyriac F.
+
+* Mathieu W. (GFC)
+* Pierre C. (Tribolego) (GFC)
+* Jérôme V.
+* Duy Hai D.
+* Gaultier O-G.
+* Nicolas W.
+* Christophe (Timivox)
+* Ève-Elise J.
+* Maxime D.
+* Stéphane P.
+* Cyriac F.
 
 * * *
 

@@ -24,9 +24,10 @@ Un grand Merci à Tous : Le public jeune et moins jeune, à Maria Dos Santos (r
 La couverture médiatique était assurée par de nombreux articles dans [L’Alsace](http://www.alsapresse.com/aujourdhui/une/), et diverses brochures, revues ou magazine régionales. Merci encore à l’équipe du musée de nous avoir gardés tous les articles, extraits du livre d’or, afin que nous puissions constituer notre revue de presse.
 
 Liens :  
-**–** [La Nef des Jouets](http://www.soultz68.fr/lanefdesjouets/index.html)  
-**–** [Exposition à la Nef des Jouets à Soultz (68)](/articles/exposition-a-la-nef-des-jouets-a-soultz-68/)  
-**–** [Expo à la Nef des Jouets à Soultz (68), Suite...](/articles/expo-a-la-nef-des-jouets-a-soultz-68-suite/)  
-**–** [Exposition à la Nef des Jouets à Soultz (68), Prolongation...](/articles/exposition-a-la-nef-des-jouets-a-soultz-68-prolongation/)  
-**–** [Galerie photos](/galeries/b9759ffb575640a2438b3f3e/)  
-**–** [Musée d’alsace](http://www.musees-alsace.org/Pages/Fiche.php?Type=Manif&NumMusee=269000583)
+
+* [La Nef des Jouets](http://www.soultz68.fr/lanefdesjouets/index.html)
+* [Exposition à la Nef des Jouets à Soultz (68)](/articles/exposition-a-la-nef-des-jouets-a-soultz-68/)
+* [Expo à la Nef des Jouets à Soultz (68), Suite...](/articles/expo-a-la-nef-des-jouets-a-soultz-68-suite/)
+* [Exposition à la Nef des Jouets à Soultz (68), Prolongation...](/articles/exposition-a-la-nef-des-jouets-a-soultz-68-prolongation/)
+* [Galerie photos](/galeries/b9759ffb575640a2438b3f3e/)
+* [Musée d’alsace](http://www.musees-alsace.org/Pages/Fiche.php?Type=Manif&NumMusee=269000583)

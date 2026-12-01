@@ -15,32 +15,35 @@ CR de la réunion du CA du 5 janvier 2009
 ## Ordre du jour
 
 _Ordre du jour :_  
-**–** Résumé des décisions hors réunion
+
+* Résumé des décisions hors réunion
 
 -   Expomodel à Plobsheim, 4-5 avril 2009, par Marc
 -   Petite exposition à Parigné l’évêque, les 20, 21 et 22 décembre, par Jean-Claude Petit
 -   Exposition StarWars, Migennes, 28 février et 1er mars 2009
 -   Exposition de Fonsorbes, 20 septembre 2009
 
-**–** Carte de voeux 2009  
-**–** Création d’un jeu de briques gravées avec les fonctions des membres du CA  
-**–** Budget 2009 : achat de nappes pour Fanabriques  
-**–** Instaurer un quorum pour l’élection des membres du CA
+* Carte de voeux 2009
+* Création d’un jeu de briques gravées avec les fonctions des membres du CA
+* Budget 2009 : achat de nappes pour Fanabriques
+* Instaurer un quorum pour l’élection des membres du CA
 
 _Présents (10) :_  
-**–** Erik Amzallag  
-**–** Jean-Louis Bergamo  
-**–** Emmanuel Bonnard  
-**–** Pierre Charles  
-**–** Gaël Frazier  
-**–** Richard Lemeiter  
-**–** Didier Malon  
-**–** Marc Schickelé  
-**–** Jérôme Teissier  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Jean-Louis Bergamo
+* Emmanuel Bonnard
+* Pierre Charles
+* Gaël Frazier
+* Richard Lemeiter
+* Didier Malon
+* Marc Schickelé
+* Jérôme Teissier
+* Xavier Viallefont
 
 _Excusé (1) :_  
-**–** Nicolas Huyard
+
+* Nicolas Huyard
 
 _Début de la séance : 20h09_
 
@@ -76,8 +79,9 @@ Les intitulés sont les suivants : Président, Vice-président, Secrétaire, Se
 
 Marc demande d’ajouter au budget 2009 l’achat de 150m de nappes ignifugées pour Fana’briques.  
 Le budget nappes 2008 n’ayant pas été utilisé (nappes achetées par LEGO Fr), ce budget de 300 euros est reporté en 2009. De plus, cela ne suffisant pas à couvrir les besoins de Fana’briques, et par la volonté de soutenir l’évènement, le budget total 2009 pour les nappes est porté à 600 euros. Les nappes restent cependant à la disposition des autres régions dans le besoin.  
-**–** Pour : 7  
-**–** Abstention : 1
+
+* Pour : 7
+* Abstention : 1
 
 ## Instaurer un quorum pour l’élection des membres du CA
 

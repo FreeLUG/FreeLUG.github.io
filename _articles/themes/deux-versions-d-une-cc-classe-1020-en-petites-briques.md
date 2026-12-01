@@ -26,10 +26,11 @@ Retirées du service, il ne subsiste plus que quelques locomotives soigneusement
 De cette présentation, et, à la suite du [HOBBY TRAIN SET, référence 10183](/articles/lego-hobby-train-10183/) sortie en 2007, j’ai construit une locomotive en deux versions.
 
 Voici leurs caractéristiques :  
-**–** livrée verte d’origine et livrée rouge du réseau autrichien .  
-**–** longueur : environ 62 tenons tampons inclus  
-**–** largeur : 6 tenons. Je travaille toujours en 6 de large pour les besoins de mes réseaux.  
-**–** feux avant et arrière alimentés par boitier 9v  
-**–** 1 moteur 9v sous châssis .
+
+* livrée verte d’origine et livrée rouge du réseau autrichien .
+* longueur : environ 62 tenons tampons inclus
+* largeur : 6 tenons. Je travaille toujours en 6 de large pour les besoins de mes réseaux.
+* feux avant et arrière alimentés par boitier 9v
+* 1 moteur 9v sous châssis .
 
 [http://photos.freelug.org/main.php/...](/galeries/8ad7b146c285d2426dab0aa4/)

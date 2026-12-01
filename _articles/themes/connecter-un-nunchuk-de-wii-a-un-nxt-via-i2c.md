@@ -22,11 +22,11 @@ Suite à une visite sur les forums nxtasy à la recherche d’idées de capteurs
 
 ![](/media/archive/2009/e663ac4077d64a9b2461499d.webp)
 
-**–** 1 [Nunchuk de Wii](http://www.wiili.org/index.php/Wiimote/Extension_Controllers/Nunchuk) (dont le câble a été mâchouillé par le chat) trouvé sur Ebay déjà démonté par son propriétaire, et qui s’en débarrassait pour 3€, FdP compris ;  
-**–** 1 [connecteur mâle NXT](http://www.mindsensors.com/index.php?module=pagemaster&PAGE_user_op=view_page&PAGE_id=67), du [câble RJ12](http://www.philohome.com/nxtcables/nxtcable.htm) et une [pince modifiée](http://www.philohome.com/crimp/crimp.htm), ou une extrémité d’un câble NXT coupé en deux (snif !) ;  
-**–** 1 diode type 1N4148 (ou 1N4150) ;  
-**–** 2 résistances 33k, 1/4W ;  
-**–** 1 fer à souder, une pince coupante et du fil d’étain pour soudure électronique.
+* 1 [Nunchuk de Wii](http://www.wiili.org/index.php/Wiimote/Extension_Controllers/Nunchuk) (dont le câble a été mâchouillé par le chat) trouvé sur Ebay déjà démonté par son propriétaire, et qui s’en débarrassait pour 3€, FdP compris ;
+* 1 [connecteur mâle NXT](http://www.mindsensors.com/index.php?module=pagemaster&PAGE_user_op=view_page&PAGE_id=67), du [câble RJ12](http://www.philohome.com/nxtcables/nxtcable.htm) et une [pince modifiée](http://www.philohome.com/crimp/crimp.htm), ou une extrémité d’un câble NXT coupé en deux (snif !) ;
+* 1 diode type 1N4148 (ou 1N4150) ;
+* 2 résistances 33k, 1/4W ;
+* 1 fer à souder, une pince coupante et du fil d’étain pour soudure électronique.
 
 **Avertissement** Enfant, ne faites pas cette manipulation. Demandez à un adulte de vous aider. A tous, les auteurs ne sauraient être tenus responsables de blessure éventuelle et/ou de dommage provoqué par de mauvais branchements électriques.
 

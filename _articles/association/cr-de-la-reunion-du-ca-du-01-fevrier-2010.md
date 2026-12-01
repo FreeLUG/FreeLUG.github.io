@@ -17,63 +17,72 @@ CR de la réunion du CA du 1er février 2010
 _Début de séance : 20h06_
 
 _Présents (9) :_  
-**–** Erik Amzallag  
-**–** Emmanuel Bonnard  
-**–** Pierre Charles  
-**–** Pierrick Dauny  
-**–** Gaël Frazier  
-**–** Nicolas Huyard  
-**–** Richard Lemeiter  
-**–** Jérôme Teissier  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Emmanuel Bonnard
+* Pierre Charles
+* Pierrick Dauny
+* Gaël Frazier
+* Nicolas Huyard
+* Richard Lemeiter
+* Jérôme Teissier
+* Xavier Viallefont
 
 _Excusés (3) :_  
-**–** Jean-Louis Bergamo  
-**–** Didier Malon  
-**–** Marc Schickelé
+
+* Jean-Louis Bergamo
+* Didier Malon
+* Marc Schickelé
 
 _Ordre du jour :_
 
 -   Expositions validées
 -   Assemblée Générale  
-    **–** comptabilité  
-    **–** inventaire  
-    **–** concours de locotracteurs  
-    **–** tombola  
-    **–** concours "snot-qui-peut"  
-    **–** partie exposition  
-    **–** demande de dossier REF
+
+    * comptabilité
+    * inventaire
+    * concours de locotracteurs
+    * tombola
+    * concours "snot-qui-peut"
+    * partie exposition
+    * demande de dossier REF
 
 -   Autres points  
-    **–** demande de pret de Jean-Claude Petit  
-    **–** Minifigs FreeLUG  
-    **–** Commande groupée  
-    **–** Mise a jour des statuts  
-    **–** Frais de Banque  
-    **–** Fanabriques
+
+    * demande de pret de Jean-Claude Petit
+    * Minifigs FreeLUG
+    * Commande groupée
+    * Mise a jour des statuts
+    * Frais de Banque
+    * Fanabriques
 
 ## Expositions validées
 
 **Argelès-sur-mer (66)**  
-**–** 30, 31 octobre et 1 Novembre 2010  
-**–** L’annonce doit être communiquée.
+
+* 30, 31 octobre et 1 Novembre 2010
+* L’annonce doit être communiquée.
 
 **Noyant-d’Allier (03)**  
-**–** 22 et 23 Mai 2010  
-**–** un participant pour le moment
+
+* 22 et 23 Mai 2010
+* un participant pour le moment
 
 **Pontivy (56)**  
-**–** Dimanche 18 avril 2010  
-**–** Coordinateur : Jean-Marc Barré
+
+* Dimanche 18 avril 2010
+* Coordinateur : Jean-Marc Barré
 
 **Crozon(29)**  
-**–** 17 et 18 avril 2010  
-**–** Coordinateur : Jean-Marc Barré
+
+* 17 et 18 avril 2010
+* Coordinateur : Jean-Marc Barré
 
 **Quatrième salon de la maquette et de la miniature**  
-**–** Nevers (58)  
-**–** les 17 et 18 Avril 2010  
-**–** L’annonce doit être communiquée.
+
+* Nevers (58)
+* les 17 et 18 Avril 2010
+* L’annonce doit être communiquée.
 
 L’exposition de Mouscron a été annulée.
 
@@ -118,7 +127,7 @@ Il va être procédé à une relance pour la Rencontre Estivale FreeLUG pour l�
 
 Jean-Claude Petit souhaite emprunter les plaques vertes de l’association pour l’exposition de Veneux-les-Sablons le 28 février 2010 (Dimanche après midi du week-end de l’AG).
 
-**–** Pour : 9 voix
+* Pour : 9 voix
 
   
 **Minifigs FreeLUG**

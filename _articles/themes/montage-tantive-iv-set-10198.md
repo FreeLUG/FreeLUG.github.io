@@ -109,9 +109,10 @@ Voilà, c’est ma première revue d’un set. J’espère que vous aurez pris a
 Pour ce qui est du bilan de ce modèle, je lui mettrais un bon 8/10. C’est un modèle conséquent et très agréable à construire. Toutes les plaques avec des motifs sont imprimées et on évite ainsi les autocollants.
 
 Quelques remarques négatives cependant :  
-**–** la jouabilité me semble un peu compliquée. On ne sait pas trop par où tenir le vaisseau (les ailerons latéraux s’enlèvent facilement).  
-**–** La partie sur laquelle repose le modèle est un peu courte. C’est basé sur un axe en croix noir de 4 qui dépasse un peu et empêche le bouchon réalisé avec une tile plate blanche 2\*2 de tenir correctement. Je ne modifie que très rarement un modèle mais sur ce coup, je pense qu’il serait bon de rajouter juste en dessous une Round Flat Plate 2x2 Part 4211042. Ca compenserait le 1/2 millimètre de jeu.  
-**–** le prix... Un peu cher... (mais moins disproportionné que le 10195)
+
+* la jouabilité me semble un peu compliquée. On ne sait pas trop par où tenir le vaisseau (les ailerons latéraux s’enlèvent facilement).
+* La partie sur laquelle repose le modèle est un peu courte. C’est basé sur un axe en croix noir de 4 qui dépasse un peu et empêche le bouchon réalisé avec une tile plate blanche 2\*2 de tenir correctement. Je ne modifie que très rarement un modèle mais sur ce coup, je pense qu’il serait bon de rajouter juste en dessous une Round Flat Plate 2x2 Part 4211042. Ca compenserait le 1/2 millimètre de jeu.
+* le prix... Un peu cher... (mais moins disproportionné que le 10195)
 
 J’aurais pu mettre avec le 10019 pour comparer la taille (ou encore le modèle mini fourni avec le 10030) mais je n’ai pas eu le temps... Oups et désolé d’avance...
 

@@ -55,8 +55,9 @@ Comme dans toutes les boîtes de la gamme, il y a un dé à lancer au début de 
 **Le dé**
 
 Pour déplacer son pion, on lance donc le dé et on le déplace du nombre de points indiqués. Toutefois, pour pouvoir gravir une marche de la pyramide, il faut remplir une de ces deux conditions :  
-**–** soit on possède un cône coloré de la même couleur que celui sur la marche que l’on veut gravir ;  
-**–** soit on désigne un temple secret, dont on retire le dôme pour montrer la couleur du cône à l’intérieur qui doit bien sûr être de la même couleur que celui sur la marche que l’on veut gravir.
+
+* soit on possède un cône coloré de la même couleur que celui sur la marche que l’on veut gravir ;
+* soit on désigne un temple secret, dont on retire le dôme pour montrer la couleur du cône à l’intérieur qui doit bien sûr être de la même couleur que celui sur la marche que l’on veut gravir.
 
 ![](/media/archive/2009/8e9d000ea5094b15b7f12088.webp)
 
@@ -65,9 +66,10 @@ Pour déplacer son pion, on lance donc le dé et on le déplace du nombre de poi
 Je vous ai dis qu’au début de la partie on faisait un tour de piste autour de la pyramide, et le but de ce petit tour est de collecter des cônes ou bien de regarder secrètement à l’intérieur des temples. Après avoir regardé secrètement ou non un temple il faut aussi le déplacer. Vous l’aurez donc compris, le jeu fait appel à votre mémoire, puisque pour progresser en haut de la pyramide il faut mémoriser l’emplacement des cônes de couleur dans les temples secrets qui n’arrêtent pas de bouger !
 
 Pour ce qui est des actions spéciales indiquées par le dé, elles sont au nombre de trois :  
-**–** la tête de momie fait descendre une nouvelle momie d’un étage, plus toutes les autres déjà engagées ;  
-**–** la face noire permet le vol d’un cône chez un autre joueur ;  
-**–** la pyramide permet de faire tourner la pyramide d’autant que l’on veut mais à partir d’un seul étage.
+
+* la tête de momie fait descendre une nouvelle momie d’un étage, plus toutes les autres déjà engagées ;
+* la face noire permet le vol d’un cône chez un autre joueur ;
+* la pyramide permet de faire tourner la pyramide d’autant que l’on veut mais à partir d’un seul étage.
 
 La rotation de la pyramide est une action redoutable, car elle permet d’éloigner une momie qui était sur la marche juste au dessus de son pion, ou bien d’amener une marche avec un cône dont on possède la couleur ou dont on connait l’emplacement dans un des temples secrets.
 

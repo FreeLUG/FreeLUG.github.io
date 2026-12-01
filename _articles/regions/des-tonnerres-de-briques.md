@@ -25,11 +25,12 @@ Après acceptation du projet par l’association des commerçants, il a fallu tr
 [![](/media/archive/2012/b3ddf58d3522a7c05c1d0ba3.webp)](/media/archive/2012/original-46cc9e7ae9651e88b1e75d92.webp)
 
 A l’arrivée pas moins de 5 zones la première semaine et 6 la seconde !  
-**–** une zone portuaire avec JM, fidèle à lui même,  
-**–** une zone Star Wars habillée par Dominick alias Ar Sparfel,  
-**–** une zone CITY d’environ 40 m2,  
-**–** une zone Technic avec GBB,  
-**–** une zone asiatique avec la montagne de Gaëlle.
+
+* une zone portuaire avec JM, fidèle à lui même,
+* une zone Star Wars habillée par Dominick alias Ar Sparfel,
+* une zone CITY d’environ 40 m2,
+* une zone Technic avec GBB,
+* une zone asiatique avec la montagne de Gaëlle.
 
 La seconde semaine, Bordolego aura son espace pompier dans l’entrée du magasin.
 
@@ -130,6 +131,6 @@ _Brigitte et Alain les Normands_
 
 ## Galeries photos
 
-**–** [Galerie de Jean-Marc](/galeries/4fa6695cb3a41901a360bad5/)  
-**–** [Galerie de Sebastien](/galeries/b09f4b7877368b68137ae8ff/)  
-**–** [Galerie d’Erik - installation](/galeries/e280af0f1bb9b59bec10a669/)
+* [Galerie de Jean-Marc](/galeries/4fa6695cb3a41901a360bad5/)
+* [Galerie de Sebastien](/galeries/b09f4b7877368b68137ae8ff/)
+* [Galerie d’Erik - installation](/galeries/e280af0f1bb9b59bec10a669/)

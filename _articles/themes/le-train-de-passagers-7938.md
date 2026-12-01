@@ -15,12 +15,13 @@ source_url: "https://www.freelug.org/spip.php?article1144"
 Ayant été cherché cette boîte ce midi, et devant la monter rapidement [avant son exposition](/articles/mondial-du-modelisme-2010-17-au-20-juin/), je rédige l’article le plus rapide de ma vie. Ayant été désigné - on m’a dit que celui qui monte la boîte pour l’exposition doit faire en même temps la revue - donc acte.
 
 La boîte contient 669 pièces :  
-**–** 6 sachets numérotés  
-**–** 1 sachet de rails flexibles  
-**–** des rails courbes  
-**–** la planche d’autocollants  
-**–** une boîte carton contenant certains accessoires et la motorisation  
-**–** et 4 notices
+
+* 6 sachets numérotés
+* 1 sachet de rails flexibles
+* des rails courbes
+* la planche d’autocollants
+* une boîte carton contenant certains accessoires et la motorisation
+* et 4 notices
 
 ![](/media/archive/2010/bc741f846051f35ed4704074.webp)
 

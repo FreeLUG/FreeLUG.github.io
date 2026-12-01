@@ -13,13 +13,13 @@ source_url: "https://www.freelug.org/spip.php?article1849"
 
 J’aime bien ces petits 4X4, les nouveaux gardes boues de cette nouvelle version permettent de faire passer des roues plus grosses. Mais j’ai aussi acheté cette boite pour faire une amélioration...
 
-**–** Prix : 13,49 Euros sur le Shop, mais je l’ai payé moins cher  
-**–** Disponibilité : dans tous les magasins en ce moment.  
-**–** Taille de la boîte : 26 X 14 cm  
-**–** Nombre de pièces : 128  
-**–** Gamme : City  
-**–** Contenu : un 4X4, une remorque, un Zoddiack qui flotte et 2 minifigs.  
-**–** Temps de montage : environ une heure, mais je n’ai pas mis les autocollants.
+* Prix : 13,49 Euros sur le Shop, mais je l’ai payé moins cher
+* Disponibilité : dans tous les magasins en ce moment.
+* Taille de la boîte : 26 X 14 cm
+* Nombre de pièces : 128
+* Gamme : City
+* Contenu : un 4X4, une remorque, un Zoddiack qui flotte et 2 minifigs.
+* Temps de montage : environ une heure, mais je n’ai pas mis les autocollants.
 
 ## La boîte
 

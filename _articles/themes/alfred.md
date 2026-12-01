@@ -26,15 +26,17 @@ L’Afred fait partie de la famille des Tasdebriques de forme humanoïde.
 
 Il occupe une place particulière dans la sous-famille des Fig, à mi-chemin entre la Minifig et la [Maxifig](http://guide.lugnet.com/set/3723).  
 Il se différencie de ses cousines Maxifig et Minifig par sa taille et son mode de construction ce qui lui confère les avantages suivants :  
-**–** Construction nécessitant beaucoup moins de briques que la Maxifig ;  
-**–** Possibilité de transport accru (le premier sac suffit à le transporter) ;  
-**–** Diminution de la sensibilité au phénomène "perduquelquepart", phénomène encore inexpliqué qui frappe tant de Minifigs ;  
-**–** Plus grande modularité que la Minifig.
+
+* Construction nécessitant beaucoup moins de briques que la Maxifig ;
+* Possibilité de transport accru (le premier sac suffit à le transporter) ;
+* Diminution de la sensibilité au phénomène "perduquelquepart", phénomène encore inexpliqué qui frappe tant de Minifigs ;
+* Plus grande modularité que la Minifig.
 
 Malheureusement il possède quelques défauts parmi lesquels on peut citer :  
-**–** Design grossier ;  
-**–** Fragilité au niveau du bassin ;  
-**–** Fâcheuse tendance à perdre la tête.
+
+* Design grossier ;
+* Fragilité au niveau du bassin ;
+* Fâcheuse tendance à perdre la tête.
 
 ## Description
 
@@ -63,8 +65,9 @@ Notez à l’arrière plan une étrange créature.
 
 De nature discrète, les Alfreds sont sociables et joueurs, ils aiment se baigner, boire ou manger un morceau ensemble. Certains sont même champions de plongeons.  
 Parmi leurs activités favorites, on trouve :  
-**–** Le passage impossible. Activité qui consiste à se faire démonter pour être passé à travers un gabarit puis être remonté de l’autre coté.  
-**–** Le mélange de briques triées.
+
+* Le passage impossible. Activité qui consiste à se faire démonter pour être passé à travers un gabarit puis être remonté de l’autre coté.
+* Le mélange de briques triées.
 
 A noter que les Alfreds sont des êtres très actifs mais aussi très peureux qui restent absolument immobiles dès qu’ils sont observés, tout ceci dans le seul but d’être confondu avec un simple jouet.
 
@@ -85,8 +88,9 @@ Chose étrange les Alfred ne se nourrissent pas. En fait, certains spécialistes
 _De quels soins a besoin l’Alfred ?_
 
 Les Alfreds ont besoin de peu de soins ou énormément d’attention en fonction de la situation.  
-**–** Première situation : l’Alfred se retrouve seul sans personne pour le voir. Il n’a besoin de rien, dans ce cas là il vaquera à ses occupations (mélanger vos briques).  
-**–** Seconde situation : l’Alfred se retrouve longtemps dans une pièce avec beaucoup de personnes. Dans ce cas là, l’Alfred ne bougera pas. Il faudra donc le faire changer de position régulièrement (tous les quarts d’heure) pour éviter qu’il ne se bloque.
+
+* Première situation : l’Alfred se retrouve seul sans personne pour le voir. Il n’a besoin de rien, dans ce cas là il vaquera à ses occupations (mélanger vos briques).
+* Seconde situation : l’Alfred se retrouve longtemps dans une pièce avec beaucoup de personnes. Dans ce cas là, l’Alfred ne bougera pas. Il faudra donc le faire changer de position régulièrement (tous les quarts d’heure) pour éviter qu’il ne se bloque.
 
 Dans tout les cas les Alfreds ont besoin d’un démontage et remontage par semaine.
 
@@ -100,11 +104,11 @@ Les Alfreds sont des créatures drôles et très attachantes qui aiment particul
 
 Dernière précision : Que veulent les Alfreds ? Et bien tout simplement régner en maîtres absolus sur le monde de la brique MOUAHAHAHAHAHA !
 
-[![](/media/archive/2008/b8a274c365d52345b6bcf4e8.webp)](https://www.freelug.org/IMG/pdf/Alfred.pdf "PDF - 1.8 Mio")
+[![](/media/archive/2008/b8a274c365d52345b6bcf4e8.webp)](/media/archive/documents/b9661670b920af74e38f93e1.pdf "PDF - 1.8 Mio")
 
 **Notice de montage**
 
 Comment se fabrique l’Alfred
 
-**–** [Résumé du week-end dans le Gard des 6 et 7 septembre 2008](/articles/resume-du-week-end-dans-le-gard-des-6-et-7-septembre-2008/)  
-**–** [Galerie de photos d’Alfreds](/galeries/2ca741785bd589c2249b5518/)
+* [Résumé du week-end dans le Gard des 6 et 7 septembre 2008](/articles/resume-du-week-end-dans-le-gard-des-6-et-7-septembre-2008/)
+* [Galerie de photos d’Alfreds](/galeries/2ca741785bd589c2249b5518/)

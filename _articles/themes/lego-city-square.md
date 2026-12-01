@@ -41,13 +41,14 @@ Voici donc le résultat sans plus attendre.
 **Le CITY SQUARE**
 
 On se trouve donc dans un centre-ville touristique, historique et convivial avec un parc et un marché. L’ensemble se compose ainsi de différents éléments :  
-**–** Un bus touristique avec vue panoramique  
-**–** Un parc urbain avec un arc de triomphe  
-**–** Un marché avec trois commerces  
-**–** Une statue  
-**–** Un véhicule municipal d’entretien  
-**–** Une petite voiture citadine  
-**–** Des minifigurines
+
+* Un bus touristique avec vue panoramique
+* Un parc urbain avec un arc de triomphe
+* Un marché avec trois commerces
+* Une statue
+* Un véhicule municipal d’entretien
+* Une petite voiture citadine
+* Des minifigurines
 
 Rentrons dans le détail de chacun de ces éléments.
 

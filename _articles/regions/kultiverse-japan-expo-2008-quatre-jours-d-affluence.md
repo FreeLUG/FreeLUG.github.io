@@ -106,9 +106,10 @@ Mais la Japan Expo, c’est surtout son ambiance essentiellement offerte par les
 ## Galeries de photos
 
 Les galerie photos :  
-**–** [Erik](/galeries/40607a035fb6249a49b653c9/)  
-**–** [Didier](/galeries/b3b11940e0c2be7edc4b436c/)  
-**–** [Manu](/galeries/f83bc851f3e214c13420874d/)  
-**–** [JLB](/galeries/f2bc25d67a6bd40acec6850d/)
+
+* [Erik](/galeries/40607a035fb6249a49b653c9/)
+* [Didier](/galeries/b3b11940e0c2be7edc4b436c/)
+* [Manu](/galeries/f83bc851f3e214c13420874d/)
+* [JLB](/galeries/f2bc25d67a6bd40acec6850d/)
 
 La vidéo tournée par [Amalgamez](http://www.amalgamez.com/), vidéastes amateurs et indépendants : [http://www.dailymotion.com/mrkey/vi...](http://www.dailymotion.com/mrkey/video/x68f23_japan-expo-2008-episode4hobbies_webcam)

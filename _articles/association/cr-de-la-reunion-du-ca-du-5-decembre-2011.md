@@ -23,19 +23,21 @@ CR de la réunion du CA du 5 décembre 2011
 _Début de séance : 20h06_
 
 _Présents (9) :_  
-**–** Erik Amzallag  
-**–** Emmanuel Bonnard  
-**–** Pierre Charles  
-**–** Pierrick Dauny  
-**–** Daniela Drost  
-**–** Jérémy Roblin  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Laurent Thevenard  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Emmanuel Bonnard
+* Pierre Charles
+* Pierrick Dauny
+* Daniela Drost
+* Jérémy Roblin
+* Pierre Laurenge
+* Richard Lemeiter
+* Laurent Thevenard
+* Xavier Viallefont
 
 _Excusé (1) :_  
-**–** Jérôme Teissier
+
+* Jérôme Teissier
 
 _Ordre du jour :_
 

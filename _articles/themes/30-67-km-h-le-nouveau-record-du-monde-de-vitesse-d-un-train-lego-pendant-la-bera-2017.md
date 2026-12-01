@@ -57,10 +57,10 @@ AZATOR
 
 ## Documents joints
 
--   **[Record\_201709\_Alls3Run\_A03\_Proto.pdf](https://www.freelug.org/IMG/pdf/Record_201709_Alls3Run_A03_Proto.pdf "Télécharger PDF - 19.9 kio")**
+-   **[Record\_201709\_Alls3Run\_A03\_Proto.pdf](/media/archive/documents/38cf8bfad2ac92715f274d6c.pdf "Télécharger PDF - 19.9 kio")**
     
     20 septembre 2017 \- PDF - 19.9 kio
     
--   **[Record\_201709\_Alls3Run\_A04\_Officiel.pdf](https://www.freelug.org/IMG/pdf/Record_201709_Alls3Run_A04_Officiel.pdf "Télécharger PDF - 19.7 kio")**
+-   **[Record\_201709\_Alls3Run\_A04\_Officiel.pdf](/media/archive/documents/35cb72ca5d69702ad233c52b.pdf "Télécharger PDF - 19.7 kio")**
     
     20 septembre 2017 \- PDF - 19.7 kio

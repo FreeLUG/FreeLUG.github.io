@@ -19,21 +19,21 @@ Compte-rendu de l’Assemblée Générale 2011
 
 _Début de séance : 15h15_
 
-**–** Présents : 50  
-**–** Représentés : 17  
-**–** Total : 67
+* Présents : 50
+* Représentés : 17
+* Total : 67
 
 ## Ordre du jour
 
-**–** Rapport moral  
-**–** Rapport financier  
-**–** Renouvellement du conseil d’administration  
-**–** Partenariat  
-**–** FFMF  
-**–** Briqu’Expo  
-**–** REF  
-**–** Questions - Réponses  
-**–** Quelques photos
+* Rapport moral
+* Rapport financier
+* Renouvellement du conseil d’administration
+* Partenariat
+* FFMF
+* Briqu’Expo
+* REF
+* Questions - Réponses
+* Quelques photos
 
 _Les diapositives de la présentation sont disponibles dans la [galerie de l’association](/galeries/1acdfc84f10904f6a9e95fef/)._
 
@@ -45,8 +45,9 @@ Le président, Erik Amzallag, présente le bilan moral de l’association.
 _Diapositive 005_
 
 L’année 2011 a vu une forte augmentation du nombre d’adhérents. Cette progression peut s’expliquer par deux facteurs :  
-**–** le développement des expositions et rencontres, qui sont toujours un vecteur pour se faire connaitre et attirer de nouveaux adhérents ;  
-**–** la mise en place des achats groupés et LugBulk, qui attirent aussi des personnes intéressées.
+
+* le développement des expositions et rencontres, qui sont toujours un vecteur pour se faire connaitre et attirer de nouveaux adhérents ;
+* la mise en place des achats groupés et LugBulk, qui attirent aussi des personnes intéressées.
 
   
 _Diapositive 006_
@@ -71,17 +72,19 @@ _Diapositive 009_
 Nous tenons à rappeler que les commandes groupées (achat chez LEGO, séries de minifigs, LUGBulk) représentent beaucoup de travail, et que tout cela est réalisé sur le temps libre des bénévoles qui s’en occupent.
 
 Quelques règles simples :  
-**–** soyez patient. Nous préférons attendre d’avoir plusieurs mails à traiter simultanément qu’au compte goutte. Donc il se peut que vous ne receviez une confirmation que quelques jours plus tard. Ne venez pas réclamer au bout de 24h ;  
-**–** soyez courtois. Certains mails ne contiennent aucun mot, ni bonjour ni merci, juste le bon de commande. Ceci ne motive pas beaucoup les bénévoles ;  
-**–** soyez précis. Rappelez systématiquement dans vos messages vos nom/prénom et le contenu précis de votre commande. Parfois nous avons juste un pseudo qui demande où en est sa commande. Il est difficile de savoir de qui et de quoi il s’agit.
+
+* soyez patient. Nous préférons attendre d’avoir plusieurs mails à traiter simultanément qu’au compte goutte. Donc il se peut que vous ne receviez une confirmation que quelques jours plus tard. Ne venez pas réclamer au bout de 24h ;
+* soyez courtois. Certains mails ne contiennent aucun mot, ni bonjour ni merci, juste le bon de commande. Ceci ne motive pas beaucoup les bénévoles ;
+* soyez précis. Rappelez systématiquement dans vos messages vos nom/prénom et le contenu précis de votre commande. Parfois nous avons juste un pseudo qui demande où en est sa commande. Il est difficile de savoir de qui et de quoi il s’agit.
 
   
 _Diapositive 018_
 
 **Votes :**  
-**–** Contre : 0  
-**–** Abstentions : 0  
-**–** Pour : 67
+
+* Contre : 0
+* Abstentions : 0
+* Pour : 67
 
 Le rapport moral est approuvé à l’unanimité.
 
@@ -123,9 +126,10 @@ L’exploitation prévue est très légèrement négative, sur une base pessimis
 _Diapositive 041_
 
 **Votes :**  
-**–** Contre : 0  
-**–** Abstentions : 0  
-**–** Pour : 67
+
+* Contre : 0
+* Abstentions : 0
+* Pour : 67
 
 Le rapport financier est approuvé à l’unanimité.
 
@@ -146,13 +150,15 @@ Seuls trois adhérents se sont portés candidats pour occuper un siège au CA. A
 _Diapositive 048_
 
 **Votes :**  
-**–** Exprimés : 64  
-**–** Nul : 1
+
+* Exprimés : 64
+* Nul : 1
 
 Résultats :  
-**–** Jérôme Teissier : 62  
-**–** Emmanuel Bonnard : 62  
-**–** Jérémy Roblin : 58
+
+* Jérôme Teissier : 62
+* Emmanuel Bonnard : 62
+* Jérémy Roblin : 58
 
 Jérôme, Emmanuel et Jérémy sont donc élus au conseil d’administration pour une durée de trois ans.
 
@@ -222,8 +228,9 @@ Erik explique que comme FreeLUG se lance dans l’organisation de ses propres ex
 **Question de Samuel : Avons-nous un budget pour les organisations d’expositions ?**
 
 Comme défini dans le budget prévisionnel 2011 (diapositive 40) :  
-**–** 300€ sont budgétisés pour Parigné-L’Évêque ;  
-**–** 300€ sont budgétisés pour d’autres évènements encore non définis.
+
+* 300€ sont budgétisés pour Parigné-L’Évêque ;
+* 300€ sont budgétisés pour d’autres évènements encore non définis.
 
 ## Quelques photos
 
@@ -242,11 +249,12 @@ _Fin de séance : 16h20_
 ## Renouvellement du bureau
 
 Lors de la [réunion du conseil d’administration](/articles/cr-de-la-reunion-du-ca-du-19-mars-2011/) qui a suivi l’assemblée générale, le conseil d’administration a procédé au renouvellement du bureau. L’ensemble de ses membres ont été renouvelés dans leur fonction pour une durée d’un an :  
-**–** Président : Erik Amzallag  
-**–** Vice président : Xavier Viallefont  
-**–** Trésorier : Richard Lemeiter  
-**–** Vice trésorier : Pierrick Dauny  
-**–** Secrétaire : Pierre Charles  
-**–** Secrétaire adjoint : Jérôme Teissier
+
+* Président : Erik Amzallag
+* Vice président : Xavier Viallefont
+* Trésorier : Richard Lemeiter
+* Vice trésorier : Pierrick Dauny
+* Secrétaire : Pierre Charles
+* Secrétaire adjoint : Jérôme Teissier
 
 Pour toute remarque ou commentaire, merci de contacter le CA : ca@freelug.org

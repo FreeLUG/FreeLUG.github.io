@@ -17,31 +17,34 @@ CR de la réunion du CA du 5 novembre 2012
 _Début de séance : 20h30_
 
 _Présents (10) :_  
-**–** Erik Amzallag  
-**–** Emmanuel Bonnard  
-**–** Pierre Charles  
-**–** Daniela Drost  
-**–** Sébastien Hamon  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Jérémy Roblin  
-**–** Philippe Label  
-**–** Jean-Claude Petit
+
+* Erik Amzallag
+* Emmanuel Bonnard
+* Pierre Charles
+* Daniela Drost
+* Sébastien Hamon
+* Pierre Laurenge
+* Richard Lemeiter
+* Jérémy Roblin
+* Philippe Label
+* Jean-Claude Petit
 
 _Excusés (2) :_  
-**–** Xavier Viallefont  
-**–** Jérôme Teissier
+
+* Xavier Viallefont
+* Jérôme Teissier
 
 _Ordre du jour :_  
-**–** Expositions validées  
-**–** Briqu’Expo Veneux les Sablons  
-**–** Briqu’Expo Sarthe 2013  
-**–** Briqu’Expo Diemoz  
-**–** Charte Briqu’Expo  
-**–** Réflexions sur les 10 ans de FreeLUG  
-**–** Commandes groupées  
-**–** Point comptabilité  
-**–** Point concours
+
+* Expositions validées
+* Briqu’Expo Veneux les Sablons
+* Briqu’Expo Sarthe 2013
+* Briqu’Expo Diemoz
+* Charte Briqu’Expo
+* Réflexions sur les 10 ans de FreeLUG
+* Commandes groupées
+* Point comptabilité
+* Point concours
 
 ## Expositions validées
 

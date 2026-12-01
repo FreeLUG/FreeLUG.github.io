@@ -122,6 +122,6 @@ Regrouper les pièces nécessaires à la création des plus grandes fresques né
 
 [![](/media/archive/2016/6554e8f782b06ae227bbaccc.jpg)](/media/archive/2016/original-6a629d02dd51f93b65de2939.webp)
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/AnimationMosaique.pdf "PDF - 405.6 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/972cd5cc9f9f3d12b7d52d76.pdf "PDF - 405.6 kio")
 
 **Livret de l’animateur**

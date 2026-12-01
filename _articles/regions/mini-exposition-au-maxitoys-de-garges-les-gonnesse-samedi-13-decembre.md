@@ -18,7 +18,7 @@ Dans le cadre de notre partenariat avec le magasin Maxi Toys de Garges-Lès-Gonn
 
 N’hésitez pas à passer pour nous dire coucou ou présenter quelques créations, et n’oubliez pas vos cartes d’adhérent puisque dans le cadre du partenariat, tous les membres FreeLUG disposent d’une réduction de 15% sur les achats LEGO.
 
-**–** Adresse : Maxi Toys, Pont de Pierre, avenue de Stalingrad, 95145 Garges-Lès-Gonnesse  
-**–** Horaires d’ouverture : 10h00-19h00
+* Adresse : Maxi Toys, Pont de Pierre, avenue de Stalingrad, 95145 Garges-Lès-Gonnesse
+* Horaires d’ouverture : 10h00-19h00
 
 Erik & Manu

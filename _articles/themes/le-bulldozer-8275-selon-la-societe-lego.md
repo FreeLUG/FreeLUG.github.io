@@ -19,19 +19,20 @@ source_url: "https://www.freelug.org/spip.php?article639"
 Un conseil habituel que l’on donne aux jeunes constructeurs, c’est d’étudier à fond le modèle qu’ils veulent modéliser avant de s’attaquer à la construction. En ce qui concerne le bulldozer [^1], il semble que les designers LEGO aient suivi ce précieux conseil.
 
 Le 8275 est un modèle réduit d’un bulldozer conventionnel. Les bulldozers sont de puissants tracteurs à chenilles équipés d’une lame à l’avant et de socs de ripage à l’arrière. Cette définition souligne trois caractéristiques principales :  
-**–** tracteur à chenille : le bulldozer est équipé de chenilles à la place de roues, permettant de diminuer la pression au sol en répartissant le poids sur une plus grande surface, permettant ainsi au tracteur d’évoluer en terrain meuble (boue ou neige par exemple).
+
+* tracteur à chenille : le bulldozer est équipé de chenilles à la place de roues, permettant de diminuer la pression au sol en répartissant le poids sur une plus grande surface, permettant ainsi au tracteur d’évoluer en terrain meuble (boue ou neige par exemple).
 
 ![](/media/archive/2007/4e05545cd9547d87a01dc634.webp)
 
   
-**–** la lame est employée pour pousser ou dégager de grandes quantités de terre, déblai, sable, détritus, etc.
+* la lame est employée pour pousser ou dégager de grandes quantités de terre, déblai, sable, détritus, etc.
 
 ![](/media/archive/2007/3f19f2ea5f67f5c73a8afd99.webp)
 
 **Lame avant**
 
   
-**–** le dispositif de ripage est constitué d’un ou plusieurs socs (généralement 2 ou 3). Le dispositif de ripage ameublit les sols rocailleux. Le soc unique est préféré pour les travaux durs.
+* le dispositif de ripage est constitué d’un ou plusieurs socs (généralement 2 ou 3). Le dispositif de ripage ameublit les sols rocailleux. Le soc unique est préféré pour les travaux durs.
 
 ![](/media/archive/2007/458c9d36457d05b0a996c199.webp)
 

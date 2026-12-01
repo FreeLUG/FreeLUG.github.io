@@ -17,32 +17,33 @@ CR de la réunion du CA du 3 septembre 2012
 _Début de séance : 20h35_
 
 _Présents (12) :_  
-**–** Erik Amzallag  
-**–** Emmanuel Bonnard  
-**–** Pierre Charles  
-**–** Daniela Drost  
-**–** Sébastien Hamon  
-**–** Philippe Label  
-**–** Jérémy Roblin  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Jean-Claude Petit  
-**–** Jérôme Teissier  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Emmanuel Bonnard
+* Pierre Charles
+* Daniela Drost
+* Sébastien Hamon
+* Philippe Label
+* Jérémy Roblin
+* Pierre Laurenge
+* Richard Lemeiter
+* Jean-Claude Petit
+* Jérôme Teissier
+* Xavier Viallefont
 
 _Ordre du jour :_
 
-**–** Expositions validées  
-**–** BE Veneux-les-Sablons  
-**–** BE Parigné l’Évêque  
-**–** BE Rhône-Alpes  
-**–** Participation à une exposition avec LEGO FR à la Conciergerie à Paris  
-**–** Participation à GEEKOPOLIS  
-**–** Bilan de l’exposition à la Cité de l’Architecture  
-**–** Commandes groupées  
-**–** Création comités régionaux  
-**–** Retour sur la réunion avec LEGO France  
-**–** Modération
+* Expositions validées
+* BE Veneux-les-Sablons
+* BE Parigné l’Évêque
+* BE Rhône-Alpes
+* Participation à une exposition avec LEGO FR à la Conciergerie à Paris
+* Participation à GEEKOPOLIS
+* Bilan de l’exposition à la Cité de l’Architecture
+* Commandes groupées
+* Création comités régionaux
+* Retour sur la réunion avec LEGO France
+* Modération
 
 ## Expositions
 
@@ -89,19 +90,24 @@ Le CA a rédigé lors de sa rencontre de visu du mois de juillet une proposition
 
 **Décisions prises :**  
 Les électeurs demandant la création d’un CoR doivent être majeurs.  
-**–** 12 **OUI**
+
+* 12 **OUI**
 
 Vérifier que la majorité simple est respectée dans chaque Département revendiqué par le futur CoR.  
-**–** 12 **OUI**
+
+* 12 **OUI**
 
 Après le vote majoritaire en AG, le CoR est créé pour une durée de trois ans.  
-**–** 12 **OUI**
+
+* 12 **OUI**
 
 A l’issue de cette période, les conditions de validité du CoR sont réexaminées exactement comme s’il s’agissait de sa création à la différence que si les conditions de création sont toujours satisfaites, le CoR est reconduit automatiquement pour les trois années suivantes.  
-**–** 12 **OUI**
+
+* 12 **OUI**
 
 Dans le cas où les conditions de création ne seraient pas satisfaites, le CA procède à la dissolution du CoR.  
-**–** 12 **OUI**
+
+* 12 **OUI**
 
 Le texte complet du [règlement pour la création des Comités Régionaux](/articles/reglement-sur-les-comites-regionaux/) est disponible sur le site de FreeLUG.
 

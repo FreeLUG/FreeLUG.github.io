@@ -18,30 +18,32 @@ _Début de séance : 20h05_
 
 _Présents (11) :_
 
-**–** Erik Amzallag  
-**–** Emmanuel Bonnard  
-**–** Pierre Charles  
-**–** Pierrick Dauny  
-**–** Daniela Drost  
-**–** Jérémy Roblin  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Jérôme Teissier  
-**–** Laurent Thevenard  
-**–** Xavier Viallefont
+* Erik Amzallag
+* Emmanuel Bonnard
+* Pierre Charles
+* Pierrick Dauny
+* Daniela Drost
+* Jérémy Roblin
+* Pierre Laurenge
+* Richard Lemeiter
+* Jérôme Teissier
+* Laurent Thevenard
+* Xavier Viallefont
 
 _Ordre du jour :_
 
 -   Expositions/Animations à valider :  
-    **–** Japan Expo  
-    **–** Lego Fan weekend à Skaerbaek (DK)  
-    **–** Exposition de Science-Fiction à Migennes  
-    **–** Exposition de Bolbec (76)  
-    **–** Comminges Expo Modélisme  
-    **–** Animation à Joinville le Pont  
-    **–** Animation Ludothèque Issy-les-Moulineaux  
-    **–** Animation Meli Melo Del Mundo  
-    **–** Animation Comité des fêtes d’Arneke (59)
+
+    * Japan Expo
+    * Lego Fan weekend à Skaerbaek (DK)
+    * Exposition de Science-Fiction à Migennes
+    * Exposition de Bolbec (76)
+    * Comminges Expo Modélisme
+    * Animation à Joinville le Pont
+    * Animation Ludothèque Issy-les-Moulineaux
+    * Animation Meli Melo Del Mundo
+    * Animation Comité des fêtes d’Arneke (59)
+
 -   Briqu’expo en Rhône-Alpes
 -   Exposition à la cité de l’architecture
 -   Briqu’Expo, Parigné-l’Evêque
@@ -81,33 +83,33 @@ FreeLUG participera à l’édition 2012 de l’exposition de modélisme de Bolb
 
 **Comminges Expo Modélisme**
 
-**–** Lieu : Montréjeau (31)  
-**–** Dates : 29-30 septembre 2012
+* Lieu : Montréjeau (31)
+* Dates : 29-30 septembre 2012
 
 **Animation à Joinville le Pont**
 
-**–** Lieu : Joinville le Pont  
-**–** Dates : entre les 20 et 24 février 2012  
-**–** Public visé : jeunes de 7 à 17 ans
+* Lieu : Joinville le Pont
+* Dates : entre les 20 et 24 février 2012
+* Public visé : jeunes de 7 à 17 ans
 
 **Animation Ludothèque Issy-les-Moulineaux**
 
-**–** Lieu : Issy-les -Moulineaux (92)  
-**–** Dates : du 9 mars au 9 mai  
-**–** Thème : "retour vers le futur"  
-**–** Demande : animation (type construction de la fusée).
+* Lieu : Issy-les -Moulineaux (92)
+* Dates : du 9 mars au 9 mai
+* Thème : "retour vers le futur"
+* Demande : animation (type construction de la fusée).
 
 **Animation Meli Melo Del Mundo**
 
-**–** Lieux : Seine-et-Marne (77)  
-**–** Date : 19 mai 2012  
-**–** Demande : participation au festival annuel de l’association Meli Melo Del Mundo
+* Lieux : Seine-et-Marne (77)
+* Date : 19 mai 2012
+* Demande : participation au festival annuel de l’association Meli Melo Del Mundo
 
 **Animation Comité des fêtes d’Arneke (59)**
 
-**–** Lieu : Arneke, Nord (59)  
-**–** Date : 29 juillet  
-**–** Demande : participation à une journée sur le modélisme
+* Lieu : Arneke, Nord (59)
+* Date : 29 juillet
+* Demande : participation à une journée sur le modélisme
 
 ## Briqu’Expo en Rhône-Alpes
 

@@ -20,12 +20,12 @@ Il y a un prix affiché sur la boite de 17,61 euros, mais je l’ai payée seule
 
 Je vais commencer par le tableau habituel mais vous vous doutez bien que cette boite n’est plus disponible.
 
-**–** Année d’édition 2003 pour environ 24 Euros  
-**–** Disponibilité normale en neuf sur Bricklink, à l’heure où je fais cet article  
-**–** prix environ 49 euros  
-**–** 324 pièces  
-**–** Aucune minifig dans cette boite  
-**–** temps de montage pour le robot : une heure.
+* Année d’édition 2003 pour environ 24 Euros
+* Disponibilité normale en neuf sur Bricklink, à l’heure où je fais cet article
+* prix environ 49 euros
+* 324 pièces
+* Aucune minifig dans cette boite
+* temps de montage pour le robot : une heure.
 
 La boite présente le robot qui est la pièce principale de ce set. Vous pouvez constater par vous même l’état un peu aplati du carton.
 

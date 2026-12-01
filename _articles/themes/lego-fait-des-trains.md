@@ -34,15 +34,15 @@ Ceci est peut être le plus surprenant : la société LEGO® fait du train mais
 
 Bien sur, la gamme Train a subit des modifications au cours des années. On distingue trois principales époques.
 
-**–** \[L’époque bleu\]
+* \[L’époque bleu\]
 
 L’époque bleu de 1966 à 1979 est marquée par l’usage de rails bleus. Les trains sont motorisés à l’aide d’un boîtier de piles (4.5V) embarqué.
 
-**–** \[L’époque grise\]
+* \[L’époque grise\]
 
 qui dura de 1980 à 1990. Marqué par l’emploi de rails gris clair et d’une alimentation par troisième rail en 12V. On note aussi la présence d’automatismes (signalisations de voie par exemple).
 
-**–** \[L’époque 9 volts\]
+* \[L’époque 9 volts\]
 
 L’époque actuelle a débuté en 1991. Des rails gris foncés avec éléments conducteurs métalliques en sont la marque de fabrique [^2]. C’est cette époque que nous allons détailler.
 
@@ -55,17 +55,18 @@ Comme nous venons de le voir, le train LEGO aujourd’hui c’est le train 9V. N
 ## Les sets officiels
 
 Dans les "coffrets" complets, vous trouverez le plus généralement :  
-**–** une locomotive  
-**–** un ou plusieurs wagons  
-**–** un moteur pour la locomotive  
-**–** des rails  
-**–** une alimentation qui fait aussi office de régulateur de vitesse.
+
+* une locomotive
+* un ou plusieurs wagons
+* un moteur pour la locomotive
+* des rails
+* une alimentation qui fait aussi office de régulateur de vitesse.
 
 Vous pourrez en trouver trois en ce moment :
 
-**–** Le "High speed train" [4511](http://guide.lugnet.com/set/4511)  
-**–** Le "Cargo train" [4512](http://guide.lugnet.com/set/4512)  
-**–** Le "Motorized Hogwarts express" [10132](http://guide.lugnet.com/set/10132)
+* Le "High speed train" [4511](http://guide.lugnet.com/set/4511)
+* Le "Cargo train" [4512](http://guide.lugnet.com/set/4512)
+* Le "Motorized Hogwarts express" [10132](http://guide.lugnet.com/set/10132)
 
 ![](/media/archive/2005/bf914459999a9a8ad355db9d.webp)
 
@@ -73,9 +74,9 @@ Le "Cargo train" est particulièrement apprécié par les adultes, [contrairemen
 
 Ces sets constituent un bon achat pour débuter. D’ailleurs ce sont les seuls que vous trouverez (difficilement) en vente en magasin. Toutefois, les personnes qui sont déjà équipées [^3] ne les apprécient guère car :
 
-**–** Les rails sont en grande majorité des rails courbes, [^4] qui sont rapidement en surnombre.  
-**–** De la même manière, les régulateurs de vitesse surnuméraires s’accumulent. Il ne vous en faudra toujours qu’un même si vous triplez la taille du circuit de base [^5]  
-**–** Le prix d’un set complet est renchérit par la présence de ces pièces qui ne sont utiles qu’aux débutants. (un set complet coûte généralement entre 100 et 150 euros)
+* Les rails sont en grande majorité des rails courbes, [^4] qui sont rapidement en surnombre.
+* De la même manière, les régulateurs de vitesse surnuméraires s’accumulent. Il ne vous en faudra toujours qu’un même si vous triplez la taille du circuit de base [^5]
+* Le prix d’un set complet est renchérit par la présence de ces pièces qui ne sont utiles qu’aux débutants. (un set complet coûte généralement entre 100 et 150 euros)
 
 Pour palier à ces inconvénients, la société LEGO® met en vente les locomotives et les wagons, sans les accessoires, mais uniquement sur Internet. Vous ne trouverez donc pas ces sets en magasins (Ce sont des exclusifs [ShopAtHome](http://shop.lego.com/department.asp?d=12&t=7))
 
@@ -83,10 +84,10 @@ En ce moment sont disponibles :
 
 Locomotives :
 
-**–** La Santa Fe super chief [10020](http://guide.lugnet.com/set/10020)  
-**–** La Burlington Northern Santa Fe [10133](http://guide.lugnet.com/set/10133)  
-**–** La locomotive du train grande vitesse [10157](http://guide.lugnet.com/set/10157)  
-**–** et la série des locomotives vapeurs de grande ou petite taille, dans différents coloris, avec ou sans tender [vapeurs](http://guide.lugnet.com/set/3741).
+* La Santa Fe super chief [10020](http://guide.lugnet.com/set/10020)
+* La Burlington Northern Santa Fe [10133](http://guide.lugnet.com/set/10133)
+* La locomotive du train grande vitesse [10157](http://guide.lugnet.com/set/10157)
+* et la série des locomotives vapeurs de grande ou petite taille, dans différents coloris, avec ou sans tender [vapeurs](http://guide.lugnet.com/set/3741).
 
 Parmi ces modèles, c’est sans doute la Santa Fe qui a connu le plus grand succès auprès des fans adultes.
 
@@ -94,11 +95,11 @@ Parmi ces modèles, c’est sans doute la Santa Fe qui a connu le plus grand suc
 
 Wagons :
 
-**–** Le "TTX Intermodal double-stack car" [10170](http://guide.lugnet.com/set/10170)  
-**–** La voiture du train grande vitesse [10158](http://guide.lugnet.com/set/10158)  
-**–** Le wagon plat à rancher [10013](http://guide.lugnet.com/set/10013)  
-**–** Le "hopper wagon" [10017](http://guide.lugnet.com/set/10017)  
-**–** Les voitures Santa Fe [10022](http://guide.lugnet.com/set/10022) et [10025](http://guide.lugnet.com/set/10025)
+* Le "TTX Intermodal double-stack car" [10170](http://guide.lugnet.com/set/10170)
+* La voiture du train grande vitesse [10158](http://guide.lugnet.com/set/10158)
+* Le wagon plat à rancher [10013](http://guide.lugnet.com/set/10013)
+* Le "hopper wagon" [10017](http://guide.lugnet.com/set/10017)
+* Les voitures Santa Fe [10022](http://guide.lugnet.com/set/10022) et [10025](http://guide.lugnet.com/set/10025)
 
 Comme pour les locomotives, là encore ce sont les modèles Santa Fe qui sont les plus populaires parmi les fans adultes.
 
@@ -106,7 +107,7 @@ Comme pour les locomotives, là encore ce sont les modèles Santa Fe qui sont le
 
 ## Les pièces "trains"
 
-**–** Les rails
+* Les rails
 
 Vous trouverez dans les sets de bases surtout des rails courbes. Pour vous constituer un réseau digne de ce nom, vous pourrez donc acheter en accessoires :
 
@@ -118,7 +119,7 @@ Vous trouverez dans les sets de bases surtout des rails courbes. Pour vous const
 
 Vous trouverez [ici](http://www.ngltc.org/train_depot/plans.htm) de nombreux exemples de réseaux possibles.
 
-**–** régulateur de vitesse.
+* régulateur de vitesse.
 
 N’en achetez pas en accessoire, vous en trouverez à meilleur compte dans les sets complets.
 
@@ -130,7 +131,7 @@ Attention toutefois à ne pas "charger" le réseau avec trop de locomotives. L�
 
 Une astuce consiste alors à brancher deux régulateurs de vitesse (plutôt de part et d’autre du réseau). Ils sont protégés et ne craignent pas trop les court-circuit et autres surcharges.
 
-**–** Les boggies
+* Les boggies
 
 Ce qui fait qu’une locomotive est une locomotive, c’est aussi le boggie.
 
@@ -160,7 +161,7 @@ La motorisation se fait à l’aide d’un boggie spécifique à deux essieux qu
 
 ![](/media/archive/2005/0ce0c9d99c42468f4eb30a81.webp)
 
-**–** Les attelages
+* Les attelages
 
 Ce qui fait qu’un train est un train, c’est aussi l’attelage.
 
@@ -168,7 +169,7 @@ Là aussi, un seul est proposé, noir (avec les tampons noir ou gris). Le lien s
 
 ![](/media/archive/2005/6657871456577030090a80c8.webp)
 
-**–** autres pièces trains.
+* autres pièces trains.
 
 Vous trouverez aussi dans les sets trains des pièces relativement spécifiques, parmi elles :
 
@@ -190,23 +191,23 @@ Voyez à ce propos l’article sur [l’adhésion de FreeLUG à la FFMF](/articl
 
 Parmi les adultes fan de LEGO® le train est un des sujets le plus populaire avec le médiéval, l’espace, et le Technic/Mindstorms. Il n’est donc pas étonnant de trouver sur Internet des créations personnelles (MOC) de fans adultes, parfois avec les notices de montages :
 
-**–** les [créations de James Mathis](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=1636) sont réputées.
+* les [créations de James Mathis](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=1636) sont réputées.
 
-**–** [Building Instruction Portal](http://www.bricksonthebrain.com/instructions/main.cfm?cat=1) regroupe des instructions de montage
+* [Building Instruction Portal](http://www.bricksonthebrain.com/instructions/main.cfm?cat=1) regroupe des instructions de montage
 
-**–** [MOCPages](http://www.mocpages.com/directory.php/7) est une source intarissable d’inspiration.
+* [MOCPages](http://www.mocpages.com/directory.php/7) est une source intarissable d’inspiration.
 
-**–** Ne loupez pas la [BB63000 de Pascal](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=119428)
+* Ne loupez pas la [BB63000 de Pascal](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=119428)
 
-**–** Enfin le site de Jeroeen vous propose des images hautes définitions de modèles CAO : [Digitalbricks](http://www.digitalbricks.nl/)
+* Enfin le site de Jeroeen vous propose des images hautes définitions de modèles CAO : [Digitalbricks](http://www.digitalbricks.nl/)
 
 ## Sujets connexes
 
-**–** Mais alors, il existe des pièces autres que les briques ?
+* Mais alors, il existe des pièces autres que les briques ?
 
 Oui. En fait, nous utilisons des briques classiques telles que vous les connaissez mais aussi de nombreuses pièces spécifiques (plaques, plaques modifiées, briques pentues, modifiées, fenêtres et portes, accessoires divers etc.)
 
-**–** Pour vos créations personnelles (MOCs), ou trouvez vous toutes ces pièces ?
+* Pour vos créations personnelles (MOCs), ou trouvez vous toutes ces pièces ?
 
 Il faut comprendre que les fans adultes de LEGO ont généralement un très gros budget consacré à leur hobby et il est plutôt courant de voir des collections de plus de 50.000 pièces LEGO®, ce qui représente une valeur de 5.000 euros. Ces chiffres ne sont pas la pour "impressionner" (d’ailleurs cela n’impressionera sans doute pas les modélistes ferroviaires classiques) mais pour faire comprendre que l’on ne pense pas le train LEGO en terme de "jouet" mais bien en terme de "hobby" - les moyens que l’on y consacre sont différents. Les pièces peuvent venir d’autres séries LEGO® comme "Designer", "Star Wars" ou "Harry Potter" ou bien de sets "Train" achetés en double.
 
@@ -229,11 +230,11 @@ La gamme DUPLO, réservée aux plus jeunes enfants, est aussi l’objet de [sets
 
 ## Pour en savoir plus
 
-**–** N’hésitez pas à fouiller dans la [section train de FreeLUG](/themes/train/) où d’autres articles sur le sujet "train LEGO" vous attendent.
+* N’hésitez pas à fouiller dans la [section train de FreeLUG](/themes/train/) où d’autres articles sur le sujet "train LEGO" vous attendent.
 
-**–** Le [livre de Jake McKee](/articles/getting-started-with-lego-trains-de-jake-mckee/), en anglais malheureusement, est une très bonne entrée en matière en ce qui concerne le train LEGO 9V.
+* Le [livre de Jake McKee](/articles/getting-started-with-lego-trains-de-jake-mckee/), en anglais malheureusement, est une très bonne entrée en matière en ce qui concerne le train LEGO 9V.
 
-**–** Le [site officiel de LEGO®](http://www.lego.com/) propose aussi une [section Train](http://www.lego.com/eng/trains/)
+* Le [site officiel de LEGO®](http://www.lego.com/) propose aussi une [section Train](http://www.lego.com/eng/trains/)
 
 [^1]: Les raisons de cette absence ne sont pas toujours claires
 

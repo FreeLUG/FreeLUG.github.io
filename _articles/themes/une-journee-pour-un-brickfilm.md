@@ -34,17 +34,17 @@ Aucun scénario n’a été fixé avant le jour j ! en fait cela s’est décid
 **Le tournage :**  
 On peut résumer la journée ainsi : la stop-motion c’est 30% de technique de base et 70% de débrouille et d’inventivité. Voici une liste de petits trucs utilisés sur ces 20 secondes de film :
 
-**–** Speeder monté sur rotules pour reproduire le roulis d’un véhicule en lévitation :
+* Speeder monté sur rotules pour reproduire le roulis d’un véhicule en lévitation :
 
 ![](/media/archive/2005/1800c505d032157f60fc8b5d.webp)
 
-**–** Travelling [^6] du premier plan réalisé en faisant bouger le décor et non la caméra.  
-**–** Feux tricolores éclairés par un pinceau de lumière pour donner l’apparence du feu rouge.  
-**–** Joe vig éclairé par des lucioles de modélisme placées entre lui et la Webcam (4cm !) :
+* Travelling [^6] du premier plan réalisé en faisant bouger le décor et non la caméra.
+* Feux tricolores éclairés par un pinceau de lumière pour donner l’apparence du feu rouge.
+* Joe vig éclairé par des lucioles de modélisme placées entre lui et la Webcam (4cm !) :
 
 ![](/media/archive/2005/55a1fbcec4202fe71743c4b5.webp)
 
-**–** Animation de la boite de pizza devant le nez de Dark Vador : Joe Vig n’apparaît pas, seule la boite est animée grâce à une antenne lego devant la webcam :
+* Animation de la boite de pizza devant le nez de Dark Vador : Joe Vig n’apparaît pas, seule la boite est animée grâce à une antenne lego devant la webcam :
 
 ![](/media/archive/2005/23288c4188200b7d775e1547.webp)
 

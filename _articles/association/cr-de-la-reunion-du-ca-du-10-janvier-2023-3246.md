@@ -15,20 +15,22 @@ CR de la réunion du CA du 10 janvier 2023
 _Début de séance : 20h45_
 
 Présents (10) :  
-**–** Erik Amzallag  
-**–** Olivier Barbier  
-**–** Emmanuel Bonnard  
-**–** Pierre Charles  
-**–** François Disdier  
-**–** Florent Dumenil  
-**–** Jean-Jacques Favot  
-**–** Sébastien Hamon  
-**–** Richard Lemeiter  
-**–** Didier Malon
+
+* Erik Amzallag
+* Olivier Barbier
+* Emmanuel Bonnard
+* Pierre Charles
+* François Disdier
+* Florent Dumenil
+* Jean-Jacques Favot
+* Sébastien Hamon
+* Richard Lemeiter
+* Didier Malon
 
 Excusés (2) :  
-**–** Stéphane Paradot  
-**–** Chrystelle Aubin-Maquet
+
+* Stéphane Paradot
+* Chrystelle Aubin-Maquet
 
 _Ordre du jour :_
 

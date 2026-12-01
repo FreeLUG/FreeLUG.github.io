@@ -13,13 +13,13 @@ source_url: "https://www.freelug.org/spip.php?article2501"
 
 Toujours attiré par les engins tout terrain et les boites LEGO à bon prix, j’ai pu me prendre cette nouvelle référence. Je vous fait part ici de son montage.
 
-**–** Référence 60122 sortie en 2016  
-**–** Prix de la boite sur le shop : 29,99 Euros  
-**–** Nombre de pièces : 324  
-**–** Minifigs : 3  
-**–** Véhicules : 2  
-**–** Ratio 0,09 Euros/pièces  
-**–** Environ 1h de montage pour l’ensemble.
+* Référence 60122 sortie en 2016
+* Prix de la boite sur le shop : 29,99 Euros
+* Nombre de pièces : 324
+* Minifigs : 3
+* Véhicules : 2
+* Ratio 0,09 Euros/pièces
+* Environ 1h de montage pour l’ensemble.
 
 Déjà en possession du 4X4 tout terrain référence 60121, j’ai complété ma petite collection avec cette nouvelle boite. Un bel engin sur chenille qui rappelle les dameuses de piste de ski, utilisé ici pour accéder au plus près des coulées de lave des volcans......
 

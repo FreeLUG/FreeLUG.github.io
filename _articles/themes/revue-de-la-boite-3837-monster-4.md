@@ -50,8 +50,9 @@ Au cours de la partie, lorsque les pions ne sont pas encore placés sur le plate
 **Les pions rangés sur une plate triangulaire**
 
 Parlons du jeu maintenant. Je vous ai indiqué au début de l’article qu’il s’agit d’un morpion, et peut-être craignez vous que l’intérêt du jeu soit vraiment limité. Mais à vrai dire deux éléments perturbent sérieusement le déroulement de la partie :  
-**–** d’abord les squelettes blancs qui sont des jokers servant à tous les joueurs ;  
-**–** puis la présence de l’araignée qui fait fuir tout le monde (sauf les squelettes).
+
+* d’abord les squelettes blancs qui sont des jokers servant à tous les joueurs ;
+* puis la présence de l’araignée qui fait fuir tout le monde (sauf les squelettes).
 
 Remarquez que le cimetière est découpé en quatre zones, deux zones gris clair et deux zones gris foncé. Le dé possède aussi des faces gris clair et gris foncé, le lancé le dé permet d’indiquer sur quelle zone du cimetière on peut poser un de ses pions.
 

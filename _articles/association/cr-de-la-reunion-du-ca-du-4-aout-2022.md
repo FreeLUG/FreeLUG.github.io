@@ -27,29 +27,32 @@ source_url: "https://www.freelug.org/spip.php?article3228"
 _Début de séance : 20h45_
 
 _Présents (9) :_  
-**–** Erik Amzallag  
-**–** Chrystelle Aubin-Maquet  
-**–** Olivier Barbier  
-**–** Emmanuel Bonnard  
-**–** Pierre Charles  
-**–** Sébastien Hamon  
-**–** Richard Lemeiter  
-**–** Didier Malon  
-**–** Stéphane Paradot
+
+* Erik Amzallag
+* Chrystelle Aubin-Maquet
+* Olivier Barbier
+* Emmanuel Bonnard
+* Pierre Charles
+* Sébastien Hamon
+* Richard Lemeiter
+* Didier Malon
+* Stéphane Paradot
 
 _Absents (3) :_  
-**–** François Disdier  
-**–** Florent Dumenil  
-**–** Jean-Jacques Favot
+
+* François Disdier
+* Florent Dumenil
+* Jean-Jacques Favot
 
 **1\. Conclusions de la réunion exceptionnelle du bureau du 02 août 2022**
 
 Richard a sollicité une réunion exceptionnelle du bureau en préalable de la réunion du CA, pour aborder le sujet de la désorganisation actuelle du bureau, un point comptable et un point organisationnel des Briqu’Expo.  
-**–** Sébastien nous avait fait part courant mai de son souhait de se retirer à court terme de ses fonctions de secrétaire. Le retard cumulé dans les comptes rendus depuis la dernière AG et dans le suivi des messages de la boite contact nous pousse à acter sa démission du poste de secrétaire. Chrystelle, jusqu’alors secrétaire adjointe, reprend le poste, et Florent conserve son rôle d’adjoint. Cette nouvelle composition est validée par le CA.  
-**–** Erik, Sébastien et Richard, qui couvrent une grande majorité du travail du réalisé, s’engagent à dresser la liste exhaustive de leurs tâches pour identifier lesquelles pourraient être déléguées pour soulager leur charge.  
-**–** Pour le suivi des expositions, un formulaire pour la prise de contact lors des demandes va être élaboré, ainsi qu’une fiche d’aide à l’organisation d’une exposition.  
-**–** Richard rappelle que pour tout sujet entrainant les fonds de l’association, il est bon d’attendre les trésoriers (en cas d’absence pour congés par exemple).  
-**–** Concernant les Briqu’Expo, Pierre, Manu et Chrystelle vont travailler sur la mise en place d’un cahier des charges pour l’aide à l’organisation des BE comprenant en autre la définition d’une BE.
+
+* Sébastien nous avait fait part courant mai de son souhait de se retirer à court terme de ses fonctions de secrétaire. Le retard cumulé dans les comptes rendus depuis la dernière AG et dans le suivi des messages de la boite contact nous pousse à acter sa démission du poste de secrétaire. Chrystelle, jusqu’alors secrétaire adjointe, reprend le poste, et Florent conserve son rôle d’adjoint. Cette nouvelle composition est validée par le CA.
+* Erik, Sébastien et Richard, qui couvrent une grande majorité du travail du réalisé, s’engagent à dresser la liste exhaustive de leurs tâches pour identifier lesquelles pourraient être déléguées pour soulager leur charge.
+* Pour le suivi des expositions, un formulaire pour la prise de contact lors des demandes va être élaboré, ainsi qu’une fiche d’aide à l’organisation d’une exposition.
+* Richard rappelle que pour tout sujet entrainant les fonds de l’association, il est bon d’attendre les trésoriers (en cas d’absence pour congés par exemple).
+* Concernant les Briqu’Expo, Pierre, Manu et Chrystelle vont travailler sur la mise en place d’un cahier des charges pour l’aide à l’organisation des BE comprenant en autre la définition d’une BE.
 
 **2\. Validation d’expositions**
 

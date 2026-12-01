@@ -20,11 +20,11 @@ Ce train grande vitesse s’inspire très ouvertement du TGV Sud-Est historique,
 
 ## Résumé
 
-**–** Référence : 10233  
-**–** Nom : Horizon Express  
-**–** Nombre de pièces : 1351  
-**–** Année de sortie : 2013  
-**–** Prix : 99,99 €
+* Référence : 10233
+* Nom : Horizon Express
+* Nombre de pièces : 1351
+* Année de sortie : 2013
+* Prix : 99,99 €
 
 ## Le contenu
 

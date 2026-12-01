@@ -17,31 +17,33 @@ CR de la réunion du CA du 20 Mars 2016
 _Début de séance : 11h00_
 
 _Présents (9) :_  
-**–** Erik Amzallag  
-**–** Pierre Charles  
-**–** Antoine Clément-Larosière  
-**–** Daniela Drost  
-**–** Sébastien Hamon  
-**–** Philippe Label  
-**–** Richard Lemeiter  
-**–** Xavier Viallefont  
-**–** Yannick Vignat
+
+* Erik Amzallag
+* Pierre Charles
+* Antoine Clément-Larosière
+* Daniela Drost
+* Sébastien Hamon
+* Philippe Label
+* Richard Lemeiter
+* Xavier Viallefont
+* Yannick Vignat
 
 _Excusés (3) :_  
-**–** Pierre Laurenge  
-**–** Jérôme Teissier  
-**–** Lucie Vigreux
+
+* Pierre Laurenge
+* Jérôme Teissier
+* Lucie Vigreux
 
 _Ordre du jour :_
 
-**–** Renouvellement du bureau  
-**–** Attribution des rôles  
-**–** Modification de l’adresse de domiciliation de l’association  
-**–** Association d’intérêt général  
-**–** Utilisation des dons LEGO DK 2016  
-**–** Retour sur la réunion chez LEGO France  
-**–** Expositions  
-**–** Briqu’Events
+* Renouvellement du bureau
+* Attribution des rôles
+* Modification de l’adresse de domiciliation de l’association
+* Association d’intérêt général
+* Utilisation des dons LEGO DK 2016
+* Retour sur la réunion chez LEGO France
+* Expositions
+* Briqu’Events
 
 -   BE Montdidier
 
@@ -104,8 +106,9 @@ Question posée à LEGO France : _Que se passe-t-il pour les animations dans le
 
 Information communiquée par LEGO France :  
 LEGO modifie/rappelle sa politique concernant l’affichage publicitaire d’événements qu’il soutient :  
-**–** Interdiction d’utiliser des photos LEGO de licence (Star Wars, Marvel, etc.)  
-**–** Logo LEGO pas plus grand que les autres, séparé des autres logos par un espace d’un demi logo et obligation de mettre la mention _soutenu par_.
+
+* Interdiction d’utiliser des photos LEGO de licence (Star Wars, Marvel, etc.)
+* Logo LEGO pas plus grand que les autres, séparé des autres logos par un espace d’un demi logo et obligation de mettre la mention _soutenu par_.
 
 De plus il est probable qu’à l’avenir l’utilisation des minifigs soit interdite sur les affiches et flyers.
 

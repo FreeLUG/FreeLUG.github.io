@@ -18,7 +18,7 @@ _[English version](http://brickerik.free.fr/brickciel/index.php?langue=en)_
 
 Plusieurs tailles de modules peuvent exister.
 
-**–** **Le module simple** (24x24) : module de base. Hauteur : 8 + 1/3
+* **Le module simple** (24x24) : module de base. Hauteur : 8 + 1/3
 
 |  |  |
 | --- | --- |
@@ -38,27 +38,30 @@ _Les couleurs sont données à titre indicatif._
 
 Deux tours peuvent être réalisée à partir de modules simples, et certains étages reliés par une passerelle. Les deux tours seront espacées de 8 tenons. Il est alors important que chaque module respecte la hauteur 8 + 1/3 (ou un multiple)
 
-**–** **Variante du module simple à passerelle** et exemples de passerelles
+* **Variante du module simple à passerelle** et exemples de passerelles
 
 |  |  |  |  |
 | --- | --- | --- | --- |
 | [![](/media/archive/2003/edb712d2583f78d7ad7c1d3e.webp)](http://brickerik.free.fr/brickciel/images/expl_mod_pas.jpg) | [![](/media/archive/2003/3a556c583224eaa36889ffc1.webp)](http://brickerik.free.fr/brickciel/images/mod_pass.jpg) | [![](/media/archive/2003/1743b1ae39b4fa54f885d835.webp)](http://brickerik.free.fr/brickciel/images/passerelle_01.jpg) | [![](/media/archive/2003/2b0690f5528e06c22fb4d520.webp)](http://brickerik.free.fr/brickciel/images/passerelle_02.jpg) |
 
-**–** **Le module double** (56 x24)  
+* **Le module double** (56 x24)
+
 Il correspond à la fusion de deux modules simples séparés de 8 tenons.
 
 |  |  |  |
 | --- | --- | --- |
 | [![](/media/archive/2003/b6346adafd051e58fc630619.webp)](http://brickerik.free.fr/brickciel/images/mod_double_03.jpg) | [![](/media/archive/2003/8eb394fb98c4fbec776004ed.webp)](http://brickerik.free.fr/brickciel/images/mod_double_top.jpg) | [![](/media/archive/2003/11995a5e83b2e6c5460e31fd.webp)](http://brickerik.free.fr/brickciel/images/mod_double_02.jpg) |
 
-**–** **Le module triple** (56 x56)  
+* **Le module triple** (56 x56)
+
 Il correspond à la fusion de trois modules simples positionnés en L et séparés de 8 tenons chacun.
 
 |  |  |
 | --- | --- |
 | [![](/media/archive/2003/e231b7fa4993a6dbc1628517.webp)](http://brickerik.free.fr/brickciel/images/mod_triple_03.jpg) | [![](/media/archive/2003/93953f07e0c5ebe0068b524b.webp)](http://brickerik.free.fr/brickciel/images/mod_triple_top.jpg) |
 
-**–** **Le module quadruple (ou carré)** (56x56)  
+* **Le module quadruple (ou carré)** (56x56)
+
 Il correspond à la fusion de quatre modules simples positionnés en carré et séparés de 8 tenons chacun.
 
 |  |  |
@@ -71,7 +74,7 @@ A partir de ces 4 modules différents, on peut obtenir un grand nombre de config
 | --- | --- | --- |
 | [![](/media/archive/2003/beee97c088df969d7d60d863.webp)](http://brickerik.free.fr/brickciel/images/expl01.jpg) | [![](/media/archive/2003/d4e151a2ffeabbbcdc9c63fc.webp)](http://brickerik.free.fr/brickciel/images/expl02.jpg) | [![](/media/archive/2003/acc5be1b5f597347d7f2197f.webp)](http://brickerik.free.fr/brickciel/images/expl03.jpg) |
 
-**–** **Aménagement**
+* **Aménagement**
 
 Chaque module devra etre aménagé. Il existe de nombreuses possibilités : bureaux, appartements, restaurant, boutiques, musée, salle de sport, serre, terrasse... Il est possible de faire un module correspondants à 2 ou plusieurs étages pour y créer des mezanines, ou si l’aménagement l’y oblige (un musée avec un tyrex...) ;
 

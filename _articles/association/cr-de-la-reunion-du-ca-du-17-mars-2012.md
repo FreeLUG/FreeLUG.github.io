@@ -17,45 +17,46 @@ CR de la réunion du CA du 17 mars 2012
 _Début de séance : 19h20_
 
 _Présents (12) :_  
-**–** Erik Amzallag  
-**–** Emmanuel Bonnard  
-**–** Pierre Charles  
-**–** Daniela Drost  
-**–** Sébastien Hamon  
-**–** Philippe Label  
-**–** Jérémy Roblin  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Jean-Claude Petit  
-**–** Jérôme Teissier  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Emmanuel Bonnard
+* Pierre Charles
+* Daniela Drost
+* Sébastien Hamon
+* Philippe Label
+* Jérémy Roblin
+* Pierre Laurenge
+* Richard Lemeiter
+* Jean-Claude Petit
+* Jérôme Teissier
+* Xavier Viallefont
 
 _Ordre du jour :_
 
-**–** Renouvellement du bureau  
-**–** Autres fonctions  
-**–** Briques gravées CA  
-**–** Prochaine réunion
+* Renouvellement du bureau
+* Autres fonctions
+* Briques gravées CA
+* Prochaine réunion
 
 ## Renouvellement du bureau
 
-**–** Président : **Erik Amzallag**, renouvelé dans ses fonctions  
-**–** Vice-Président : **Xavier Viallefont**, renouvelé dans ses fonctions  
-**–** Secrétaire : **Pierre Charles**, renouvelé dans ses fonctions  
-**–** Secrétaire-Adjoint : **Jérôme Teissier**, renouvelé dans ses fonctions  
-**–** Trésorier : **Richard Lemeiter**, renouvelé dans ses fonctions  
-**–** Trésorier-Adjoint : **Philippe Label**
+* Président : **Erik Amzallag**, renouvelé dans ses fonctions
+* Vice-Président : **Xavier Viallefont**, renouvelé dans ses fonctions
+* Secrétaire : **Pierre Charles**, renouvelé dans ses fonctions
+* Secrétaire-Adjoint : **Jérôme Teissier**, renouvelé dans ses fonctions
+* Trésorier : **Richard Lemeiter**, renouvelé dans ses fonctions
+* Trésorier-Adjoint : **Philippe Label**
 
 ## Autres fonctions
 
-**–** Suivi des expositions : **Sébastien Hamon**  
-**–** Inventaire : **Daniela Drost** (dons), **Jean-Claude Petit** (matériel)  
-**–** Wiki : **Jérémy Roblin**  
-**–** Relations avec LEGO France : **Jérémy Roblin**  
-**–** Relations avec LEGO Danemark : **Daniela Drost**  
-**–** Suivi de la rédaction des chartes : **Jérémy Roblin**  
-**–** Achats de vêtements : **Emmanuel Bonnard**  
-**–** Achats groupés : **Xavier Viallefont** et **Pierre Laurenge**
+* Suivi des expositions : **Sébastien Hamon**
+* Inventaire : **Daniela Drost** (dons), **Jean-Claude Petit** (matériel)
+* Wiki : **Jérémy Roblin**
+* Relations avec LEGO France : **Jérémy Roblin**
+* Relations avec LEGO Danemark : **Daniela Drost**
+* Suivi de la rédaction des chartes : **Jérémy Roblin**
+* Achats de vêtements : **Emmanuel Bonnard**
+* Achats groupés : **Xavier Viallefont** et **Pierre Laurenge**
 
 ## Briques gravées CA
 

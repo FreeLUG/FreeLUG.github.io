@@ -17,34 +17,35 @@ CR de la réunion du 12 Septembre 2014
 _Début de séance : 20h49_
 
 _Présents (9) :_  
-**–** Erik Amzallag  
-**–** Pierre Charles  
-**–** Daniela Drost  
-**–** Pierre Laurenge  
-**–** Sébastien Hamon  
-**–** Jean-Claude Petit  
-**–** Jérôme Teissier  
-**–** Xavier Viallefont  
-**–** Lucie Vigreux
+
+* Erik Amzallag
+* Pierre Charles
+* Daniela Drost
+* Pierre Laurenge
+* Sébastien Hamon
+* Jean-Claude Petit
+* Jérôme Teissier
+* Xavier Viallefont
+* Lucie Vigreux
 
 _Excusés (2) :_
 
-**–** Richard Lemeiter  
-**–** Philippe Label
+* Richard Lemeiter
+* Philippe Label
 
 _Absents (0) :_
 
 _Ordre du jour :_
 
-**–** Expositions validées  
-**–** Point Briqu’Events  
-**–** Point T-shirts  
-**–** Achat banderoles/calicot/flamme/nappe  
-**–** Stockage du matériel  
-**–** Point minifig Simpson et série 12  
-**–** Point goodies 2014  
-**–** FreeLUG 2.0  
-**–** Charte FreeLUG Briqu’Events
+* Expositions validées
+* Point Briqu’Events
+* Point T-shirts
+* Achat banderoles/calicot/flamme/nappe
+* Stockage du matériel
+* Point minifig Simpson et série 12
+* Point goodies 2014
+* FreeLUG 2.0
+* Charte FreeLUG Briqu’Events
 
 ## Expositions
 

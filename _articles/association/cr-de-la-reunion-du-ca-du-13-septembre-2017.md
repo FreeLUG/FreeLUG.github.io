@@ -17,30 +17,32 @@ CR de la réunion du CA du 13 septembre 2017
 _Début de séance : 20h42_
 
 _Présents (9) :_  
-**–** Erik Amzallag  
-**–** Pierre Charles (arrivé à 21h30)  
-**–** Antoine Clément-Larosière  
-**–** Pierrick Francou  
-**–** Sébastien Hamon  
-**–** Philippe Label  
-**–** Pierre Laurenge  
-**–** Xavier Viallefont  
-**–** Yannick Vignat
+
+* Erik Amzallag
+* Pierre Charles (arrivé à 21h30)
+* Antoine Clément-Larosière
+* Pierrick Francou
+* Sébastien Hamon
+* Philippe Label
+* Pierre Laurenge
+* Xavier Viallefont
+* Yannick Vignat
 
 _Excusés (3) :_  
-**–** Daniela Drost  
-**–** Richard Lemeiter  
-**–** Jérôme Teissier
+
+* Daniela Drost
+* Richard Lemeiter
+* Jérôme Teissier
 
 _Ordre du jour :_
 
-**–** Expos validées  
-**–** Démission de 2 membres du CA  
-**–** Location de notre matériel à une autre association  
-**–** Minifig  
-**–** Nouveau site internet  
-**–** Point adhérents  
-**–** Points supplémentaires
+* Expos validées
+* Démission de 2 membres du CA
+* Location de notre matériel à une autre association
+* Minifig
+* Nouveau site internet
+* Point adhérents
+* Points supplémentaires
 
 ## Expositions
 
@@ -73,9 +75,9 @@ Nous sommes 342 adhérents à fin août.
 
 ## Points supplémentaires
 
-**–** Pierre L nous fait part qu’une solution pour l’organisation de la BC Villeurbanne est en passe d’être trouvée.
+* Pierre L nous fait part qu’une solution pour l’organisation de la BC Villeurbanne est en passe d’être trouvée.
 
-**–** Une demande de devis va être faite auprès d’un imprimeur sur brique pour la fabrication de nouveaux badges avec le nouveau logo.
+* Une demande de devis va être faite auprès d’un imprimeur sur brique pour la fabrication de nouveaux badges avec le nouveau logo.
 
 _Fin de séance : 22h56_
 

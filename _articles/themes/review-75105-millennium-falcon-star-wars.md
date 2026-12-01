@@ -24,11 +24,11 @@ Le packaging de la boite est très réussi, avec Kylo Ren présent sur toute la 
 
 La boite contient treize sachets :
 
-**–** Un sachet contenant l’épaisse notice et la planche d’autocollants (beurk)  
-**–** Deux sachets numérotés "1"  
-**–** Deux sachets numérotés "8"  
-**–** Sept sachets numérotés "2", "3", "4", "5", "6", "7" et "9"  
-**–** Un sachet contenant des grandes plaques et le tube bleu pour le réacteur
+* Un sachet contenant l’épaisse notice et la planche d’autocollants (beurk)
+* Deux sachets numérotés "1"
+* Deux sachets numérotés "8"
+* Sept sachets numérotés "2", "3", "4", "5", "6", "7" et "9"
+* Un sachet contenant des grandes plaques et le tube bleu pour le réacteur
 
 [![](/media/archive/2016/b24dd1afd7ba6c6acefe2cf9.webp)](/media/archive/2016/original-fee9769a76f7d3266031956c.webp)
 

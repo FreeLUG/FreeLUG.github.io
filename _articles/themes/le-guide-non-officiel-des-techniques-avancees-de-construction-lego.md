@@ -84,6 +84,6 @@ techniques - vous pouvez consulter les noms de ceux qui ont contribué
 7.  SNIR - A côté de la plaque
 8.  Courbes
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/LivreTechniquesAvancees.pdf "PDF - 2.9 Mio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/d7a8536c510549b508dedddc.pdf "PDF - 2.9 Mio")
 
 **Livre des techniques avancées**

@@ -18,7 +18,7 @@ Notre stand Lego sera organisé en deux grandes tables de 15m². Sur l’une il 
 
 Outre notre stand Lego, il y aura plein d’autres choses pour les grands et les petits : circuit automobile, avions, bassin d’eau avec des bateaux et reproduction à l’echelle de reseaux ferrés.
 
-**–** Adresse : concession Renault, RN6, à la sortie de la Tour du Pin, direction Lyon  
-**–** Horraires : Dimanche 8 JUIN : 14h00/19h00 - Lundi 9 JUIN : 10h00/18h00
+* Adresse : concession Renault, RN6, à la sortie de la Tour du Pin, direction Lyon
+* Horraires : Dimanche 8 JUIN : 14h00/19h00 - Lundi 9 JUIN : 10h00/18h00
 
 Un bon conseil, venez nous faire un coucou... et c’est une bonne idée pour une sortie en famille.

@@ -38,8 +38,8 @@ Un petit article sur le site est publié depuis la première édition, reprenant
 
 Pour cette seconde édition, suite à l’expérience de la première, nous introduisons :
 
-**–** un élément nouveau, le fait de réaliser comme dans la gamme "modulaire", l’intérieur des bâtiments et  
-**–** une plus grande liberté, car il est toujours conseillé de trouver votre inspiration dans nos villes ou villages pour reproduire un bâtiment existant en bâtiment modulaire afin de le présenter avec une photo de l’original, mais il est à présent possible de réaliser une création totalement originale.
+* un élément nouveau, le fait de réaliser comme dans la gamme "modulaire", l’intérieur des bâtiments et
+* une plus grande liberté, car il est toujours conseillé de trouver votre inspiration dans nos villes ou villages pour reproduire un bâtiment existant en bâtiment modulaire afin de le présenter avec une photo de l’original, mais il est à présent possible de réaliser une création totalement originale.
 
 Chaque construction sera "jugée" sur l’originalité et la qualité des détails, intérieurs et extérieurs.
 
@@ -66,11 +66,12 @@ Le principe est très simple, mais la simplicité ne retire en rien la créativi
 Il s’agit de réaliser une vignette de 8x8, racontant une petite histoire et mettant en scène DEUX minifigs provenant de DEUX séries différentes.
 
 Pour ce concours :  
-**–** Pas de contrainte de couleur,  
-**–** Pas de contrainte du nombre de pièces,  
-**–** Hauteur illimitée,  
-**–** Possibilité d’introduire d’autres accessoires ou animaux,  
-**–** Seule contrainte le 8X8 de base, au sol et sur toute la hauteur.
+
+* Pas de contrainte de couleur,
+* Pas de contrainte du nombre de pièces,
+* Hauteur illimitée,
+* Possibilité d’introduire d’autres accessoires ou animaux,
+* Seule contrainte le 8X8 de base, au sol et sur toute la hauteur.
 
 Chaque construction sera "jugée" sur l’originalité, la qualité des détails et la petite histoire qui se dégagera entre les DEUX minifigs.
 

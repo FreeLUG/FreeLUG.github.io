@@ -44,9 +44,10 @@ Vous pouvez aussi envisager une ou plusieurs voies de changement de rames caché
 **Typologie classique d’un réseau d’exposition**
 
 Grossièrement, trois catégories peuvent être distinguées :  
-**–** la boucle simple et sa variante le "réseau étagère" ;  
-**–** les deux boucles imbriquées et variantes incluant des croisements de niveau ou par ponts ;  
-**–** l’aller-retour avec gares aux extrémités.
+
+* la boucle simple et sa variante le "réseau étagère" ;
+* les deux boucles imbriquées et variantes incluant des croisements de niveau ou par ponts ;
+* l’aller-retour avec gares aux extrémités.
 
 [![](/media/archive/2013/080726e2678e8be7ef2a40d8.webp)](/media/archive/2013/original-f290c633f6a60dcfa69bc78c.webp)
 
@@ -62,34 +63,35 @@ On peut également ajouter la LGV, toute particulière (voir plus loin).
 
 ## La circulation des trains
 
-**–** Les courbe-contre-courbe sont à bannir absolument, il faut placer au moins un rail droit entre les deux courbes inversées ;  
-**–** Il faut toujours mettre un rail droit devant un aiguillage ;
+* Les courbe-contre-courbe sont à bannir absolument, il faut placer au moins un rail droit entre les deux courbes inversées ;
+* Il faut toujours mettre un rail droit devant un aiguillage ;
 
 ![](/media/archive/2013/33fa624df4ce7dcea8e5d3ba.webp)
 
-**–** Il vaut mieux éviter les croisements à niveau, source d’accidents quand plusieurs trains tournent, sauf si il n’y a qu’une seule rame par boucle ;  
-**–** Essayez d’éviter les aiguillages en voie déviée pour la ligne de circulation principale ;  
-**–** Prévoyez plusieurs alimentations ; en répartir les points d’alimentation régulièrement autour du réseau. En gros, pas plus de 10 mètres de réseau par bloc d’alimentation.
+* Il vaut mieux éviter les croisements à niveau, source d’accidents quand plusieurs trains tournent, sauf si il n’y a qu’une seule rame par boucle ;
+* Essayez d’éviter les aiguillages en voie déviée pour la ligne de circulation principale ;
+* Prévoyez plusieurs alimentations ; en répartir les points d’alimentation régulièrement autour du réseau. En gros, pas plus de 10 mètres de réseau par bloc d’alimentation.
 
 ## Le dimensionnement du réseau
 
-**–** Les voies de garage : prévoir deux voies de garage de plus que le nombre de rames à faire circuler. Dimensionner les voies de garage en fonction de la longueur des rames à faire circuler ;  
-**–** L’emplacement des voies : accessible pour la maintenance (déraillement, etc.). Évitez les tables de plus de 2 modules de large (192 tenons) ou évitez d’avoir des trains en milieu du diorama.
+* Les voies de garage : prévoir deux voies de garage de plus que le nombre de rames à faire circuler. Dimensionner les voies de garage en fonction de la longueur des rames à faire circuler ;
+* L’emplacement des voies : accessible pour la maintenance (déraillement, etc.). Évitez les tables de plus de 2 modules de large (192 tenons) ou évitez d’avoir des trains en milieu du diorama.
 
 Sur les (très) grands dioramas, il est souvent préférable d’avoir deux ou trois réseaux plus petits et indépendants avec chacun une circulation, plutôt qu’un seul grand réseau avec une seule circulation.
 
 Vous aurez alors :  
-**–** Une meilleure animation visuelle avec plus de trains en circulation ;  
-**–** Une simplification des problèmes d’alimentation électrique ;  
-**–** Un diorama plus facile à concevoir, avec 2 ou 3 sous-dioramas pouvant avoir chacun une spécificité de thème.
+
+* Une meilleure animation visuelle avec plus de trains en circulation ;
+* Une simplification des problèmes d’alimentation électrique ;
+* Un diorama plus facile à concevoir, avec 2 ou 3 sous-dioramas pouvant avoir chacun une spécificité de thème.
 
 ## L’esthétique du train qui roule
 
-**–** Envisagez des zones cachées (tunnel etc.) pour offrir un côté surprise : les enfants aiment toujours guetter la sortie du tunnel ;  
-**–** Prévoyez des voies doubles et des croisement de trains, pas forcément à niveau (risque de collision), mais en ponts ;  
-**–** Faites passer les rames longues sur les ponts ou les viaducs, ça impressionne les photographes ;  
-**–** Favorisez les circuits permettant la circulation simultanée d’au moins deux trains.  
-**–** Prévoyez des voies de garage visibles au public pour exposer les rames "qui en jettent" lorsqu’elles ne roulent pas.
+* Envisagez des zones cachées (tunnel etc.) pour offrir un côté surprise : les enfants aiment toujours guetter la sortie du tunnel ;
+* Prévoyez des voies doubles et des croisement de trains, pas forcément à niveau (risque de collision), mais en ponts ;
+* Faites passer les rames longues sur les ponts ou les viaducs, ça impressionne les photographes ;
+* Favorisez les circuits permettant la circulation simultanée d’au moins deux trains.
+* Prévoyez des voies de garage visibles au public pour exposer les rames "qui en jettent" lorsqu’elles ne roulent pas.
 
 [![](/media/archive/2013/2b5ccbeca43beac8f26137bd.webp)](/media/archive/2013/original-75d060b117122807bb06659c.webp)
 
@@ -109,9 +111,9 @@ Si vous prévoyez zéro briques de différence entre le gabarit roulant (les tra
 
 Il y a plusieurs logiciels pour dessiner un réseau de train LEGO sur votre ordinateur. Nous en retiendrons seulement deux.
 
-**–** [BlueBrick](http://bluebrick.lswproject.com/). Nous vous recommandons fortement cet outil pour organiser le plan de votre stand et le partager avec les autres participants. Il est compatible avec les fichiers TrackDesigner et offre beaucoup plus de fonctionnalités que ce dernier. En outre, écrit par un adhérent (Alban Nanty), le support est parfait.
+* [BlueBrick](http://bluebrick.lswproject.com/). Nous vous recommandons fortement cet outil pour organiser le plan de votre stand et le partager avec les autres participants. Il est compatible avec les fichiers TrackDesigner et offre beaucoup plus de fonctionnalités que ce dernier. En outre, écrit par un adhérent (Alban Nanty), le support est parfait.
 
-**–** [TrackDesigner](http://members.home.nl/john.hielema/train_depot/tddl20.htm). Outil parfois utile pour des détails très particuliers, mais totalement abandonné par son développeur depuis des années. Si vous débutez avec ces outils, préférez-lui BlueBrick.
+* [TrackDesigner](http://members.home.nl/john.hielema/train_depot/tddl20.htm). Outil parfois utile pour des détails très particuliers, mais totalement abandonné par son développeur depuis des années. Si vous débutez avec ces outils, préférez-lui BlueBrick.
 
 **LGV, ligne à grande vitesse**
 
@@ -123,8 +125,8 @@ Il est aussi possible de construire complètement une LGV spéciale comme ce qu�
 
 **Matériel**
 
-**–** Assurez-vous d’avoir assez de rails et d’aiguillages pour le jour J.  
-**–** Essayez de faire rouler des rames le plus homogènes possibles, assez longues pour le spectacle mais pas trop pour la maniabilité.
+* Assurez-vous d’avoir assez de rails et d’aiguillages pour le jour J.
+* Essayez de faire rouler des rames le plus homogènes possibles, assez longues pour le spectacle mais pas trop pour la maniabilité.
 
 [![](/media/archive/2013/e716b9dcd1f44976f65beea2.webp)](/media/archive/2013/original-14d34ee423fc49f49b410a43.webp)
 
@@ -134,9 +136,9 @@ Il est aussi possible de construire complètement une LGV spéciale comme ce qu�
 
 **Le triage**
 
-**–** Prévoir deux voies de garage de plus que le nombre de rames à faire circuler.  
-**–** Dimensionner les voies de garage en fonction de la longueur des rames à faire circuler.  
-**–** Prévoir en entrée/sortie du triage une voie latérale d’attente aussi longue que la plus longue rame pour une mise en circulation fluide.
+* Prévoir deux voies de garage de plus que le nombre de rames à faire circuler.
+* Dimensionner les voies de garage en fonction de la longueur des rames à faire circuler.
+* Prévoir en entrée/sortie du triage une voie latérale d’attente aussi longue que la plus longue rame pour une mise en circulation fluide.
 
 **La gare**
 
@@ -149,9 +151,10 @@ A placer devant le public mais pas sur la voie de circulation principale, plutô
 ## Ajouter de la diversité
 
 On peut aussi ajouter tout ce qui roule sur rail :  
-**–** réseau monorail ;  
-**–** métro ;  
-**–** tramway.
+
+* réseau monorail ;
+* métro ;
+* tramway.
 
 Dans ce cas, un très petit réseau peut suffire car ce qui compte alors, c’est la variété que cela apporte dans l’ensemble.
 

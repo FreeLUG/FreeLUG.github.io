@@ -25,13 +25,15 @@ Le Constructeur, quant à lui, s’engage à construire le modèle avec ses prop
 ## Les enjeux
 
 **Pour le MOCeur :**  
-**–** Ne pas penser avec son stock de pièces, mais avec celui du Constructeur : oubliez les montages qui utilisent une pièce rare de votre stock, même si le rendu est cool.  
-**–** Fournir une notice de montage suffisamment claire pour permettre à l’autre de reconstruire.  
-**–** Finir le montage suffisamment tôt, bien avant la date limite de la rencontre, afin de laisser suffisamment de temps au Constructeur.
+
+* Ne pas penser avec son stock de pièces, mais avec celui du Constructeur : oubliez les montages qui utilisent une pièce rare de votre stock, même si le rendu est cool.
+* Fournir une notice de montage suffisamment claire pour permettre à l’autre de reconstruire.
+* Finir le montage suffisamment tôt, bien avant la date limite de la rencontre, afin de laisser suffisamment de temps au Constructeur.
 
 **Pour le Constructeur :**  
-**–** Faire preuve d’initiative pour adapter le modèle en cas de besoin.  
-**–** Pouvoir changer de pièces en fonction du stock en essayant de garder l’esprit initial du MOCeur.
+
+* Faire preuve d’initiative pour adapter le modèle en cas de besoin.
+* Pouvoir changer de pièces en fonction du stock en essayant de garder l’esprit initial du MOCeur.
 
 ## Quelques exemples de télé-construction de Banban
 
@@ -82,9 +84,10 @@ Ce concours m’a tout de suite inspiré, car j’ai plusieurs fois tenté vague
 J’ai commencé par définir les dimensions du container. Je me suis décidé sur un container 20 pieds, car cela permettrait de faire un camion avec une double remorque, beaucoup plus intéressant en terme d’esthétique du modèle.
 
 Un rapide saut sur mon [convertisseur d’échelle](http://www.suave.net/~dave/cgi/scale.cgi) préféré, et je décide des dimensions LEGO :  
-**–** Largeur : 7 tenons, car c’est ce qui est le plus proche d’un point de vue échelle minifig et parce que ça se marie bien avec des wagons de 8 tenons de large.  
-**–** Longueur : 16 tenons pour une question pratique, en fait il aurait plutôt dû faire 17 tenons de long si on voulait respecter l’échelle. Mais les barres d’ouverture le rallonge un peu.  
-**–** Hauteur : 6 briques et une demi-plate. Bon la demi-plate n’est pas fait exprès, c’est juste une conséquence du montage SNOT.
+
+* Largeur : 7 tenons, car c’est ce qui est le plus proche d’un point de vue échelle minifig et parce que ça se marie bien avec des wagons de 8 tenons de large.
+* Longueur : 16 tenons pour une question pratique, en fait il aurait plutôt dû faire 17 tenons de long si on voulait respecter l’échelle. Mais les barres d’ouverture le rallonge un peu.
+* Hauteur : 6 briques et une demi-plate. Bon la demi-plate n’est pas fait exprès, c’est juste une conséquence du montage SNOT.
 
 Lorsqu’on cherche à modéliser un container, qui n’est en fait qu’une simple boite, il est très difficile de donner cette impression de container, car il y a très peu de détails. C’est pourquoi, je pense que les proportions largeur/longueur/hauteur sont un point critique pour donner cette impression. Si les proportions ne sont pas très bien respectées, inconsciemment, vous n’allez plus reconnaître un container de 20 pieds, mais un simple parallélépipède en LEGO.
 
@@ -124,30 +127,30 @@ Depuis la banbanterie désigne un montage réalisé par Banban sur MLCad et (pre
 
 Ci-dessous vous pouvez télécharger les fichiers [LDraw](http://www.ldraw.org/) que j’ai créés lors des différentes aventures de construction à distance :
 
-[![](/media/archive/2012/e250f8f314d2ecfd560c3e02.png)](https://www.freelug.org/IMG/zip/Minigolf.mpd.zip "Zip - 26.1 kio")
+[![](/media/archive/2012/e250f8f314d2ecfd560c3e02.png)](/media/archive/documents/013171b73a7b626019804f80.zip "Zip - 26.1 kio")
 
 **MLCad du minigolf**
 
-[![](/media/archive/2012/5f83819f0c464b3010efa50c.png)](https://www.freelug.org/IMG/zip/Loco_Maersk.mpd.zip "Zip - 6 kio")
+[![](/media/archive/2012/5f83819f0c464b3010efa50c.png)](/media/archive/documents/50b7ace1f133245e03e7c239.zip "Zip - 6 kio")
 
 **MLCad de la Loco Maersk**
 
-[![](/media/archive/2012/75e9a639cb3243ea0a4e83b0.png)](https://www.freelug.org/IMG/zip/SNOTWing.mpd.zip "Zip - 1.6 kio")
+[![](/media/archive/2012/75e9a639cb3243ea0a4e83b0.png)](/media/archive/documents/8496c23fd79e3196fe3477c9.zip "Zip - 1.6 kio")
 
 **MLCad du Concours Snot Qui Peut**
 
-[![](/media/archive/2012/ca30a50170af423103cfe076.png)](https://www.freelug.org/IMG/zip/Truck.mpd.zip "Zip - 3.9 kio")
+[![](/media/archive/2012/ca30a50170af423103cfe076.png)](/media/archive/documents/def2221aacf8085d1edc86d0.zip "Zip - 3.9 kio")
 
 **MLCad du Camion**
 
-[![](/media/archive/2012/79938d7a538d22b59bc005c1.png)](https://www.freelug.org/IMG/zip/Container.mpd.zip "Zip - 1.4 kio")
+[![](/media/archive/2012/79938d7a538d22b59bc005c1.png)](/media/archive/documents/bee55f1fd6129e8b6c983278.zip "Zip - 1.4 kio")
 
 **MLCad du Container**
 
-[![](/media/archive/2012/5e023df4575bbeee2f951a7f.png)](https://www.freelug.org/IMG/zip/BackTrailer.mpd.zip "Zip - 1.3 kio")
+[![](/media/archive/2012/5e023df4575bbeee2f951a7f.png)](/media/archive/documents/e09f2baa88e3c04812133512.zip "Zip - 1.3 kio")
 
 **MLCad de la remorque de derrière**
 
-[![](/media/archive/2012/b52a76b65392bcaadf5e598d.png)](https://www.freelug.org/IMG/zip/MiddleTrailer.mpd.zip "Zip - 1.3 kio")
+[![](/media/archive/2012/b52a76b65392bcaadf5e598d.png)](/media/archive/documents/6dd590fd4cff0936e627a781.zip "Zip - 1.3 kio")
 
 **MLCad de la remorque du milieu**

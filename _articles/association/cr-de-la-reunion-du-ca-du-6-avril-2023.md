@@ -13,38 +13,48 @@ source_url: "https://www.freelug.org/spip.php?article3254"
 _Début de séance : 20h32_
 
 _Présents (11) :_  
-**–** Erik Amzallag  
-**–** Chrystelle Aubin-Maquet  
-**–** Olivier Barbier  
-**–** Emmanuel Bonnard  
-**–** Pierre Charles  
-**–** François Disdier  
-**–** Florent Dumenil  
-**–** Jean-Jacques Favot  
-**–** Sébastien Hamon  
-**–** Didier Malon  
-**–** Stéphane Paradot
+
+* Erik Amzallag
+* Chrystelle Aubin-Maquet
+* Olivier Barbier
+* Emmanuel Bonnard
+* Pierre Charles
+* François Disdier
+* Florent Dumenil
+* Jean-Jacques Favot
+* Sébastien Hamon
+* Didier Malon
+* Stéphane Paradot
 
 _Absent (1) :_  
-**–** Richard Lemeiter
+
+* Richard Lemeiter
 
 _Ordre du jour :_  
-**–** Validation des CR  
+
+* Validation des CR
+
 \* CR du mois de mars  
 \* CR de l’AG  
 \* Annonce officielle de la composition et des postes du CA  
-**–** Validation Expo/Animations pour inscription CR  
+
+* Validation Expo/Animations pour inscription CR
+
 \* Atelier de Bourges (Joël P.)  
 \* Expo de Montargis des 1er et 2 avril 2023 (Joël P.)  
 \* Bolbec les 8 et 9 avril 2023 (Serge D.)  
 \* Pop’Anim Festival Goderville les 15 et 16 avril 2023 (Serge D.)  
-**–** Validation Expo / Animations  
+
+* Validation Expo / Animations
+
 \* Saint-Chély d’Apcher en septembre 2023 (Franck B.)  
 \* Briqu’Expo Ramonville / BulkEvent associé à l’événement  
 \* Briqu’Expo Wavrin  
-**–** Validation proposition REF à Violay (42)  
-**–** Validation tenues 20 ans : Goodies payants pour les 20 ans de FreeLUG - numéro 5  
-**–** Questions diverses  
+
+* Validation proposition REF à Violay (42)
+* Validation tenues 20 ans : Goodies payants pour les 20 ans de FreeLUG - numéro 5
+* Questions diverses
+
 \* validation de la dépense pour l’envoi des colis  
 \* Annonce sur les RS des expo à venir : qui fait les publications car il y a une expo ce week-end mais rien sur FB et IG ?
 

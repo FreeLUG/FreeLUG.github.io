@@ -71,6 +71,6 @@ Et pour finir je n’ai pas pu résister à l’envie de faire une petite photo 
 
 A bientôt pour un nouveau MOC !
 
-[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/Jeep_-_Alban_Nanty.mpd.zip "Zip - 1.9 kio")
+[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](/media/archive/documents/2745d52808a98300a170fc61.zip "Zip - 1.9 kio")
 
 **Notice de montage de la Snotmobile**

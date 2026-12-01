@@ -22,5 +22,6 @@ Plusieurs clubs de modélisme ferroviaire de la région sont donc invités pour 
 Si vous voulez venir en simple visiteur, sachez que Quincy-Sous-Sénart est situé dans l’Essonne, en bordure de la Francilienne, à quelques kilomètres d’Evry et que l’entrée est libre. L’exposition a lieu au gymnase, rue de Combs La Ville (face à l’hôtel de ville).
 
 Les horaires de l’exposition sont les suivants :  
-**–** Scolaire : Samedi matin de 10h00 à 11h30 ;  
-**–** Public : Samedi de 14h00 à 18h00 et Dimanche de 10h00 à 18h00.
+
+* Scolaire : Samedi matin de 10h00 à 11h30 ;
+* Public : Samedi de 14h00 à 18h00 et Dimanche de 10h00 à 18h00.

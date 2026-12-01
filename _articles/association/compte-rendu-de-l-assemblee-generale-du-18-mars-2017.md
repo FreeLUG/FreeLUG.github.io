@@ -19,13 +19,13 @@ _Début de séance 15h10_
 
 ## Ordre du jour
 
-**–** Le mot du Président  
-**–** Rapport Moral  
-**–** Rapport Financier  
-**–** Renouvellement du Conseil d’Administration  
-**–** Comités Régionaux  
-**–** FFMF  
-**–** Questions Réponses
+* Le mot du Président
+* Rapport Moral
+* Rapport Financier
+* Renouvellement du Conseil d’Administration
+* Comités Régionaux
+* FFMF
+* Questions Réponses
 
 ## Décompte des personnes présentes et représentées
 
@@ -53,25 +53,25 @@ Le président évoque la position du conseil d’administration au sujet de la m
 
 Il a été décidé de mettre des membres à l’honneur :
 
-**–** Kris HEIRMAN pour l’initiative d’organisation d’une Briqu’Expo de Combrailles (63)  
-**–** Mickaël GOBLET et Philippe ZYTKA pour l’initiative d’une Briqu’Expo à Lomme (59)
+* Kris HEIRMAN pour l’initiative d’organisation d’une Briqu’Expo de Combrailles (63)
+* Mickaël GOBLET et Philippe ZYTKA pour l’initiative d’une Briqu’Expo à Lomme (59)
 
 L’ensemble des coordinateurs des 3 Comité Régionaux présentent leurs activités respectives de 2016.
 
 **Questions / Réponses :**
 
-**–** **Paul M** : Quelle est la différence entre inter-association et fédération ?  
-**–** **Pascal B** : Pourquoi vouloir fédérer ?
+* **Paul M** : Quelle est la différence entre inter-association et fédération ?
+* **Pascal B** : Pourquoi vouloir fédérer ?
 
 **Réponse** Nous apportons la même réponse aux 2 personnes : L’inter-association est un échange entre associations qui sont de par leurs noms au même niveau structurel et nous ne voulons pas de fédération.
 
 Vote à bulletin secret du rapport moral :
 
-**–** Pour : 99  
-**–** Contre : 5  
-**–** Abstention : 4  
-**–** Nuls : 1  
-**–** Non Exprimé : 1
+* Pour : 99
+* Contre : 5
+* Abstention : 4
+* Nuls : 1
+* Non Exprimé : 1
 
 **Le rapport moral est approuvé à 99 voix contre 5**
 
@@ -83,11 +83,11 @@ Le trésorier présente les différents comptes de FreeLUG. En fin d’exercice 
 
 Vote à bulletin secret du rapport financier :
 
-**–** Pour : 99  
-**–** Contre : 5  
-**–** Abstention : 3  
-**–** Nul : 1  
-**–** Non exprimé : 2
+* Pour : 99
+* Contre : 5
+* Abstention : 3
+* Nul : 1
+* Non exprimé : 2
 
 **Le rapport financier est approuvé à 99 voix contre 5**
 
@@ -98,10 +98,11 @@ _16h16_
 Nous procédons au renouvellement de 4 postes du conseil d’administration dont voici les résultats :
 
 Vote à bulletin secret  
-**–** Antoine CLEMENT-LAROSIERE 95  
-**–** Pierrick FRANCOU 93  
-**–** Sébastien HAMON 105  
-**–** Jérôme TEISSIER 107
+
+* Antoine CLEMENT-LAROSIERE 95
+* Pierrick FRANCOU 93
+* Sébastien HAMON 105
+* Jérôme TEISSIER 107
 
 Sont élus pour 3 ans : Antoine CLEMENT-LAROSIERE, Pierrick FRANCOU, Sébastien HAMON et Jérôme TEISSIER
 
@@ -119,11 +120,11 @@ Le responsable désigné par les adhérents du dit CoR n’étant pas là c’es
 
 Vote à bulletin secret pour la création du CoR :
 
-**–** Pour : 94  
-**–** Contre : 9  
-**–** Abstention : 6  
-**–** Nul : 0  
-**–** Non exprimé : 1
+* Pour : 94
+* Contre : 9
+* Abstention : 6
+* Nul : 0
+* Non exprimé : 1
 
 **Le CoR est créé.**
 
@@ -137,24 +138,24 @@ _16h37_
 
 ## Questions / Réponses
 
-**–** **David V** : Pourquoi il n’y a pas de commande groupées de sets chez FreeLUG ?
+* **David V** : Pourquoi il n’y a pas de commande groupées de sets chez FreeLUG ?
 
 **Réponse** Au vu des remises de chez LEGO il y a 15% lors des AFOL’s Day, au nombre de commandes (volume) et à la charge de travail supplémentaire pour les trésoriers, c’est non.
 
-**–** **Alain R** Commande groupée de sets non. Et alors vis-à-vis d’une autre société MeModel’s ?
+* **Alain R** Commande groupée de sets non. Et alors vis-à-vis d’une autre société MeModel’s ?
 
 **Réponse** Cela peut être fait par un adhérent sans qu’il soit au CA mais FreeLUG peut éventuellement centraliser la gestion. Attention à ne pas défavoriser les autres adhérents.
 
-**–** **Florent H** Quel est l’intérêt de la création de ce nouveau CoR vis à vis de LEGO DK et de leur règle de trois événements sponsorisés par an ?
+* **Florent H** Quel est l’intérêt de la création de ce nouveau CoR vis à vis de LEGO DK et de leur règle de trois événements sponsorisés par an ?
 
 **Réponse** Nous y avons déjà pensé, mais nous regardons comment déclarer les CoR en RLUG sans qu’ils soient détachés de FreeLUG et sans avoir besoin de créer une association locale. A voir avec LEGO DK.
 
-**–** **Pascal M** Pouvez vous apporter des précisions par rapport à la restriction de la part LEGO concernant les affiches de nos expositions (minifig notamment) ?
+* **Pascal M** Pouvez vous apporter des précisions par rapport à la restriction de la part LEGO concernant les affiches de nos expositions (minifig notamment) ?
 
 **Réponse** Aujourd’hui pour le logo LEGO pas de nécessité de validation de la part de LEGO DK mais si présence, alors validation obligatoire par LEGO FR. Pour la minifig, même LEGO FR ne sait pas trop. LEGO DK ne veut pas de minifig prédominante en 2018. Le sous-jacent pourrait être la protection intellectuelle de la minifig car la brique est tombée dans le domaine publique.  
 Aucune licence.
 
-**–** **Romain D** Qu’en est-il pour les visuels dans les expositions ?
+* **Romain D** Qu’en est-il pour les visuels dans les expositions ?
 
 **Réponse** LEGO ne veut plus de PLV dans les expositions.
 

@@ -14,10 +14,11 @@ source_url: "https://www.freelug.org/spip.php?article469"
 Le musée de la Nef des Jouets de Soultz nous accueille pour une exposition temporaire de 3 mois. Des membres de notre association présenteront leurs collections de modèles dans de superbes vitrines.
 
 Quelques événements au cours de l’exposition :  
-**–** Samedi 1er avril à 18H , vernissage de l’exposition ;  
-**–** Conférence sur LEGO® et Legoland, présentée par une personne du quotidien "L’Alsace", la date reste à définir ;  
-**–** Mise à disposition (sous réserve) de boîtes LEGO® pour les aires de jeux de la Nef ;  
-**–** Concours adressé aux écoles et/ou particuliers : “Construis ton petit monde en géant avec LEGO®” - sujet libre et remise d’un prix en juin lors de la clôture de la rétrospective.
+
+* Samedi 1er avril à 18H , vernissage de l’exposition ;
+* Conférence sur LEGO® et Legoland, présentée par une personne du quotidien "L’Alsace", la date reste à définir ;
+* Mise à disposition (sous réserve) de boîtes LEGO® pour les aires de jeux de la Nef ;
+* Concours adressé aux écoles et/ou particuliers : “Construis ton petit monde en géant avec LEGO®” - sujet libre et remise d’un prix en juin lors de la clôture de la rétrospective.
 
 Le musée est ouvert au public tous les jours de 14H à 18H sauf le mardi.
 

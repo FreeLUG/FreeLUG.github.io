@@ -128,12 +128,13 @@ Un grand merci à tous ceux qui ont participé, et également à la municipalit�
 ## Galeries photos
 
 Tout mettre dans l’article serait trop long, visionnez plutôt les galeries pour tout découvrir !  
-**–** [Didier "SixStudS"](/galeries/bf4f99da7c28615622af436c/)  
-**–** [Richard "Charlie"](/galeries/424c37f4f8a74b6d1737a72e/)  
-**–** [Eric "f1tvf"](/galeries/f57ddfd3c868bd9ae308a4c9/)  
-**–** [Jac](/galeries/baab73bbe8584bc002c52109/)  
-**–** [Daniela](/galeries/abb9cbd8115f729292964584/)  
-**–** [Samuel](/galeries/7885ca285b3bfc41f6eeb10a/)  
-**–** [Danièle](/galeries/9e08bf90fdc1db1daae57858/)
+
+* [Didier "SixStudS"](/galeries/bf4f99da7c28615622af436c/)
+* [Richard "Charlie"](/galeries/424c37f4f8a74b6d1737a72e/)
+* [Eric "f1tvf"](/galeries/f57ddfd3c868bd9ae308a4c9/)
+* [Jac](/galeries/baab73bbe8584bc002c52109/)
+* [Daniela](/galeries/abb9cbd8115f729292964584/)
+* [Samuel](/galeries/7885ca285b3bfc41f6eeb10a/)
+* [Danièle](/galeries/9e08bf90fdc1db1daae57858/)
 
 [^1]: On avait dit qu’on se ne moquait pas du physique

@@ -58,7 +58,7 @@ Ronan
 
 * * *
 
-**–** [Photos de Jean-Marc](/galeries/1f7e8744baffd47efbe491b6/)  
-**–** [Photos de Ronan](/galeries/9415dc56adf1115dc499b268/)  
-**–** [Le blog des 24h](http://24hdujeu.over-blog.com/)  
-**–** [Leurs photos](http://24hdujeu.over-blog.com/album-1514118.html)
+* [Photos de Jean-Marc](/galeries/1f7e8744baffd47efbe491b6/)
+* [Photos de Ronan](/galeries/9415dc56adf1115dc499b268/)
+* [Le blog des 24h](http://24hdujeu.over-blog.com/)
+* [Leurs photos](http://24hdujeu.over-blog.com/album-1514118.html)

@@ -16,9 +16,10 @@ Bonjour,
 Aujourd’hui nous restons dans l’univers urbain avec cette sandwicherie qui, si les promesses qui nous sont faites sur la boite sont tenues, devrait trouver une place de choix dans les dioramas city.
 
 Le set 31050 est sorti il y a quelques semaines, faisant partie de la première vague de l’année.  
-**–** nombre de pièces : 467  
-**–** minifigs : 2  
-**–** prix S@H : 34,99€ soit un rapport prix/pièce de 7,5cts
+
+* nombre de pièces : 467
+* minifigs : 2
+* prix S@H : 34,99€ soit un rapport prix/pièce de 7,5cts
 
 [![](/media/archive/2016/e63bdc157d371090ebf1193b.webp)](/media/archive/2016/original-0513ad2bccb1bc8656f34ac2.webp)
 
@@ -91,7 +92,7 @@ Conclusion :
 Même si globalement la construction se résume à un empilement de briques, le résultat final dans sa version ouverte sur un coin de rue est très agréable. Pour le prix on a un chouette bâtiment à intégrer dans sa ville. Le choix des couleurs : Dark Orange et Medium Blue peut semble étrange au premier abord, mais il donne finalement un résultat intéressant, un peu moderne.  
 Pour ceux qui s’en sentent l’envie, quelques modifications lui donneront encore plus fière allure que ce qu’il a déjà.
 
-**–** _Oh mais dis moi, tu ne fais pas les autres modèles ?... J’peux les construire ? Hein... dis ? Allez, je peux les faire... S’teuplé..._
+* _Oh mais dis moi, tu ne fais pas les autres modèles ?... J’peux les construire ? Hein... dis ? Allez, je peux les faire... S’teuplé..._
 
 [![](/media/archive/2016/dc555efed0765a245c150473.webp)](/media/archive/2016/original-ac8778c9e5f5c5f48de5f31a.webp)
 

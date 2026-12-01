@@ -17,29 +17,31 @@ CR de la réunion du CA du 02 Mars 2016
 _Début de séance : 20h42_
 
 _Présents (10) :_  
-**–** Erik Amzallag  
-**–** Pierre Charles  
-**–** Daniela Drost  
-**–** Sébastien Hamon  
-**–** Philippe Label  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Xavier Viallefont  
-**–** Yannick Vignat  
-**–** Lucie Vigreux
+
+* Erik Amzallag
+* Pierre Charles
+* Daniela Drost
+* Sébastien Hamon
+* Philippe Label
+* Pierre Laurenge
+* Richard Lemeiter
+* Xavier Viallefont
+* Yannick Vignat
+* Lucie Vigreux
 
 _Excusés (1) :_  
-**–** Jérôme Teissier
+
+* Jérôme Teissier
 
 _Absents (0) :_
 
 _Ordre du jour :_
 
-**–** Expositions  
-**–** Exposition Brisy  
-**–** Projet Versailles  
-**–** Animation Thomas LAFONTAINE  
-**–** Brick’Events
+* Expositions
+* Exposition Brisy
+* Projet Versailles
+* Animation Thomas LAFONTAINE
+* Brick’Events
 
 -   BC Villeurbanne
 -   BE Combrailles
@@ -47,16 +49,16 @@ _Ordre du jour :_
 -   BE Veneux
 -   BE Lomme
 
-**–** CoR
+* CoR
 
 -   CoR Nord
 -   CoR Rhône Alpes
 
-**–** Préparation AG  
-**–** Publication article sur Minifig custom  
-**–** Topic forum Hardware d’Anio / Epicure  
-**–** Point adhésion  
-**–** Point comptabilité
+* Préparation AG
+* Publication article sur Minifig custom
+* Topic forum Hardware d’Anio / Epicure
+* Point adhésion
+* Point comptabilité
 
 ## Expositions
 

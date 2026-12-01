@@ -53,9 +53,9 @@ Je tiens à tous vous remercier, sans citer nommément pour être sûr de n’ou
 Merci encore.  
 _Brigitte_
 
-**–** [Photos de Brigitte](/galeries/fc5cde275a44189cf90ee472/)  
-**–** [Revue de presse](/galeries/a99e5fd5a6ea239d956e5435/)  
-**–** [Revue de presse](http://photos.freelug.org/main.php/v/EURY/presse_001/)
+* [Photos de Brigitte](/galeries/fc5cde275a44189cf90ee472/)
+* [Revue de presse](/galeries/a99e5fd5a6ea239d956e5435/)
+* [Revue de presse](http://photos.freelug.org/main.php/v/EURY/presse_001/)
 
 * * *
 
@@ -136,10 +136,10 @@ _LaurentB&Bruno_
 
 ## Tous les autres liens photos
 
-**–** [Thierry](http://www.fanabriques.fr/accueil.php?action=articles&catid=2&artid=299)  
-**–** [Annie et Philo](/galeries/23ebaba129714f9d074550fe/)  
-**–** [Hélène et Myrtille](http://www.flickr.com/photos/myrtille14/sets/72157631271731200/)  
-**–** [Dominick](http://www.flickr.com/photos/dominickollivier/7824768762/in/photostream)  
-**–** [Gilles](/galeries/759a7baa693bc39af8138772/)  
-**–** [Jérome](/galeries/eb96482c6351d5ea5ffef391/)  
-**–** [Vincent](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=513621)
+* [Thierry](http://www.fanabriques.fr/accueil.php?action=articles&catid=2&artid=299)
+* [Annie et Philo](/galeries/23ebaba129714f9d074550fe/)
+* [Hélène et Myrtille](http://www.flickr.com/photos/myrtille14/sets/72157631271731200/)
+* [Dominick](http://www.flickr.com/photos/dominickollivier/7824768762/in/photostream)
+* [Gilles](/galeries/759a7baa693bc39af8138772/)
+* [Jérome](/galeries/eb96482c6351d5ea5ffef391/)
+* [Vincent](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=513621)

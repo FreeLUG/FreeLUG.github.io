@@ -23,12 +23,13 @@ Le but est simple, puisque nous vous demandons juste de faire 3 photos maximum d
 Les photos seront publiées au fur et à mesure de la réception sur le site de FreeLUG et un tirage au sort déterminera le gagnant.
 
 Les règles :  
-**–** Les retouches sur ordinateurs sont interdites, prise de vue réel uniquement, pas de photomontage ;  
-**–** 3 photos maximum par participant ;  
-**–** Les photos ne devront contenir aucune information permettant d’identifier leur auteur ;  
-**–** Ce concours est ouvert à tous les membres à jour de leur cotisation ;  
-**–** Une seule participation par adhérent ;  
-**–** Les participants donnent l’autorisation de publication de leurs photos sur le site FreeLUG et ses extensions (Forum, Instagram, Snapchat, Flickr, Facebook, YouTube…)
+
+* Les retouches sur ordinateurs sont interdites, prise de vue réel uniquement, pas de photomontage ;
+* 3 photos maximum par participant ;
+* Les photos ne devront contenir aucune information permettant d’identifier leur auteur ;
+* Ce concours est ouvert à tous les membres à jour de leur cotisation ;
+* Une seule participation par adhérent ;
+* Les participants donnent l’autorisation de publication de leurs photos sur le site FreeLUG et ses extensions (Forum, Instagram, Snapchat, Flickr, Facebook, YouTube…)
 
 Participation :
 

@@ -14,10 +14,10 @@ Au détour de mes courses hebdomadaire, je me suis laissé tenter par ce nouveau
 
 ## Fiche Technique
 
-**–** Année de sortie : 2003  
-**–** Nombre de pieces : 72  
-**–** prix : 7,99 Euros  
-**–** Liens utiles
+* Année de sortie : 2003
+* Nombre de pieces : 72
+* prix : 7,99 Euros
+* Liens utiles
 
 -   [LUGNET](http://guide.lugnet.com/set/8441)
 -   [Peeron](http://www.peeron.com/cgi-bin/invcgis/inv/sets/8441-1?withpics=yes)
@@ -32,8 +32,9 @@ A noter : la présence sur la boite de l’inventaire du contenu. ceci semble �
 ## Intérêts
 
 Ce set permet de faire 2 modèles :  
-**–** le chariot élévateur a fourche : rien de bien extraodinaire dans ce modèle. l’élevation se fait par un vulgaire elastique (rien de bien technique). D’ailleurs l’élévation est tellement "élastique", que si l’on met un objet sur la fouche, celui-ci est envoyé tres haut :-). Il n’y a pas de direction dans ce modéle et, à dire vrai, rien de technic qui mérite notre attention.  
-**–** une voiture à suspensions : évidemment ce modèle n’est pas exceptionnel non plus. la voiture n’a pas de direction non plus. la suspension est faite avec le même élastique que l’élévation du modèle précédent. c’est le seul détail technic de ce modèle.
+
+* le chariot élévateur a fourche : rien de bien extraodinaire dans ce modèle. l’élevation se fait par un vulgaire elastique (rien de bien technique). D’ailleurs l’élévation est tellement "élastique", que si l’on met un objet sur la fouche, celui-ci est envoyé tres haut :-). Il n’y a pas de direction dans ce modéle et, à dire vrai, rien de technic qui mérite notre attention.
+* une voiture à suspensions : évidemment ce modèle n’est pas exceptionnel non plus. la voiture n’a pas de direction non plus. la suspension est faite avec le même élastique que l’élévation du modèle précédent. c’est le seul détail technic de ce modèle.
 
 ## Conclusion
 

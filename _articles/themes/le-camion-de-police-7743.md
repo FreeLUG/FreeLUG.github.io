@@ -21,10 +21,10 @@ J’ai toujours regretté de ne pas avoir eu le 6348, c’est donc avec plaisir 
 
 **la boite**
 
-**–** Nom de la boîte : le camion de police  
-**–** Numéro de la boîte : 7743  
-**–** Nombre de pièces : 524  
-**–** Date de commercialisation : janvier 2008
+* Nom de la boîte : le camion de police
+* Numéro de la boîte : 7743
+* Nombre de pièces : 524
+* Date de commercialisation : janvier 2008
 
 On la trouve sur le [shop](http://shop.lego.com/ByTheme/Product.aspx?p=7743&cn=153&d=9) pour 37,99 euros et dans le commerce.
 
@@ -92,7 +92,7 @@ Sympa, pour des heures de jeux...
 
 ## Conclusion
 
-**–** Beau camion, un bel ensemble pour compléter sa gamme police.  
-**–** Il faut avouer que le camion est un peu long pour passer les croisements dans la ville, mais heureusement qu’il y a un quad pour faire de la place ! ( et aussi à éviter de traverser des passages à niveaux... ).  
-**–** Il y a encore 22 autocollants à mettre...  
-**–** La construction reste simple, mais agréable à construire... et oui, c’est des LEGO !
+* Beau camion, un bel ensemble pour compléter sa gamme police.
+* Il faut avouer que le camion est un peu long pour passer les croisements dans la ville, mais heureusement qu’il y a un quad pour faire de la place ! ( et aussi à éviter de traverser des passages à niveaux... ).
+* Il y a encore 22 autocollants à mettre...
+* La construction reste simple, mais agréable à construire... et oui, c’est des LEGO !

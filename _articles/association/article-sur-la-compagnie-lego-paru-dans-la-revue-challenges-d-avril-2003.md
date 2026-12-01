@@ -27,9 +27,9 @@ Il ne faut pas croire naïvement que toutes les marques industrielles se taillen
 
 Je pense que notre discours au sein de l’association doit être unanime autour du fait que :
 
-**–** La qualité des produits lego est largement supérieure à celle de son concurrent notament en terme de choix des matériaux et de leurs capacités à conserver dans le temps couleur et bonne tenue mécanique.  
-**–** Même si les Canadiens ont pu prouver à l’issue de 9 années de procès, que l’idée originale de la brique n’appartenait pas à la compagnie Lego, ils ne font que la réutiliser.  
-**–** La compagnie Lego revendique une certaine étique en maintenant sa production en Europe et en refusant de s’investir ouvertement dans des secteurs "guerriers" (il n’existe pas à ma connaissance de char d’assault, d’avion de combat ou de bateau de guerre dans la gamme). En tant que parent, c’est un sujet auquel je suis sensible.
+* La qualité des produits lego est largement supérieure à celle de son concurrent notament en terme de choix des matériaux et de leurs capacités à conserver dans le temps couleur et bonne tenue mécanique.
+* Même si les Canadiens ont pu prouver à l’issue de 9 années de procès, que l’idée originale de la brique n’appartenait pas à la compagnie Lego, ils ne font que la réutiliser.
+* La compagnie Lego revendique une certaine étique en maintenant sa production en Europe et en refusant de s’investir ouvertement dans des secteurs "guerriers" (il n’existe pas à ma connaissance de char d’assault, d’avion de combat ou de bateau de guerre dans la gamme). En tant que parent, c’est un sujet auquel je suis sensible.
 
 Et pour finir, ne jettons pas la pierre à ceux qui succombent à la tentation et sachons malgré tout les accueillir parmis nous afin de leur démontrer qu’il existe d’autres voies pour se doter à moindre frais d’une collection de briques de qualité.
 

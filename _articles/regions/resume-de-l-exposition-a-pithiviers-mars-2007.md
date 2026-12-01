@@ -51,5 +51,6 @@ Merci à Frogleap et Qdm pour leur participation.
 Merci aux visiteurs Freelugiens qui ont fait le déplacement pour nous encourager et/ou nous aider au rangement final.
 
 Plus de photos :  
-**–** [Galerie Qdm](http://gallery.freelug.org/main.php/v/La-Gallerie-de-qdm/Expositions/2007-Pithiviers/)  
-**–** [Galerie DenisL](http://gallery.freelug.org/main.php/v/dlaurencon/pithiviers/)
+
+* [Galerie Qdm](http://gallery.freelug.org/main.php/v/La-Gallerie-de-qdm/Expositions/2007-Pithiviers/)
+* [Galerie DenisL](http://gallery.freelug.org/main.php/v/dlaurencon/pithiviers/)

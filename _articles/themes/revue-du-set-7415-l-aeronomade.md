@@ -13,11 +13,12 @@ source_url: "https://www.freelug.org/spip.php?article1256"
 Voici la revue du set 7415, un des sets de la gamme "Orient Expedition" en 2003, et qui se trouve être un de mes thèmes favoris :)
 
 Grâce à un site de vente en ligne, j’ai pu acquérir ce set pour compléter ma collection Orient Expedition. Et la boîte n’étant pas ouverte, j’ai eu l’idée de faire un article.  
-**–** Référence : 7415  
-**–** Nom : Aero Nomad  
-**–** Pièces : 118  
-**–** Minifigs : 2  
-**–** Prix : 25 € en rayon en 2003 si ma mémoire est bonne
+
+* Référence : 7415
+* Nom : Aero Nomad
+* Pièces : 118
+* Minifigs : 2
+* Prix : 25 € en rayon en 2003 si ma mémoire est bonne
 
 ## La boîte
 
@@ -96,12 +97,13 @@ Eh oui, il s’agit d’un "remake" de la mongolfière du set 5988 Le temple d�
 **Le set en question**
 
 Les principales différences :  
-**–** les échelles pour réhausser le ballon  
-**–** la base arrondie  
-**–** le réalisme de la bonbonne  
-**–** le grappin  
-**–** la tyrolienne  
-**–** les raquettes (enfin, pas très utile dans le désert ^^)
+
+* les échelles pour réhausser le ballon
+* la base arrondie
+* le réalisme de la bonbonne
+* le grappin
+* la tyrolienne
+* les raquettes (enfin, pas très utile dans le désert ^^)
 
 ![](/media/archive/2011/1c202ef5eb849c0416d6d284.webp)
 
@@ -114,8 +116,9 @@ Les principales différences :
 **Les 5 cartes**
 
 Cette boîte contient 5 cartes à jouer, pour rendre une "partie de base" plus intéressante. En fait, il y a deux types de sets :  
-**–** les sets avec les trésors en or, qui permettent de jouer avec le set, un plateau de jeu, un dé et des cartes  
-**–** les sets optionnels, qui ajoutent des défis, des trésors ou des moyens de transport pour aller plus vite sur le plateau. Un autre article sera consacré à la gamme entière, avec plus de photos et d’explication sur le jeu de société.
+
+* les sets avec les trésors en or, qui permettent de jouer avec le set, un plateau de jeu, un dé et des cartes
+* les sets optionnels, qui ajoutent des défis, des trésors ou des moyens de transport pour aller plus vite sur le plateau. Un autre article sera consacré à la gamme entière, avec plus de photos et d’explication sur le jeu de société.
 
 ## Conclusion
 

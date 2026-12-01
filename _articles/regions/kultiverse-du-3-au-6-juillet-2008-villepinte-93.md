@@ -19,7 +19,8 @@ C’est dans le contexte Kultigame dédié aux loisirs ludiques que nous interve
 Nous serons six membres de FreeLUG à y présenter un nouveau et grand diorama Castle, la gamme UCS StarWars ainsi que quelques dioramas StarWars.
 
 En détails :  
-**–** du 3 au 6 juillet 2008 ;  
-**–** Parc des Expositions de Paris-Nord Villepinte ;  
-**–** de 11h00 à 19h00  
-**–** tarifs des entrées : à partir de 8 euro (selon jour et type de billet)
+
+* du 3 au 6 juillet 2008 ;
+* Parc des Expositions de Paris-Nord Villepinte ;
+* de 11h00 à 19h00
+* tarifs des entrées : à partir de 8 euro (selon jour et type de billet)

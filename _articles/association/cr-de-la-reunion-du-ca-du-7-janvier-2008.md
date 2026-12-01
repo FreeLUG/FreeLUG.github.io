@@ -16,23 +16,25 @@ CR de la réunion du CA du 7 janvier 2008
 
 _Ordre du jour :_
 
-**–** Accord de participation à un salon de modélisme organisé par l’APEL
+* Accord de participation à un salon de modélisme organisé par l’APEL
 
 _Présents (9)_  
-**–** Erik Amzallag  
-**–** Jean-Louis Bergamo  
-**–** Emmanuel Bonnard  
-**–** Pascal Brugier  
-**–** Gaël Frazier  
-**–** Nicolas Huyard  
-**–** Eric Létang  
-**–** Didier Malon  
-**–** Marc Schickelé
+
+* Erik Amzallag
+* Jean-Louis Bergamo
+* Emmanuel Bonnard
+* Pascal Brugier
+* Gaël Frazier
+* Nicolas Huyard
+* Eric Létang
+* Didier Malon
+* Marc Schickelé
 
 _Excusés (3)_  
-**–** Didier Enjary  
-**–** Gilles Micheletti  
-**–** Jérôme Teissier
+
+* Didier Enjary
+* Gilles Micheletti
+* Jérôme Teissier
 
 _Début de séance : 20h00_
 

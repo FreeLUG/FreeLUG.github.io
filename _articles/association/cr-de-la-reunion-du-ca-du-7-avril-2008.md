@@ -14,32 +14,35 @@ CR de la réunion du CA du 7 Avril 2008
 
 ## Ordre du jour
 
-**–** Demande d’accord de participation à l’exposition de Monswiller les 16-17 août 2008  
-**–** Demande d’accord de participation à Festiludis, Saint-Marcel (71), 30 mai au 1er juin 2008  
-**–** Demande d’accord de participation à une exposition lors d’un vide-grenier à Busséol (63) le 8 Juin 2008  
-**–** Invitation à une exposition à Neuville-du-Poitou les 4 et 5 octobre 2008  
-**–** Point sur la REF  
-**–** Réflexion sur les achats/reventes groupés  
-**–** Décision sur le stock PaB des Galeries Lafayettes  
-**–** Décision sur une commande groupée de tours de rangement
+* Demande d’accord de participation à l’exposition de Monswiller les 16-17 août 2008
+* Demande d’accord de participation à Festiludis, Saint-Marcel (71), 30 mai au 1er juin 2008
+* Demande d’accord de participation à une exposition lors d’un vide-grenier à Busséol (63) le 8 Juin 2008
+* Invitation à une exposition à Neuville-du-Poitou les 4 et 5 octobre 2008
+* Point sur la REF
+* Réflexion sur les achats/reventes groupés
+* Décision sur le stock PaB des Galeries Lafayettes
+* Décision sur une commande groupée de tours de rangement
 
 _Présents (7) :_  
-**–** Erik Amzallag  
-**–** Emmanuel Bonnard  
-**–** Pascal Brugier  
-**–** Gaël Frazier  
-**–** Richard Lemeiter  
-**–** Marc Schickelé  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Emmanuel Bonnard
+* Pascal Brugier
+* Gaël Frazier
+* Richard Lemeiter
+* Marc Schickelé
+* Xavier Viallefont
 
 _Excusés (4) :_  
-**–** Nicolas Huyard  
-**–** Didier Malon  
-**–** Jérôme Teissier  
-**–** Jean-Gérald Villari
+
+* Nicolas Huyard
+* Didier Malon
+* Jérôme Teissier
+* Jean-Gérald Villari
 
 _Absent (1) :_  
-**–** Jean-Louis Bergamo
+
+* Jean-Louis Bergamo
 
 _Début de séance : 20h07_
 
@@ -64,8 +67,9 @@ L’accord est donné à l’unanimité.
 ## Invitation à une exposition à Neuville-du-Poitou
 
 Une invitation pour participer à l’exposition de modélisme de Neuville-du-Poitou les 4 et 5 octobre 2008 a été reçue à la boîte postale. Des frais d’admission de 10 € sont demandés par participant.  
-**–** Contre : 5  
-**–** Abstention : 1
+
+* Contre : 5
+* Abstention : 1
 
 L’invitation est rejetée.
 
@@ -82,8 +86,9 @@ Le président contact l’administration fiscale de FreeLUG. Jusqu’à éclairc
 ## Décision sur le stock Pick-a-Brick des Galeries Lafayette
 
 Le rayon LEGO des Galeries Lafayette de Paris a cessé l’activité du Pick-a-Brick. Il nous propose le rachat des cartons de briques restants pour une valeur totale de 767.81 €. Conformément au point précédent, il n’est pas envisagé que FreeLUG rachète le stock pour le revendre. Il est donc débattu des options possibles :  
-**–** communication du stock aux adhérents et chacun se débrouille (cela favorise les personnes à proximité du magasin) ;  
-**–** communication du stock et organisation d’achat groupé (sur la méthode du premier arrivé - premier servi ? limite par personne ?) avec tous les problèmes d’organisation que cela pose.
+
+* communication du stock aux adhérents et chacun se débrouille (cela favorise les personnes à proximité du magasin) ;
+* communication du stock et organisation d’achat groupé (sur la méthode du premier arrivé - premier servi ? limite par personne ?) avec tous les problèmes d’organisation que cela pose.
 
 En l’absence de Didier Malon (interlocuteur du rayon LEGO aux GL), le débat est reporté.
 

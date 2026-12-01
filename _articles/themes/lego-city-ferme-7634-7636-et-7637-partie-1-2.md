@@ -19,10 +19,11 @@ Il y a trente ans que j’attendais cela : une ferme en LEGO. Il y avait bien s
 ## La Ferme - set 7637
 
 _Résumé :_  
-**–** Nombre de pièces : 609  
-**–** Prix : environ 78 €  
-**–** Année : 2009  
-**–** Gamme : City Ferme
+
+* Nombre de pièces : 609
+* Prix : environ 78 €
+* Année : 2009
+* Gamme : City Ferme
 
 ![](/media/archive/2009/b9bd6da992fff742c5ea58a9.webp)
 
@@ -37,9 +38,10 @@ Comme à l’accoutumée, les pièces sont réparties dans 6 sachets numérotés
 ![](/media/archive/2009/c8cffbb76222ab8b0d88f813.webp)
 
 Il y a trois notices de montage :  
-**–** le tracteur tondeuse, les vaches et les minifigs ;  
-**–** le tracteur et sa remorque ;  
-**–** les bâtiments de la ferme.
+
+* le tracteur tondeuse, les vaches et les minifigs ;
+* le tracteur et sa remorque ;
+* les bâtiments de la ferme.
 
 ![](/media/archive/2009/f7ce04e2bf1b3f08a7aa48ea.webp)
 

@@ -19,18 +19,20 @@ Profitant de mon voyage au parc Legoland en Allemagne après Fana’briques, j�
 ![](/media/archive/2008/3f844ca64934d58fe965af8e.webp)
 
 La boîte de taille correcte reprend le design de la gamme, avec la mention supplémentaire "Limited Edition" (édition limitée).  
-**–** Nombre de pièces : 625  
-**–** Année : 2008  
-**–** Prix : environ 65 euros
+
+* Nombre de pièces : 625
+* Année : 2008
+* Prix : environ 65 euros
 
 L’emballage nous annonce également la composition en minifigs :  
-**–** un pilote  
-**–** le colonel Antonin Dovchenko  
-**–** Indiana Jones  
-**–** Mutt Williams  
-**–** un garde russe  
-**–** Irina Spalko  
-**–** un crâne de cristal
+
+* un pilote
+* le colonel Antonin Dovchenko
+* Indiana Jones
+* Mutt Williams
+* un garde russe
+* Irina Spalko
+* un crâne de cristal
 
 Six minifigs dans la boîte, c’est agréable.
 

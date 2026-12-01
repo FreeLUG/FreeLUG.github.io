@@ -29,9 +29,10 @@ L’idée est née un soir sur le chat d’une simple remarque : "Tiens je n’
 ## Déroulement
 
 Les festivités ont commencé le vendredi soir lorsque Sylvain a accepté qu’on s’incruste violemment chez lui pour un repas pizza (pizzas offerte par 1001bricks, sponsor non officiel du WE). De suite le ton du week-end a été donné :  
-**–** des gens agréables (normal, ce sont des AFOLs)  
-**–** des LEGO (pas ceux de Sylvain)  
-**–** à boire et à manger.
+
+* des gens agréables (normal, ce sont des AFOLs)
+* des LEGO (pas ceux de Sylvain)
+* à boire et à manger.
 
 Le samedi, Laurent, un AFOL Bagnolais (plus connu sous le pseudo ebay 123laulau) s’est joint à nous. La météo n’a pas voulu traumatiser les participants parisiens et leurs a réservé un temps de transition idéale : pluie chaude intermittente agrémentée de vent chaud (après on va dire que les gens du sud ne savent pas recevoir).  
 Ceci ne nous a pas empêché de pique-niquer sous le Pont du Gard, malgré une invasion de chien-vaches.
@@ -63,14 +64,16 @@ Juste avant le dessert (vers 16h30) a eu lieu la désignation du gagnant du conc
 Il s’en est suivi un deuxième concours surprise : le passage impossible.
 
 Le principe est simple, il faut :  
-**–** des équipes de deux personnes (pas forcement AFOLs) ;  
-**–** des modèles LEGO (dans notre cas des figurines Alfred)  
-**–** un gabarit de passage (ici un trou de la taille d’une brique 2x1 Duplo).
+
+* des équipes de deux personnes (pas forcement AFOLs) ;
+* des modèles LEGO (dans notre cas des figurines Alfred)
+* un gabarit de passage (ici un trou de la taille d’une brique 2x1 Duplo).
 
 Le déroulement :  
-**–** un membre de l’équipe démonte le modèle LEGO et fait passer les pièces au travers du gabarit ;  
-**–** le deuxième membre remonte le modèle de l’autre coté.  
-**–** la première équipe qui reconstruit le modèle gagne.
+
+* un membre de l’équipe démonte le modèle LEGO et fait passer les pièces au travers du gabarit ;
+* le deuxième membre remonte le modèle de l’autre coté.
+* la première équipe qui reconstruit le modèle gagne.
 
 Juste après le dessert vint malheureusement l’heure des premiers départs.
 
@@ -96,14 +99,14 @@ Enfin, on a tous déploré l’absence de la tante à Pierre Charles.
 
 ## Remerciements (dans le désordre)
 
-**–** au mur (Pierre C et Pierre L) pour ces 3 demi-nuits blanches, ça faisait longtemps que je n’avais pas vu écrit 03:30 sur mon réveil.  
-**–** à Christophe pour être venu avec sa bonne humeur (et sa compagne).  
-**–** à Jean-Yves pour la paella et les pistolets.  
-**–** à Erik pour nous avoir amené la pluie.  
-**–** à Sylvain qui s’est retenu de jouer au MB tout le week-end.  
-**–** à Laurent pour avoir pris le risque de venir passer un moment avec des fous inconnus.  
-**–** à nos compagnes pour nous avoir laissés jouer au LEGO tout un week-end et avoir préparé à manger.  
-**–** à nos enfants pour avoir été sages.
+* au mur (Pierre C et Pierre L) pour ces 3 demi-nuits blanches, ça faisait longtemps que je n’avais pas vu écrit 03:30 sur mon réveil.
+* à Christophe pour être venu avec sa bonne humeur (et sa compagne).
+* à Jean-Yves pour la paella et les pistolets.
+* à Erik pour nous avoir amené la pluie.
+* à Sylvain qui s’est retenu de jouer au MB tout le week-end.
+* à Laurent pour avoir pris le risque de venir passer un moment avec des fous inconnus.
+* à nos compagnes pour nous avoir laissés jouer au LEGO tout un week-end et avoir préparé à manger.
+* à nos enfants pour avoir été sages.
 
 ## Le mots des participants
 

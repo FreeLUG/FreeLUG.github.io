@@ -105,17 +105,19 @@ Sept personnages sont fournis pour peupler l’école. D’après le nom écrit 
 [![](/media/archive/2022/aa5a79d0240afbe83f5277ff.webp)](/media/archive/2022/original-53645ff55bad6bbd0592f67c.webp)
 
 Nous avons donc de gauche à droite :  
-**–** M. Clarke, avec un air naïf et un joli complet plus nœud papillon, sans oublier la montre à gousset. Si je devais deviner, il serait directeur de l’école et pince-sans-rire  
-**–** M. Elton, qui fait bricoleur bien équipé et prêt à tout. À vue de mon nez, le professeur sympa et apprécié des élèves  
-**–** Wade, le seul enfant du groupe, qui a un air triste. Il est fan d’une équipe de sports (basketball ?), portant le costume du numéro 22 des « Squids »  
-**–** Paola, qui a l’air de bien s’amuser et a une veste également des « Squids »
+
+* M. Clarke, avec un air naïf et un joli complet plus nœud papillon, sans oublier la montre à gousset. Si je devais deviner, il serait directeur de l’école et pince-sans-rire
+* M. Elton, qui fait bricoleur bien équipé et prêt à tout. À vue de mon nez, le professeur sympa et apprécié des élèves
+* Wade, le seul enfant du groupe, qui a un air triste. Il est fan d’une équipe de sports (basketball ?), portant le costume du numéro 22 des « Squids »
+* Paola, qui a l’air de bien s’amuser et a une veste également des « Squids »
 
 [![](/media/archive/2022/2eeda32b3bc694d027fb13a1.webp)](/media/archive/2022/original-deaffc08f66f52afee4375a0.webp)
 
 suivis de :  
-**–** Rose Davids, qui fait femme d’affaires mais est probablement professeur.  
-**–** Parker, avec de magnifiques tresses violettes, une banane en bandoulière, un pantalon déchiré, et à la main le téléphone qui lui permet je crois de voir et chasser les fantômes  
-**–** Jack enfin, avec une magnifique capuche à visière intégrée, une veste ouverte sur un t-shirt blanc, et également un téléphone
+
+* Rose Davids, qui fait femme d’affaires mais est probablement professeur.
+* Parker, avec de magnifiques tresses violettes, une banane en bandoulière, un pantalon déchiré, et à la main le téléphone qui lui permet je crois de voir et chasser les fantômes
+* Jack enfin, avec une magnifique capuche à visière intégrée, une veste ouverte sur un t-shirt blanc, et également un téléphone
 
 Les tampographies sont jolies, même si les bras mériteraient quelques décorations.
 

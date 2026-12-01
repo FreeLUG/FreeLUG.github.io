@@ -128,9 +128,10 @@ Le tas de briques, très dur de trouver la quantitée, même pour les experts...
 Des volontaires se sont donc chargés de compter les 3008 briques du lot.
 
 Aux questions subsidiaires, les réponses sont :  
-**–** Nombre de briques 2x4 : 1933  
-**–** Nombre de briques 2x2 : 1075  
-**–** Nombre de briques bleues : 164
+
+* Nombre de briques 2x4 : 1933
+* Nombre de briques 2x2 : 1075
+* Nombre de briques bleues : 164
 
 Celui qui s’est approché le plus de la bonne valeur fut David avec 2800 briques. Il remporte la nouvelle mine d’Indiana Jones (désolé Marc pour la fausse joie, le bulletin de David s’étant bien caché au fond de l’urne...).
 
@@ -183,7 +184,8 @@ Un grand merci à Pierrick et Stéphanie pour l’organisation du week-end, à J
 ## Galeries photos
 
 Toutes les photos pour essayer d’illustrer ce week-end  
-**–** [Galerie d’Erik](/galeries/836e1ec08fde2a0728bc9810/)  
-**–** [Galerie de Xavier](/galeries/33751eb1b6c737d499c80ac7/)  
-**–** [Galerie de David](/galeries/81d41f0be13b40645b29a8c1/)  
-**–** [Galerie de Jac](/galeries/b39cd790446a49672c06d9b7/)
+
+* [Galerie d’Erik](/galeries/836e1ec08fde2a0728bc9810/)
+* [Galerie de Xavier](/galeries/33751eb1b6c737d499c80ac7/)
+* [Galerie de David](/galeries/81d41f0be13b40645b29a8c1/)
+* [Galerie de Jac](/galeries/b39cd790446a49672c06d9b7/)

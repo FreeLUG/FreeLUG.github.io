@@ -51,10 +51,10 @@ Le [reste des photos](/galeries/67f83129ccb19bfd93659395/) sur la galerie.
 
 ## Fiche technique
 
-**–** Année de sortie : 2006  
-**–** Nombre de pieces : 196  
-**–** Prix : 14,99 Euros  
-**–** liens utiles
+* Année de sortie : 2006
+* Nombre de pieces : 196
+* Prix : 14,99 Euros
+* liens utiles
 
 -   Lugnet : [http://guide.lugnet.com/set/7701](http://guide.lugnet.com/set/7701)
 -   Peeron : [http://www.peeron.com/inv/sets/7701-1](http://www.peeron.com/inv/sets/7701-1)

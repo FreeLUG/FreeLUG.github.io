@@ -39,9 +39,9 @@ J’élaborai un cahier des charges pour la chaîne de contrôles commandes.
 
 Je vous présente les premiers résultats de mon travail.
 
-**–** Une sonde de contact polyvalente miniature.  
-**–** Des accessoires miniatures permettant d’augmenter la capacité du RCX.  
-**–** Une connectique standard.
+* Une sonde de contact polyvalente miniature.
+* Des accessoires miniatures permettant d’augmenter la capacité du RCX.
+* Une connectique standard.
 
 ## LA SONDE DE CONTACT.
 
@@ -60,36 +60,38 @@ faites Des sorties "droite" et "gauches".
 
 _Du commerce :_
 
-**–** 1 contacteur subminiature à palette. Réf. 41.9199 chez Selectronic 1Euro30  
-**–** 10 cm ce fil de câblage noir  
-**–** 1 cm de gaine thermorétractable rouge Ø 3.2 3 Eu le mètre 0.032 Eu pour un contact.  
-**–** 1 cm de gaine thermorétractable noire Ø 3.2  
-**–** 1 cm de gaine thermorétractable bleu Ø 3.2  
-**–** 2 fiches mâles barrettes sécables 2.30 Eu la barrette de 40 ref 41.1167 chez Selectronic
+* 1 contacteur subminiature à palette. Réf. 41.9199 chez Selectronic 1Euro30
+* 10 cm ce fil de câblage noir
+* 1 cm de gaine thermorétractable rouge Ø 3.2 3 Eu le mètre 0.032 Eu pour un contact.
+* 1 cm de gaine thermorétractable noire Ø 3.2
+* 1 cm de gaine thermorétractable bleu Ø 3.2
+* 2 fiches mâles barrettes sécables 2.30 Eu la barrette de 40 ref 41.1167 chez Selectronic
 
 _LEGO_ :
 
-**–** Brique 2 x 1
+* Brique 2 x 1
 
 _Outillage :_
 
 Indispensable :  
-**–** Cutter  
-**–** Fer à souder  
-**–** Soudure  
-**–** Mèche de Ø 2 mm  
-**–** Limes fines  
-**–** Pinces coupantes  
-**–** Pinces à bec fin
+
+* Cutter
+* Fer à souder
+* Soudure
+* Mèche de Ø 2 mm
+* Limes fines
+* Pinces coupantes
+* Pinces à bec fin
 
 Recommandé :  
-**–** Mini perceuse (genre Dremel)  
-**–** Fraise de 3 mm  
-**–** Pince à dénuder. 5 Euros chez selectronic
+
+* Mini perceuse (genre Dremel)
+* Fraise de 3 mm
+* Pince à dénuder. 5 Euros chez selectronic
 
 Le summum :
 
-**–** 3eme main ref 41.7673 Selectronic 4.5 Euros
+* 3eme main ref 41.7673 Selectronic 4.5 Euros
 
 **CONSTRUCTION :**
 
@@ -150,8 +152,9 @@ le bleu est le commun
 Séparez les 3 pins mâles de la barrette et soudez les sur les fils.
 
 Vos avez 2 possibilités :  
-**–** Soit vous gardez les broches assemblées  
-**–** Soit vous les séparez. C’est la solution que je préconise, par commodité de fabrication et d’utilisation.
+
+* Soit vous gardez les broches assemblées
+* Soit vous les séparez. C’est la solution que je préconise, par commodité de fabrication et d’utilisation.
 
 Mettez les manchons en place et rétractez les au fer à souder.  
 Positionnez régulièrement les manchons de 3 mm en laissant 3 cm entre les manchons de couleurs et le premier manchon de fixation.
@@ -252,8 +255,9 @@ A chaque extrémité vous soudez un pins mâle.
 ## REMARQUES DE L’AUTEUR
 
 Si vous êtes arrivés jusque là c’est soit par curiosité, soit par politesse, mais j’entends nettement les cliquetis de vos DM.  
-**–** Les uns disent, Ouais tout ce travail pour pas grand chose.  
-**–** Les autres, ce Vauban il est GOGOL.
+
+* Les uns disent, Ouais tout ce travail pour pas grand chose.
+* Les autres, ce Vauban il est GOGOL.
 
 Si on s’en tient là effectivement vous avez tous raison mais le plus intéressant est à venir.  
 Sans m’attribuer des découvertes qui ne sont pas les miennes j’avais pensé à quelques dispositifs intéressants.  
@@ -262,8 +266,9 @@ Mais en discutant avec Philo et quelques autres, ils m’ont indiqué des sites 
 ## LES ACCESSOIRES
 
 Les 2 accessoires principaux sont  
-**–** Le **multiplexeur de contacts** (e.a. MpI)  
-**–** Le **fin de course intelligent et autonome** (e.a. FdC)
+
+* Le **multiplexeur de contacts** (e.a. MpI)
+* Le **fin de course intelligent et autonome** (e.a. FdC)
 
 Ces deux dispositifs existent déjà mais leur réalisation nécessite pour l’un :  
 Des plates électriques dites à électro-déposition. (rare et difficiles à se procurer), un crime de les modifier.
@@ -286,13 +291,14 @@ Le montage de ce type sur un fil volant est connu par les techniciens en télép
 
 Pour fabriquer une jarretière il faut.
 
-**–** Un fer a souder  
-**–** Un cutter. et...  
-**–** Et beaucoup d’habileté.
+* Un fer a souder
+* Un cutter. et...
+* Et beaucoup d’habileté.
 
 Ou  
-**–** Un fer a souder  
-**–** Une pince à dénuder ref 41.189 selectronic 1.3 Eu oui un Euro 30 cts
+
+* Un fer a souder
+* Une pince à dénuder ref 41.189 selectronic 1.3 Eu oui un Euro 30 cts
 
 Et là c’est un jeu d’enfant.
 
@@ -309,13 +315,14 @@ je soude avant de couper les fils en longeur
 Cette opération est identique pour les 5 types de jarretière. Voir explications plus loin sur les différents types.
 
 **Il vous faut :**  
-**–** 2 longueurs de fils de 5 cm  
-**–** un composant (diode ou résistance)  
-**–** 2 pins males  
-**–** 2 pins femelles  
-**–** Un morceau gaine de couleur de 5 mm de diamètre  
-**–** 2 morceaux de gaine rouge 3 mm de diam  
-**–** 2 morceaux de gaine noire de 3 mm de diam
+
+* 2 longueurs de fils de 5 cm
+* un composant (diode ou résistance)
+* 2 pins males
+* 2 pins femelles
+* Un morceau gaine de couleur de 5 mm de diamètre
+* 2 morceaux de gaine rouge 3 mm de diam
+* 2 morceaux de gaine noire de 3 mm de diam
 
 Les deux fils et le composants sont positionnés parallèlement.  
 Les pattes du composant sont coupée à 1 cm environ (moi, je le fais après soudure).
@@ -365,10 +372,11 @@ Pour le multiplexage des IdP
 4 jarretières avec une résistance
 
 Valeurs des résistances.  
-**–** 5 kW (kilo ohms)  
-**–** 10 kw  
-**–** 20 kw  
-**–** 40 kw
+
+* 5 kW (kilo ohms)
+* 10 kw
+* 20 kw
+* 40 kw
 
 prix des résistances 0.30 Euros pièces
 
@@ -424,8 +432,8 @@ De 0 Ohms. à 75 Ohms
 | 0 | I | I | I | 5 |
 | I | I | I | I | 0 |
 
-**–** **Actionné** = I  
-**–** **relâché** = 0
+* **Actionné** = I
+* **relâché** = 0
 
 ## PROGRAMATION
 
@@ -439,11 +447,12 @@ Je le mettrais en ligne prochainement en même temps qu’un exemple.
 Les fin de courses sont des IdP particuliers. Leur fonction est de détecter la position extrême d’un organe en mouvement. Quand ils sont actionnés ils coupent l’arrivée d’énergie (électricité , huile hydraulique) dans l’actionneur (moteur électrique, vérin). Mais le mouvement inverse doit toujours être possible.
 
 Quelques exemples de ce type de mouvement.  
-**–** Rotation d’une flèche de grue à tour.  
-**–** Mouvement vertical du crochet d’une grue.  
-**–** Ouverture et fermeture d’une porte de garage.  
-**–** Doigts de verrou dans une porte blindée.  
-**–** securité des grandes échelles de pompier.
+
+* Rotation d’une flèche de grue à tour.
+* Mouvement vertical du crochet d’une grue.
+* Ouverture et fermeture d’une porte de garage.
+* Doigts de verrou dans une porte blindée.
+* securité des grandes échelles de pompier.
 
 Il est facile de réaliser cette fonction avec un RCX mais cela use les moyens de contrôle-commande du RCX.
 
@@ -497,10 +506,12 @@ Je suis sans doute le vilain petit canard dans une portée de cygnes.
 
 ## REMERCIEMENTS :
 
-**–** En premier lieu à toi lecteur, qui m’a lu jusqu’au bout, malgré mon piètre français.j’attend tes remarques [Email](mailto:r.olivero@wanadoo.fr)  
-**–** Ensuite à Philo, mon maître et ami pour sa patience et son aide. [http://www.philohome.com/](http://www.philohome.com/)  
-**–** En dernier aux auteurs de ces pages :  
+* En premier lieu à toi lecteur, qui m’a lu jusqu’au bout, malgré mon piètre français.j’attend tes remarques [Email](mailto:r.olivero@wanadoo.fr)
+* Ensuite à Philo, mon maître et ami pour sa patience et son aide. [http://www.philohome.com/](http://www.philohome.com/)
+* En dernier aux auteurs de ces pages :
+
 [http://www.akasa.bc.ca/tfm/](http://www.akasa.bc.ca/tfm/)  
 [http://www.techno-stuff.com/](http://www.techno-stuff.com/)  
 à qui j’ai honteusement pompé les calculs.  
-**–** A tous les autres freelugiens pour leur patience et leur amitié.
+
+* A tous les autres freelugiens pour leur patience et leur amitié.

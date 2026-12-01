@@ -37,8 +37,9 @@ Voici quelques projets potentiels pour 2004 (liste non exhaustive evidemment)
 
 **Visite parc LEGOLAND**  
 la nièce de Didier peut enqueter sur les possibilités (rien de défini) d’organisation en groupe. Les possibilités sont :  
-**–** Soit un départ le vendredi en train : ce qui implique une nuit de plus sur place et donc un prix plus élevé en train  
-**–** soit un depart le vendredi en car : ce qui implique de faire la route toute la nuit avec arrivée au samedi matin.
+
+* Soit un départ le vendredi en train : ce qui implique une nuit de plus sur place et donc un prix plus élevé en train
+* soit un depart le vendredi en car : ce qui implique de faire la route toute la nuit avec arrivée au samedi matin.
 
 Tout ceci reste à chiffrer et à définir. Eventuellement Didier fait venir sa nièce dimanche pour présenter ses recherches. (rajout post AG : ceci n’a pas pu etre fait)
 
@@ -73,13 +74,16 @@ La première commande servira à roder le processus. A priori : la première co
 
 **Résultat des votes via Internet**  
 Les resultats complets sont ici : [http://glasnost.freelug.org/elections/13](http://glasnost.freelug.org/elections/13)  
-**–** Pour : 15  
-**–** Contre : 0  
-**–** Abstention : 54  
+
+* Pour : 15
+* Contre : 0
+* Abstention : 54
+
 **Résultats des votes en séance** :  
-**–** Pour : 6  
-**–** Contre : 0  
-**–** Abstention : 0
+
+* Pour : 6
+* Contre : 0
+* Abstention : 0
 
 **Le rapport moral est approuve**
 
@@ -94,13 +98,16 @@ _Fin de l’exposé sur le raport moral à 17h50_
 
 **Résultat des votes via Internet**  
 Les resultats complets sont ici : [http://glasnost.freelug.org/elections/12](http://glasnost.freelug.org/elections/12)  
-**–** Pour : 16  
-**–** Contre : 0  
-**–** Abstention : 53  
+
+* Pour : 16
+* Contre : 0
+* Abstention : 53
+
 **Résultats des votes en séance** :  
-**–** Pour : 7  
-**–** Contre : 0  
-**–** Abstention : 0
+
+* Pour : 7
+* Contre : 0
+* Abstention : 0
 
 **Le rapport financier est approuvé**
 
@@ -114,25 +121,26 @@ A l’issue de l’appel à candidature pour le renouvellement des 5 postes vaca
 **Résultat des votes via Internet**  
 Les resultats complets sont ici : [http://glasnost.freelug.org/elections/14](http://glasnost.freelug.org/elections/14)  
 **Résultats des votes en séance** :  
-**–** Erik Amzallag :
+
+* Erik Amzallag :
 
 -   Pour : 6
 -   Contre : 0
 -   Abstention : 0
 
-**–** Marc Schikele
+* Marc Schikele
 
 -   Pour : 6
 -   Contre : 0
 -   Abstention : 0
 
-**–** Didier Malon
+* Didier Malon
 
 -   Pour : 6
 -   Contre : 0
 -   Abstention : 0
 
-**–** Philippe Label : _NB : l’ensemble des présents en séance ont voté pour l’election de Philippe Label_
+* Philippe Label : _NB : l’ensemble des présents en séance ont voté pour l’election de Philippe Label_
 
 -   Pour : 19
 -   Contre : 0
@@ -158,10 +166,11 @@ Les resultats complets sont ici : [http://glasnost.freelug.org/elections/14](ht
 
 **Validation d’une modification du reglêment intérieur** : changement de la date à partir de laquelle la cotisation est valable pour l’année suivante.  
 **Vote en séance** :  
-**–** Delais de 2 mois : 11  
-**–** Delais de 3 mois : 12  
-**–** Abstention : 2  
-**–** Pas de changement : 0
+
+* Delais de 2 mois : 11
+* Delais de 3 mois : 12
+* Abstention : 2
+* Pas de changement : 0
 
 La date retenue est donc le 1er Octobre. Date à partir de laquelle une cotisation est automatiquement pour l’année suivante.
 
@@ -174,16 +183,18 @@ _Fin de l’Assemblée Générale à 19h00._
 Une rapide réunion du nouveau Conseil d’Administration suit l’Assemblée Générale, pour définir les rôles au sein du conseil d’administration. Seul Yann Laurent était absent.
 
 **Définition des postes**  
-**–** Marc Schickele : trésorier  
-**–** Gael Frazier : trésorier adjoint  
-**–** Jean-Louis Bergamo : secrétaire général  
-**–** Yann Laurent : secrétaire général adjoint  
-**–** Pascal Brugier : président  
-**–** Loys Bailly : vice président
+
+* Marc Schickele : trésorier
+* Gael Frazier : trésorier adjoint
+* Jean-Louis Bergamo : secrétaire général
+* Yann Laurent : secrétaire général adjoint
+* Pascal Brugier : président
+* Loys Bailly : vice président
 
 **Votes**  
-**–** Pour : 10  
-**–** Contre : 0  
-**–** Abstention : 1 (Yann)
+
+* Pour : 10
+* Contre : 0
+* Abstention : 1 (Yann)
 
 Prochaine réunion du Conseil d’Administration le lundi 1er mars 2004 à 20h00.

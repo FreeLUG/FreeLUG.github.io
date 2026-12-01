@@ -33,11 +33,11 @@ Le personnage que l’on contrôle (avatar) se prénomme Steve, et il lui arrive
 
 ## Présentation de la boîte
 
-**–** Référence : 21102  
-**–** Date de sortie : 1 juin 2012  
-**–** Nombre de pièces : 480  
-**–** Prix : 34.99 €  
-**–** Age : 10+
+* Référence : 21102
+* Date de sortie : 1 juin 2012
+* Nombre de pièces : 480
+* Prix : 34.99 €
+* Age : 10+
 
 [![](/media/archive/2012/5d0bbe4a216051eb3edf7de0.webp)](/media/archive/2012/original-d48d11f8e2a31d9bde6b84d7.webp)
 

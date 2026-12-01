@@ -47,8 +47,8 @@ Cette définition succinte est intéressante car elle montre que vous pouvez vou
 
 Pour conclure citons d’autres définitions anglophones :
 
-**–** Les pièces tricheuses (Cheat piece) : Une pièce LEGO® qui pourrait (devrait) être faite à partir de plusieurs pièces normales. Un set avec beaucoup de pièces tricheuses perd beaucoup de jouabilité. L’exemple le plus connu est le gros rocher moche :
+* Les pièces tricheuses (Cheat piece) : Une pièce LEGO® qui pourrait (devrait) être faite à partir de plusieurs pièces normales. Un set avec beaucoup de pièces tricheuses perd beaucoup de jouabilité. L’exemple le plus connu est le gros rocher moche :
 
 ![](/media/archive/2004/68e66a76064143165cfbf0da.webp)
 
-**–** Un SPUD (Special Purpose Ugly Design) : Pièce à fonction spécifique mais moche.
+* Un SPUD (Special Purpose Ugly Design) : Pièce à fonction spécifique mais moche.

@@ -79,7 +79,7 @@ It did exist ! It was used by architects and is called [Modulex](http://www.peer
 
 Talking about large bricks, some cool links:
 
-**–** [http://www.bmts.com/ bccook/blocks.htm](http://www.bmts.com/~bccook/blocks.htm)  
-**–** [http://www.brickshelf.com/cgi-bin/gallery.cgi?f=26552](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=26552)  
-**–** [http://www.brickshelf.com/cgi-bin/gallery.cgi?i=77707](http://www.brickshelf.com/cgi-bin/gallery.cgi?i=77707)  
-**–** [http://www.brickshelf.com/cgi-bin/gallery.cgi?i=77708](http://www.brickshelf.com/cgi-bin/gallery.cgi?i=77708)
+* [http://www.bmts.com/ bccook/blocks.htm](http://www.bmts.com/~bccook/blocks.htm)
+* [http://www.brickshelf.com/cgi-bin/gallery.cgi?f=26552](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=26552)
+* [http://www.brickshelf.com/cgi-bin/gallery.cgi?i=77707](http://www.brickshelf.com/cgi-bin/gallery.cgi?i=77707)
+* [http://www.brickshelf.com/cgi-bin/gallery.cgi?i=77708](http://www.brickshelf.com/cgi-bin/gallery.cgi?i=77708)

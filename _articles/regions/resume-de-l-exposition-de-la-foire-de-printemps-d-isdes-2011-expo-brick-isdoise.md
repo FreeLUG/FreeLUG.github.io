@@ -17,7 +17,7 @@ Comme l’année passée, j’ai réalisé une petite exposition avec plusieurs 
 
 L’exposition a attiré beaucoup de spectateurs qui étaient tous émerveillés en voyant l’exposition, et surtout les gens haut placés.
 
-**–** Je remercie le CA d’avoir accordé que je représente l’association en exposant mes LEGO.  
-**–** Je remercie le président du comité des fêtes de m’avoir accordé cette petite exposition.
+* Je remercie le CA d’avoir accordé que je représente l’association en exposant mes LEGO.
+* Je remercie le président du comité des fêtes de m’avoir accordé cette petite exposition.
 
 Je vous donne rendez-vous l’année prochaine pour une nouvelle exposition LEGO le second dimanche de mai.

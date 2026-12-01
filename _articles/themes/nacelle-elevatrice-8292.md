@@ -51,18 +51,18 @@ Niveau modification ; la motorisation du véhicule entier ou de sa direction me
 
 Encore plus :
 
-**–** La planche d’autocollants :
+* La planche d’autocollants :
 
 ![](/media/archive/2008/8a1360d54d6dd73060d17442.webp)
 
-**–** Le modèle alternatif
+* Le modèle alternatif
 
 ![](/media/archive/2008/a287c9223f6fe3ffb2ed8d7e.webp)
 
-**–** Deux vidéos pour voir les mouvements motorisés
+* Deux vidéos pour voir les mouvements motorisés
 
 [Voir la vidéo (MP4)](/media/video/Complet.mp4)
 
 [Voir la vidéo (MP4)](/media/video/Nacelle_tourne.mp4)
 
-**–** [Revue très complète sur SeTechnic](http://www.setechnic.com/review-lego-technic-8292.html)
+* [Revue très complète sur SeTechnic](http://www.setechnic.com/review-lego-technic-8292.html)

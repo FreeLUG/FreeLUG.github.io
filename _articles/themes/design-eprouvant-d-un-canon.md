@@ -38,11 +38,12 @@ La réalisation d’un canon s’avérait donc un peu vaine dès le départ, mai
 Lorsque je m’attaque à la réalisation d’un modèle, j’observe d’abord le modèle original (soit directement si j’ai la chance de l’avoir sous les yeux, soit _via_ des photos qu’on arrive toujours à trouver sur internet), et je décide quels seront les détails que je souhaite absolument reproduire (et qui sont généralement les éléments caractéristiques) et quels sont les détails que je laisserai tomber car trop petits ou trop biscornus.
 
 Pour mon canon, voici la liste des critères que je me suis fixés :  
-**–** 1) Une base à 4 roues, la base étant biseautée vers l’arrière.  
-**–** 2) Le canon ne doit pas être trop haut, par exemple la bouche du canon ne devrait pas passer au-dessus de la tête d’une minifig  
-**–** 3) Le canon doit avoir une boule à l’arrière avec si possible l’arrière arrondi (élément caractéristique des canons pirates). Il va sans dire qu’il doit être de section ronde et pas carrée.  
-**–** 4) La bouche du canon doit être autant que possible ouverte et pas bouchée.  
-**–** 5) Le canon lui-même est incliné vers l’arrière ; c’est un plus si l’inclinaison est variable, mais ce n’est pas obligatoire.
+
+* 1) Une base à 4 roues, la base étant biseautée vers l’arrière.
+* 2) Le canon ne doit pas être trop haut, par exemple la bouche du canon ne devrait pas passer au-dessus de la tête d’une minifig
+* 3) Le canon doit avoir une boule à l’arrière avec si possible l’arrière arrondi (élément caractéristique des canons pirates). Il va sans dire qu’il doit être de section ronde et pas carrée.
+* 4) La bouche du canon doit être autant que possible ouverte et pas bouchée.
+* 5) Le canon lui-même est incliné vers l’arrière ; c’est un plus si l’inclinaison est variable, mais ce n’est pas obligatoire.
 
 Voilà c’est à peu près tout, mais c’est déjà pas mal comme contraintes. Si vous voulez, vous pouvez arrêter la lecture de cet article ici et tenter de réaliser votre propre modèle avec ces contraintes :-) [^2]
 
@@ -93,7 +94,8 @@ Normalement c’est assez simple de mettre tête-bêche deux briques 2x2 rondes�
 **Le trou disgracieux**
 
 Au fil de mes réflexions, je me suis dit que ce trou pourrait alors figurer le trou que l’on trouve sur les vrais canons et qui sert à mettre la mèche. Je me suis donc rajouté une sixième contrainte :  
-**–** 6) recréer si possible le détail de la mèche.
+
+* 6) recréer si possible le détail de la mèche.
 
 J’ai donc cherché autour de ce SNOT 180 forcé un moyen de rajouter une mèche et après de long tâtonnements, j’ai finalement trouvé une solution que je trouve très élégante à l’aide d’une main de minifig !
 
@@ -160,7 +162,7 @@ Je n’ai pas compté mes heures mais je pense que j’ai dû travailler environ
 
 Ci-dessous vous pouvez télécharger le fichier LDraw du modèle en cliquant sur l’icône.
 
-[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/canon.mpd.zip "Zip - 961 octets")
+[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](/media/archive/documents/3b7a7fdbd57aed65d1c40b3a.zip "Zip - 961 octets")
 
 **Fichier LDRAW du modèle.**
 

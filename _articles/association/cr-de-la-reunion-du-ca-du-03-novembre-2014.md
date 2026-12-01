@@ -17,32 +17,33 @@ CR de la réunion du CA du 03 Novembre 2014
 _Début de séance : 20h42_
 
 _Présents (8) :_  
-**–** Erik Amzallag  
-**–** Daniela Drost  
-**–** Philippe Label  
-**–** Pierre Laurenge  
-**–** Jean-Claude Petit  
-**–** Jérôme Teissier  
-**–** Xavier Viallefont  
-**–** Lucie Vigreux
+
+* Erik Amzallag
+* Daniela Drost
+* Philippe Label
+* Pierre Laurenge
+* Jean-Claude Petit
+* Jérôme Teissier
+* Xavier Viallefont
+* Lucie Vigreux
 
 _Excusés (3) :_
 
-**–** Pierre Charles  
-**–** Sébastien Hamon  
-**–** Richard Lemeiter
+* Pierre Charles
+* Sébastien Hamon
+* Richard Lemeiter
 
 _Absents (0) :_
 
 _Ordre du jour :_
 
-**–** Expositions  
-**–** Point Briqu’Events  
-**–** Point goodies  
-**–** Lot concours  
-**–** Photo carte de membres  
-**–** Demande pour Fan-de-Briques  
-**–** Point comptabilité
+* Expositions
+* Point Briqu’Events
+* Point goodies
+* Lot concours
+* Photo carte de membres
+* Demande pour Fan-de-Briques
+* Point comptabilité
 
 ## Expositions
 
@@ -50,9 +51,10 @@ Pierre C et Erik A ont la possibilité d’organiser une soirée privative à l�
 Nous nous orientons vers la date du 15 novembre, notamment en raison des disponibilités des uns et des autres, et pour coupler un éventuel déplacement avec l’AFOL days.
 
 L’idée générale est :  
-**–** salle d’expo réservée à l’association au delà des heures d’ouverture (après 19h)  
-**–** proposition d’un buffet (à faire financer par les participants)  
-**–** invitation lancée auprès des adhérents et amis de l’association
+
+* salle d’expo réservée à l’association au delà des heures d’ouverture (après 19h)
+* proposition d’un buffet (à faire financer par les participants)
+* invitation lancée auprès des adhérents et amis de l’association
 
 -   6 vote oui,
 -   2 abstention.
@@ -63,13 +65,13 @@ L’association FreeLUG a été invitée à participer a une Exposition-Concours
 
 ## Point Briqu’Events
 
-**–** Pas d’avancement sur la Briqu’Expo Mulsanne 2014 pour l’instant.
+* Pas d’avancement sur la Briqu’Expo Mulsanne 2014 pour l’instant.
 
-**–** Daniela nous a transmis tous les éléments de la BE-Veneux. C’était une belle exposition une fois de plus.
+* Daniela nous a transmis tous les éléments de la BE-Veneux. C’était une belle exposition une fois de plus.
 
-**–** Nous avons reçus une liste de matériel à demander pour la Briqu’Convention Villeurbanne. Le dossier sera proposer à LEGO France et LEGO DK. Nous espérons que tout sera accepté.
+* Nous avons reçus une liste de matériel à demander pour la Briqu’Convention Villeurbanne. Le dossier sera proposer à LEGO France et LEGO DK. Nous espérons que tout sera accepté.
 
-**–** BE Lille, Richard a rencontré la représentante de l’association V.E.E. "Vivre Ensemble Esquermes", association locale du quartier Vauban-Esquermes, quartier où se situe la salle pour la Briqu’Expo de Lille. En partant sur le modèle Diemoz, nous devons prochainement nous rencontrer pour finaliser les termes du partenariat et donc le budget qui en découle. L’association étant ancrée sur le quartier et organisant par ailleurs des événements, elle a toutes ses "filières" pour le côté logistique et sécurité des personnes pour minimiser les coûts.
+* BE Lille, Richard a rencontré la représentante de l’association V.E.E. "Vivre Ensemble Esquermes", association locale du quartier Vauban-Esquermes, quartier où se situe la salle pour la Briqu’Expo de Lille. En partant sur le modèle Diemoz, nous devons prochainement nous rencontrer pour finaliser les termes du partenariat et donc le budget qui en découle. L’association étant ancrée sur le quartier et organisant par ailleurs des événements, elle a toutes ses "filières" pour le côté logistique et sécurité des personnes pour minimiser les coûts.
 
 ## Point goodies
 

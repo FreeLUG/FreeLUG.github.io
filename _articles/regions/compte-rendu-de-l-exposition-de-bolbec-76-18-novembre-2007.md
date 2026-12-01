@@ -35,5 +35,6 @@ Courte journée, mais grande rigolade.
 Notre prestation leur ayant vraiment beaucoup plu, nous serons présents pour l’édition 2009, en janvier, qui cette fois-ci sera sur deux jours.
 
 Toutes les photos :  
-**–** [Galerie de photos](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=352967)  
-**–** [Lien vers le site FFMF](http://ffmfw.free.fr/FTM/FTM2007/Normandie/index.htm)
+
+* [Galerie de photos](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=352967)
+* [Lien vers le site FFMF](http://ffmfw.free.fr/FTM/FTM2007/Normandie/index.htm)

@@ -25,9 +25,10 @@ Ne vous inquiétez pas, je vais en venir aux briques LEGO. Car de mon côté, j�
 ![](/media/archive/2006/ebe242b7d8f888bb42a9f0f9.webp)
 
 J’ai vu passer environ 800 personnes, toutes plus étonnées les unes que les autres. Vous me direz que c’est pas énorme, par rapport à un "LEGOWorld", mais je vous répondrais que c’est déjà pas mal. Et que 5m de long, quand il faut faire le tour et surveiller deux pans de barrières, ça suffit. Mais, quel plaisir d’expliquer les choses, de répondre à toutes les questions, même si elle sont récurrentes :  
-**–** Combien de temps pour tout monter ? deux jours,  
-**–** Combien il y a de pièces ? 2,  
-**–** Est-ce que tous vos LEGO sont là ? non, il y en n’a que 20% environ !!
+
+* Combien de temps pour tout monter ? deux jours,
+* Combien il y a de pièces ? 2,
+* Est-ce que tous vos LEGO sont là ? non, il y en n’a que 20% environ !!
 
 Et puis d’autres en plus : il y en a pour combien de sous là ? Bin, pas facile à répondre.
 

@@ -36,12 +36,13 @@ Un paysage magnifique (l’Auvergne), un endroit calme et reposant (la forêt d�
 ## Les rencontres
 
 Des rencontres sympas :  
-**–** Luca avec sa famille sont venus en direct d’Italie avec leur camping car ;  
-**–** les "Alsaciens" à peine remis de Fana’briques nous ont fait partager leur enthousiasme ;  
-**–** Philippe "DCC" Frogleap n’a pas décroché de son réseau ;  
-**–** quelques "nouveaux" : Johan qui a apporté un bout du réseau de train impressionnant, Emmanuel avec ses belles locomotives, Pierre venu modifier ses rails, Sylvain de 1001bricks qui a fait un gros effort pour quitter son stock, et Xavier lecteur assidu du site venu nous rencontrer. Tous ont gouté aux joies d’une réunion de fans ;  
-**–** des modifieurs acharnés équipés de cutters et de colles ;  
-**–** et plein d’autres avec leurs petites balles.
+
+* Luca avec sa famille sont venus en direct d’Italie avec leur camping car ;
+* les "Alsaciens" à peine remis de Fana’briques nous ont fait partager leur enthousiasme ;
+* Philippe "DCC" Frogleap n’a pas décroché de son réseau ;
+* quelques "nouveaux" : Johan qui a apporté un bout du réseau de train impressionnant, Emmanuel avec ses belles locomotives, Pierre venu modifier ses rails, Sylvain de 1001bricks qui a fait un gros effort pour quitter son stock, et Xavier lecteur assidu du site venu nous rencontrer. Tous ont gouté aux joies d’une réunion de fans ;
+* des modifieurs acharnés équipés de cutters et de colles ;
+* et plein d’autres avec leurs petites balles.
 
 [![](/media/archive/2007/75c05cac6a3c681d9981b829.webp)](/media/archive/2007/original-876518b594cd64bd6b3a5288.webp)
 
@@ -51,13 +52,13 @@ Philo concentré sur un spybotics récalcitrant
 
 ## Les constructions
 
-**–** des MOCs tous plus enthousiasmant les uns que les autres : beaucoup de trains mais aussi de la ville, du GBB, de la mosaïque, j’en oublie...
+* des MOCs tous plus enthousiasmant les uns que les autres : beaucoup de trains mais aussi de la ville, du GBB, de la mosaïque, j’en oublie...
 
 [![](/media/archive/2007/062b2eeac632bb8b73c64672.webp)](/media/archive/2007/original-c562db24a73686615c8f9858.webp)
 
 **Diorama par Luca**
 
-**–** des sets officiels (Tour Eiffel) offerts par LEGO dont un en avant première (le bulldozer Technic motorisé Power Functions).
+* des sets officiels (Tour Eiffel) offerts par LEGO dont un en avant première (le bulldozer Technic motorisé Power Functions).
 
 ![](/media/archive/2007/3582afd05a5bd3bcc0839c46.webp)
 
@@ -106,10 +107,11 @@ La rencontre avait été annoncée dans le journal La Montagne, et un petit enca
 La rencontre prenant place en pleine forêt, Jac avait organisé un concours de Moc sur le thème de l’arbre.
 
 De nombreuses entrées ont réalisées par les participants :  
-**–** l’Arbre-en-Ciel de Caroline, 7 ans,  
-**–** la pierre qui bouge,  
-**–** l’arbre-maison de Marc  
-**–** etc.
+
+* l’Arbre-en-Ciel de Caroline, 7 ans,
+* la pierre qui bouge,
+* l’arbre-maison de Marc
+* etc.
 
 Il fut remporté haut la main par Marc notre estimé trésorier avec son arbre-maison.
 
@@ -184,7 +186,8 @@ JAC
 ## Photos de la rencontre
 
 Photos :  
-**–** [Galerie de Philo](/galeries/fd48020d2c898c17f420641d/)  
-**–** [Galerie de Loys](/galeries/f6c0539e9633f0185bea9304/)  
-**–** [Galerie d’Erik](/galeries/d40dd9f49a10c7ccedad73d9/)  
-**–** [Galerie de Jac](/galeries/f5cab2a699bcfbad28a5a4f7/)
+
+* [Galerie de Philo](/galeries/fd48020d2c898c17f420641d/)
+* [Galerie de Loys](/galeries/f6c0539e9633f0185bea9304/)
+* [Galerie d’Erik](/galeries/d40dd9f49a10c7ccedad73d9/)
+* [Galerie de Jac](/galeries/f5cab2a699bcfbad28a5a4f7/)

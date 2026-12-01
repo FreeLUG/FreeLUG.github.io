@@ -79,9 +79,10 @@ Au début du jeu, le plateau est entièrement rempli avec les salles de classe e
 **Le plateau au début du jeu.**
 
 Le principe de chaque tour est simple : selon le résultat du lancé de dé, le joueur peut  
-**–** soit (i) retirer un escalier, faire 1, 2 ou 3 glissements de ligne ou de colonne s’il obtient 1, 2 ou 3 points sur les faces blanches du dé, remettre l’escalier comme il le souhaite et ensuite déplacer son pion selon un chemin qui s’ouvre à lui,  
-**–** soit (ii) tourner un seul escalier s’il obtient une face brune avec un symbole de rotation et ensuite déplacer son pion selon un chemin qui s’ouvre à lui,  
-**–** soit (iii) faire sauter directement son pion dans une case voisine de la sienne s’il obtient la face carte du maraudeur.
+
+* soit (i) retirer un escalier, faire 1, 2 ou 3 glissements de ligne ou de colonne s’il obtient 1, 2 ou 3 points sur les faces blanches du dé, remettre l’escalier comme il le souhaite et ensuite déplacer son pion selon un chemin qui s’ouvre à lui,
+* soit (ii) tourner un seul escalier s’il obtient une face brune avec un symbole de rotation et ensuite déplacer son pion selon un chemin qui s’ouvre à lui,
+* soit (iii) faire sauter directement son pion dans une case voisine de la sienne s’il obtient la face carte du maraudeur.
 
 Vous l’aurez compris, il faudra doser vos actions entre la volonté de s’ouvrir un passage vers les salles et la volonté d’empêcher les autres joueurs d’y arriver.
 

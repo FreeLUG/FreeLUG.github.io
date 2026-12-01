@@ -16,11 +16,12 @@ Une fois de plus, FreeLUG sera présent au LEGOWORLD, la plus grande exposition 
 Le LEGOWORLD, c’est une grande exposition qui se tient tous les ans à Zwolle, aux Pays-Bas et qui regroupe de nombreux clubs venus de toute l’Europe.
 
 Cette année, l’évènement qui fête ses 10 ans dure 8 jours, du 20 au 27 octobre, et les 11 membres FreeLUG vous proposeront de multiples thèmes :  
-**–** train et ville ;  
-**–** Atlantis ;  
-**–** SpacePolice ;  
-**–** Pirates ;  
-**–** Mindstorms.
+
+* train et ville ;
+* Atlantis ;
+* SpacePolice ;
+* Pirates ;
+* Mindstorms.
 
 _L’évènement devait durer 10 jours, mais a été finalement raccourci à 8 jours._
 

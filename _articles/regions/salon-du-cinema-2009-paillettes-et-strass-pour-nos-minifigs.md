@@ -35,13 +35,14 @@ Voici d’ailleurs le panoramique du stand :
 Le but pour nous était de produire des décors sur les thèmes StarWars et ville, afin de pouvoir animer un petit stand de _stop motion_ (film d’animation image par image) durant tout le weekend.
 
 Nous avions donc un petit stand avec deux dioramas :  
-**–** un diorama StarWars autour de thème Hoth (un bout de base et un champ de bataille)
+
+* un diorama StarWars autour de thème Hoth (un bout de base et un champ de bataille)
 
 [![](/media/archive/2009/6780d40fc7e766b5bf440dd1.webp)](/media/archive/2009/original-f9e1f59dc0a62e094ad8401c.webp)
 
 [![](/media/archive/2009/9b96c4d31c40cb6c77bcce22.webp)](/media/archive/2009/original-8fc0ab043ec3fc224feb53c1.webp)
 
-**–** un diorama ville comprenant une rue en T
+* un diorama ville comprenant une rue en T
 
 [![](/media/archive/2009/a55137ca836f3ad6fbc9fb50.webp)](/media/archive/2009/original-18d848613e42f1b48640bd86.webp)
 
@@ -137,4 +138,4 @@ Pour finir, merci à Jean-Louis de m’avoir hébergé durant ce salon et un gra
 
 ## Photos
 
-**–** [Photos d’Erik](/galeries/36e07dd100e2b1588f11ebb9/)
+* [Photos d’Erik](/galeries/36e07dd100e2b1588f11ebb9/)

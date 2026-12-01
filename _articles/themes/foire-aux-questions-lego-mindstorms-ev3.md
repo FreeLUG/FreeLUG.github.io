@@ -73,9 +73,10 @@ _**Q :** Comment l’EV3 se différencie-t-il du NXT ?_
 _**Q :** Comment les capteurs EV3 se comparent aux capteurs NXT ?_
 
 **A :** Beaucoup d’améliorations ont été apportées. Voici les plus significatives :  
-**–** Le capteur de couleur EV3 peut détecter 7 couleurs (et l’absence de couleur), à comparer au capteur de couleur NXT qui n’en distingue que 6.  
-**–** Le capteur de couleur EV3 fournit un mode Lumière Réfléchie qui élimine la lumière ambiante.  
-**–** Les capteurs EV3 peuvent fournir de nouvelles valeurs 1000 fois par seconde, ceux du NXT ne permettent que 333 fois par seconde.
+
+* Le capteur de couleur EV3 peut détecter 7 couleurs (et l’absence de couleur), à comparer au capteur de couleur NXT qui n’en distingue que 6.
+* Le capteur de couleur EV3 fournit un mode Lumière Réfléchie qui élimine la lumière ambiante.
+* Les capteurs EV3 peuvent fournir de nouvelles valeurs 1000 fois par seconde, ceux du NXT ne permettent que 333 fois par seconde.
 
 _**Q :** L’EV3 est-il rétro-compatible avec le matériel NXT ?_
 

@@ -40,17 +40,18 @@ A l’autre bout du magasin, la vitrine Girly était toujours présente, avec de
 **Vitrine Girly**
 
 Bien sûr, les enfants pouvaient jouer autours des briques, avec :  
-**–** un stand de briques destiné à de la construction libre
+
+* un stand de briques destiné à de la construction libre
 
 [![](/media/archive/2015/9909025fbb5d352dd8e5bc50.webp)](/media/archive/2015/original-d045237dc4bc7c4d25c729c3.webp)
 
 **Atelier construction**
 
-**–** un stand de Duplo pour les plus petits
+* un stand de Duplo pour les plus petits
 
-**–** un atelier "mini mosaïques"
+* un atelier "mini mosaïques"
 
-**–** un atelier stop motion, l’occasion pour les enfants de s’improviser réalisateurs.
+* un atelier stop motion, l’occasion pour les enfants de s’improviser réalisateurs.
 
 [Vidéo de la publication d’origine](https://www.youtube.com/embed/gbNTxrugnv4)
 

@@ -16,13 +16,15 @@ Une trentaine de passionnés de toute la France exposeront leurs créations et c
 L’exposition se déroule au Foyer Loisirs, rue des écoles, à Parigné-l’Évêque.
 
 Horaires :  
-**–** samedi : de 14h à 18h30  
-**–** dimanche : de 9h00 à 17h30
+
+* samedi : de 14h à 18h30
+* dimanche : de 9h00 à 17h30
 
 Tarifs d’entrée :  
-**–** de 6 à 15 ans : 1 euro  
-**–** plus de 15 ans : 2 euro  
-**–** gratuit pour les moins de 6 ans et les membres de l’association FreeLUG.
+
+* de 6 à 15 ans : 1 euro
+* plus de 15 ans : 2 euro
+* gratuit pour les moins de 6 ans et les membres de l’association FreeLUG.
 
 ![](/media/archive/1ba61dc4e1e35bdfdbdd05f7.png)
 

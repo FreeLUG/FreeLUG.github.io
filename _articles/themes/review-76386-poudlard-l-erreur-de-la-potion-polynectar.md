@@ -15,11 +15,12 @@ source_url: "https://www.freelug.org/spip.php?article3110"
 Cette boite permet de reconstituer une scène tirée du livre _Harry Potter et la Chambre des Secrets_ lorsque Hermione prépare une potion de polynectar pour permettre aux trois héros de la saga de s’introduire chez Serpentard.
 
 **Résumé :**  
-**–** nom : _Poudlard : l’erreur de la potion Polynectar_  
-**–** nombre de pièces : 217  
-**–** nombre de minifigs : 4  
-**–** prix : 19,99 €  
-**–** sortie : juin 2021
+
+* nom : _Poudlard : l’erreur de la potion Polynectar_
+* nombre de pièces : 217
+* nombre de minifigs : 4
+* prix : 19,99 €
+* sortie : juin 2021
 
 ## La boite
 

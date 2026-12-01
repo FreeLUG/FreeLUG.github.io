@@ -47,10 +47,10 @@ cdhd.
 
 ## Documents joints
 
--   **[ResultatProtoDiemoz2015.pdf](https://www.freelug.org/IMG/pdf/ResultatProtoDiemoz2015.pdf "Télécharger PDF - 3.8 Mio")**
+-   **[ResultatProtoDiemoz2015.pdf](/media/archive/documents/7afcb3d5c4caaf0ec0353a03.pdf "Télécharger PDF - 3.8 Mio")**
     
     17 septembre 2015 \- PDF - 3.8 Mio
     
--   **[ResultatOfficielleDiemoz2015.pdf](https://www.freelug.org/IMG/pdf/ResultatOfficielleDiemoz2015.pdf "Télécharger PDF - 3.2 Mio")**
+-   **[ResultatOfficielleDiemoz2015.pdf](/media/archive/documents/a4494564a7c6cb3444563c6e.pdf "Télécharger PDF - 3.2 Mio")**
     
     17 septembre 2015 \- PDF - 3.2 Mio

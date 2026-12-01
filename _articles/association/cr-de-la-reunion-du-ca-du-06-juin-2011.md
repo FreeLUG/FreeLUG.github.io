@@ -17,29 +17,32 @@ CR de la réunion du CA du 06 juin 2011
 _Début de séance : 20h08_
 
 _Présents (9) :_  
-**–** Erik Amzallag  
-**–** Emmanuel Bonnard  
-**–** Pierre Charles  
-**–** Pierrick Dauny  
-**–** Daniela Drost  
-**–** Jérémy Roblin  
-**–** Richard Lemeiter  
-**–** Laurent Thevenard  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Emmanuel Bonnard
+* Pierre Charles
+* Pierrick Dauny
+* Daniela Drost
+* Jérémy Roblin
+* Richard Lemeiter
+* Laurent Thevenard
+* Xavier Viallefont
 
 _Excusés (2) :_  
-**–** Pierre Laurenge  
-**–** Jérôme Teissier
+
+* Pierre Laurenge
+* Jérôme Teissier
 
 _Ordre du jour :_
 
 -   Expositions validées
 
 -   Briqu’expo  
-    **–** Bilan de Briqu’Expo Parigné-L’Évêque 2011  
-    **–** Renouvellement de Briqu’Expo Parigné-L’Évêque (2012)  
-    **–** Briqu’expo et AG à Veneux (2012)  
-    **–** Charte pour Briqu’expo
+
+    * Bilan de Briqu’Expo Parigné-L’Évêque 2011
+    * Renouvellement de Briqu’Expo Parigné-L’Évêque (2012)
+    * Briqu’expo et AG à Veneux (2012)
+    * Charte pour Briqu’expo
 
 -   Demande des briques pour la fusée de la part de Damien Roquel un week-end courant octobre 2011
 -   Charte pour des partenariats durant les expositions
@@ -48,13 +51,15 @@ _Ordre du jour :_
 -   Fanabriques 2011
 -   REF
 -   Membres d’honneur :  
-    **–** Précisions sur ce qu’est un membre d’honneur  
-    **–** Propositions de nomination
+
+    * Précisions sur ce qu’est un membre d’honneur
+    * Propositions de nomination
 
 -   Organisation du CA :  
-    **–** wiki dédié au CA  
-    **–** stockage des pièces jointes  
-    **–** galerie pour les animations « fusée »
+
+    * wiki dédié au CA
+    * stockage des pièces jointes
+    * galerie pour les animations « fusée »
 
 -   Compte Bricklink
 -   Compte Ebay
@@ -78,11 +83,12 @@ _Ordre du jour :_
 **Bilan de Briqu’Expo Parigné-L’Évêque 2011**
 
 Cette première grande exposition a été un joli succès :  
-**–** 28 exposants de tout horizon (salle pleine) ;  
-**–** un peu plus de 800 visiteurs ;  
-**–** couverture par la presse régionale ;  
-**–** satisfaction des participants ;  
-**–** bilan financier positif : bénéfice de plus de 600 euro.
+
+* 28 exposants de tout horizon (salle pleine) ;
+* un peu plus de 800 visiteurs ;
+* couverture par la presse régionale ;
+* satisfaction des participants ;
+* bilan financier positif : bénéfice de plus de 600 euro.
 
 Jean-Claude se charge de récupérer le feedback des participants afin de capitaliser sur l’expérience.
 
@@ -101,9 +107,10 @@ Jean-Claude va donc reprendre contact avec l’association "Les boutinières" po
 Daniela se renseigne sur ce que la mairie nous propose comme salle pour l’AG et pour une éventuelle exposition découplée de l’AG.
 
 Plusieurs possibilités sont à prévoir :  
-**–** une salle comme ces deux dernières années pour l’AG et l’exposition le même week-end  
-**–** deux salles sur le même week-end pour disposer de plus de place  
-**–** une salle pour un week-end d’AG et une salle (éventuellement la même) pour un week-end d’exposition
+
+* une salle comme ces deux dernières années pour l’AG et l’exposition le même week-end
+* deux salles sur le même week-end pour disposer de plus de place
+* une salle pour un week-end d’AG et une salle (éventuellement la même) pour un week-end d’exposition
 
 Le CA privilégie la troisième solution qui permettrait de découpler les deux activités pour que chacun puisse profiter de l’un et/ou l’autre des évènement.
 
@@ -128,9 +135,10 @@ Le CA se penche sur la question et va y réfléchir par mail dans un premier tem
 ## Don de LEGO France pour la Japan-Expo
 
 FreeLUG a reçu trois jeux de la part de LEGO France pour sa participation à la Japan-Expo :  
-**–** un jeu Ninjago  
-**–** un jeu Harry Potter  
-**–** un jeu Minautorus
+
+* un jeu Ninjago
+* un jeu Harry Potter
+* un jeu Minautorus
 
 Ceux-ci seront à la disposition du public pour les essayer.
 

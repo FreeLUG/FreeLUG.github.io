@@ -20,27 +20,30 @@ Aller le plus loin possible en tractant une remorque à résistance progressive.
 
 **1 - Motorisation :**
 
-**–** 2 moteurs traction (71427c01 ou 43362) maximum.
+* 2 moteurs traction (71427c01 ou 43362) maximum.
 
 **2 - Alimentation :**
 
 Par la remorque grâce à l’utilisation d’une alimentation secteur. La remorque comportera un RCX qui sera chargé de la gestion d’essais  
-**–** 1 (un) seul câble électrique reliera la remorque au tracteur.  
+
+* 1 (un) seul câble électrique reliera la remorque au tracteur.
+
 Le tracteur comportera une seule prise située sur le dessus et à l’arrière du tracteur.  
-**–** 2 câbles en polarité inverse permettront d’alimenter les moteurs quelque soit le sens de rotation de ceux-ci.
+
+* 2 câbles en polarité inverse permettront d’alimenter les moteurs quelque soit le sens de rotation de ceux-ci.
 
 **3 - Poids et dimensions :**
 
-**–** La largeur ne doit pas dépasser 26 studs, soit 208 mm ;  
-**–** La longueur ne doit pas être supérieure à 52 studs, soit 416 mm ;  
-**–** Le poids maximum est de 2kg.
+* La largeur ne doit pas dépasser 26 studs, soit 208 mm ;
+* La longueur ne doit pas être supérieure à 52 studs, soit 416 mm ;
+* Le poids maximum est de 2kg.
 
 **4 - Piste :**
 
-**–** La piste fera 50cm de large et 250 cm de longueur utile  
-**–** Elle est constituée d’une bande de revêtement de sol souple en pvc usuel (la référence et le fournisseur seront communiqués dès que connus)  
-**–** Elle comportera un tasseau central de 10x15 mm (±2 mm) assurant le guidage de l’ensemble tracteur + remorque.  
-**–** le "brillant" du revêtement de sol sera "cassé au papier abrasif" ou bien la face arrière du revêtement sera utilisée.
+* La piste fera 50cm de large et 250 cm de longueur utile
+* Elle est constituée d’une bande de revêtement de sol souple en pvc usuel (la référence et le fournisseur seront communiqués dès que connus)
+* Elle comportera un tasseau central de 10x15 mm (±2 mm) assurant le guidage de l’ensemble tracteur + remorque.
+* le "brillant" du revêtement de sol sera "cassé au papier abrasif" ou bien la face arrière du revêtement sera utilisée.
 
 **5 - Liaison remorque - tracteur :**
 
@@ -50,12 +53,12 @@ _Limite de fourniture_ : La liaison tracteur remorque nécessite de la part du 
 
 Voir [annexe 1](#Annexe1)
 
-**–** Technic Bionicle Toa Hordika Lower Leg Section with Two Ball Joints (50920) [http://www.peeron.com/inv/parts/50920](http://www.peeron.com/inv/parts/50920)
+* Technic Bionicle Toa Hordika Lower Leg Section with Two Ball Joints (50920) [http://www.peeron.com/inv/parts/50920](http://www.peeron.com/inv/parts/50920)
 
 ![](/media/archive/2005/ff5e4efc299578303d25eecc.webp)
 
   
-**–** Technic Connector 2 x 3 with Ball Socket’ (32174) [http://www.peeron.com/inv/parts/32174](http://www.peeron.com/inv/parts/32174)
+* Technic Connector 2 x 3 with Ball Socket’ (32174) [http://www.peeron.com/inv/parts/32174](http://www.peeron.com/inv/parts/32174)
 
 ![](/media/archive/2005/78805a0f3595a32dae6e6285.webp)
 
@@ -97,8 +100,9 @@ Les bandes de roulement additionnelles, chaînes sont tolérées.
 ## Organisation du concours
 
 Le concours sera organisé sous forme de challenge de deux manches :  
-**–** la 1ère manche se déroulera lors de l’AG 2006 de FreeLUG ;  
-**–** la 2ème manche se déroulera lors de la réunion estivale de FreeLUG.
+
+* la 1ère manche se déroulera lors de l’AG 2006 de FreeLUG ;
+* la 2ème manche se déroulera lors de la réunion estivale de FreeLUG.
 
 Cela donnera la possibilité de concourir à un maximum d’adhérents.  
 Si un adhèrent participe aux deux manches seule la meilleure des deux manches sera comptabilisée.
@@ -107,16 +111,16 @@ L’adhérent peut confier son tracteur aux organisateurs qui concourront à sa 
 
 **1 - Nombres d’essais**
 
-**–** Chaque manche comportera 3 essais non consécutifs ;  
-**–** Seul le meilleur essai sera pris en compte ;  
-**–** Tous les concurrents effectuent leurs essais ;  
-**–** Entre chaque essai une période de 30 minutes permettra d’effectuer des améliorations ou la remise en état des tracteurs.
+* Chaque manche comportera 3 essais non consécutifs ;
+* Seul le meilleur essai sera pris en compte ;
+* Tous les concurrents effectuent leurs essais ;
+* Entre chaque essai une période de 30 minutes permettra d’effectuer des améliorations ou la remise en état des tracteurs.
 
 **2 - Durée des essais**
 
-**–** Le tracteur a 1 minute pour franchir la ligne d’arrivée ;  
-**–** Si au bout d’une minute il n’a pas franchi la ligne, la distance sera prise en compte pour le classement ;  
-**–** Si la ligne est franchie alors le temps sera pris en compte.
+* Le tracteur a 1 minute pour franchir la ligne d’arrivée ;
+* Si au bout d’une minute il n’a pas franchi la ligne, la distance sera prise en compte pour le classement ;
+* Si la ligne est franchie alors le temps sera pris en compte.
 
 **3 - Temps de préparation**
 
@@ -137,8 +141,9 @@ Pour qu’un essai soit valide il faut que :
 **6 - Vérification**
 
 Avant tout essai, le poids et l’encombrement seront vérifié :  
-**–** Le poids par une balance ;  
-**–** L’encombrement à l’aide d’un boite calibrée aux dimensions intérieures de 26 et 52 studs.
+
+* Le poids par une balance ;
+* L’encombrement à l’aide d’un boite calibrée aux dimensions intérieures de 26 et 52 studs.
 
 **7 - Inscriptions**
 
@@ -157,9 +162,10 @@ Le concours se faisant en 2 manches le classement se fera par points. Seule la m
 **9 - Calcul des points**
 
 Le RCX de la remorque calculera les points. Un capteur de rotation entraîné par les roues AR et l’horloge interne serviront de base pour le calcul des points.  
-**–** Le tracteur qui parcourra les 2500 mm en 1 mn se verra attribuer 1000 points ;  
-**–** Chaque 1/10 de secondes gagné donnera 1 point supplémentaire ;  
-**–** Chaque 2.5 mm non parcouru enlèvera 1 point.
+
+* Le tracteur qui parcourra les 2500 mm en 1 mn se verra attribuer 1000 points ;
+* Chaque 1/10 de secondes gagné donnera 1 point supplémentaire ;
+* Chaque 2.5 mm non parcouru enlèvera 1 point.
 
 Voir [l’annexe 3](#Annexe3) pour le programme du RCX, et [l’annexe 2](#Annexe2) pour la chaîne cinématique de la remorque.
 
@@ -168,9 +174,9 @@ Voir [l’annexe 3](#Annexe3) pour le programme du RCX, et [l’annexe 2](#Annex
 **1 - LIAISON REMORQUE-TRACTEUR**
 {: #Annexe1}
 
-**–** La fourniture du tracteur s’arrête à l’axe technique (noir) ;  
-**–** Il peut être vertical ou horizontal, dans ce dernier cas portez l’espace à 3 studs ;  
-**–** Le connecteur rouge fait parti de la remorque.
+* La fourniture du tracteur s’arrête à l’axe technique (noir) ;
+* Il peut être vertical ou horizontal, dans ce dernier cas portez l’espace à 3 studs ;
+* Le connecteur rouge fait parti de la remorque.
 
 ![](/media/archive/2005/e7a59241fcbbe36561d54193.jpg)
 
@@ -249,9 +255,9 @@ task parcour ()
 ![](/media/archive/2005/1c1a0ab1599588489e20da93.webp)
 
   
-**–** Le fichier MLcad correspondant
+* Le fichier MLcad correspondant
 
-[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/remorque.ldr.zip "Zip - 1.2 kio")
+[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](/media/archive/documents/437ceb9bcdd90a4c564ffa54.zip "Zip - 1.2 kio")
 
 **fichier MLcad de la remorque**
 

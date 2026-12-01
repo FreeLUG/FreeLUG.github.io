@@ -14,9 +14,10 @@ L’association "Courant d’art" présente son Festirail en Rouergue.
 Nous avons été invités à participer à cette grande exposition, consacrée au train miniature de toute taille. Le nom de cette ville qui nous accueille en dit déjà beaucoup sur le thème retenu. Cela se tiendra à Capdenac-Gare dans l’Aveyron (12), les 17 et 18 Mai 2008.
 
 Un aperçu du programme, si vous pouvez passer nous voir à cette exposition :  
-**–** Exposition de modélisme ferroviaire, avec bourse d’échange. Des fois, il y a des LEGO !  
-**–** Exposition d’art. Je pense que la construction LEGO en est un. On en est tout proche.  
-**–** Marché gourmand, miam, et vide-grenier. Alors là, si il n’y a pas des briques !!
+
+* Exposition de modélisme ferroviaire, avec bourse d’échange. Des fois, il y a des LEGO !
+* Exposition d’art. Je pense que la construction LEGO en est un. On en est tout proche.
+* Marché gourmand, miam, et vide-grenier. Alors là, si il n’y a pas des briques !!
 
 Nous sommes trois FreeLUGiens pour vous présenter un réseau conséquent. Nous serons heureux de vous rencontrer en cet endroit festif.
 

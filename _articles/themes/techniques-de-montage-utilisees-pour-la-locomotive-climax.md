@@ -104,11 +104,11 @@ Il ne vous reste plus qu’à faire les wagons pour transporter les rondins de b
 
 Ci-dessous vous pouvez télécharger le fichier LDraw du modèle (ainsi que les pièces non officielles que j’ai utilisées).
 
-[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/climax.mpd.zip "Zip - 5.8 kio")
+[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](/media/archive/documents/018b3e5ebd42ccd44a0b80d3.zip "Zip - 5.8 kio")
 
 **Fichier LDRAW de ma Loco Climax**
 
-[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/climax_missing_part.zip "Zip - 5.6 kio")
+[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](/media/archive/documents/d4be3108d180885340cacd1b.zip "Zip - 5.6 kio")
 
 **Pièces non officielles utilisées par ma loco Climax.**
 

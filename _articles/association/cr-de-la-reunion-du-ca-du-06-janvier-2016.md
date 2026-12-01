@@ -17,32 +17,34 @@ CR de la réunion du CA du 06 Janvier 2016
 _Début de séance : 20h40_
 
 _Présents (10) :_  
-**–** Erik Amzallag  
-**–** Daniela Drost  
-**–** Sébastien Hamon  
-**–** Philippe Label  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Jérôme Teissier  
-**–** Xavier Viallefont  
-**–** Yannick Vignat  
-**–** Lucie Vigreux
+
+* Erik Amzallag
+* Daniela Drost
+* Sébastien Hamon
+* Philippe Label
+* Pierre Laurenge
+* Richard Lemeiter
+* Jérôme Teissier
+* Xavier Viallefont
+* Yannick Vignat
+* Lucie Vigreux
 
 _Excusés (0) :_
 
 _Absents (1) :_  
-**–** Pierre Charles
+
+* Pierre Charles
 
 _Ordre du jour :_
 
-**–** Expositions  
-**–** Bilan Briqu’Events  
-**–** Point œuvres LEGO Histoire en Briques  
-**–** Point stock FreeLUG  
-**–** Préparation réunion de Février  
-**–** Préparation AG  
-**–** Point comptabilité  
-**–** Des goodies 2016
+* Expositions
+* Bilan Briqu’Events
+* Point œuvres LEGO Histoire en Briques
+* Point stock FreeLUG
+* Préparation réunion de Février
+* Préparation AG
+* Point comptabilité
+* Des goodies 2016
 
 ## Expositions
 

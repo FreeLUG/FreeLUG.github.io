@@ -17,31 +17,32 @@ CR de la réunion du CA du 16 Décembre 2013
 _Début de séance : 20h33_
 
 _Présents (10) :_  
-**–** Erik Amzallag  
-**–** Pierre Charles  
-**–** Sébastien Hamon  
-**–** Daniela Drost  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Jérémy Roblin  
-**–** Philippe Label  
-**–** Xavier Viallefont  
-**–** Jean-Claude Petit
+
+* Erik Amzallag
+* Pierre Charles
+* Sébastien Hamon
+* Daniela Drost
+* Pierre Laurenge
+* Richard Lemeiter
+* Jérémy Roblin
+* Philippe Label
+* Xavier Viallefont
+* Jean-Claude Petit
 
 _Excusés (2) :_
 
-**–** Jérôme Teissier  
-**–** Emmanuel Bonnard
+* Jérôme Teissier
+* Emmanuel Bonnard
 
 _Ordre du jour :_
 
-**–** Expositions  
-**–** Point comptabilité  
-**–** Nouvelles nappes  
-**–** Outil de gestion matériel  
-**–** Inventaires des besoins en matériel en vue d’un investissement  
-**–** Assurance  
-**–** Proposition réunion de travail sur un week-end
+* Expositions
+* Point comptabilité
+* Nouvelles nappes
+* Outil de gestion matériel
+* Inventaires des besoins en matériel en vue d’un investissement
+* Assurance
+* Proposition réunion de travail sur un week-end
 
 ## Expositions
 

@@ -6,7 +6,7 @@ permalink: "/articles/demarches-a-suivre-pour-coordonner-une-participation-a-un\
   e-exposition/"
 source_url: "https://freelug.org/spip.php?article632"
 published_at: "2026-11-28T08:23:58Z"
-authors: [ "Erik \"brickerik\" Amzallag" ]
+authors: [ "Erik \"brickerik\" Amzallag", "Laurent Ellerbach" ]
 description: "La participation à des expositions représente une part non
   négligeable de l’activité externe de l’association. Depuis la création de
   l’association, les outils et les méthodes mis en oeuvre dans la pré"
@@ -27,27 +27,28 @@ Les étapes :
 
 ## Préambule
 
-**–** _l’organisateur_ : club, association, professionnel, administration, etc. qui invite l’association à la participation à un événement ;  
-**–** _les participants_ : adhérents FreeLUG (à jour de cotisation, cela s’entend) participants à l’évènement ;  
-**–** _le coordinateur_ : adhérent FreeLUG (généralement participant) qui est en relation avec _l’organisateur_, coordonne _les participants_ et est en charge des démarches décrites dans cet article.
+* _l’organisateur_ : club, association, professionnel, administration, etc. qui invite l’association à la participation à un événement ;
+* _les participants_ : adhérents FreeLUG (à jour de cotisation, cela s’entend) participants à l’évènement ;
+* _le coordinateur_ : adhérent FreeLUG (généralement participant) qui est en relation avec _l’organisateur_, coordonne _les participants_ et est en charge des démarches décrites dans cet article.
 
 ## 1) Validation par le CA
 
 Toute participation au nom de l’association FreeLUG doit être approuvée par le CA.  
 Les informations suivantes doivent être apportées :  
-**–** les dates de début et de fin ;  
-**–** le lieu ;  
-**–** le nom ou raison sociale de l’organisateur ;  
-**–** le cadre de l’exposition (modélisme, associatif local...) ;  
-**–** présence conjointe d’autres associations ou particuliers sur le stand FreeLUG ;  
-**–** le tarif des entrées (si connu) ;  
-**–** le nom du coordinateur FreeLUG ;  
-**–** la date limite d’inscription ;  
-**–** les prestations prises en charge par l’organisation (repas, déplacements, hébergements) ;  
-**–** le nombre maximum de participants (s’il y a limitation) ;  
-**–** notre surface d’exposition allouée ;  
-**–** le nombre de visiteurs attendus (si connu) ;  
-**–** les demandes de moyens mis à disposition par FreeLUG :
+
+* les dates de début et de fin ;
+* le lieu ;
+* le nom ou raison sociale de l’organisateur ;
+* le cadre de l’exposition (modélisme, associatif local...) ;
+* présence conjointe d’autres associations ou particuliers sur le stand FreeLUG ;
+* le tarif des entrées (si connu) ;
+* le nom du coordinateur FreeLUG ;
+* la date limite d’inscription ;
+* les prestations prises en charge par l’organisation (repas, déplacements, hébergements) ;
+* le nombre maximum de participants (s’il y a limitation) ;
+* notre surface d’exposition allouée ;
+* le nombre de visiteurs attendus (si connu) ;
+* les demandes de moyens mis à disposition par FreeLUG :
 
 -   tables,
 -   banderoles,
@@ -68,14 +69,15 @@ Ces points sont issus du [règlement intérieur, section 1, article 5](/articles
 ## 2) Diffusion de l’appel à participation sur le forum
 
 L’approbation du CA obtenue, _le coordinateur_ diffuse l’appel à participation dans la rubrique [Expositions & Rencontres du forum FreeLUG](https://forum.freelug.org/c/communaute/communaute-expo/13). Le sujet permet de centraliser les échanges et les informations de préparation. Il prend soin de communiquer les informations suivantes :  
-**–** lieu de l’exposition ;  
-**–** date de l’exposition, et date de l’installation ;  
-**–** thème général de l’exposition, et éventuellement thème du stand de l’association FreeLUG ;  
-**–** date limite d’inscription ;  
-**–** nombre de personnes maximum ;  
-**–** surface disponible ;  
-**–** obligation de présence sur l’ensemble des jours, possibilité de roulement, etc. ;  
-**–** les éventuelles prises en charge par _l’organisateur_ : transport, hébergement, repas, etc.
+
+* lieu de l’exposition ;
+* date de l’exposition, et date de l’installation ;
+* thème général de l’exposition, et éventuellement thème du stand de l’association FreeLUG ;
+* date limite d’inscription ;
+* nombre de personnes maximum ;
+* surface disponible ;
+* obligation de présence sur l’ensemble des jours, possibilité de roulement, etc. ;
+* les éventuelles prises en charge par _l’organisateur_ : transport, hébergement, repas, etc.
 
 _Le coordinateur_ n’hésite pas à relancer régulièrement, et notamment à l’approche de la date limite d’inscription, si il estime le nombre de participants trop faible. C’est particulièrement vrai si l’annonce initiale a eu lieu plusieurs mois avant la date limite.
 
@@ -88,14 +90,15 @@ Dès lors, _les participants_ - en particulier _le coordinateur_ - et donc l’a
 ## 4) Publication de l’annonce de l’exposition sur le forum
 
 Une fois l’inscription validée, _le coordinateur_ complète le sujet dans la rubrique [Expositions & Rencontres du forum FreeLUG](https://forum.freelug.org/c/communaute/communaute-expo/13), afin de promouvoir l’exposition et annoncer au plus tôt notre présence sur l’évènement. L’annonce contient :  
-**–** nom de l’exposition ;  
-**–** lieu de l’exposition (ville, ainsi que l’adresse ou le nom du local) ;  
-**–** _organisateur_ de l’exposition ;  
-**–** thème de l’exposition ;  
-**–** date de l’exposition ;  
-**–** horaires d’ouverture au public (si connues) ;  
-**–** tarifs d’entrée (si connus) ;  
-**–** éventuellement thème du stand FreeLUG.
+
+* nom de l’exposition ;
+* lieu de l’exposition (ville, ainsi que l’adresse ou le nom du local) ;
+* _organisateur_ de l’exposition ;
+* thème de l’exposition ;
+* date de l’exposition ;
+* horaires d’ouverture au public (si connues) ;
+* tarifs d’entrée (si connus) ;
+* éventuellement thème du stand FreeLUG.
 
 ## 5) Rappel de l’exposition quelques jours avant
 
@@ -106,13 +109,14 @@ Quelques jours avant l’exposition (une semaine par exemple), _le coordinateur_
 L’évènement passé, _le coordinateur_ s’assure de la publication sur le forum d’un article résumant l’exposition dans un délai raisonnable.  
 Cet article peut être rédigé par _le coordinateur_ et/ou tout autre _participant_. Chaque _participant_ doit avoir la possibilité de s’y exprimer.  
 L’article contient au moins :  
-**–** nom de l’exposition ;  
-**–** lieu de l’exposition ;  
-**–** date de l’exposition ;  
-**–** _organisateur_ de l’exposition ;  
-**–** nombre de visiteurs (si connu) ;  
-**–** un résumé, qui peut faire quelques lignes à plusieurs paragraphes, des réalisations apportées ;  
-**–** une ou plusieurs photos pour illustration.
+
+* nom de l’exposition ;
+* lieu de l’exposition ;
+* date de l’exposition ;
+* _organisateur_ de l’exposition ;
+* nombre de visiteurs (si connu) ;
+* un résumé, qui peut faire quelques lignes à plusieurs paragraphes, des réalisations apportées ;
+* une ou plusieurs photos pour illustration.
 
 L’article peut être un résumé unique coécrit par plusieurs participants, ou une succession de paragraphes signés par chaque participant, liberté sur la forme est donnée.
 
@@ -127,7 +131,9 @@ L’objectif de cet article est triple, du plus important au moins important :
 
 ## 7) Remerciements auprès de _l’organisateur_
 
-Une fois l’article résumé publié, il est toujours bon de faire un petit mot à _l’organisateur_ pour lui signaler, et en profiter pour le remercier une nouvelle fois. [Un modèle de courrier est disponible](https://freelug.org/priv_article.php3?id_article=937).
+Une fois le résumé publié, _le coordinateur_ en transmet le lien à _l’organisateur_ et remercie également _les participants_ dans le sujet du forum. Voici un modèle simple à adapter :
+
+> Merci à l’équipe organisatrice pour son accueil lors de [nom de l’exposition], à [lieu], les [dates]. Merci également à tous les participants FreeLUG pour leurs créations, leur présence et leur aide à l’installation et au rangement. Ce fut un plaisir de partager notre passion avec le public ! Retrouvez le résumé et les photos ici : [lien vers le compte rendu]. Au plaisir de nous retrouver lors d’une prochaine exposition.
 
 ## Conclusion
 

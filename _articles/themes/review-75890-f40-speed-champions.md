@@ -13,10 +13,10 @@ Montage et analyse de la boite Speed Champions F40 référence 75890
 
 Les bolides de la gamme Speed Champions me plaisent beaucoup. Même si on pourra regretter un peu l’échelle LEGO avec juste la place pour un pilote derrière un pare-brise en 4 tenons, il faut avouer que certains sont très réussi. Voilà donc dans ces quelques lignes, le montage de la F40 référence 75890.
 
-**–** Disponibilité : elle fait partie des nouveautés début 2019. Elle est donc encore en vente à l’heure où j’écris cet article.  
-**–** Nombre de pièces : 198  
-**–** Nombre de minifigs : 1  
-**–** Temps de montage : environ une demi-heure.
+* Disponibilité : elle fait partie des nouveautés début 2019. Elle est donc encore en vente à l’heure où j’écris cet article.
+* Nombre de pièces : 198
+* Nombre de minifigs : 1
+* Temps de montage : environ une demi-heure.
 
 Produite entre 1987 et 1992, la F40 a été conçus pour fêter les 40 ans de la marque et aussi pour contrer Porsche sur les circuits. Depuis la F40, nous avons eu droit à une F50 et ensuite à des évolutions de cette dernière, mais sans fêter de nouveaux anniversaires. C’était un bolide conçu pour la course avec toutes les meilleures technologies disponible à cette époque. Elle garde quand même un look particulier et très reconnaissable.
 

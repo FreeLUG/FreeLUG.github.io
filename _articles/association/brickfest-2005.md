@@ -106,6 +106,7 @@ En fait, pour beaucoup, ce qui fait avant tout l’attrait de cet évènement c�
 En conclusion nous pouvons tout simplement dire : Brickfest c’est bien ! Allez-y et revenez-y ! :-) (je sais nous nous répétons :-))
 
 **Photos & Vidéos**  
-**–** Certains vidéos sont ici [http://jlb.freelug.org/BF2005/](http://jlb.freelug.org/BF2005/)  
-**–** Galerie photos de JLB [http://gallery.freelug.org/Brickfest2005](http://gallery.freelug.org/Brickfest2005)  
-**–** Galerie de photo de Nicolas [http://www.brickshelf.com/cgi-bin/g...](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=152821)
+
+* Certains vidéos sont ici [http://jlb.freelug.org/BF2005/](http://jlb.freelug.org/BF2005/)
+* Galerie photos de JLB [http://gallery.freelug.org/Brickfest2005](http://gallery.freelug.org/Brickfest2005)
+* Galerie de photo de Nicolas [http://www.brickshelf.com/cgi-bin/g...](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=152821)

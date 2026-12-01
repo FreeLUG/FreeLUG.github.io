@@ -28,7 +28,7 @@ Pour rester fidèle à la jouabilité LEGO et accessible au néophyte, j’ai d�
 
 Commencez par vous procurer les briques nécessaires et dont la liste figure dans le fichier MLCAD ci-joint. Les étapes d’assemblage y sont précisées. C’est un assemblage très simple. N’appelons pas ça un MOC :) Si vous n’utilisez pas MLCAD, [voici des instructions de montage imprimables](https://chezfilou.pagesperso-orange.fr/montages-lego/BoitierLS150/BoitierLS150.htm).
 
-[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/BoitierLS150.ldr.zip "Zip - 538 octets")
+[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](/media/archive/documents/e0a48c0bcb94700d1051a243.zip "Zip - 538 octets")
 
 **Modèle de boitier en LEGO**
 

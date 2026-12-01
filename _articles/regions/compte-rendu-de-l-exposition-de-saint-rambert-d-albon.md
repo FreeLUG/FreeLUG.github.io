@@ -227,11 +227,12 @@ C’est bien les afols vous écrivez mieux que moi alors rien d’autre à dire 
 * * *
 
 Les photos :  
-**–** [Jac](http://gallery.freelug.org/main.php/v/JAC/Exposition/St-Rambert-2007/)  
-**–** [Loys](http://gallery.freelug.org/main.php/v/Chimere/St+Rambert/)  
-**–** [Xavier](http://gallery.freelug.org/main.php/v/vroum/)  
-**–** [Pierre Laurenge](http://gallery.freelug.org/main.php/v/pierrel/exposition/)  
-**–** [Pierre Charles](http://gallery.freelug.org/main.php/v/Pierre_13/Rambert/)  
-**–** [Jean G](http://gallery.freelug.org/main.php/v/JeanG/Saint+Ramber+2007/)  
-**–** [Denis - BaB](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=285022)  
-**–** [Plan et videos](http://gallery2.freelug.org/main.php/v/Chimere/St+Rambert/)
+
+* [Jac](http://gallery.freelug.org/main.php/v/JAC/Exposition/St-Rambert-2007/)
+* [Loys](http://gallery.freelug.org/main.php/v/Chimere/St+Rambert/)
+* [Xavier](http://gallery.freelug.org/main.php/v/vroum/)
+* [Pierre Laurenge](http://gallery.freelug.org/main.php/v/pierrel/exposition/)
+* [Pierre Charles](http://gallery.freelug.org/main.php/v/Pierre_13/Rambert/)
+* [Jean G](http://gallery.freelug.org/main.php/v/JeanG/Saint+Ramber+2007/)
+* [Denis - BaB](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=285022)
+* [Plan et videos](http://gallery2.freelug.org/main.php/v/Chimere/St+Rambert/)

@@ -17,32 +17,33 @@ CR de la réunion du CA du 06 Juin 2018
 _Début de séance : 20h47_
 
 _Présents (10) :_  
-**–** Erik Amzallag  
-**–** Pierre Charles  
-**–** Xavier Viallefont  
-**–** Jérôme Teissier  
-**–** Richard Lemeiter  
-**–** Philippe Label  
-**–** Pierrick Francou  
-**–** Pierre Laurenge  
-**–** Alexis Philippot  
-**–** Xavier Claudel
+
+* Erik Amzallag
+* Pierre Charles
+* Xavier Viallefont
+* Jérôme Teissier
+* Richard Lemeiter
+* Philippe Label
+* Pierrick Francou
+* Pierre Laurenge
+* Alexis Philippot
+* Xavier Claudel
 
 _Excusés (2) :_
 
-**–** Sébastien Hamon  
-**–** Philippe Zytka
+* Sébastien Hamon
+* Philippe Zytka
 
 _Absents (0) :_
 
 _Ordre du jour :_
 
-**–** Expositions  
-**–** Point Briqu’Events  
-**–** Point REF  
-**–** Point concours divers  
-**–** Point sur fichier de confidentialité (par rapport aux nouvelles lois)  
-**–** Point adhérents
+* Expositions
+* Point Briqu’Events
+* Point REF
+* Point concours divers
+* Point sur fichier de confidentialité (par rapport aux nouvelles lois)
+* Point adhérents
 
 ## Expositions
 

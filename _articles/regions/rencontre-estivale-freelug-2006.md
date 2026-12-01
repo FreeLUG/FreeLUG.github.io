@@ -71,7 +71,7 @@ Vous prenez à droite direction Ayguesvives.
 
 **Attention** le périphérique toulousain est limité à 90 km/h durant tout l’été. Ca bouchonne généralement le matin entre 7h et 9h, et le soir à partir de 17h jusqu’à 19h (environ). Cela devrait se confirmer avec les départs en grand week-end du 14 juillet. Consulter le site du [Bison Fute](http://www.bison-fute.equipement.gouv.fr/).
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Rencontre_Estivale_FreeLUG_2006.pdf "PDF - 919.8 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/318296187dcf256291d264ca.pdf "PDF - 919.8 kio")
 
 plan détaillé d’acces à la salle.
 

@@ -43,13 +43,13 @@ Les personnes suivantes étaient présentes sur le channel IRC :
 
 La séance débute à 20h15
 
-**–** **Assurance**
+* **Assurance**
 
 Gaël Frazier et Philippe Rivolet sont chargés de monter un cahier des besoins (ie les points importants du contrat d’assurance) à présenter aux différentes compagnies d’assurance afin de comparer les prix.
 
 Jean-Baptiste Peaquin nous fait remarquer qu’aucun assureur n’assurera nos creations (source : un proche qui travaille dans l’assurance).
 
-**–** **Plaquette**
+* **Plaquette**
 
 La discussion sur la plaquette est remise à la prochaine réunion car l’image de cette plaquette n’était pas disponible pour la réunion.
 
@@ -57,7 +57,7 @@ Il est quand meme décidé de rester en mode artisanal pour l’impression des p
 
 Gilles Micheletti demandera tout de même un devis à l’imprimeur de son travail, sur la base de la plaquette que Pascal Brugier lui fournira prochainement.
 
-**–** **Participation en octobre à LEGOWORLD 2003**
+* **Participation en octobre à LEGOWORLD 2003**
 
 Il est décidé de participer en tant qu’exposant à cette manifestation si nous sommes au moins six volontaires pour tenir le stand (afin de permettre à chacun de pouvoir visiter le reste du salon, tout en conservant un nombre minimum de 3 personnes présentes sur le stand de FreeLUG).
 
@@ -69,26 +69,26 @@ Il faut donc lancer les actions suivantes :
 
 Les chefs de projet sur ces différentes actions sont Didier Malon et Yann Laurent dans un premier temps.
 
-**–** **Carte de membre**
+* **Carte de membre**
 
 Aprés discussions il semble que ces cartes de membre ont un coût trop élevé par rapport à leur utilité actuelle. il est donc décidé de ne pas produire de carte de membre pour l’instant. Il pourra être mis à dispostion de nos adhérents des planches de cartes de membre au format PDF. Libre a eux de les imprimer.
 
 Ce projet de carte de membre pourra être remis a l’ordre du jour si le besoin s’en fait sentir, comme par exemple des accords avec des magasins/chaînes de jouets nécessitant une identification des membres.
 
-**–** **Pouvoir pour le compte chèque**
+* **Pouvoir pour le compte chèque**
 
 Le compte chèques a été ouvert à la poste sous le numéro suivant :  
 CCP 48 296 52 M SCE
 
 Pascal Brugier va poster les procurations à chaque signataire (vice-president + trésoriers) qui les signeront dans leur bureau de poste respectif.
 
-**–** **Membres "famille"**
+* **Membres "famille"**
 
 L’idée derrière la notion d’un membre famille est la suivante : un membre famille est équivalent à un adulte + un enfant (soit 25 euros de cotisation), et tous les membres de la famille (femme et autres enfants) sont englobés par ce "membre famille". Le membre famille a droit à 2 fois la limite des différentes promos. Le membre famille peut bénéficier pour toute sa famille des réductions négociées par FreeLUG.
 
 Le rajout d’un nouveau type de membre nécessitant une validation de la part de l’Assemblée Générale et une modification des statuts de l’association, ce point est reporté à la prochaine AG de FreeLUG, si le besoin de ce nouveau type de membre se faisait sentir.
 
-**–** **Membres sans Internet**
+* **Membres sans Internet**
 
 Le problème soulevé est le suivant : quel est l’intérêt pour une personne n’ayant pas accès a internet, de rejoindre FreeLUG ?
 

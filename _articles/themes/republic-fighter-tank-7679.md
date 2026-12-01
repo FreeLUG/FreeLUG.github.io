@@ -21,11 +21,12 @@ Je dois dire que même en tant que fan Star Wars, je ne m’attendais pas à la 
 **la boite**
 
 Ce tank fait parti de l’équipement d’assaut Clone lors de la guerre entre l’épisode 2 et 3. Il est rapide et a une puissance de feu non négligeable.  
-**–** Numéro de la boîte : 7679  
-**–** Nom : Republic Fighter Tank  
-**–** Gamme : Star Wars  
-**–** Nombre de pièce : 592  
-**–** Prix : autour de 70 euros
+
+* Numéro de la boîte : 7679
+* Nom : Republic Fighter Tank
+* Gamme : Star Wars
+* Nombre de pièce : 592
+* Prix : autour de 70 euros
 
 La boîte contient de nombreux sachets mais il n’y a pas d’étapes bien séparées.
 

@@ -37,8 +37,9 @@ Une tombola avec différents lots est proposée durant le week-end. Le tirage au
 **Concours du locotracteur**
 
 Il s’agit en réalité de deux concours :  
-**–** Un concours de manœuvre de wagons avec son locotracteur ou un locotracteur prêté, sur un petit réseau de triage qui sera construit et prévu à cet effet. L’épreuve se déroule le dimanche matin de 9h30 à 11h30.  
-**–** Un concours d’esthétique de locotracteur (voir l’article [Construire un locotracteur](/articles/construire-un-locotracteur/)).
+
+* Un concours de manœuvre de wagons avec son locotracteur ou un locotracteur prêté, sur un petit réseau de triage qui sera construit et prévu à cet effet. L’épreuve se déroule le dimanche matin de 9h30 à 11h30.
+* Un concours d’esthétique de locotracteur (voir l’article [Construire un locotracteur](/articles/construire-un-locotracteur/)).
 
 **SNOT QUI PEUT**
 
@@ -65,7 +66,8 @@ Pour occuper le temps libre qu’il vous reste (si il vous en reste ;) ) :
 **Échange de notices**
 
 Amenez vos notices en double ou inutiles et échangez-les avec les autres adhérents !  
-**–** [Que faire des notices en double ?](/articles/que-faire-des-notices-en-double/)
+
+* [Que faire des notices en double ?](/articles/que-faire-des-notices-en-double/)
 
 **Jeux de société**
 
@@ -81,9 +83,9 @@ Pensez à amener vos [Triffouillis sur les différents thèmes](/articles/du-tri
 
 ## Repas
 
-**–** _Repas du samedi midi_ : 12h30  
-**–** _Repas du samedi soir_ : 19h30  
-**–** _Repas du dimanche midi_ : 12h00
+* _Repas du samedi midi_ : 12h30
+* _Repas du samedi soir_ : 19h30
+* _Repas du dimanche midi_ : 12h00
 
 ## Exposition
 

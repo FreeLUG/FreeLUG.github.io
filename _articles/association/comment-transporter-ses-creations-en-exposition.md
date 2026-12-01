@@ -49,11 +49,12 @@ Si les modèles à transporter sont lourds, le carton peut ne pas être assez so
 Dès qu’il faut empiler des caisses, les boîtes en plastique semblent être la meilleure solution.
 
 Structure rigide, on favorisera les caisses répondant aux critères suivants :  
-**–** système emboîtable, pour permettre de les superposer sans que ça bouge ;  
-**–** système encastrable, pour réduire le volume occupé lorsque les caisses sont vides ;  
-**–** fond de caisse plat ;  
-**–** fond de caisse adaptée à la taille des plaques LEGO ;  
-**–** hauteur suffisante pour une majorité de constructions.
+
+* système emboîtable, pour permettre de les superposer sans que ça bouge ;
+* système encastrable, pour réduire le volume occupé lorsque les caisses sont vides ;
+* fond de caisse plat ;
+* fond de caisse adaptée à la taille des plaques LEGO ;
+* hauteur suffisante pour une majorité de constructions.
 
 Autant dire qu’un système répondant à ces critères est quasi-introuvable, surtout à bon prix.
 
@@ -212,7 +213,8 @@ Enfin, même si vous ne participez pas à des expositions, ces conseils vous ser
 ## A lire également
 
 Autres articles sur le sujet des expositions :  
-**–** [Quelques réflexions sur les expositions](/articles/quelques-reflexions-sur-les-expositions/)  
-**–** [Quel plaisir y a-t-il à participer à une exposition ?](/articles/quel-plaisir-y-a-t-il-a-participer-a-une-exposition/)
+
+* [Quelques réflexions sur les expositions](/articles/quelques-reflexions-sur-les-expositions/)
+* [Quel plaisir y a-t-il à participer à une exposition ?](/articles/quel-plaisir-y-a-t-il-a-participer-a-une-exposition/)
 
 Et bien sûr notre [galerie photos](/galeries/) dans laquelle vous trouverez plein de photos des phases montage/démontage des expositions :)

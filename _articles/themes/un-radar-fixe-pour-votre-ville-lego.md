@@ -29,7 +29,7 @@ Ou téléchargez la vidéo :
 
 Téléchargez la notice :
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/notice_radar.pdf "PDF - 1.6 Mio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/743de6e8b3f6204500ab2a98.pdf "PDF - 1.6 Mio")
 
 **Notice du radar automatique**
 

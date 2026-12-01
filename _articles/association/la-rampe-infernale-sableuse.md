@@ -26,10 +26,11 @@ Mais pour cette fois-ci nous allons corser un peu les choses en s’adaptant aux
 En bas de la rampe se trouveront des bancs de sable de la Loire. Ces bancs seront faits de baseplate, plates, tiles et briques. Le but du jeu reste le même, allez le plus loin possible.
 
 Les contraintes :  
-**–** le bolide doit être uniquement constitué de pièces LEGO ;  
-**–** il doit y avoir au moins un pilote ;  
-**–** il doit y avoir au moins une roue ;  
-**–** tout système à propulsion ou moteur est interdit.
+
+* le bolide doit être uniquement constitué de pièces LEGO ;
+* il doit y avoir au moins un pilote ;
+* il doit y avoir au moins une roue ;
+* tout système à propulsion ou moteur est interdit.
 
 Les [règles générales](/articles/la-rampe-infernale/) ont déjà été appliquées lors d’une précédente édition et seront à nouveau appliquer pour cette édition. Des lots sont à gagner !
 

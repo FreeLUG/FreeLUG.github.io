@@ -116,8 +116,9 @@ Que se soit l’amour du sport ou l’Amour tout court, on peut passer toutes le
 Devant la qualité de réalisations proposées, le GFC a décidé de récompenser le premier et le second.
 
 **Les heureux gagnants du concours sont :**  
-**–** Charles F. (Chacun ses rêves !) qui remporte le set 41168 - Elsa’s Jewellery Box  
-**–** Wilfried R. (Choc Meetic aux JO d’hiver) qui remporte le set 60253 - Ice-Cream Truck
+
+* Charles F. (Chacun ses rêves !) qui remporte le set 41168 - Elsa’s Jewellery Box
+* Wilfried R. (Choc Meetic aux JO d’hiver) qui remporte le set 60253 - Ice-Cream Truck
 
 **Classement :**  
 Charles F. (15 pts)  

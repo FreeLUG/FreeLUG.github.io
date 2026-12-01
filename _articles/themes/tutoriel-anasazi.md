@@ -22,8 +22,9 @@ Le logiciel gratuit (et petit) de stop-motion peut être téléchargé à partir
 Je vous conseille aussi fortement de télécharger l’update qui est sur la même page (en bas de la page). Cet update ajoute une boite de dialogue de confirmation lorsque vous annulez la sauvegarde et lorsque vous quittez Anasazi sans avoir enregistré votre travail [^1].
 
 Si vous êtes perdu dans l’article en anglais que je vous ai indiqué ci-dessus, voici les liens directs vers les deux fichiers à télécharger (faites un clic droit puis "Enregistrer la cible sous") :  
-**–** Anasazi : [smafull.exe](http://www.animateclay.com/anasazi/smafull.exe)  
-**–** L’update : [SMA0101.zip](http://www.animateclay.com/anasazi/SMA0101.zip)
+
+* Anasazi : [smafull.exe](http://www.animateclay.com/anasazi/smafull.exe)
+* L’update : [SMA0101.zip](http://www.animateclay.com/anasazi/SMA0101.zip)
 
 Une fois ces deux fichiers téléchargés, exécutez **smafull.exe** qui est un zip auto-extractible. Vous pouvez extraire les fichiers dans le répertoire que vous voulez, Anasazi n’a aucune exigence de coté là.
 
@@ -57,11 +58,11 @@ Une fois que vous avez configuré la source correctement, vous devez aussi confi
 
 Les deux valeurs numériques à régler ici nessécitent des explications :
 
-**–** "Movie will run at X fps." = "Le film se jouera à X images par seconde" : Si vous réglez ce paramètre sur 10 par exemple, Anasazi va s’arranger pour que le film dure 1 seconde quand vous aurez pris 10 images. Pour faire cela Anasazi duplique les 10 images de façon équitable pour en obtenir 25 (ce qui veut dire que parmi ces 10 images certaines seront en 2 exemplaires et d’autres en 3 exemplaires). Voici ce que ça donne avec un schéma :
+* "Movie will run at X fps." = "Le film se jouera à X images par seconde" : Si vous réglez ce paramètre sur 10 par exemple, Anasazi va s’arranger pour que le film dure 1 seconde quand vous aurez pris 10 images. Pour faire cela Anasazi duplique les 10 images de façon équitable pour en obtenir 25 (ce qui veut dire que parmi ces 10 images certaines seront en 2 exemplaires et d’autres en 3 exemplaires). Voici ce que ça donne avec un schéma :
 
 ![](/media/archive/2005/60563b619ec6fe36d16f85c7.webp)
 
-**–** "Grab X frames at a time." = "Prendre X images à la fois" : Cela indique que lorsque vous aller appuyer sur le bouton pour capturer une image, Anasazi en prendra X à la suite donc à priori toutes identiques.
+* "Grab X frames at a time." = "Prendre X images à la fois" : Cela indique que lorsque vous aller appuyer sur le bouton pour capturer une image, Anasazi en prendra X à la suite donc à priori toutes identiques.
 
 **Attention** car ces deux paramètres se complètent : Par exemple si vous réglez les deux paramètres à 10, lorsque vous allez cliquez sur le bouton pour capturer une image, en fait vous allez en prendre 10, et comme c’est configuré pour se jouer à 10 images par seconde, Anasazi va les dupliquer équitablement pour en faire une seconde : Au final à chaque clic vous aurez une seconde d’images identiques, ce qui est sans intérêt.
 
@@ -71,9 +72,9 @@ Les deux valeurs numériques à régler ici nessécitent des explications :
 
 Une fois réglés ces deux paramètres il n’y a plus qu’à préciser la taille de la vidéo que vous voulez capturer ainsi que le format de compression qu’Anasazi doit utiliser pour générer l’avi.
 
-**–** Pour spécifier la taille de la vidéo, il suffit de cliquer sur le bouton **"Video Format..."**. Cela ouvre une fenêtre Windows [^4] vous permettant de choisir la taille et le format des couleurs (je vous conseille le 320x240 ou le 640x480 en RGB32)
+* Pour spécifier la taille de la vidéo, il suffit de cliquer sur le bouton **"Video Format..."**. Cela ouvre une fenêtre Windows [^4] vous permettant de choisir la taille et le format des couleurs (je vous conseille le 320x240 ou le 640x480 en RGB32)
 
-**–** Pour spécifier le format de compression, il suffit de cliquer sur le bouton **"Compression..."**. Cela ouvre une fenêtre Windows [^5] vous permettant de choisir le format de compression (Je vous conseille de choisir le format _Trames complètes (Non compressé)_ afin de ne pas perdre de qualité sur les fichiers originaux, ensuite vous compressez le film final à l’aide du logiciel de montage).
+* Pour spécifier le format de compression, il suffit de cliquer sur le bouton **"Compression..."**. Cela ouvre une fenêtre Windows [^5] vous permettant de choisir le format de compression (Je vous conseille de choisir le format _Trames complètes (Non compressé)_ afin de ne pas perdre de qualité sur les fichiers originaux, ensuite vous compressez le film final à l’aide du logiciel de montage).
 
 Enfin juste un mot pour dire que l’on peut aussi configurer les raccourcis claviers des diverses fonctionnalités dans le menu **Options** puis **Preferences...**.
 
@@ -135,37 +136,44 @@ Si c’est le **live** qui est affiché, alors le slider est completement à dro
 Ces boutons servent à naviguer dans ce qu’on a déjà capturé pendant le processus de capture ! En effet un des points forts d’Anasazi est qu’on peut visionner l’animation qu’on est en train de réaliser, avant de l’avoir terminée.
 
 Voici la signification des différents boutons :  
-**–** 
+
+*
 
 ![](/media/archive/2005/fc11246f879157de4dc43e44.webp)
 
 Sert à aller à l’image précédente  
-**–** 
+
+*
 
 ![](/media/archive/2005/2d53608c709036614b1c99b9.webp)
 
 Sert à jouer la vidéo du marqueur **in** au marqueur **out**, ou du début à la fin si on n’utilise pas les marqueurs (voir les marqueurs plus bas)  
-**–** 
+
+*
 
 ![](/media/archive/2005/559a361c098566ce30a6da42.webp)
 
 Sert à aller à l’image suivante  
-**–** 
+
+*
 
 ![](/media/archive/2005/da047a1cde5cb6b1a7a8cee5.webp)
 
 Sert à aller au début  
-**–** 
+
+*
 
 ![](/media/archive/2005/7d83579e989ca52b4e5f7bc5.webp)
 
 Sert à jouer la vidéo du début à la fin  
-**–** 
+
+*
 
 ![](/media/archive/2005/168bd72dd283db5319c78f9b.webp)
 
 Sert à aller à la fin  
-**–** 
+
+*
 
 ![](/media/archive/2005/fdfe5b33f729fa173732c0c7.webp)
 

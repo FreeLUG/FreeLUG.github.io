@@ -76,7 +76,7 @@ L’année 2010 de Fana’Briques a été ma deuxième année d’exposition et 
 
 Pour la première fois j’ai pu montrer aux nombreux visiteurs ainsi qu’aux exposants mon Metroliner "extended", j’ai pu aussi pousser quelques trains à leur maximum grâce à la sublime LGV de Brique-à-Brac, ou encore rencontrer Eric Maugein... En bref, ce week-end 99% LEGO / 1% Gastronomie Alsacienne (quel bon souvenir ce samedi soir !) fut magnifique, je n’ai qu’une hâte, participer à l’édition 2011 sur le thème des Sapeurs-Pompiers, un domaine que j’affectionne et que je côtoie depuis 2003.
 
-**–** [Article Fana’Briques 2010 sur BrickActu](http://www.brickactu.com/site/2010/06/fanabriques-2010-le-recit-dun-week-end-100-lego/)
+* [Article Fana’Briques 2010 sur BrickActu](http://www.brickactu.com/site/2010/06/fanabriques-2010-le-recit-dun-week-end-100-lego/)
 
 _Joris_
 
@@ -105,10 +105,11 @@ Bon, la même chose mais rien de pareil. Déjà il faut apporter 100 tables plus
 **Enfin, pas si grand que ça pour les 33m de LGV**
 
 Alors après seulement les trains peuvent rouler sur la LGV 2 :  
-**–** [ICE 7897](http://www.youtube.com/watch?v=w-SLL0P-0nQ&hd=1/)  
-**–** [Maerks](http://www.youtube.com/watch?v=ocrNVBC1z-I&hd=1/)  
-**–** [Panorama](http://www.youtube.com/watch?v=oLoYHABb2A4&hd=1/)  
-**–** [Thalys](http://www.youtube.com/watch?v=P8zqAoyAfns&hd=1/)
+
+* [ICE 7897](http://www.youtube.com/watch?v=w-SLL0P-0nQ&hd=1/)
+* [Maerks](http://www.youtube.com/watch?v=ocrNVBC1z-I&hd=1/)
+* [Panorama](http://www.youtube.com/watch?v=oLoYHABb2A4&hd=1/)
+* [Thalys](http://www.youtube.com/watch?v=P8zqAoyAfns&hd=1/)
 
 Les trains et d’autres ’trucs’ pas possibles. Si si, ca roule, et même assez vite (mais pas longtemps...)
 
@@ -258,7 +259,8 @@ _Jérôme/JAC_
 ## 835 km pour aller à Rosheim
 
 C’est vous dire combien de fois, nous avions entendu même au fin fond de notre Cotentin (50) !  
-**–** « Brigitte, Alain il faut voir cela ! »
+
+* « Brigitte, Alain il faut voir cela ! »
 
 Oui il faut voir, Que du beau ! Des artistes tous des passionnés, ces exposants.
 
@@ -311,10 +313,10 @@ Photos d’ambiance...
 
 ## Galerie photos
 
-**–** [Galerie de JAC](/galeries/07eef411ae00295e1ba40b0c/)  
-**–** [Galerie d’Erik](/galeries/6bd15a221ffc9f4886c391d2/)  
-**–** [Galerie de Daniela](/galeries/b8dc07f20e78ba1d8e131725/)  
-**–** [Galerie de Xavier Duvert](/galeries/987ea4b26104c82df6806a98/)  
-**–** [Galerie de Pierre L.](/galeries/75a2a3eab54fa7f5a02955e0/)  
-**–** [Galerie de DanSto](/galeries/ae61bf1805047c410c862036/)  
-**–** [Galerie de Laurent](/galeries/0034ba12519cc43fe047fe5c/)
+* [Galerie de JAC](/galeries/07eef411ae00295e1ba40b0c/)
+* [Galerie d’Erik](/galeries/6bd15a221ffc9f4886c391d2/)
+* [Galerie de Daniela](/galeries/b8dc07f20e78ba1d8e131725/)
+* [Galerie de Xavier Duvert](/galeries/987ea4b26104c82df6806a98/)
+* [Galerie de Pierre L.](/galeries/75a2a3eab54fa7f5a02955e0/)
+* [Galerie de DanSto](/galeries/ae61bf1805047c410c862036/)
+* [Galerie de Laurent](/galeries/0034ba12519cc43fe047fe5c/)

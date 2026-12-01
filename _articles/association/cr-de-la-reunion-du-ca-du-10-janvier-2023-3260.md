@@ -15,20 +15,22 @@ ORDRE DU JOUR
 _Début de séance : 20h45_
 
 Présents (11) :  
-**–** Erik Amzallag  
-**–** Chrystelle Aubin-Maquet  
-**–** Olivier Barbier  
-**–** Emmanuel Bonnard  
-**–** Pierre Charles  
-**–** François Disdier  
-**–** Florent Dumenil  
-**–** Jean-Jacques Favot  
-**–** Sébastien Hamon  
-**–** Richard Lemeiter  
-**–** Didier Malon
+
+* Erik Amzallag
+* Chrystelle Aubin-Maquet
+* Olivier Barbier
+* Emmanuel Bonnard
+* Pierre Charles
+* François Disdier
+* Florent Dumenil
+* Jean-Jacques Favot
+* Sébastien Hamon
+* Richard Lemeiter
+* Didier Malon
 
 Excusés (1) :  
-**–** Stéphane Paradot
+
+* Stéphane Paradot
 
 Ordre du jour :  
 • Point 1 : Inscription au CR des validations :  

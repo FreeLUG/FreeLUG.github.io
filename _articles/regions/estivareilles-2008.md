@@ -115,8 +115,8 @@ _Didier_
 
 ## Galeries de photos
 
-**–** [Galerie de JérômeJAC](/galeries/98ffb28f707e835791043256/)  
-**–** [Galerie de Didier/6Studs](/galeries/6a6e382f2b331991a42c42ca/)  
-**–** [Galerie de Pierre Laurenge/PierroLego](/galeries/66b3573d16c181091c49927d/)  
-**–** [Galerie de Pierre Charles/TriboLego](/galeries/4de4cdf8876dae9c2719a593/)  
-**–** [Galerie de Pierrick/PZ](/galeries/3054e602690c1a1ffb24e4ad/)
+* [Galerie de JérômeJAC](/galeries/98ffb28f707e835791043256/)
+* [Galerie de Didier/6Studs](/galeries/6a6e382f2b331991a42c42ca/)
+* [Galerie de Pierre Laurenge/PierroLego](/galeries/66b3573d16c181091c49927d/)
+* [Galerie de Pierre Charles/TriboLego](/galeries/4de4cdf8876dae9c2719a593/)
+* [Galerie de Pierrick/PZ](/galeries/3054e602690c1a1ffb24e4ad/)

@@ -15,11 +15,13 @@ source_url: "https://www.freelug.org/spip.php?article167"
 
 ## Ordre du jour
 
-**–** Autorisation du CA pour commencer à préparer une eventuelle  
+* Autorisation du CA pour commencer à préparer une eventuelle
+
 participation au salon du modelisme à PARIS en 2004.  
-**–** Point sur l’avancement de la preparation des prochaines expos (legoworld, claix, betton ..)  
-**–** Point sur les cartes adhérents  
-**–** Point sur l’assurance
+
+* Point sur l’avancement de la preparation des prochaines expos (legoworld, claix, betton ..)
+* Point sur les cartes adhérents
+* Point sur l’assurance
 
 ## Séance
 
@@ -39,23 +41,24 @@ Jean Louis Bergamo.
 
 **Point 1 : autorisation du CA pour commencer à préparer une éventuelle participation au salon du modélisme a PARIS en 2004**
 
-**–** Action 1 : voir si les inscriptions sont closes. Date de clôture des inscriptions 2004, puis conditions pour exposer... => Pascal Bréard : a regardé sur le net, pas d’infos, envoie un mail de demande d’info.
+* Action 1 : voir si les inscriptions sont closes. Date de clôture des inscriptions 2004, puis conditions pour exposer... => Pascal Bréard : a regardé sur le net, pas d’infos, envoie un mail de demande d’info.
 
-**–** Action 2 : Loys envoie un mail aux adhérents pour mesurer le taux d’implication des intéressés.
+* Action 2 : Loys envoie un mail aux adhérents pour mesurer le taux d’implication des intéressés.
 
 **Remarque :**  
-**–** QUI prend la responsabilité de gérer cet événement : dans le CA ET dans les adhérents .... le CA ne PEUT PAS TOUT FAIRE. D’où le mail aux adhérents.  
-**–** même si on ne peut / veut pas aller au salon de la maquette, ce n’est pas perdu, on est prêt pour participer/organiser à une grosse exposition.
+
+* QUI prend la responsabilité de gérer cet événement : dans le CA ET dans les adhérents .... le CA ne PEUT PAS TOUT FAIRE. D’où le mail aux adhérents.
+* même si on ne peut / veut pas aller au salon de la maquette, ce n’est pas perdu, on est prêt pour participer/organiser à une grosse exposition.
 
 **Point 2 : les expos.**
 
-**–** _Legoworld_ : RAS si ce n’est : bon courage, et prenez plein des photos !
+* _Legoworld_ : RAS si ce n’est : bon courage, et prenez plein des photos !
 
-**–** _Claix_ : resumé.... 3mx10m et du moc du moc du moc !!! et 10 freeluguiens.... A voir [http://perso.freelug.org/claix2003/](http://perso.freelug.org/claix2003/)
+* _Claix_ : resumé.... 3mx10m et du moc du moc du moc !!! et 10 freeluguiens.... A voir [http://perso.freelug.org/claix2003/](http://perso.freelug.org/claix2003/)
 
 Pb de plaques vertes a résoudre
 
-**–** _Betton_ : 22 et 23 nov : expo des vieux jouets, thème de cette année : jeux de constructions. Au milieu => ville avec trains, dans un look pas trop recent. Sur une autre table, des vieux modeles. Un site betton2003.freelug.org est en cours. Cf message sur f.adherents pour les deerniers details (message d’il y a 3/4 jours). Gaël indique qu’il y a peu de monde, il ne voudrait pas venir seul. Pascal (brugier), Erix et Pascal LG viendraient.
+* _Betton_ : 22 et 23 nov : expo des vieux jouets, thème de cette année : jeux de constructions. Au milieu => ville avec trains, dans un look pas trop recent. Sur une autre table, des vieux modeles. Un site betton2003.freelug.org est en cours. Cf message sur f.adherents pour les deerniers details (message d’il y a 3/4 jours). Gaël indique qu’il y a peu de monde, il ne voudrait pas venir seul. Pascal (brugier), Erix et Pascal LG viendraient.
 
 **Point 3 les cartes adhérents.**
 
@@ -101,9 +104,9 @@ Conditions de vente par Lego de briques en gros :
 
 Donc Lego accepte de nous vendre des briques en gros sous certaines conditions.
 
-**–** Commande minimum de 250 euro hors frais de port  
-**–** Ne pas faire de commerce avec  
-**–** En commander au moins 99 de chaque ... etc..
+* Commande minimum de 250 euro hors frais de port
+* Ne pas faire de commerce avec
+* En commander au moins 99 de chaque ... etc..
 
 Suite a son premier message, il a commencé à coder et compiler les demandes des adhérents : Cela représente 34 000 briques !
 

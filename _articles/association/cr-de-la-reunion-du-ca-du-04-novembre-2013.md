@@ -17,36 +17,39 @@ CR de la réunion du CA du 04 Novembre 2013
 _Début de séance : 20h52_
 
 _Présents (10) :_  
-**–** Erik Amzallag  
-**–** Daniela Drost  
-**–** Sébastien Hamon  
-**–** Philippe Label  
-**–** Pierre Laurenge  
-**–** Jean-Claude Petit  
-**–** Jérémy Roblin  
-**–** Jérôme Teissier  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Daniela Drost
+* Sébastien Hamon
+* Philippe Label
+* Pierre Laurenge
+* Jean-Claude Petit
+* Jérémy Roblin
+* Jérôme Teissier
+* Xavier Viallefont
 
 _Excusés (1) :_  
-**–** Pierre Charles  
-**–** Richard Lemeiter
+
+* Pierre Charles
+* Richard Lemeiter
 
 _Absents (1) :_  
-**–** Emmanuel Bonnard
+
+* Emmanuel Bonnard
 
 _Ordre du jour :_
 
-**–** Expositions  
-**–** Point COR72  
-**–** Point sur les statuts de l’association  
-**–** Assurance  
-**–** Point investissement  
-**–** Montant cotisation  
-**–** Point minifig série 11  
-**–** Lancement commande groupée 2014  
-**–** Lancement REF 2014  
-**–** Partenariat exposition Playmobil  
-**–** Point Comptabilité
+* Expositions
+* Point COR72
+* Point sur les statuts de l’association
+* Assurance
+* Point investissement
+* Montant cotisation
+* Point minifig série 11
+* Lancement commande groupée 2014
+* Lancement REF 2014
+* Partenariat exposition Playmobil
+* Point Comptabilité
 
 ## Expositions
 

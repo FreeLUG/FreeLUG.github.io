@@ -17,43 +17,45 @@ CR de la réunion du CA du mardi 9 avril 2013
 _Début de séance : 20h35_
 
 _Présents (09) :_  
-**–** Erik Amzallag  
-**–** Emmanuel Bonnard  
-**–** Daniela Drost  
-**–** Sébastien Hamon  
-**–** Philippe Label  
-**–** Jérémy Roblin  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Jérôme Teissier
+
+* Erik Amzallag
+* Emmanuel Bonnard
+* Daniela Drost
+* Sébastien Hamon
+* Philippe Label
+* Jérémy Roblin
+* Pierre Laurenge
+* Richard Lemeiter
+* Jérôme Teissier
 
 _Excusés (03) :_  
-**–** Xavier Viallefont  
-**–** Pierre Charles  
-**–** Jean-Claude Petit
+
+* Xavier Viallefont
+* Pierre Charles
+* Jean-Claude Petit
 
 _Ordre du jour :_
 
-**–** Expositions et évènements validés  
-**–** Point BRIQU’Expo
+* Expositions et évènements validés
+* Point BRIQU’Expo
 
 -   Charte
 -   Mulsanne
 -   Montdidier
 -   Diemoz
 
-**–** Commandes groupées, suites envisagées.
+* Commandes groupées, suites envisagées.
 
 -   Commande MFs Série 10, et suivantes.
 -   Commande groupée spéciale pour la REF.
 -   Commande groupée spéciale pour BEs.
 
-**–** Assurance.  
-**–** Création d’un groupe de travail sur la modification des statuts.  
-**–** Gestion du matériel.  
-**–** AFOL’s days dans les stores.  
-**–** Réflexions sur le fédéralisme.  
-**–** Date de la prochaine réunion du CA.
+* Assurance.
+* Création d’un groupe de travail sur la modification des statuts.
+* Gestion du matériel.
+* AFOL’s days dans les stores.
+* Réflexions sur le fédéralisme.
+* Date de la prochaine réunion du CA.
 
 ## Expositions et évènements validés
 

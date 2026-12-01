@@ -14,38 +14,41 @@ CR de la réunion du CA du 6 Juin 2005
 
 **Ordre du jour**
 
-**–** Premier bilan/CR expos Pic-Wic  
-**–** Point sur la Summer AFOL’s Days  
-**–** Point d’avancement sur le bulk  
-**–** Point sur la nouvelle série de t-shirts et autres produits dérivés  
-**–** Point sur la réalisation de banderoles et d’autocollant.  
-**–** Demande de participation à l’Alchimie 5, un salon informatique  
-**–** Comment encourager les membres à découvrir le plaisir de participer aux expositions ?  
-**–** Conditions d’adhésion d’une association à FreeLUG
+* Premier bilan/CR expos Pic-Wic
+* Point sur la Summer AFOL’s Days
+* Point d’avancement sur le bulk
+* Point sur la nouvelle série de t-shirts et autres produits dérivés
+* Point sur la réalisation de banderoles et d’autocollant.
+* Demande de participation à l’Alchimie 5, un salon informatique
+* Comment encourager les membres à découvrir le plaisir de participer aux expositions ?
+* Conditions d’adhésion d’une association à FreeLUG
 
 _Présents (9)_  
-**–** Erik Amzallag  
-**–** Emmanuel Bonnard  
-**–** Jean Louis Bergamo  
-**–** Pascal Brugier  
-**–** Gael Frazier  
-**–** Nicolas Huyard  
-**–** Philippe Label  
-**–** Yann Laurent  
-**–** Didier Malon
+
+* Erik Amzallag
+* Emmanuel Bonnard
+* Jean Louis Bergamo
+* Pascal Brugier
+* Gael Frazier
+* Nicolas Huyard
+* Philippe Label
+* Yann Laurent
+* Didier Malon
 
 _Excusé (1)_  
-**–** Loys Bailly
+
+* Loys Bailly
 
 _Absents (2)_  
-**–** Pascal Breard  
-**–** Marc Schickelé
+
+* Pascal Breard
+* Marc Schickelé
 
 _Début : 20h10_
 
 **Premier bilan des expositions Pic-Wic**
 
-**–** Exposition au PicWic de Rennes, rapporté par Gaël
+* Exposition au PicWic de Rennes, rapporté par Gaël
 
 L’exposition s’est super bien passée. On avait négocié au préalable le repas du midi et des boissons dans la journée.  
 Remarques :
@@ -56,7 +59,7 @@ Remarques :
 
 Un partenariat devra prochainement établi.
 
-**–** Exposition de St Genevieve, rapporté par Didier
+* Exposition de St Genevieve, rapporté par Didier
 
 Rien à signaler, tout s’est bien passé. Les responsables du magasin ont été contents.
 
@@ -100,9 +103,10 @@ Philippe est en charge d’initier cet article.
 **Conditions d’adhésion d’une association à FreeLUG**
 
 Les avis divergent sur les conditions et les privilèges offerts pour l’association qui adhèrerait. La discussion continue sur la liste du CA. Les points soulevés et qui font débat sont :  
-**–** condition d’admission d’une association (pourquoi accepter une association ?)  
-**–** le montant de la cotisation  
-**–** les services offert aux associations adhérentes
+
+* condition d’admission d’une association (pourquoi accepter une association ?)
+* le montant de la cotisation
+* les services offert aux associations adhérentes
 
 **Points divers**
 

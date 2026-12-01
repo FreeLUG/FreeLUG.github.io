@@ -20,7 +20,7 @@ Apres Rennes en 2003, c’est au tour de **Grenoble** de vous accueillir les **2
 
 Ce week end vous est réservé, vous les Afol, il ne s’agit pas d’une expo publique. Vous pouvez y participer soit en exposant vos realisations, soit en nous honorant de votre présence.
 
-**–** Lieu de rendez-vous :
+* Lieu de rendez-vous :
 
 **Auberge de Jeunesse de Grenoble-Echirolles**  
 10 Avenue du Grésivaudan 38130 Echirolles  
@@ -38,16 +38,16 @@ L’auberge de jeunesse propose des possibilités d’hébergement (avec acces p
     ![](/media/archive/2004/b8507239697ccb02d645585a.webp)
     
 
-**–** Acces à l’auberge : [Carte](http://perso.freelug.org/rhone_alpes/BricMania/Map2km.gif)
+* Acces à l’auberge : [Carte](http://perso.freelug.org/rhone_alpes/BricMania/Map2km.gif)
 
 -   depuis Gare SNCF de Grenoble (TGV direct Paris/Grenoble) : Tramway A ou B direction Centre Ville jusqu’à l’arret _Alsace Lorraine_, puis Bus n°1 direction Pont de Claix, arrêt _Quinzaine_.
 -   depuis Autoroute de Lyon (A48) ou de Chambery (A41) : Direction Rocade sud, sortie _Echirolles Ouest_, puis direction Echirolles sur le _Cours Jean Jaures_, et 1e à droite avant la Caféteria Casino.
 
-**–** Organisation :
+* Organisation :
 
 Ce joli week end commencera le samedi 24 juillet à 9h jusqu’au dimanche 25 vers 18h. Nous allons mettre en place quelques animations, mais si vous avez des idées ou des envies, signalez les nous !! Cela peut etre un "concours de beauté de Lego", ou encore un exposé sur un thème, ou sur un modele de votre conception...
 
-**–** Inscription :
+* Inscription :
 
 Dans un soucis de bonne organisation, vous devez vous inscrire en apportant les quelques informations demandées suivantes :
 
@@ -69,6 +69,6 @@ Bric’mania est ouvert a tous les Afols, donc si vous venez de France, d’Ital
 
 [Grenoble](http://www.grenoble-isere.info/default.asp) et ses alentours propose un choix assez grand de visites, monuments et musées, ainsi que de belles promenades sur les montagnes qui surplombes la ville à faire en famille.
 
-**–** Informations :
+* Informations :
 
 Si vous avez des questions, des propositions d’animation, contacter nous sur [bricmania@freelug.org](mailto:bricmania@freelug.org), où vous pouvez me trouver aussi sur le [Chat !](http://www.freelug.info/cgi-bin/cgiirc/irc.cgi) de Freelug tous les apres-midi, et demander Chimere.

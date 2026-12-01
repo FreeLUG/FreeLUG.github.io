@@ -17,37 +17,38 @@ CR de la réunion du CA du 09 Septembre 2015
 _Début de séance : 20h45_
 
 _Présents (10) :_  
-**–** Erik Amzallag  
-**–** Pierre Charles  
-**–** Daniela Drost  
-**–** Sébastien Hamon  
-**–** Philippe Label  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Xavier Viallefont  
-**–** Yannick Vignat  
-**–** Lucie Vigreux
+
+* Erik Amzallag
+* Pierre Charles
+* Daniela Drost
+* Sébastien Hamon
+* Philippe Label
+* Pierre Laurenge
+* Richard Lemeiter
+* Xavier Viallefont
+* Yannick Vignat
+* Lucie Vigreux
 
 _Excusés (1) :_
 
-**–** Jérôme Teissier
+* Jérôme Teissier
 
 _Absents (0) :_
 
 _Ordre du jour :_
 
-**–** Expositions  
-**–** Point Briqu’Events
+* Expositions
+* Point Briqu’Events
 
 -   Diemoz
 -   Veneux Les Sablons
 -   La Ville Du Bois
 
-**–** Point comptabilité  
-**–** Point adhérents  
-**–** Transfert matériel JCP - quand est-ce que nous vidons le fourgon ?  
-**–** minifigs simpsons2 + commande minifigs serie 14  
-**–** lieu de stockage des briques rouges (2 caisses) suite à Diémoz (besoin en RA de briques sur place ?)
+* Point comptabilité
+* Point adhérents
+* Transfert matériel JCP - quand est-ce que nous vidons le fourgon ?
+* minifigs simpsons2 + commande minifigs serie 14
+* lieu de stockage des briques rouges (2 caisses) suite à Diémoz (besoin en RA de briques sur place ?)
 
 ## Expositions
 

@@ -36,9 +36,9 @@ Après le gros travail fait sur les statuts l’an passé, il est apparu dans l�
 
 Le vote se fait à bulletin secret
 
-**–** Pour : 89  
-**–** Contre : 2  
-**–** Abstention : 2
+* Pour : 89
+* Contre : 2
+* Abstention : 2
 
 La proposition est validée.
 

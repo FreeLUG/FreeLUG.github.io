@@ -101,5 +101,5 @@ Pierre C. / Tribolego
 
 * * *
 
-**–** [Galerie de JAC](/galeries/0494730c18f01e298410a99e/)  
-**–** [Galerie de Sixtuds](/galeries/28af16f386f17f034fbc6a24/)
+* [Galerie de JAC](/galeries/0494730c18f01e298410a99e/)
+* [Galerie de Sixtuds](/galeries/28af16f386f17f034fbc6a24/)

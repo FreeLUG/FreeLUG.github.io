@@ -12,9 +12,10 @@ source_url: "https://www.freelug.org/spip.php?article1817"
 Voici le règlement du concours mensuel établi par la FAA.
 
 **_But_**  :  
-**–** Organiser un concours chaque mois avec un thème différent.  
-**–** Dynamiser le groupe FreeLug afin de permettre à tous de participer.  
-**–** Créer, imaginer, des réalisations et des MOC.
+
+* Organiser un concours chaque mois avec un thème différent.
+* Dynamiser le groupe FreeLug afin de permettre à tous de participer.
+* Créer, imaginer, des réalisations et des MOC.
 
 **_Composition des membres de la FAA_**  :
 
@@ -52,8 +53,8 @@ La FAA se réserve le droit d’annuler une participation si elle juge que les r
 
 Le jury sera composé de :
 
-**–** membres de la FAA ne participant pas au concours.(1 membre FAA pourra créer un MOC mais ne pourra pas être membre du jury)  
-**–** plus 5 membres de FreeLUG ne participant pas au concours.
+* membres de la FAA ne participant pas au concours.(1 membre FAA pourra créer un MOC mais ne pourra pas être membre du jury)
+* plus 5 membres de FreeLUG ne participant pas au concours.
 
 Si vous voulez être membre du jury, envoyez un email d’inscription à orga-concours@freelug.org avec en objet « Inscription pour être membre du jury ». Votre inscription sera valable uniquement pour ce concours. Les 5 premiers inscrits seront retenus.
 

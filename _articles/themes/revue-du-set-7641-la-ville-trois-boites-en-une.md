@@ -15,10 +15,10 @@ Sortie en 2009, cette boîte est un véritable complément pour toute ville, pui
 
 ![](/media/archive/2010/dad73c767833498d56be6dd2.webp)
 
-**–** Référence : 7641  
-**–** Nom : La ville  
-**–** Nombre de pièces : 483  
-**–** Prix : [54,90 euro sur le s@h](http://shop.lego.com/ByTheme/Product.aspx?p=7641&cn=356&d=9)
+* Référence : 7641
+* Nom : La ville
+* Nombre de pièces : 483
+* Prix : [54,90 euro sur le s@h](http://shop.lego.com/ByTheme/Product.aspx?p=7641&cn=356&d=9)
 
 ## Le contenu
 
@@ -71,9 +71,10 @@ Baies vitrées, fenêtres, briques de toit, tous les éléments sont présents p
 ## Trois boîtes en une
 
 Comme annoncé en titre, à la vue de l’historique de la gamme Ville de LEGO, nous pouvons dire que cette boîte reprend trois modèles sortis par le passé :  
-**–** [l’arrêt de bus 379 de 1979](http://www.brickset.com/detail/?set=379-1)  
-**–** [le centre moto 6699 de 1987](http://www.brickset.com/detail/?set=6699-1)  
-**–** [la pizzeria Pizza Mamma 6350 de 1994](http://www.brickset.com/detail/?set=6350-1)
+
+* [l’arrêt de bus 379 de 1979](http://www.brickset.com/detail/?set=379-1)
+* [le centre moto 6699 de 1987](http://www.brickset.com/detail/?set=6699-1)
+* [la pizzeria Pizza Mamma 6350 de 1994](http://www.brickset.com/detail/?set=6350-1)
 
 ![](/media/archive/2010/4697c4b337482b8a4223cb86.webp)
 

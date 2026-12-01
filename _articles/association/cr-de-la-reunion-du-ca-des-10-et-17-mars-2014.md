@@ -17,27 +17,28 @@ CR de la réunion du CA des 10 et 17 Mars 2014
 _Début de séance : 20h43_
 
 _Présents (11) :_  
-**–** Erik AMZALLAG  
-**–** Pierre CHARLES  
-**–** Daniela DROST  
-**–** Sébastien HAMON  
-**–** Philippe LABEL  
-**–** Pierre LAURENGE  
-**–** Richard LEMEITER  
-**–** Jean-Claude PETIT  
-**–** Jérôme TEISSIER  
-**–** Xavier VIALLEFONT  
-**–** Lucie VIGREUX
+
+* Erik AMZALLAG
+* Pierre CHARLES
+* Daniela DROST
+* Sébastien HAMON
+* Philippe LABEL
+* Pierre LAURENGE
+* Richard LEMEITER
+* Jean-Claude PETIT
+* Jérôme TEISSIER
+* Xavier VIALLEFONT
+* Lucie VIGREUX
 
 _Ordre du jour :_
 
-**–** Prêts briques jaunes  
-**–** Point comptabilité  
-**–** Point adhérents  
-**–** Poste vacant CA  
-**–** Location Box de stockage  
-**–** Point commandes  
-**–** BRIQU’Expos
+* Prêts briques jaunes
+* Point comptabilité
+* Point adhérents
+* Poste vacant CA
+* Location Box de stockage
+* Point commandes
+* BRIQU’Expos
 
 ## Prêts briques jaunes
 
@@ -94,29 +95,31 @@ Il est décidé de la tenue d’un CA très rapidement pour aborder tout les poi
 _Début de séance : 20h30_
 
 _Présents (8) :_  
-**–** Erik AMZALLAG  
-**–** Pierre CHARLES  
-**–** Daniela DROST  
-**–** Philippe LABEL  
-**–** Pierre LAURENGE  
-**–** Jean-Claude PETIT  
-**–** Xavier VIALLEFONT  
-**–** Lucie VIGREUX
+
+* Erik AMZALLAG
+* Pierre CHARLES
+* Daniela DROST
+* Philippe LABEL
+* Pierre LAURENGE
+* Jean-Claude PETIT
+* Xavier VIALLEFONT
+* Lucie VIGREUX
 
 _Excusés (3) :_  
-**–** Jérôme TEISSIER  
-**–** Sébastien HAMON  
-**–** Richard LEMEITER
+
+* Jérôme TEISSIER
+* Sébastien HAMON
+* Richard LEMEITER
 
 _Absents (0) :_
 
 _Ordre du jour :_
 
-**–** Expositions validées  
-**–** La FreeLUG Academy Award  
-**–** FreeLUG 2.0  
-**–** Relation adhérents  
-**–** Date de la prochaine réunion du CA
+* Expositions validées
+* La FreeLUG Academy Award
+* FreeLUG 2.0
+* Relation adhérents
+* Date de la prochaine réunion du CA
 
 Pour ce CA Richard Lemeiter, excusé, a donné pouvoir de le représenter à Philippe Label. Sa voix est donc prise en compte dans les résultats.
 

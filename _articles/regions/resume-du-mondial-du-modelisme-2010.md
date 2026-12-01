@@ -127,7 +127,7 @@ J’en ai fait encore moins pour Fana’briques ;-) Juste des plaques vertes po
 
 ## Galeries photos
 
-**–** [Galerie d’Erik](/galeries/bab99187bb91d9cb20cdf395/)  
-**–** [Galerie de Didier](/galeries/0864028b76b12cad3a62d596/)  
-**–** [Galerie de Daniela](/galeries/6771969158c742aaa1e03fec/)  
-**–** [Galerie de Richard](/galeries/5e36d2bdc533bdcd8d77c8e7/)
+* [Galerie d’Erik](/galeries/bab99187bb91d9cb20cdf395/)
+* [Galerie de Didier](/galeries/0864028b76b12cad3a62d596/)
+* [Galerie de Daniela](/galeries/6771969158c742aaa1e03fec/)
+* [Galerie de Richard](/galeries/5e36d2bdc533bdcd8d77c8e7/)

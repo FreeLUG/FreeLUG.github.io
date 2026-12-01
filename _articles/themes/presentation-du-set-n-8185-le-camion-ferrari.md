@@ -51,5 +51,6 @@ Un set vraiment sympa dans la continuité de cette gamme racers « Ferrari ».
 ![](/media/archive/2009/e3bde85cdb46a27401ab6538.webp)
 
 Deux point négatif tout de même :  
-**–** C’est la sensation d’avoir de la difficulté pour ranger le matériel et les personnages, avec l’impression de tout tasser dans le camion.  
-**–** Et le prix qui me semble un peu élevé.
+
+* C’est la sensation d’avoir de la difficulté pour ranger le matériel et les personnages, avec l’impression de tout tasser dans le camion.
+* Et le prix qui me semble un peu élevé.

@@ -33,19 +33,22 @@ Cela est très commercial... mais fait aussi très plaisir.
 Il faut bien parler d’un set car à la différence du ’rail’ LEGO qui est une seule pièce, ME Models propose en fait un ensemble de pièces traverses + rails pour faire un tronçon de voie.
 
 Typiquement, un set est composé de :  
-**–** x paires de rails de fabrication ME  
-**–** x paires d’extrémités de raccord de voie de fabrication ME.  
-**–** x fois n traverses (les sets sont vendus au choix avec ou sans traverses) qui sont des plates LEGO 2x8.
+
+* x paires de rails de fabrication ME
+* x paires d’extrémités de raccord de voie de fabrication ME.
+* x fois n traverses (les sets sont vendus au choix avec ou sans traverses) qui sont des plates LEGO 2x8.
 
 Ce set existe en différentes longueurs de coupon de rails. L’unité de mesure est la longueur d’une voie LEGO :  
-**–** normal = un ’rail’ LEGO. (ME900G)  
-**–** double : Double (ME900-2G)  
-**–** quadruple : Quad (ME900-4G)  
-**–** moitié : Half (ME900-5G)
+
+* normal = un ’rail’ LEGO. (ME900G)
+* double : Double (ME900-2G)
+* quadruple : Quad (ME900-4G)
+* moitié : Half (ME900-5G)
 
 Pour l’instant, uniquement des voies droites sont disponibles en deux couleurs au choix :  
-**–** gris : Gray (suffixe G)  
-**–** marron : Brown (suffixe B)
+
+* gris : Gray (suffixe G)
+* marron : Brown (suffixe B)
 
 ![](/media/archive/2011/bd6242155f1082d82f7db18a.webp)
 

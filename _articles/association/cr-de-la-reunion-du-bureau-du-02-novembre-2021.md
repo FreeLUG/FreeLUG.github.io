@@ -17,25 +17,28 @@ CR de la réunion du bureau du 02 novembre 2021
 _Début de séance : 20h45_
 
 _Présents (6) :_  
-**–** Erik Amzallag  
-**–** Chrystelle Aubin-Maquet  
-**–** Olivier Barbier  
-**–** Sébastien Hamon  
-**–** Richard Lemeiter
+
+* Erik Amzallag
+* Chrystelle Aubin-Maquet
+* Olivier Barbier
+* Sébastien Hamon
+* Richard Lemeiter
 
 _Excusé (1) :_  
-**–** Emmanuel Bonnard arrivé en cours de réunion
+
+* Emmanuel Bonnard arrivé en cours de réunion
 
 _Absent (1)_  
-**–** Xavier Claudel
+
+* Xavier Claudel
 
 _Ordre du jour :_
 
-**–** Expositions et invitations à venir  
-**–** Utilisation du logo FreeLUG  
-**–** Bulk 2022 : inscriptions  
-**–** Point sur les COT, COR  
-**–** Questions diverses
+* Expositions et invitations à venir
+* Utilisation du logo FreeLUG
+* Bulk 2022 : inscriptions
+* Point sur les COT, COR
+* Questions diverses
 
 ## Salon du train miniature d’Orléans
 

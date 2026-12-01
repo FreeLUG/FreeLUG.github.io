@@ -12,34 +12,38 @@ source_url: "https://www.freelug.org/spip.php?article367"
 
 **Ordre du jour**
 
-**–** Point d’avancement sur la commande Bulk V2  
-**–** Point sur l’événement estival  
-**–** Point sur les bateaux Maersk  
-**–** Avancement de la discussion sur la publication des offres commerciales par nos adhérents sur le site de FreeLUG  
-**–** Point sur les sweat shirts (en attente du retour sur les formats)  
-**–** Cellule de traduction : choix d’un coordinateur  
-**–** Evolutions du site web : demande d’état d’avancement et idées d’évolution  
-**–** Proposition de mise en place d’un plan type pour les réunions du CA  
-**–** Demande d’accord pour l’emploi du logo FreeLUG sur les  
+* Point d’avancement sur la commande Bulk V2
+* Point sur l’événement estival
+* Point sur les bateaux Maersk
+* Avancement de la discussion sur la publication des offres commerciales par nos adhérents sur le site de FreeLUG
+* Point sur les sweat shirts (en attente du retour sur les formats)
+* Cellule de traduction : choix d’un coordinateur
+* Evolutions du site web : demande d’état d’avancement et idées d’évolution
+* Proposition de mise en place d’un plan type pour les réunions du CA
+* Demande d’accord pour l’emploi du logo FreeLUG sur les
+
 t-shirts qui serviront à la compétion Mindstorms à Billund  
-**–** Accord sur le prêt des boites Mindstorms de l’association à nos adhérents sous certaines conditions  
-**–** Demande d’accord de participation de FreeLUG lors d’une exposition/bourse les 1er et 2 octobre à La Broque (67)
+
+* Accord sur le prêt des boites Mindstorms de l’association à nos adhérents sous certaines conditions
+* Demande d’accord de participation de FreeLUG lors d’une exposition/bourse les 1er et 2 octobre à La Broque (67)
 
 _Présents (10) :_  
-**–** Erik Amzallag  
-**–** Loys Bailly  
-**–** Jean Louis Bergamo  
-**–** Emmanuel Bonnard  
-**–** Pascal Bréard  
-**–** Pascal Brugier  
-**–** Nicolas Huyard  
-**–** Gael Frazier  
-**–** Didier Malon  
-**–** Marc Schickelé
+
+* Erik Amzallag
+* Loys Bailly
+* Jean Louis Bergamo
+* Emmanuel Bonnard
+* Pascal Bréard
+* Pascal Brugier
+* Nicolas Huyard
+* Gael Frazier
+* Didier Malon
+* Marc Schickelé
 
 _Excusés (2) :_  
-**–** Philippe Label  
-**–** Yann Laurent
+
+* Philippe Label
+* Yann Laurent
 
 _Debut : 20h07_
 
@@ -55,7 +59,7 @@ Toujours en attente des prix...
 
 **Point sur l’événement estival**
 
-A la date butoire du 28 Février, une seule proposition d’organisation a été faite. Il s’agit de la proposition de Richard qu’il avait présentée lors de l’AG ([sa présentation](http://www.freelug.org/Summer_AFOL_Day.vauban.pdf)).
+A la date butoire du 28 Février, une seule proposition d’organisation a été faite. Il s’agit de la proposition de Richard qu’il avait présentée lors de l’AG sa présentation (fichier non disponible).
 
 Comme il s’agit de l’unique proposition, elle est retenue. Richard est convié à la discussion. Malheureusement, il nous annonce qu’il souhaite se retirer du projet. Nicolas va tenter de reprendre le flambeau.
 
@@ -100,9 +104,9 @@ On peut également essayer de voir combien coûterait la fabrication de t-shirts
 
 **Accord sur le prêt des boites Mindstorms de l’association à nos adhérents sous certaines conditions**
 
-**–** Prêt sous caution : 8 pour  
-**–** Prêt uniquement pour des événements approuvé par le CA : 8 pour  
-**–** Eventuelle location : 6 non, 2 pour
+* Prêt sous caution : 8 pour
+* Prêt uniquement pour des événements approuvé par le CA : 8 pour
+* Eventuelle location : 6 non, 2 pour
 
 La caution est fixée en fonction de la valeur du matériel prété.
 
@@ -116,9 +120,9 @@ Un appel aux volontaires sera envoyé dès réception de l’invitation officiel
 
 **Questions ouvertes**
 
-**–** Accord donné pour lancer un mail pour les billets d’entrées tarif réduit pour le mondial. Les chèques doivent être rédigés à l’ordre de la FreeLUG.
+* Accord donné pour lancer un mail pour les billets d’entrées tarif réduit pour le mondial. Les chèques doivent être rédigés à l’ordre de la FreeLUG.
 
-**–** Point à discuter à la prochaine réunion : animation au PicWic de Rennes au mois de Mai.
+* Point à discuter à la prochaine réunion : animation au PicWic de Rennes au mois de Mai.
 
 _Fin de séance : 21h37_
 

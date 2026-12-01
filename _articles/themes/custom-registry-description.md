@@ -25,7 +25,7 @@ La plus récente version du registre : 0.9f
 
 _Latest version of the registry : 0.9f_
 
-[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/custom_reg_v09f_06-01-20.zip "Zip - 440.7 kio")
+[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](/media/archive/documents/87adc1e2ee36641a1a022d71.zip "Zip - 440.7 kio")
 
 **Custom registry 0.9f**
 
@@ -36,13 +36,13 @@ _Latest version of the registry : 0.9f_
 | [Pierre Normandin](mailto:pierre_normandin@hotmail.com) | Dessins (_bitmap pictures_) et registres (_registries_), plaques de base (_baseplates_), plaques espace (_space baseplates_), rails customs (_custom tracks_), plateformes (_platforms_) |
 |  |  |
 
-**–** Les images suivantes ont été tirées du registre et converties au format .jpeg.  
-**–** Les numéros et descriptions correspondent à ceux de _[Peeron](http://www.peeron.com/)_.  
-**–** Les auteurs mentionnés sont ceux ayant contribué gracieusement à ce registre en soumettant les images. Il est possible que des images semblables aient pu être produites par d’autres personnes à notre insu et nous n’en sommes pas responsables.
+* Les images suivantes ont été tirées du registre et converties au format .jpeg.
+* Les numéros et descriptions correspondent à ceux de _[Peeron](http://www.peeron.com/)_.
+* Les auteurs mentionnés sont ceux ayant contribué gracieusement à ce registre en soumettant les images. Il est possible que des images semblables aient pu être produites par d’autres personnes à notre insu et nous n’en sommes pas responsables.
 
-**–** _The followings pictures come from the registry and have been converted into jpeg files.  
-**–** The numbers and descriptions (reference column) are from _[Peeron](http://www.peeron.com/)_.  
-**–** The names in the last column are the contributing authors. Similar pictures might have been made by other people without our knowledge and we are not in any way responsible for any confusion, apparent duplication or other issues arising from this._
+* _The followings pictures come from the registry and have been converted into jpeg files.
+* The numbers and descriptions (reference column) are from _[Peeron](http://www.peeron.com/)_.
+* The names in the last column are the contributing authors. Similar pictures might have been made by other people without our knowledge and we are not in any way responsible for any confusion, apparent duplication or other issues arising from this._
 
 | Image | Reference | Auteur/Author |
 | --- | --- | --- |
@@ -108,12 +108,12 @@ Archives :
 
 Version 0.9e
 
-[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/custom_reg_v09e_06-01-02.zip "Zip - 434.5 kio")
+[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](/media/archive/documents/5b172b645e487d46f412c6d6.zip "Zip - 434.5 kio")
 
 **Custom registry 0.9e**
 
 Version 0.9d
 
-[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/customregv09d.zip "Zip - 367.8 kio")
+[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](/media/archive/documents/93283803de4a5274c23c4482.zip "Zip - 367.8 kio")
 
 **Custom registry 0.9d**

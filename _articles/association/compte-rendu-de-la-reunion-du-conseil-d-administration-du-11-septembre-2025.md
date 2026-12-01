@@ -24,13 +24,13 @@ Compte-rendu de la réunion du conseil d’administration du 11 septembre 2025
 
 ## Membres présents (7) :
 
-**–** Emmanuel Bonnard  
-**–** François Disdier  
-**–** Mickaël Delahaye  
-**–** Nicolas Charnay  
-**–** Nicolas Weeger  
-**–** Sébastien Hamon  
-**–** Stéphane Paradot
+* Emmanuel Bonnard
+* François Disdier
+* Mickaël Delahaye
+* Nicolas Charnay
+* Nicolas Weeger
+* Sébastien Hamon
+* Stéphane Paradot
 
 _Début de séance : 21h_
 

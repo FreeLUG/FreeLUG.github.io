@@ -15,8 +15,8 @@ source_id: 192
 source_url: "https://www.freelug.org/spip.php?article192"
 ---
 
-**–** Traduction abrégée de l’aide en ligne de Track Designer  
-**–** Liste de trucs et astuces
+* Traduction abrégée de l’aide en ligne de Track Designer
+* Liste de trucs et astuces
 
 * * *
 
@@ -24,7 +24,7 @@ source_url: "https://www.freelug.org/spip.php?article192"
 
 Introduction
 
-**–** Qu’est-ce que Track Designer ?
+* Qu’est-ce que Track Designer ?
 
 -   Track Designer vous permet de concevoir un réseau de train sur ordinateur. Vous pouvez réaliser un prototype de votre réseau très rapidement avant de le construire réellement, archiver des plans de réseaux préalablement construits, ou encore concevoir des réseaux qui dépassent votre stock réel de pièces. Lorsque le réseau est conçu vous pouvez en imprimer le plan et la liste des pièces nécessaires pour sa réalisation.
 -   Track Designer n’est pas un programme de dessin, il range les données décrivant le réseau selon une structure mathématique et ne conserve aucune image bitmap du plan du réseau. La description graphique des éléments individuels est rangée dans un registre d’éléments. Un tel registre de base est fourni avec Track Designer et contient tous les éléments de voies 9V, 4,5V, 12V gris et 12V bleu, monorail, plaques de routes grises et vertes, et enfin les plaques de piste d’aéroport. Les plaques de bâtiments ferroviaires du 9V sont également inclus.
@@ -33,7 +33,7 @@ Introduction
 
 Les fichiers crées ou modifiés par la version 2.0 ne sont pas compatibles avec l’ancienne version 1.0. Mais la 2.0 peut lire les fichiers provenant de la 1.0. Si vous modifiez un fichier 1.0 il sera sauvegardé au format 2.0. Contrairement à la version 1.0, cette version de Track Designer n’enregistre pas le nom du registre d’éléments avec le plan du réseau. Cela facilite l’échange de fichiers sans avoir à déplacer le registre d’éléments en même temps. Mais cela signifie que si vous créez plus d’un registre d’éléments, vous devrez retenir vous-même avec quel registre tel plan de réseau a été conçu.
 
-**–** Bien démarrer
+* Bien démarrer
 
 -   Lorsque vous démarrez Track Designer, le programme ouvre par défaut un plan de réseau vide et charge le registre d’éléments fourni en standard. Vous êtes alors prêt pour concevoir un plan de réseau ! Cliquez simplement sur les boutons des boites à outils pour ajouter des éléments.
 -   Vous pouvez aussi placer des éléments directement à l’aide du clavier en utilisant CTRL plus les flèches directionnelles, ce qui ajoutera un élément de voie courbe ou droit pour suivre le plus logiquement possible la direction indiquée.
@@ -44,7 +44,7 @@ Les fichiers crées ou modifiés par la version 2.0 ne sont pas compatibles avec
 -   Au démarrage, vous apercevrez un carré gris clignotant dans une fenêtre à fond blanc. Ce carré indique l’emplacement du prochain élément qui sera ajouté. Ce carré vire au noir lorsque vous placez un élément de voie ou que vous sélectionnez un élément de voie existant.
 -   À chaque démarrage de Track Designer, les premières commandes pourront paraître un peu plus lentes. C’est parce que la structure du registre d’éléments est optimisée pour gagner de la place mémoire et accélérer les temps de chargement. Il sera automatiquement décompacté lors de la première utilisation. À moins de sauvegarder volontairement le registre d’éléments, ce phénomène n’apparaît qu’au démarrage du programme.
 
-**–** Les fonctions
+* Les fonctions
 
 -   **L’aide en ligne**. Sélectionnez la commande "Help Topics" du menu "Help" pour ouvrir le fichier d’aide en ligne. Pour obtenir de l’aide sur un point particulier du programme, cliquez sur le bouton d’aide (figuré par un point d’interrogation) et ensuite sur la commande, le bouton ou la fenêtre qui vous intéresse. Pour de l’aide contextuelle en ligne appuyez sur la touche F1 n’importe quand.
 -   **Couper/Copier/Coller**. Seuls ou en groupe, les éléments peuvent être placés dans le presse-papier et collés dans le même plan de réseau, dans un autre plan de réseau ou encore dans un éditeur graphique. La taille du plan de réseau est infinie. Track Designer ajuste automatiquement la taille de l’espace de travail à la taille du réseau à mesure que vous le tracez. Les Couper/Copier/Coller sont possibles entre éléments du registre. La copie d’éléments du registre vers le plan de réseau ou en mode graphique vers le presse-papiers l’est également.
@@ -63,7 +63,7 @@ Les fichiers crées ou modifiés par la version 2.0 ne sont pas compatibles avec
 
 Track Designer commande par commande :
 
-**–** **Le menu "File"**
+* **Le menu "File"**
 
 -   **New**, crée un nouveau document (CTRL+N). Sélectionnez le type du nouveau fichier que vous voulez créer dans la boite de dialogue "File New". Le type "Layout" crée un nouvel espace de travail pour un plan de réseau (cas le plus général). Le type "Element Registry" crée un registre d’éléments dans le but d’en définir les propriétés.
 -   **Open**, ouvre un document existant (CTRL+O). Track Designer affiche la liste des fenêtres ouvertes en bas du menu "Window". Une coche apparaît en face du nom de la fenêtre active. Sélectionnez un document de cette liste pour afficher sa fenêtre au premier plan.
@@ -79,7 +79,7 @@ _**Attention**_  : Sauvegarder un plan de réseau ne sauvegarde pas le registre
 -   **Print Setup**, sélectionne une imprimante et sa connection selon le mode Windows classique.
 -   **Exit**, quitte Track Designer.
 
-**–** **Le menu ’Edit’**
+* **Le menu ’Edit’**
 
 -   **Undo**, oubliez ! ça ne marche pas dans TD.
 -   **Cut**, **Copy**, **Paste**, trio classique pour le transfert d’éléments. Raccourcis CTRL+X, CTRL+C et CTRL+V classiquement aussi.
@@ -89,7 +89,7 @@ _**Attention**_  : Sauvegarder un plan de réseau ne sauvegarde pas le registre
 -   Seulement en mode "Layout", **Refresh Support**, recalcule toutes les pentes en fonction des hauteurs indiquées.
 -   Seulement en mode "Layout", **Elevation**, ajuste la hauteur de l’élément sélectionné ou remet les hauteurs à zéro.
 
-**–** **Le menu ’View’ en mode "Layout"**
+* **Le menu ’View’ en mode "Layout"**
 
 -   **Toolbar**, Affiche ou cache la barre d’outils de TD.
 -   **Status Bar**, Affiche ou cache la barre d’état.
@@ -110,18 +110,18 @@ _**Attention**_  : Sauvegarder un plan de réseau ne sauvegarde pas le registre
     -   _Tools/Inclines/Change_, règle la valeur de l’incrément pour une transition entre deux pentes, c’est à dire le début et la fin de la pente. En brique et tiers de brique pour un élément de rail en 16 tenons.
     -   _Tools/Element Registry_, permet d’indiquer le chemin d’accès au registre d’éléments avec lequel vous avez décidé de travailler. Par défaut, c’est dans le même dossier que TD.
 
-**–** **Le menu ’View’ en mode "Registry"**
+* **Le menu ’View’ en mode "Registry"**
 
 -   **Toolbar**, idem que en mode Layout
 -   **Status bar**, idem que en mode Layout
 -   **Refresh**, permet de mettre à jour le registre d’éléments
 -   **Options**, idem que en mode Layout
 
-**–** **Le menu ’Insert’ en mode "Layout"**
+* **Le menu ’Insert’ en mode "Layout"**
 
 -   **Piece**, permet d’insérer un élément sur le plan du réseau. Le choix s’effectue dans une fenêtre listant tous les éléments disponibles dans le registre avec lequel on travaille sur le moment.
 
-**–** **Le menu ’Insert’ en mode "Registry"**
+* **Le menu ’Insert’ en mode "Registry"**
 
 -   **Element**, pour insérer un nouvel élément dans le registre d’éléments. Ce n’est possible que si une partie au moins de l’arbre des éléments (partie gauche de la fenêtre) est sélectionnée. La boite de dialogue pour créer un nouvel élément contient les champs suivants :
     -   _Description_, pour décrire l’élément. Evitez d’y porter des informations redondantes, par exemple le numéro de l’élément, la taille ou la classe qui figureront plus bas.
@@ -171,13 +171,14 @@ _**Attention**_  : Sauvegarder un plan de réseau ne sauvegarde pas le registre
 -   -   _Scale_, entrez l’échelle du nouveau tracé. Un nombre à virgule est autorisé pour les échelles inférieures à un.
     -   _Rotation_, entrez l’angle de rotation. Il s’agit de la rotation par rapport au port zéro. Seules des rotations multiples de 90° sont possibles. Ainsi, un port zéro peut avoir un rendu tourné de 90°, 180° ou 270°.
 
-**–** **Le menu ’Report’**
+* **Le menu ’Report’**
 
 -   **Pieces**, crée une liste des pièces employées dans le plan du réseau. Utilisez cette commande pour obtenir la liste exhaustive des éléments nécessaires pour réaliser le réseau représenté sur le plan.
 
 -   **Area**, crée une liste des dimensions et de la surface utilisée par le plan du réseau. Les dimensions sont données en tenons, en pieds et pouces, et en mètres. Cette commande élimine automatiquement tout espace inutilisé autour du réseau et colle donc au plus près des dimensions limites.
 
-**–** **Le menu ’Window’**  
+* **Le menu ’Window’**
+
 Le menu "Window" offre les commandes suivantes qui permettent d’arranger en plusieurs vues plusieurs documents dans la fenêtre principale de Track Designer.
 
 -   **New Window**, Crée une nouvelle fenêtre du document actif.  
@@ -197,7 +198,8 @@ Le menu "Window" offre les commandes suivantes qui permettent d’arranger en pl
 -   **Window 1, 2, ...**, permet d’atteindre la fenêtre spécifiée.  
     Track Designer affiche la liste des fenêtres de documents ouverts au bas du menu "Window". Une marque apparaît en face du nom de la fenêtre active. Sélectionnez une fenêtre dans cette liste pour en faire la fenêtre active.
 
-**–** **Le menu ’Help’**  
+* **Le menu ’Help’**
+
 Le menu "Help" offre les commandes permettant d’obtenir les conseils d’utilisation de Track Designer.
 
 -   **Help topics**, donne accès à l’index des sujets pour lesquels de l’aide est disponible.  
@@ -205,8 +207,9 @@ Le menu "Help" offre les commandes permettant d’obtenir les conseils d’utili
 
 -   **About**, Affiche le numéro de version du programme.
 
-**–** **Les barres d’outils**  
-**–** **Utiliser la barre d’outils standard**  
+* **Les barres d’outils**
+* **Utiliser la barre d’outils standard**
+
 La barre d’outils est affichée en haut de la fenêtre du programme, juste sous la barre des menus. La barre d’outils donne accès à des raccourcis vers de nombreux outils de Track Designer. Pour cacher ou afficher la barre d’outils, sélectionnez "Toolbar" dans le menu "View" (ALT,V,T).  
 De gauche à droite, les icônes sont les suivants :
 
@@ -221,7 +224,8 @@ De gauche à droite, les icônes sont les suivants :
 -   Imprimer le document actif
 -   Afficher un aperçu avant impression du document actif
 
-**–** **Utiliser les barres d’outils de dessin**  
+* **Utiliser les barres d’outils de dessin**
+
 Il y a quatre barres d’outils autres que la barre d’outils standard. Par défaut, seulement deux d’entre-elles sont visibles, la barre d’outils Train en haut de la fenêtre et la barre d’outils Edition sur la droite de la fenêtre active. Les barres d’outils Monorail et Route peuvent être activées par la commande "Toolbox" du menu "View". Chaque barre d’outils peut être déplacée en cliquant-tirant le fond de la barre sur l’endroit de la fenêtre qui vous convient.
 
 Pour plus d’informations voir :
@@ -293,7 +297,8 @@ Pour plus d’informations voir :
     -   Placer un élément de route avec voie déviée en bas (T)
     -   Placer un croisement de routes
 
-**–** **La barre d’état**  
+* **La barre d’état**
+
 La barre d’état est affichée en bas de la fenêtre de Track Designer. Pour afficher ou cacher la barre d’état utilisez la commande "Status Bar" du menu "View".  
 La partie gauche de la barre d’état décrit les actions des éléments de menu pendant que vous naviguez dedans avec les flèches du clavier. Elle affiche aussi ce que feront les boutons des barres d’outils au moment où vous cliquez dessus et juste avant de relacher le bouton de la souris. Si après avoir lu le message sur la barre d’état, vous ne souhaitez plus effectuer cette commande, alors relachez le bouton de la souris en dehors de la zone de la barre d’outils.
 
@@ -304,10 +309,12 @@ La seconde zone montre l’angle et la pente. C’est soit l’angle et la pente
 La troisième zone montre le nombre total de pièces dans le plan en cours. (En réalité cela montre le nombre d’éléments, certains éléments sont des boites et ils comptent comme un au lieu d’additionner les pièces de chacune de ces boites.)  
 La dernière zone montre le facteur d’échelle en cours.
 
-**–** **Les commandes au clavier et à la souris**  
-**–** Dessiner et déplacer les pièces en utilisant le clavier  
+* **Les commandes au clavier et à la souris**
+* Dessiner et déplacer les pièces en utilisant le clavier
+
 La plus grande partie des éléments de train, monorail et route peuvent être placés à l’aide du clavier. La plupart des touches sont directes (pour les anglophones... NDT), par exemple, S est relié à l’élément droit (Straight en anglais) de rail, de monorail ou de route selon le contexte. Si le contexte est ambigu, l’élément par défaut sera un rail de train.  
-**–** Les commandes clavier sont divisées en trois sections.
+
+* Les commandes clavier sont divisées en trois sections.
 
 -   Les commandes de dessin. Commandes pour insérer des éléments à l’aide du clavier.
 -   Les commandes de mouvement. Commandes pour déplacer se curseur sur le plan.
@@ -384,7 +391,8 @@ La plus grande partie des éléments de train, monorail et route peuvent être p
 | + | Augmente l’élévation de la sélection |
 | \- | Diminue l’élévation de la sélection |
 
-**–** **Modifier en utilisant la souris**  
+* **Modifier en utilisant la souris**
+
 La souris est employée pour sélectionner et déplacer une ou plusieurs pièces. Si vous cliquez en dehors du tracé du réseau, alors vous démarrerez une nouvelle section de voie. Si vous cliquez sur une portion de voie, alors vous sélectionnerez cet élément de voie. Track Designer place le curseur à l’extrémité la plus proche de la pièce et règle l’angle de tracé à partir de la pièce en question.
 
 -   _Les commandes d’Edition_
@@ -404,7 +412,7 @@ La souris est employée pour sélectionner et déplacer une ou plusieurs pièces
 | CTRL+Double click Bouton Gauche | Sélectionne tous les éléments connectés à la pièce cible |
 | SHIFT+Bouton Gauche | Ajoute l’élément cible à la sélection en cours |
 
-**–** **Comment faire...**
+* **Comment faire...**
 
 -   **Exporter un circuit vers un autre programme**  
     Un plan de réseau peut être exporté vers une autre application telle qu’un programme de dessin ou de traitement de texte en tant qu’image. Sélectionnez tout le plan de réseau par la commande "Select All" (CTRL+A) du Menu "Edit". Copiez dans le presse-papier (CTRL-C) et ensuite collez l’image dans le programme de votre choix. Le plan de réseau est collé en tant qu’image standard (bitmap) windows.
@@ -475,7 +483,8 @@ Remplissez les informations pour cet élément comme suit :
 \- Ainsi de suite pour le port 3.  
 Le Terminal d’aéroport comprend une voie de Monorail avec inverseur. Il est préférable de pouvoir compter le nombre total de voies Monorail quand vous consultez la liste des pièces du plan d’un réseau. Donc, il faut ajouter cet élément de voie monorail avec inverseur dans la liste des pièces de l’élément Terminal d’aéroport. Procédez avec la commande "Piece List Entry" du menu "Insert". Cliquez sur le bouton "Browse" et double-cliquez sur l’élément "Monorail reversing switch" et mettez la quantité à 1.
 
-**–** **Faire des pentes et des ponts**  
+* **Faire des pentes et des ponts**
+
 La façon la plus simple de faire des pentes et des ponts est de laisser faire tout le travail par Track Designer. Dessinez votre plan de réseau sans vous préoccuper de l’élévation des voies. Lorsque le plan du réseau est terminé, déterminez à quel endroit vous souhaitez placer un pont ou une voie surélevée. Alors sélectionnez seulement les éléments de voie qui seront le plus surélevés. Utilisez l’outil d’élévation de la barre d’outils ou la commande "Set height" de la commande "Elevation" du menu "Edit" pour entrer la hauteur souhaitée. Track Designer calculera et placera automatiquement les pentes sur les voies connectées et insèrera les éléments de support si nécessaire.  
 Il reste possible de définir manuellement les pentes des voies en utilisant les boutons Augmenter et Diminuer la pente. Le prochain élément tracé sur le plan sera placé à cette élévation déterminée.  
 Seuls les voies de train sont concernées par les pentes.  
@@ -487,8 +496,8 @@ L’exemple suivant montre une rampe avec une pente maximale de 3 plates (rappel
 
 **Trucs et astuces**
 
-**–** Sélectionner les éléments. Comme indiqué dans l’aide, on peut sélectionner un groupe de pièces par cliquer-déplacer. Il n’est pas indispensable d’entourer complètement l’élément pour le sélectionner. C’est pratique pour différencier deux éléments contigus.
+* Sélectionner les éléments. Comme indiqué dans l’aide, on peut sélectionner un groupe de pièces par cliquer-déplacer. Il n’est pas indispensable d’entourer complètement l’élément pour le sélectionner. C’est pratique pour différencier deux éléments contigus.
 
-**–** Associez le nom de registre d’éléments au fichier de plan de réseau. Pour cela incorporez dans les commentaires du plan de réseau le nom du registre d’éléments avec lequel il a été réalisé (Menu Edit/Properties/Comments). Tenez compte des numéros de version des registres d’éléments si vous travaillez avec une suite de registres d’éléments qui évoluent par ajouts et compléments (comme nous proposons de le faire).
+* Associez le nom de registre d’éléments au fichier de plan de réseau. Pour cela incorporez dans les commentaires du plan de réseau le nom du registre d’éléments avec lequel il a été réalisé (Menu Edit/Properties/Comments). Tenez compte des numéros de version des registres d’éléments si vous travaillez avec une suite de registres d’éléments qui évoluent par ajouts et compléments (comme nous proposons de le faire).
 
-**–** Ajoutez les éléments nouveaux d’un nouveau registre d’éléments par copier coller dans votre registre standard. Ou bien remplacez carrément un fichier par l’autre.
+* Ajoutez les éléments nouveaux d’un nouveau registre d’éléments par copier coller dans votre registre standard. Ou bien remplacez carrément un fichier par l’autre.

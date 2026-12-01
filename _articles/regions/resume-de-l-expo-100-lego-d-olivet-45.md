@@ -73,8 +73,8 @@ Troisième participation à l’exposition d’Olivet et une fois de plus très 
 Les échanges furent nombreux et c’est toujours un plaisir de faire partager sa passion.  
 Bref, prêt pour remettre ça...
 
-**–** [Galerie Flickr](https://flic.kr/s/aHsmapg7zj)  
-**–** [Facebook](https://www.facebook.com/House-of-bricks-369551940145834/)
+* [Galerie Flickr](https://flic.kr/s/aHsmapg7zj)
+* [Facebook](https://www.facebook.com/House-of-bricks-369551940145834/)
 
 * * *
 

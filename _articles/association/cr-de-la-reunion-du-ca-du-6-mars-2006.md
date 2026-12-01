@@ -15,49 +15,53 @@ CR de la réunion du CA du 6 Mars 2006
 ## Ordre du jour
 
 _Ordre du jour_  
-**–** Point sur le mondial de la maquette  
-**–** Point sur la rencontre estivale  
-**–** Mise en place d’un outil en ligne pour les références des pièces pour le service de commande de pièces détachées  
-**–** Mise en place d’une charte graphique  
-**–** Désinscription des adhérents n’ayant pas renouvelés  
-**–** Question de Denis : peut-il exposer ses mosaïques de BD au salon de la BD de son village (Villiers sur Orge 91) les 18 et 19 mars, au nom de FreeLUG ?  
-**–** Débriefing de l’Assemblée Générale  
-**–** Accord de principe sur la participation de FreeLUG à une exposition au Danemark les 29/30 Septembre, 1 Octobre 2006.  
-**–** Accord de principe sur la participation de FreeLUG à 2 animations au PicWic Sainte-Geneviève des Bois :
+
+* Point sur le mondial de la maquette
+* Point sur la rencontre estivale
+* Mise en place d’un outil en ligne pour les références des pièces pour le service de commande de pièces détachées
+* Mise en place d’une charte graphique
+* Désinscription des adhérents n’ayant pas renouvelés
+* Question de Denis : peut-il exposer ses mosaïques de BD au salon de la BD de son village (Villiers sur Orge 91) les 18 et 19 mars, au nom de FreeLUG ?
+* Débriefing de l’Assemblée Générale
+* Accord de principe sur la participation de FreeLUG à une exposition au Danemark les 29/30 Septembre, 1 Octobre 2006.
+* Accord de principe sur la participation de FreeLUG à 2 animations au PicWic Sainte-Geneviève des Bois :
 
 -   Atelier de construction en Août
 -   Expo thème Batman lors de la sortie des sets en Octobre.
 
-**–** Point sur l’exposition au Portugal  
-**–** Date de basculement vers le nouveau site  
-**–** Mise en place d’un article décrivant la méthode pour passer des commandes bulk  
-**–** Accord de participation au XXI Legofest organisé par Itlug le premier week end de juin.
+* Point sur l’exposition au Portugal
+* Date de basculement vers le nouveau site
+* Mise en place d’un article décrivant la méthode pour passer des commandes bulk
+* Accord de participation au XXI Legofest organisé par Itlug le premier week end de juin.
 
 _Présents(10)_  
-**–** Erik Amzallag  
-**–** Jean-Louis Bergamo  
-**–** Emmanuel Bonnard  
-**–** Pascal Breard  
-**–** Pascal Brugier  
-**–** Gaël Frazier  
-**–** Nicolas Huyard  
-**–** Philippe Label  
-**–** Yann Laurent  
-**–** Eric Letang
+
+* Erik Amzallag
+* Jean-Louis Bergamo
+* Emmanuel Bonnard
+* Pascal Breard
+* Pascal Brugier
+* Gaël Frazier
+* Nicolas Huyard
+* Philippe Label
+* Yann Laurent
+* Eric Letang
 
 _Excusé (1)_  
-**–** Didier Malon
+
+* Didier Malon
 
 _Absent (2)_  
-**–** Marc Schickelé
+
+* Marc Schickelé
 
 _Début de séance : 20h10_
 
 ## Point sur le mondial de la maquette
 
-**–** Didier a lancé l’appel pour les commandes des billets à tarif réduit pour le mondial. Les inscriptions se font de préférence sur le [Wiki](http://wiki.freelug.org/tiki-index.php?page=Mondial+de+la+Maquette+%C3%A0+Paris)
+* Didier a lancé l’appel pour les commandes des billets à tarif réduit pour le mondial. Les inscriptions se font de préférence sur le [Wiki](http://wiki.freelug.org/tiki-index.php?page=Mondial+de+la+Maquette+%C3%A0+Paris)
 
-**–** Le CA valide la prise en charge de l’achat du styrodur par l’association pour un montant de l’ordre de 50 Euro.
+* Le CA valide la prise en charge de l’achat du styrodur par l’association pour un montant de l’ordre de 50 Euro.
 
 Pour : 10
 

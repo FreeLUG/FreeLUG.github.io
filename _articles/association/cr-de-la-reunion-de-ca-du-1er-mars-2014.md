@@ -15,17 +15,18 @@ CR de la réunion de CA du 1er mars 2014
 ## Ordre du jour
 
 _Présents (11)_  
-**–** Erik AMZALLAG  
-**–** Pierre CHARLES  
-**–** Daniela DROST  
-**–** Sébastien HAMON  
-**–** Philippe LABEL  
-**–** Pierre LAURENGE  
-**–** Richard LEMEITER  
-**–** Jean Claude PETIT  
-**–** Jérôme TEISSIER  
-**–** Xavier VIALLEFONT  
-**–** Lucie VIGREUX
+
+* Erik AMZALLAG
+* Pierre CHARLES
+* Daniela DROST
+* Sébastien HAMON
+* Philippe LABEL
+* Pierre LAURENGE
+* Richard LEMEITER
+* Jean Claude PETIT
+* Jérôme TEISSIER
+* Xavier VIALLEFONT
+* Lucie VIGREUX
 
 _Ordre du jour_
 
@@ -55,18 +56,18 @@ Un bilan des rôles et postes de chacun est effectué, les affectations de chaqu
 
 Le CA de FreeLUG pour l’année 2014
 
-**–** Président : Erik AMZALLAG  
-**–** Vice présidents : Pierre CHARLES et Xavier VIALLEFONT  
-**–** Trésorier : Richard LEMEITER  
-**–** Trésorier adjoint : Philippe LABEL  
-**–** Secrétaire : Sébastien HAMON  
-**–** Secrétaire adjoint, chargé du suivi des expos : Jérôme TEISSIER  
-**–** Secrétaire adjointe, chargée de la communication : Lucie VIGREUX  
-**–** Ambassadrice LEGO, suivi des dons, relation LEGO France/Danemark : Daniela DROST  
-**–** Communication LUGs étrangers : Lucie VIGREUX et Daniela DROST  
-**–** Commandes groupées et goodies : Pierre LAURENGE et Xavier VIALLEFONT  
-**–** Suivi du matériel : Sébastien HAMON et Daniela DROST  
-**–** Inventaire de l’ensemble du matériel : Jean Claude PETIT
+* Président : Erik AMZALLAG
+* Vice présidents : Pierre CHARLES et Xavier VIALLEFONT
+* Trésorier : Richard LEMEITER
+* Trésorier adjoint : Philippe LABEL
+* Secrétaire : Sébastien HAMON
+* Secrétaire adjoint, chargé du suivi des expos : Jérôme TEISSIER
+* Secrétaire adjointe, chargée de la communication : Lucie VIGREUX
+* Ambassadrice LEGO, suivi des dons, relation LEGO France/Danemark : Daniela DROST
+* Communication LUGs étrangers : Lucie VIGREUX et Daniela DROST
+* Commandes groupées et goodies : Pierre LAURENGE et Xavier VIALLEFONT
+* Suivi du matériel : Sébastien HAMON et Daniela DROST
+* Inventaire de l’ensemble du matériel : Jean Claude PETIT
 
 Le CA est clos, la prochaine réunion est fixée au 10 Mars 2014.
 

@@ -14,14 +14,14 @@ source_url: "https://www.freelug.org/spip.php?article74"
 
 Etaient présents :
 
-**–** Pascal Brugier (président)  
-**–** Pascal Breard  
-**–** Gael Frazier (trésorier)  
-**–** Jean Louis Bergamo (secrétaire adjoint)  
-**–** Jean Baptiste Peaquin  
-**–** Marc Schickele (trésorier adjoint)  
-**–** Yann Laurent (secrétaire)  
-**–** Loys Bailly (vice-président)
+* Pascal Brugier (président)
+* Pascal Breard
+* Gael Frazier (trésorier)
+* Jean Louis Bergamo (secrétaire adjoint)
+* Jean Baptiste Peaquin
+* Marc Schickele (trésorier adjoint)
+* Yann Laurent (secrétaire)
+* Loys Bailly (vice-président)
 
 ## Préambule
 
@@ -66,7 +66,7 @@ Les adhérents ayant toujours la possibilite de donner plus que la cotisation mi
 
 Cette résolution est soumise au vote du CA dont les résultats seront connu le 4 mars.
 
-**–** Quelles dépenses ont déjà été engagées ?
+* Quelles dépenses ont déjà été engagées ?
 
 Gael nous a fais pour l’occasion de cette reunion un petit tableau récapitulant les depenses deja engagées ainsi que les dépenses previsionnelles. Ce tableau se trouve ici : [http://gael.perso.freelug.org/budget.html](http://gael.perso.freelug.org/budget.html)
 
@@ -74,9 +74,9 @@ Gael nous a fais pour l’occasion de cette reunion un petit tableau récapitula
 
 Que va-t-on proposer aux adhérents pour leur donner envie d’adhérer ?
 
-**–** offres promotionnelles ?  
-**–** va-t-on limiter les accès a certaines listes de diffusion ?  
-**–** autres ?
+* offres promotionnelles ?
+* va-t-on limiter les accès a certaines listes de diffusion ?
+* autres ?
 
 Voici les diverses idées résultant de nos discussions :
 
@@ -107,9 +107,9 @@ Nous devons décider si nous devons faire appel à des volontaires pour animer c
 
 A l’unanimité il a été décide de faire appel à des volontaires pour animer certaines parties du site de FreeLUG. ces parties sont (liste non exhaustive) :
 
-**–** La rubrique Thèmes (les thèmes de LEGO : train, mindstorms etc etc ..)  
-**–** la rubrique Régions (que nos adhérents puissent avoir leur espace et nouvelles par région)  
-**–** le recensement des sites personels de nos adhérents afin de les mettre dans la rubrique lien->perso
+* La rubrique Thèmes (les thèmes de LEGO : train, mindstorms etc etc ..)
+* la rubrique Régions (que nos adhérents puissent avoir leur espace et nouvelles par région)
+* le recensement des sites personels de nos adhérents afin de les mettre dans la rubrique lien->perso
 
 JLB se charge de rédiger un mail et de le soumettre au CA avant envoie sur la liste des adherents.
 
@@ -133,4 +133,5 @@ le résultat de ces votes sera connu le 2 mars 2003
 La séance est close a 21h00.
 
 Quelques petites remarques pour les prochaines séances :  
-**–** Marc nous dit qu’il faudrait que les RDV pour ces réunions soient envoyé plus tôt. Nous pouvons juste répondre que c’est une erreur de jeunesse et que nous étions un peu pressé par des indisponibilités de certains la semaine prochaine. Nous tacherons d’améliorer ce point la prochaine fois.
+
+* Marc nous dit qu’il faudrait que les RDV pour ces réunions soient envoyé plus tôt. Nous pouvons juste répondre que c’est une erreur de jeunesse et que nous étions un peu pressé par des indisponibilités de certains la semaine prochaine. Nous tacherons d’améliorer ce point la prochaine fois.

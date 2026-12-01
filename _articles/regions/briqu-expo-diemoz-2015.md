@@ -28,10 +28,11 @@ source_url: "https://www.freelug.org/spip.php?article2121"
 ---
 
 Et voilà, cette seconde édition est maintenant terminée. Comme en 2013, le Sou des Ecoles de Diémoz et FreeLUG ont travaillé main dans la main, et après 2 années de préparation, toute l’équipe d’organisateurs est très satisfaite du résultat :  
-**–** 10207 visiteurs  
-**–** 94 exposants et vendeurs  
-**–** plus de 100 bénévoles  
-**–** plus de 1200m² d’exposition (sans compter les espaces extérieurs et restauration)
+
+* 10207 visiteurs
+* 94 exposants et vendeurs
+* plus de 100 bénévoles
+* plus de 1200m² d’exposition (sans compter les espaces extérieurs et restauration)
 
 Bien sûr, tout ne fut pas parfait, et ce fut difficile de refuser des visiteurs le dimanche, car la foule étant telle, il n’était plus possible d’accueillir de visiteurs après 15h30 pour conserver des conditions acceptables de sécurité.
 
@@ -89,7 +90,8 @@ Montage et démontage de la LGV :
 **Un record en 20 tenons - Pierrick et Bastien**
 
 Au vue de mes heures d’arrivée et de départ je ne pouvais exposer grand chose. Je me suis donc concentré sur la réalisation de 2 4x4 pour la piste de trial truck et d’un proto pour la LGV.  
-**–** La piste de 4x4 a mis en évidence la difficulté de concevoir des véhicules efficaces sans avoir le terrain à disposition. Nous avons donc obtenue la 2ème et 3ème place (sur 3) face à un pilote émérite.
+
+* La piste de 4x4 a mis en évidence la difficulté de concevoir des véhicules efficaces sans avoir le terrain à disposition. Nous avons donc obtenue la 2ème et 3ème place (sur 3) face à un pilote émérite.
 
 [![](/media/archive/2015/4a1a51261e07e457e0d0e5f2.webp)](/media/archive/2015/original-7e15a0ae90c43043807eea5a.webp)
 
@@ -97,7 +99,7 @@ Au vue de mes heures d’arrivée et de départ je ne pouvais exposer grand chos
 
 les 2 4x4 en course
 
-**–** Pour la LGV la situation était différente. Fort d’une première expérience en juin a Fana’briques, j’ai créé un nouveau prototype minimaliste avec bissel avant amortie. Ce prototype (le Train De la Mort) a répondu à mes attentes puisque qu’aux mains d’un excellent pilote (Bastien) il a établi un nouveau record pour la discipline à 29.99km/h.
+* Pour la LGV la situation était différente. Fort d’une première expérience en juin a Fana’briques, j’ai créé un nouveau prototype minimaliste avec bissel avant amortie. Ce prototype (le Train De la Mort) a répondu à mes attentes puisque qu’aux mains d’un excellent pilote (Bastien) il a établi un nouveau record pour la discipline à 29.99km/h.
 
 [![](/media/archive/2015/039f1dda03ba98576ea33efd.webp)](/media/archive/2015/original-2e7c36d0d942e07992c58cf2.webp)
 

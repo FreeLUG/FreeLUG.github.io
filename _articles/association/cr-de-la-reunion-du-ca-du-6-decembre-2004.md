@@ -27,32 +27,34 @@ source_url: "https://www.freelug.org/spip.php?article333"
 
 ## Ordre du jour
 
-**–** Point sur le bulk v2  
-**–** Petits compte-rendus des différentes expositions du mois (Valenciennes, St-Etienne)  
-**–** Préparation AG 2005  
-**–** Relance sur les candidatures de la réunion estivale de FreeLUG en 2005 (détermination d’une date butoir pour les candidatures)  
-**–** Demande d’accord pour l’exposition en juin 2006 à Saint Cyr en Val  
-**–** Demande d’accord de principe pour entamer des démarches auprès de la FFMF pour présenter une exposition FreeLUG pendant quelques jours lors du prochain mondial de la maquette et du modèle réduit en Avril 2005  
-**–** Principe d’ouverture des pages du site de FreeLUG pour la présentation "contrôlée" de réalisations "commerciales" des adhérents  
-**–** Fabrication de tables pour les expositions  
-**–** Création d’une équipe Mindstorm FreeLUG pour le concours au Danemark
+* Point sur le bulk v2
+* Petits compte-rendus des différentes expositions du mois (Valenciennes, St-Etienne)
+* Préparation AG 2005
+* Relance sur les candidatures de la réunion estivale de FreeLUG en 2005 (détermination d’une date butoir pour les candidatures)
+* Demande d’accord pour l’exposition en juin 2006 à Saint Cyr en Val
+* Demande d’accord de principe pour entamer des démarches auprès de la FFMF pour présenter une exposition FreeLUG pendant quelques jours lors du prochain mondial de la maquette et du modèle réduit en Avril 2005
+* Principe d’ouverture des pages du site de FreeLUG pour la présentation "contrôlée" de réalisations "commerciales" des adhérents
+* Fabrication de tables pour les expositions
+* Création d’une équipe Mindstorm FreeLUG pour le concours au Danemark
 
 ## Séance
 
 Présents (8) :  
-**–** Yann Laurent  
-**–** Jean-Louis Bergamo  
-**–** Erik Amzallag  
-**–** Philippe Label  
-**–** Pascal Brugier  
-**–** Loys Bailly  
-**–** Gilles Micheletti  
-**–** Didier Malon
+
+* Yann Laurent
+* Jean-Louis Bergamo
+* Erik Amzallag
+* Philippe Label
+* Pascal Brugier
+* Loys Bailly
+* Gilles Micheletti
+* Didier Malon
 
 Absents (3) :  
-**–** Marc Schickelé  
-**–** Pascal Bréard  
-**–** Gael Frazier
+
+* Marc Schickelé
+* Pascal Bréard
+* Gael Frazier
 
 _Début de séance : 20h10_
 
@@ -79,7 +81,8 @@ Pour le moment Pascal a reçu la totalité des prix pour les séries brick, plat
 La date retenue est pour le week-end du 5 et 6 février sous la réserve de la confirmation de la location de la salle.
 
 Le principe de l’année dernière est retenu : déjeuner les samedi et dimanche, diner au restaurant pour les volontaires le samedi soir.  
-**–** Pour : 6
+
+* Pour : 6
 
 L’assemblée proprement dite se tiendra le samedi après-midi. Il y a pour le Conseil d’Administration 3 sièges à renouveler et 1 vacant.  
 Les sortants sont Yann Laurent, Gilles Micheletti et Pascal Bréard.
@@ -89,17 +92,20 @@ Les sortants sont Yann Laurent, Gilles Micheletti et Pascal Bréard.
 Jusqu’à présent, aucun dossier n’a été reçu, mais quelques propositions ont été annoncées.
 
 La date butoir pour rendre les dossiers est fixée au 28 Février.  
-**–** Pour : 6
+
+* Pour : 6
 
 Pour le mode de sélection du lieu (si plusieurs dossiers sont présentés) :  
-**–** Par vote des adhérents : 5  
-**–** Par le Conseil d’Administration : 1
+
+* Par vote des adhérents : 5
+* Par le Conseil d’Administration : 1
 
 ## Demande d’accord de participation à l’exposition à Saint Cyr en Val en juin 2006
 
 FreeLUG a reçu cette proposition par le club US Saint Cyr Maquettisme Modélisme suite à l’expostion d’Orléans.  
-**–** Pour : 5  
-**–** Abstention : 1
+
+* Pour : 5
+* Abstention : 1
 
 ## Demande d’accord de principe pour entamer des démarches auprès de la FFMF pour présenter une exposition FreeLUG...
 
@@ -107,20 +113,23 @@ FreeLUG a reçu cette proposition par le club US Saint Cyr Maquettisme Modélism
 
 Didier Malon doit obtenir plus d’informations précises sur le nombre de jours, la superficie disponible, etc...  
 L’avantage de passer par la FFMF est le fait que nous n’avons pas d’obligation de rester sur la totalité du salon.  
-**–** Pour : 7
+
+* Pour : 7
 
 ## Principe d’ouverture des pages du site de FreeLUG pour la présentation "contrôlée" de réalisations "commerciales" des adhérents
 
 Quelques demandes de publication sur le site de publicité pour la vente de créations ont été faites par des membres. Le Conseil d’Administration ne souhaitant pas que le site de FreeLUG se transforme en vitrine commerciale, mais dans sa volonté de proposer un service à ses adhérents qui souhaiteraient promouvoir leur création, il a été proposé de mettre en place un système régulé dans cette optique.  
-**–** Pour la rédaction d’une première charte : 7  
-**–** Contre : 1
+
+* Pour la rédaction d’une première charte : 7
+* Contre : 1
 
 ## Fabrication de tables pour les expositions
 
 Plusieurs questions sont soulevées : comment répondre aux questions d’organisation, de financement et de stockage ?
 
 Tout d’abord, il faut adopter un standard si possible existant.  
-**–** Adoption du standard BeLUG : 7
+
+* Adoption du standard BeLUG : 7
 
 Mais les mêmes problèmes d’organisation reviennent : difficultés de stockage ou de transport d’une exposition à une autre, le coût...
 
@@ -131,6 +140,7 @@ On peut aussi poser la question pour savoir si certains membres sont plus outill
 ## Création d’une équipe Mindstorm FreeLUG pour le concours au Danemark
 
 Voir l’article [Compétition Mindstorms à Billund](/articles/competition-mindstorms-a-billund/)  
-**–** Pour : 7
+
+* Pour : 7
 
 _Fin de séance : 21h45_

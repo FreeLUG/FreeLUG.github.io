@@ -99,8 +99,9 @@ _Erik - brickerik_
 * * *
 
 Actualité oblige, nous avons proposé aux visiteurs un stand pour bien se préparer à la future Coupe du Monde, avec :  
-**–** un [NXTBall](/articles/nxtball/) - sorte de match entre robots,  
-**–** un [stade de foot](http://guide.lugnet.com/set/3569) LEGO, personnalisé par ma fille Corentine.
+
+* un [NXTBall](/articles/nxtball/) - sorte de match entre robots,
+* un [stade de foot](http://guide.lugnet.com/set/3569) LEGO, personnalisé par ma fille Corentine.
 
 ![](/media/archive/2010/8c5ae4973f73b2431e8add5c.webp)
 
@@ -122,11 +123,14 @@ Malgré mon emploi du temps plus que chargé, j’ai décidé au dernier moment 
 ![](/media/archive/2010/e3cd648347635f4ef1c58cb8.webp)
 
 Je présentais :  
-**–** le Space Hulk,  
-**–** la Maxifig bouffon, qui as eu pas mal de succès,  
-**–** un GBB, les visiteurs sont très attirés dès qu’un Moc est en mouvement, surtout quand une minifig basketteuse lance des balles dans la fenêtre d’une maison,  
+
+* le Space Hulk,
+* la Maxifig bouffon, qui as eu pas mal de succès,
+* un GBB, les visiteurs sont très attirés dès qu’un Moc est en mouvement, surtout quand une minifig basketteuse lance des balles dans la fenêtre d’une maison,
+
 [vidéo](http://www.youtube.com/watch?v=LwswXCSiHh8)  
-**–** et ma collection de plus d’un millier de minifigs qui ne cesse de s’étoffer (Merci Erik, Dominick, Mikebato, Brigitte, Arnaud), il va encore falloir fabriquer des vitrines !
+
+* et ma collection de plus d’un millier de minifigs qui ne cesse de s’étoffer (Merci Erik, Dominick, Mikebato, Brigitte, Arnaud), il va encore falloir fabriquer des vitrines !
 
 ![](/media/archive/2010/1afcbdf0a73659d575f59d99.webp)
 
@@ -207,11 +211,12 @@ Et enfin Brigitte qui proposait un coin construction
 * * *
 
 **Galeries photos**  
-**–** [Jean-Marc](/galeries/1ca11b1af92ea044ef67321b/)  
-**–** [Ronan](/galeries/a4b2868582945d95973e2484/)  
-**–** [Erik](/galeries/fc291b9c0ad7114390c2dc46/)  
-**–** [Ghislain](/galeries/29ba94216d12c603d746c5b0/)  
-**–** [Pierre](/galeries/8029e48853d5823f693080e7/)  
-**–** [Paul](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=432574)  
-**–** [Topic sur Legopirate](http://www.legopirate.fr/forum/phpBB3/viewtopic.php?p=131638#p131638)  
-**–** [Topic sur SeTechnic](http://www.setechnic.com/Forum/topic3107.html)
+
+* [Jean-Marc](/galeries/1ca11b1af92ea044ef67321b/)
+* [Ronan](/galeries/a4b2868582945d95973e2484/)
+* [Erik](/galeries/fc291b9c0ad7114390c2dc46/)
+* [Ghislain](/galeries/29ba94216d12c603d746c5b0/)
+* [Pierre](/galeries/8029e48853d5823f693080e7/)
+* [Paul](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=432574)
+* [Topic sur Legopirate](http://www.legopirate.fr/forum/phpBB3/viewtopic.php?p=131638#p131638)
+* [Topic sur SeTechnic](http://www.setechnic.com/Forum/topic3107.html)

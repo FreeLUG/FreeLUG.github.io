@@ -52,5 +52,6 @@ En bref, sur un jour et demi (samedi après-midi et dimanche), il y a eu plus de
 Donc merci à mon père pour m’avoir proposer de participer et à Sylvain pour m’avoir accompagné. Et c’est à refaire sans aucun souci !
 
 Quelques lien sur le net :  
-**–** [https://montceau-news.com/montceau\_...](https://montceau-news.com/montceau_et_sa_region/blanzy/573490-blanzy-a-le-v-a.html?fbclid=IwAR1J4ZP3clF1I98UjQSlA_gJx6jUMGtDWMri_rUuGgKrYdHTt-CRwmb7gWg)  
-**–** [https://www.lejsl.com/edition-montc...](https://www.lejsl.com/edition-montceau/2019/10/19/le-salon-model-s-expo-presente-des-miniatures-jusqu-a-dimanche-soir?fbclid=IwAR1FShuyYXPVZ4NPwZm2h06UqG7hc_AsOtvSCghZEx5LgrpgVeK3cJbVwRk)
+
+* [https://montceau-news.com/montceau\_...](https://montceau-news.com/montceau_et_sa_region/blanzy/573490-blanzy-a-le-v-a.html?fbclid=IwAR1J4ZP3clF1I98UjQSlA_gJx6jUMGtDWMri_rUuGgKrYdHTt-CRwmb7gWg)
+* [https://www.lejsl.com/edition-montc...](https://www.lejsl.com/edition-montceau/2019/10/19/le-salon-model-s-expo-presente-des-miniatures-jusqu-a-dimanche-soir?fbclid=IwAR1FShuyYXPVZ4NPwZm2h06UqG7hc_AsOtvSCghZEx5LgrpgVeK3cJbVwRk)

@@ -15,26 +15,29 @@ CR de la réunion du CA du 4 février 2008
 ## Ordre du jour
 
 _Ordre du jour :_  
-**–** Participation à Kultima  
-**–** Participation à une exposition artisanale à Palladuc  
-**–** Point commande plaques vertes  
-**–** Préparation Assemblée Générale
+
+* Participation à Kultima
+* Participation à une exposition artisanale à Palladuc
+* Point commande plaques vertes
+* Préparation Assemblée Générale
 
 _Présents (11) :_  
-**–** Erik Amzallag  
-**–** Jean-Louis Bergamo  
-**–** Emmanuel Bonnard  
-**–** Pascal Brugier  
-**–** Gaël Frazier  
-**–** Nicolas Huyard  
-**–** Eric Létang  
-**–** Didier Malon  
-**–** Gilles Micheletti  
-**–** Marc Schickelé  
-**–** Jérôme Teissier
+
+* Erik Amzallag
+* Jean-Louis Bergamo
+* Emmanuel Bonnard
+* Pascal Brugier
+* Gaël Frazier
+* Nicolas Huyard
+* Eric Létang
+* Didier Malon
+* Gilles Micheletti
+* Marc Schickelé
+* Jérôme Teissier
 
 _Absent (1) :_  
-**–** Didier Enjary
+
+* Didier Enjary
 
 _Début de séance : 20H00_
 
@@ -57,9 +60,10 @@ La livraison est en cours.
 ## Préparation Assemblée Générale
 
 _De 20H20 à 22H00_  
-**–** revue des diapositives, ajouts des informations manquantes ;  
-**–** étude du budget 2008 ;  
-**–** questions diverses ;  
-**–** modification du règlement intérieur : le document doit être mis à jour conformément aux résolutions votées en Assemblée Générale ordinaire du 18 février 2006. De nouvelles propositions de mise à jour sont portées à l’ordre du jour de l’Assemblée Générale du 23 février 2008.
+
+* revue des diapositives, ajouts des informations manquantes ;
+* étude du budget 2008 ;
+* questions diverses ;
+* modification du règlement intérieur : le document doit être mis à jour conformément aux résolutions votées en Assemblée Générale ordinaire du 18 février 2006. De nouvelles propositions de mise à jour sont portées à l’ordre du jour de l’Assemblée Générale du 23 février 2008.
 
 _Fin de séance : 22H07_

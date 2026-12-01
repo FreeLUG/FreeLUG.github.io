@@ -17,20 +17,22 @@ CR de la réunion du CA du 07 mai 2012
 _Début de séance : 20h30_
 
 _Présents (11) :_  
-**–** Erik Amzallag  
-**–** Emmanuel Bonnard  
-**–** Pierre Charles  
-**–** Sébastien Hamon  
-**–** Daniela Drost  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Jérémy Roblin  
-**–** Jérôme Teissier  
-**–** Xavier Viallefont  
-**–** Jean-Claude Petit
+
+* Erik Amzallag
+* Emmanuel Bonnard
+* Pierre Charles
+* Sébastien Hamon
+* Daniela Drost
+* Pierre Laurenge
+* Richard Lemeiter
+* Jérémy Roblin
+* Jérôme Teissier
+* Xavier Viallefont
+* Jean-Claude Petit
 
 _Absents (1) :_  
-**–** Philippe Label
+
+* Philippe Label
 
 **Expositions :**
 
@@ -60,13 +62,13 @@ _Absents (1) :_
 
 ## Expositions validées au cours du mois d’Avril
 
-**–** Animation en mairie de Beauchamp (95) pour le mois de Mai 2012  
-**–** "Serious play", animation à Paris (75)  
-**–** Salon du jouet à Betton (35) les 17 et 18 Novembre 2012  
-**–** "Molines Model Show" à Molines (05) les 25 et 26 Aout 2012  
-**–** "Salon fantastiques Manga" à Turckheim (68) les 17 et 18 Novembre 2012  
-**–** Modélisme ferroviaire à Etampes (91) les 13 et 14 Avril 2013  
-**–** Modélisme ferroviaire à Samoens (74) les 19 et 20 Mai 2012
+* Animation en mairie de Beauchamp (95) pour le mois de Mai 2012
+* "Serious play", animation à Paris (75)
+* Salon du jouet à Betton (35) les 17 et 18 Novembre 2012
+* "Molines Model Show" à Molines (05) les 25 et 26 Aout 2012
+* "Salon fantastiques Manga" à Turckheim (68) les 17 et 18 Novembre 2012
+* Modélisme ferroviaire à Etampes (91) les 13 et 14 Avril 2013
+* Modélisme ferroviaire à Samoens (74) les 19 et 20 Mai 2012
 
 ## Bilan de Briqu’Expo Parigné-L’Évêque 2011
 
@@ -79,8 +81,9 @@ Nous sommes un peu en retard pour la préparation de l’exposition. Quelques po
 L’association Les Boutinières, co-organisatrice de BE Parigné l’Evêque a demandé des invitations gratuites.
 
 Cette requête a été acceptée après le vote des membres du CA, dont voici les résultats :  
-**–** "Oui", 9  
-**–** "Sans avis", 2
+
+* "Oui", 9
+* "Sans avis", 2
 
 ## Briqu’Expo Veneux-les-Sablons 2012
 

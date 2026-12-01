@@ -17,45 +17,50 @@ CR de la réunion du CA du 6 septembre 2010
 _Début de séance : 20h10_
 
 _Présents (9) :_  
-**–** Erik Amzallag  
-**–** Pierrick Dauny  
-**–** Daniela Drost  
-**–** Nicolas Huyard  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Jérôme Teissier  
-**–** Laurent Thevenard  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Pierrick Dauny
+* Daniela Drost
+* Nicolas Huyard
+* Pierre Laurenge
+* Richard Lemeiter
+* Jérôme Teissier
+* Laurent Thevenard
+* Xavier Viallefont
 
 _Excusés (2) :_  
-**–** Pierre Charles  
-**–** Emmanuel Bonnard
+
+* Pierre Charles
+* Emmanuel Bonnard
 
 _Ordre du jour :_
 
 -   Expositions à valider :  
-    **–** Participation de FreeLUG à Festibriques du 26 au 28 Novembre 2010.
+
+    * Participation de FreeLUG à Festibriques du 26 au 28 Novembre 2010.
+
 -   Autres points :  
-    **–** Point sur l’exposition à Parigné-l’Evêque (Jean-Claude Petit).  
-    **–** Exposition à Saint-Savin (38).  
-    **–** Exposition "maison des jeux" (Rémi Lancien).  
-    **–** Animation NXT/RCX Ludothèque Municipale de Bonneuil Sur Marne.  
-    **–** Animation à Saint-Avertin (bilan des réponses reçues).  
-    **–** Demande de prêt de nappes FreeLUG pour l’exposition Festibriques.  
-    **–** Point partenariat PicWic.  
-    **–** Concours Dark Vador.  
-    **–** Vêtements FreeLUG.  
-    **–** Vente des invendus de la commande de décembre/janvier.  
-    **–** Point sur la livraison des boîtes exclusives.  
-    **–** Commande groupée minifig.  
-    **–** Point sur la commande BJ.  
-    **–** Point sur la Commande LUGBulk 2.  
-    **–** Préparation d’un voyage à Billund.  
-    **–** Bilan REF 2010.  
-    **–** Point sur l’échange boites/vracs proposé par Jérémy.  
-    **–** Activité de FreeLUG durant l’exposition Festi’Briques.  
-    **–** Prochain thème de la carte de membre 2011.  
-    **–** Recherche de membre pour le programme Ambassadeur LEGO.
+
+    * Point sur l’exposition à Parigné-l’Evêque (Jean-Claude Petit).
+    * Exposition à Saint-Savin (38).
+    * Exposition "maison des jeux" (Rémi Lancien).
+    * Animation NXT/RCX Ludothèque Municipale de Bonneuil Sur Marne.
+    * Animation à Saint-Avertin (bilan des réponses reçues).
+    * Demande de prêt de nappes FreeLUG pour l’exposition Festibriques.
+    * Point partenariat PicWic.
+    * Concours Dark Vador.
+    * Vêtements FreeLUG.
+    * Vente des invendus de la commande de décembre/janvier.
+    * Point sur la livraison des boîtes exclusives.
+    * Commande groupée minifig.
+    * Point sur la commande BJ.
+    * Point sur la Commande LUGBulk 2.
+    * Préparation d’un voyage à Billund.
+    * Bilan REF 2010.
+    * Point sur l’échange boites/vracs proposé par Jérémy.
+    * Activité de FreeLUG durant l’exposition Festi’Briques.
+    * Prochain thème de la carte de membre 2011.
+    * Recherche de membre pour le programme Ambassadeur LEGO.
 
 ## Expositions à valider
 
@@ -71,9 +76,9 @@ Jean-Claude Petit travaille sur ce projet d’exposition qui aura lieu début ma
 
 Jean-Claude est aidé de Jean-Marc pour la préparation de cette exposition. Daniela se propose de faire le lien entre les coordinateurs et le CA.
 
-**–** devons-nous faire payer l’entrée de l’exposition ? Un droit d’entrée sera demandé aux visiteurs. Le prix sera à définir ultérieurement, en fonction du budget de l’exposition.
+* devons-nous faire payer l’entrée de l’exposition ? Un droit d’entrée sera demandé aux visiteurs. Le prix sera à définir ultérieurement, en fonction du budget de l’exposition.
 
-**–** devons-nous prendre en charge les repas des exposants ? Les petits déjeuner et les repas du midi seront pris en charge. Une contribution sera demandée pour le repas du samedi soir. Un budget prévisionnel doit être établi par les organisateurs.
+* devons-nous prendre en charge les repas des exposants ? Les petits déjeuner et les repas du midi seront pris en charge. Une contribution sera demandée pour le repas du samedi soir. Un budget prévisionnel doit être établi par les organisateurs.
 
 ## Exposition à Saint-Savin (38)
 

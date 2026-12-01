@@ -12,10 +12,10 @@ source_url: "https://www.freelug.org/spip.php?article1065"
 
 Le guerrier manta n’a qu’un but : empêcher quiconque d’approcher l’ancienne citée engloutie de l’Atlantis.
 
-**–** Référence : 8073  
-**–** Nom : Le guerrier Manta  
-**–** Nombre de pièces : 13  
-**–** Prix : 2,90 euro sur le s@h
+* Référence : 8073
+* Nom : Le guerrier Manta
+* Nombre de pièces : 13
+* Prix : 2,90 euro sur le s@h
 
 Ce set fait parti de la gamme "Impulse" donc petite boîte avec un sachet pour les pièces et la notice, pas d’autocollants non plus.
 

@@ -17,41 +17,42 @@ CR de la réunion du CA du 03 Janvier 2018
 _Début de séance : 20h42_
 
 _Présents (8) :_  
-**–** Erik Amzallag  
-**–** Pierrick Francou  
-**–** Daniela Drost  
-**–** Sébastien Hamon  
-**–** Philippe Label  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Jérôme Teissier
+
+* Erik Amzallag
+* Pierrick Francou
+* Daniela Drost
+* Sébastien Hamon
+* Philippe Label
+* Pierre Laurenge
+* Richard Lemeiter
+* Jérôme Teissier
 
 _Excusés (2) :_
 
-**–** Pierre Charles  
-**–** Yannick Vignat
+* Pierre Charles
+* Yannick Vignat
 
 _Absents (1) :_
 
-**–** Xavier Viallefont
+* Xavier Viallefont
 
 _Ordre du jour :_
 
-**–** Expositions  
-**–** Point Briqu’Events
+* Expositions
+* Point Briqu’Events
 
 -   Briqu’Convention Villeurbanne
 -   Briqu’Expo Combrailles
 -   Briqu’Expo du Nord
 -   Briqu’Expo Veneux
 
-**–** Site FreeLUG  
-**–** Point goodies 2018  
-**–** Point adhérents  
-**–** Contact LEGO France  
-**–** Projet d’expo multiLUG  
-**–** Place libre au CA  
-**–** Ateliers VoldeCoR
+* Site FreeLUG
+* Point goodies 2018
+* Point adhérents
+* Contact LEGO France
+* Projet d’expo multiLUG
+* Place libre au CA
+* Ateliers VoldeCoR
 
 ## Expositions
 
