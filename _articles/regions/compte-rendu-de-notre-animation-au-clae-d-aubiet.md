@@ -11,7 +11,7 @@ source_url: "https://www.freelug.org/spip.php?article2942"
 
 Préparation de la Briqu’Expo Aubiet des 13 et 14 avril 2019
 
-En préparation de la [Briqu’Expo Aubiet des 13 et 14 avril 2019](https://www.freelug.org/spip.php?evenement215), nous avons programmé une animation au CLAE (Centre de Loisirs Associé à l’École) d’Aubiet le mercredi 20 mars 2019.
+En préparation de la [Briqu’Expo Aubiet des 13 et 14 avril 2019](/articles/briqu-expo-aubiet-2019/), nous avons programmé une animation au CLAE (Centre de Loisirs Associé à l’École) d’Aubiet le mercredi 20 mars 2019.
 
 Notre contact est Joël, le président de l’association "Aubiet Modélisme". C’est cette association qui va gérer l’organisation matérielle de la salle pour le Briqu’Expo Aubiet.
 

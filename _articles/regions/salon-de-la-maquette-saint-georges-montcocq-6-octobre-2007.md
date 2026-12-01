@@ -27,6 +27,6 @@ Bref, ce fut une petite escapade bien ensoleillée dans une région très marqu�
 
 Merci à Brigitte et Alain de nous avoir reçus chez eux où les petites briques sont partout...
 
-[photos, par Brigitte](http://photos.freelug.org/main.php/v/EURY/eury/)
+photos, par Brigitte
 
 Jean-Marc

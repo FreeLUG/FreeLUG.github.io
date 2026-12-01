@@ -31,7 +31,7 @@ Nouvelle brique à notre déjà large ensemble de prestations réalisées un peu
 
 ## Exposer à Kidexpo
 
-Lorsque l’organisation nous a contactés (fin 2007), elle nous avait fait part des commentaires recueillis lors de [l’édition précédente](https://www.freelug.org/spip.php?breve265) qui s’était déroulée au mois de juin. Les visiteurs de 2007 avaient en effet regretté de ne pas avoir vu de "trains" et la commissaire de l’organisation, qui avait également oeuvré sur le salon de la maquette, s’est rappelé de nos précédentes interventions à la Porte de Versailles.
+Lorsque l’organisation nous a contactés (fin 2007), elle nous avait fait part des commentaires recueillis lors de l’édition précédente qui s’était déroulée au mois de juin. Les visiteurs de 2007 avaient en effet regretté de ne pas avoir vu de "trains" et la commissaire de l’organisation, qui avait également oeuvré sur le salon de la maquette, s’est rappelé de nos précédentes interventions à la Porte de Versailles.
 
 Nous avions donc convenu d’un rendez-vous sur le salon Kultima pour présenter un peu plus ce que nous pouvions faire.
 
@@ -59,7 +59,7 @@ Le plan du réseau a été conçu principalement par Richard "Charlie" Lemeiter,
 
 ![](/media/archive/2008/02dd5cf3184bbfd1aa8f897d.webp)
 
-Nous avions comme projet de tester [les grandes courbes présentées dans "Railbrick 1"](https://www.freelug.org/spip.php?breve272), mais nous avons du y renoncer faute de place suffisante. Les essais préliminaires ayant démontré que la tenue du rayon minimum indiqué dans l’article n’était pas appropriée au plan de tables et nous n’avions pas de raccordement propre pour reprendre la pose des voies pour effectuer la boucle, les grandes courbes n’étant pas vraiment appropriées pour de la double voie.
+Nous avions comme projet de tester les grandes courbes présentées dans "Railbrick 1", mais nous avons du y renoncer faute de place suffisante. Les essais préliminaires ayant démontré que la tenue du rayon minimum indiqué dans l’article n’était pas appropriée au plan de tables et nous n’avions pas de raccordement propre pour reprendre la pose des voies pour effectuer la boucle, les grandes courbes n’étant pas vraiment appropriées pour de la double voie.
 
 Sur la partie droite du module de Richard "Charlie", se trouvait le module de Jérémy "Thaaz" avec son globe terrestre et son ensemble Grande Roue + skate parc, le tout posé sur un plateau offrant un passage en tunnel pour les trains circulant sur la boucle.
 

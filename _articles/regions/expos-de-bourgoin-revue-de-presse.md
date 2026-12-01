@@ -13,4 +13,4 @@ source_url: "https://www.freelug.org/spip.php?article62"
 
 Et elle avait donc prit quelques photos, et la discution avait durée un bonne demi-heure. Finalement, c’est un bon article, et notons la presence de l’adresse web de l’association. Encore de la pub !... Bravo !
 
-Lire l’article sur [/galeries/](http://photos.freelug.org/photo.php?cat=9&num=0&expand=all)
+L’article de presse n’est plus disponible.

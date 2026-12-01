@@ -195,8 +195,8 @@ J’aimerais remercier tout l’équipe et surtout notre couple belge responsabl
 
 Voici des liens vers les galleries de nos participants :  
 
-* Khan : [http://photos.freelug.org/main.php/...](/galeries/351cf67f277ca5315cd2979e/)
-* JLB : [http://photos.freelug.org/main.php/...](/galeries/2447eee16d9712216803d98e/)
+* Khan : [Galerie photos](/galeries/351cf67f277ca5315cd2979e/)
+* JLB : [Galerie photos](/galeries/2447eee16d9712216803d98e/)
 * HJR : [http://www.brickshelf.com/cgi-bin/g...](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=102945)
 
 [^1]: Vient de la boisson préférée des hollandais, le 7UP. LEs p’tits francais ont vite deformé la chose pour hurler ZUUUUUUUUP à tout bout de champ :-)

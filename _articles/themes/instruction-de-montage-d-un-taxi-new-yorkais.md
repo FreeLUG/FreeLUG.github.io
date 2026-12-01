@@ -10,7 +10,7 @@ source_id: 151
 source_url: "https://www.freelug.org/spip.php?article151"
 ---
 
-Voici les instructions de montage d’un modèle crée par Chimère sur la base du [New-York cab de Obi](http://photos.freelug.org/photo.php?cat=26&num=1&expand=all)
+Voici les instructions de montage d’un modèle crée par Chimère sur la base du New-York cab de Obi
 
 Je vous laisse découvrir de petites modifications de ce modèle rallongé par rapport au modèle de Obi.
 

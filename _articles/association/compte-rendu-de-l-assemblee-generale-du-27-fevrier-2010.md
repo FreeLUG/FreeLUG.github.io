@@ -17,7 +17,7 @@ source_url: "https://www.freelug.org/spip.php?article1092"
 
 Compte-rendu de l’Assemblée Générale du 27 février 2010
 
-La présentation dans sa version corrigée faite pendant l’Assemblée Générale est disponible dans la galerie FreeLUG : [http://photos.freelug.org/main.php/...](/galeries/3aa15e7a63ec9b72050b70a2/)
+La présentation dans sa version corrigée faite pendant l’Assemblée Générale est disponible dans la galerie FreeLUG : [Galerie photos](/galeries/3aa15e7a63ec9b72050b70a2/)
 
 ## Ordre du jour
 

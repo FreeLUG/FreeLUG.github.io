@@ -283,6 +283,6 @@ Un article à venir pour un peu plus de détails sur l’avant-première car cel
 
 GILLES :
 
-DEAUVILLE :[http://photos.freelug.org/main.php/...](/galeries/24ebbfc0e182717cafefca53/)
+DEAUVILLE :[Galerie photos](/galeries/24ebbfc0e182717cafefca53/)
 
-PARIS :[http://photos.freelug.org/main.php/...](/galeries/965027cea6613b18a50c5227/)
+PARIS :[Galerie photos](/galeries/965027cea6613b18a50c5227/)

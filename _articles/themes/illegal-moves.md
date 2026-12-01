@@ -38,7 +38,7 @@ Variante :
 
 Exemples :  
 
-* [Les containers](http://photos.freelug.org/picture.php?cat=42&image_id=2387&expand=all)
+* Les containers
 * [Des torses de minifigs](http://www.brickshelf.com/cgi-bin/gallery.cgi?m=Kaminoan)
 
 ## 2) La mise en peinture.
@@ -65,7 +65,7 @@ Les employés de la société LEGO® utilisent un petit marteau et un burin lors
 Exemples :  
 
 * Les aiguillages 9V
-* [Les modèles LEGO®](http://photos.freelug.org/category.php?cat=22&expand=all)
+* Les modèles LEGO®
 
 ![](/media/archive/2004/549ea1cf7e1537b6734d827d.webp)
 

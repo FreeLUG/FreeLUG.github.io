@@ -32,7 +32,7 @@ Pour la propulsion nous avons un réacteur arrière, deux propulseurs orientable
 
 [![](/media/archive/2016/1a4c2edd6995c7ce079243ed.webp)](/media/archive/2016/original-835f909469c737d0423d729a.webp)
 
-Sur ma base pirate, ils servent à protéger la base uniquement, alors que d’autres peuvent aussi servir à escorter le "[Bluhacker](/galeries/fd03028c10a9e13c464a41c7/)", comme les "[Renard noir](/galeries/48e91186fd5567a09b53516d/)" ou les "[Gourmandos](http://photos.freelug.org/main.php/v/JAC/MOC/Vaisseaux/pirate/Gourmando/)".
+Sur ma base pirate, ils servent à protéger la base uniquement, alors que d’autres peuvent aussi servir à escorter le "[Bluhacker](/galeries/fd03028c10a9e13c464a41c7/)", comme les "[Renard noir](/galeries/48e91186fd5567a09b53516d/)" ou les "Gourmandos".
 
 J’ai voulu faire une flotte suffisamment persuasive, mais j’ai pu construire seulement 2 vaisseaux. A croire qu’ils soient efficaces.
 

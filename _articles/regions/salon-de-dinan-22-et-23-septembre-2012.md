@@ -76,4 +76,4 @@ _Brigitte et Alain_
 
 * [Photos de Jean-Marc](/galeries/9e111aad5a5044c1261f577c/)
 * [Photos de JUL](/galeries/fb8408565fb82a7d62570b89/)
-* [Photos de Brigitte](http://photos.freelug.org/main.php/v/EURY/exposition/)
+* Photos de Brigitte

@@ -15,7 +15,7 @@ source_url: "https://www.freelug.org/spip.php?article2461"
 
 **Salon International Emmaus**
 
-Nous avions annoncé le [Salon International Emmaüs du Dimanche 5 Juin 2016](http://freelug.org/spip.php?page=evenement&id_article=2345). Le tri de pièces organisé ce jour avec Emmaüs dans la région Lyonnaise est l’occasion de revenir sur cet événement en photos.
+Nous avions annoncé le [Salon International Emmaüs du Dimanche 5 Juin 2016](/articles/salon-international-emmaus-2016-paris/). Le tri de pièces organisé ce jour avec Emmaüs dans la région Lyonnaise est l’occasion de revenir sur cet événement en photos.
 
 Suite au partenariat mis en place dans le cadre de la Briqu’Expo Diemoz entre la communauté Emmaüs de Bourgoin Jallieu, FreeLUG et le Sou des Ecoles de Diémoz, un membre de FreeLUG et un membre du Sou des Ecoles ont été invités à se joindre aux autres bénévoles pour ce grand Salon !
 

@@ -70,7 +70,7 @@ Le thème défini est StarWars et l’animation aura lieu le 21 Mai, qui corresp
 
 La soirée s’est trés bien passée. Les membres sur place ont pu discuter avec des représentants de LEGO France.
 
-Des photos sont disponibles sur [la galerie du site](http://photos.freelug.org/SWTRU).
+Les photos de la galerie ne sont plus disponibles.
 
 Un article sera fait pour faire un compte-rendu complet de cette exposition.
 

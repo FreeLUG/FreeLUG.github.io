@@ -30,7 +30,7 @@ La liste ci-dessous présente les modèles avec un lien vers une galerie de phot
 
   
 * Auteur : Philippe Label (fr)
-* Galerie : [http://photos.freelug.org/main.php/...](/galeries/773ab6e039c514a2154e58a8/)
+* Galerie : [Galerie photos](/galeries/773ab6e039c514a2154e58a8/)
 
 **BB7200**
 
@@ -67,7 +67,7 @@ La liste ci-dessous présente les modèles avec un lien vers une galerie de phot
 
   
 * Auteur : Philippe Label (fr)
-* Galerie : [http://photos.freelug.org/main.php/...](/galeries/d3e0e2f90ef7aa2d6ad2b837/)
+* Galerie : [Galerie photos](/galeries/d3e0e2f90ef7aa2d6ad2b837/)
 
 **BB9200 Capitole**
 
@@ -92,7 +92,7 @@ La liste ci-dessous présente les modèles avec un lien vers une galerie de phot
 
   
 * Auteur : Erik Amzallag (fr)
-* Galerie : [http://photos.freelug.org/main.php/...](/galeries/532af7eb8ffc1656f6f3b1c7/)
+* Galerie : [Galerie photos](/galeries/532af7eb8ffc1656f6f3b1c7/)
 
 **BB 26000 Sybic**
 
@@ -188,7 +188,7 @@ La liste ci-dessous présente les modèles avec un lien vers une galerie de phot
   
 * Auteur : Erik Amzallag (fr)
 * Galerie : [http://www.brickshelf.com/cgi-bin/g...](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=229986)
-* Galerie : [http://photos.freelug.org/main.php/...](/galeries/9a44ea741e1649ad7ca23e04/)
+* Galerie : [Galerie photos](/galeries/9a44ea741e1649ad7ca23e04/)
 
 **Z20500**
 
@@ -224,7 +224,7 @@ La liste ci-dessous présente les modèles avec un lien vers une galerie de phot
 
   
 * Auteur : Philippe Label (fr)
-* Galerie : [http://photos.freelug.org/main.php/...](/galeries/413a3dcb2716c2d014329053/)
+* Galerie : [Galerie photos](/galeries/413a3dcb2716c2d014329053/)
 
 **BB63000 Arzens**
 
@@ -266,7 +266,7 @@ La liste ci-dessous présente les modèles avec un lien vers une galerie de phot
 
   
 * Auteur : Philippe Label (fr)
-* Galerie : [http://photos.freelug.org/main.php/...](/galeries/ebff13686b7f8f76fc15578b/)
+* Galerie : [Galerie photos](/galeries/ebff13686b7f8f76fc15578b/)
 
 **CC72000**
 
@@ -303,7 +303,7 @@ La liste ci-dessous présente les modèles avec un lien vers une galerie de phot
 
   
 * Auteur : Richard Lemeiter
-* Galerie : [http://photos.freelug.org/main.php/...](/galeries/a1d116e8581eb25c2e21c9b3/)
+* Galerie : [Galerie photos](/galeries/a1d116e8581eb25c2e21c9b3/)
 
 ## Locotracteurs, draisine et autres matériels moteurs
 
@@ -348,7 +348,7 @@ La liste ci-dessous présente les modèles avec un lien vers une galerie de phot
 
   
 * Auteur : Philippe Label (fr)
-* Galerie : [http://photos.freelug.org/main.php/...](/galeries/1e88604d4073a43ce97c8ded/)
+* Galerie : [Galerie photos](/galeries/1e88604d4073a43ce97c8ded/)
 * Notice : [http://www.brickshelf.com/cgi-bin/g...](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=155125)
 
 **Réfrigéré STEF**
@@ -373,7 +373,7 @@ La liste ci-dessous présente les modèles avec un lien vers une galerie de phot
 
   
 * Auteur : Erik Amzallag (fr)
-* Galerie : [http://photos.freelug.org/main.php/...](/galeries/a994ab519785bb6a4728c9e5/)
+* Galerie : [Galerie photos](/galeries/a994ab519785bb6a4728c9e5/)
 
 **Porte conteneur DHL**
 
@@ -399,7 +399,7 @@ La liste ci-dessous présente les modèles avec un lien vers une galerie de phot
 
   
 * Auteur : Erik Amzallag (fr)
-* Galerie : [http://photos.freelug.org/main.php/...](/galeries/8b13cc9bee48bb8ef98b1841/)
+* Galerie : [Galerie photos](/galeries/8b13cc9bee48bb8ef98b1841/)
 
 **RIO/RIB Transilien**
 

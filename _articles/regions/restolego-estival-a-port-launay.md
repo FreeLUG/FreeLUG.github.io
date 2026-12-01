@@ -45,7 +45,7 @@ Port-Launay, un joli coin et nous avons eu un très bon accueil de la part des r
 
 Merci aux initiateurs de cette rencontre estivale.
 
-_[Alain et Brigitte](http://photos.freelug.org/main.php/v/EURY/TROMBI/)_
+_Alain et Brigitte_
 
 * * *
 

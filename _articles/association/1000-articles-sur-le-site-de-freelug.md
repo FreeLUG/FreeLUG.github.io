@@ -30,7 +30,7 @@ De LEGO, évidemment :) et le sujet est vaste :
 -   des [revues de sets sur tous les thèmes](/themes/) puisque nous sommes avant tout des acheteurs de briques ;
 -   des [créations](/themes/moc/) puisque les briques LEGO invitent à inventer toutes sortes de créations ;
 -   les [résumés de nos expositions, rencontres et autres évènements](/regions/), qui reflètent la vie de l’association ;
--   les [évènements à venir](https://freelug.org/manifestations.php3) ;
+-   les évènements à venir ;
 -   de traductions - aussi bien en thème qu’en version (depuis et vers le français) ;
 -   de [sujets divers et variés](/association/divers/) ;
 -   et de très nombreuses autres contributions dont voici quelques exemples :
@@ -61,7 +61,7 @@ _Articles les plus consultés, dans l’ordre décroissant :_
 * [Erreurs Notices de montage Visorak BIONICLE](/articles/erreurs-notices-de-montage-visorak-bionicle/) (et oui, Bionicle en premier ! )
 * [Montage commenté du nouveau Faucon Millenium (4504)](/articles/montage-commente-du-nouveau-faucon-millenium-4504/)
 * [Maxi Toys Brétigny (91) - Partenaire FreeLUG](/articles/maxi-toys-bretigny-91-partenaire-freelug/)
-* [Set 8455 : Le tractopelle](https://freelug.org/spip.php?article139)
+* [Set 8455 : Le tractopelle](/articles/set-8455-le-tractopelle/)
 * [Nous contacter](/articles/nous-contacter/)
 * [Où puis-je me procurer des instructions de montage LEGO® officiels ?](/articles/ou-puis-je-me-procurer-des-instructions-de-montage-lego-officiels/)
 * [Les vaisseaux SW en LEGO®](/articles/les-vaisseaux-sw-en-lego/)

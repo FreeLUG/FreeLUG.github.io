@@ -80,7 +80,7 @@ Du coup, étant donné le volume atteint par cette commande, nos règles d’acc
 
 **Galeries photos :**  
 
-* [http://photos.freelug.org/main.php/...](/galeries/43c57184a0d9b2ac3a6b9769/)
+* [Galerie photos](/galeries/43c57184a0d9b2ac3a6b9769/)
 
 **Précédents bulk**  
 

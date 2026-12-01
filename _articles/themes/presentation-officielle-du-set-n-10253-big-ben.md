@@ -60,4 +60,4 @@ Présentation officielle du set n°10253 Big Ben
 [![](/media/archive/2016/9fb926f4d2b5c15e4df92989.webp)](/media/archive/2016/original-000f02322a4b6ad3cfe4c20c.webp)
 
 lien vers la galerie contenant toutes les images :  
-[http://photos.freelug.org/main.php/v/Pierre\_13/10253/](/galeries/20e1df5047705e22748e8b13/)
+[Galerie photos](/galeries/20e1df5047705e22748e8b13/)

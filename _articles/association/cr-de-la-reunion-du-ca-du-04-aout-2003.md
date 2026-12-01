@@ -20,7 +20,7 @@ source_url: "https://www.freelug.org/spip.php?article134"
 * Point sur la rédaction d’un réglement intérieur
 * Conditions de vente et prix pour le nouveau lot de Boite MAERSK
 * Réalisation des T shirt et POLO.
-* Point sur la [lettre automatique](http://www.freelug.org/newsletter.php3?date=2003-07)
+* Point sur la lettre automatique
 * Point sur l’assurance
 * Quelqu’un a-t-il fait parvenir aux autorités compétentes, les PV de la dernière AG, le liste des membres du nouveau CA etc etc ?
 * Commande du livre Officiel sur la gestion des asso.

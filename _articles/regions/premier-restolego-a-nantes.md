@@ -29,4 +29,4 @@ En conclusion, les participants ont exprimé le désir de se retrouver ultérieu
 
 Jean-Marc coordinateur régional du grand ouest
 
-[Photos de Brigitte](http://photos.freelug.org/main.php/v/EURY/NANTES/)
+Photos de Brigitte

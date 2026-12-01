@@ -37,7 +37,7 @@ baptiste denaeyer (nanobapt, pas member)
 Yann Laurent (yl32)  
 Jean-Baptiste Péaquin(jibouille)
 
-Les diapositives se trouvent sur [http://photos.FreeLUG.org/diapo.php?cat=24&num=3&expand=all](http://photos.freelug.org/diapo.php?cat=24&num=3&expand=all)
+Les diapositives ne sont plus disponibles.
 
 **Allocution du président**
 
@@ -122,7 +122,7 @@ il fait le parallèle avec les élections de député qui prennent les décision
 
 * diapositive 17
 
-le LOGO (cf [http://photos.freelug.org/diapo.php?cat=4&expand=all](http://photos.freelug.org/diapo.php?cat=4&expand=all) )  
+le LOGO<br>
 remerciement pour le logo a Eric Druon (Baronsat)  
 Pascal précise qu’il reste encore du travail pour faire des bandeaux et un logo pour le sites adhérents "membre de FreeLUG"  
 Pascal rappelle que si quelqu’un met le logo "membre de FreeLUG" sur son site, celui s’engage a respecte la charte de fair-play de LEGO (traduite du le site de FreeLUG) merci a ces traducteurs  

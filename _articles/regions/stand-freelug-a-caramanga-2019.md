@@ -79,6 +79,6 @@ Le géant de fer
 
 Le géant de fer
 
-Venez nous retrouver lors de la [Briqu’Expo Aubiet 2019](https://www.freelug.org/spip.php?evenement215) les 13 et 14 Avril !
+Venez nous retrouver lors de la [Briqu’Expo Aubiet 2019](/articles/briqu-expo-aubiet-2019/) les 13 et 14 Avril !
 
 Voir en ligne : [Salon Caramanga](https://www.facebook.com/saloncaramanga/)

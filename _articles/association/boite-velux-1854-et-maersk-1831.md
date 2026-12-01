@@ -21,13 +21,13 @@ Il est indispensable d’être membre de FreeLUG et d’être à jour de cotisat
 
 Joyeux Montage
 
-[![](/media/archive/2003/42ac0d030f42a03c15c04c26.webp)](http://photos.freelug.org/photo.php?cat=14&num=2&expand=all)
+[![](/media/archive/2003/42ac0d030f42a03c15c04c26.webp)](/media/archive/2003/42ac0d030f42a03c15c04c26.webp)
 
 **Les camions MAERSK**
 
 Le grand carton de camions MAERSK (1831)
 
-[![](/media/archive/2003/d74a18391e05db796395a553.webp)](http://photos.freelug.org/photo.php?cat=18&num=0&expand=all)
+[![](/media/archive/2003/d74a18391e05db796395a553.webp)](/media/archive/2003/d74a18391e05db796395a553.webp)
 
 **Les Maisons VELUX**
 

@@ -97,4 +97,4 @@ Une belle vue pour le plaisir !
 Une très belle voiture au final, profilée et qui reproduit au mieux la version réelle. A part quelques détails dû au fait que ce sont des briques LEGO, c’est plaisant à admirer. Je vais encore me plaindre pour les roues en un seul bloc et pas assez larges à mon gout. C’est dommage.
 
 Toutes les photos dans ma galerie :  
-[https://photos.freelug.org/index.ph...](/galeries/85be8dac4fd8b5f2422b831c/)
+[Galerie photos](/galeries/85be8dac4fd8b5f2422b831c/)

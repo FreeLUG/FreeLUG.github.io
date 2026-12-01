@@ -124,6 +124,7 @@ content:
     label: Articles — Association
     type: collection
     path: _articles/association
+    large: true
     format: yaml-frontmatter
     filename: "{primary}.md"
     view:
@@ -191,6 +192,7 @@ content:
     label: Articles — Régions
     type: collection
     path: _articles/regions
+    large: true
     format: yaml-frontmatter
     filename: "{primary}.md"
     view:
@@ -258,6 +260,7 @@ content:
     label: Articles — Thèmes
     type: collection
     path: _articles/themes
+    large: true
     exclude: [".gitkeep"]
     format: yaml-frontmatter
     filename: "{primary}.md"

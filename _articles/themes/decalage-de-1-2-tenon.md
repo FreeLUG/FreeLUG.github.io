@@ -5,15 +5,14 @@ section: "/themes/technic/"
 published_at: "2004-06-14T13:43:52Z"
 authors: [ "Richard OLIVERO" ]
 description: "Vous connaissez tous le travail de Reinhard \"Ben\" Beneke ou vous
-  devriez le connaître en bon membre de FreeLUG que vous êtes. (Voir la brève
-  www.freelug.org/breve.php3 ?id_breve=92 )."
+  devriez le connaître en bon membre de FreeLUG que vous êtes."
 source_id: 270
 source_url: "https://www.freelug.org/spip.php?article270"
 ---
 
 ## Le réglage par ½ stud.
 
-Vous connaissez tous le travail de **Reinhard** "Ben" **Beneke** ou vous devriez le connaître en bon membre de FreeLUG que vous êtes. (Voir la brève [www.freelug.org/breve.php3 ?id\_breve=92](http://www.freelug.org/breve.php3?id_breve=92) ).
+Vous connaissez tous le travail de **Reinhard** "Ben" **Beneke** ou vous devriez le connaître en bon membre de FreeLUG que vous êtes.
 
 Personnellement je ne le connaissais pas et c’est grâce à Didier Enjary que j’ai fait connaissance avec ce remarquable travail sur la possibilité du 1/2 tenon.
 

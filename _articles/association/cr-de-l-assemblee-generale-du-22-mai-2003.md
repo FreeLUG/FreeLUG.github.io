@@ -46,7 +46,7 @@ Les minutes de l’AG sont disponibles sur le site FreeLUG : [Minutes de l’AG
 ## Compte Rendu de l’AG
 
 L’assemblée générale commence par une allocution du président provisoire, Pascal BRUGIER, qui remercie tous les participants.  
-Une présentation sous forme de diapositives PowerPoint sert de support à la présentation du président provisoire, visible à l’adresse suivante : [http://photos.freelug.org/photo.php?cat=24&num=20&expand=all](http://photos.freelug.org/photo.php?cat=24&num=20&expand=all)
+Une présentation sous forme de diapositives PowerPoint sert de support à la présentation du président provisoire.
 
 ## Election des membres du CA
 
@@ -149,7 +149,7 @@ La question des membres gratuits sera rediscutée par le CA lors de prochaines r
 * Choix du Logo de l’association
 
 Le logo a été choisi par vote par les membres temporaires du CA.  
-FreeLUG tient tout particulièrement à remercier Eric Druon pour sa contribution majeur dans la création du [logo](http://photos.freelug.org/diapo.php?cat=4&expand=all).
+FreeLUG tient tout particulièrement à remercier Eric Druon pour sa contribution majeur dans la création du logo.
 
 ![](/media/archive/2003/99d70511ca6f5fb078068717.webp)
 
@@ -303,15 +303,15 @@ Le rapport moral est approuvé à l’unanimité. cf le [Resultat du vote](http:
 
 ## Rapport financier
 
-* [Base de calcul](http://photos.freelug.org/photo.php?num=28&cat=24&expand=all)
-* [Produits](http://photos.freelug.org/photo.php?num=29&cat=24&expand=all)
-* [Charges](http://photos.freelug.org/photo.php?num=30&cat=24&expand=all)
-* [Résultats](http://photos.freelug.org/photo.php?num=31&cat=24&expand=all)
-* [Actif](http://photos.freelug.org/photo.php?num=32&cat=24&expand=all)
+* Base de calcul
+* Produits
+* Charges
+* Résultats
+* Actif
 
 Les charges prévues sont actuellement inférieures ce que nous avons déjà en caisse. I.e., le budget est déjà valable même si nous n’atteignons pas 50 adhérents
 
-* [passif](http://photos.freelug.org/photo.php?num=33&cat=24&expand=all)
+* passif
 
 La notion de membre fondateur a été évoquée et devra être discuté au sein du CA.
 

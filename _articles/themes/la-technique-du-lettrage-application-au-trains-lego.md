@@ -311,6 +311,6 @@ N’hésitez pas à répondre à cet article si vous souhaitez faire partager un
 
 [^2-10]: message sur les forums de discussion
 
-[^2-11]: Larry Pieniazek, [citation d’un post LUGNET](https://www.freelug.org/%22http://news.lugnet.com/space/?n=36413), Octobre 2004
+[^2-11]: Larry Pieniazek, [citation d’un post LUGNET](https://news.lugnet.com/space/?n=36413), Octobre 2004
 
 [^2-12]: allemand, américain, anglais, australien, canadien, estonien, néerlandais et japonais !! La passion pour les trains LEGO est vraiment universellement partagée

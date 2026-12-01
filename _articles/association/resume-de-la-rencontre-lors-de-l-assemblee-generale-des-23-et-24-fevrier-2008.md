@@ -118,7 +118,7 @@ Merci à tous pour ce week-end et rendez-vous en juin pour Fana’briques !
 
 Galerie de photos :  
 
-* [FreeLUG](http://photos.freelug.org/main.php/v/FreeLUG/Evennements/AG_2008/)
+* FreeLUG
 * [Photos de LeGnome](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=304020)
 * [Photos de Daniela et Sylvain](http://gallery2.freelug.org/main.php/v/Daniela+et+Sylv1/2008-AG/)
 * [Photos de Gilles](http://gallery2.freelug.org/main.php/v/gmifr/AG+2008/)
