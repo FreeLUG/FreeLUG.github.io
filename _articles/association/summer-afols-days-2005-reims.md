@@ -1,7 +1,7 @@
 ---
 title: "Summer AFOLs’ Days 2005 : Reims"
 permalink: "/articles/summer-afols-days-2005-reims/"
-section: "/association/reunions-evenements/"
+section: "/association/histoire/rencontres/"
 published_at: "2005-12-23T09:34:18Z"
 authors: [ "Jean-Louis \"JLB\" Bergamo" ]
 description: "La troisième édition des Rencontres Estivales FreeLUG (Summer

@@ -1,7 +1,7 @@
 ---
 title: "Bric’mania 2004 : l’AFOL rencontre :-)"
 permalink: "/articles/bric-mania-2004-l-afol-rencontre/"
-section: "/association/reunions-evenements/"
+section: "/association/histoire/rencontres/"
 published_at: "2004-07-31T08:35:27Z"
 authors:
   [

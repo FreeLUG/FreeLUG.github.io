@@ -2,7 +2,7 @@
 title: "Article sur la compagnie Lego paru dans la revue \"Challenges\" d’Avril 2003"
 permalink: "/articles/article-sur-la-compagnie-lego-paru-dans-la-revue-challeng\
   es-d-avril-2003/"
-section: "/association/divers/"
+section: "/association/histoire/"
 published_at: "2003-04-24T09:21:18Z"
 authors: [ "Didier MALON" ]
 description: "Dans la continuité du reportage réalisé par M6 sur le combat entre

@@ -2,7 +2,7 @@
 title: "6e Salon International de la Maquette et du Modele Réduit de St Etienne"
 permalink: "/articles/6e-salon-international-de-la-maquette-et-du-modele-reduit\
   -de-st-etienne/"
-section: "/association/reunions-evenements/"
+section: "/association/histoire/rencontres/"
 published_at: "2004-11-26T15:01:07Z"
 authors: []
 description: "Cette manifestation se déroule donc ce week end, les 27 et 28

@@ -1,7 +1,7 @@
 ---
 title: "Spéciale 10 ans - rétrospective : 2003"
 permalink: "/articles/speciale-10-ans-retrospective-2003/"
-section: "/association/divers/"
+section: "/association/histoire/"
 published_at: "2013-02-18T07:29:08Z"
 authors: [ "Erik \"brickerik\" Amzallag" ]
 description: "2003, première année de l’association, et déjà active !"

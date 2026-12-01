@@ -9,7 +9,7 @@ authors: []
 description: "Par récépissé de déclaration de création de l’Association n°
   0913013156, FreeLUG est officiellement née le 18 Fevrier 2003. Remercions
   Pascal Brugier pour tous ses efforts auprès de la préfecture. Viv"
-section: "/association/"
+section: "/association/histoire/"
 ---
 
 Par récépissé de déclaration de création de l’Association n°   

@@ -1,7 +1,7 @@
 ---
 title: "Activités durant le week-end de l’AG"
 permalink: "/articles/activites-durant-le-week-end-de-l-ag/"
-section: "/association/reunions-evenements/"
+section: "/association/histoire/rencontres/"
 published_at: "2010-02-20T09:05:43Z"
 authors: [ "Erik \"brickerik\" Amzallag", "Pierrick DAUNY" ]
 description: "Un week-end bien chargé nous attend. Pour que tout le monde s’y

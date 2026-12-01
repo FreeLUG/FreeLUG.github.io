@@ -1,7 +1,7 @@
 ---
 title: "Un groupe FreeLUG Flickr"
 permalink: "/articles/un-groupe-freelug-flickr/"
-section: "/association/les-outils-informatiques/"
+section: "/association/divers/"
 published_at: "2026-11-29T12:53:57Z"
 authors: [ "Laurent Ellerbach" ]
 description: "Retour sur l’annonce de la création d’un groupe FreeLUG sur Flickr en 2011."

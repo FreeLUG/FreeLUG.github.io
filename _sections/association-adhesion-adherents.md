@@ -1,14 +1,12 @@
 ---
 layout: "section"
-title: "Adhérents"
+title: "Portraits et témoignages d’adhérents"
 source_id: 64
 image: /media/section-icons/users.svg
 permalink: "/association/adhesion/adherents/"
 source_url: "https://freelug.org/spip.php?rubrique64"
-description: "Rubrique dédiée aux adhérents de FreeLUG. Ils peuvent y faire une
-  petite page personnelle où ils se présentent et présentent leur intérêt pour
-  la petite brique."
-parent: "/association/"
+description: "Des adhérents racontent leur parcours et leur passion pour les briques LEGO."
+parent: "/association/decouvrir/"
 ---
 
-Rubrique dédiée aux adhérents de FreeLUG. Ils peuvent y faire une petite page personnelle où ils se présentent et présentent leur intérêt pour la petite brique.
+Des adhérents racontent leur parcours, leurs créations et leur passion pour les briques LEGO. Ces portraits et témoignages reflètent leur situation à la date de publication ; ils ne constituent pas un annuaire à jour des membres.

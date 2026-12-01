@@ -1,7 +1,7 @@
 ---
 title: "Le concours du puits."
 permalink: "/articles/le-concours-du-puits/"
-section: "/association/reunions-evenements/"
+section: "/association/concours-et-challenges/"
 published_at: "2006-01-09T15:22:13Z"
 authors: [ "Jean-Louis \"JLB\" Bergamo", "Philo", "Richard OLIVERO" ]
 description: "Le but est d’aller chercher un objet placé au fond d’un puits,

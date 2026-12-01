@@ -9,7 +9,7 @@ authors: [ "Eric \"f1tvf\" Létang" ]
 description: "Voiçi un petit aperçu des activités possible qui pourront être
   élaborées au sein de l’association FreeLUG. Cette liste n’est pas exhaustive
   et pourra évoluer en fonction de la contribution de chacun !"
-section: "/association/"
+section: "/association/histoire/"
 ---
 
 Voiçi un petit aperçu des activités possible qui pourront être élaborées au sein de l’association FreeLUG.  

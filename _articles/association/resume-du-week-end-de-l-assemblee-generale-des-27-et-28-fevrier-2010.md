@@ -2,7 +2,7 @@
 title: "Résumé du week-end de l’Assemblée Générale des 27 et 28 février 2010"
 permalink: "/articles/resume-du-week-end-de-l-assemblee-generale-des-27-et-28-f\
   evrier-2010/"
-section: "/association/reunions-evenements/"
+section: "/association/histoire/rencontres/"
 published_at: "2010-05-25T07:26:16Z"
 authors:
   [

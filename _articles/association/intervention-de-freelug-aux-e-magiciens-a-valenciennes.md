@@ -1,7 +1,7 @@
 ---
 title: "Intervention de FreeLUG aux e-magiciens à Valenciennes"
 permalink: "/articles/intervention-de-freelug-aux-e-magiciens-a-valenciennes/"
-section: "/association/reunions-evenements/"
+section: "/association/histoire/rencontres/"
 published_at: "2004-12-30T11:41:31Z"
 authors: [ "Jean-Louis \"JLB\" Bergamo", "Richard OLIVERO" ]
 description: "Après avoir récupéré Chris à la gare, nous avons filé vers

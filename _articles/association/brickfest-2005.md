@@ -1,7 +1,7 @@
 ---
 title: "BrickFest 2005"
 permalink: "/articles/brickfest-2005/"
-section: "/association/reunions-evenements/"
+section: "/association/histoire/rencontres/"
 published_at: "2005-11-08T16:41:29Z"
 authors: [ "Didier ENJARY", "Jean-Louis \"JLB\" Bergamo", "Nicolas HUYARD" ]
 description: "Trois membres français de FreeLUG se sont rendus cet été aux

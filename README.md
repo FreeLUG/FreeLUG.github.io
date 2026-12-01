@@ -90,6 +90,18 @@ Dans **Rubriques**, ajouter un titre, une adresse unique terminée par `/`
 Seules les rubriques principales n’ont pas de parent. Ne jamais choisir la
 rubrique elle-même ou l’un de ses descendants comme parent.
 
+La rubrique Association distingue cinq parcours : découvrir et rejoindre
+FreeLUG, participer aux activités, comprendre le fonctionnement de
+l’association, trouver de l’aide pour contribuer et consulter l’histoire.
+Les conseils de construction et les questions générales sur les LEGO sont
+regroupés sous Thèmes > Ressources LEGO. Les rubriques historiques conservent
+leur adresse même si leur titre ou leur parent change : l’arborescence est
+définie par `parent`, pas par les segments de l’URL. Un reclassement ne change
+ni le titre, ni le permalien, ni la date, ni les crédits d’un article.
+Lors d’un passage entre Association, Régions et Thèmes, déplacer également
+le fichier vers la collection correspondante et les sélections des profils
+d’auteurs vers le champ correspondant, en conservant les permaliens sélectionnés.
+
 Le champ facultatif **Vignette de la rubrique** permet de choisir une image
 locale dans la médiathèque. Elle apparaît dans l’en-tête de la rubrique, sa
 carte **Les rubriques** et les cartes de navigation de l’accueil, sans recadrage

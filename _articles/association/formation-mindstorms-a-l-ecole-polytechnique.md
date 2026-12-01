@@ -1,7 +1,7 @@
 ---
 title: "Formation Mindstorms à l’ecole Polytechnique"
 permalink: "/articles/formation-mindstorms-a-l-ecole-polytechnique/"
-section: "/association/reunions-evenements/"
+section: "/association/histoire/rencontres/"
 published_at: "2004-04-04T13:38:54Z"
 authors: [ "Jean-Louis \"JLB\" Bergamo", "Philo" ]
 description: "Sous le couvert d’une rencontre européenne sur l’exploration de la

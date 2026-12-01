@@ -8,7 +8,7 @@ published_at: "2026-11-29T11:56:16Z"
 authors: [ "Erik \"brickerik\" Amzallag", "Jean-Louis \"JLB\" Bergamo", "Laurent Ellerbach" ]
 description: "Faire partie de l’association FreeLUG vous intéresse ? Voici la
   manière de nous rejoindre officiellement."
-section: "/association/"
+section: "/association/decouvrir/"
 archive_notice: false
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Visite du musée LEGO à Billund"
 permalink: "/articles/visite-du-musee-lego-a-billund/"
-section: "/association/"
+section: "/association/histoire/rencontres/"
 published_at: "2007-05-04T19:25:59Z"
 authors: [ "Didier ENJARY" ]
 description: "Le musée se visite de manière chronologique, comme un voyage dans le temps."

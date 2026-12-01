@@ -1,7 +1,7 @@
 ---
 title: "2010, une année d’extra-parts !"
 permalink: "/articles/2010-une-annee-d-extra-parts/"
-section: "/association/divers/astuces/"
+section: "/association/histoire/"
 published_at: "2011-01-02T12:36:07Z"
 authors: [ "Eric \"f1tvf\" Létang" ]
 description: "Commencé le premier janvier 2010, j’ai mis de coté toutes les

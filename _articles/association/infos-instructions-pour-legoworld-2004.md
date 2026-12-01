@@ -1,7 +1,7 @@
 ---
 title: "Infos + Instructions pour LEGOWORLD 2004"
 permalink: "/articles/infos-instructions-pour-legoworld-2004/"
-section: "/association/reunions-evenements/"
+section: "/association/histoire/rencontres/"
 published_at: "2004-08-18T20:06:12Z"
 authors: [ "HJR" ]
 description: "Tous les infos imaginables conçernant LEGO(R)WORLD 2004"

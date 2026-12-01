@@ -49,7 +49,7 @@ test('CMS-managed content has valid, non-circular section relationships', async 
       permalinks.add(document.permalink);
     }
   }
-  const sectionIndex = new Map(documents.sections.map(section => [section.source_id, { metadata: section }]));
+  const sectionIndex = new Map(documents.sections.map(section => [section.permalink, { metadata: section }]));
   const articleCollections = new Map([
     ['association_articles', 'association'],
     ['regions_articles', 'regions'],

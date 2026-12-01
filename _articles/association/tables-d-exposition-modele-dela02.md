@@ -1,7 +1,7 @@
 ---
 title: "Tables d’exposition modèle DELA02"
 permalink: "/articles/tables-d-exposition-modele-dela02/"
-section: "/association/divers/"
+section: "/association/au-sujet-des-expositions/"
 published_at: "2007-08-17T20:20:53Z"
 authors: [ "Denis LAURENCON" ]
 description: "Basé sur la conception de BeLUG, ces tables sont au standard

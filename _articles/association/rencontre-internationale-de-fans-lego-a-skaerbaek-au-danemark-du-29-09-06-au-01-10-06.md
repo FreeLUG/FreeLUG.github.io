@@ -3,7 +3,7 @@ title: "Rencontre internationale de fans LEGO à Skærbæk au Danemark du 29/09/
   au 01/10/06"
 permalink: "/articles/rencontre-internationale-de-fans-lego-a-skaerbaek-au-dane\
   mark-du-29-09-06-au-01-10-06/"
-section: "/association/reunions-evenements/"
+section: "/association/histoire/rencontres/"
 published_at: "2006-09-29T06:11:00Z"
 authors: [ "Didier ENJARY", "Didier MALON" ]
 description: "Appartenir à la communauté des fans de LEGO® présente l’avantage

@@ -34,7 +34,7 @@ Et si vous décidez de nous rejoindre, vous vous posez sans doute la question [C
 
 **Nos activités**
 
-Rencontres, expositions, repas ou autres évènements particuliers constituent nos principales activités. Consultez la rubrique [Réunions & Evénements](/association/reunions-evenements/) pour en découvrir davantage.
+Rencontres, expositions, repas ou autres évènements particuliers constituent nos principales activités. Consultez la rubrique [Participer aux activités](/association/participer/) pour en découvrir davantage.
 
 Pour savoir qui fait quoi dans l’association, consultez [Qui est qui ?](/articles/qui-est-qui/). Pour les évènements à venir, rendez-vous dans la rubrique [Expositions & Rencontres du forum](https://forum.freelug.org/c/communaute/communaute-expo/13).
 
@@ -54,7 +54,7 @@ Pour connaître plus particulièrement l’actualité de votre région, les év�
 
 ## La FAQ
 
-Vous vous posez des questions comme où trouver des notices, vous comprenez peu le jargon de l’AFOL (que signifie d’ailleurs AFOL ?), consultez donc la [Foire aux Questions](/association/faq/).
+Vous vous posez des questions comme où trouver des notices, vous comprenez peu le jargon de l’AFOL (que signifie d’ailleurs AFOL ?), consultez donc la rubrique [Bien débuter avec les LEGO](/themes/ressources/questions-lego/).
 
 Dans les rubriques, les articles sont classés du plus récent au plus ancien. Lorsque JavaScript est activé, le champ de recherche permet de filtrer la liste par titre, année ou auteur. Sans JavaScript, vous pouvez parcourir la liste complète.
 

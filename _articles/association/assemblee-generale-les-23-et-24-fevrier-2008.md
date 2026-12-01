@@ -7,7 +7,7 @@ source_url: "https://freelug.org/spip.php?article708"
 published_at: "2008-02-24T09:00:00Z"
 authors: [ "Erik \"brickerik\" Amzallag" ]
 description: "L’Assemblée Générale FreeLUG se déroulera les 23 et 24 février 2008."
-section: "/association/reunions-evenements/"
+section: "/association/reunions-evenements/assemblees-generales/"
 ---
 
 L’Assemblée Générale FreeLUG se déroulera les 23 et 24 février 2008.
