@@ -11,7 +11,7 @@ source_url: "https://www.freelug.org/spip.php?article1574"
 
 Pour notre cinquième participation pour ce salon bisannuel, nous avons présenté un diorama de 24 m par 1,5 m. Pour cette édition nous avons retracé la ligne Orléans - Rouen avec certains points marquants le long du tracé.
 
-Le plan du réseau est visible ici [http://photos.freelug.org/main.php/...](/galeries/e3e05f2ba893394bee2b1517/).
+Le plan du réseau est visible ici [Galerie photos](/galeries/e3e05f2ba893394bee2b1517/).
 
 Voici donc une présentation de chacun des modules.
 

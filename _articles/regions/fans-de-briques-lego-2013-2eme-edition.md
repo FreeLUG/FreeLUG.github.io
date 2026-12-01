@@ -293,7 +293,7 @@ Au final, encore un excellent week-end, avec toutefois un petit regret : ne pas
 **JyL**
 
 photos de l’expo : [/galeries/a97fd46e9582c80e277403cf/](/galeries/a97fd46e9582c80e277403cf/),  
-et [http://photos.freelug.org/main.php/v/RIGO/Expo+Fans+de+Briques+LEGO+Talence+2013\_002/](/galeries/6f039d3417fb952735ecada2/) pour ma présentation.
+et [Galerie photos](/galeries/6f039d3417fb952735ecada2/) pour ma présentation.
 
 * * *
 

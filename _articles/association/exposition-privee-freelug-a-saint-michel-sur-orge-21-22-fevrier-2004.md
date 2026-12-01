@@ -66,9 +66,7 @@ Enfin, peut avant les premiers départ, nous avons pu faire un "draft" ou comme 
 
 ![](/media/archive/2004/3c67f6be6ed45f8b3867bebd.webp)
 
-Les premières photos de l’évènement sont disponible ici :
-
-[http://photos.freelug.org/category.php?cat=42&expand=all](http://photos.freelug.org/category.php?cat=42&expand=all)
+Les premières photos de l’évènement ne sont plus disponibles.
 
 Prochain rassemblement prévu : Juillet à Grenoble
 

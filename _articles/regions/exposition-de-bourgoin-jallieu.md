@@ -20,7 +20,7 @@ Etaient présents Philippe, Loys, Raphaël, Damien, Didier, Jibouille et Denis.
 
 Sxpert tient dans les mains le "poster" des modèles de trains LEGO depuis les origines, disponible sur [digitalbricks](http://www.digitalbricks.nl/photo.html).
 
-Pour faire court vous trouverez de nombreuses photos sur [brickshelf](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=70137) ou sur [FreeLUG](http://photos.freelug.org/diapo.php?cat=41&expand=all) et des videos toujours sur [FreeLUG](http://perso.freelug.org/chimere/).
+Pour faire court vous trouverez de nombreuses photos sur [brickshelf](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=70137) et des videos sur [FreeLUG](http://perso.freelug.org/chimere/).
 
 Sets officiels :
 

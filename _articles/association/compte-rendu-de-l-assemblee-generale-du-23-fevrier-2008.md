@@ -11,7 +11,7 @@ source_url: "https://www.freelug.org/spip.php?article729"
 
 Compte-rendu de l’Assemblée Générale du 23 février 2008
 
-La présentation dans sa version corrigée faite pendant l’Assemblée Générale est disponible dans la galerie FreeLUG : [http://photos.freelug.org/main.php/...](/galeries/499a5a6f0160671dd075a363/).
+La présentation dans sa version corrigée faite pendant l’Assemblée Générale est disponible dans la galerie FreeLUG : [Galerie photos](/galeries/499a5a6f0160671dd075a363/).
 
 ## Ordre du jour
 

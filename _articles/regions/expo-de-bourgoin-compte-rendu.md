@@ -49,4 +49,4 @@ Enfin, nous avons eu le droit a une interview et une photo du Dauphiné Libéré
 **Pour conclure**  
 Je pense que Jibouille, Cdhd et Bobsup seront d’accord avec moi, nous avons passé un superbe week-end, et nous nous sommes amusés comme des gamins... Franchement, si vous voulez vous lancer dans ce genre de manif, allez y a fond !!
 
-_A voir, les photos sur [/galeries/](http://photos.freelug.org/diapo.php?cat=9&expand=8)_
+_Les photos ne sont plus disponibles._

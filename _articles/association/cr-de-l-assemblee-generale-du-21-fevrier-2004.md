@@ -14,7 +14,7 @@ Cette assemblée générale a eu lieu lors de l’[Exposition privée FreeLUG à
 
 Début de l’assemblée générale à 16h40.
 
-_La présentation faite durant cette AG est disponible ici : [http://photos.freelug.org/category....](http://photos.freelug.org/category.php?cat=45&expand=all)_
+_La présentation faite durant cette AG n’est plus disponible._
 
 ## Introduction
 

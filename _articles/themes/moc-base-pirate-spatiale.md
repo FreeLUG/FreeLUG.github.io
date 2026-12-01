@@ -51,4 +51,4 @@ Toute l’ile était construite sous forme de petits modules emboîtables de 32X
 [![](/media/archive/2021/0283180b49e5ecee4df35a6d.webp)](/media/archive/2021/original-a2193abf6ec636da83148fb5.webp)
 
 Toutes les photos sont visibles dans ma galerie à cette adresse, pour les expositions, il faut chercher suivant les années.  
-[https://photos.freelug.org/main.php...](/galeries/e7fc4e1da61ac8881a3ce9d5/)
+[Galerie photos](/galeries/e7fc4e1da61ac8881a3ce9d5/)

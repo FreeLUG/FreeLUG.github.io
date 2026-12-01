@@ -95,7 +95,7 @@ Voici les diverses idées résultant de nos discussions :
 
 ## Le logo la plaquette
 
-Logo : Majorité semblait en faveur du logo [JMB2](http://photos.freelug.org/photo.php?cat=4&num=16&expand=all), mais la séance a été suspendue avant qu’un choix n’est été validé.
+Logo : Majorité semblait en faveur du logo JMB2, mais la séance a été suspendue avant qu’un choix n’est été validé.
 
 **Suspension de séance le 26 février 2003 vers 20 heures pour cause de départ des participants. La séance reprend le 27 février 2003 vers 20h10**
 

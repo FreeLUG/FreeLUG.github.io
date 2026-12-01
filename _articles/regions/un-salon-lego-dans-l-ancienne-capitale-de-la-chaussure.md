@@ -236,7 +236,7 @@ _Dominick_
 
 ## Galeries photos
 
-* [Galerie de Brigitte](http://photos.freelug.org/main.php/v/EURY/EXPO/)
+* Galerie de Brigitte
 * [Galerie de Ghislain](/galeries/2081842f34bd961a0baaa1b0/)
 * [Galerie de Daniela et Sylvain](/galeries/6f756d2cc54ba0dd494a5d03/)
 * [Galerie de DenisL](/galeries/772c00842090ac6ec3888873/)

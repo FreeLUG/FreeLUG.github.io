@@ -31,8 +31,7 @@ En début d’après-midi je discute avec Marc Klein du côté des châteaux, to
 Au cours de l’après midi, Marc Klein nous a fait une modélisation d’une aile de casque médiéval (aile de dragon miniature), que nous devrions retrouver bientôt sur « Ldraw Unofficial Parts ».  
 En bref, ce fût une superbe expo. Le public était ravi. Un grand Merci à Fabien Bontemps alias Gunter et sa fiancée Véronique qui se sont déplacés de Paris , Merci à Marc Klein, Merci à Didier Malon pour nous avoir confié ses « coucous ». Merci aussi au Club d’aéromodélisme de Plobsheim pour nous avoir chaleureusement accueilli. Merci à tous.
 
-Pour voir les photos :  
-[http://photos.freelug.org/diapo.php?cat=16&expand=all](http://photos.freelug.org/diapo.php?cat=16&expand=all)
+Les photos ne sont plus disponibles.
 
 Marc et Alexandre
 

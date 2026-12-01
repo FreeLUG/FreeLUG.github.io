@@ -55,7 +55,7 @@ _Brigitte_
 
 * [Photos de Brigitte](/galeries/fc5cde275a44189cf90ee472/)
 * [Revue de presse](/galeries/a99e5fd5a6ea239d956e5435/)
-* [Revue de presse](http://photos.freelug.org/main.php/v/EURY/presse_001/)
+* Revue de presse
 
 * * *
 

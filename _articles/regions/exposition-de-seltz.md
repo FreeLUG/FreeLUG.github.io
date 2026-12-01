@@ -15,7 +15,7 @@ Le 24 et 25 janvier, j’ai participé au nom de Freelug à la première expo de
 
 J’étais épaulé par deux nouveaux adhérents : **Philippe Chatin** et **Marc Klein**.
 
-Voici quelques extraits, mais des [videos](http://sam.rotule.free.fr/seltz2004/page_01.htm) et des photos complémentaires sont disponibles sur [Freelug](http://photos.freelug.org/category.php?cat=43&expand=all) et [Brickshelf](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=70142).
+Voici quelques extraits, mais des [videos](http://sam.rotule.free.fr/seltz2004/page_01.htm) et des photos complémentaires sont disponibles sur [Brickshelf](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=70142).
 
 ![](/media/archive/2004/866cb4c5bd68f904183828e4.webp)
 

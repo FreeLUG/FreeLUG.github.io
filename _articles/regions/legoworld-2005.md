@@ -193,7 +193,7 @@ Le logo Freelug en fleurs ...
 
 ## Les reportages des uns et des autres
 
-* Les photos de Qdm : [http://photos.freelug.org/v/La-Gall...](/galeries/0fc0e2b63a764fb711446aad/)
+* Les photos de Qdm : [Galerie photos](/galeries/0fc0e2b63a764fb711446aad/)
 * la gallerie FreeLUG : [http://gallery.freelug.org/v/FreeLU...](http://gallery.freelug.org/v/FreeLUG/Expositions_parcs/LEGOWorld_2005/)
 * Photo de Khan :
 
