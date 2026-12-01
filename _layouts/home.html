@@ -71,26 +71,7 @@ layout: default
         </div>
       </section>
 
-      <section class="section container" aria-labelledby="titre-forum">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">La communauté en action</p>
-            <h2 id="titre-forum">À découvrir sur le forum</h2>
-          </div>
-          <a class="text-link" href="https://forum.freelug.org/latest">Les dernières discussions <span aria-hidden="true">→</span></a>
-        </div>
-        <p class="section-description">Une sélection pour commencer votre visite. Retrouvez les échanges et leurs mises à jour directement sur le forum.</p>
-        <div class="highlight-grid">
-          {% for item in page.highlights %}
-          <article class="highlight">
-            <p class="tag">{{ item.category | escape }}</p>
-            <h3><a href="{{ item.url | escape }}">{{ item.title | escape }}</a></h3>
-            <p>{{ item.description | escape }}</p>
-            <a class="text-link" href="{{ item.url | escape }}">Lire la discussion <span class="visually-hidden"> : {{ item.title | escape }}</span><span aria-hidden="true">↗</span></a>
-          </article>
-          {% endfor %}
-        </div>
-      </section>
+      {% include forum-topics.html %}
 
       <section class="container membership" aria-labelledby="titre-adhesion">
         <div>

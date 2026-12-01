@@ -16,19 +16,6 @@ activities:
   - title: Vivre la communauté
     description: Faites connaissance, partagez votre passion et retrouvez les ressources utiles pour participer aux discussions.
     url: https://forum.freelug.org/c/communaute/7
-highlights:
-  - title: Des ponts, des briques et des idées
-    category: Créations
-    description: Une réalisation autour de Pegasus Bridge, à découvrir dans les échanges consacrés aux créations des membres du forum.
-    url: https://forum.freelug.org/t/pegasus-bridge-vu-par-jean-marc/273
-  - title: Retour sur une Briqu’Expo
-    category: Expositions et rencontres
-    description: Prolongez la visite avec le compte rendu de la Briqu’Expo de Villiers-sur-Orge 2026 et les échanges de la communauté.
-    url: https://forum.freelug.org/t/cr-de-la-briquexpo-villiers-sur-orge-2026/3870
-  - title: Vos premiers pas sur le forum
-    category: Bienvenue
-    description: Découvrez les grandes rubriques du forum et trouvez le bon endroit pour commencer à échanger autour de votre passion.
-    url: https://forum.freelug.org/t/bienvenue-sur-le-forum-freelug/59
 membership_title: Envie de rejoindre l’association ?
 membership_description: Rejoignez les passionnés de FreeLUG et participez à la vie de l’association. Retrouvez le formulaire d’adhésion sur notre portail.
 ---

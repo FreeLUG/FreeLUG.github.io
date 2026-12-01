@@ -1,0 +1,28 @@
+{% assign forum_section = site.data.forum.sections[page.permalink] %}
+{% if page.layout == 'home' %}{% assign forum_section = site.data.forum.sections['/'] %}{% endif %}
+{% if forum_section.topics.size > 0 %}
+<section class="{% if page.layout == 'home' %}section container{% else %}archive-section{% endif %} forum-topics" aria-labelledby="titre-forum">
+  <div class="section-heading">
+    <div>
+      <p class="eyebrow">La communauté en action</p>
+      <h2 id="titre-forum">À découvrir sur le forum</h2>
+    </div>
+    <a class="text-link" href="{{ forum_section.url | escape }}">Voir sur le forum <span aria-hidden="true">↗</span></a>
+  </div>
+  <p class="section-description">Les derniers sujets publiés{% if page.layout != 'home' %} en lien avec cette rubrique{% endif %}. Sélection actualisée le {% include date.html value=site.data.forum.updated_at %}.</p>
+  <div class="article-list">
+    {% for topic in forum_section.topics %}
+    {% assign forum_image = topic.image | default: page.image | default: '/media/freelug-logo.png' %}
+    <article class="archive-entry">
+      <div class="archive-entry-text">
+        <p class="tag">{{ topic.category | escape }}</p>
+        <time datetime="{{ topic.published_at | escape }}">{% include date.html value=topic.published_at %}</time>
+        <h3><a href="{{ topic.url | escape }}">{{ topic.title | escape }}</a></h3>
+        <a class="text-link" href="{{ topic.url | escape }}">Lire sur le forum <span class="visually-hidden"> : {{ topic.title | escape }}</span><span aria-hidden="true">↗</span></a>
+      </div>
+      <img class="archive-thumbnail" src="{% if topic.image %}{{ forum_image | escape }}{% else %}{{ forum_image | relative_url | escape }}{% endif %}" width="100" height="100" alt="" loading="lazy" decoding="async">
+    </article>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
