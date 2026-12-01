@@ -64,11 +64,12 @@ Je lance également l’idée d’avoir un thème de base (sorte de fil conducte
 J’ai plusieurs idées, mais je compte sur votre coopération pour en retenir une qui fasse l’hunanimité.
 
 En vrac, je vous cite :  
-**–** réseau actuel / réseau ancien / réseau futuriste  
-**–** réseau français / européen / américain  
-**–** paysage urbain / campagnard / montagnard  
-**–** thème imposé / pas de thème imposé  
-**–** 100% MOC / modèles du commerces autorisés
+
+* réseau actuel / réseau ancien / réseau futuriste
+* réseau français / européen / américain
+* paysage urbain / campagnard / montagnard
+* thème imposé / pas de thème imposé
+* 100% MOC / modèles du commerces autorisés
 
 Merci donc de faire part de vos suggestions lors de l’inscription.
 

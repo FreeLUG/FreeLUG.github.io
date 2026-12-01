@@ -12,13 +12,13 @@ source_url: "https://www.freelug.org/spip.php?article1347"
 
 Profitant d’une promotion sur le set, à moins de 19 Euros, je me jette dessus, comme un affamé de camions LEGO !
 
-**–** Prix : un peu moins de 20 Euros  
-**–** Disponibilité : dans tous les magasins en ce moment.  
-**–** Taille de la boîte : 47,5 X 28 cm  
-**–** Nombre de pièces : 254  
-**–** Gamme : City  
-**–** Contenu : un camion, une remorque, un bateau qui flotte et 2 minifigs.  
-**–** Temps de montage : environ une heure.
+* Prix : un peu moins de 20 Euros
+* Disponibilité : dans tous les magasins en ce moment.
+* Taille de la boîte : 47,5 X 28 cm
+* Nombre de pièces : 254
+* Gamme : City
+* Contenu : un camion, une remorque, un bateau qui flotte et 2 minifigs.
+* Temps de montage : environ une heure.
 
 ## La boîte
 

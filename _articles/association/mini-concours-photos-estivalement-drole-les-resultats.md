@@ -112,11 +112,13 @@ Edit du 11/10/2021 :
 Pour ce concours, le GFC a décidé de récompenser 2 gagnants au vote en plus du gagnant au tirage au sort, soit 3 gagnants en tout.
 
 Les heureux gagnants de ce concours pour le vote sont :  
-**–** 05 - Camille V. - La revanche de la glace à la fig’ qui remporte le set Ref 31088 - Deep Sea Creatures  
-**–** 08 - Jean-Michel R - Vraiment l’été ? qui remporte le set Ref 31087 - Dune Buggy
+
+* 05 - Camille V. - La revanche de la glace à la fig’ qui remporte le set Ref 31088 - Deep Sea Creatures
+* 08 - Jean-Michel R - Vraiment l’été ? qui remporte le set Ref 31087 - Dune Buggy
 
 L’heureux gagnant du tirage au sort est :  
-**–** 01 - Duy Hai D. - Bonne trouvaille à la plage qui remporte le set Ref 31098 - Outback Cabin
+
+* 01 - Duy Hai D. - Bonne trouvaille à la plage qui remporte le set Ref 31098 - Outback Cabin
 
 Vous pouvez retrouver la vidéo du tirage [ici](https://www.youtube.com/watch?v=vWCOFA9KUpk)
 
@@ -137,15 +139,16 @@ Classement :
 10\. Erik A. (Hors délai)
 
 Composition du jury :  
-**–** Mathieu W. (GFC)  
-**–** Pierre C. (GFC)  
-**–** Xavier D. (GFC)  
-**–** Stéphane P.  
-**–** Nicolas W.  
-**–** Jérôme T.  
-**–** Julien S.  
-**–** Stéphane M.  
-**–** Jérôme V.
+
+* Mathieu W. (GFC)
+* Pierre C. (GFC)
+* Xavier D. (GFC)
+* Stéphane P.
+* Nicolas W.
+* Jérôme T.
+* Julien S.
+* Stéphane M.
+* Jérôme V.
 
 * * *
 

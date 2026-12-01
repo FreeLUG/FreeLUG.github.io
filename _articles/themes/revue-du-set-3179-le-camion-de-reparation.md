@@ -14,10 +14,10 @@ En entrée de la gamme City 2010, nous trouvons, entre autres, ce camion de rép
 
 ![](/media/archive/2010/cc7d61bb045cd9803f08d33b.webp)
 
-**–** Référence : 3179  
-**–** Nom : Le camion de réparation  
-**–** Nombre de pièces : 118  
-**–** Prix : 12,50 euro sur le [s@h](http://shop.lego.com/ByTheme/Product.aspx?p=3179&cn=339&d=9)
+* Référence : 3179
+* Nom : Le camion de réparation
+* Nombre de pièces : 118
+* Prix : 12,50 euro sur le [s@h](http://shop.lego.com/ByTheme/Product.aspx?p=3179&cn=339&d=9)
 
 Au verso, quelques photos de mise en scène, et indication sur la fonction de rotation du bras.
 

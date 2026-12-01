@@ -119,15 +119,18 @@ Ho !
 Une grande salle, rien que pour moi et les bambins, que du bonheur.  
 Merci Jean Claude et toute l’équipe.
 
-**–** Une très grande table que j’ai pu recouvrir de mon vrac  
-**–** Une vitrine château fort et d’autres qui permettent aux gosses de voir dessus, derrière et à leur hauteur grâce aux cotés et dessus en plexi  
-**–** Mes boites de sets à monter et même mes DUPLO /TOOLO (juste un peu) ont trouvé une petite place dans la salle de « l’atelier enfants »  
-**–** Le trotteur éléphant 2022 a encore emporté une petite fille dans un voyage autour de la planète LEGO
+* Une très grande table que j’ai pu recouvrir de mon vrac
+* Une vitrine château fort et d’autres qui permettent aux gosses de voir dessus, derrière et à leur hauteur grâce aux cotés et dessus en plexi
+* Mes boites de sets à monter et même mes DUPLO /TOOLO (juste un peu) ont trouvé une petite place dans la salle de « l’atelier enfants »
+* Le trotteur éléphant 2022 a encore emporté une petite fille dans un voyage autour de la planète LEGO
 
 Et puis, de temps en temps, les mains dans le tas de briques les amis AFOL autour de cette table pour de simple discussions legotique et de là de très jolies rencontres :  
-**–** Une jeune femme venue de Bordeaux tout spécialement pour l’anniversaire de son fils. Cadeau une ballade jusque Parigné  
+
+* Une jeune femme venue de Bordeaux tout spécialement pour l’anniversaire de son fils. Cadeau une ballade jusque Parigné
+
 Mon homme qui cette fois joue vraiment aux briques, le virus est passé…  
-**–** Olivier très absorbé par la salle d’exposition mais qui m’a beaucoup aidé.
+
+* Olivier très absorbé par la salle d’exposition mais qui m’a beaucoup aidé.
 
 Une organisation exceptionnelle.  
 Je serai là en 2012. Merci JCP et Edwige pour votre disponibilité et gentillesse.

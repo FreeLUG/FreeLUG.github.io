@@ -33,10 +33,11 @@ Et il y a encore plus à dire... mais nous gardons tout cela pour les évènemen
 Vous trouverez de plus amples informations sur le train #10194 Emerald Night le 30 mars sur [www.LEGOshop.com](https://www.legoshop.com/).
 
 Descriptif :  
-**–** #10194 - Emerald Night  
-**–** Age : 14+  
-**–** 1,085 pièces  
-**–** Prix :
+
+* #10194 - Emerald Night
+* Age : 14+
+* 1,085 pièces
+* Prix :
 
 -   US $ 99.99
 -   CA $ 129.99

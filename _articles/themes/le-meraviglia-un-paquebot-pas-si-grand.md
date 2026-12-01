@@ -15,11 +15,11 @@ La compagnie MSC croisière s’est dotée d’un nouveau paquebot : le "Meravi
 
 Le "Meraviglia" (merveille) est le plus grand paquebot mis en mer par les chantiers navals de St Nazaire, à la date où j’écris cet article bien sûr, on ne sait jamais ! Il mesure 315m de long et 43m de large, il pèse 168600t et la puissance totale de propulsion est de 97MW. Le Splendida mesure 330m de long, mais il fait "seulement" 33m de large... Ils ont été tous les deux baptisés par Sophia Loren. Ces paquebots sont immenses en comparaison du Titanic avec ses 269X28m pour 52310t. Enfin vous trouverez beaucoup plus d’information sur internet car ce qui nous intéresse ici c’est le montage en briques LEGO de ce fameux paquebot. Ne vous inquiétez pas pour la taille du modèle final, on n’est pas dans les mesures d’un Millenium Falcon UCS. C’est du super micro scale 21X3,2cm !
 
-**–** Référence 40227, date de sortie inconnue.  
-**–** Prix payé sur le bateau : 11,40 Euros  
-**–** Nombre de pièces : 179  
-**–** Rapport : 0,06 Euros la pièce.  
-**–** Comptez une heure de montage avec les autocollants.
+* Référence 40227, date de sortie inconnue.
+* Prix payé sur le bateau : 11,40 Euros
+* Nombre de pièces : 179
+* Rapport : 0,06 Euros la pièce.
+* Comptez une heure de montage avec les autocollants.
 
 C’est lors d’une croisière de rêve en Méditerranée à bord du MSC Splendida que j’ai pu acquérir cette boite. Je me doutais qu’il y avait un magasin de jouets avec des LEGO en rayon à bord puisqu’il y a un espace de jeu au nom de la marque. Lorsque je l’ai découvert à ma grande joie, j’ai en plus été surpris par la richesse des étalages de sets. Cette référence est vendue seulement dans le magasin du bateau, lorsqu’il est en mer. Ne me demandez pas pourquoi, c’est une question de zone territoriale et de taxe, trop compliqué pour moi ! Toujours est-il que j’ai pu en faire l’acquisition à bord.
 

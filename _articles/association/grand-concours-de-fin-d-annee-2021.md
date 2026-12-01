@@ -38,21 +38,24 @@ Un autre set de valeur équivalente pourra être proposé si le gagnant n’est 
 
 **Participation :**  
 Vous avez jusqu’au **lundi 31 janvier 2022 à 23h59** pour nous envoyer :  
-**–** 8 photos maximum ou le lien permettant de les visualiser (Wetransfer...) de votre création à l’adresse orga-concours@freelug.org  
-**–** Un titre et un petit texte de présentation  
-**–** La signature de votre mail avec votre vrai prénom et nom svp afin de nous faciliter la gestion
+
+* 8 photos maximum ou le lien permettant de les visualiser (Wetransfer...) de votre création à l’adresse orga-concours@freelug.org
+* Un titre et un petit texte de présentation
+* La signature de votre mail avec votre vrai prénom et nom svp afin de nous faciliter la gestion
 
 **Les règles générales :**  
-**–** Les photos ne devront contenir aucune information permettant d’identifier leur auteur. Pas de photomontage et idéalement un fond uni. La multi-vue est autorisée.  
-**–** Ce concours est ouvert à tous les membres à jour de leur cotisation.  
-**–** Une seule participation par adhérent.  
-**–** La création devra être faite pour ce concours et n’avoir jamais été présentée ou diffusée avant que les résultats du concours ne soient connus.  
-**–** Seules les briques de la marque LEGO inscrites au catalogue Bricklink sont autorisées, ainsi que les pièces des goodies FreeLUG et minifigurines FreeLUG. Pas de Duplo. Pour le virtuel, les couleurs qui n’existent pas sont autorisées.  
-**–** Les stickers perso ne sont pas autorisés.  
-**–** Les participants donnent l’autorisation de publication de leurs photos et vidéo sur le site FreeLUG et ses extensions (Forum, Instagram, Snapchat, Flickr, Facebook, YouTube…).
+
+* Les photos ne devront contenir aucune information permettant d’identifier leur auteur. Pas de photomontage et idéalement un fond uni. La multi-vue est autorisée.
+* Ce concours est ouvert à tous les membres à jour de leur cotisation.
+* Une seule participation par adhérent.
+* La création devra être faite pour ce concours et n’avoir jamais été présentée ou diffusée avant que les résultats du concours ne soient connus.
+* Seules les briques de la marque LEGO inscrites au catalogue Bricklink sont autorisées, ainsi que les pièces des goodies FreeLUG et minifigurines FreeLUG. Pas de Duplo. Pour le virtuel, les couleurs qui n’existent pas sont autorisées.
+* Les stickers perso ne sont pas autorisés.
+* Les participants donnent l’autorisation de publication de leurs photos et vidéo sur le site FreeLUG et ses extensions (Forum, Instagram, Snapchat, Flickr, Facebook, YouTube…).
 
 **Désignation du vainqueur :**  
-**–** Le jury sera composé des membres du GFC et de 10 adhérents(e)s FreeLUG non participant(e)s maximum. Si un membre du GFC participe au concours, sa place au vote pourra être donnée à un adhérent.  
-**–** Si vous voulez être membre du jury, envoyez un mail à orga-concours@freelug.org avec en objet « Concours fin d’année 2021 ».
+
+* Le jury sera composé des membres du GFC et de 10 adhérents(e)s FreeLUG non participant(e)s maximum. Si un membre du GFC participe au concours, sa place au vote pourra être donnée à un adhérent.
+* Si vous voulez être membre du jury, envoyez un mail à orga-concours@freelug.org avec en objet « Concours fin d’année 2021 ».
 
 Bonne chance à toutes et à tous !!

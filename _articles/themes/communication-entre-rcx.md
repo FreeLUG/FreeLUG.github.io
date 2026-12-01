@@ -316,14 +316,16 @@ void interpretation ()
 Cet exemple est juste por vous donnez une idée de la maniere dont on peut gerer les messages dans le cas où 3 ou 4 rcx doivent communiquer.
 
 La variable `Particulier` est un drapeau à 3 positions :  
-**–** 0 = valeur par defaut le rcx est dans la position d’interpretation des message public. appel de la fonction Interpretation  
-**–** 2 = le RCX est dans la position message privé en cours ne le concernant pas. il attend le message ’FIN de MESSAGE’  
-**–** 1 = Le RCX traite un message privé le concernant. il dialogue avec l’autre RCX.
+
+* 0 = valeur par defaut le rcx est dans la position d’interpretation des message public. appel de la fonction Interpretation
+* 2 = le RCX est dans la position message privé en cours ne le concernant pas. il attend le message ’FIN de MESSAGE’
+* 1 = Le RCX traite un message privé le concernant. il dialogue avec l’autre RCX.
 
 Notez que n’importe quel RCX peut dialoguer en privé avec lui.  
 Le message ’Fin de transmission’ peut :  
-**–** Etre de son initiative  
-**–** A l’initiative du l’autre RCX. Dans ce cas, il met la variable `Particulier` à 0 apres la commande SEND
+
+* Etre de son initiative
+* A l’initiative du l’autre RCX. Dans ce cas, il met la variable `Particulier` à 0 apres la commande SEND
 
 ## 7 - CONCLUSIONS
 

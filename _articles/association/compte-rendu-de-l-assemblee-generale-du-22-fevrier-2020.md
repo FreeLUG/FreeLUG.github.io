@@ -19,12 +19,12 @@ _Début de séance 15h05_
 
 ## Ordre du jour
 
-**–** Le mot du Président  
-**–** Rapport Moral  
-**–** Rapport Financier  
-**–** Renouvellement du Conseil d’Administration  
-**–** FFMF  
-**–** Questions Réponses
+* Le mot du Président
+* Rapport Moral
+* Rapport Financier
+* Renouvellement du Conseil d’Administration
+* FFMF
+* Questions Réponses
 
 ## Décompte des personnes présentes et représentées
 
@@ -80,10 +80,10 @@ Enfin, la démission de 2 des membres du CA est abordée afin d’en discuter av
 
 Vote à bulletin secret du rapport moral :
 
-**–** Pour : 90  
-**–** Contre : 6  
-**–** Abstention : 6  
-**–** Nuls : 5
+* Pour : 90
+* Contre : 6
+* Abstention : 6
+* Nuls : 5
 
 **Le rapport moral est approuvé à 90 voix contre 6**
 
@@ -99,24 +99,24 @@ Le reste du déficit d’exercice de 2017 a pu être comblé par les recettes en
 
 **Questions / Réponses :**
 
-**–** **Bénédicte G** : Qu’est ce qu’il y a derrière Locations immobilières ?  
-**–** **Réponse** : Il s’agit de la location des 2 box de stockages (Orléans et Saint-Étienne) et d’une salle pour 2 demi-journées d’atelier à Lyon.
+* **Bénédicte G** : Qu’est ce qu’il y a derrière Locations immobilières ?
+* **Réponse** : Il s’agit de la location des 2 box de stockages (Orléans et Saint-Étienne) et d’une salle pour 2 demi-journées d’atelier à Lyon.
 
-**–** C’est quoi un Roll-up ?  
-**–** **Réponse** : il s’agit d’un présentoir qui se ramasse sur lui même en rouleau.
+* C’est quoi un Roll-up ?
+* **Réponse** : il s’agit d’un présentoir qui se ramasse sur lui même en rouleau.
 
-**–** **Fabrice V** : L’inventaire est il disponible en ligne ?  
-**–** **Réponse** : Non, cela fait parti du travail à faire en 2020 avec la mise en place d’un outil pour la gestion du matériel. Cet outil permettra à chacun de connaître l’ensemble de l’inventaire de l’association mais également ce qui est disponible dans le Comité Régional dont il fait partie.
+* **Fabrice V** : L’inventaire est il disponible en ligne ?
+* **Réponse** : Non, cela fait parti du travail à faire en 2020 avec la mise en place d’un outil pour la gestion du matériel. Cet outil permettra à chacun de connaître l’ensemble de l’inventaire de l’association mais également ce qui est disponible dans le Comité Régional dont il fait partie.
 
-**–** **Marine B** : Est-il possible de répartir autrement la partie CoR et celle de FreeLUG notamment par rapport aux nombres d’adhérents dans chaque CoR ?  
-**–** **Réponse** : Actuellement la répartition du budget est de 50/50 entre le CoR et FreeLUG. Pour rappel ce budget est le résultat des excédents des Briqu’Expo organisées au sein du CoR. Le trésorier indique que cela va figurer sur les diapositives lors des futures AG. Nous regardons également la possibilité de créer des sous-comptes bancaires.
+* **Marine B** : Est-il possible de répartir autrement la partie CoR et celle de FreeLUG notamment par rapport aux nombres d’adhérents dans chaque CoR ?
+* **Réponse** : Actuellement la répartition du budget est de 50/50 entre le CoR et FreeLUG. Pour rappel ce budget est le résultat des excédents des Briqu’Expo organisées au sein du CoR. Le trésorier indique que cela va figurer sur les diapositives lors des futures AG. Nous regardons également la possibilité de créer des sous-comptes bancaires.
 
 Vote à bulletin secret du rapport financier :
 
-**–** Pour : 104  
-**–** Contre : 0  
-**–** Abstention : 1  
-**–** Nul : 2
+* Pour : 104
+* Contre : 0
+* Abstention : 1
+* Nul : 2
 
 **Le rapport financier est approuvé à 104 voix contre 0**
 
@@ -141,13 +141,15 @@ Nous procédons au renouvellement de 4 postes du conseil d’administration pour
 En voici les résultats :
 
 Vote à bulletin secret :  
-**–** Votants 107  
-**–** Exprimés 107
+
+* Votants 107
+* Exprimés 107
 
 Résultats :  
-**–** Pierrick FRANCOU 97  
-**–** Sébastien HAMON 91  
-**–** Lydie LEPETIT 45
+
+* Pierrick FRANCOU 97
+* Sébastien HAMON 91
+* Lydie LEPETIT 45
 
 Sont élus pour 3 ans : Pierrick FRANCOU, Sébastien HAMON. Conformément à nos statuts, Lydie LEPETIT n’est pas élue car elle n’obtient pas le minimum de 50% des suffrages exprimés.
 

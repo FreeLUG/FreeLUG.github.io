@@ -70,8 +70,9 @@ Samir L. a proposé sa vignette intitulée “Mommy, may this song be with you 
 [![](/media/archive/2014/add15cbddb70d86fe8b1164c.webp)](/media/archive/2014/original-057d2b00528be9f1bf2dc475.webp)
 
 Le jury était composé de :  
-**–** 11 membres de la FAA ne participant pas au concours ;  
-**–** 0 membre FreeLUG ne participant pas au concours.
+
+* 11 membres de la FAA ne participant pas au concours ;
+* 0 membre FreeLUG ne participant pas au concours.
 
 et voici le résultat des votes que nous avons effectués :
 

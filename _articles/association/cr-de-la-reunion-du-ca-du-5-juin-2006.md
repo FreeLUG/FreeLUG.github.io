@@ -14,27 +14,29 @@ CR de la réunion du CA du 5 Juin 2006
 
 ## Ordre du jour
 
-**–** Point sur la rencontre estivale  
-**–** Point sur la fabrication d’écussons brodés FreeLUG  
-**–** Invitation à participer les 23 et 24 septembre à une exposition de modélisme à Montréjeau (31)  
-**–** Demande d’accord pour la participation à une exposition à Hoenheim (67) du 1 au 10 Septembre  
-**–** Demande d’animation pour la semaine de la Petite Enfance
+* Point sur la rencontre estivale
+* Point sur la fabrication d’écussons brodés FreeLUG
+* Invitation à participer les 23 et 24 septembre à une exposition de modélisme à Montréjeau (31)
+* Demande d’accord pour la participation à une exposition à Hoenheim (67) du 1 au 10 Septembre
+* Demande d’animation pour la semaine de la Petite Enfance
 
 _Présents (11) :_  
-**–** Erik Amzallag  
-**–** Jean-Louis Bergamo  
-**–** Emmanuel Bonnard  
-**–** Pascal Bréard  
-**–** Pascal Brugier  
-**–** Gaël Frazier  
-**–** Nicolas Huyard  
-**–** Philippe Label  
-**–** Eric Letang  
-**–** Didier Malon  
-**–** Marc Schickelé
+
+* Erik Amzallag
+* Jean-Louis Bergamo
+* Emmanuel Bonnard
+* Pascal Bréard
+* Pascal Brugier
+* Gaël Frazier
+* Nicolas Huyard
+* Philippe Label
+* Eric Letang
+* Didier Malon
+* Marc Schickelé
 
 _Excusé (1) :_  
-**–** Yann Laurent
+
+* Yann Laurent
 
 _Début de séance : 20h10_
 

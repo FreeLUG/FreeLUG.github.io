@@ -15,11 +15,12 @@ source_url: "https://www.freelug.org/spip.php?article984"
 Bien qu’aux premiers abords, cette boîte peut sembler inintéressante, je l’ai prise, d’une part pour compléter la collection, et d’autre part parce qu’il s’agit d’une édition limitée (comprendre vendue en exclusivité dans une chaîne de magasin, ici toys’R’us).
 
 **Résumé**  
-**–** _Référence :_ 5980  
-**–** _Nom :_ L’atelier de Face-De-Calmar  
-**–** _Année :_ 2009  
-**–** _Nombre de pièces :_ 389  
-**–** _Prix :_ 49,99 euros
+
+* _Référence :_ 5980
+* _Nom :_ L’atelier de Face-De-Calmar
+* _Année :_ 2009
+* _Nombre de pièces :_ 389
+* _Prix :_ 49,99 euros
 
 ![](/media/archive/2009/a74e624bb50cb2df5b5039b1.webp)
 
@@ -32,10 +33,11 @@ La boîte contient quatre sachets numérotés, deux livrets, une planche d’aut
 Le premier sachet correspond aux quatre minifigs, et au vaisseau de police.
 
 Nous retrouvons :  
-**–** un agent de police (sans bouteille d’oxygène) ;  
-**–** Snake, le cyclope torse-nu au casque punk-médiéval ;  
-**–** une des deux soeurs jumelles Skull Twin ;  
-**–** et bien évidemment Squidman, l’alien vert aux yeux rouges globuleux et la langue bien pendante.
+
+* un agent de police (sans bouteille d’oxygène) ;
+* Snake, le cyclope torse-nu au casque punk-médiéval ;
+* une des deux soeurs jumelles Skull Twin ;
+* et bien évidemment Squidman, l’alien vert aux yeux rouges globuleux et la langue bien pendante.
 
 Le vaisseau de police, de petite taille, est profilé pour poursuivre à toute vitesse les bandits de l’espace.
 
@@ -60,13 +62,15 @@ Le rack à outils pivote sur lui-même pour devenir un présentoir d’armes, ga
 **En conclusion**
 
 D’un intérêt limité, j’apprécie tout de même :  
-**–** le nombre de véhicules, qui permet d’équiper chaque personnage de la boîte ;  
-**–** le rack à outils réversible.
+
+* le nombre de véhicules, qui permet d’équiper chaque personnage de la boîte ;
+* le rack à outils réversible.
 
 J’aime moins :  
-**–** le design un peu fourre-tout des trois véhicules des aliens et du garage ;  
-**–** le bras de levage qui ne supporte pas la charge ;  
-**–** les innombrables autocollants à apposer.
+
+* le design un peu fourre-tout des trois véhicules des aliens et du garage ;
+* le bras de levage qui ne supporte pas la charge ;
+* les innombrables autocollants à apposer.
 
 ![](/media/archive/2009/261b35f3b4f9f10f964b2b5c.webp)
 

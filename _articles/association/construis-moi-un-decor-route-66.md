@@ -24,13 +24,14 @@ Votre mission, si vous l’acceptez, est de nous construire le décor de ce poin
 Ce type de concours est divisé en deux catégories, **« Réel » et « Virtuel » (CAO)**. Vous avez la possibilité de participer aux 2 versions du concours mais dans tous les cas vous ne pourrez gagner qu’un seul lot.
 
 **Pour ce faire, quelques petites règles propres au concours vous sont imposées :**  
-**–** Il devra y avoir une figurine de Timmy 25 ans après, si vous n’avez pas de torse Timmy, un torse vert fera l’affaire, même imprimé, peu importe la couleur des bras.  
-**–** Il devra y avoir une figurine de notre président Freelug Erik  
-**–** Il devra y avoir au moins une voiture  
-**–** Il devra y avoir une portion de route sur votre présentation mais interdiction d’utiliser les plaques de route  
-**–** Un cactus doit apparaitre dans votre scène  
-**–** Aucun sticker custom ne sera autorisé  
-**–** Taille maximum 32x64 (rien ne doit dépasser des plaques (feuilles d’arbre, végétation)), pas de taille minimum
+
+* Il devra y avoir une figurine de Timmy 25 ans après, si vous n’avez pas de torse Timmy, un torse vert fera l’affaire, même imprimé, peu importe la couleur des bras.
+* Il devra y avoir une figurine de notre président Freelug Erik
+* Il devra y avoir au moins une voiture
+* Il devra y avoir une portion de route sur votre présentation mais interdiction d’utiliser les plaques de route
+* Un cactus doit apparaitre dans votre scène
+* Aucun sticker custom ne sera autorisé
+* Taille maximum 32x64 (rien ne doit dépasser des plaques (feuilles d’arbre, végétation)), pas de taille minimum
 
 Voici à quoi ressemblait Timmy en 1998 :
 
@@ -42,9 +43,10 @@ et voici notre président Erik :
 
 **Participation :**  
 Vous avez jusqu’au **dimanche 31 octobre 2021 à 23h59** pour envoyer :  
-**–** 8 photos maximum ou le lien permettant de les visualiser (Wetransfer...) de votre création à l’adresse orga-concours@freelug.org.  
-**–** Un titre et un petit texte de présentation  
-**–** La signature de votre mail avec votre vrai prénom et nom svp afin de nous faciliter la gestion
+
+* 8 photos maximum ou le lien permettant de les visualiser (Wetransfer...) de votre création à l’adresse orga-concours@freelug.org.
+* Un titre et un petit texte de présentation
+* La signature de votre mail avec votre vrai prénom et nom svp afin de nous faciliter la gestion
 
 **Récompenses :**  
 La récompense pour le vainqueur du concours catégorie « Réel » sera composée d’une belle voiture bleue !!! (Réf 10265 - Ford Mustang)
@@ -58,16 +60,18 @@ La récompense pour le vainqueur du concours catégorie « Virtuel » (CAO) se
 Le nombre de gagnants pourra être adapté selon le nombre de participants au concours, d’autres lots seront alors définis par le GFC.
 
 **Les règles générales :**  
-**–** Les photos ne devront contenir aucune information permettant d’identifier leur auteur. Pas de photomontage et idéalement un fond uni. La multi-vue est autorisée.  
-**–** Ce concours est ouvert à tous les membres à jour de leur cotisation.  
-**–** Une seule participation par adhérent.  
-**–** La création devra être faite pour ce concours et ne jamais avoir été présentée ou diffusée auparavant.  
-**–** Seules les briques de la marque LEGO inscrites au catalogue Bricklink sont autorisées, ainsi que les pièces des goodies FreeLUG et minifigurines FreeLUG. Pas de Duplo. Pour le virtuel, les couleurs qui n’existent pas sont autorisées.  
-**–** Les stickers perso ne sont pas autorisés sauf si stipulé dans le règlement propre au concours.  
-**–** Les participants donnent l’autorisation de publication de leurs photos et vidéo sur le site FreeLUG et ses extensions (Forum, Instagram, Snapchat, Flickr, Facebook, YouTube…).
+
+* Les photos ne devront contenir aucune information permettant d’identifier leur auteur. Pas de photomontage et idéalement un fond uni. La multi-vue est autorisée.
+* Ce concours est ouvert à tous les membres à jour de leur cotisation.
+* Une seule participation par adhérent.
+* La création devra être faite pour ce concours et ne jamais avoir été présentée ou diffusée auparavant.
+* Seules les briques de la marque LEGO inscrites au catalogue Bricklink sont autorisées, ainsi que les pièces des goodies FreeLUG et minifigurines FreeLUG. Pas de Duplo. Pour le virtuel, les couleurs qui n’existent pas sont autorisées.
+* Les stickers perso ne sont pas autorisés sauf si stipulé dans le règlement propre au concours.
+* Les participants donnent l’autorisation de publication de leurs photos et vidéo sur le site FreeLUG et ses extensions (Forum, Instagram, Snapchat, Flickr, Facebook, YouTube…).
 
 **Désignation du vainqueur :**  
-**–** Le jury sera composé des membres du GFC et de 10 adhérents(e)s FreeLUG non participant(e)s maximum.  
-**–** Si vous voulez être membre du jury, envoyez un mail à orga-concours@freelug.org avec en objet « Jury – Route 66 ».
+
+* Le jury sera composé des membres du GFC et de 10 adhérents(e)s FreeLUG non participant(e)s maximum.
+* Si vous voulez être membre du jury, envoyez un mail à orga-concours@freelug.org avec en objet « Jury – Route 66 ».
 
 **Bonne chance à toutes et à tous !!**

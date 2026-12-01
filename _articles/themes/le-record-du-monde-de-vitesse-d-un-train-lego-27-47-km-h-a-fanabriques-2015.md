@@ -40,10 +40,10 @@ Normalement, la prochaine sortie de la LGV est Diemoz 2015 (septembre).
 
 cdhd.
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Tab_Proto_Fana2015_A01.pdf "PDF - 17.8 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/507cf829ed7c4a7d9ba2f90a.pdf "PDF - 17.8 kio")
 
 Tab\_Proto
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Tab_Officiel_Fana2015_A01.pdf "PDF - 17.3 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/0f04c93f0ad7b836f1381f96.pdf "PDF - 17.3 kio")
 
 Tab\_Officiel

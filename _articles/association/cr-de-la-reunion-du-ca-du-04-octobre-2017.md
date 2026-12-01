@@ -17,46 +17,47 @@ CR de la réunion du CA du 04 Octobre 2017
 _Début de séance : 20h41_
 
 _Présents (9) :_  
-**–** Erik Amzallag  
-**–** Pierrick Francou  
-**–** Sébastien Hamon  
-**–** Philippe Label  
-**–** Pierre Charles  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Pierrick Francou
+* Sébastien Hamon
+* Philippe Label
+* Pierre Charles
+* Pierre Laurenge
+* Richard Lemeiter
+* Xavier Viallefont
 
 _Excusés (2) :_
 
-**–** Jérôme Teissier  
-**–** Yannick Vignat
+* Jérôme Teissier
+* Yannick Vignat
 
 _Absents (1) :_
 
-**–** Daniela Drost
+* Daniela Drost
 
 _Ordre du jour :_
 
-**–** Expositions  
-**–** Point Briqu’Events
+* Expositions
+* Point Briqu’Events
 
 -   Briqu’Convention Villeurbanne
 -   Briqu’Expo Toulouse
 -   Briqu’Expo RA
 -   Briqu’Expo Veneux
 
-**–** Comités Régionaux
+* Comités Régionaux
 
 -   Nord
 -   Massif-Central
 -   VoldeCor
 -   Occitanie
 
-**–** Compte Pro La Poste  
-**–** Local Saint Étienne  
-**–** Point adhérents  
-**–** Répartition des tâches pour la transition des partants  
-**–** Site internet
+* Compte Pro La Poste
+* Local Saint Étienne
+* Point adhérents
+* Répartition des tâches pour la transition des partants
+* Site internet
 
 ## Expositions
 

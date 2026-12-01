@@ -27,7 +27,7 @@ Pour renvoyer l’azimut, ce module CMPS03 utilise le capteur de champ magnétiq
 
 La consommation nominale du module est 15mA. Il y a deux manières de récupérer l’angle du module avec le nord magnétique, par interface I2C et par un signal PWM.
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/cmps03.pdf "PDF - 1.2 Mio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/bad597fa9160e0dcc6137aa6.pdf "PDF - 1.2 Mio")
 
 **Doc CMPS03**
 

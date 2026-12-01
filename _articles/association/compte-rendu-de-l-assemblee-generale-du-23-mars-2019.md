@@ -19,12 +19,12 @@ _Début de séance 15h10_
 
 ## Ordre du jour
 
-**–** Le mot du Président  
-**–** Rapport Moral  
-**–** Rapport Financier  
-**–** Renouvellement du Conseil d’Administration  
-**–** FFMF  
-**–** Questions Réponses
+* Le mot du Président
+* Rapport Moral
+* Rapport Financier
+* Renouvellement du Conseil d’Administration
+* FFMF
+* Questions Réponses
 
 ## Décompte des personnes présentes et représentées
 
@@ -73,11 +73,11 @@ Trois de ces Comités Régionaux arrivant à leur terme selon les statuts. Le CA
 
 Vote à bulletin secret du rapport moral :
 
-**–** Pour : 110  
-**–** Contre : 1  
-**–** Abstention : 3  
-**–** Nuls : 0  
-**–** Non Exprimé : 2
+* Pour : 110
+* Contre : 1
+* Abstention : 3
+* Nuls : 0
+* Non Exprimé : 2
 
 **Le rapport moral est approuvé à 110 voix contre 1**
 
@@ -97,16 +97,17 @@ Le président fait un rappel sur ce qu’est le surcoût du Bulk.
 
 **Questions / Réponses :**
 
-**–** **Pascal B** : N’y a t il pas de risque de voir les autres associations être contre le dépôt de nom de BE ?  
+* **Pascal B** : N’y a t il pas de risque de voir les autres associations être contre le dépôt de nom de BE ?
+
 **Réponse** : Non car il y a déjà eu des discussions entre association pour déterminer par convention les noms des expos. Et c’est BE pour nous.
 
 Vote à bulletin secret du rapport financier :
 
-**–** Pour : 111  
-**–** Contre : 1  
-**–** Abstention : 3  
-**–** Nul : 0  
-**–** Non exprimé : 1
+* Pour : 111
+* Contre : 1
+* Abstention : 3
+* Nul : 0
+* Non exprimé : 1
 
 **Le rapport financier est approuvé à 111 voix contre 1**
 
@@ -117,14 +118,15 @@ _16h18_
 Nous procédons au renouvellement de 4 postes du conseil d’administration pour une période de 3 ans. En voici les résultats :
 
 Vote à bulletin secret :  
-**–** Votants 116  
-**–** Exprimés 116
 
-**–** Erik AMZALLAG 105  
-**–** Lydie CANARD-LEPETIT 51  
-**–** Xavier CLAUDEL 63  
-**–** Pierre LAURENGE 101  
-**–** Richard LEMEITER 108
+* Votants 116
+* Exprimés 116
+
+* Erik AMZALLAG 105
+* Lydie CANARD-LEPETIT 51
+* Xavier CLAUDEL 63
+* Pierre LAURENGE 101
+* Richard LEMEITER 108
 
 Sont élus pour 3 ans : Richard LEMEITER, Erik AMZALLAG, Pierre LAURENGE et Xavier CLAUDEL.
 
@@ -138,7 +140,8 @@ _16h34_
 
 **Questions / Réponses :**
 
-**–** **Cédric B** : Comment demander du matériel de l’association ?  
+* **Cédric B** : Comment demander du matériel de l’association ?
+
 **Réponse** : Le plus simple est de faire la demande auprès du CA le plutôt possible. Et il faut que cela soit en rapport avec les LEGO. Plus la demande est faite tôt, plus il est facile d’organiser le transit du matériel.
 
 Rappel de l’élection du MOC de l’année de Denis HAVART. La photo de ce MOC figure sur les cartes d’adhérents 2019.

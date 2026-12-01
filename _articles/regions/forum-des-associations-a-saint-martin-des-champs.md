@@ -25,8 +25,9 @@ Le but de cette participation est la création d’un club LEGO. Déjà, deux é
 La participation à la journée du patrimoine du 19 septembre à Roscoff a été annulée, salle non conforme...
 
 Mes prochains salons :  
-**–** [Kidexpo (du 16 au 18octobre)](/articles/kidexpo-16-17-et-18-octobre-2009/)  
-**–** [salon de Cholet (24 et 25 octobre)](/articles/festival-du-modelisme-cholet-24-et-25-octobre-2009/)
+
+* [Kidexpo (du 16 au 18octobre)](/articles/kidexpo-16-17-et-18-octobre-2009/)
+* [salon de Cholet (24 et 25 octobre)](/articles/festival-du-modelisme-cholet-24-et-25-octobre-2009/)
 
 A bientôt
 

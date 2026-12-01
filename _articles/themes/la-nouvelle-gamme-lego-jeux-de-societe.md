@@ -23,10 +23,11 @@ Je me doute qu’il y aura des détracteurs face à ce nouveau mélange, mais pe
 La gamme complète se compose en dix jeux de différentes tailles. Dix, c’est plutôt pas mal pour un premier jet, on sent que TLC y croit vraiment car sinon ils auraient testé le marché avec deux ou trois jeux différents.
 
 Toutes les boîtes font 6 cm de hauteur, ensuite elles sont réparties en 4 tailles :  
-**–** les petits jeux dans des boites de 14 x 20 cm ;  
-**–** les jeux moyens dans des boites de 14 ou 19 x 27 cm ;  
-**–** les grands jeux dans des boites de 27 x 28 cm ;  
-**–** et le très grand jeux dans une boite de 27 x 42 cm.
+
+* les petits jeux dans des boites de 14 x 20 cm ;
+* les jeux moyens dans des boites de 14 ou 19 x 27 cm ;
+* les grands jeux dans des boites de 27 x 28 cm ;
+* et le très grand jeux dans une boite de 27 x 42 cm.
 
 Comme sur presque toutes les boîtes de jeux de société, TLC a ajouté quelques pictogrammes pour indiquer le nombre de joueurs, l’âge minimum, ainsi que la durée de jeu.
 
@@ -53,15 +54,16 @@ Fait amusant, TLC a ajouté dans les boîtes une [clef plate pour minifig réf 4
 **Décapsuleur de Dé !**
 
 Cette article touche à sa fin mais annonce en fait une série de 10 articles, où je vous ferai une revue complète agrémentée de quelques commentaires pour chaque jeu :  
-**–** [Revue de la boîte 3836 Magikus](/articles/revue-de-la-boite-3836-magikus/)  
-**–** [Revue de la boîte 3841 Minotaurus](/articles/revue-de-la-boite-3841-minotaurus/)  
-**–** [Revue de la boite 3835 Robo Champ](/articles/revue-de-la-boite-3835-robo-champ/)  
-**–** [Revue de la boîte 3838 Lava Dragon](/articles/revue-de-la-boite-3838-lava-dragon/)  
-**–** [Revue de la boîte 3837 Monster 4](/articles/revue-de-la-boite-3837-monster-4/)  
-**–** [Revue de la boîte 3839 Race 3000](/articles/revue-de-la-boite-3839-race-3000/)  
-**–** [Revue de la boîte 3840 Pirate Code](/articles/revue-de-la-boite-3840-pirate-code/)  
-**–** [Revue de la boîte 3842 Lunar Command](/articles/revue-de-la-boite-3842-lunar-command/)  
-**–** [Revue de la boîte 3843 Ramses Pyramid](/articles/revue-de-la-boite-3843-ramses-pyramid/)  
-**–** [Revue de la boîte 3844 Creationary](/articles/revue-de-la-boite-3844-creationary/)
+
+* [Revue de la boîte 3836 Magikus](/articles/revue-de-la-boite-3836-magikus/)
+* [Revue de la boîte 3841 Minotaurus](/articles/revue-de-la-boite-3841-minotaurus/)
+* [Revue de la boite 3835 Robo Champ](/articles/revue-de-la-boite-3835-robo-champ/)
+* [Revue de la boîte 3838 Lava Dragon](/articles/revue-de-la-boite-3838-lava-dragon/)
+* [Revue de la boîte 3837 Monster 4](/articles/revue-de-la-boite-3837-monster-4/)
+* [Revue de la boîte 3839 Race 3000](/articles/revue-de-la-boite-3839-race-3000/)
+* [Revue de la boîte 3840 Pirate Code](/articles/revue-de-la-boite-3840-pirate-code/)
+* [Revue de la boîte 3842 Lunar Command](/articles/revue-de-la-boite-3842-lunar-command/)
+* [Revue de la boîte 3843 Ramses Pyramid](/articles/revue-de-la-boite-3843-ramses-pyramid/)
+* [Revue de la boîte 3844 Creationary](/articles/revue-de-la-boite-3844-creationary/)
 
 A bientôt !

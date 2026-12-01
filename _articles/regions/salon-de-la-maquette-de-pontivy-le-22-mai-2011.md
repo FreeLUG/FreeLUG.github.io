@@ -15,7 +15,8 @@ L’association ART ET COLLECTION de Pontivy organise sa douzième édition, Fre
 Le salon de la maquette se déroulera le dimanche 22 mai 2011 au Palais des Congrès DE Pontivy.
 
 L’objectif de cette manifestation est :  
-**–** une occasion de rencontre et d’échange entre adhérents de la région.  
-**–** de partager votre passion avec le public.
+
+* une occasion de rencontre et d’échange entre adhérents de la région.
+* de partager votre passion avec le public.
 
 Ouverture de l’exposition au public à 9h30

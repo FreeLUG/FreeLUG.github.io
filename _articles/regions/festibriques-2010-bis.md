@@ -41,14 +41,15 @@ Pour ma deuxième participation à Festi’briques, après celle de janvier et l
 **Surface dédiée aux trains 9V et 4.5V**
 
 Quelques données statistiques pour commencer :  
-**–** **2** comme 2 mois de préparation avec l’aide de Bluebrick et d’Excel pour définir la voie de rails extérieure,  
-**–** **3** comme 3 heures de route pour rejoindre Beaune sous la neige impatient de passer de la théorie à la pratique,  
-**–** **4** comme 4 heures de route pour rentrer chez moi après un week end plus que satisfaisant,  
-**–** **9** comme les 9 cantons qui constituent la Ligne de Grande Longueur (voie extérieure),  
-**–** **10** comme 10 heures pour l’installation des voies, de leur alimentation et des trains,  
-**–** **11** comme les 11 alimentations pour électrifier les voies,  
-**–** **40** comme les 40 mètres de câbles électriques pour relier les cantons à leur alimentation,  
-**–** **187** comme les 187 rails droits de la LGL,
+
+* **2** comme 2 mois de préparation avec l’aide de Bluebrick et d’Excel pour définir la voie de rails extérieure,
+* **3** comme 3 heures de route pour rejoindre Beaune sous la neige impatient de passer de la théorie à la pratique,
+* **4** comme 4 heures de route pour rentrer chez moi après un week end plus que satisfaisant,
+* **9** comme les 9 cantons qui constituent la Ligne de Grande Longueur (voie extérieure),
+* **10** comme 10 heures pour l’installation des voies, de leur alimentation et des trains,
+* **11** comme les 11 alimentations pour électrifier les voies,
+* **40** comme les 40 mètres de câbles électriques pour relier les cantons à leur alimentation,
+* **187** comme les 187 rails droits de la LGL,
 
 Heureusement, ma participation ne se réduit pas à cette liste un peu trop austère.
 

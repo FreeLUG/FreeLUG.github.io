@@ -53,28 +53,29 @@ Sur la scène, des membres de Festibriques et de FreeLUG présentaient un grand 
 ![](/media/archive/2009/4a16e6cbf14e45adaeeeafd2.webp)
 
 Tout citer serait trop compliqué, mais en vrac, voici ce que le visiteur pouvait découvrir :  
-**–** un grand diorama Castle réalisé par les Allemands du club [MBFR](http://www.mbfr.org/home/index_d.php)  
-**–** les gammes Castle, proposées par Yannick
+
+* un grand diorama Castle réalisé par les Allemands du club [MBFR](http://www.mbfr.org/home/index_d.php)
+* les gammes Castle, proposées par Yannick
 
 ![](/media/archive/2009/4cafe9adf8a70886f468b09e.webp)
 
   
-**–** des dioramas StarWars  
-**–** un petit diorama Apocalego  
-**–** des dioramas City, notamment de BeLUG, de Jordan et de Laurent  
-**–** des manèges motorisés et illuminés (orchestré par A.Thul, notre doyen de 75 ans)  
-**–** des dioramas espace, notamment celui de Sébastien  
-**–** un cublego géant  
-**–** des tirelires cochons  
-**–** un diorama Harry Potter, mettant en scène les boîtes de la gamme, à travers un grand château et saule cogneur mouvant
+* des dioramas StarWars
+* un petit diorama Apocalego
+* des dioramas City, notamment de BeLUG, de Jordan et de Laurent
+* des manèges motorisés et illuminés (orchestré par A.Thul, notre doyen de 75 ans)
+* des dioramas espace, notamment celui de Sébastien
+* un cublego géant
+* des tirelires cochons
+* un diorama Harry Potter, mettant en scène les boîtes de la gamme, à travers un grand château et saule cogneur mouvant
 
 ![](/media/archive/2009/452f5ae166658f715eccc818.webp)
 
   
-**–** des modèles et créations Technic  
-**–** un stand de présentation du NXT  
-**–** un stand de la First LEGO League  
-**–** etc.
+* des modèles et créations Technic
+* un stand de présentation du NXT
+* un stand de la First LEGO League
+* etc.
 
 Il faut dire qu’avec tous ces exposants venant de France, Belgique, Allemagne, Suisse, Pays-Bas, Danemark... il y avait de quoi voir !
 
@@ -107,9 +108,10 @@ Daniela a choisi d’étendre le thème de l’exposition à tous les sports en 
 **Atelier PFS**
 
 Pierrick de son côté proposait un atelier composé de trois activités :  
-**–** match de sumo ou Techball en alternance ;  
-**–** un tas de briques à faire bouger avec un bulldozer ;  
-**–** un slalom à réaliser avec un module PFS.
+
+* match de sumo ou Techball en alternance ;
+* un tas de briques à faire bouger avec un bulldozer ;
+* un slalom à réaliser avec un module PFS.
 
 ![](/media/archive/2009/f0498a2e555a26f404f7ae89.webp)
 
@@ -205,15 +207,15 @@ Thierry
 
 ## Galerie photos et vidéos
 
-**–** [Galerie d’Erik](/galeries/b6c0e904cb8d44ea00a531e2/)  
-**–** [Galerie de Didier](/galeries/e438af7e4e042b36c0b41d0d/)  
-**–** [Galerie de Phil-c](/galeries/97bb5bda4a03dd34392425ad/)  
-**–** [Galerie de Philo](/galeries/5f31ffa6d9c124fcc168e4c4/)  
-**–** [Galerie de Pierrick](/galeries/0c8becebd0e19219d0ca467b/)  
-**–** [Galerie de Daniel](/galeries/f91eb2eee9a09e9ddfe94376/)  
-**–** [Galerie de Jordan](http://picasaweb.google.com/tuningxxl92/Fanabriques2009#)  
-**–** [Galerie de Yannick](http://picasaweb.google.fr/yann243/Fanabriques200902#)  
-**–** [Galerie de Joris](http://picasaweb.google.fr/BrickActu/Fanabriques_2009#)  
-**–** [Galerie de Jac](/galeries/1f520aa5e509a9ad3b9b6029/)  
-**–** [Vidéos sur Dailymotion](http://www.dailymotion.com/relevance/search/fanabriques)  
-**–** [La page des liens photos et vidéos de Fana’briques](http://fanabriques.freelug.org/?menu=old&langue=fr)
+* [Galerie d’Erik](/galeries/b6c0e904cb8d44ea00a531e2/)
+* [Galerie de Didier](/galeries/e438af7e4e042b36c0b41d0d/)
+* [Galerie de Phil-c](/galeries/97bb5bda4a03dd34392425ad/)
+* [Galerie de Philo](/galeries/5f31ffa6d9c124fcc168e4c4/)
+* [Galerie de Pierrick](/galeries/0c8becebd0e19219d0ca467b/)
+* [Galerie de Daniel](/galeries/f91eb2eee9a09e9ddfe94376/)
+* [Galerie de Jordan](http://picasaweb.google.com/tuningxxl92/Fanabriques2009#)
+* [Galerie de Yannick](http://picasaweb.google.fr/yann243/Fanabriques200902#)
+* [Galerie de Joris](http://picasaweb.google.fr/BrickActu/Fanabriques_2009#)
+* [Galerie de Jac](/galeries/1f520aa5e509a9ad3b9b6029/)
+* [Vidéos sur Dailymotion](http://www.dailymotion.com/relevance/search/fanabriques)
+* [La page des liens photos et vidéos de Fana’briques](http://fanabriques.freelug.org/?menu=old&langue=fr)

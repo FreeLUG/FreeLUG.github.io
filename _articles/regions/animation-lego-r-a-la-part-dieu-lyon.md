@@ -43,8 +43,8 @@ Denis, lui, n’a pas eu le temps d’attaquer son poussin, mais son oeuf est ac
 
 **Conclusion**
 
-**–** Construire de grands modèles avec uniquement des briques 2x4 et 2x8 et en temps limité est une expérience intéressante qui s’apparente pour moi à ce que j’appellerais de l’"extrem building" (en abrégé XB pour Dicky). Denis appelle cela le "Kho Lantha du Lego". En tout cas cela se rapproche de l’exploit sportif et du challenge.
+* Construire de grands modèles avec uniquement des briques 2x4 et 2x8 et en temps limité est une expérience intéressante qui s’apparente pour moi à ce que j’appellerais de l’"extrem building" (en abrégé XB pour Dicky). Denis appelle cela le "Kho Lantha du Lego". En tout cas cela se rapproche de l’exploit sportif et du challenge.
 
-**–** Contrairement à ce qu’on pourrait croire à priori, il est tout à fait possible de construire un grand modèle à plusieurs sans se marcher sur les pieds, et sans que l’unité du modèle ni ses proportions n’en patissent.
+* Contrairement à ce qu’on pourrait croire à priori, il est tout à fait possible de construire un grand modèle à plusieurs sans se marcher sur les pieds, et sans que l’unité du modèle ni ses proportions n’en patissent.
 
-**–** Il serait intéressant de pouvoir réitérer l’expérience, mais un minimum de place est nécessaire pour pouvoir tourner autour du modèle sans bousculer les enfants qui jouent à coté.
+* Il serait intéressant de pouvoir réitérer l’expérience, mais un minimum de place est nécessaire pour pouvoir tourner autour du modèle sans bousculer les enfants qui jouent à coté.

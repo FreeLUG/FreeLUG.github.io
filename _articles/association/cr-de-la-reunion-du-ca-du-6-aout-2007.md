@@ -15,33 +15,36 @@ CR de la réunion du CA du 6 août 2007.
 ## Ordre du jour
 
 _Ordre du jour :_  
-**–** Exposition à Skaerbaek, Danemark  
-**–** Demande d’accord de participation à Expotrain, Haguenau, dimanche 7 octobre  
-**–** Rencontre annuelle des enthousiastes Bugatti  
-**–** Participation à Modelexpo de Neuville de Poitou  
-**–** Point sur la commande des badges  
-**–** Animations SNCF  
-**–** Galerie FreeLUG  
-**–** Article sur la préparation des expositions d’Eric  
-**–** Vidéo concernant le mondial 2006  
-**–** Sources de financement de l’association  
-**–** Investissement dans du matériel pour expositions
+
+* Exposition à Skaerbaek, Danemark
+* Demande d’accord de participation à Expotrain, Haguenau, dimanche 7 octobre
+* Rencontre annuelle des enthousiastes Bugatti
+* Participation à Modelexpo de Neuville de Poitou
+* Point sur la commande des badges
+* Animations SNCF
+* Galerie FreeLUG
+* Article sur la préparation des expositions d’Eric
+* Vidéo concernant le mondial 2006
+* Sources de financement de l’association
+* Investissement dans du matériel pour expositions
 
 _Présents (10) :_  
-**–** Erik Amzallag  
-**–** Jean-Louis Bergamo  
-**–** Emmanuel Bonnard  
-**–** Pascal Brugier  
-**–** Didier Enjary  
-**–** Gaël Frazier  
-**–** Nicolas Huyard  
-**–** Didier Malon  
-**–** Marc Schickelé  
-**–** Jérôme Teissier
+
+* Erik Amzallag
+* Jean-Louis Bergamo
+* Emmanuel Bonnard
+* Pascal Brugier
+* Didier Enjary
+* Gaël Frazier
+* Nicolas Huyard
+* Didier Malon
+* Marc Schickelé
+* Jérôme Teissier
 
 _Excusés (2) :_  
-**–** Eric Létang  
-**–** Gilles Micheletti
+
+* Eric Létang
+* Gilles Micheletti
 
 ## Exposition à Skaerbaek, Danemark
 

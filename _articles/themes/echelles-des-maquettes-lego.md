@@ -20,18 +20,18 @@ Avant tout, et en simplifiant, soulignons que du fait de la nature des pièces L
 
 Tous les rapports d’échelles sont possibles dans l’absolu. Trois échelles retiennent toutefois les suffrages :
 
-**–** L’échelle minifig
+* L’échelle minifig
 
 Les minifigs sont ces petits personnages si populaires. Vous pouvez trouver toutes la collection sur [Minimundo](http://www.minimundo.de/inhalt/englisch/minifigFrameset.htm). Elles mesurent approximativement 4 cm de hauteur. Ceci nous donne une échelle de 1/40 à 1/45.  
 Cette échelle, comme les minifigs, est très populaire.
 
-**–** L’échelle microfig (ou nanofig)
+* L’échelle microfig (ou nanofig)
 
 regroupe en fait l’ensemble des échelles nettement inférieures à celles de l’échelle minifig. (inférieur à 1/50)
 
 L’échelle nanofig est intéressante car c’est un challenge de faire ressemblant avec peu de pièces. Mais c’est une échelle appréciée aussi pour les [bâtiments](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=74081) et les autres modèles de grandes tailles (vaisseaux spatiaux).
 
-**–** L’échelle Technique
+* L’échelle Technique
 
 Elle correspond plus à la gamme Technic® ainsi qu’aux personnages de cette gamme de 9 cm. L’échelle représente alors 1/10 à 1/20. Voir par exemple les maquettes de [Dennis Bosman](http://home.planet.nl/~bosm0959/legotrucks/english.html)
 
@@ -43,15 +43,15 @@ Les échelles plus importantes (échelle 1 par exemple) ne sont pas notablement 
 
 Certains modèles ont des maquettes en plusieurs échelles :
 
-**–** Le X-wing en échelle microfig et minifig
+* Le X-wing en échelle microfig et minifig
 
 ![](/media/archive/2004/b00f94ff304d5c2b621a2393.webp)
 
-**–** La navette spatiale minifig (même si c’est du Technic®) et microfig
+* La navette spatiale minifig (même si c’est du Technic®) et microfig
 
 ![](/media/archive/2004/974f25bc612a050f847001f5.webp)
 
-**–** La formule 1 Ferrari en échelle Technique et en échelle Minifig
+* La formule 1 Ferrari en échelle Technique et en échelle Minifig
 
 ![](/media/archive/2004/0b361f7f3afd5842b7176235.webp)
 

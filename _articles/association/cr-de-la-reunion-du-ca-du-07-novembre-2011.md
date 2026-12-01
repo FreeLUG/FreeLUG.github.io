@@ -17,30 +17,32 @@ CR de la réunion du CA du 07 novembre 2011
 _Début de séance : 20h08_
 
 _Présents (10) :_  
-**–** Erik Amzallag  
-**–** Pierre Charles  
-**–** Pierrick Dauny  
-**–** Daniela Drost  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Jérémy Roblin  
-**–** Jérôme Teissier  
-**–** Laurent Thevenard  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Pierre Charles
+* Pierrick Dauny
+* Daniela Drost
+* Pierre Laurenge
+* Richard Lemeiter
+* Jérémy Roblin
+* Jérôme Teissier
+* Laurent Thevenard
+* Xavier Viallefont
 
 _Excusé (1) :_  
-**–** Emmanuel Bonnard
+
+* Emmanuel Bonnard
 
 _Ordre du jour :_
 
-**–** Expositions :
+* Expositions :
 
 -   Saint Berthevin 2012
 -   Orléans 2012
 -   Journées de l’amitié 2011 (reconduction)
 -   Drancy : proposition pour un atelier supplémentaire un vendredi soir dans l’année.
 
-**–** Autres points :
+* Autres points :
 
 -   Donville-les-bains (50)
 -   Expo Lorraine
@@ -106,21 +108,21 @@ Jérémy, notre interlocuteur FreeLUG/LEGO France, doit rédiger une demande de 
 
 Jean-Claude nous demande de prendre des décisions sur certains points, pour la Briqu’Expo Parigné L’Evêque 2012.
 
-**–** _Dossier de presse/sponsoring_
+* _Dossier de presse/sponsoring_
 
 Jérémy se charge de conduire le dossier, car il l’a suivi depuis le début. Après réflexions, nous décidons d’allouer un budget de travail pour cette deuxième édition. Les recettes de l’exposition 2011 nous permettent d’avancer 800 Euros, qui aideront à la bonne organisation de l’exposition.
 
 Nous décidons aussi du prix des repas pour pouvoir donner une réponse rapide à Jean-Claude, sur ce qu’il sera possible d’offrir à nos exposants. Nous pensons demander une participation, pas définie à ce jour.
 
-**–** _Affiche_
+* _Affiche_
 
 Erik se charge de la création de l’affiche.
 
-**–** _Formulaire d’inscription_
+* _Formulaire d’inscription_
 
 Le formulaire d’inscription est prêt, il va bientôt être mis en place.
 
-**–** _Plan de la salle : taille et surface des modules imposées_
+* _Plan de la salle : taille et surface des modules imposées_
 
 Le plan de la salle est en cours pour connaître les emplacements des personnes inscrites.
 

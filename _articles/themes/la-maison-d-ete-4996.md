@@ -38,10 +38,10 @@ Je dis "petite" puisque qu’elle ne prend pas beaucoup de place, et elle n’a 
 
 **la boite**
 
-**–** Nom de la boite : la maison d’été  
-**–** Numéro de la boite : 4996  
-**–** Nombre de pièces : 522  
-**–** Date de commercialisation : janvier 2008
+* Nom de la boite : la maison d’été
+* Numéro de la boite : 4996
+* Nombre de pièces : 522
+* Date de commercialisation : janvier 2008
 
 On la trouve sur le [shop](http://shop.lego.com/ByTheme/Product.aspx?p=4996&cn=348) pour 29,99€ et dans le commerce.
 

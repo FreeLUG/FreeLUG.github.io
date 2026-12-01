@@ -16,30 +16,33 @@ source_url: "https://www.freelug.org/spip.php?article365"
 ---
 
 **Ordre du jour**  
-**–** Point d’avancement sur le lancement de la commande Bulk 2  
-**–** Point sur la summer AFOL’s Day  
-**–** Animation au PicWic de Rennes au mois de Mai  
-**–** Bilan de la nuit StarWars au Toy’s R Us de La Defense  
-**–** Point sur les bateaux Maersk  
-**–** Proposition d’exposition au Quesnoy sur Deule dans le 59 les 12 et 13 novembre 2005  
-**–** Point sur la vente de produits (Moc...) par des adhérents sur FreeLUG  
-**–** Point sur les t-shirts
+
+* Point d’avancement sur le lancement de la commande Bulk 2
+* Point sur la summer AFOL’s Day
+* Animation au PicWic de Rennes au mois de Mai
+* Bilan de la nuit StarWars au Toy’s R Us de La Defense
+* Point sur les bateaux Maersk
+* Proposition d’exposition au Quesnoy sur Deule dans le 59 les 12 et 13 novembre 2005
+* Point sur la vente de produits (Moc...) par des adhérents sur FreeLUG
+* Point sur les t-shirts
 
 _Présents (9)_  
-**–** Erik Amzallag  
-**–** Jean Louis Bergamo  
-**–** Emmanuel Bonnard  
-**–** Pascal Brugier  
-**–** Gael Frazier  
-**–** Nicolas Huyard  
-**–** Philippe Label  
-**–** Didier Malon  
-**–** Marc Schickelé
+
+* Erik Amzallag
+* Jean Louis Bergamo
+* Emmanuel Bonnard
+* Pascal Brugier
+* Gael Frazier
+* Nicolas Huyard
+* Philippe Label
+* Didier Malon
+* Marc Schickelé
 
 _Excusés (3)_  
-**–** Pascal Bréard  
-**–** Yann Laurent  
-**–** Loys Bailly
+
+* Pascal Bréard
+* Yann Laurent
+* Loys Bailly
 
 _Début de séance : 20h10_
 

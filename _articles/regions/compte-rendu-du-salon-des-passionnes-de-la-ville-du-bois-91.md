@@ -51,10 +51,11 @@ Le moins que l’on puisse dire, c’est que la passion est passée et que comme
 Il faut vraiment préciser que le but de cet article n’est pas de faire de l’auto-satisfaction, car il nous reste beaucoup de choses encore à développer dans notre organisation. Mais même si l’on relativise les réactions du public en se disant que nous représentons une certaine forme de nouveauté qui est déjà un attrait par elle-même, il se confirme expo après expo que nous apportons une solution pour combler les espaces entre les générations.
 
 J’en veux pour preuve :  
-**–** les commentaires des modélistes, qui sont heureux de voir les jeunes qui se massent autour de nos tables et qui après découvrent les réalisations des autres exposants avec un autre regard,  
-**–** les discussions entre les parents et les enfants où ils montrent devant nos modèles historiques, les jeux qui étaient les leurs quand ils avaient l’age de leurs enfants,  
-**–** les mamies qui viennent nous confier que leurs enfants jouaient des heures entières avec leurs briques LEGO®, dont une partie se trouve encore dans un coin du grenier,  
-**–** et tous ceux petits et grands qui nous demandent comment se procurer certains articles du catalogue, que l’on ne voit pas en grande surface.
+
+* les commentaires des modélistes, qui sont heureux de voir les jeunes qui se massent autour de nos tables et qui après découvrent les réalisations des autres exposants avec un autre regard,
+* les discussions entre les parents et les enfants où ils montrent devant nos modèles historiques, les jeux qui étaient les leurs quand ils avaient l’age de leurs enfants,
+* les mamies qui viennent nous confier que leurs enfants jouaient des heures entières avec leurs briques LEGO®, dont une partie se trouve encore dans un coin du grenier,
+* et tous ceux petits et grands qui nous demandent comment se procurer certains articles du catalogue, que l’on ne voit pas en grande surface.
 
 Même le journaliste du journal régional qui est passé nous interviewer, nous a demandé de lui en dire plus, à l’occasion, sur l’univers des jeux LEGO®. Et il n’en revenait pas que nous ayons préparé une plaquette presse à son attention "Oui, oui, c’est pour vous !".
 

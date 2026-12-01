@@ -13,7 +13,7 @@ source_url: "https://www.freelug.org/spip.php?article335"
 Ci-dessous la traduction du [message envoyé par Jan](http://news.lugnet.com/lego/?n=2742)  
 , représentant LEGO pour les fans en Europe. Nous l’avons rencontré à LW.
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Invitation_AFOL_Mindstorms_tournament.pdf "PDF - 55.3 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/78c2923aec5c6c768256226b.pdf "PDF - 55.3 kio")
 
 **Invitation AFOL Mindstorms tournament**
 
@@ -71,9 +71,11 @@ Jan
 ## **Ajout par mail du 30 novembre 2004**
 
 Quelques petites modifications dans les règles du tournoi :  
-**–** chaque équipe est autorisée à utiliser l’environnement de programmation qu’elle souhaite, mais doit egalement apporter son propre matériel informatique.
 
-**–** Chaque équipe dispose des pièces Mindstorms suivantes pour leur robot :  
+* chaque équipe est autorisée à utiliser l’environnement de programmation qu’elle souhaite, mais doit egalement apporter son propre matériel informatique.
+
+* Chaque équipe dispose des pièces Mindstorms suivantes pour leur robot :
+
 1 RCX  
 3 moteurs  
 2 capteurs de lumiere  

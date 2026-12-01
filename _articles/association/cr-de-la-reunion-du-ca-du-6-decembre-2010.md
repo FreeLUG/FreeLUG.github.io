@@ -17,43 +17,46 @@ CR de la réunion du CA du 6 Décembre 2010
 _Début de séance : 20h02_
 
 _Présents (11) :_  
-**–** Erik Amzallag  
-**–** Emmanuel Bonnard  
-**–** Pierre Charles  
-**–** Pierrick Dauny  
-**–** Daniela Drost  
-**–** Nicolas Huyard  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Jérôme Teissier  
-**–** Laurent Thevenard  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Emmanuel Bonnard
+* Pierre Charles
+* Pierrick Dauny
+* Daniela Drost
+* Nicolas Huyard
+* Pierre Laurenge
+* Richard Lemeiter
+* Jérôme Teissier
+* Laurent Thevenard
+* Xavier Viallefont
 
 _Ordre du jour :_
 
 -   Expositions à valider :  
-    **–** Inscription pour le Mondial du modélisme  
-    **–** Salon du jouet en 2011 (Gilles Bordier)  
-    **–** Exposition de Saizerais  
-    **–** Exposition au grand Palais et à Helsinki
+
+    * Inscription pour le Mondial du modélisme
+    * Salon du jouet en 2011 (Gilles Bordier)
+    * Exposition de Saizerais
+    * Exposition au grand Palais et à Helsinki
 
 -   Autres points :  
-    **–** Point sur l’exposition de Parigné-l’Evêque.  
-    **–** Le LUGBulk 2011.  
-    **–** Point sur la vente des Minifig Série 1.  
-    **–** Point sur la vente des Minifig Série 2.  
-    **–** Point sur la commande des Minifig Série 3.  
-    **–** Point sur la vente de BJ à Beaune.  
-    **–** Achat des badges FreeLUG.  
-    **–** Vêtements FreeLUG.  
-    **–** Voyage a Billund.  
-    **–** Concours AG (JAC et Richard).  
-    **–** Concours divers (Carte de membre etc.).  
-    **–** Cycle Ambassadeur 8.  
-    **–** Le compte Paypal.  
-    **–** Echange avec Jérémy.  
-    **–** Stock des dons de LEGO.  
-    **–** Gestion du trombinoscope.
+
+    * Point sur l’exposition de Parigné-l’Evêque.
+    * Le LUGBulk 2011.
+    * Point sur la vente des Minifig Série 1.
+    * Point sur la vente des Minifig Série 2.
+    * Point sur la commande des Minifig Série 3.
+    * Point sur la vente de BJ à Beaune.
+    * Achat des badges FreeLUG.
+    * Vêtements FreeLUG.
+    * Voyage a Billund.
+    * Concours AG (JAC et Richard).
+    * Concours divers (Carte de membre etc.).
+    * Cycle Ambassadeur 8.
+    * Le compte Paypal.
+    * Echange avec Jérémy.
+    * Stock des dons de LEGO.
+    * Gestion du trombinoscope.
 
 ## Expositions à valider
 
@@ -86,9 +89,10 @@ L’exposition est validée par le CA.
 Nous avons reçu une première affiche dont nous débattons en réunion. Il se trouve que l’association n’apparaît pas de manière assez importante sur l’affiche. Nous demandons une modification.
 
 Nous décidons aussi du prix d’entrée. Après vote, il s’établit comme suit :  
-**–** 2 Euros, plus de 15 ans ;  
-**–** 1 Euro entre 15 et 6 ans ;  
-**–** Gratuit pour les moins de 6 ans.
+
+* 2 Euros, plus de 15 ans ;
+* 1 Euro entre 15 et 6 ans ;
+* Gratuit pour les moins de 6 ans.
 
 ## Le LUGBulk 2011
 

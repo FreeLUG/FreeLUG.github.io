@@ -68,9 +68,10 @@ N’étant absolument pas un grand _Technic_ien, et préférant grandement le _S
 Ce moulin à eau permet la remontée des balles dans sa grande roue.
 
 Bien sûr, quelques soucis sont apparus :  
-**–** résistance moyenne à une charge importante : si trop de balles arrivent, la roue se charge trop, tourne moins vite et n’arrive plus à ejecter correctement les balles (il va falloir que je fasse un mécanisme de récupération :) )  
-**–** quelques blocages en entrée de la roue (un petit bras qui viendra pousser les balles est à rajouter).  
-**–** casse d’un élastique... prévoir du matériel de rechange.
+
+* résistance moyenne à une charge importante : si trop de balles arrivent, la roue se charge trop, tourne moins vite et n’arrive plus à ejecter correctement les balles (il va falloir que je fasse un mécanisme de récupération :) )
+* quelques blocages en entrée de la roue (un petit bras qui viendra pousser les balles est à rajouter).
+* casse d’un élastique... prévoir du matériel de rechange.
 
 Sinon, dès que le bon rythme des balles en entrée a été trouvé, le résultat était parfait. Un bon entrainement avant Reims !
 

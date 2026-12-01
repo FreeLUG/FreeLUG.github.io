@@ -13,9 +13,10 @@ source_url: "https://www.freelug.org/spip.php?article1159"
 Pour explorer les fonds marins, nos valeureux plongeurs possèdent un large choix de véhicules.
 
 Référence : 8059  
-**–** Nom : Le tout-terrain des profondeurs  
-**–** Nombre de pièces : 119  
-**–** Prix : 14,90€ sur le [S@H](http://shop.lego.com/ByTheme/Product.aspx?p=8059&cn=616&d=70)
+
+* Nom : Le tout-terrain des profondeurs
+* Nombre de pièces : 119
+* Prix : 14,90€ sur le [S@H](http://shop.lego.com/ByTheme/Product.aspx?p=8059&cn=616&d=70)
 
 Seul véhicule à roues de la gamme, ce tout-terrain a pour mission l’exploration des fonds marins.
 

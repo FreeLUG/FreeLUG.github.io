@@ -80,8 +80,9 @@ Naissance d’une moto qui va tenir plus de 15ans avec une nouvelle pièce très
 **Pièce X81**
 
 C’est une moto petite avec laquelle il est plaisant de jouer mais attention à l’accident avec la roue avant, il ne faut pas appuyer fort sur l’avant sinon c’est la casse assurée... Son évolution dans les années 80 est assez faible et l’habillage reste assez classique quelque soit le set. Cependant il est à noter deux petites anecdotes :  
-**–** la première concerne la couleur des jantes qui passe de "red" (rouge) à "trans-clear" (transparent clair) durant les années 80 mais LEGO n’a pas respecté à la lettre les sets : pour avoir ouvert le set 6522 en MISB j’ai eu la mauvaise surprise d’avoir des jantes différentes de celles annoncées : je me suis retrouvé avec les vieilles jantes.  
-**–** la deuxième concerne les phares : un coup carrés, un coup ronds, un coup les 2, un coup avec tenon, un coup lisses... Ce qui fait que vous avez des sets motos classiques mais qui restent montés de façon originale.
+
+* la première concerne la couleur des jantes qui passe de "red" (rouge) à "trans-clear" (transparent clair) durant les années 80 mais LEGO n’a pas respecté à la lettre les sets : pour avoir ouvert le set 6522 en MISB j’ai eu la mauvaise surprise d’avoir des jantes différentes de celles annoncées : je me suis retrouvé avec les vieilles jantes.
+* la deuxième concerne les phares : un coup carrés, un coup ronds, un coup les 2, un coup avec tenon, un coup lisses... Ce qui fait que vous avez des sets motos classiques mais qui restent montés de façon originale.
 
 Notez qu’au départ les motos de police sont grises avec visière police (1983-1984)...
 
@@ -215,9 +216,10 @@ La moto de police qui sort en 2005 est révolutionnaire par son réalisme esthé
 ## III) Présentation du set 7235
 
 _Un petit set bien sympa_  
-**–** Date : 2005-2007  
-**–** Nombre de pièces : 28  
-**–** Prix : entre 3 et 3.99euros
+
+* Date : 2005-2007
+* Nombre de pièces : 28
+* Prix : entre 3 et 3.99euros
 
 Bien que j’ai été dans ceux qui en premier ont traité ce set de Playmobil avant de l’avoir eu dans les mains, je dois avouer m’être largement trompé... Je critique aujourd’hui seulement le design de la boite trop proche de Playmobil... et je suis tombé largement fou de ce set puisque j’en possède 140 exemplaires.
 
@@ -283,16 +285,18 @@ P.S. : je ne pouvais pas finir cet article sans parler d’un set d’exception
 La taille des différents sets varie selon le nombre de pièces... mais chaque set compte et une simple petite moto peut devenir une grande aventure dans toute une vie... la preuve !!! ;0)
 
 Liens internet :  
-**–** [http://www.brickshelf.com/cgi-bin/g...](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=114908)  
-**–** [http://www.brickshelf.com/cgi-bin/g...](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=263028)  
-**–** [http://www.brickshelf.com/cgi-bin/g...](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=116057)  
-**–** [http://www.mnop.de/steinbohrer/](http://www.mnop.de/steinbohrer/)  
-**–** [http://www.brickshelf.com/cgi-bin/g...](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=227459)
+
+* [http://www.brickshelf.com/cgi-bin/g...](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=114908)
+* [http://www.brickshelf.com/cgi-bin/g...](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=263028)
+* [http://www.brickshelf.com/cgi-bin/g...](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=116057)
+* [http://www.mnop.de/steinbohrer/](http://www.mnop.de/steinbohrer/)
+* [http://www.brickshelf.com/cgi-bin/g...](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=227459)
 
 Liens sympas :  
-**–** [http://www.brickshelf.com/cgi-bin/g...](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=252156)  
-**–** [http://www.brickshelf.com/cgi-bin/g...](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=165744)  
-**–** [http://www.brickshelf.com/cgi-bin/g...](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=172657)  
-**–** [http://www.brickshelf.com/cgi-bin/g...](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=112861)
+
+* [http://www.brickshelf.com/cgi-bin/g...](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=252156)
+* [http://www.brickshelf.com/cgi-bin/g...](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=165744)
+* [http://www.brickshelf.com/cgi-bin/g...](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=172657)
+* [http://www.brickshelf.com/cgi-bin/g...](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=112861)
 
 ![](/media/archive/2007/0d06d21365f14ca5188c465b.webp)

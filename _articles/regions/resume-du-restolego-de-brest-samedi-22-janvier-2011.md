@@ -49,4 +49,4 @@ _Julien_
 
 * * *
 
-**–** [Photos de Jean-Marc](/galeries/aeb4548931a65178b1804f5b/)
+* [Photos de Jean-Marc](/galeries/aeb4548931a65178b1804f5b/)

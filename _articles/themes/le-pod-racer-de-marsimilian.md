@@ -29,10 +29,11 @@ Donc, comme expliqué plus haut, le pod que j’ai créé est construit sur le m
 **Le Pod de Marsimilien.**
 
 Quelques caractéristiques techniques purement inventées aussi. Mais, ça fait plus "vrai".  
-**–** Modèle : Podracer "court" BY-2735  
-**–** Constructeur : JAC  
-**–** Moteurs : 2 réacteurs de poussée Mega-TUB XZ-24 et 2 réacteurs/accélérateur A2P-GW  
-**–** Dimensions : Cockpit 3,05m ; Moteurs 4,30m ; Envergure impossible à déterminer.
+
+* Modèle : Podracer "court" BY-2735
+* Constructeur : JAC
+* Moteurs : 2 réacteurs de poussée Mega-TUB XZ-24 et 2 réacteurs/accélérateur A2P-GW
+* Dimensions : Cockpit 3,05m ; Moteurs 4,30m ; Envergure impossible à déterminer.
 
 Des détails des imposants moteurs :
 

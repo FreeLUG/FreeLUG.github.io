@@ -29,10 +29,12 @@ Pour finir, les petits jeunes, malgré mes problèmes d’audition, sont venus m
 Durant le salon, j’ai été approché par un organisateur de Dinan qui "me" veut pour la mi-septembre, le problème, c’est qu’on m’a volé le dossier d’inscription, je recherche depuis...
 
 Prochains passages des petites briques :  
-**–** Crozon (19 et 20 avril) trains seulement,  
-**–** Carantec, à coté de Morlaix, le week-end suivant (bateaux) uniquement,  
-**–** le salon de la maquette de Saint-Martin-des-Champs les 17 et 18 mai,  
-**–** D’autres expositions sont prévues à Huelgoat (mi juin) et  
+
+* Crozon (19 et 20 avril) trains seulement,
+* Carantec, à coté de Morlaix, le week-end suivant (bateaux) uniquement,
+* le salon de la maquette de Saint-Martin-des-Champs les 17 et 18 mai,
+* D’autres expositions sont prévues à Huelgoat (mi juin) et
+
 FanaBriques fin juin.
 
 Aux bretons qui me lisent, je reste à votre disposition pour toute information concernant un salon cité ci-dessus proche de chez vous.

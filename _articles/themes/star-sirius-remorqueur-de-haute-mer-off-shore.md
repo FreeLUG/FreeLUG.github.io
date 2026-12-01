@@ -45,6 +45,7 @@ Prochainement, un nouveau bateau : un bateau des Phares et Balises.
 * * *
 
 Mes autres bateaux déjà présentés :  
-**–** [Le "HJELMELAND", ferry norvégien](/articles/le-hjelmeland-ferry-norvegien/)  
-**–** [Le bateau pompe](/articles/le-bateau-pompe-de-jean-marc/)  
-**–** [Le patrouilleur des Affaires maritimes](/articles/le-patrouilleur-des-affaires-maritimes/)
+
+* [Le "HJELMELAND", ferry norvégien](/articles/le-hjelmeland-ferry-norvegien/)
+* [Le bateau pompe](/articles/le-bateau-pompe-de-jean-marc/)
+* [Le patrouilleur des Affaires maritimes](/articles/le-patrouilleur-des-affaires-maritimes/)

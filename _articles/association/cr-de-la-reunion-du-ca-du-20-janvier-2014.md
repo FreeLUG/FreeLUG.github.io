@@ -17,33 +17,34 @@ CR de la réunion du CA du 20 Janvier 2014
 _Début de séance : 20h40_
 
 _Présents (10) :_  
-**–** Erik Amzallag  
-**–** Pierre Charles  
-**–** Sébastien Hamon  
-**–** Daniela Drost  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Jérémy Roblin  
-**–** Jérôme Teissier  
-**–** Philippe Label  
-**–** Jean-Claude Petit
+
+* Erik Amzallag
+* Pierre Charles
+* Sébastien Hamon
+* Daniela Drost
+* Pierre Laurenge
+* Richard Lemeiter
+* Jérémy Roblin
+* Jérôme Teissier
+* Philippe Label
+* Jean-Claude Petit
 
 _Excusés (1) :_
 
-**–** Xavier Viallefont
+* Xavier Viallefont
 
 _Ordre du jour :_
 
-**–** Expositions  
-**–** Préparation de l’AG  
-**–** La charte  
-**–** Les nappes  
-**–** Inventaire des besoins matériels  
-**–** Point assurance  
-**–** Commandes groupées  
-**–** Statuts de l’association  
-**–** Point comptabilité  
-**–** Point sur les évènements de 2014 pour l’association
+* Expositions
+* Préparation de l’AG
+* La charte
+* Les nappes
+* Inventaire des besoins matériels
+* Point assurance
+* Commandes groupées
+* Statuts de l’association
+* Point comptabilité
+* Point sur les évènements de 2014 pour l’association
 
 ## Expositions
 

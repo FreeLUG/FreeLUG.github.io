@@ -207,16 +207,17 @@ Pour compléter la panoplie du parfait ninja, quoi de mieux qu’un planeur ? U
 * * *
 
 La construction, que je ne vais pas détailler plus (il y a trop d’étapes !), se fait ainsi :  
-**–** sachets 1 et 2 pour le marché des contrebandiers  
-**–** sachets 3 et 4 pour la forge  
-**–** sachets 5 et 6 pour la salle aux ombres chinoises  
-**–** sachet 7 pour une partie du premier étage  
-**–** sachet 8 pour le second étage et la fin du premier  
-**–** sachet 9 pour le second étage et le début du troisième  
-**–** sachet 10 pour la suite du troisième  
-**–** sachet 11 pour le toit et la pointe (mais pas les toits inclinés)  
-**–** sachet 12 pour les toits inclinés  
-**–** sachet 13 pour le pont, le planeur et le chariot de feux d’artifice.
+
+* sachets 1 et 2 pour le marché des contrebandiers
+* sachets 3 et 4 pour la forge
+* sachets 5 et 6 pour la salle aux ombres chinoises
+* sachet 7 pour une partie du premier étage
+* sachet 8 pour le second étage et la fin du premier
+* sachet 9 pour le second étage et le début du troisième
+* sachet 10 pour la suite du troisième
+* sachet 11 pour le toit et la pointe (mais pas les toits inclinés)
+* sachet 12 pour les toits inclinés
+* sachet 13 pour le pont, le planeur et le chariot de feux d’artifice.
 
 Il y a un peu de répétition de construction, pour les piliers ou les toits, mais rien de dramatique.
 

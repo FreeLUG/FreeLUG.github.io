@@ -22,15 +22,17 @@ Généralement, lorsque l’on parle de train à grande vitesse, on oublie souve
 Nous en étions donc restés à Saint Rambert qui a vu la deuxième (et finalement dernière) sortie de la LGV 1. En effet, les multiples runs des trains sur la LGV et les discussions lors de l’exposition de Saint Rambert, plus ensuite pas mal d’échanges de mails ont imposé une seule conclusion possible : une LGV V2 doit être faite pour Fana’briques 2010.
 
 Les principaux points retenus pour cette LGV 2 sont :  
-**–** faire des tronçons de voies un petit peu plus long ( 128 tenons au lieu de 96)  
-**–** trouver un système de traverses plus "réaliste" vis à vis d’une LGV réelle  
-**–** faire des courbes de grand rayon  
-**–** faire des courbes avec clothoide en début et fin de courbe  
-**–** faire des courbes avec un dévers important mais réaliste.
+
+* faire des tronçons de voies un petit peu plus long ( 128 tenons au lieu de 96)
+* trouver un système de traverses plus "réaliste" vis à vis d’une LGV réelle
+* faire des courbes de grand rayon
+* faire des courbes avec clothoide en début et fin de courbe
+* faire des courbes avec un dévers important mais réaliste.
 
 Enfin l’objectif est d’avoir une LGV 2 complète, c’est à dire :  
-**–** 2 virages complets en LGV 2  
-**–** un aller et un retour ( environ 2x30 mètres) en LGV 2
+
+* 2 virages complets en LGV 2
+* un aller et un retour ( environ 2x30 mètres) en LGV 2
 
 Ce qui fait donc environ 80 mètres de voie nouvelle à complètement construire.
 
@@ -54,8 +56,9 @@ Vient ensuite le ballast et l’accroche du rails sur les traverses.
 
 Après pas mal de recherches une solution plus réaliste et "full LEGO" sans les petits graviers est retenue en utilisant des semelles de rails qui seront implantées directement dans les plaques de ballast.  
 Le ballast est constitué d’une base plate de 10 tenons de large sur laquelle est posée une plaque de 8 tenons de large :  
-**–** les plaques de 8 tenons sont en Light bluish gray  
-**–** les bases plates sont en light gray
+
+* les plaques de 8 tenons sont en Light bluish gray
+* les bases plates sont en light gray
 
 La légère différence de couleur donne un effet de relief/ombre un peu plus réaliste.
 
@@ -73,20 +76,22 @@ La nouvelle éclisse est plus simple, plus petite et plus rapide à monter avec 
 Toutefois, pour prévenir une usure prématuré du patin du rail au point de fixation, j’ai ajouté une rondelle car l’aluminium est très malléable.
 
 Ce qui, tous ces choix faits, donne la liste de courses suivante pour une LGV d’environ 80 mètres virages compris :  
-**–** 160 mètres de rails aluminium code 250  
-**–** 9000 semelles  
-**–** 2000 plaque 4x8 light blue gray à usiner  
-**–** 800 plaques 2x8 light blue gray à usiner  
-**–** 80 mètres de base plate light gray largeur 10 tenons pour le socle du ballast  
-**–** 160 éclisses
+
+* 160 mètres de rails aluminium code 250
+* 9000 semelles
+* 2000 plaque 4x8 light blue gray à usiner
+* 800 plaques 2x8 light blue gray à usiner
+* 80 mètres de base plate light gray largeur 10 tenons pour le socle du ballast
+* 160 éclisses
 
 J’en profite pour remercier ici [l’Atelier Vaporiste](http://www.atelier-vaporiste.com/) qui a été d’une aide indispensable pour avoir réussi à me trouver les semelles et les éclisses que je voulais et qui au départ n’étaient pas dans le catalogue de son magasin.
 
 ## Les usinages
 
 Au final il y a deux usinages à faire :  
-**–** un sur les rails auxquels il faut enlever 5/10ème de mm de chaque côté du patin.  
-**–** un sur les plaques (4x8 et 2x8) : enlever complètement un tenon sur deux dans la longueur ( les 2ème et 6ème dans la largeur) et enlever aussi environ la moitié des deux tenons adjacent dans la largeur. Ensuite pour terminer, il faut faire un perçage de diamètre 4,5 mm. Ces deux usinages vont permettre de monter la semelle qui donnera précisément l’écartement des rails.
+
+* un sur les rails auxquels il faut enlever 5/10ème de mm de chaque côté du patin.
+* un sur les plaques (4x8 et 2x8) : enlever complètement un tenon sur deux dans la longueur ( les 2ème et 6ème dans la largeur) et enlever aussi environ la moitié des deux tenons adjacent dans la largeur. Ensuite pour terminer, il faut faire un perçage de diamètre 4,5 mm. Ces deux usinages vont permettre de monter la semelle qui donnera précisément l’écartement des rails.
 
 ![](/media/archive/2012/08df209ad0a2f019a6e3ffb2.webp)
 
@@ -125,13 +130,16 @@ Pour le dévers, j’ai utilisé un jeux de cales progressif pour passer de 0° 
 ![](/media/archive/2012/96d536924adf297f06e4fd88.webp)
 
 J’ai collé ces cales profilées sur le tracé à l’échelle 1 puis j’ai rempli avec du plâtre les intervalles pour faite le socle. Ce modèle de socle m’a ensuite permit de faire les moules ad hoc. Puis j’ai utilisé ces moules pour faire le socle des courbes. J’ai du faire 3 moules :  
-**–** un moule R1500 à dévers constant à 13°,  
-**–** un moule clothoide à droite à dévers progressif de 0° à 13°,  
-**–** un moule clothoide à gauche à dévers progressif de 0° à 13°,
+
+* un moule R1500 à dévers constant à 13°,
+* un moule clothoide à droite à dévers progressif de 0° à 13°,
+* un moule clothoide à gauche à dévers progressif de 0° à 13°,
 
 Les moules sont fait en deux couches :  
-**–** une première couche fine d’environ 1cm en silicone,  
-**–** une deuxième couche en plâtre armé de grillage  
+
+* une première couche fine d’environ 1cm en silicone,
+* une deuxième couche en plâtre armé de grillage
+
 L’ensemble donne un moule rigide.
 
 Le socle des courbes est fait en fibre de verre bourrée de vieilles briques ou plates LEGO (noble fin s’il en est !).
@@ -157,8 +165,9 @@ Le compromis est : (22+6)=26. 26/2=13° ce qui finalement se révélera quasi r
 ## La construction
 
 Cela étant fixé, il n’y a plus qu’à construire :  
-**–** 60 mètres de ligne droite  
-**–** environ 20 mètres de courbe
+
+* 60 mètres de ligne droite
+* environ 20 mètres de courbe
 
 Pour la ligne droite, les plaques ballast utilisées pour monter les semelles de rails sont des 4X8 light bluish gray soit 960 plaques. Le choix des 4X8 ainsi que la couleur light bluish gray est lié à un arbitrage économique : c’était le meilleur rapport prix/surface par rapport au prix des pièces sur Bricklink.
 
@@ -189,9 +198,10 @@ Après un beta montage chez moi, la première sortie de cette LGV V2 s’est fai
 Ces courbes permettent une vitesse de passage beaucoup plus rapide pour les TGV mais les autres trains en profitent aussi car ils s’inscrivent dans ces courbes de façon beaucoup plus réaliste par rapport à leur échelle.
 
 **Voir les vidéos :**  
-**–** [Fana’briques 2010 - le Thalys](http://youtu.be/5DZnSroTRLA)  
-**–** [Chatenois le Royal 2011 - le Thalys](http://youtu.be/641Q0nafjBU)  
-**–** [Chatenois le Royal 2011 - Tain Octan](http://youtu.be/6LNnC0hf3Ts)
+
+* [Fana’briques 2010 - le Thalys](http://youtu.be/5DZnSroTRLA)
+* [Chatenois le Royal 2011 - le Thalys](http://youtu.be/641Q0nafjBU)
+* [Chatenois le Royal 2011 - Tain Octan](http://youtu.be/6LNnC0hf3Ts)
 
 Voilà ; vous savez tout. Non, il n’y aura pas de LGV 3 car c’est vraiment un gros chantier !
 

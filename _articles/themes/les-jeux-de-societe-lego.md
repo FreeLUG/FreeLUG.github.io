@@ -48,11 +48,12 @@ Et le jeu Bionicle, qui lui s’adresse aux plus grands (à partir de 8 ans) et 
 Ce jeu qui est accessible aux enfants à partir de 5 ans permet de jouer de 2 à 4 joueurs.
 
 Il comprend :  
-**–** Un plateau de jeu de 28 cases, comportant 2 zones de stockage des pièces.  
-**–** 20 cartes mission (modèle à construire) réparties en 5 familles de 4 cartes.  
-**–** Un dé.  
-**–** 4 casquettes de minifig faisant office de pion.  
-**–** 68 autres pièces LEGO® réparties en 49 pièces normales et 19 pièces spéciales.
+
+* Un plateau de jeu de 28 cases, comportant 2 zones de stockage des pièces.
+* 20 cartes mission (modèle à construire) réparties en 5 familles de 4 cartes.
+* Un dé.
+* 4 casquettes de minifig faisant office de pion.
+* 68 autres pièces LEGO® réparties en 49 pièces normales et 19 pièces spéciales.
 
 **But du jeu**
 
@@ -94,11 +95,11 @@ Ce jeu s’adresse également aux enfants à partir de 5 ans et il peut se jouer
 
 Il comprend :
 
-**–** Des pièces LEGO® permettant de construire 4 voitures de courses,  
-**–** Quelques pièces supplémentaires pour réaliser les "bonus de piste" et les marqueurs de tour.  
-**–** 25 éléments de circuit,  
-**–** 1 disque en carton faisant office de dé.  
-**–** 12 cartes podium.
+* Des pièces LEGO® permettant de construire 4 voitures de courses,
+* Quelques pièces supplémentaires pour réaliser les "bonus de piste" et les marqueurs de tour.
+* 25 éléments de circuit,
+* 1 disque en carton faisant office de dé.
+* 12 cartes podium.
 
 **But du jeu**
 
@@ -156,15 +157,15 @@ Pour l’anecdote, le seul "élément LEGO®" présent dans la boîte est en fai
 
 En détail, la boîte comporte :
 
-**–** 20 segments de plateau de jeu à assembler.  
-**–** 6 pions TOA, avec 6 cartes associées.  
-**–** 3 dés spéciaux.  
-**–** 12 jetons Turaga (petits Bionicles alliés).  
-**–** 24 jetons Kanohi (masques de pouvoir).  
-**–** 9 jetons de serrure du temple.  
-**–** 24 jetons clé du temple.  
-**–** 57 jetons maléfiques Rahi.  
-**–** le fameux "couvercle", temple de Makuta.
+* 20 segments de plateau de jeu à assembler.
+* 6 pions TOA, avec 6 cartes associées.
+* 3 dés spéciaux.
+* 12 jetons Turaga (petits Bionicles alliés).
+* 24 jetons Kanohi (masques de pouvoir).
+* 9 jetons de serrure du temple.
+* 24 jetons clé du temple.
+* 57 jetons maléfiques Rahi.
+* le fameux "couvercle", temple de Makuta.
 
 ![](/media/archive/2004/b9fc48fe8fbebd9459846f90.webp)
 

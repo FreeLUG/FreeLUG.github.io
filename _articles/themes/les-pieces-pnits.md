@@ -22,7 +22,8 @@ Pour faire simple, je vais leur donner un nom : Parts Not In The Sets (PNITS) Q
 ## D’où proviennent-elles ?
 
 Il y a 2 catégories :  
-**–** Des pièces qui ne possèdent pas le marquage prévu pour un set LEGO où elles sont uniques dans la couleur donnée. Elles échappent à cette opération car on peut supposer que le nombre de pièces fabriquées est plus important que le nombre de pièces nécessaires pour réaliser la quantité de boites à commercialiser (Par exemple, on est obligé de produire 300000 pièces pour une utilisation de 240000 pour mettre dans les sets).
+
+* Des pièces qui ne possèdent pas le marquage prévu pour un set LEGO où elles sont uniques dans la couleur donnée. Elles échappent à cette opération car on peut supposer que le nombre de pièces fabriquées est plus important que le nombre de pièces nécessaires pour réaliser la quantité de boites à commercialiser (Par exemple, on est obligé de produire 300000 pièces pour une utilisation de 240000 pour mettre dans les sets).
 
 Exemple :  
 Brick 1x6x5 trans. clear avec marquage « panneau de but basket »
@@ -50,7 +51,8 @@ et la pièce PNITS :
 
 **Wedge 16 x 4 Triple Curved**
 
-**–** Des pièces fabriquées exclusivement pour l’usage des Masters Builders pour les créations dans le parc LEGOLAND.  
+* Des pièces fabriquées exclusivement pour l’usage des Masters Builders pour les créations dans le parc LEGOLAND.
+
 Exemple :  
 Brick 1x6x5 Green
 

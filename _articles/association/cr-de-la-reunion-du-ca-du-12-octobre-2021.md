@@ -17,34 +17,36 @@ CR de la réunion du CA du 12 octobre 2021
 _Début de séance : 20h42_
 
 _Présents (10) :_  
-**–** Erik Amzallag  
-**–** Chrystelle Aubin-Maquet  
-**–** Olivier Barbier  
-**–** Emmanuel Bonnard  
-**–** Pierre Charles  
-**–** Xavier Claudel  
-**–** Sébastien Hamon  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Stéphane Paradot
+
+* Erik Amzallag
+* Chrystelle Aubin-Maquet
+* Olivier Barbier
+* Emmanuel Bonnard
+* Pierre Charles
+* Xavier Claudel
+* Sébastien Hamon
+* Pierre Laurenge
+* Richard Lemeiter
+* Stéphane Paradot
 
 _Excusés (0) :_
 
 _Absents (1) :_  
-**–** François Disdier
+
+* François Disdier
 
 _Ordre du jour :_
 
-**–** Exposition validée  
-**–** Exposition à valider  
-**–** Retour sur les expositions passées en septembre.  
-**–** Bulk 2022  
-**–** CoR  
-**–** Futures Briqu’Expo  
-**–** Future exposition en région parisienne  
-**–** Préparation COT  
-**–** CR en attente (x2)  
-**–** Questions diverses
+* Exposition validée
+* Exposition à valider
+* Retour sur les expositions passées en septembre.
+* Bulk 2022
+* CoR
+* Futures Briqu’Expo
+* Future exposition en région parisienne
+* Préparation COT
+* CR en attente (x2)
+* Questions diverses
 
 ## Expositions validées
 

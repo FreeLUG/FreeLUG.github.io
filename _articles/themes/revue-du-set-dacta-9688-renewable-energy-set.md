@@ -52,19 +52,20 @@ avec le détail de son accumulateur (de 150 mAh ! Attention les yeux ! Livré 
 ![](/media/archive/2010/999f28ed095b00ce64b6ae9d.webp)
 
 Voici les autres pièces composant ce set :  
-**–** La cellule solaire :
+
+* La cellule solaire :
 
 [![](/media/archive/2010/48c2bdb3c27e869b2b2403ab.webp)](/media/archive/2010/original-d80c7a0259694ea9e71affae.webp)
 
 [![](/media/archive/2010/49cad85f66bda626df58279c.webp)](/media/archive/2010/original-ba04787a5b7bc8c04e3d7d1f.webp)
 
-**–** Le moteur-générateur (que Philo va certainement tester bientôt pour compléter son comparatif des moteurs LEGO) :
+* Le moteur-générateur (que Philo va certainement tester bientôt pour compléter son comparatif des moteurs LEGO) :
 
 ![](/media/archive/2010/9e6fd8804ae0d7f481caa4df.webp)
 
 [![](/media/archive/2010/2376c3f5936e10e1c6831857.webp)](/media/archive/2010/original-f25b9e5e68006500740e91b9.webp)
 
-**–** Les pales :
+* Les pales :
 
 [![](/media/archive/2010/414cf900f8378ba7871e263c.webp)](/media/archive/2010/original-21f84ed0dbc2ff0f29273cfc.webp)
 
@@ -74,7 +75,7 @@ Voici les autres pièces composant ce set :
 
 A noter que cette fois, on a enfin des vrai pales, avec un vrai profil !
 
-**–** Ainsi que des lumières PFS
+* Ainsi que des lumières PFS
 
 ![](/media/archive/2010/f05cb81d4423e35cb734bb8b.webp)
 
@@ -85,12 +86,13 @@ LEGO conseille de charger l’accu de suite (en effet, il est livré vide, total
 Je l’ai donc connecté à la batterie PFS, mais ça n’a pas marché non-plus (contrairement à la vidéo sur TechnicBricks). J’ai du rater un truc.
 
 Je l’ai donc connecté à un bloc de piles (battery pack). Là, ça a commencé à charger. Voici différentes étapes :  
-**–** vide :
+
+* vide :
 
 [![](/media/archive/2010/30a032c284560a9b7def3d6b.webp)](/media/archive/2010/original-3afdcc26d7f33c391f76817d.webp)
 
   
-**–** en charge :
+* en charge :
 
 [![](/media/archive/2010/25ed68b9d9c41a3bb482bfc9.webp)](/media/archive/2010/original-7dad331a733fdc9d7d60072f.webp)
 
@@ -99,7 +101,7 @@ Notez le symbole de courant qui clignote.
 [![](/media/archive/2010/b1c8e16441eb15442cfeda0f.webp)](/media/archive/2010/original-a6abf20c2dedc122a8e403dc.webp)
 
   
-**–** complètement chargé :
+* complètement chargé :
 
 [![](/media/archive/2010/9c9f99c3308274e4ca86f859.webp)](/media/archive/2010/original-4ef731d89d5cd147a30797fb.webp)
 
@@ -142,10 +144,11 @@ A ce stade de la revue, je vois donc 2 points négatifs majeurs :
 Je ne comprends pas cette limitation. Au pire, les enseignants auraient utilisé cette batterie à 10% de sa capacité, et puis c’est tout... Ca n’empêchait pas les expériences, et même mieux, ça en ouvrait d’autres. Par exemple faire des véhicules plus gros et étudier l’influence du poids, de la conception, de la mécanique, etc. sur l’autonomie. Si LEGO pense à sortir ce type de set pour le grand public, il faudra qu’il revoit ce point. Les enfants et les Afols ne paieront pas ce prix-là pour voir la batterie se décharger en 4’15" du fait d’une limitation arbitraire !
 
 En parlant de prix, 122 € pour ça, c’est, pour moi, le prix de l’exclusivité Dacta et de la nouveauté, mais pas un prix raisonnable :  
-**–** un moteur PFS-M (à peu près équivalent à celui du set) est à 9 € sur le Sh@h,  
-**–** les lumières à 8 €,  
-**–** le câble de 50 cm à 5,50 €, ce qui fait 22,50 € pour ces 3 articles.  
-**–** ce ne sont pas les pales qui coûtent cher, on va dire 1 € pièce en étant super large, donc 6 €, ce qui nous amène à 28,50 €.
+
+* un moteur PFS-M (à peu près équivalent à celui du set) est à 9 € sur le Sh@h,
+* les lumières à 8 €,
+* le câble de 50 cm à 5,50 €, ce qui fait 22,50 € pour ces 3 articles.
+* ce ne sont pas les pales qui coûtent cher, on va dire 1 € pièce en étant super large, donc 6 €, ce qui nous amène à 28,50 €.
 
 Autrement dit, il y a environ 95 € pour l’energy-meter, l’accu et la cellule solaire.
 

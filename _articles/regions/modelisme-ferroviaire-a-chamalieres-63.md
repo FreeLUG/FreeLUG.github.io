@@ -21,4 +21,5 @@ Du coup le jeu en a été différent et pimenté par quelques entrées d’un tr
 L’accueil des organisateurs a été extra avec les repas offerts, le couchage sur place et un repas de l’amitié le samedi soir. Nous avons dégusté une bonne choucroute, dans les locaux du club de l’AFMC. C’est donc un remerciement que je leur fais ici. Et j’espère remettre cela bientôt avec eux.
 
 Les photos :  
-**–** [Jac](http://gallery.freelug.org/main.php/v/JAC/Exposition/Chamalieres-2007/)
+
+* [Jac](http://gallery.freelug.org/main.php/v/JAC/Exposition/Chamalieres-2007/)

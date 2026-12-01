@@ -262,9 +262,10 @@ Mais Timmy reste sur ses gardes, l’homme avec ses lunettes de soleil à la sta
 Devant la qualité des réalisations proposés, le GFC a décidé également de récompenser le deuxième et le troisième, et oui on est comme ça au GFC, en période de Noël on fait pleins de cadeaux.
 
 **Les heureux gagnants de ce concours sont :**  
-**–** **05 - Xavier D. "Time Réunion"** qui remporte le set LEGO **Ref 10265 - Creator Expert - Ford Mustang**  
-**–** **11 - Erik A. - "Rendez-vous au T-Burger"** qui remporte le set LEGO **Ref 76899 - Speed Champions - Lamborghini Urus ST-X & Huracán Super Trofeo EVO**  
-**–** **07 - Charles F. - "Welcome To Legoredo Erik !"** qui remporte le set LEGO **Ref 76895 - Speed Champions - Ferrari F8 Tributo**
+
+* **05 - Xavier D. "Time Réunion"** qui remporte le set LEGO **Ref 10265 - Creator Expert - Ford Mustang**
+* **11 - Erik A. - "Rendez-vous au T-Burger"** qui remporte le set LEGO **Ref 76899 - Speed Champions - Lamborghini Urus ST-X & Huracán Super Trofeo EVO**
+* **07 - Charles F. - "Welcome To Legoredo Erik !"** qui remporte le set LEGO **Ref 76895 - Speed Champions - Ferrari F8 Tributo**
 
 **Classement :**  
 1\. Xavier D. (39 pts)  
@@ -278,20 +279,21 @@ Devant la qualité des réalisations proposés, le GFC a décidé également de 
 6\. Jérôme T. & Nathan B. (0 pt)
 
 **Composition du jury catégorie réelle :**  
-**–** Mathieu W.  
-**–** Pierre C.  
-**–** Florent D.  
-**–** Stephane P.  
-**–** Michael F.  
-**–** Aurelien B.  
-**–** Stéphane R.  
-**–** Yann L.  
-**–** Jérémie D.  
-**–** SIMON P.  
-**–** Vincent H.  
-**–** Dominique Q.  
-**–** Thibault P.  
-**–** Bruno G.
+
+* Mathieu W.
+* Pierre C.
+* Florent D.
+* Stephane P.
+* Michael F.
+* Aurelien B.
+* Stéphane R.
+* Yann L.
+* Jérémie D.
+* SIMON P.
+* Vincent H.
+* Dominique Q.
+* Thibault P.
+* Bruno G.
 
 * * *
 

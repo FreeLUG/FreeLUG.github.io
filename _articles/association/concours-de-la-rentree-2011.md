@@ -12,12 +12,13 @@ source_url: "https://www.freelug.org/spip.php?article1371"
 Création d’une scène autour d’un personnage célèbre.
 
 Nous vous proposons un concours de création pour cette rentrée 2011, dont voici le sujet :  
-**–** Représenter le personnage célèbre de son choix en action, dans son décor. C’est obligatoirement quelqu’un de réel ou qui a bien existé. Les personnages de fiction ne sont pas admis.  
-**–** Préciser le nom du personnage avec la photo.  
-**–** Taille limite du module 8x16 tenons.  
-**–** Le modèle doit être inédit avec aucune présentation antérieure.  
-**–** Il doit être construit exclusivement en briques LEGO.  
-**–** Photos en taille maxi de 800X600, vous avez le droit d’écrire dessus et de signer.
+
+* Représenter le personnage célèbre de son choix en action, dans son décor. C’est obligatoirement quelqu’un de réel ou qui a bien existé. Les personnages de fiction ne sont pas admis.
+* Préciser le nom du personnage avec la photo.
+* Taille limite du module 8x16 tenons.
+* Le modèle doit être inédit avec aucune présentation antérieure.
+* Il doit être construit exclusivement en briques LEGO.
+* Photos en taille maxi de 800X600, vous avez le droit d’écrire dessus et de signer.
 
 Vous pouvez envoyer vos créations à : [JAC](mailto:Jerome.Tessier@freelug.org).  
 Un avis de réception vous sera renvoyé.

@@ -34,11 +34,12 @@ Bonne chance à tous !
 Le 31 octobre à minuit, 13 membres avaient envoyé leur création.
 
 Ensuite les 13 œuvres ont été présentées de façon anonyme à un jury composé de 5 membres :  
-**–** Brigitte Eury  
-**–** Daniela Drost  
-**–** Jean-Yves Brot  
-**–** Emmanuel Bonnard  
-**–** Pascal Breard
+
+* Brigitte Eury
+* Daniela Drost
+* Jean-Yves Brot
+* Emmanuel Bonnard
+* Pascal Breard
 
 Chaque membre du jury a classé les photos par ordre de préférence. Un nombre de points a été attribué à chaque place :  
 1 à la 1ére, 2 à la 2éme, 3 à la 3éme, ... , 13 à la 13éme.

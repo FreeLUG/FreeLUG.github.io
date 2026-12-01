@@ -17,28 +17,29 @@ CR de la réunion du CA du 05 Juillet 2018
 _Début de séance : 20h45_
 
 _Présents (11) :_  
-**–** Erik Amzallag  
-**–** Pierre Charles  
-**–** Xavier Viallefont  
-**–** Sébastien Hamon  
-**–** Richard Lemeiter  
-**–** Philippe Label  
-**–** Pierrick Francou  
-**–** Pierre Laurenge  
-**–** Philippe Zytka  
-**–** Alexis Philippot  
-**–** Xavier Claudel
+
+* Erik Amzallag
+* Pierre Charles
+* Xavier Viallefont
+* Sébastien Hamon
+* Richard Lemeiter
+* Philippe Label
+* Pierrick Francou
+* Pierre Laurenge
+* Philippe Zytka
+* Alexis Philippot
+* Xavier Claudel
 
 _Excusés (1) :_
 
-**–** Jérôme Teissier
+* Jérôme Teissier
 
 _Absents (0) :_
 
 _Ordre du jour :_
 
-**–** Expositions  
-**–** Point BE
+* Expositions
+* Point BE
 
 BE Veneux  
 BE Lille Wavrin  
@@ -47,11 +48,11 @@ BE Orléans
 BE Andrézieux  
 BC Villeurbanne
 
-**–** REF  
-**–** Série Minifig  
-**–** Série Unikitty  
-**–** Point Bulk  
-**–** Point adhérents
+* REF
+* Série Minifig
+* Série Unikitty
+* Point Bulk
+* Point adhérents
 
 ## Expositions
 
@@ -59,7 +60,7 @@ L’association FreeLUG a été contactée par le musée intercommunal d’Étam
 
 ## Point Briqu’Events
 
-**–** Point BE
+* Point BE
 
 BE Veneux
 

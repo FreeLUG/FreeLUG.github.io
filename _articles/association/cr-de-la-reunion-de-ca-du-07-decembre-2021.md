@@ -15,31 +15,34 @@ CR de la réunion de CA du 07 décembre 2021
 _Début de séance : 20h55_
 
 _Présents (7) :_  
-**–** Erik Amzallag  
-**–** Olivier Barbier  
-**–** Xavier Claudel  
-**–** Sébastien Hamon  
-**–** Pierre Laurenge  
-**–** Stéphane Paradot
+
+* Erik Amzallag
+* Olivier Barbier
+* Xavier Claudel
+* Sébastien Hamon
+* Pierre Laurenge
+* Stéphane Paradot
 
 _Excusé (2) :_  
-**–** Chrystelle Aubin-Maquet  
-**–** Richard Lemeiter
+
+* Chrystelle Aubin-Maquet
+* Richard Lemeiter
 
 _Absent (2) :_  
-**–** Emmanuel Bonnard  
-**–** Pierre Charles (arrivé à 22h)
+
+* Emmanuel Bonnard
+* Pierre Charles (arrivé à 22h)
 
 _Ordre du jour :_
 
-**–** Expositions validées et à valider  
-**–** Retour Comités Régionaux  
-**–** Point Briqu’Expo  
-**–** Préparation Comité Opérationnel et Technique  
-**–** Assemblée générale 2022 et réunion préparatoire  
-**–** Retour sur les non-inscrits au bulk 2022  
-**–** Commande vêtements 2022  
-**–** Questions diverses
+* Expositions validées et à valider
+* Retour Comités Régionaux
+* Point Briqu’Expo
+* Préparation Comité Opérationnel et Technique
+* Assemblée générale 2022 et réunion préparatoire
+* Retour sur les non-inscrits au bulk 2022
+* Commande vêtements 2022
+* Questions diverses
 
 ## Exposition validées et à valider
 

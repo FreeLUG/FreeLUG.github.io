@@ -118,7 +118,7 @@ Quelques autres photos de la nuit de construction et du robot que nous avons fai
 
 si vous etes interessé par les programmes que nous avons ecris, voici les sources de ceux-ci :
 
-[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/programmes_billund2005.zip "Zip - 1.9 kio")
+[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](/media/archive/documents/c385379b8746df18744e4b7e.zip "Zip - 1.9 kio")
 
 **Les programmes de notre robot**
 
@@ -167,7 +167,8 @@ Un seul regret tout de même : ne pas avoir eu le réflexe de prendre Annie en 
 Bon quand est-ce qu’on y retourne ? ;-)
 
 En attendant quelques lien vers des photos de ce fabuleux Week-End :  
-**–** [http://gallery.freelug.org/Concours...](http://gallery.freelug.org/ConcoursMSBillund2005)  
-**–** [http://gallery.freelug.org/album43](http://gallery.freelug.org/album43)  
-**–** [http://gallery.freelug.org/Billund\_...](http://gallery.freelug.org/Billund_9-10_Avril_2005)  
-**–** [La gallerie BS de Debouwsteen](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=126444)
+
+* [http://gallery.freelug.org/Concours...](http://gallery.freelug.org/ConcoursMSBillund2005)
+* [http://gallery.freelug.org/album43](http://gallery.freelug.org/album43)
+* [http://gallery.freelug.org/Billund\_...](http://gallery.freelug.org/Billund_9-10_Avril_2005)
+* [La gallerie BS de Debouwsteen](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=126444)

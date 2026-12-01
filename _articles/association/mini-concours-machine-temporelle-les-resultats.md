@@ -118,8 +118,9 @@ Cette machine se révèle être un engin à l’allure de train d’ Halloween. 
 Devant la qualité des réalisations proposées, le GFC a décidé de récompenser le premier et le second.
 
 **Les heureux gagnants de ce concours sont :**  
-**–** **01 - Jérôme A. - Pumpkinmobile** qui remporte le set LEGO **Ref 21019 - The Eiffel Tower**  
-**–** **06 - Camille V. - C.I.T.R.O.U.I.L.L.E.** qui remporte le set LEGO **Ref 75940 - Gallimimus and Pteranodon Breakout**
+
+* **01 - Jérôme A. - Pumpkinmobile** qui remporte le set LEGO **Ref 21019 - The Eiffel Tower**
+* **06 - Camille V. - C.I.T.R.O.U.I.L.L.E.** qui remporte le set LEGO **Ref 75940 - Gallimimus and Pteranodon Breakout**
 
 **Classement :**  
 1\. Jérôme A. (5 points)  

@@ -55,4 +55,4 @@ Pierre - Tribolego
 
 ## Galerie photos
 
-**–** [Galerie de Jac](/galeries/aecfb49a76f9d31e98707775/)
+* [Galerie de Jac](/galeries/aecfb49a76f9d31e98707775/)

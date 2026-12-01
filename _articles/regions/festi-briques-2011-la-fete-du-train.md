@@ -54,12 +54,14 @@ En marge de l’exposition au public, la LGV sera opérationnelle dès le vendre
 Il y a aussi toute une zone prévue pour exposer le maximum de trains officiels LEGO : n’hésitez pas à y participer.
 
 Evidemment, battre le record du monde de vitesse d’un train LEGO est au programme :  
-**–** [Le record du monde de vitesse d’un train LEGO](/articles/le-record-du-monde-de-vitesse-d-un-train-lego/)  
-**–** [Règlement : record du monde de vitesse d’un train LEGO](/articles/reglement-record-du-monde-de-vitesse-d-un-train-lego/)
+
+* [Le record du monde de vitesse d’un train LEGO](/articles/le-record-du-monde-de-vitesse-d-un-train-lego/)
+* [Règlement : record du monde de vitesse d’un train LEGO](/articles/reglement-record-du-monde-de-vitesse-d-un-train-lego/)
 
 Si vous décidez de participer à ce layout :  
-**–** Vous devez impérativement vous inscrire vous-même à l’exposition Festi’Briques (voir détails ci-dessous)  
-**–** Vous devez aussi vous inscrire auprès du coordinateur Freelug (CDHD) : une page Wiki est ouverte pour les membres FreeLUG qui veulent exposer sur ce layout : [wiki Festibriques 2011](http://wiki.freelug.org/tiki-index.php?page=Festi%27Briques+2011)
+
+* Vous devez impérativement vous inscrire vous-même à l’exposition Festi’Briques (voir détails ci-dessous)
+* Vous devez aussi vous inscrire auprès du coordinateur Freelug (CDHD) : une page Wiki est ouverte pour les membres FreeLUG qui veulent exposer sur ce layout : [wiki Festibriques 2011](http://wiki.freelug.org/tiki-index.php?page=Festi%27Briques+2011)
 
 * * *
 

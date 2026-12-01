@@ -19,9 +19,9 @@ Il y a également la possibilité de préciser d’autres recherches ou proposit
 
 La page de recherche ainsi générée pouvait être placée par les membres sur le site [FreeLUG](/) dans l’ancienne rubrique Troc, dont les articles sont désormais classés dans [Divers](/association/divers/).
 
-**–** Résolution minimum : 640x480  
-**–** Pour Windows 9x et plus  
-**–** Freeware :-)
+* Résolution minimum : 640x480
+* Pour Windows 9x et plus
+* Freeware :-)
 
 Vous pouvez le télécharger [ici (brickntroc.zip)](http://www.brickerik.fr.st/logiciel/brickntroc.zip) (environ 550ko).
 

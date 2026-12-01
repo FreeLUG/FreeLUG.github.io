@@ -21,23 +21,24 @@ En guise d’avant-propos, laissez-moi vous affirmer que je n’étais pas fier 
 Ceci pour vous dire que ce tutoriel est très simple, et qu’il ne vous fera employer que des pièces extrêmement courantes, des jumpers, des charnières, et des tiles. En somme, la seule chose qui limitera réellement la construction de votre navire, ce sera le nombre d’éléments de coques que vous possédez. Par conséquent, si vous avez déjà essayé de construire un bateau hors du commun pour vos pirates, je vous encourage vivement à suivre ce tutoriel pour avoir un résultat de toute beauté.
 
 Pour commencer, voici une liste, mise à jour mais non-exhaustive, des pièces dont vous allez avoir schématiquement besoin :  
-**–** 1 proue de style ancien  
-**–** 1 poupe de style ancien  
-**–** 5 sections de coque de style ancien  
-**–** 30 2x4 briques old brown  
-**–** 8 2x3 plaques old brown  
-**–** 4 2x2 plaques old brown  
-**–** 4 2x10 plaques old brown  
-**–** 4 1x2 plaques old brown  
-**–** 1 1x8 plaques old brown  
-**–** 100 jumpers  
-**–** 20 2x2 tiles noires  
-**–** 4 1x8 tiles noires  
-**–** 20 1x4 tiles noires  
-**–** 20 1x2 tiles noires  
-**–** 28 charnières, de style ancien.  
-**–** Des barrettes, des tiles de 1x2 ainsi que des briques de 1x1, 2x1 et 3x1, de la couleur de votre choix (blancs, jaunes, rouges, marrons) pour faire les bandes de vos batteries.  
-**–** Des plaques de couleur sable ou gris, pour faire les ponts.
+
+* 1 proue de style ancien
+* 1 poupe de style ancien
+* 5 sections de coque de style ancien
+* 30 2x4 briques old brown
+* 8 2x3 plaques old brown
+* 4 2x2 plaques old brown
+* 4 2x10 plaques old brown
+* 4 1x2 plaques old brown
+* 1 1x8 plaques old brown
+* 100 jumpers
+* 20 2x2 tiles noires
+* 4 1x8 tiles noires
+* 20 1x4 tiles noires
+* 20 1x2 tiles noires
+* 28 charnières, de style ancien.
+* Des barrettes, des tiles de 1x2 ainsi que des briques de 1x1, 2x1 et 3x1, de la couleur de votre choix (blancs, jaunes, rouges, marrons) pour faire les bandes de vos batteries.
+* Des plaques de couleur sable ou gris, pour faire les ponts.
 
 Sans oublier, les éléments de mâture traditionnels ainsi que des colonnes noires à base carrée, et moult barrettes noires pour les vergues. Prévoyez également une bobine d’au moins 200m de corde en lin, et, le cas échéant, de la matière (papier, vieux t-shirt, drap en lin) pour vous tailler des voiles.
 

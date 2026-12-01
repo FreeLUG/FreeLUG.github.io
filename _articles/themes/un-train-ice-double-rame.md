@@ -28,14 +28,15 @@ En pratique, le couplage est réalisé au niveau de l’avant des cockpits avant
 Sur le modèle LEGO, le nez du train est constitué d’une grosse métapièce qui ne permet pas de réaliser un montage équivalent à la situation réelle. De plus, un couplage par le nez est incompatible avec les aiguillages et les virages serrés en S de certaines voies. Il ne reste plus que la solution d’un couplage entre boggies des deux rames.
 
 Le montage s’avère finalement simple et ne nécessite que peu de pièces en plus des deux boggies :  
-**–** 2 4276b Black Hinge Plate 1 x 2 with 2 Fingers and Hollow Studs  
-**–** 2 2452 Black Hinge Plate 1 x 2 with 3 Fingers On Side  
-**–** 2 3020 Black Plate 2 x 4  
-**–** 2 3795 Black Plate 2 x 6  
-**–** 2 2736 Light\_Gray Technic Axle Towball  
-**–** 2 32017 Black Technic Beam 5 x 0.5  
-**–** 2 32123a Light\_Gray Technic Bush 1/2 Smooth with Axle Hole Reduced  
-**–** 1 32293 Black Technic Steering Link 9L
+
+* 2 4276b Black Hinge Plate 1 x 2 with 2 Fingers and Hollow Studs
+* 2 2452 Black Hinge Plate 1 x 2 with 3 Fingers On Side
+* 2 3020 Black Plate 2 x 4
+* 2 3795 Black Plate 2 x 6
+* 2 2736 Light\_Gray Technic Axle Towball
+* 2 32017 Black Technic Beam 5 x 0.5
+* 2 32123a Light\_Gray Technic Bush 1/2 Smooth with Axle Hole Reduced
+* 1 32293 Black Technic Steering Link 9L
 
 ![](/media/archive/2011/f19edc9a0f02ad96f218a689.webp)
 

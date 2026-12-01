@@ -22,13 +22,13 @@ _Début de séance 14h07_
 
 ## Ordre du jour
 
-**–** Rappel du fonctionnement des outils et la réunion en distanciel  
-**–** Le mot du Président  
-**–** Rapport Moral  
-**–** Rapport Financier  
-**–** Renouvellement du Conseil d’Administration  
-**–** FFMF  
-**–** Questions/Réponses
+* Rappel du fonctionnement des outils et la réunion en distanciel
+* Le mot du Président
+* Rapport Moral
+* Rapport Financier
+* Renouvellement du Conseil d’Administration
+* FFMF
+* Questions/Réponses
 
 ## Décompte des personnes présentes et représentées
 
@@ -90,9 +90,10 @@ _Expositions_
 Malheureusement, la Briqu’Expo Rhône Alpes planifiée début mai 2021 est annulée et reportée à une date ultérieure.
 
 En vue d’une reprise un jour des événements accueillants du public, le Président rappelle les règles pour le bon déroulement des choses.  
-**–** faire valider la participation auprès du Conseil d’Administration ;  
-**–** annoncer dans le calendrier du site ;  
-**–** rédiger un compte rendu.
+
+* faire valider la participation auprès du Conseil d’Administration ;
+* annoncer dans le calendrier du site ;
+* rédiger un compte rendu.
 
 Cela nous permet d’avoir une plus grande visibilité sur internet et de justifier de la demande des supports auprès de LEGO.
 
@@ -256,32 +257,35 @@ _16h35_
 Les résultats des votes sont contrôlés par les assesseurs, et affichés à l’ensemble des participants.
 
 **Résultat du vote du rapport moral**  
-**–** Pour : 108  
-**–** Contre : 2  
-**–** Abstention : 0  
-**–** Nul : 0  
-**–** Blanc : 4
+
+* Pour : 108
+* Contre : 2
+* Abstention : 0
+* Nul : 0
+* Blanc : 4
 
 _Le rapport moral est approuvé à 108 voix contre 2_
 
 **Résultat du vote du rapport financier**  
-**–** Pour : 104  
-**–** Contre : 4  
-**–** Abstention : 4  
-**–** Nul : 0  
-**–** Blanc : 2
+
+* Pour : 104
+* Contre : 4
+* Abstention : 4
+* Nul : 0
+* Blanc : 2
 
 _Le rapport financier est approuvé à 104 voix contre 4_
 
 **Renouvellement du Conseil d’Administration**
 
 Résultats par nombre de voix décroissant :  
-**–** Olivier BARBIER : 101  
-**–** Emmanuel BONNARD : 99  
-**–** Pierre CHARLES : 98  
-**–** Chrystelle AUBIN-MAQUET : 97  
-**–** Stéphane PARADOT : 89  
-**–** François DISDIER : 84
+
+* Olivier BARBIER : 101
+* Emmanuel BONNARD : 99
+* Pierre CHARLES : 98
+* Chrystelle AUBIN-MAQUET : 97
+* Stéphane PARADOT : 89
+* François DISDIER : 84
 
 Sont élus pour 3 ans : Olivier BARBIER, Emmanuel BONNARD, Pierre CHARLES et Chrystelle AUBIN-MAQUET.  
 Sont élus pour 2 ans : Stéphane PARADOT et François DISDIER.

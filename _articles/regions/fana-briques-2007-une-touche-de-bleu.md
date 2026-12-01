@@ -184,11 +184,12 @@ Germain Weiss en train d’apposer le logo Bugatti sur la T35 LEGO
 ## Galeries de photos
 
 Galeries de photos :  
-**–** [http://www.brickshelf.com/cgi-bin/g...](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=263109)  
-**–** [http://www.brickshelf.com/cgi-bin/g...](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=263593)  
-**–** [http://www.brickshelf.com/cgi-bin/g...](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=263393)  
-**–** [http://www.brickshelf.com/cgi-bin/g...](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=263370)  
-**–** [http://www.brickshelf.com/cgi-bin/g...](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=264393)  
-**–** [http://photos.freelug.org/main.php/...](/galeries/735d6281cb6c77f46e2cf0f0/)  
-**–** [http://photos.freelug.org/main.php/...](/galeries/a841e64a7d8b2b72a46f4999/)  
-**–** [http://photos.freelug.org/main.php/...](/galeries/db57cbbb12e07a23535e10a0/)
+
+* [http://www.brickshelf.com/cgi-bin/g...](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=263109)
+* [http://www.brickshelf.com/cgi-bin/g...](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=263593)
+* [http://www.brickshelf.com/cgi-bin/g...](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=263393)
+* [http://www.brickshelf.com/cgi-bin/g...](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=263370)
+* [http://www.brickshelf.com/cgi-bin/g...](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=264393)
+* [http://photos.freelug.org/main.php/...](/galeries/735d6281cb6c77f46e2cf0f0/)
+* [http://photos.freelug.org/main.php/...](/galeries/a841e64a7d8b2b72a46f4999/)
+* [http://photos.freelug.org/main.php/...](/galeries/db57cbbb12e07a23535e10a0/)

@@ -20,6 +20,6 @@ L’ENMM est située au pied du Phare du Havre, juste en face du Sémaphore mili
 
 Nous espérons donc vous voir ce week-end...
 
-**–** [Compte rendu de l’exposition Modéliste 2008 de Sainte-Adresse (76)](/articles/compte-rendu-de-l-exposition-modeliste-2008-de-sainte-adresse-76/)
+* [Compte rendu de l’exposition Modéliste 2008 de Sainte-Adresse (76)](/articles/compte-rendu-de-l-exposition-modeliste-2008-de-sainte-adresse-76/)
 
 A bientôt

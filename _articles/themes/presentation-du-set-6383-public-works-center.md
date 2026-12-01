@@ -33,28 +33,28 @@ La numérotation le prouve car du N°6377 au N°6399 il n’y a que des gros set
 
 ## Pièces uniques ou rares
 
-**–** la plaque à 3 voies est à la fois classique mais le marquage au sol offre une autre possibilité de construction : elle permet de regrouper les 2 garages côte à côte (Il faudra attendre 1994 avec les pompiers n°[6571](http://guide.lugnet.com/set/6571) pour retrouver une configuration quasi identique sur plaque verte).
+* la plaque à 3 voies est à la fois classique mais le marquage au sol offre une autre possibilité de construction : elle permet de regrouper les 2 garages côte à côte (Il faudra attendre 1994 avec les pompiers n°[6571](http://guide.lugnet.com/set/6571) pour retrouver une configuration quasi identique sur plaque verte).
 
 ![](/media/archive/2007/129a093a65f5222871429a9b.webp)
 
 Notez que cette plaque est aussi présente dans le set [6391](http://guide.lugnet.com/set/6391).
 
-**–** La pièce "Brick 1 x 2 with Groove". Bien que cela puisse vous étonner, cette pièce en jaune n’existe que dans ce set (et en plus il en faut 24 !).
+* La pièce "Brick 1 x 2 with Groove". Bien que cela puisse vous étonner, cette pièce en jaune n’existe que dans ce set (et en plus il en faut 24 !).
 
 ![](/media/archive/2007/f5ce4ce4fa43eafcdc527522.png)
 
   
-**–** Idem pour la pièce jaune "Brick 1 x 14 with Groove"
+* Idem pour la pièce jaune "Brick 1 x 14 with Groove"
 
 ![](/media/archive/2007/e34e37aa3140979ed3623157.png)
 
   
-**–** Idem pour les rideaux rouges il en faut 16.
+* Idem pour les rideaux rouges il en faut 16.
 
 ![](/media/archive/2007/a9b240d13f9afc7cdc484552.png)
 
   
-**–** la pièce "Train Level Crossing Center Rail Cap Insert" est assez déroutante pour un collectionneur de la ville quant à sa largeur de 2 tenons sur sa longueur de 8.
+* la pièce "Train Level Crossing Center Rail Cap Insert" est assez déroutante pour un collectionneur de la ville quant à sa largeur de 2 tenons sur sa longueur de 8.
 
 ![](/media/archive/2007/2059d339a14a2cd985342b1e.png)
 
@@ -69,13 +69,15 @@ J’ai essayé de le monter et il ne me manque que 10% des pièces (stickers rep
 ![](/media/archive/2007/692cca77410e1617dc1ffa41.webp)
 
 **Points négatifs :**  
-**–** la grue est absolument pas crédible, trop simplet et manque de caractère : une modification est nécessaire.  
-**–** trop petit pour accueillir d’autres engins de travaux publics.
+
+* la grue est absolument pas crédible, trop simplet et manque de caractère : une modification est nécessaire.
+* trop petit pour accueillir d’autres engins de travaux publics.
 
 **Points positifs :**  
-**–** le système de la grue mobile est une très bonne idée.  
-**–** s’intègre parfaitement avec les autres sets.  
-**–** les couleurs variées, donne du plus au thème des TP, original...
+
+* le système de la grue mobile est une très bonne idée.
+* s’intègre parfaitement avec les autres sets.
+* les couleurs variées, donne du plus au thème des TP, original...
 
 ![](/media/archive/2007/0a3ca89839b1c01fdf379a6b.webp)
 

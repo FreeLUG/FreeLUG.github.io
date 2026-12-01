@@ -21,7 +21,7 @@ Je vais essayer de tout vous dire sur les minifigs de cette boite.
 
 En préambule, il faut prendre en compte les points suivants :
 
-**–** Chez LEGO une minifig est principalement constitué de deux pièces et non trois comme chez bricklink et peeron :
+* Chez LEGO une minifig est principalement constitué de deux pièces et non trois comme chez bricklink et peeron :
 
 -   **Le buste et la tête**
 
@@ -51,23 +51,25 @@ Les minifigs sont chez Bricklink les SOC086 à SOC090 et SOC56
 Voici le détail LEGO de ces minifigs :
 
 **Buste** :  
-**–** SOC086 416 22 75 n°554  
-**–** SOC087 416 22 78 n°556  
-**–** SOC088 416 22 81 n°558  
-**–** SOC089 416 22 84 n°560  
-**–** SOC090 416 22 88 n°562  
-**–** SOC56 416 22 52 n°540
+
+* SOC086 416 22 75 n°554
+* SOC087 416 22 78 n°556
+* SOC088 416 22 81 n°558
+* SOC089 416 22 84 n°560
+* SOC090 416 22 88 n°562
+* SOC56 416 22 52 n°540
 
 **jambes** :  
-**–** Joueurs White 9327  
-**–** Gardin Light Gray 9549
+
+* Joueurs White 9327
+* Gardin Light Gray 9549
 
 **coiffures** :
 
-**–** 3901 Black 3901 26 [^_2A]  
-**–** 3901 Brown 3901 25 [^_2A_2A]  
-**–** 3901 Tan 412 40 69  
-**–** 4485 White 4485 01 [^_2A_2A_2A]
+* 3901 Black 3901 26 [^_2A]
+* 3901 Brown 3901 25 [^_2A_2A]
+* 3901 Tan 412 40 69
+* 4485 White 4485 01 [^_2A_2A_2A]
 
 ## Equipe Blanche et Bleu
 
@@ -77,23 +79,25 @@ Les minifigs sont chez Bricklink les SOC081 à SOC085 et SOC55
 Voici le détail LEGO de ces minifigs :
 
 **Buste** :  
-**–** SOC081 416 22 57 n°542  
-**–** SOC082 416 22 60 n°544  
-**–** SOC083 416 22 66 n°546  
-**–** SOC084 416 22 63 n°548  
-**–** SOC085 416 22 69 n°550  
-**–** SOC55 416 22 48 n°538
+
+* SOC081 416 22 57 n°542
+* SOC082 416 22 60 n°544
+* SOC083 416 22 66 n°546
+* SOC084 416 22 63 n°548
+* SOC085 416 22 69 n°550
+* SOC55 416 22 48 n°538
 
 **jambes** :  
-**–** Joueurs Blue 9341  
-**–** Gardin Dark Gray 410 52 96
+
+* Joueurs Blue 9341
+* Gardin Dark Gray 410 52 96
 
 **coiffures** :
 
-**–** 3901 Black 3901 26 [^_2A]  
-**–** 3901 Brown 3901 25  
-**–** 3901 Tan 412 40 69  
-**–** 4485 Black 4485 26
+* 3901 Black 3901 26 [^_2A]
+* 3901 Brown 3901 25
+* 3901 Tan 412 40 69
+* 4485 Black 4485 26
 
 ## Seconde Sortie
 
@@ -114,23 +118,25 @@ Les minifigs sont chez Bricklink les SOC101 à SOC105 et SOC55
 Actuellement Bricklink n’a pas encore créé le lien vers la boite 3420, mais ces minifigs ils font bien parties de cette boite Equipe de France.
 
 **Buste** :  
-**–** SOC103 417 81 06 n°684  
-**–** SOC105 417 81 07 n°685  
-**–** SOC104 417 81 08 n°686  
-**–** SOC102 417 82 14 n°688  
-**–** SOC101 417 82 15 n°689  
-**–** SOC55 416 22 48 n°538
+
+* SOC103 417 81 06 n°684
+* SOC105 417 81 07 n°685
+* SOC104 417 81 08 n°686
+* SOC102 417 82 14 n°688
+* SOC101 417 82 15 n°689
+* SOC55 416 22 48 n°538
 
 **jambes** :  
-**–** Joueurs Blanc 414 26 71 n°32 (Logo Adidas)  
-**–** Gardin Dark Gray 410 52 96
+
+* Joueurs Blanc 414 26 71 n°32 (Logo Adidas)
+* Gardin Dark Gray 410 52 96
 
 **coiffures** :
 
-**–** 3901 Black 3901 26  
-**–** 3901 Brown 3901 25  
-**–** 3901 Tan 412 40 69  
-**–** 4485 Black 4485 26
+* 3901 Black 3901 26
+* 3901 Brown 3901 25
+* 3901 Tan 412 40 69
+* 4485 Black 4485 26
 
 [^_2A]: Dans un tout premier temps, la codification des pièces était simple.  
     Le début du code était la référence du moule, suivit du code couleur de LEGO.  

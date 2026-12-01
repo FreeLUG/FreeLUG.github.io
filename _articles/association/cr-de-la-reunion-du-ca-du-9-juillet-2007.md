@@ -15,30 +15,34 @@ CR de la réunion du CA du 9 Juillet 2007
 ## Ordre du jour
 
 _Ordre du jour :_  
-**–** quorum pour les prises de décision  
-**–** commande des badges par Nicolas  
-**–** point sur la commande des vêtements  
-**–** convention Star Wars d’octobre au grand REX  
-**–** écussons pour la REF  
-**–** exposition Modelexpo de Neuville de Poitou (86) aux dates du 06 et 07 octobre.
+
+* quorum pour les prises de décision
+* commande des badges par Nicolas
+* point sur la commande des vêtements
+* convention Star Wars d’octobre au grand REX
+* écussons pour la REF
+* exposition Modelexpo de Neuville de Poitou (86) aux dates du 06 et 07 octobre.
 
 _Présents (10) :_  
-**–** Erik Amzallag  
-**–** Jean-Louis Bergamo  
-**–** Pascal Brugier  
-**–** Didier Enjary  
-**–** Gaël Frazier  
-**–** Eric Létang  
-**–** Didier Malon  
-**–** Gilles Micheletti  
-**–** Alain Parra  
-**–** Marc Schickelé
+
+* Erik Amzallag
+* Jean-Louis Bergamo
+* Pascal Brugier
+* Didier Enjary
+* Gaël Frazier
+* Eric Létang
+* Didier Malon
+* Gilles Micheletti
+* Alain Parra
+* Marc Schickelé
 
 _Excusé (1) :_  
-**–** Emmanuel Bonnard
+
+* Emmanuel Bonnard
 
 _Absent (1) :_  
-**–** Nicolas Huyard
+
+* Nicolas Huyard
 
 _Début de séance : 20h09_
 
@@ -47,14 +51,16 @@ _Début de séance : 20h09_
 Didier Malon propose la mise en place d’un quorum pour les prises de décision réalisées en dehors des réunions mensuelles.
 
 Il est décidé la procédure qui suit :  
-**–** intitulé dans l’objet du mail VOTE CA afin d’identifier clairement le sujet du mail ;  
-**–** délai de 3 jours ouvrables pour répondre ;  
-**–** relance possible au bout des trois jours ;  
-**–** si les 50% des voix + 1 ne sont pas exprimés, la décision est reportée à la réunion mensuelle.
+
+* intitulé dans l’objet du mail VOTE CA afin d’identifier clairement le sujet du mail ;
+* délai de 3 jours ouvrables pour répondre ;
+* relance possible au bout des trois jours ;
+* si les 50% des voix + 1 ne sont pas exprimés, la décision est reportée à la réunion mensuelle.
 
 _Vote :_  
-**–** pour : 7  
-**–** contre : 1
+
+* pour : 7
+* contre : 1
 
 ## Commande des badges par Nicolas
 

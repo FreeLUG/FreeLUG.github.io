@@ -21,9 +21,10 @@ Cet article va vous permettre de comprendre pourquoi les trains ralentissent et 
 Le régulateur mis à un endroit du circuit n’assure pas une continuité parfaite
 
 Le système d’alimentation qui permet de faire circuler les trains sur un réseau est constitué de 3 éléments.  
-**–** Un transformateur moulé 220V AC en entrée 10V AC en sortie.  
-**–** Le bloc régulation avec sa grosse commande jaune.  
-**–** Le câble au format électrique Lego qui vient se fixer sur les rails.
+
+* Un transformateur moulé 220V AC en entrée 10V AC en sortie.
+* Le bloc régulation avec sa grosse commande jaune.
+* Le câble au format électrique Lego qui vient se fixer sur les rails.
 
 La première modification que l’on peut faire c’est de remplacer le transformateur moulé par un modèle plus gros. Il faut bien regarder l’étiquette imprimée sur le transformateur, la tension doit être d’au moins 12V en continue (DC) ou 10V en alternatif (AC) une autre caractéristique est le courant de sortie, préférer un modèle d’au moins 15VA ou 1300mA, plus c’est bien, mais là il va falloir faire un peu de chirurgie,
 

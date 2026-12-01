@@ -17,32 +17,34 @@ CR de la réunion du CA du 03 Juin 2015
 _Début de séance : 20h45_
 
 _Présents (10) :_  
-**–** Erik Amzallag  
-**–** Pierre Charles  
-**–** Daniela Drost  
-**–** Sébastien Hamon  
-**–** Philippe Label  
-**–** Richard Lemeiter  
-**–** Jérôme Teissier  
-**–** Xavier Viallefont  
-**–** Yannick Vignat  
-**–** Lucie Vigreux
+
+* Erik Amzallag
+* Pierre Charles
+* Daniela Drost
+* Sébastien Hamon
+* Philippe Label
+* Richard Lemeiter
+* Jérôme Teissier
+* Xavier Viallefont
+* Yannick Vignat
+* Lucie Vigreux
 
 _Excusés (1) :_  
-**–** Pierre Laurenge
+
+* Pierre Laurenge
 
 _Absents (0) :_
 
 _Ordre du jour :_
 
-**–** Expositions  
-**–** Point Briqu’Events  
-**–** Projet d’exposition sur Lyon  
-**–** Point sur les nouveaux badges 2015  
-**–** Point REF  
-**–** Statue en LEGO  
-**–** Utilisation du Paypal de FreeLUG pour les paiements d’Ulule vers la BE Diemoz  
-**–** Point Comptabilité
+* Expositions
+* Point Briqu’Events
+* Projet d’exposition sur Lyon
+* Point sur les nouveaux badges 2015
+* Point REF
+* Statue en LEGO
+* Utilisation du Paypal de FreeLUG pour les paiements d’Ulule vers la BE Diemoz
+* Point Comptabilité
 
 ## Expositions
 
@@ -54,15 +56,15 @@ L’association FreeLUG a été invitée à participer a un "FESTIVAL DU JEU ET 
 
 ## Point Briqu’Events
 
-**–** Briqu’Expo Montdidier, rien de spécial à signaler. Les organisateurs sont prêts pour l’édition de ce WE.
+* Briqu’Expo Montdidier, rien de spécial à signaler. Les organisateurs sont prêts pour l’édition de ce WE.
 
-**–** Briqu’Expo Veneux les Sablons, l’organisation est dans la phase de recherche d’adhérent. La préparation du tableau pour faciliter les inscriptions est en cours sur le wiki.
+* Briqu’Expo Veneux les Sablons, l’organisation est dans la phase de recherche d’adhérent. La préparation du tableau pour faciliter les inscriptions est en cours sur le wiki.
 
-**–** Briqu’Expo Diemoz, les choses se préparent petit à petit, les briques, la communication, les support publicitaire. Un encart sera en place dans le catalogue de cette deuxième partie de l’année. L’exposition a le soutien de LEGO France. 50 vendeurs seront présents. Le budget est équilibré avec zéro entrées. C’est une bonne chose.
+* Briqu’Expo Diemoz, les choses se préparent petit à petit, les briques, la communication, les support publicitaire. Un encart sera en place dans le catalogue de cette deuxième partie de l’année. L’exposition a le soutien de LEGO France. 50 vendeurs seront présents. Le budget est équilibré avec zéro entrées. C’est une bonne chose.
 
-**–** Briqu’Expo Lille, annulée. Effectivement, cette exposition ne pourra avoir lieu. Tout du moins, pour cette année. L’organisation prépare une autre manière de recevoir la BE dans la région et reste très attristée de cette décision.
+* Briqu’Expo Lille, annulée. Effectivement, cette exposition ne pourra avoir lieu. Tout du moins, pour cette année. L’organisation prépare une autre manière de recevoir la BE dans la région et reste très attristée de cette décision.
 
-**–** Briqu’Expo La Ville du Bois (BE LVDB), l’affiche a été validée dans la dernière réunion. La recherche d’exposants avance très bien.
+* Briqu’Expo La Ville du Bois (BE LVDB), l’affiche a été validée dans la dernière réunion. La recherche d’exposants avance très bien.
 
 Yannick se charge de faire la présentation des BE sur le site FreeLUG avec le programme de chacune.
 
@@ -71,9 +73,11 @@ Yannick se charge de faire la présentation des BE sur le site FreeLUG avec le p
 Un projet de grosse exposition de constructions en briques LEGO sur Lyon est en cours. Nous étudions de très prés cette idée et nous en débattons en réunion. Certains points paraissent colossaux comme le budget prévu. Ce serait dans une grande salle, ce qui implique une demande importante en bénévoles. Il faut aussi bien prévoir toutes les choses courantes.
 
 Pour pouvoir aider ce projet au nom de l’association, nous votons pour savoir si nous serions prêts à donner le nom de Briqu’Expo à cette exposition. Nous avons donc :  
-**–** 7 votes "oui" ;  
-**–** 1 vote "non" ;  
-**–** 2 abstentions ;  
+
+* 7 votes "oui" ;
+* 1 vote "non" ;
+* 2 abstentions ;
+
 Les membres du CA donnent donc leur accord pour une BE. Le budget pourra être présenté pour cette exposition lors de la prochaine Assemblée Générale.
 
 ## Point sur les nouveaux badges 2015

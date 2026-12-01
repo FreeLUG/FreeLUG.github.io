@@ -32,7 +32,7 @@ Ici pour la première fois, la FFMF nous a demandé d’animer un atelier, c’e
 
 L’atelier a commencé par la présentation de quelques techniques de construction, purement AFOLs, réalisée à partir des [articles réalisés par Didier Enjary](/articles/rencontre-avec-james-mathis/), présentant les techniques de construction de James Mathis et par Erik Amzallag.
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Atelier_Trains_LEGO_FFMF.pdf "PDF - 6.6 Mio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/cf81ffa1f6cb8edfc3db6fed.pdf "PDF - 6.6 Mio")
 
 **Présentation réalisée aux enfants (6.6 Mo)**
 

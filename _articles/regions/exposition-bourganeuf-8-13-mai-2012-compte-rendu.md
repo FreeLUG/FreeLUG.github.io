@@ -53,13 +53,13 @@ Enfin, merci à FreeLUG, et les membres du CA, de m’avoir soutenu pour cette p
 
 Liens :
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Article_Expo_Bourganeuf.pdf "PDF - 1.5 Mio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/11d5f042d21d0c4164ef0010.pdf "PDF - 1.5 Mio")
 
 **Article de presse**
 
 L’article de presse paru dans le journal La Montagne, édition Creuse, du 22 mai 2012.
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/etapes_faucheuse_FreeLUG.pdf "PDF - 128.3 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/26ab76c3cf1f0482dcd98f63.pdf "PDF - 128.3 kio")
 
 **Fiche faucheuse**
 

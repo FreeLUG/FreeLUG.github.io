@@ -14,19 +14,20 @@ _Début de séance : 20h34_
 
 _Présents :_
 
-**–** Chrystelle Aubin-Maquet  
-**–** Olivier Barbier  
-**–** Emmanuel Bonnard  
-**–** Pierre Charles  
-**–** Sébastien Hamon  
-**–** Didier Malon  
-**–** Richard Lemeiter  
-**–** Stéphane Paradot
+* Chrystelle Aubin-Maquet
+* Olivier Barbier
+* Emmanuel Bonnard
+* Pierre Charles
+* Sébastien Hamon
+* Didier Malon
+* Richard Lemeiter
+* Stéphane Paradot
 
 _Absents :_  
-**–** François Disdier  
-**–** Florent Dumenil  
-**–** Erik Amzallag
+
+* François Disdier
+* Florent Dumenil
+* Erik Amzallag
 
 _Ordre du jour :_
 

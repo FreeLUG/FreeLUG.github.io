@@ -108,6 +108,6 @@ Enfin, on ne pourra pas terminer ce résumé sans souhaiter toutes nos félicita
 
 ## Galeries photos
 
-**–** [Galerie d’Erik](/galeries/23db7736a56e7668d3b104d0/)  
-**–** [Galerie de Guss](/galeries/e45ac805256bd8a2a109358a/)  
-**–** [Galerie de Christophe](/galeries/954aaba557cbba56733b1df0/)
+* [Galerie d’Erik](/galeries/23db7736a56e7668d3b104d0/)
+* [Galerie de Guss](/galeries/e45ac805256bd8a2a109358a/)
+* [Galerie de Christophe](/galeries/954aaba557cbba56733b1df0/)

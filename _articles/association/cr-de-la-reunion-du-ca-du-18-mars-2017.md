@@ -15,32 +15,34 @@ CR de la réunion du CA du 18 mars 2017
 _Début de séance : 17h50_
 
 _Présents (11) :_  
-**–** Erik Amzallag  
-**–** Pierre Charles  
-**–** Antoine Clément-Larosière  
-**–** Daniela Drost  
-**–** Pierrick Francou (par téléphone)  
-**–** Sébastien Hamon  
-**–** Philippe Label  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Jérôme Teissier  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Pierre Charles
+* Antoine Clément-Larosière
+* Daniela Drost
+* Pierrick Francou (par téléphone)
+* Sébastien Hamon
+* Philippe Label
+* Pierre Laurenge
+* Richard Lemeiter
+* Jérôme Teissier
+* Xavier Viallefont
 
 _Excusés (1) :_  
-**–** Yannick Vignat
+
+* Yannick Vignat
 
 _Absents (0) :_
 
 ## Ordre du jour :
 
-**–** Composition du nouveau bureau  
-**–** Attribution des rôles  
-**–** Nouveau site internet  
-**–** Annulation Briqu’Expo Montdidier  
-**–** Histoire en Briques  
-**–** Local secteur Lyon  
-**–** Investissement matériel
+* Composition du nouveau bureau
+* Attribution des rôles
+* Nouveau site internet
+* Annulation Briqu’Expo Montdidier
+* Histoire en Briques
+* Local secteur Lyon
+* Investissement matériel
 
 ## Composition du nouveau bureau
 

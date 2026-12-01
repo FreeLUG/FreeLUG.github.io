@@ -20,6 +20,6 @@ Sur le toit, on retrouve le panneau publicitaire ou vous pourrez aposer des [aut
 
 Vous retrouverez aussi le fichier MLCad zippée de ce modèle :
 
-[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/nycter0.zip "Zip - 759 octets")
+[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](/media/archive/documents/cee07a23c2900b3ac91c76d7.zip "Zip - 759 octets")
 
 A bientôt pour de nouvelles créations.

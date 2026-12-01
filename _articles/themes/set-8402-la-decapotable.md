@@ -14,13 +14,13 @@ Une petite boîte, attrayante par la voiture rouge... mais qu’en est-il vraime
 
 ## La boîte
 
-**–** numéro du set : 8402  
-**–** nom de la boîte : la décapotable  
-**–** Gamme : CITY  
-**–** Année : 2009  
-**–** Nombre de pièces : 68  
-**–** Nombre de Minifig : 1  
-**–** Prix moyen constaté : 9€, [disponible sur le shop](http://shop.lego.com/ByTheme/Product.aspx?p=8402&cn=356&d=9#reviews)
+* numéro du set : 8402
+* nom de la boîte : la décapotable
+* Gamme : CITY
+* Année : 2009
+* Nombre de pièces : 68
+* Nombre de Minifig : 1
+* Prix moyen constaté : 9€, [disponible sur le shop](http://shop.lego.com/ByTheme/Product.aspx?p=8402&cn=356&d=9#reviews)
 
 ![](/media/archive/2009/cc6b3d8e4659f0c36cedaafb.webp)
 

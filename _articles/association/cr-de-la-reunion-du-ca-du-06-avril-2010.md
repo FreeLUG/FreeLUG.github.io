@@ -17,90 +17,98 @@ CR de la réunion du CA du mardi 6 avril 2010.
 _Début de séance : 20h10_
 
 _Présents (07) :_  
-**–** Erik Amzallag  
-**–** Pierre Charles  
-**–** Pierrick Dauny  
-**–** Nicolas Huyard  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Jérôme Teissier  
-**–** Laurent Thevenard  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Pierre Charles
+* Pierrick Dauny
+* Nicolas Huyard
+* Pierre Laurenge
+* Richard Lemeiter
+* Jérôme Teissier
+* Laurent Thevenard
+* Xavier Viallefont
 
 _Excusée (1) :_  
-**–** Daniela Drost
+
+* Daniela Drost
 
 _Absent (1) :_  
-**–** Emmanuel Bonnard
+
+* Emmanuel Bonnard
 
 _Retard (2) :_  
-**–** Nicolas Huyard (n’a pas pu participer aux décisions sur les expositions)  
-**–** 22:23 Pierre Laurenge (n’a pas pu participer aux votes)
+
+* Nicolas Huyard (n’a pas pu participer aux décisions sur les expositions)
+* 22:23 Pierre Laurenge (n’a pas pu participer aux votes)
 
 _Ordre du jour :_
 
 -   Expositions à valider :
 
-**–** La comic con (ex Japan expo) ;  
-**–** Mondial du modélisme  
-**–** Foire de Printemps de Isde (Loiret)  
-**–** Exposition de jouets à Razac (24)
+* La comic con (ex Japan expo) ;
+* Mondial du modélisme
+* Foire de Printemps de Isde (Loiret)
+* Exposition de jouets à Razac (24)
 
 -   Autres points :
 
-**–** Vente de boîtes neuves à la REF  
-**–** Point sur la REF  
-**–** Point Fana’briques  
-**–** Commande groupée de Brick Journal  
-**–** Commande groupée 2010 numéro 2  
-**–** Point Lugbulk  
-**–** Point flyers Peek&Poke  
-**–** Point comptabilité du premier trimestre  
-**–** Cotisation de FreeLUG à d’autres associations LEGO françaises  
-**–** Cotisation découverte  
-**–** Clarification des modalités de la modération au sein de FreeLUG  
-**–** Point sur la cotisation FFMF et la distribution des revues  
-**–** Article évolutif  
-**–** Point sur la mise à jour des statuts de l’association  
-**–** Jeux de société offerts par LEGO Fr  
-**–** Point sur l’envoi des cartes de membre  
-**–** Point sur les sweats jaunis
+* Vente de boîtes neuves à la REF
+* Point sur la REF
+* Point Fana’briques
+* Commande groupée de Brick Journal
+* Commande groupée 2010 numéro 2
+* Point Lugbulk
+* Point flyers Peek&Poke
+* Point comptabilité du premier trimestre
+* Cotisation de FreeLUG à d’autres associations LEGO françaises
+* Cotisation découverte
+* Clarification des modalités de la modération au sein de FreeLUG
+* Point sur la cotisation FFMF et la distribution des revues
+* Article évolutif
+* Point sur la mise à jour des statuts de l’association
+* Jeux de société offerts par LEGO Fr
+* Point sur l’envoi des cartes de membre
+* Point sur les sweats jaunis
 
 ## Expositions
 
 **La Comic Con**
 
 Nous sommes invités à participer à la prochaine "Comic con", ex Japan Expo :  
-**–** Date : du 01 au 04 juillet 2010.  
-**–** Lieu : Parc des Expositions de Paris-Nord Villepinte  
-**–** Coordinateur : David Heckel.
+
+* Date : du 01 au 04 juillet 2010.
+* Lieu : Parc des Expositions de Paris-Nord Villepinte
+* Coordinateur : David Heckel.
 
 L’accord est donné.
 
 **Mondial du modélisme**
 
 Nous sommes invités par la FFMF à participer au prochain salon du modélisme :  
-**–** Date : 17 au 20 juin 2010  
-**–** Lieu : Paris, porte de Versailles  
-**–** Coordinateur : Richard Lemeiter
+
+* Date : 17 au 20 juin 2010
+* Lieu : Paris, porte de Versailles
+* Coordinateur : Richard Lemeiter
 
 L’accord est donné.
 
 **Foire de Printemps de Isdes**
 
 David Kurys propose de participer à la foire de printemps de Isdes pour y présenter un diorama LEGO City.  
-**–** Date : dimanche 09 mai 2010.  
-**–** Lieu : Isdes (45).  
-**–** Coordinateur : David Kurys.
+
+* Date : dimanche 09 mai 2010.
+* Lieu : Isdes (45).
+* Coordinateur : David Kurys.
 
 L’accord est donné.
 
 **Exposition de jouets à Razac**
 
 Nous sommes invités à participer à l’exposition de jouets de Razac dans le Périgord  
-**–** Date : 1 et 16 Mai 2010.  
-**–** Lieu : Razac sur l’Isle (24).  
-**–** Coordinateur : Laurent Righetti.
+
+* Date : 1 et 16 Mai 2010.
+* Lieu : Razac sur l’Isle (24).
+* Coordinateur : Laurent Righetti.
 
 L’accord est donné.
 
@@ -147,10 +155,11 @@ Les "non-renouvelants" ont été désinscrits de l’association. Nous dépasson
 ## Cotisation de FreeLUG à d’autres associations françaises de fans de LEGO
 
 L’adhésion à d’autres associations n’est pas retenue. L’association FreeLUG préfère montrer son soutien par des actions plus précises et plus utiles que par une simple adhésion. Ce soutien peut s’exprimer de plusieurs façons :  
-**–** publication des évènements sur le site (exemples : partenariat avec Fanabriques, participation à l’exposition Festibriques de Beaune) ;  
-**–** participation à l’organisation (activités, animations...) ;  
-**–** soutien matériel lors d’événements ;  
-**–** subvention d’événements.
+
+* publication des évènements sur le site (exemples : partenariat avec Fanabriques, participation à l’exposition Festibriques de Beaune) ;
+* participation à l’organisation (activités, animations...) ;
+* soutien matériel lors d’événements ;
+* subvention d’événements.
 
 ## Cotisation découverte
 
@@ -159,8 +168,9 @@ Pierrick propose de créer une cotisation "découverte" pour les nouveaux adhér
 La majorité des membres du CA pense qu’un nouveau type de cotisation va compliquer la comptabilité et que le montant actuel de la cotisation ne justifie pas particulièrement le besoin d’une réduction pour les nouveaux adhérents. Il faudrait de plus introduire une nouvelle qualité de membre dans les statuts de l’association, opération à faire valider en assemblée générale.
 
 Vote :  
-**–** 6 contre  
-**–** 3 pour
+
+* 6 contre
+* 3 pour
 
 ## Clarification des modalités de la modération sur les listes de discussion au sein de FreeLUG
 
@@ -191,11 +201,12 @@ Richard et Pierrick doivent écrire un nouvel email pour un appel à membres sup
 ## Jeux de société offert par LEGO France
 
 LEGO France nous a envoyé cinq jeux de société pour que nous puissions les présenter au week-end de l’imaginaire de Saint-Etienne. Il s’agit de :  
-**–** Creationary  
-**–** Lava Dragon  
-**–** Magikus  
-**–** Pirate Code  
-**–** Robo Champ
+
+* Creationary
+* Lava Dragon
+* Magikus
+* Pirate Code
+* Robo Champ
 
 Un lot de dés géants en carton (PLV) fait partie du colisage.
 

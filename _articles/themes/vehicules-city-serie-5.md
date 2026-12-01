@@ -149,10 +149,11 @@ Merci pour vos nombreux commentaires sur la dernière série. N’hésitez pas �
 La série 6 et 7 étant déjà en cours de réalisation, la série 8 vous laisse la possibilité de choisir des véhicules que vous aimeriez voir réaliser. Je sélectionnerai 5 ou 6 de vos propositions pour la série 8. Il doit s’agir d’un véhicule contemporain avec au moins 4 roues, peu importe le thème ou la fonction.
 
 Pour les séries précédentes, c’est par ici :  
-**–** [Série 1 : véhicules utilitaires](/articles/vehicules-city-serie-1/)  
-**–** [Série 2 : camions](/articles/vehicules-city-serie-2/)  
-**–** [Série 3 : véhicules pompiers](/articles/vehicules-city-serie-3/)  
-**–** [Série 4 : véhicules agricoles](/articles/vehicules-city-serie-4/)
+
+* [Série 1 : véhicules utilitaires](/articles/vehicules-city-serie-1/)
+* [Série 2 : camions](/articles/vehicules-city-serie-2/)
+* [Série 3 : véhicules pompiers](/articles/vehicules-city-serie-3/)
+* [Série 4 : véhicules agricoles](/articles/vehicules-city-serie-4/)
 
 A bientôt
 

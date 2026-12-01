@@ -12,10 +12,10 @@ source_url: "https://www.freelug.org/spip.php?article1066"
 
 Poursuivons la découverte de la gamme Atlantis par le deuxième set Impulse de la série : Le propulseur sous-marin.
 
-**–** Référence : 8072  
-**–** Nom : Le propulseur sous-marin  
-**–** Nombre de pièces : 23  
-**–** Prix : 2,90 euro sur le s@h
+* Référence : 8072
+* Nom : Le propulseur sous-marin
+* Nombre de pièces : 23
+* Prix : 2,90 euro sur le s@h
 
 La boîte comme pour [le guerrier Manta](/articles/8073-le-guerrier-manta/) contient un sachet de pièces et une notice, toujours pas d’autocollants.
 

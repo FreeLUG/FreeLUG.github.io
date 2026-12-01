@@ -17,25 +17,27 @@ CR de la réunion du CA du 09 novembre 2020
 _Début de séance : 20h40_
 
 _Présents (8) :_  
-**–** Erik Amzallag  
-**–** Emmanuel Bonnard  
-**–** Pierre Charles  
-**–** Xavier Claudel  
-**–** Sébastien Hamon  
-**–** Philippe Label  
-**–** Richard Lemeiter  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Emmanuel Bonnard
+* Pierre Charles
+* Xavier Claudel
+* Sébastien Hamon
+* Philippe Label
+* Richard Lemeiter
+* Xavier Viallefont
 
 _Absent (1) :_  
-**–** Pierre Laurenge
+
+* Pierre Laurenge
 
 _Ordre du jour :_
 
-**–** Local de Saint Étienne  
-**–** AGE et prochaine AG  
-**–** Lugbulk 2021  
-**–** Vente minifigs  
-**–** Point comptabilité
+* Local de Saint Étienne
+* AGE et prochaine AG
+* Lugbulk 2021
+* Vente minifigs
+* Point comptabilité
 
 _En raison de la faible activité due à la pandémie, le Conseil d’Administration ne s’est pas réuni au mois d’octobre. Les éventuels sujets ont été traités par courriel._
 
@@ -57,8 +59,8 @@ Afin de raccourcir les délais de règlement de la facture auprès de LEGO qui e
 
 Même si cela représente deux fois plus de travail pour les trésoriers, ceux-ci ne sont pas contre, le nouvel outil de gestion facilitant grandement le suivi des paiements.
 
-**–** Pour : 7  
-**–** Abstention : 1
+* Pour : 7
+* Abstention : 1
 
 Le Lugbulk 2021 va pouvoir être lancé avec cette nouvelle règle.
 

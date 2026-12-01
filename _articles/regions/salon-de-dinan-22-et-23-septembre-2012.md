@@ -15,10 +15,11 @@ source_url: "https://www.freelug.org/spip.php?article1538"
 Quatre ans plus tard (ndla : le salon a lieu tous les 2 ans), les organisateurs de Dinan m’ont de nouveau invité à exposer mes dernières créations. Cette fois-ci, je souhaitais la présence d’exposants locaux, impossible, ce n’est que partie remise.
 
 Cette année, j’ai amené :  
-**–** le Bourbon Enterprise, grosse barge off shore et sa houle animée,  
-**–** le diorama animé du bateau de fret de l’ile de Batz ,  
-**–** et en exclusivité, la première sortie de la plate forme rail/route de Saint Martin des Champs,  
-**–** plus des créations ferroviaires de ma collection.
+
+* le Bourbon Enterprise, grosse barge off shore et sa houle animée,
+* le diorama animé du bateau de fret de l’ile de Batz ,
+* et en exclusivité, la première sortie de la plate forme rail/route de Saint Martin des Champs,
+* plus des créations ferroviaires de ma collection.
 
 Arrivé vendredi vers 14h, j’ai commencé le montage du stand. Brigitte et Alain Eury, en voisins et visiteurs, m’ont rejoint.  
 Le stand de 6m x 2.40m fut terminé vers les 22h, je prends mon temps maintenant.
@@ -73,6 +74,6 @@ _Brigitte et Alain_
 
 ## Galeries photos
 
-**–** [Photos de Jean-Marc](/galeries/9e111aad5a5044c1261f577c/)  
-**–** [Photos de JUL](/galeries/fb8408565fb82a7d62570b89/)  
-**–** [Photos de Brigitte](http://photos.freelug.org/main.php/v/EURY/exposition/)
+* [Photos de Jean-Marc](/galeries/9e111aad5a5044c1261f577c/)
+* [Photos de JUL](/galeries/fb8408565fb82a7d62570b89/)
+* [Photos de Brigitte](http://photos.freelug.org/main.php/v/EURY/exposition/)

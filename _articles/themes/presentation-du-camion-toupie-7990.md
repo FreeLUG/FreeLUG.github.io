@@ -22,9 +22,10 @@ La désignation anglaise du camion toupie est "cement mixer".
 Un modèle de ce type a déjà été commercialisé en 1985 sous la référence [6682](http://guide.lugnet.com/set/6682).
 
 Résumé :  
-**–** Nombre de pièces : 213 ;  
-**–** prix : 15 euro ;  
-**–** Année : 2007.
+
+* Nombre de pièces : 213 ;
+* prix : 15 euro ;
+* Année : 2007.
 
 L’ouverture de la boîte nous présente la désormais classique décomposition en plusieurs sachets numérotés.
 

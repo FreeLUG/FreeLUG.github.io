@@ -24,13 +24,15 @@ Place Ziem
 21200 BEAUNE
 
 _Horaire :_  
-**–** samedi : 13h - 19h  
-**–** dimanche : 9h - 17h30
+
+* samedi : 13h - 19h
+* dimanche : 9h - 17h30
 
 _Entrée :_  
-**–** moins de 4 ans : gratuit  
-**–** moins de 15 ans : 1€  
-**–** + de 15 ans : 2€
+
+* moins de 4 ans : gratuit
+* moins de 15 ans : 1€
+* + de 15 ans : 2€
 
 FreeLUG organise une session [Crash Test](/articles/le-crash-test/) le samedi après-midi.
 

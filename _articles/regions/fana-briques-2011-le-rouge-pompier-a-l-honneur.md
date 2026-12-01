@@ -80,9 +80,10 @@ La première apparition de la ville dans les nuages, le thème SteamPunk :
 ![](/media/archive/2012/33785e1b38a76b5a81f5261a.webp)
 
 Galerie photos des adhérents et autres :  
-**–** [Galerie Brickerik](/galeries/26796feaf52e7400359abcff/)  
-**–** [Galerie Sixstuds](/galeries/98a68673710552e46dbb8646/)  
-**–** [Galerie SystemDbrick](/galeries/734716047ad33310d8f03578/)  
-**–** [Galerie Philo](/galeries/dfec3725035bbf3b30b45a9c/)
+
+* [Galerie Brickerik](/galeries/26796feaf52e7400359abcff/)
+* [Galerie Sixstuds](/galeries/98a68673710552e46dbb8646/)
+* [Galerie SystemDbrick](/galeries/734716047ad33310d8f03578/)
+* [Galerie Philo](/galeries/dfec3725035bbf3b30b45a9c/)
 
 Fana’briques ? Nous y retournons tous en 2012 !

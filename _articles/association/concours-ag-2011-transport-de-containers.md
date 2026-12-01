@@ -43,22 +43,25 @@ Pour résumer ce double concours :
 **Pour les containers :**
 
 Il existe différents types de containers suivant la nature de la marchandise transportée : Boite « classique », frigorifique, citerne...  
-**–** Le concours de construction est ouvert à toutes les variantes.  
+
+* Le concours de construction est ouvert à toutes les variantes.
    
 Dans la réalité, on trouve des 20 pieds, des 40 pieds voire des 45 pieds. La longueur peut donc varier.  
-**–** Le concours de construction est ouvert aux différentes longueurs.  
+
+* Le concours de construction est ouvert aux différentes longueurs.
    
 Néanmoins :  
-**–** la longueur maxi de ces derniers ne devra pas dépasser 32 tenons ;  
-**–** la hauteur ne devra pas dépasser 7 briques ;  
-**–** la largeur ne devra pas dépasser 8 tenons.
+
+* la longueur maxi de ces derniers ne devra pas dépasser 32 tenons ;
+* la hauteur ne devra pas dépasser 7 briques ;
+* la largeur ne devra pas dépasser 8 tenons.
 
    
 **Pour la remorque et le camion :**
 
 Le matériel pour transporter le container est libre. La remorque devra être adaptée au container, le camion quant à lui restera proportionné au reste et pourra être de facture américaine, européenne... cabine courte ou allongée...
 
-**–** Le concours de construction est ouvert à toutes les variantes.  
+* Le concours de construction est ouvert à toutes les variantes.
    
    
  

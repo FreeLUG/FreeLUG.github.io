@@ -16,11 +16,11 @@ Vous vous en doutez, il n’y a pas de miracle mais d’autres ont défriché le
 
 **Pour les salissures classiques** (poussières, traces de graisses, sucres,...) rien ne vaut les détergents habituels (lessives, savons,...)
 
-**–** Les plaques de bases et les très grosses pièces iront au lave-vaisselle avec les assiettes du repas de famille. Attention toutefois à la température (pas plus de 40-50°C au très grand maximum) - je décline toute responsabilité en cas de détérioration.
+* Les plaques de bases et les très grosses pièces iront au lave-vaisselle avec les assiettes du repas de famille. Attention toutefois à la température (pas plus de 40-50°C au très grand maximum) - je décline toute responsabilité en cas de détérioration.
 
-**–** Les pièces de taille moyenne se retrouveront dans la machine à laver, dans une taie d’oreiller nouée. Même considération de température....30°c sont efficaces.
+* Les pièces de taille moyenne se retrouveront dans la machine à laver, dans une taie d’oreiller nouée. Même considération de température....30°c sont efficaces.
 
-**–** Les petites pièces trouveront leur place aussi dans le lave-linge, enfermées dans un des bas nylon de madame.
+* Les petites pièces trouveront leur place aussi dans le lave-linge, enfermées dans un des bas nylon de madame.
 
 _N.B. Il est évident que ces méthodes s’appliquent aux pièces en plastiques qui sont les plus courantes : briques, plaque,... mais pas aux moteurs, éléments pneumatiques... On évitera aussi ces méthodes aux éléments décorés pour éviter d’effacer les décorations._
 
@@ -42,10 +42,10 @@ Cette dernière astuce est valable aussi pour les très fines rayures. Un coup d
 
 **Les derniers conseils**
 
-**–** Conserver vos modèles à l’abri de la lumière (soleil direct) et de la poussière.  
-**–** Pour le rinçage à l’eau après lavage, utilisez une eau non calcaire.  
-**–** Le meilleur moyen d’avoir de belles briques c’est...de ne pas les salir.  
-**–** Les plus maniaques se laveront les mains pour manipuler leurs briques.
+* Conserver vos modèles à l’abri de la lumière (soleil direct) et de la poussière.
+* Pour le rinçage à l’eau après lavage, utilisez une eau non calcaire.
+* Le meilleur moyen d’avoir de belles briques c’est...de ne pas les salir.
+* Les plus maniaques se laveront les mains pour manipuler leurs briques.
 
 **Remerciements**
 

@@ -17,52 +17,58 @@ CR de la réunion du CA du 7 septembre 2016
 _Début de séance : 20h45_
 
 _Présents (11) :_  
-**–** Pierre Charles  
-**–** Antoine Clément-Larosière  
-**–** Arnaud Gindre  
-**–** Daniela Drost  
-**–** Sébastien Hamon  
-**–** Philippe Label  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Xavier Viallefont
+
+* Pierre Charles
+* Antoine Clément-Larosière
+* Arnaud Gindre
+* Daniela Drost
+* Sébastien Hamon
+* Philippe Label
+* Pierre Laurenge
+* Richard Lemeiter
+* Xavier Viallefont
 
 _Excusés (3) :_  
-**–** Erik Amzallag  
-**–** Jérôme Teissier  
-**–** Yannick Vignat
+
+* Erik Amzallag
+* Jérôme Teissier
+* Yannick Vignat
 
 _Absent 0_
 
 ## Ordre du jour :
 
-**–** Expositions à valider  
-**–** Point Briqu’Events et bilan  
-**–** Point groupe travail BE  
-**–** Point groupe travail 2.0  
-**–** Commande de 100 nouveaux puzzles (goodies 2016)  
-**–** Don de boîtes pour les trieurs du Bulk  
-**–** Point Lugbulk  
-**–** Point adhérents
+* Expositions à valider
+* Point Briqu’Events et bilan
+* Point groupe travail BE
+* Point groupe travail 2.0
+* Commande de 100 nouveaux puzzles (goodies 2016)
+* Don de boîtes pour les trieurs du Bulk
+* Point Lugbulk
+* Point adhérents
 
 ## Expositions à valider
 
-**–** Proposition d’Arnaud G pour une animation avec l’association des commerçants de la commune de la Verpillière (69)
+* Proposition d’Arnaud G pour une animation avec l’association des commerçants de la commune de la Verpillière (69)
 
 Après discussion, le CA valide la participation de FreeLUG avec 7 oui et 2 abstentions. Toutefois nous insistons sur le fait de bien coordonner les événement dans la région pour ne pas épuiser les exposants.
 
 ## Point Briqu’Events et Bilan
 
-**–** Briqu’Convention de Villeurbanne  
+* Briqu’Convention de Villeurbanne
+
 Les trésoriers ont reçu le bilan de la part des organisateurs, la part de FreeLUG est de 2118.80 euros. Du fait de la création du CoR "Voldecor", la moitié de cette somme revient pour le fonctionnement de ce dit CoR.
 
-**–** Briqu’Expo Montdider  
+* Briqu’Expo Montdider
+
 Les trésoriers ont également reçu le bilan, mais ils n’ont pas encore eu le temps de le décortiquer.
 
-**–** Briqu’Expo Veneux  
+* Briqu’Expo Veneux
+
 Plus que quelques jours avant l’exposition, les derniers préparatifs sont en cours.
 
-**–** Briqu’Expo Lomme  
+* Briqu’Expo Lomme
+
 Pareil l’événement se rapproche à grand pas. La demande de matériel a été envoyé à Sébastien pour la préparation. Une mosaïque est prévue avec le stock de l’association.
 
 ## Point groupe de travail BE

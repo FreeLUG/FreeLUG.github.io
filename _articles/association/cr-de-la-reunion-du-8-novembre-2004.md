@@ -17,29 +17,31 @@ source_url: "https://www.freelug.org/spip.php?article318"
 
 ## Ordre du jour
 
-**–** Compte-rendu (rapide avant articles plus complets) des différentes expositions faites ces derniers temps  
-**–** Point Bulk 1 et 2 (avec des nouvelles venant du LW)  
-**–** Décision suite au problème lors de l’exposition de Quai Des Ludes.  
-**–** Lancement de la campagne de renouvellement des adhésions  
-**–** Préparation de l’AG 2005  
-**–** Participation de FreeLUG au salon des passionnés de La Ville Du Bois (91) date prévue : Novembre 2005
+* Compte-rendu (rapide avant articles plus complets) des différentes expositions faites ces derniers temps
+* Point Bulk 1 et 2 (avec des nouvelles venant du LW)
+* Décision suite au problème lors de l’exposition de Quai Des Ludes.
+* Lancement de la campagne de renouvellement des adhésions
+* Préparation de l’AG 2005
+* Participation de FreeLUG au salon des passionnés de La Ville Du Bois (91) date prévue : Novembre 2005
 
 ## Séance
 
 Présents (9) :  
-**–** Gael Frazier  
-**–** Pascal Brugier  
-**–** Loys Bailly  
-**–** Erik Amzallag  
-**–** Philippe Label  
-**–** Yann Laurent  
-**–** Gilles Micheletti  
-**–** Didier Malon  
-**–** Jean-Louis Bergamo
+
+* Gael Frazier
+* Pascal Brugier
+* Loys Bailly
+* Erik Amzallag
+* Philippe Label
+* Yann Laurent
+* Gilles Micheletti
+* Didier Malon
+* Jean-Louis Bergamo
 
 Excusés (2) :  
-**–** Pascal Bréard  
-**–** Marc Schickelé
+
+* Pascal Bréard
+* Marc Schickelé
 
 _Début de séance : 20h10_
 
@@ -102,9 +104,10 @@ Le montant de la cotisation reste inchangée.
 ## Préparation de l’AG 2005
 
 Date de dispo de la salle :  
-**–** **5 et 6 février 2005**,  
-**–** 12 et 13 février 2005,  
-**–** 12 et 13 mars 2005
+
+* **5 et 6 février 2005**,
+* 12 et 13 février 2005,
+* 12 et 13 mars 2005
 
 On essaie pour le 5/6 février. La date définitive, devrait être décidée dans les prochaines semaines.
 

@@ -70,16 +70,17 @@ St Malo/Dinard est à 45mn de voiture, pour ceuce qui n’aiment pas trop les LE
 Samedi soirée : apéro au camping + barbecue. Il faut que j’aille voir si on a le droit, sinon il me semble qu’il y en a des emplacements pour barbecue dans le parc a coté. Dans le cas, peu probable, d’une pluie, nous nous rabattrions sur une crèperie.
 
 Dimanche : Salle pour 40 personnes louée dans le centre social "carrefour 18". Et c’est là que le délire commence :  
-**–** échange de pieces,  
-**–** échange de sets, instructions,  
-**–** vente de sets (genre ceux que l’on a trouve en solde),  
-**–** achat de set (ca parait logique aussi),  
-**–** montage de sets (y’a 2 10019 ... mais pas touche au 10019 de JLB :-) ),  
-**–** mise en place d’un réseau de train sur les tables,  
-**–** montage des MOCs,  
-**–** combat de SUMO,  
-**–** Minimundo-collec,  
-**–** etc ...
+
+* échange de pieces,
+* échange de sets, instructions,
+* vente de sets (genre ceux que l’on a trouve en solde),
+* achat de set (ca parait logique aussi),
+* montage de sets (y’a 2 10019 ... mais pas touche au 10019 de JLB :-) ),
+* mise en place d’un réseau de train sur les tables,
+* montage des MOCs,
+* combat de SUMO,
+* Minimundo-collec,
+* etc ...
 
 Repas du midi : on va tout acheter la veille au supermarché  
 donc on mangera dans la salle. ce sera surement sandwhich, etc.
@@ -121,7 +122,8 @@ Total = 15 Freelug + 16+ accompagnateurs :)
 
 Merci de me prévenir si vous venez afin que je m’organise.  
 Un plan d’accés :  
-**–** [carte réduite (139Ko)](http://gael.freelug.org/ville-Rennes-reduit.jpg)  
-**–** [Carte GRAND format (2Mo)](http://gael.freelug.org/ville-Rennes.jpg)
+
+* [carte réduite (139Ko)](http://gael.freelug.org/ville-Rennes-reduit.jpg)
+* [Carte GRAND format (2Mo)](http://gael.freelug.org/ville-Rennes.jpg)
 
 Si vous avez le moindre problème, email ou appel téléphone.

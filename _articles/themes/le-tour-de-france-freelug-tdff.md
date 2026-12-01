@@ -41,18 +41,19 @@ Et pour le vélo jaune , un seul set à l’appel : le 6420 ’Post Office’
 Echelle minifig et véhicules en conséquence selon le principe général 468 (Voiture/Camion/Train).
 
 Plusieurs façons de participer à ce tour de France :  
-**–** faire un module complet paysage plus scène du TdF en situation,  
-**–** faire juste un ’paysage’ ou d’autres positionneront leur(s) équipe(s) ou leurs véhicules,  
-**–** faire une équipe complète : coureurs, véhicules suiveurs, bus...  
-**–** les véhicules publicitaires,  
-**–** le village VIP,  
-**–** les plateaux télé,  
-**–** l’arrivée,  
-**–** les cols mythiques,  
-**–** Les Champs-Elysées (sans le défilé militaire),  
-**–** des scènes historiques (hé oui c’est la 100ème édition),  
-**–** L’équipe SW avec les véhicules...  
-**–** etc.
+
+* faire un module complet paysage plus scène du TdF en situation,
+* faire juste un ’paysage’ ou d’autres positionneront leur(s) équipe(s) ou leurs véhicules,
+* faire une équipe complète : coureurs, véhicules suiveurs, bus...
+* les véhicules publicitaires,
+* le village VIP,
+* les plateaux télé,
+* l’arrivée,
+* les cols mythiques,
+* Les Champs-Elysées (sans le défilé militaire),
+* des scènes historiques (hé oui c’est la 100ème édition),
+* L’équipe SW avec les véhicules...
+* etc.
 
 ## Quelques considérations générales
 

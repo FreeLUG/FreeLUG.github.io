@@ -54,7 +54,7 @@ _Le tableau des inscriptions nominatives et des déplacements n’est pas reprod
 
 Voici, en guise de mise en appétit ce qui sera présenté cette année par les adhérents FreeLUG :
 
-**–** Diorama Star Wars par Jean-Louis, Yann, Harald en collaboration avec un exposant hollandais.  
-**–** MOC Aéroport MAE (reporte a l’année prochaine => ce moc est reporte aussi)
+* Diorama Star Wars par Jean-Louis, Yann, Harald en collaboration avec un exposant hollandais.
+* MOC Aéroport MAE (reporte a l’année prochaine => ce moc est reporte aussi)
 
 N’hésitez pas à poster sur la liste [legoworld@freelug.org](mailto:legoworld@freelug.org) toute remarque ou demande de modification concernant cet article.

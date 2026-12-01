@@ -19,8 +19,9 @@ Angerville est située sur la RN20, au sud de l’Essonne.
 L’exposition se tient à la salle polyvalente Guy Bonin du samedi 4 (11h00) au dimanche 5 (18h00).
 
 L’entrée est libre. Les horaires sont :  
-**–** 11h00 - 13h00 et 15h00 - 18h00 le samedi.  
-**–** 10h00 - 18h00 le dimanche.
+
+* 11h00 - 13h00 et 15h00 - 18h00 le samedi.
+* 10h00 - 18h00 le dimanche.
 
 Nous avons à notre disposition 8 tables qui nous permettrons de mettre en oeuvre un diorama en forme de "O" de 3,60m x 2,80m qui sera placé au centre de la salle.
 

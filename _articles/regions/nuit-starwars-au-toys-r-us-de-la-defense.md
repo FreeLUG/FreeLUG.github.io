@@ -86,4 +86,4 @@ La leçon que nous avons apprise c’est que les sets Star Wars LEGO, ça en pre
 
 ## Liens
 
-**–** [http://gallery.freelug.org/SWTRU](http://gallery.freelug.org/SWTRU)
+* [http://gallery.freelug.org/SWTRU](http://gallery.freelug.org/SWTRU)

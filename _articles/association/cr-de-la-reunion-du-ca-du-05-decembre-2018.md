@@ -17,33 +17,34 @@ CR de la réunion du CA du 05 Décembre 2018
 _Début de séance : 20h35_
 
 _Présents (10) :_  
-**–** Erik Amzallag  
-**–** Xavier Viallefont  
-**–** Sébastien Hamon  
-**–** Jérôme Teissier  
-**–** Philippe Label  
-**–** Pierrick Francou  
-**–** Pierre Laurenge  
-**–** Philippe Zytka  
-**–** Alexis Philippot  
-**–** Xavier Claudel
+
+* Erik Amzallag
+* Xavier Viallefont
+* Sébastien Hamon
+* Jérôme Teissier
+* Philippe Label
+* Pierrick Francou
+* Pierre Laurenge
+* Philippe Zytka
+* Alexis Philippot
+* Xavier Claudel
 
 _Excusés (1) :_
 
-**–** Richard Lemeiter
+* Richard Lemeiter
 
 _Absents (1) :_
 
-**–** Pierre Charles
+* Pierre Charles
 
 _Ordre du jour :_
 
-**–** Expositions  
-**–** Briqu’Events  
-**–** Point Bulk  
-**–** Edition des cartes adhérents  
-**–** Point adhérent  
-**–** Bilan comptable
+* Expositions
+* Briqu’Events
+* Point Bulk
+* Edition des cartes adhérents
+* Point adhérent
+* Bilan comptable
 
 ## Expositions
 

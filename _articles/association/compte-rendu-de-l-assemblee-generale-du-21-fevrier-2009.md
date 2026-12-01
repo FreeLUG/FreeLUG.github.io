@@ -16,15 +16,17 @@ La présentation dans sa version corrigée faite pendant l’Assemblée Généra
 ## Ordre du jour
 
 _Début de séance : 15h02_  
-**–** Nombre de présents : 44  
-**–** Nombre de représentés : 20
+
+* Nombre de présents : 44
+* Nombre de représentés : 20
 
 _Ordre du jour :_  
-**–** Bilan moral  
-**–** Bilan financier  
-**–** Renouvèlement du Conseil d’Administration  
-**–** Questions / réponses  
-**–** Rencontre Estivale FreeLUG
+
+* Bilan moral
+* Bilan financier
+* Renouvèlement du Conseil d’Administration
+* Questions / réponses
+* Rencontre Estivale FreeLUG
 
 ## Bilan Moral
 
@@ -51,9 +53,10 @@ Enfin, la troisième est pour Thierry Meyer (non présent à l’Assemblée Gén
 Il était prévu de leur remettre une brique gravée à chacun (respectivement "Exposant FreeLUG 2008", "Coordinateur FreeLUG 2008" et "Organisateur FreeLUG 2008") mais hélas elles n’ont pu être obtenues à temps.
 
 **Vote du bilan moral**  
-**–** Contre : 1  
-**–** Abstention : 1  
-**–** Pour : 62
+
+* Contre : 1
+* Abstention : 1
+* Pour : 62
 
 Le bilan moral est approuvé.
 
@@ -106,9 +109,10 @@ _Diapositive 63_
 Faute de frappe : lire _report 2008_ et non _report 2007_
 
 **Vote du bilan financier**  
-**–** Contre : 1  
-**–** Abstention : 1  
-**–** Pour : 62
+
+* Contre : 1
+* Abstention : 1
+* Pour : 62
 
 Le bilan financier est approuvé.
 
@@ -131,9 +135,10 @@ Un rappel au règlement intérieur est effectué, suite notamment au problème d
 _Diapositive 75_
 
 Modification de l’article 3 de la section 1 du règlement intérieur. L’intitulé proposé est légèrement modifié en assemblée.  
-**–** Contre : 0  
-**–** Abstention : 0  
-**–** Pour : 64
+
+* Contre : 0
+* Abstention : 0
+* Pour : 64
 
 L’article 3 devient :
 
@@ -142,9 +147,10 @@ L’article 3 devient :
 _Diapositive 78_
 
 Modification de l’article 5 de la section 1 du règlement intérieur.  
-**–** Contre : 1  
-**–** Abstention : 0  
-**–** Pour : 63
+
+* Contre : 1
+* Abstention : 0
+* Pour : 63
 
 L’article 5 devient :
 
@@ -160,9 +166,10 @@ L’article 5 devient :
 _Diapositive 81_
 
 Modification des articles 3, 4 et 5 de la section 5 du règlement intérieur.  
-**–** Contre : 1  
-**–** Abstention : 1  
-**–** Pour : 62
+
+* Contre : 1
+* Abstention : 1
+* Pour : 62
 
 L’article 3 devient :
 
@@ -179,9 +186,10 @@ L’article 5 devient :
 _Diapositive 85_
 
 Sondage sur la publicité S@H sur le site internet de l’association.  
-**–** Contre : 6  
-**–** Abstention : 18  
-**–** Pour : 40
+
+* Contre : 6
+* Abstention : 18
+* Pour : 40
 
 ## Rencontre Estivale FreeLUG
 
@@ -204,22 +212,24 @@ _Heure : 17h00_
 ## Résultat Election Conseil d’Administration
 
 _Résultat du dépouillement_  
-**–** Nombre de bulletins : 62, dont  
-**–** 9 bulletins nuls ;  
-**–** 1 bulletin blanc.
+
+* Nombre de bulletins : 62, dont
+* 9 bulletins nuls ;
+* 1 bulletin blanc.
 
 Chaque bulletin comptabilise au plus 4 voix.
 
 _Par classement décroissant :_  
-**–** Xavier Viallefont : 38 voix, est élu pour 3 ans ;  
-**–** Pierre Charles : 30 voix, est élu pour 3 ans ;  
-**–** Jean-Louis Bergamo : 28 voix, est élu pour 3 ans ;  
-**–** Pierrick Dauny : 28 voix, est élu pour 3 ans ;  
-**–** Gaël Frazier : 24 voix ;  
-**–** Pierre Laurenge : 20 voix ;  
-**–** Denis Laurençon : 17 voix ;  
-**–** Richard Lemeiter : 11 voix ;  
-**–** Sebastien Hamon : 10 voix.
+
+* Xavier Viallefont : 38 voix, est élu pour 3 ans ;
+* Pierre Charles : 30 voix, est élu pour 3 ans ;
+* Jean-Louis Bergamo : 28 voix, est élu pour 3 ans ;
+* Pierrick Dauny : 28 voix, est élu pour 3 ans ;
+* Gaël Frazier : 24 voix ;
+* Pierre Laurenge : 20 voix ;
+* Denis Laurençon : 17 voix ;
+* Richard Lemeiter : 11 voix ;
+* Sebastien Hamon : 10 voix.
 
 ## Question diverses
 
@@ -242,28 +252,32 @@ _Fin de séance : 17H23_
 Le nouveau conseil se réunit.
 
 _Présents (8) :_  
-**–** Erik Amzallag  
-**–** Jean-Louis Bergamo  
-**–** Emmanuel Bonnard  
-**–** Pierre Charles  
-**–** Pierrick Dauny  
-**–** Didier Malon  
-**–** Jérôme Teissier  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Jean-Louis Bergamo
+* Emmanuel Bonnard
+* Pierre Charles
+* Pierrick Dauny
+* Didier Malon
+* Jérôme Teissier
+* Xavier Viallefont
 
 _Excusés (2) :_  
-**–** Nicolas Huyard  
-**–** Marc Schickelé
+
+* Nicolas Huyard
+* Marc Schickelé
 
 _Ordre du jour :_  
-**–** Nomination des membres pour les sièges vacants  
-**–** Election du bureau
+
+* Nomination des membres pour les sièges vacants
+* Election du bureau
 
 **Nomination pour sièges vacants**
 
 Sont nommés pour une durée d’un an :  
-**–** Gael Frazier, avec 8 voix  
-**–** Richard Lemeiter, avec 4 voix dont la voix prépondérante du président.
+
+* Gael Frazier, avec 8 voix
+* Richard Lemeiter, avec 4 voix dont la voix prépondérante du président.
 
 Pierre Laurenge obtient 4 voix et n’est donc pas retenu.
 
@@ -272,12 +286,13 @@ Le CA était partagé entre nommer dans l’ordre des résultats de l’électio
 **Election du bureau**
 
 Le Conseil d’Administration élit en son sein le nouveau bureau pour une durée d’un an :  
-**–** Président : Erik Amzallag  
-**–** Vice-président : Xavier Viallefont  
-**–** Secrétaire : Pierre Charles  
-**–** Secrétaire adjoint : Emmanuel Bonnard  
-**–** Trésorier : Gaël Frazier  
-**–** Trésorier adjoint : Richard Lemeiter
+
+* Président : Erik Amzallag
+* Vice-président : Xavier Viallefont
+* Secrétaire : Pierre Charles
+* Secrétaire adjoint : Emmanuel Bonnard
+* Trésorier : Gaël Frazier
+* Trésorier adjoint : Richard Lemeiter
 
 _Voté à l’unanimité_
 

@@ -19,35 +19,37 @@ CR de la réunion du CA des 08 et du 15 Avril 2015
 _Début de séance : 20h45_
 
 _Présents (10) :_  
-**–** Erik Amzallag  
-**–** Pierre Charles  
-**–** Daniela Drost  
-**–** Sébastien Hamon  
-**–** Philippe Label  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Xavier Viallefont  
-**–** Yannick Vignat  
-**–** Lucie Vigreux
+
+* Erik Amzallag
+* Pierre Charles
+* Daniela Drost
+* Sébastien Hamon
+* Philippe Label
+* Pierre Laurenge
+* Richard Lemeiter
+* Xavier Viallefont
+* Yannick Vignat
+* Lucie Vigreux
 
 _Excusés (1) :_  
-**–** Jérôme Teissier
+
+* Jérôme Teissier
 
 _Absents (0) :_
 
 _Ordre du jour :_
 
-**–** Expositions  
-**–** Bilan AG  
-**–** REF 2015  
-**–** BE/BC en cours  
-**–** BE/BC bilan  
-**–** Imprimante ticket  
-**–** Point comptabilité  
-**–** Point adhésions  
-**–** Point Manutan commande matériel  
-**–** Question de Lucie  
-**–** Question de Yannick
+* Expositions
+* Bilan AG
+* REF 2015
+* BE/BC en cours
+* BE/BC bilan
+* Imprimante ticket
+* Point comptabilité
+* Point adhésions
+* Point Manutan commande matériel
+* Question de Lucie
+* Question de Yannick
 
 ## Expositions
 
@@ -123,8 +125,8 @@ _En raison de l’heure avancé et les points restants, nous décidons de poursu
 
 Il reste 2 points pour la réunion suivante
 
-**–** Questions de Lucie  
-**–** Questions de Yannick
+* Questions de Lucie
+* Questions de Yannick
 
 * * *
 
@@ -133,38 +135,40 @@ Il reste 2 points pour la réunion suivante
 _Début de séance : 20h45_
 
 _Présents (8) :_  
-**–** Erik Amzallag  
-**–** Pierre Charles  
-**–** Daniela Drost  
-**–** Sébastien Hamon  
-**–** Philippe Label  
-**–** Pierre Laurenge  
-**–** Yannick Vignat  
-**–** Lucie Vigreux
+
+* Erik Amzallag
+* Pierre Charles
+* Daniela Drost
+* Sébastien Hamon
+* Philippe Label
+* Pierre Laurenge
+* Yannick Vignat
+* Lucie Vigreux
 
 _Excusés (3) :_  
-**–** Richard Lemeiter  
-**–** Jérôme Teissier  
-**–** Xavier Viallefont
+
+* Richard Lemeiter
+* Jérôme Teissier
+* Xavier Viallefont
 
 _Point restants à l’ordre du jour_
 
-**–** Question de Lucie  
-**–** Question de Yannick
+* Question de Lucie
+* Question de Yannick
 
 Des points sont rajoutés à cette séance
 
-**–** Proposition d’un adhérent d’une exposition sur Lyon  
-**–** Quid de l’Event support de Diemoz où tout ne sera pas utilisé  
-**–** Event LEGO Star Wars LEGO France
+* Proposition d’un adhérent d’une exposition sur Lyon
+* Quid de l’Event support de Diemoz où tout ne sera pas utilisé
+* Event LEGO Star Wars LEGO France
 
 ## Question de Lucie
 
-**–** Un adhérent nous fait la demande de se renseigner auprès de LEGO si des pièces électroniques seront disponibles aux prochains bulk.
+* Un adhérent nous fait la demande de se renseigner auprès de LEGO si des pièces électroniques seront disponibles aux prochains bulk.
 
 Lucie nous demande si elle pose la question sous le nom de FreeLUG ou bien si elle fait le relais de la demande. Nous autorisons Lucie à utiliser le nom de FreeLUG
 
-**–** LEGO show case.
+* LEGO show case.
 
 LEGO propose aux Lugs la mise à disposition de vitrines dans les stores pour la mise en scène de créations au nom des associations. Ceci sous certaines conditions :
 

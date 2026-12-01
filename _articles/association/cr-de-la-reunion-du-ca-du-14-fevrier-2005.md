@@ -22,34 +22,36 @@ source_url: "https://www.freelug.org/spip.php?article356"
 
 ## Ordre du jour
 
-**–** Point sur l’exposition itinérante d’été (Summer AFOL’s Day), suite à la présentation de Richard à l’Assemblée Générale  
-**–** Création d’autocollants FreeLUG  
-**–** Création de polo/sweat à manches longues  
-**–** Lancement du bulk V2  
-**–** Accord pour l’exposition de Claix fin 2005, et partenariat eventuel avec Bricabrac  
-**–** Discussion et choix de ce qu’on fait des briques que l’association reçoit en don (ILTCO, Deauville et à venir)  
-**–** Participation de Casper au Mondial de la Maquette  
-**–** Demande d’accord pour une exposition/atelier de construction vers Mai/Juin au PicWic Sainte-Gennevieve  
-**–** Résilitation des adhérents n’ayant pas renouvellés leur cotisation  
-**–** Intérêt/Envie pour l’association d’organiser sa propre manifestation LEGO ouverte au public
+* Point sur l’exposition itinérante d’été (Summer AFOL’s Day), suite à la présentation de Richard à l’Assemblée Générale
+* Création d’autocollants FreeLUG
+* Création de polo/sweat à manches longues
+* Lancement du bulk V2
+* Accord pour l’exposition de Claix fin 2005, et partenariat eventuel avec Bricabrac
+* Discussion et choix de ce qu’on fait des briques que l’association reçoit en don (ILTCO, Deauville et à venir)
+* Participation de Casper au Mondial de la Maquette
+* Demande d’accord pour une exposition/atelier de construction vers Mai/Juin au PicWic Sainte-Gennevieve
+* Résilitation des adhérents n’ayant pas renouvellés leur cotisation
+* Intérêt/Envie pour l’association d’organiser sa propre manifestation LEGO ouverte au public
 
 ## Séance
 
 _Présents (10)_  
-**–** Erik Amzallag  
-**–** Jean Louis Bergamo  
-**–** Emmanuel Bonnard  
-**–** Pascal Breard  
-**–** Pascal Brugier  
-**–** Nicolas Huyard  
-**–** Gael Frazier  
-**–** Yann Laurent  
-**–** Didier Malon  
-**–** Marc Schickelé
+
+* Erik Amzallag
+* Jean Louis Bergamo
+* Emmanuel Bonnard
+* Pascal Breard
+* Pascal Brugier
+* Nicolas Huyard
+* Gael Frazier
+* Yann Laurent
+* Didier Malon
+* Marc Schickelé
 
 _Excusés (2)_  
-**–** Loys Bailly  
-**–** Philippe Label
+
+* Loys Bailly
+* Philippe Label
 
 _Début de séance : 20h05_
 
@@ -87,21 +89,24 @@ En l’absence de précisions (statuts de Bricabrac, précision sur la nature du
 ## Discussion et choix de ce qu’on fait des briques que l’association reçoit en don (ILTCO, Deauville et à venir)
 
 Sur ce long débat, plusieurs propositions ont été avancées :  
-**–** échange de tout le lot (qui est composées de briques neuves) contre des briques usées. Cette formule permet à l’adhérent de diposer de briques neuves, et l’association d’un stock de briques usagées à destination d’éventuelles animations.  
-**–** tombola : l’ensemble est reparti en petit lot qui sont mis proposé en tombola  
-**–** dons à une oeuvre de charité pour enfants, écoles...
+
+* échange de tout le lot (qui est composées de briques neuves) contre des briques usées. Cette formule permet à l’adhérent de diposer de briques neuves, et l’association d’un stock de briques usagées à destination d’éventuelles animations.
+* tombola : l’ensemble est reparti en petit lot qui sont mis proposé en tombola
+* dons à une oeuvre de charité pour enfants, écoles...
 
 La solution retenue est la suivante :  
-**–** Toutes les plaques de base (notamment les plaques vertes de Deauville), les RCX et autres moteurs provenant du lot ILTCO restent à la propriété de FreeLUG, et seront repartis dans les régions pour aider dans les expositions ;  
-**–** L’ensemble des briques (bricks), briques de toit (slopes) et plates de Deauville et ILTCO sont mises en commun ;  
-**–** Une partie de ce lot est proposé à l’échange (contre des briques usagées) ;  
-**–** Ce qui n’est pas parti à l’échange et le reste ILTCO (tous les autres types de pièces) est proposé à la tombola ;  
-**–** La tombola est sur basée sur le principe suivant : chaque participant tire un numéro et se voit attribué le lot correspondant.
+
+* Toutes les plaques de base (notamment les plaques vertes de Deauville), les RCX et autres moteurs provenant du lot ILTCO restent à la propriété de FreeLUG, et seront repartis dans les régions pour aider dans les expositions ;
+* L’ensemble des briques (bricks), briques de toit (slopes) et plates de Deauville et ILTCO sont mises en commun ;
+* Une partie de ce lot est proposé à l’échange (contre des briques usagées) ;
+* Ce qui n’est pas parti à l’échange et le reste ILTCO (tous les autres types de pièces) est proposé à la tombola ;
+* La tombola est sur basée sur le principe suivant : chaque participant tire un numéro et se voit attribué le lot correspondant.
 
 La répartition Echange/Tombola sur les briques, slopes et plates retenue est 60/40.  
-**–** Pour 60/40 : 5  
-**–** Pour 50 /50 : 1  
-**–** Abstention : 3 (étant donné l’absence de précision sur la quantité du "reste" ILTCO)
+
+* Pour 60/40 : 5
+* Pour 50 /50 : 1
+* Abstention : 3 (étant donné l’absence de précision sur la quantité du "reste" ILTCO)
 
 ## Participation de Casper au Mondial de la Maquette
 

@@ -24,13 +24,15 @@ Première pose des rails droits (plus de 360 à poser) et déjà qu’il faut mo
 Pour la première fois en exposition, je teste ma nouvelle centrale ECO ESU.
 
 **Premières impressions :**  
-**–** Avec le système standard de chez LEGO, le 9v n’aurait pas suffit (chute de tension trop importante dans le circuit).  
-**–** Avec le DCC, pas de problèmes de puissance même pour les grandes longueurs de réseau.  
-**–** On peut commander plusieurs trains simultanément, ici 4 trains sur deux voies c’est jouable, après cela ne devient plus possible...  
-**–** Prochain achat : les motorisations d’aiguillages... quand les réseaux sont si grands c’est plus intéressant pour la "jouabilité".
+
+* Avec le système standard de chez LEGO, le 9v n’aurait pas suffit (chute de tension trop importante dans le circuit).
+* Avec le DCC, pas de problèmes de puissance même pour les grandes longueurs de réseau.
+* On peut commander plusieurs trains simultanément, ici 4 trains sur deux voies c’est jouable, après cela ne devient plus possible...
+* Prochain achat : les motorisations d’aiguillages... quand les réseaux sont si grands c’est plus intéressant pour la "jouabilité".
 
 **Premiers problèmes :**  
-**–** De temps en temps certains décodeurs commandent le moteur sans que je commande ce dernier... les trains bougent tout seul ! —> Conséquences directes, quelques déraillements aux cours des deux jours d’exposition.
+
+* De temps en temps certains décodeurs commandent le moteur sans que je commande ce dernier... les trains bougent tout seul ! —> Conséquences directes, quelques déraillements aux cours des deux jours d’exposition.
 
 * * *
 

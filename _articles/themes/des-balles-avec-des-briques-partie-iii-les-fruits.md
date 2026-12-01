@@ -100,5 +100,5 @@ une tige. Son diamètre est de 10 tenons. Tout comme pour l’orange, nous n’h
 
 * * *
 
-**–** [Des balles avec des briques. Partie I : les dômes](/articles/des-balles-avec-des-briques-partie-i-les-domes/)  
-**–** [Des balles avec des briques. Partie II : la sphère](/articles/des-balles-avec-des-briques-partie-ii-la-sphere/)
+* [Des balles avec des briques. Partie I : les dômes](/articles/des-balles-avec-des-briques-partie-i-les-domes/)
+* [Des balles avec des briques. Partie II : la sphère](/articles/des-balles-avec-des-briques-partie-ii-la-sphere/)

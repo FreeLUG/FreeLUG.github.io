@@ -14,5 +14,6 @@ source_url: "https://www.freelug.org/spip.php?article744"
 ---
 
 A l’occasion de la fête foraine de Monswiller le _Château Théatre du Lutzelbruch_ représenté par Mr Pernin Gregori, organise sur deux jours une exposition de modélisme naval, train, avion, hélicoptère et miniatures.  
-**–** Lieu : Salle polyvalente de Monswiller (1000m2)  
-**–** Horaire du public : Samedi 13h-18h ; dimanche 9h-18h
+
+* Lieu : Salle polyvalente de Monswiller (1000m2)
+* Horaire du public : Samedi 13h-18h ; dimanche 9h-18h

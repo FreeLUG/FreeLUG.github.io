@@ -15,10 +15,11 @@ Le 19 janvier a eu lieu la First LEGO League à l’Einserb Matmeca sur le campu
 90 enfants environ ont participé à cette compétition, cette année est le thème de l’espace, les enfants ont construit un robot par équipe et les programmés pour qu’il se déplace, ramasse des objets, déposer des objets.
 
 Une épreuve :  
-**–** esprit d’équipe  
-**–** design du robot  
-**–** projet de recherche  
-**–** Match de robotique avec plusieurs missions.
+
+* esprit d’équipe
+* design du robot
+* projet de recherche
+* Match de robotique avec plusieurs missions.
 
 Ils ont des points en fonction des épreuves et un classement par épreuve et générale à lieu à la fin de la journée et cette année 2 équipes ont était qualifiés pour la finale nationale qui aura lieu à Saint-Étienne le 23 mars.
 

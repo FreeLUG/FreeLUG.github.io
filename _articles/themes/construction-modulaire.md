@@ -32,12 +32,13 @@ Comme je le disais en introduction, la conception modulaire nous vient des modé
 Les principales contraintes qui ont été prises en compte par les ferrovipathes sont l’aspect dimensionnel pour le transport et l’aspect économique. Si dans l’univers des briques LEGO® l’aspect dimensionnel est moins problématique (pour nous tout se démonte et se remonte à loisir), l’aspect économique est également à prendre en compte. C’est ce critère qui va dimensionner le module de base, comme étant le module le plus économiquement acceptable pour répondre à notre soucis de présenter des réalisations quand même agréable à l’oeil, sur lesquels un budget modeste peut quand même s’exprimer (il faut savoir penser aux membres jeunes et aux moins fortunés d’entre nous !).
 
 Les autres contraintes découlent des pratiques généralement constatées par des clubs plus anciens et beaucoup plus structurés que Freelug et aussi par notre retour d’expérience par rapport à nos premières expositions. Elles se déclinent en :  
-**–** simplicité d’installation,  
-**–** aisance dans l’exploitation,  
-**–** protection des modèles,  
-**–** attraction du public par le mouvement,  
-**–** mise en valeur des différents niveaux d’animation,  
-**–** capacité d’accueil des différents thèmes et gammes de produits (notamment pour les trains 9V et 12V)
+
+* simplicité d’installation,
+* aisance dans l’exploitation,
+* protection des modèles,
+* attraction du public par le mouvement,
+* mise en valeur des différents niveaux d’animation,
+* capacité d’accueil des différents thèmes et gammes de produits (notamment pour les trains 9V et 12V)
 
 ## Les recommandations
 

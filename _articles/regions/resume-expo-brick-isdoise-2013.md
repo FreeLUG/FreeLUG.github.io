@@ -33,19 +33,20 @@ Une ferme avec ses animaux et son éolienne.
 [![](/media/archive/2013/c99d171116b64cde7143f489.webp)](/media/archive/2013/original-fa9905cb7f0cc5af4dd93a6b.webp)
 
 Une ville avec :  
-**–** Son église.
+
+* Son église.
 
 [![](/media/archive/2013/50a165df742f3e94b28acee6.webp)](/media/archive/2013/original-a924ce6f06509be2d51ae226.webp)
 
-**–** Sa gare.
+* Sa gare.
 
 [![](/media/archive/2013/66fea698c3010702ff2fa4b0.webp)](/media/archive/2013/original-6f75aa0ffdc475006c4cfabc.webp)
 
-**–** Son manège.
+* Son manège.
 
 [![](/media/archive/2013/6f8a98568ea6840faf7cbba0.webp)](/media/archive/2013/original-f2ad3e17498abc7402f9e1b9.webp)
 
-**–** Et de nombreux autres bâtiments.
+* Et de nombreux autres bâtiments.
 
 [![](/media/archive/2013/f8aabcc4ab5bd185ac8e3b4b.webp)](/media/archive/2013/original-4a2031528b2f3147db142403.webp)
 
@@ -78,12 +79,13 @@ Et de nombreux véhicules TECHNIC.
 Ce qui a permis de faire rêver petits et grands.
 
 **Remerciements** :  
-**–** A FreeLUG, pour la mise en avant de l’association.  
-**–** Au comité des fêtes et à la mairie de Isdes, pour le prêt de la salle.  
-**–** A la famille Goberville, pour la mise à disposition de matériel 9 Volts (rails, câbles, moteurs de trains, régulateurs, plaques de base, ...).  
-**–** A JouéClub Gien, pour la mise en relation avec LEGO France et la mise à disposition du concorde.  
-**–** A LEGO France, pour la mise à disposition de publicités LEGO.  
-**–** A Sébastien Hamon, pour avoir passé le dimanche après-midi à nos cotés.
+
+* A FreeLUG, pour la mise en avant de l’association.
+* Au comité des fêtes et à la mairie de Isdes, pour le prêt de la salle.
+* A la famille Goberville, pour la mise à disposition de matériel 9 Volts (rails, câbles, moteurs de trains, régulateurs, plaques de base, ...).
+* A JouéClub Gien, pour la mise en relation avec LEGO France et la mise à disposition du concorde.
+* A LEGO France, pour la mise à disposition de publicités LEGO.
+* A Sébastien Hamon, pour avoir passé le dimanche après-midi à nos cotés.
 
 Merci à tous les visiteurs pour cette fabuleuse journée.
 

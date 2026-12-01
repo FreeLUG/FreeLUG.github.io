@@ -15,32 +15,34 @@ CR de la réunion du CA du 1er février 2022
 _Début de séance : 20h55_
 
 _Présents (11) :_  
-**–** Erik Amzallag  
-**–** Chrystelle Aubin-Maquet  
-**–** Olivier Barbier  
-**–** Emmanuel Bonnard  
-**–** Pierre Charles  
-**–** Xavier Claudel  
-**–** François Disdier  
-**–** Sébastien Hamon  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Stéphane Paradot
+
+* Erik Amzallag
+* Chrystelle Aubin-Maquet
+* Olivier Barbier
+* Emmanuel Bonnard
+* Pierre Charles
+* Xavier Claudel
+* François Disdier
+* Sébastien Hamon
+* Pierre Laurenge
+* Richard Lemeiter
+* Stéphane Paradot
 
 _Excusés (0) :_
 
 _Absents (0) :_
 
 _Ordre du jour :_  
-**–** Exposition/animation validée  
-**–** Briqu’Expo  
-**–** Comités Régionaux  
-**–** Discourse  
-**–** Bulk  
-**–** Vitrines de la grande récré  
-**–** Réunion live des 19 et 20 février  
-**–** Préparation AG  
-**–** Utilisation maquette LEGO City
+
+* Exposition/animation validée
+* Briqu’Expo
+* Comités Régionaux
+* Discourse
+* Bulk
+* Vitrines de la grande récré
+* Réunion live des 19 et 20 février
+* Préparation AG
+* Utilisation maquette LEGO City
 
 ## Exposition/animation validée
 

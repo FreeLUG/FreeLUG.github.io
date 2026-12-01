@@ -20,10 +20,10 @@ C’est le montage de cette dernière que j’ai choisi de vous décrire.
 
 **la boite**
 
-**–** Nom de la boite : la camionnette du facteur  
-**–** Numéro de la boite : 7731  
-**–** Nombre de pièces : 66  
-**–** Date de commercialisation : janvier 2008
+* Nom de la boite : la camionnette du facteur
+* Numéro de la boite : 7731
+* Nombre de pièces : 66
+* Date de commercialisation : janvier 2008
 
 On la trouve sur le [shop](http://shop.lego.com/ByTheme/Product.aspx?p=7731&cn=356&d=9) à 6,49€ ainsi que dans le commerce.
 

@@ -19,11 +19,12 @@ Dans les nouveautés en 8 tenons de large nous avons eu en 2020 une Ferrari, une
 Le Père Noël m’a apporté 3 belles boites "Speed Champion" cette année. J’ai commencé par le montage de la Skyline puis par celui de la Ferrari. J’ai trouvé quelques parties compliquées à assembler, surtout sur la Ferrari qui est un peu fragile. J’ai au moins modifié les roues que je trouve pas assez larges par rapport à la voiture. Par contre, sans les jantes c’est un peu moins beau. Je vais les garder en fond sur cette revue, car malgré quelques défauts que je citerai plus bas, elles me plaisent beaucoup.
 
 Passons donc au montage du set Lamborghini en débutant par les présentations habituelles :  
-**–** Année de sortie 2020.  
-**–** Prix 64,99 €, sur le Shop, à l’heure où j’écris ces lignes.  
-**–** Temps de montage environ 2h.  
-**–** Sachets numérotés jusqu’à 5.  
-**–** Une minifig par voiture.
+
+* Année de sortie 2020.
+* Prix 64,99 €, sur le Shop, à l’heure où j’écris ces lignes.
+* Temps de montage environ 2h.
+* Sachets numérotés jusqu’à 5.
+* Une minifig par voiture.
 
 La boite nous présente les deux voitures que nous allons assembler, en pleine action. Mais l’une étant de course et l’autre tout terrain, chacune se retrouve sur son circuit correspondant. Même si la ligne de départ est la même, ce ne sont pas les mêmes bolides.
 

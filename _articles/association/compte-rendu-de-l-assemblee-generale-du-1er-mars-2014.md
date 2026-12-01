@@ -17,18 +17,18 @@ _Début de séance 15h27_
 
 ## Ordre du jour
 
-**–** Le mot du Président  
-**–** Rapport Moral  
-**–** Rapport financier  
-**–** Renouvellement du Conseil d’Administration  
-**–** FFMF  
-**–** Comités Régionaux  
-**–** BRIQU’Expo  
-**–** Rencontre Estival FreeLUG (REF)  
-**–** FreeLUG 2.0  
-**–** Animation Building Events  
-**–** FreeLUG Academy Awards (FAA)  
-**–** Questions Réponses
+* Le mot du Président
+* Rapport Moral
+* Rapport financier
+* Renouvellement du Conseil d’Administration
+* FFMF
+* Comités Régionaux
+* BRIQU’Expo
+* Rencontre Estival FreeLUG (REF)
+* FreeLUG 2.0
+* Animation Building Events
+* FreeLUG Academy Awards (FAA)
+* Questions Réponses
 
 ## Décompte des personnes présentes et représentées
 
@@ -46,11 +46,11 @@ Le président fait un discours d’ouverture.
 
 Le président procède au déroulement du bilan moral.
 
-**–** **Xavier V** : explique notre nouvelle démarche sur les commandes groupées. En effet, vu la hausse des tarifs auprès de LEGO cela nous fait uniquement une remise de 18% sur les sets alors que nous pouvons trouver ces sets avec des remises équivalentes, voire meilleures, lors des différentes démarques des magasins en ligne ou en grande surface.
+* **Xavier V** : explique notre nouvelle démarche sur les commandes groupées. En effet, vu la hausse des tarifs auprès de LEGO cela nous fait uniquement une remise de 18% sur les sets alors que nous pouvons trouver ces sets avec des remises équivalentes, voire meilleures, lors des différentes démarques des magasins en ligne ou en grande surface.
 
-**–** **Richard L** : explique le projet "Histoire de briques". Exposition en partenariat avec la société Epicure et Fanabriques sur la reconstruction à l’échelle minifig de bâtiments du 19è siècle. FreeLUG aurait en charge la construction de 12 maquettes (bâtiment et / ou saynette).
+* **Richard L** : explique le projet "Histoire de briques". Exposition en partenariat avec la société Epicure et Fanabriques sur la reconstruction à l’échelle minifig de bâtiments du 19è siècle. FreeLUG aurait en charge la construction de 12 maquettes (bâtiment et / ou saynette).
 
-**–** **Pierre C** : explique la convention avec l’INSA de Lyon : exposition dans les différentes salles de l’école selon différents thèmes. Cela aura lieu les 12 et 13 avril 2014.
+* **Pierre C** : explique la convention avec l’INSA de Lyon : exposition dans les différentes salles de l’école selon différents thèmes. Cela aura lieu les 12 et 13 avril 2014.
 
 Les travaux réalisés courant 2013 sont la relecture des statuts et leur modification et la refonte du modèle comptable.
 
@@ -58,11 +58,11 @@ Les travaux restants à faire pour 2014 : la charte Briqu’Expo, le dossier as
 
 Vote à bulletin secret du rapport moral :
 
-**–** Pour : 105  
-**–** Contre : 1  
-**–** Abstention : 1  
-**–** Nuls : 0  
-**–** Non Exprimé : 4
+* Pour : 105
+* Contre : 1
+* Abstention : 1
+* Nuls : 0
+* Non Exprimé : 4
 
 **Le rapport moral est approuvé à 105 voix contre 1**
 
@@ -84,11 +84,11 @@ Le trésorier adjoint explique pourquoi nous avons prévu l’achat d’une impr
 
 Vote à bulletin secret du rapport financier :
 
-**–** Pour : 93  
-**–** Contre : 11  
-**–** Abstention : 2  
-**–** Nul : 1  
-**–** Non exprimé : 4
+* Pour : 93
+* Contre : 11
+* Abstention : 2
+* Nul : 1
+* Non exprimé : 4
 
 **Le rapport financier est approuvé à 93 voix contre 11**
 
@@ -99,9 +99,10 @@ _16h20_
 Nous procédons au renouvellement de 4 postes du conseil d’administration dont voici les résultats :
 
 Vote à bulletin secret  
-**–** Lucie VIGREUX : 97 voix  
-**–** Sébastien HAMON : 95 voix  
-**–** Jérôme TEISSIER : 94 voix
+
+* Lucie VIGREUX : 97 voix
+* Sébastien HAMON : 95 voix
+* Jérôme TEISSIER : 94 voix
 
 Nul : 7 bulletins
 
@@ -115,7 +116,7 @@ _16h25_
 
 **Question**
 
-**–** **Paul M** : FreeLUG sera-t-il au prochain mondial de la maquette ?
+* **Paul M** : FreeLUG sera-t-il au prochain mondial de la maquette ?
 
 **Réponse** : oui, Gérard LAURENT (FFMF) confirme la présence de FreeLUG au mondial de la maquette, dixit Richard L, notre interlocuteur entre la FFMF et nous.
 
@@ -125,7 +126,7 @@ Au vu de l’activité du COR 72 qui existe sur le papier, mais qui n’a jamais
 
 **Question**
 
-**–** **Pascal B** demande quelles sont les modalités pour la création d’un corps.
+* **Pascal B** demande quelles sont les modalités pour la création d’un corps.
 
 **Réponse** : il faut avoir au moins 12 membres dans une zone géographique contigüe, et proposer une activité dans l’année. La création est validée par l’Assemblée Générale. Si, lors de l’activité, il résulte un solde excédentaire, jusqu’à 50% de ce montant peut revenir au COR pour réaliser un projet.
 
@@ -143,22 +144,24 @@ Le Président explique le principe de la REF, cette année trois choix sont prop
 
 **Question :**
 
-**–** **Edwards K** : Vu que le 14 juillet tombe un lundi, aurons nous une REF sur 3 jours ?
+* **Edwards K** : Vu que le 14 juillet tombe un lundi, aurons nous une REF sur 3 jours ?
 
 **Réponse** : Oui et cela sera pareil pour le 15 août.
 
 Un vote à main levée est effectué pour déterminer où sera notre prochaine REF.
 
 1er tour :  
-**–** Laval 18 voix  
-**–** Cruas : 24 voix  
-**–** Saint Goazec 24 voix
+
+* Laval 18 voix
+* Cruas : 24 voix
+* Saint Goazec 24 voix
 
 Ayant une égalité sur deux lieux, un second tour est réalisé entre les deux localités : Cruas et Saint-Goazec.
 
 Résultat :  
-**–** Cruas 26 voix  
-**–** Saint-Goazec 38 voix
+
+* Cruas 26 voix
+* Saint-Goazec 38 voix
 
 Le choix se fait donc pour Saint-Goazec dans le Finistère les 15, 16 et 17 août.
 
@@ -192,33 +195,33 @@ Un groupe de travail est lancé pour établir les règles de la FAA.
 
 **Questions**
 
-**–** **Paul M** : Est il possible d’avoir la construction d’un MOC collectif ?
+* **Paul M** : Est il possible d’avoir la construction d’un MOC collectif ?
 
 **Réponse** : oui cela est possible.
 
-**–** **Mickaël G** : Peut être que les concours sont en diminution chez FreeLUG, du fait de la complexité de poster des photos sur les listes, avec un forum cela serait plus facile.
+* **Mickaël G** : Peut être que les concours sont en diminution chez FreeLUG, du fait de la complexité de poster des photos sur les listes, avec un forum cela serait plus facile.
 
 **Réponse** : sûrement oui cela fait partie du projet FreeLUG 2.0.
 
 ## Questions / Réponses
 
-**–** **Yannick S** : Pourquoi y a t il eu une hausse de la cotisation en 2013, et la maintenir en 2014 vu les chiffres comptables ?
+* **Yannick S** : Pourquoi y a t il eu une hausse de la cotisation en 2013, et la maintenir en 2014 vu les chiffres comptables ?
 
 **Réponse** : Cela était un choix pour combler une hausse de notre cotisation d’assurance. Au moment du choix, nous ne connaissions pas les chiffres de la Briqu’Expo de Diemoz. Il ne faut pas oublier qu’en 2014, il n’y aura pas de Briqu’Expo Diemoz. Il sera toutefois possible de voir le montant de l’adhésion dans le futur si cela est justifié.
 
-**–** **Question générale** : Pourquoi ne pas prendre en charge les frais de transport du bulk par l’association vu l’excédent de l’exercice 2013 ?
+* **Question générale** : Pourquoi ne pas prendre en charge les frais de transport du bulk par l’association vu l’excédent de l’exercice 2013 ?
 
 **Réponse** : Non car l’excédent doit servir à l’ensemble des adhérents et non uniquement à ceux participants au programme du bulk.
 
-**–** **Alain R** : Est il possible de rajouter la correspondance entre les pseudos et le nom des adhérents sur notre site ?
+* **Alain R** : Est il possible de rajouter la correspondance entre les pseudos et le nom des adhérents sur notre site ?
 
 **Réponse** Oui cela doit être possible nous regardons comment faire.
 
-**–** **Alain R** : Pourquoi n’avons nous pas de modules comme à la FFMF ?
+* **Alain R** : Pourquoi n’avons nous pas de modules comme à la FFMF ?
 
 **Réponse** Nous avons déjà des modules pour nos dioramas : 96 tenons par 96 tenons.
 
-**–** **Danielle Q** : Pourquoi y a il une somme de 250 € pour les commandes du programme Lugbulk.
+* **Danielle Q** : Pourquoi y a il une somme de 250 € pour les commandes du programme Lugbulk.
 
 **Réponse** Il s’agit d’un montant maximum de commande et non une obligation de somme à atteindre.
 

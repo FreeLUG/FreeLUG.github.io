@@ -24,18 +24,18 @@ CR de la réunion de CA des 6 et 7 février 2016
 
 ## Ordre du jour
 
-**–** Investissements Matériels
+* Investissements Matériels
 
-**–** Utilisations des dotations
+* Utilisations des dotations
 
 -   Vitrine microshow
 -   Event support pour les Briqu’Event
 -   LUG Support
 -   Utilisation distribution des différents vrac actuellement en stock
 
-**–** Résultats concours annuels de la FAA
+* Résultats concours annuels de la FAA
 
-**–** Dossiers en attente
+* Dossiers en attente
 
 -   Frais d’envoi de petit matériel
 -   CoR Sarthe
@@ -45,68 +45,77 @@ CR de la réunion de CA des 6 et 7 février 2016
 -   Site internet (site principal, forum, besoin BE / CoR)
 -   Briqu’Expo (package organisateurs)
 
-**–** Sujets divers
+* Sujets divers
 
 -   Goodies 2017
 -   Don à une association pour les enfants en finançant l’achat de boîtes/briques
 
-**–** Budgets 2017
+* Budgets 2017
 
-**–** Préparation AG
+* Préparation AG
 
 _début 16h27_
 
 _Présents (8) :_  
-**–** Erik AMZALLAG  
-**–** Daniela DROST  
-**–** Sébastien HAMON  
-**–** Pierre LAURENGE  
-**–** Philippe LABEL  
-**–** Richard LEMEITER  
-**–** Jérôme TEISSIER  
-**–** Xavier VIALLEFONT
+
+* Erik AMZALLAG
+* Daniela DROST
+* Sébastien HAMON
+* Pierre LAURENGE
+* Philippe LABEL
+* Richard LEMEITER
+* Jérôme TEISSIER
+* Xavier VIALLEFONT
 
 _Excusés (3) :_  
-**–** Pierre CHARLES  
-**–** Yannick VIGNAT  
-**–** Lucie VIGREUX
+
+* Pierre CHARLES
+* Yannick VIGNAT
+* Lucie VIGREUX
 
 ## Investissements matériels
 
-**–** Afin d’optimiser encore un peu plus nos activités et notre local, nous évoquons les différentes possibilités d’investissement de matériel que nous pouvons faire.
+* Afin d’optimiser encore un peu plus nos activités et notre local, nous évoquons les différentes possibilités d’investissement de matériel que nous pouvons faire.
 
-**–** Erik suggère de faire l’acquisition de module Techball pour ne pas que ça soit les adhérents qui usent leurs éléments.  
+* Erik suggère de faire l’acquisition de module Techball pour ne pas que ça soit les adhérents qui usent leurs éléments.
+
 Nous décidons d’acheter 5 ensembles pour une valeur unitaire estimée à 75 €. Comme nous avions fait l’acquisition d’un vrac de pièces Technic (don), Richard va regarder dedans pour savoir quels sont les éléments à acheter. Par ailleurs Daniela va faire la demande auprès de LEGO FR pour une possibilité de don de moteurs.
 
-**–** Sébastien émet l’idée d’avoir notre propre imprimante qui peut servir à la fois pour les impressions des notices de mosaïques lors de nos BE, à la fois pour les listings et étiquettes pour le bulk et enfin pour divers papiers que nous amener à éditer.  
+* Sébastien émet l’idée d’avoir notre propre imprimante qui peut servir à la fois pour les impressions des notices de mosaïques lors de nos BE, à la fois pour les listings et étiquettes pour le bulk et enfin pour divers papiers que nous amener à éditer.
+
 De plus, elle pourrait être utile lors de l’AG pour éditer différents documents. Le CA donne son accord, Sébastien se charge de faire une étude (laser, jet d’encre, wifi, couleur...)
 
-**–** Vu la quantité de choses à entreposer au local, l’étagère présente, issue d’une récupération, n’est plus adaptée. Il serait judicieux de la changer ainsi que divers matériels pour faciliter le stockage (escabeau, lampe, marqueurs, balai, pelle...)  
+* Vu la quantité de choses à entreposer au local, l’étagère présente, issue d’une récupération, n’est plus adaptée. Il serait judicieux de la changer ainsi que divers matériels pour faciliter le stockage (escabeau, lampe, marqueurs, balai, pelle...)
+
 Le CA donne son accord, comme c’est Sébastien qui gère le local, il lui est confié cette tâche.
 
-**–** Lors de la commande du bulk 2016, FreeLUG a fait l’acquisition de briques 2x2 et 2x4 dans d’autres couleurs que nous n’avions pas encore afin de compléter les couleurs dont nous disposons pour les mosaïques.
+* Lors de la commande du bulk 2016, FreeLUG a fait l’acquisition de briques 2x2 et 2x4 dans d’autres couleurs que nous n’avions pas encore afin de compléter les couleurs dont nous disposons pour les mosaïques.
 
-**–** Il est également évoqué l’achat de nappes, flammes, banderoles et kakémonos. Nous décidons de ne pas en acheter d’avantage et estimons qu’il y en a assez actuellement.
+* Il est également évoqué l’achat de nappes, flammes, banderoles et kakémonos. Nous décidons de ne pas en acheter d’avantage et estimons qu’il y en a assez actuellement.
 
-**–** Daniela émet le besoin d’avoir au sein de l’association du matériel de cuisine (couteaux, fourchettes, cuillères, planche à découper, casseroles...) pour nos différents événements et surtout l’AG.  
+* Daniela émet le besoin d’avoir au sein de l’association du matériel de cuisine (couteaux, fourchettes, cuillères, planche à découper, casseroles...) pour nos différents événements et surtout l’AG.
+
 Nous acceptons cette demande
 
-**–** Pour améliorer le stockage et le transport de nos banderoles, nous décidons de faire un kit par banderole (étui en tuyau PVC, tendeurs et serflex réutilisables). Sébastien se charge de préparer ces kits.
+* Pour améliorer le stockage et le transport de nos banderoles, nous décidons de faire un kit par banderole (étui en tuyau PVC, tendeurs et serflex réutilisables). Sébastien se charge de préparer ces kits.
 
-**–** Nous décidons de faire l’acquisition d’une troisième imprimante à tickets. Erik s’en charge pour au plus tard la BE de LOMME.
+* Nous décidons de faire l’acquisition d’une troisième imprimante à tickets. Erik s’en charge pour au plus tard la BE de LOMME.
 
-**–** Philippe nous informe de sa difficulté à gérer les cartes de membres, non pas dans leur impression mais dans leur gestion pour l’impression des étiquettes des adresses en vue de l’expédition... C’est une question de pages d’étiquettes à remplir impérativement pour éviter le gâchis de pages d’étiquettes auto-édhésives. Ce n’est pas compatible avec une impression en petites quantités, voire à l’unité, comme cela est nécessaire pour les adhésions de dernière minute souvent avant les AFOL days et autres événements.  
+* Philippe nous informe de sa difficulté à gérer les cartes de membres, non pas dans leur impression mais dans leur gestion pour l’impression des étiquettes des adresses en vue de l’expédition... C’est une question de pages d’étiquettes à remplir impérativement pour éviter le gâchis de pages d’étiquettes auto-édhésives. Ce n’est pas compatible avec une impression en petites quantités, voire à l’unité, comme cela est nécessaire pour les adhésions de dernière minute souvent avant les AFOL days et autres événements.
+
 Nous décidons de faire l’achat d’une imprimante à étiquettes type Dymo pour environ 60 €.
 
-**–** Ce souci d’expédition fait réagir Xavier car il a le même problème pour l’expédition des commandes de minifigs. Étant une association, nous pourrions avoir accès à un compte pro pour l’envoi des colis auprès de La Poste. Ceci sera d’autant plus facilité car nous y avons notre compte bancaire. Cela permettrait également une gestion plus facile des autres envois que nous pouvons faire, fin des avances et des remboursements et facturation en fin de mois.  
+* Ce souci d’expédition fait réagir Xavier car il a le même problème pour l’expédition des commandes de minifigs. Étant une association, nous pourrions avoir accès à un compte pro pour l’envoi des colis auprès de La Poste. Ceci sera d’autant plus facilité car nous y avons notre compte bancaire. Cela permettrait également une gestion plus facile des autres envois que nous pouvons faire, fin des avances et des remboursements et facturation en fin de mois.
+
 Xavier se charge de prendre contact auprès de La Poste pour connaître les modalités.
 
 ## Utilisations des différentes dotations
 
-**–** FreeLUG dispose d’un certain nombre de vitrines Microshow dont nous n’aurons pas l’utilité. Trois d’entre elles ont été restaurées pour la BE LVDB. De plus elles ne sont pas faciles à entreposer. Lors de la BE LVDB, Erik et Sébastien ont demandé à Guy MEYER, président de Fanabriques, s’ils seraient intéressés, il nous a dit oui.  
+* FreeLUG dispose d’un certain nombre de vitrines Microshow dont nous n’aurons pas l’utilité. Trois d’entre elles ont été restaurées pour la BE LVDB. De plus elles ne sont pas faciles à entreposer. Lors de la BE LVDB, Erik et Sébastien ont demandé à Guy MEYER, président de Fanabriques, s’ils seraient intéressés, il nous a dit oui.
+
 Après consultation du CA, nous acceptons de faire don à Fanabriques des 2 vitrines en stock chez Erik.
 
-**–** Les règles d’Event Support de LEGO DK ont changé depuis l’an passé, seuls 3 événements seront dotés cette année. Comme nous en avons plus, nous décidons de conserver 1/5 de ces dotations pour les événements n’y ayant pas le droit afin de ne pas léser une exposition par rapport à une autre.
+* Les règles d’Event Support de LEGO DK ont changé depuis l’an passé, seuls 3 événements seront dotés cette année. Comme nous en avons plus, nous décidons de conserver 1/5 de ces dotations pour les événements n’y ayant pas le droit afin de ne pas léser une exposition par rapport à une autre.
 
 Dans ce programme, il y a possibilité d’acheter des caisses de briques 2x4 d’une même couleur (définie par LEGO). Au vu du nombre de briques dont nous disposons (4 de briques jaunes, 3 de briques rouges et 3 de briques vertes) nous décidons de ne pas en acquérir.
 
@@ -114,16 +123,18 @@ Il en va de même pour des caisse de vrac, nous ne souhaitons pas en acheter, pa
 
 Ayant eu un problème l’an passé sur l’achat d’élément de l’Event Support sans que cela soit prévu dans le budget, il a fallu que FreeLUG le prenne en charge. Nous rappelons que chaque organisateur souhaitant faire l’acquisition de briques payantes doit le prévoir dans son budget et en informer soit le CA et l’Ambassadeur.
 
-**–** Lug support  
+* Lug support
+
 Nous sommes dans l’attente des concours de l’AG pour les lots pour la FAA. Ensuite nous laisserons la FAA gérer avec information CA  
 Nous commençons à recevoir les dotations de LEGO FR et DK pour l’association.
 
-**–** Depuis plusieurs années nous cumulons du vrac issu du support de LEGO pour le LUG et de certaines Briqu’Expo. Pour ne pas que cela reste sur les bras car nous en recevons tous les ans et permettre de libérer un peu de place de stockage. Nous décidons de donner des lots pour tous les adhérents présent à l’AG en utilisant le vrac qui est chez Erik.  
+* Depuis plusieurs années nous cumulons du vrac issu du support de LEGO pour le LUG et de certaines Briqu’Expo. Pour ne pas que cela reste sur les bras car nous en recevons tous les ans et permettre de libérer un peu de place de stockage. Nous décidons de donner des lots pour tous les adhérents présent à l’AG en utilisant le vrac qui est chez Erik.
+
 Pour celui qui est au local, un tri va être fait pour séparer les briques 2x2 et 2x4 du reste. Ces briques partiront dans le stock pour les mosaïques. Les autres briques 2x.. serviront pour faire des supports pour les mosaïques. Enfin le reste servira pour des animations et dans les CoR.
 
 Nous prévoyons l’achat de caisse pour le stockage pour ces pièces.
 
-**–** Également en stock au local, nous avons des petites vitrines (types celle que nous pouvons voir dans les centres commerciaux au moment des fêtes de fins d’années). Yannick a proposé de les mettre à disposition des organisateurs de Briqu’Expo. Nous validons cette idée.
+* Également en stock au local, nous avons des petites vitrines (types celle que nous pouvons voir dans les centres commerciaux au moment des fêtes de fins d’années). Yannick a proposé de les mettre à disposition des organisateurs de Briqu’Expo. Nous validons cette idée.
 
 ## Concours annuel FAA
 
@@ -141,25 +152,25 @@ _Reprise 21h30_
 
 ## Dossiers
 
-**–** Frais d’envois petit matériel
+* Frais d’envois petit matériel
 
 Nous nous posons la question de l’envoi de petit matériel entre membres du CA et pour les personnes demandant du matériel de l’association. Nous validons cette idée soit par colis soit par mondial relay.
 
-**–** CoR Sarthe
+* CoR Sarthe
 
 Du fait de la non activité du CoR Sarthe depuis 2 ans. En application du règlement, le CA a le pouvoir de le dissoudre. Nous décidons de le faire. Nous rappelons ici que l’exposition de LEGO de Mulsanne n’est plus une Briqu’Expo et ne fait plus partie des activités de FreeLUG depuis 2 ans.
 
-**–** Association d’intérêt général
+* Association d’intérêt général
 
 Un adhérent nous a suggéré de déclarer FreeLUG comme association d’intérêt général. Pour être ce genre d’association il faut faire dans la culture, l’animation ou l’histoire.  
 Après plusieurs recherches de différents membres du CA, il en résulte que cela engendrera un travail supplémentaire pour nos trésoriers qui devrait faire appel à un salarié permanent. Nous n’en avons pas les moyens. De plus nous serons alors exposés à un contrôle fiscal avec une nécessité de faire appel à un commissaire aux comptes.  
 Cela aura également un coût que nous ne pouvons pas assûmer. Nous constatons donc que nous ne sommes pas encore prêts pour cela.
 
-**–** Expo de Versailles A qui appartiennent les œuvres ?
+* Expo de Versailles A qui appartiennent les œuvres ?
 
 Après discussion et échange de point de vue, il est décidé que les œuvres restes propriété de l’association. En contrepartie il est envisagé de créer un petit modèle de 250 pièces pour chaque personne participant y compris Versailles et mécènes.
 
-**–** Sollicitation externes diverses et variées : jusqu’où va-t-on ? Quelles sont nos limites.
+* Sollicitation externes diverses et variées : jusqu’où va-t-on ? Quelles sont nos limites.
 
 Nous recevons de plus en plus de demandes diverses et variées pour des animations, expositions, prestations de services dans des sociétés notamment de droit privé. D’une manière générale tout ce qui est à but non lucratif sera accepté en regardant si les buts associatifs sont compatibles. Dans des situations limites, nous étudierons au au cas par cas. Enfin nous refusons tout ce qui est à but lucratif (centre commercial, commerces...).  
 Toutefois nous apportons la nuance quand il s’agit de la promotion de nos événements.
@@ -184,11 +195,13 @@ Ces 2 week-ends feront l’objet d’une dotation financière de la part de Free
 
 ## Budget 2016
 
-**–** BE Rhône-Alpes 2017  
+* BE Rhône-Alpes 2017
+
 FreeLUG est il prêt à investir 2000€ déjà sur le budget 2016  
 Oui à la majorité pour un soutien de 2000€.
 
-**–** BE Veneux-les-Sablons  
+* BE Veneux-les-Sablons
+
 Daniela nous demande un budget supplémentaire pour fêter la cinquième édition, nous acceptons cette demande.
 
 Nous rappelons ici que pour toute édition d’une facture au nom de FreeLUG pour sponsor ou autres, seuls les trésoriers de FreeLUG sont habilités à le faire.

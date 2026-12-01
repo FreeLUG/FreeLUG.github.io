@@ -17,23 +17,25 @@ CR de la réunion du CA du 5 septembre 2011
 _Début de séance : 20h08_
 
 _Présents (8) :_  
-**–** Erik Amzallag  
-**–** Pierrick Dauny  
-**–** Daniela Drost  
-**–** Jérémy Roblin  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Laurent Thevenard  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Pierrick Dauny
+* Daniela Drost
+* Jérémy Roblin
+* Pierre Laurenge
+* Richard Lemeiter
+* Laurent Thevenard
+* Xavier Viallefont
 
 _Excusés (3) :_  
-**–** Emmanuel Bonnard  
-**–** Pierre Charles  
-**–** Jérôme Teissier
+
+* Emmanuel Bonnard
+* Pierre Charles
+* Jérôme Teissier
 
 _Ordre du jour :_
 
-**–** Expositions :
+* Expositions :
 
 -   Proposition d’animation à Lyon
 -   Exposition à la Glacerie (50, médiathèque)
@@ -41,7 +43,7 @@ _Ordre du jour :_
 -   Salon du jouet (Tours, courant 2012)
 -   "Expo Trains & Modélisme" - CINEY 2011
 
-**–** Autres points :
+* Autres points :
 
 -   Dates de Briqu’Expo Parigné L’Eveque 2012
 -   Point ExpoLorraine
@@ -65,9 +67,10 @@ _Ordre du jour :_
 **Choix de la date pour Briqu’Expo Parigné L’Eveque 2012**
 
 Jean-Claude nous propose les dates suivantes :  
-**–** 12 et 13 mai  
-**–** 19 et 20 mai (week-end de l’ascension)  
-**–** 26 et 27 mai (week-end de la Pentecôte)
+
+* 12 et 13 mai
+* 19 et 20 mai (week-end de l’ascension)
+* 26 et 27 mai (week-end de la Pentecôte)
 
 Les dates retenues sont, dans l’ordre, 12 et 13 mai, 19 et 20 mai, 26 et 27 mai.
 
@@ -92,9 +95,10 @@ L’appel à volontaires est passé sur la liste. De notre côté, nous sollicit
 **Mise en place d’une charte pour le LUGBulk**
 
 Les sujets que nous devons discuter sur la suite du LUGBulk concernent :  
-**–** les conditions d’accès au bulk ;  
-**–** les conditions de choix de pièces ;  
-**–** les conditions de livraison.
+
+* les conditions d’accès au bulk ;
+* les conditions de choix de pièces ;
+* les conditions de livraison.
 
 La réflexion sera menée par mail.
 

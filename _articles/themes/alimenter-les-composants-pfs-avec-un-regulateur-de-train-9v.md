@@ -42,8 +42,9 @@ Qu’à cela ne tienne, _le LEGO, c’est pour les enfants_, donc n’hésitons 
 Si il faut un boîtier de piles PFS pour alimenter un récepteur IR, branchons le régulateur sur le boîtier de piles ! Prenons quand même le soin de retirer les piles du boîtier, deux sources de courant n’étant pas forcément le plus recommandable.
 
 Nous avons le câblage suivant :  
-**–** le boîtier de piles PFS est branché via le câble adaptateur au régulateur 9V  
-**–** le récepteur IR est branché sur le boîtier de piles
+
+* le boîtier de piles PFS est branché via le câble adaptateur au régulateur 9V
+* le récepteur IR est branché sur le boîtier de piles
 
 En actionnant l’interrupteur du boîtier dans le bon sens (cela dépend du sens du régulateur), la DEL verte du boîtier s’allume, ainsi que celle du récepteur !
 

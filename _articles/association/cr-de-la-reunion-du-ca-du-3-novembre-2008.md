@@ -15,30 +15,33 @@ CR de la réunion du CA du 3 novembre 2008
 ## Ordre du jour
 
 _Ordre du jour :_  
-**–** Résumé des décisions prises hors réunion (participation à Modelma, subventions municipales)  
-**–** Lancement de l’opération badges gravés  
-**–** Dotation concours REF 2008  
-**–** Conditions de vente des minifigs FreeLUG (pour rappel, 155€19 TTC les 100)  
-**–** Répartition des nappes ignifugées  
-**–** Publicité S@H sur le site FreeLUG  
-**–** Stock Pick-a-Brick  
-**–** Présence de BaB à l’exposition d’Orléans
+
+* Résumé des décisions prises hors réunion (participation à Modelma, subventions municipales)
+* Lancement de l’opération badges gravés
+* Dotation concours REF 2008
+* Conditions de vente des minifigs FreeLUG (pour rappel, 155€19 TTC les 100)
+* Répartition des nappes ignifugées
+* Publicité S@H sur le site FreeLUG
+* Stock Pick-a-Brick
+* Présence de BaB à l’exposition d’Orléans
 
 _Présents (10) :_  
-**–** Erik Amzallag  
-**–** Pascal Brugier  
-**–** Pierre Charles  
-**–** Gaël Frazier  
-**–** Nicolas Huyard  
-**–** Richard Lemeiter  
-**–** Didier Malon  
-**–** Marc Schickelé  
-**–** Jérôme Teissier  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Pascal Brugier
+* Pierre Charles
+* Gaël Frazier
+* Nicolas Huyard
+* Richard Lemeiter
+* Didier Malon
+* Marc Schickelé
+* Jérôme Teissier
+* Xavier Viallefont
 
 _Excusés (2) :_  
-**–** Jean-Louis Bergamo  
-**–** Emmanuel Bonnard
+
+* Jean-Louis Bergamo
+* Emmanuel Bonnard
 
 _Début de la séance : 20h05_
 
@@ -53,9 +56,10 @@ Les organisateurs nous ont contacté tardivement pour cette année (mi-octobre p
 La mairie de St Michel sur Orge a fait parvenir à FreeLUG un dossier à remplir si nous souhaitons obtenir des subventions.
 
 Face aux faibles montants généralement alloués (entre 50 et 100 euro) et la faible implication de FreeLUG au sein la population de St Michel sur Orge, il est décidé de ne pas faire de demande de subventions.  
-**–** Contre une demande de subventions : 4  
-**–** Sans avis : 5  
-**–** Pour : 0
+
+* Contre une demande de subventions : 4
+* Sans avis : 5
+* Pour : 0
 
 ## Demande d’accord de participation à une exposition à Ceyrat
 
@@ -83,12 +87,13 @@ Le prix de vente à l’unité retenu est 2 euro (pour faire un compte rond) et 
 Comme convenu, FreeLUG s’est vu doter de tissus ignifugés durant l’exposition de Kidexpo par LEGO France.
 
 Gilles a pris en charge les nappes pour la découpe. La répartition retenue des 90m est la suivante :  
-**–** Alsace : pas de besoin  
-**–** Auvergne : 10m  
-**–** Bretagne : 12m  
-**–** Ile-de-France : 23m  
-**–** Normandie : 15m  
-**–** Rhône-Alpes : 30m
+
+* Alsace : pas de besoin
+* Auvergne : 10m
+* Bretagne : 12m
+* Ile-de-France : 23m
+* Normandie : 15m
+* Rhône-Alpes : 30m
 
 Le tout découpé en tronçon de 0.86m par 3 ou 4m. La distribution s’effectuera à l’issue de l’exposition d’Orléans. Une copie du certificat de conformité sera attribuée à chaque région dotée.
 
@@ -97,10 +102,11 @@ Le tout découpé en tronçon de 0.86m par 3 ou 4m. La distribution s’effectue
 Philo a transmis l’information de l’existence d’encarts publicitaires pour le LEGO shop@home à placer sur les sites Internet. Ce type de publicité rapporterait 3% des commandes S@H réalisées depuis le lien. Plusieurs sites communautaires LEGO intègrent déjà ce type de publicité.
 
 Le CA émet des réserves sur cette idée.  
-**–** Existe-t-il un risque d’imposition sur ces revenus publicitaires ?  
-**–** Quelles sont les conditions exactes de ce type d’encart ?  
-**–** Doit-on introduire de la publicité sur notre site Internet, quel est l’impact sur l’intégration graphique ?  
-**–** Cette relation ne remet-elle pas en cause notre indépendance vis-à-vis de LEGO ?
+
+* Existe-t-il un risque d’imposition sur ces revenus publicitaires ?
+* Quelles sont les conditions exactes de ce type d’encart ?
+* Doit-on introduire de la publicité sur notre site Internet, quel est l’impact sur l’intégration graphique ?
+* Cette relation ne remet-elle pas en cause notre indépendance vis-à-vis de LEGO ?
 
 Enfin, nous préfèrerions que les adhérents disposent de 3% de réduction plutôt que l’association se voit remettre 3% des commandes passées.
 
@@ -109,24 +115,26 @@ Face à ces questions, nous devons nous renseigner davantage sur cette possibili
 ## Stock Pick-a-Brick
 
 Plusieurs solutions ont été envisagées :  
-**–** Vente du lot à un revendeur ;  
-**–** Lots à l’AG pour d’éventuels concours ;  
-**–** Vente à l’AG (au kg/ pièce par pièce / par lots préparés à l’avance) ;  
-**–** Vente par correspondance (au kg / pièce par pièce / par lots préparé à l’avance).
+
+* Vente du lot à un revendeur ;
+* Lots à l’AG pour d’éventuels concours ;
+* Vente à l’AG (au kg/ pièce par pièce / par lots préparés à l’avance) ;
+* Vente par correspondance (au kg / pièce par pièce / par lots préparé à l’avance).
 
 Les pièces : (poids total 60kg)  
-**–** 03020 PLate 2X4 Bright Blue  
-**–** 30648 Tyre Low Wide Ø24 X 14 Black  
-**–** 30391 Tyre Normal Wide Ø30,4 X 14 Black  
-**–** 03861 Door 4X5 White  
-**–** 06249 Bearing element 2X4 with D. Snap Medium Stone Grey  
-**–** 03856 Shutter 2X3 dark Green  
-**–** 06223 Brick 2X2 - TR. Transparent Red  
-**–** 06223 Brick 2X2 - TR. Transparent Green  
-**–** 06223 Brick 2X2 - TR. Transparent Blue  
-**–** 03855 Glass 23, 75X28, 5X2 Transparent  
-**–** 30825 Hub Ø 17.6 X 14 MM White  
-**–** 03823 Windscreen 2X4X2 Transparent Light Blue
+
+* 03020 PLate 2X4 Bright Blue
+* 30648 Tyre Low Wide Ø24 X 14 Black
+* 30391 Tyre Normal Wide Ø30,4 X 14 Black
+* 03861 Door 4X5 White
+* 06249 Bearing element 2X4 with D. Snap Medium Stone Grey
+* 03856 Shutter 2X3 dark Green
+* 06223 Brick 2X2 - TR. Transparent Red
+* 06223 Brick 2X2 - TR. Transparent Green
+* 06223 Brick 2X2 - TR. Transparent Blue
+* 03855 Glass 23, 75X28, 5X2 Transparent
+* 30825 Hub Ø 17.6 X 14 MM White
+* 03823 Windscreen 2X4X2 Transparent Light Blue
 
 Pascal a calculé les quantités à partir du poids de chaque lot par rapport au poids des pièces. Ces quantités n’ont pas encore été communiquées.
 

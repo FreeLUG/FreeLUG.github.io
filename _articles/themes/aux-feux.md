@@ -89,7 +89,7 @@ Pour gagner l’épaisseur du circuit imprimé, j’ai coupé l’intérieur d�
 
 [![](/media/archive/2020/a213b752a48111bca04e35ac.webp)](/media/archive/2020/original-08ef3c5b88bc8c5e1ed1181b.webp)
 
-Pour la fixation avec le support j’ai utilisé une [machine à laver](https://www.freelug.org/IMG/pdf/DicoFranglaisAFOL.pdf) et une [Plate, Modified 2 x 2 with Groove and 1 Stud in Center](https://www.bricklink.com/v2/catalog/catalogitem.page?P=87580#T=C) percée au centre du tenon pour faire passer le fils.
+Pour la fixation avec le support j’ai utilisé une [machine à laver](/media/archive/documents/d652c9bdfcc0fc8b8c16f650.pdf) et une [Plate, Modified 2 x 2 with Groove and 1 Stud in Center](https://www.bricklink.com/v2/catalog/catalogitem.page?P=87580#T=C) percée au centre du tenon pour faire passer le fils.
 
 [![](/media/archive/2020/97b5953d27b5f1ef949eee63.webp)](/media/archive/2020/original-b8e63c65d4bce641297dc7a5.webp)
 
@@ -113,7 +113,7 @@ Et me voila à modifier mon programme, ajouter un bouton pour passer d’un mode
 
 ## Enfin ...
 
-Lorsque tout est validé on passe à la phase de mise en place. J’ai mes 4 feux, il faut juste réaliser un carrefour (en [snot](https://www.freelug.org/IMG/pdf/DicoFranglaisAFOL.pdf) c’est plus joli)
+Lorsque tout est validé on passe à la phase de mise en place. J’ai mes 4 feux, il faut juste réaliser un carrefour (en [snot](/media/archive/documents/d652c9bdfcc0fc8b8c16f650.pdf) c’est plus joli)
 
 [![](/media/archive/2020/55cf3bb2f03460881b05882c.webp)](/media/archive/2020/original-55fdc9818ed55a92d8e692d5.webp)
 

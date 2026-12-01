@@ -41,7 +41,7 @@ Pour cette deuxième partie, je vous propose de construire la petite halle à ma
 
 **Vue virtuelle de la petite halle**
 
-[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/Lalle.zip "Zip - 1.9 kio")
+[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](/media/archive/documents/93792e309646ab2c479ab4e5.zip "Zip - 1.9 kio")
 
 **Pour construire la petite halle.**
 

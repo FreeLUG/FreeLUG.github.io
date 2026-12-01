@@ -201,13 +201,13 @@ _Pierre C./Tribolego et Emilie_
 
 ## Galerie photos
 
-**–** [Galerie de Daniela](/galeries/d95afa68e6eee4b83a6a0408/)  
-**–** [Galerie de Rémi B](/galeries/e291de5efc941b4ddc0c1a46/)  
-**–** [Galerie de Jean-Marc](/galeries/f62547470887559a87f51a16/)  
-**–** [Galerie de Philo](/galeries/246c87536f4ffe5f1d6b7517/)  
-**–** [Galerie de Daniel et Béatrice](/galeries/7223721c8cfd6091bb6519a0/)  
-**–** [Galerie d’Erik](/galeries/1c2fe5c33b015f6ad0166cfb/)  
-**–** [Galerie de Ghislain](/galeries/de3022086fa393e1b417665b/)  
-**–** [Galerie de Jac](/galeries/a0af5e3e2125d3f7fd344958/)  
-**–** [Galerie de Pascal](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=440358)  
-**–** [Galerie de Pascal sur le Crash Test](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=440357)
+* [Galerie de Daniela](/galeries/d95afa68e6eee4b83a6a0408/)
+* [Galerie de Rémi B](/galeries/e291de5efc941b4ddc0c1a46/)
+* [Galerie de Jean-Marc](/galeries/f62547470887559a87f51a16/)
+* [Galerie de Philo](/galeries/246c87536f4ffe5f1d6b7517/)
+* [Galerie de Daniel et Béatrice](/galeries/7223721c8cfd6091bb6519a0/)
+* [Galerie d’Erik](/galeries/1c2fe5c33b015f6ad0166cfb/)
+* [Galerie de Ghislain](/galeries/de3022086fa393e1b417665b/)
+* [Galerie de Jac](/galeries/a0af5e3e2125d3f7fd344958/)
+* [Galerie de Pascal](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=440358)
+* [Galerie de Pascal sur le Crash Test](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=440357)

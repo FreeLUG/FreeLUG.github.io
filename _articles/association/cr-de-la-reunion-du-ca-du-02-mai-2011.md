@@ -17,31 +17,35 @@ CR de la réunion du CA du 02 mai 2011
 _Début de séance : 20h06_
 
 _Présents (7) :_  
-**–** Erik Amzallag  
-**–** Emmanuel Bonnard  
-**–** Pierre Charles  
-**–** Daniela Drost  
-**–** Jérémy Roblin  
-**–** Richard Lemeiter  
-**–** Laurent Thevenard
+
+* Erik Amzallag
+* Emmanuel Bonnard
+* Pierre Charles
+* Daniela Drost
+* Jérémy Roblin
+* Richard Lemeiter
+* Laurent Thevenard
 
 _Excusés (4) :_  
-**–** Pierrick Dauny  
-**–** Pierre Laurenge  
-**–** Jérôme Teissier  
-**–** Xavier Viallefont
+
+* Pierrick Dauny
+* Pierre Laurenge
+* Jérôme Teissier
+* Xavier Viallefont
 
 _Ordre du jour :_
 
 -   Expositions validées  
-    **–** Fête du jeu de Nancy  
-    **–** Monistrol sur Loire
+
+    * Fête du jeu de Nancy
+    * Monistrol sur Loire
 
 -   Briqu’Expo Parigné-L’Évêque  
-    **–** Briques gravées  
-    **–** Quizz  
-    **–** Attestation d’assurance  
-    **–** Autres informations
+
+    * Briques gravées
+    * Quizz
+    * Attestation d’assurance
+    * Autres informations
 
 -   REF
 -   Fana’briques

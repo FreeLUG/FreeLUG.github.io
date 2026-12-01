@@ -16,8 +16,9 @@ Un RestoLego est organisé le vendredi 30 novembre sur Lyon.
 Le restaurant choisi est la Brasserie Debourg.
 
 Proposition de menus :  
-**–** menu à la carte (Compter 20-25€ pour le repas plat-dessert-café sans boisson)  
-**–** menu enfant possible
+
+* menu à la carte (Compter 20-25€ pour le repas plat-dessert-café sans boisson)
+* menu enfant possible
 
 ![](/media/archive/d83b44677d3e1faef15dd2ec.jpg)
 

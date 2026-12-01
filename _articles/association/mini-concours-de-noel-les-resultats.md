@@ -136,9 +136,10 @@ Il ne reste plus qu’à faire le bon choix : blanche, grise, rousse, courte ou
 Pour ce concours, le GFC a décidé de récompenser 3 gagnants au vote.
 
 Les heureux gagnants de ce concours pour le vote sont :  
-**–** Céline et Xavier D. - « Cadeau de Noël » qui remporte le set Ref 31105 - Townhouse Toy Store  
-**–**  Erik A. - « Chargement du sapin ! » qui remporte le set Ref 21161 - The Crafting Box 3.0  
-**–**  Gaultier O-G. - « Non Papa ! Pas çui-là ! » qui remporte le set Ref 71704 - Kai Fighter
+
+* Céline et Xavier D. - « Cadeau de Noël » qui remporte le set Ref 31105 - Townhouse Toy Store
+* Erik A. - « Chargement du sapin ! » qui remporte le set Ref 21161 - The Crafting Box 3.0
+* Gaultier O-G. - « Non Papa ! Pas çui-là ! » qui remporte le set Ref 71704 - Kai Fighter
 
 Classement :  
 1\. Céline et Xavier D. (18 points)  

@@ -93,5 +93,5 @@ Cette rencontre est un événement attendu par beaucoup au sein de FreeLUG. Nous
 
 ## Plus de photos ?
 
-**–** [Galerie Freelug](http://gallery.freelug.org/Summer_AFOL_Days_2005)  
-**–** [Sur Brickshelf](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=136332)
+* [Galerie Freelug](http://gallery.freelug.org/Summer_AFOL_Days_2005)
+* [Sur Brickshelf](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=136332)

@@ -29,12 +29,13 @@ Unique en Bourgogne, FESTILUDIS est une manifestation à destination du grand pu
 L’objectif est de favoriser les découvertes de nouveaux jeux éducatifs, d’animer les rencontres avec les créateurs de jeux ,les professionnels, les partenaires et le grand public pour développer des projets innovants.
 
 FreeLUG a donc toute sa place dans ce festival du jeu et espère montrer au public toutes les richesses et potentiels que les jouets LEGO possède.  
-**–** Lieu : Saint-Marcel(71380), (pour FreeLUG) dans la salle des fêtes.  
-**–** Exposition : Samedi 10h-22h et dimanche 10h-18h  
-**–** Surface attribuée à FreeLUG : 2m par 10m soit 2 modules par 13 modules (26 modules)  
-**–** Thèmes : il s’agit d’un festival sur le jeu, ici le thème est, pour cette année, plus sur le médièval/fantastique, mais les thèmes "création" sont libres. Donc des thèmes multiples LEGO pourront être envisagés.  
-**–** Entrée pour le public : gratuite  
-**–** Dates :
+
+* Lieu : Saint-Marcel(71380), (pour FreeLUG) dans la salle des fêtes.
+* Exposition : Samedi 10h-22h et dimanche 10h-18h
+* Surface attribuée à FreeLUG : 2m par 10m soit 2 modules par 13 modules (26 modules)
+* Thèmes : il s’agit d’un festival sur le jeu, ici le thème est, pour cette année, plus sur le médièval/fantastique, mais les thèmes "création" sont libres. Donc des thèmes multiples LEGO pourront être envisagés.
+* Entrée pour le public : gratuite
+* Dates :
 
 -   Vendredi 30 mai 10 h 00 à 12 h 30 - 14 h 00 à 20 h 00
 -   Samedi 31 mai 10 h 00 à 22 h 00
@@ -48,6 +49,6 @@ JeanG
 
 ## Documents joints
 
--   **[Présentation du Festiludis 2008](https://www.freelug.org/IMG/pdf/doss_mail_prA_c_sentation.pdf "Télécharger PDF - 1.6 Mio")**
+-   **[Présentation du Festiludis 2008](/media/archive/documents/031be2373fc8982c674bf5c2.pdf "Télécharger PDF - 1.6 Mio")**
     
     28 mars 2008 \- PDF - 1.6 Mio

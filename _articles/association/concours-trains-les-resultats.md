@@ -147,7 +147,7 @@ Le design de la locomotive est inspiré de plusieurs types de locomotives élect
 Construite en 7 de large pour venir exprès déborder sur les grandes roues centrales,  
 les bissels sont doublement articulés pour bien fonctionner dans les virages et lumières LED avant et arrière.
 
-**–** Pour les wagons l’idée était de transposer le combi VW 10220 sous forme de wagon, en reprenant les mêmes couleurs rouge/noir/blanc avec les mêmes rideaux aux fenêtres, un wagon normal, un wagon porte-bagage sur le toit et un wagon panoramique. Tous les toits et toutes les portes s’ouvrent.
+* Pour les wagons l’idée était de transposer le combi VW 10220 sous forme de wagon, en reprenant les mêmes couleurs rouge/noir/blanc avec les mêmes rideaux aux fenêtres, un wagon normal, un wagon porte-bagage sur le toit et un wagon panoramique. Tous les toits et toutes les portes s’ouvrent.
 
 [![](/media/archive/2020/bfb3c928f4bd087a7784e3cd.webp)](/media/archive/2020/original-bb90203a24bcbfad549e145d.webp)
 

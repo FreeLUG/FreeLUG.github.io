@@ -17,59 +17,67 @@ CR de la réunion du CA du 04 janvier 2010
 _Début de séance : 20h09_
 
 _Présents (9) :_  
-**–** Erik Amzallag  
-**–** Emmanuel Bonnard  
-**–** Pierre Charles  
-**–** Pierrick Dauny  
-**–** Gaël Frazier (jusqu’à 21h34)  
-**–** Nicolas Huyard  
-**–** Jérôme Teissier (jusqu’à 20h32 puis représenté par Pierre Charles)  
-**–** Xavier Viallefont  
-**–** Richard Lemeiter  
-**–** Marc Schickelé (jusqu’à 21h58)
+
+* Erik Amzallag
+* Emmanuel Bonnard
+* Pierre Charles
+* Pierrick Dauny
+* Gaël Frazier (jusqu’à 21h34)
+* Nicolas Huyard
+* Jérôme Teissier (jusqu’à 20h32 puis représenté par Pierre Charles)
+* Xavier Viallefont
+* Richard Lemeiter
+* Marc Schickelé (jusqu’à 21h58)
 
 _Excusés (2) :_  
-**–** Didier Malon (Représenté par Richard Lemeiter)  
-**–** Jean-Louis Bergamo (Représenté par Erik Amzallag)
+
+* Didier Malon (Représenté par Richard Lemeiter)
+* Jean-Louis Bergamo (Représenté par Erik Amzallag)
 
 _Ordre du jour :_
 
 -   Expositions  
-    **–** exposition à l’hôtel Meurice  
-    **–** Exposition de Cusset, avancement  
-    **–** Frais de Miramas
+
+    * exposition à l’hôtel Meurice
+    * Exposition de Cusset, avancement
+    * Frais de Miramas
 
 -   Pour l’Assemblée Générale  
-    **–** Concours : locotracteur  
-    **–** Concours : MOC  
-    **–** Loterie  
-    **–** Animations (TechBall, Sumo etc.)  
-    **–** Exposition  
-    **–** Qui fait quoi ?
+
+    * Concours : locotracteur
+    * Concours : MOC
+    * Loterie
+    * Animations (TechBall, Sumo etc.)
+    * Exposition
+    * Qui fait quoi ?
 
 -   Autres points  
-    **–** Commande groupée  
-    **–** Badges  
-    **–** Carte de Voeux  
-    **–** Préparation de la commande LugBulk V2  
-    **–** Comptabilité
+
+    * Commande groupée
+    * Badges
+    * Carte de Voeux
+    * Préparation de la commande LugBulk V2
+    * Comptabilité
 
 ## Expositions
 
 **Tinqueux (51)**  
-**–** Date : 15 et 16 mai 2010  
-**–** Coordinateur FreeLUG : Jean-Marc Barré
+
+* Date : 15 et 16 mai 2010
+* Coordinateur FreeLUG : Jean-Marc Barré
 
 **St Martin des Champs (18)**  
-**–** Date : 22 et 23 mai 2010  
-**–** Coordinateur FreeLUG : Jean-Marc Barré
+
+* Date : 22 et 23 mai 2010
+* Coordinateur FreeLUG : Jean-Marc Barré
 
 **Exposition à l’hôtel Meurice**
 
 Nous avons été contacté pour une exposition artistique consacrée aux constructions en briques LEGO à l’hôtel Meurice à Paris, du 6 au 9 Mars 2010.  
-**–** Pour : 9  
-**–** Contre : 1  
-**–** Abstention : 1
+
+* Pour : 9
+* Contre : 1
+* Abstention : 1
 
 **Exposition de Cusset, avancement**
 

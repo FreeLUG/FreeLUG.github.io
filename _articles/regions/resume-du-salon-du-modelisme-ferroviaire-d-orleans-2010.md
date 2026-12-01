@@ -28,13 +28,14 @@ Participation à l’exposition de modélisme ferroviaire d’Orléans des 6 et 
 Pour la quatrième fois, FreeLUG a participé à l’exposition bisannuelle de modélisme ferroviaire d’Orléans qui a eu lieu les 6 et 7 novembre 2010.
 
 Résumé factuel rapide :  
-**–** lieu de l’exposition : Parc des Expositions de la ville d’Orléans ;  
-**–** organisateur de l’exposition : Association des Modélistes Ferroviaires du Centre (AMFC) ;  
-**–** thème de l’exposition : train miniature ;  
-**–** date de l’exposition : 6 et 7 novembre 2010 ;  
-**–** horaires d’ouverture au public : samedi de 10h à 19h et dimanche de 10h à 18h ;  
-**–** tarifs d’entrée : 5,50€/personne (et 3€ pour les 6-16 ans) ;  
-**–** thème du stand : train et ville moderne, steam-punk, science-fiction.
+
+* lieu de l’exposition : Parc des Expositions de la ville d’Orléans ;
+* organisateur de l’exposition : Association des Modélistes Ferroviaires du Centre (AMFC) ;
+* thème de l’exposition : train miniature ;
+* date de l’exposition : 6 et 7 novembre 2010 ;
+* horaires d’ouverture au public : samedi de 10h à 19h et dimanche de 10h à 18h ;
+* tarifs d’entrée : 5,50€/personne (et 3€ pour les 6-16 ans) ;
+* thème du stand : train et ville moderne, steam-punk, science-fiction.
 
 Pour cette récente édition nous avons eu le plaisir de voir défiler 10500 visiteurs sur les deux jours d’exposition. Cerise sur le gâteau, un repas entre AFOLs a eu lieu le samedi soir dans un restaurant proche du parc des expositions. Nous fûmes 35 à nous retrouver autour de plats fumants eux aussi... Un merci particulier à Béatrice Goberville pour l’organisation de cette soirée. Laissons maintenant la place aux participants pour lire leur récit de cette aventure collective.
 
@@ -183,19 +184,19 @@ Philippe.
 
 ## Les galeries sur l’exposition :
 
-**–** [Pascal BRÉARD](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=446891)  
-**–** [Gilles MICHELETTI](/galeries/ca9e22bbcefa7f68726c0e00/)  
-**–** [Sébastien HAMON](/galeries/784cb9a004f809c5bcb676b2/)  
-**–** [Béatrice GOBERVILLE](/galeries/e02e6bed7932442d9127e709/)  
-**–** [Rémi BOURRE](/galeries/b1e50384c060dac2c4ffe1a5/)  
-**–** [Denis LAURENÇON](/galeries/2b955a7896591a52883baed8/)
+* [Pascal BRÉARD](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=446891)
+* [Gilles MICHELETTI](/galeries/ca9e22bbcefa7f68726c0e00/)
+* [Sébastien HAMON](/galeries/784cb9a004f809c5bcb676b2/)
+* [Béatrice GOBERVILLE](/galeries/e02e6bed7932442d9127e709/)
+* [Rémi BOURRE](/galeries/b1e50384c060dac2c4ffe1a5/)
+* [Denis LAURENÇON](/galeries/2b955a7896591a52883baed8/)
 
 * * *
 
 Montage des vidéos de Pascal tournées pendant le week end
 
-**–** [vue d’ensemble](http://www.youtube.com/watch?v=fKj69LYFnpw)  
-**–** [crash des trains](http://www.youtube.com/watch?v=jRAcQdX9H3w)
+* [vue d’ensemble](http://www.youtube.com/watch?v=fKj69LYFnpw)
+* [crash des trains](http://www.youtube.com/watch?v=jRAcQdX9H3w)
 
 Revoir les expositions précédentes :  
 [2008](/articles/resume-du-salon-du-modelisme-ferroviaire-d-orleans-2008/), [2006](/articles/compte-rendu-de-l-exposition-de-modelisme-ferroviaire-d-orleans-2006/), [2004](/articles/exposition-modelisme-ferroviaire-amfc-orleans-2004/).

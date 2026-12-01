@@ -18,35 +18,38 @@ Compte-rendu de la réunion du Conseil d’Administration de FreeLUG du 9 juille
 _Début de séance 20h35_
 
 _Présents (7) :_  
-**–** Erik Amzallag  
-**–** Sébastien Hamon  
-**–** Daniela Drost  
-**–** Pierre Laurenge  
-**–** Jérémy Roblin  
-**–** Jean-Claude Petit  
-**–** Philippe Label
+
+* Erik Amzallag
+* Sébastien Hamon
+* Daniela Drost
+* Pierre Laurenge
+* Jérémy Roblin
+* Jean-Claude Petit
+* Philippe Label
 
 _Excusés (3) :_  
-**–** Pierre Charles  
-**–** Richard Lemeiter  
-**–** Jérôme Teissier
+
+* Pierre Charles
+* Richard Lemeiter
+* Jérôme Teissier
 
 _Absents (2) :_  
-**–** Emmanuel Bonnard,  
-**–** Xavier Viallefont.
+
+* Emmanuel Bonnard,
+* Xavier Viallefont.
 
 _Ordre du jour :_
 
-**–** Participation aux expositions  
-**–** Briqu’Expo Parigné l’Évêque  
-**–** Briqu’Expo Veneux-les-Sablons  
-**–** Exclusion définitive d’un adhérent  
-**–** Règles sur les décisions de modération  
-**–** Minifigs Jeux Olympiques de Londres  
-**–** Minifigs séries 7 et 8  
-**–** Tri de la commande BULK 2012  
-**–** Propositions de BBQ FreeLUG  
-**–** Point information sur l’état de la comptabilité
+* Participation aux expositions
+* Briqu’Expo Parigné l’Évêque
+* Briqu’Expo Veneux-les-Sablons
+* Exclusion définitive d’un adhérent
+* Règles sur les décisions de modération
+* Minifigs Jeux Olympiques de Londres
+* Minifigs séries 7 et 8
+* Tri de la commande BULK 2012
+* Propositions de BBQ FreeLUG
+* Point information sur l’état de la comptabilité
 
 ## Participation aux expositions
 

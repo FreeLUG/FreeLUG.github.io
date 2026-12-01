@@ -17,13 +17,13 @@ source_url: "https://www.freelug.org/spip.php?article134"
 
 ## Ordre du jour
 
-**–** Point sur la rédaction d’un réglement intérieur  
-**–** Conditions de vente et prix pour le nouveau lot de Boite MAERSK  
-**–** Réalisation des T shirt et POLO.  
-**–** Point sur la [lettre automatique](http://www.freelug.org/newsletter.php3?date=2003-07)  
-**–** Point sur l’assurance  
-**–** Quelqu’un a-t-il fait parvenir aux autorités compétentes, les PV de la dernière AG, le liste des membres du nouveau CA etc etc ?  
-**–** Commande du livre Officiel sur la gestion des asso.
+* Point sur la rédaction d’un réglement intérieur
+* Conditions de vente et prix pour le nouveau lot de Boite MAERSK
+* Réalisation des T shirt et POLO.
+* Point sur la [lettre automatique](http://www.freelug.org/newsletter.php3?date=2003-07)
+* Point sur l’assurance
+* Quelqu’un a-t-il fait parvenir aux autorités compétentes, les PV de la dernière AG, le liste des membres du nouveau CA etc etc ?
+* Commande du livre Officiel sur la gestion des asso.
 
 **Les sujets qui ont été abordés lors de cette réunion sont :**  
 tous les points ci-dessus.
@@ -55,14 +55,17 @@ Discussion sur ce point :
 Tous les membres du CA sont d’accord sur l’intérêt du réglement intérieur.
 
 Un consensus se dégage sur le fait de ne pas se limiter aux points de communication (comportement sur les listes de diffusion, utilisation du canal IRC...) : les points suivant seraient à aborder :  
-**–** offres spéciales (dans la limite des stocks disponibles)  
-**–** périmètre de remboursement des frais  
+
+* offres spéciales (dans la limite des stocks disponibles)
+* périmètre de remboursement des frais
+
 ...
 
 La décision est prise de continuer la discussion avec nos membres (liste à utiliser à définir), et de demander à Didier Malon de continuer la rédaction du brouillon.
 
 Le CA tient à préciser que :  
-**–** le document rédigé par Didier Malon est un document de travail qui pourra être modifié avant validation.
+
+* le document rédigé par Didier Malon est un document de travail qui pourra être modifié avant validation.
 
 **Conditions de vente des lots promotionnels**
 
@@ -75,9 +78,10 @@ Un message sur freelug.all expliquera en détails les conditions.
 
 Les deux Pascal ont fait des demandes de devis.  
 Il est donc décidé que :  
-**–** attente du résultat des dévis, envoi par mail des devis aux membres du CA.  
-**–** poursuite de la discussion par mail sur le choix de la solution.  
-**–** demande à nos membres si quelqu’un peut avoir des prix intéressant.
+
+* attente du résultat des dévis, envoi par mail des devis aux membres du CA.
+* poursuite de la discussion par mail sur le choix de la solution.
+* demande à nos membres si quelqu’un peut avoir des prix intéressant.
 
 Pascal Brugier gère le projet T-shirt.
 
@@ -88,8 +92,9 @@ Tout le monde reconnait la qualité de la lettre générée automatiquement.
 
 La sélection des articles à mettre dans la lettre est assez simple, il suffit de modifier des mots clés associés à l’article.  
 Après moult discussions, il est décidé que :  
-**–** JLB continue ses investigations sur l’ajout d’un en tête sur la lettre, pour vérifier l’impression, conversion en pdf.  
-**–** quelqu’un doit gérer la sélection des articles pour la création de la lettre.
+
+* JLB continue ses investigations sur l’ajout d’un en tête sur la lettre, pour vérifier l’impression, conversion en pdf.
+* quelqu’un doit gérer la sélection des articles pour la création de la lettre.
 
 **Documents envoyés en préfecture**
 

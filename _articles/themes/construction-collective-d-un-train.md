@@ -22,11 +22,12 @@ Janvier 2008, l’association RITTE RITTE ROSS à Rosheim (67) organise deux sam
 C’est en cherchant un moyen de les motiver pour une "construction collective" que l’idée est apparue. Il s’agit de proposer à chaque enfant de construire un wagon dont l’ensemble constituera un train très long. Chacun (ils sont une quinzaine) disposera, le temps d’une après midi, d’un sachet contenant les pièces et du plan de montage. Par soucis de simplicité, il s’agira d’un modèle "générique", décliné en différentes couleurs pour que chaque enfant reconnaisse "son wagon".
 
 Le cahier des charges est plus compliqué qu’il n’en a l’air...  
-**–** Il y a entre 15 et 20 enfants, donc il faut trouver les pièces pour faire au moins 15 wagons.  
-**–** Le wagon sera "monotype" pour éviter de créer de nombreuses notices.  
-**–** Pour varier un peu et pour faire joli, les couleurs seront différentes, mais la notice "monochrome" devra permettre le montage du modèle en reconnaissant les pièces uniquement par la forme.  
-**–** Le modèle doit être assez réaliste, mais fait avec des pièces "basiques" pour simplifier le montage.  
-**–** L’ensemble doit pouvoir rouler sans incidents.
+
+* Il y a entre 15 et 20 enfants, donc il faut trouver les pièces pour faire au moins 15 wagons.
+* Le wagon sera "monotype" pour éviter de créer de nombreuses notices.
+* Pour varier un peu et pour faire joli, les couleurs seront différentes, mais la notice "monochrome" devra permettre le montage du modèle en reconnaissant les pièces uniquement par la forme.
+* Le modèle doit être assez réaliste, mais fait avec des pièces "basiques" pour simplifier le montage.
+* L’ensemble doit pouvoir rouler sans incidents.
 
 Le modèle choisi est un wagon de marchandise , dit "wagon-trémie" inspiré du modèle 4536 et du modèle 10017 de LEGO.
 

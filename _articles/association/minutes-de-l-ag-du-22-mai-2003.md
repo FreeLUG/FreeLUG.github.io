@@ -45,31 +45,39 @@ bienvenue chez nous (noos )
 1ere AG : heureux de la faire même si elle a traîner un peu  
 Pascal présentera les chiffres pour les trésorier
 
-**–** Diapositive4  
+* Diapositive4
+
 Le président rappelle comment on renouvelle le CA  
 Le CA actuel a été coopte et devra être complètement renouvelle => vote pour les nouveaux candidats
 
-**–** Diapositive5  
+* Diapositive5
+
 Résumé du CA provisoire actuel (pour rappel avec les postes du bureau)  
 Pascal précise que le poste de yann est secrétaire général (et pas secrétaire)
 
-**–** Diapositive6  
+* Diapositive6
+
 Pascal explique que nous avons choisi le nombre du CA a 12 car renouvelle par tiers tous les ans.
 
-**–** Diapositive7  
+* Diapositive7
+
 Lecture du diapositive par pascal .. pour préciser la manière dont nous renouvellerons les futurs membres du CA  
 Comme il n’y a que 10 candidats il y en aura 4 pour 3ans dans le bureau, 4 pour 2 ans et 2 pour 1 an (il y aura 2 poste vaquant lors de la prochaine élection l’année prochaine)
 
-**–** Diapositive8  
+* Diapositive8
+
 Enumération des 10 candidats
 
-**–** Diapositive9 : vote  
+* Diapositive9 : vote
+
 4 personnes ont voté sur papier ici, car ils n’avaient pas leur login pour voter sur glasnost.
 
-**–** Diapositive 10  
+* Diapositive 10
+
 Début du rapport moral
 
-**–** Diapositive 11  
+* Diapositive 11
+
 Nous sommes 45 membres a jour de cotis au 17 mai2003  
 Pascal rappelle que le LUG brikcish a mis entre 8 et 9 mois pour atteindre les 50 adhérents (avec une cotis moindre)  
 Pascal rappelle que cela a étonné charlotte (LEGO) d’être déjà autant dans ’asso  
@@ -80,24 +88,29 @@ question de philo : avons nous des membres féminins ?
 pascal : pas encore :-/  
 question : qu’est ce que cela représente pour lego une association de 50 personnes, est- ce important ?
 
-**–** diapositive12  
+* diapositive12
+
 énumération des activités particulières de l’association  
 on réserve ces questions pour après (période fin de président du rapport moral)
 
-**–** diapositive 13  
+* diapositive 13
+
 L’association a été crée le 18 février é2003 avec parution au JO le 26 avril  
 le JO n’a pas encore été reçu par le président mais on peut retrouver l’annonce sur le site du JO donc l’association existe bel et bien officiellement  
 pascal rappelle qu’il faut envoyer le CR de l’AG a la préfecture les détails des procédures seront vu par le CA après cette AG
 
-**–** diapositive 14  
+* diapositive 14
+
 ouverture de la BP décide par le premier CA  
 la BP est localise physiquement dans le bureau de poste de pascal qu’il relève tous les samedi matin.
 
-**–** diapositive 15  
+* diapositive 15
+
 l’ouverture du Compte CCP est en cours car il fallait la publication au JO pour l’ouvrir RDV le samedi 24 mai a 11h avec la poste  
 il faudra voir si le futur CA décide d’ouvrir un livret A pour placer l’argent dessus
 
-**–** diapositive 16  
+* diapositive 16
+
 le choix des montants des cotis avait été décidé par le CA actuel  
 il a été soulevé la question de membres gratuit. ceci devra être rediscute au sein de prochain CA.  
 pascal rappelle sa vision d’un éventuel membre gratuit : ce dernier devra avoir fait une action importante pour l’association ou pour celer des alliances avec LEGO ou d’autres LUG  
@@ -107,7 +120,8 @@ ces sujets seront débattus à nouveau au sein du prochain CA
 pascal rappelle ici que dans le fonctionnement d’une association les choix doivent être pris par le CA.ces choix sont entérinés par les adhérents lors de la prochaine AG.  
 il fait le parallèle avec les élections de député qui prennent les décisions pour la population. la validation étant la réélection des ces députés
 
-**–** diapositive 17  
+* diapositive 17
+
 le LOGO (cf [http://photos.freelug.org/diapo.php?cat=4&expand=all](http://photos.freelug.org/diapo.php?cat=4&expand=all) )  
 remerciement pour le logo a Eric Druon (Baronsat)  
 Pascal précise qu’il reste encore du travail pour faire des bandeaux et un logo pour le sites adhérents "membre de FreeLUG"  
@@ -116,12 +130,14 @@ Didier Malon et Fabien Bontemps doivent faire l’inventaire et vérifier le bon
 Le but de cette vérification est de ne pas retrouver le logo de FreeLUG sur des sites ne respectant pas la charte de LEGO  
 discussion sur les actions de LEGO dans ce cas (envoi des avocats :-/) cf expérience de JLB
 
-**–** diapositive 18  
+* diapositive 18
+
 Activités traditionnelles  
 pascal precise que tous les premiers samedi du mois une bouffe de l’asso est organise chez gilles :-)))  
 merci a gilles et sa femme pour cela :-)
 
-**–** diapositive 19  
+* diapositive 19
+
 Pascal explique le pourquoi du déplacement à Londres chez LEGO.  
 Pascal explique qu’un nombre important de service LEGO ce sont installe a Londres (et qu’on ne trouve pas en France)  
 Pascal ayant régulièrement des relations avec le SC de Londres, un rendez-vous s’imposait.  
@@ -148,31 +164,37 @@ souvent sur bricklink les gens revendent des pièces détachées venant de set c
 ensuite Gaël et Pascal visitèrent les locaux en regardant les outils informatique qu’ils utilisaient  
 Pascal précise que leurs outils s’améliorent de plus en plus en précisant qu’ils utilisent souvent des outils comme Lugnet, Peeron, Bricklink. des sites de particulier
 
-**–** diapositive20  
+* diapositive20
+
 promo maersk  
 qui a fait des heureux :-)
 
-**–** diapositive21  
+* diapositive21
+
 grâce a nos amis de Rhône alpes (merci a eux) une expo a été faite alors que l’association n’existait pas encore. les retombées furent très bonnes  
 merci encore a eux (Chimere )  
 et merci a ceux qui m’ont aidé (Jibouille,
 
-**–** diapositive22  
+* diapositive22
+
 compet de sumo organisé par JLB et Gaël  
 sympa .. vivement la prochaine (date à déterminer)
 
-**–** diapositive 23  
+* diapositive 23
+
 expo de plobsheim  
 merci aux organisateur de cette expo Marc Shickele et Fabien Bontemps (Gunter)  
 avec le magnifique tram :-)
 
-**–** diapositive 25  
+* diapositive 25
+
 visite en groupe de l’expo du modélisme  
 merci a l’organisateur (fabien)  
 nous avons eu l’occas de voir les membres belges  
 nous avons 2 membres belges francophone et un suisse, et un futur membre américain
 
-**–** diapositive26  
+* diapositive26
+
 activite prochaine  
 la tour du pin.  
 pascal remarque que les regions rhones-alpes et alsace sont tres active :-)  
@@ -272,11 +294,13 @@ R de Gaël : je peux te répondre de suite puisque j’étais a Londres ; oui 
 
 **RAPPORT FINANCIER :**
 
-**–** Diapositive 28 - 29 - 30  
+* Diapositive 28 - 29 - 30
+
 nous avons actuellement 715 euros de cotisation pour un prévision a 790 euros pour la fin de l’annee  
 donc nous sommes a priori sur le bon chemin pour atteindre notre prévision a la fin de l’année
 
-**–** diapositive 31  
+* diapositive 31
+
 charges  
 prévisionnel de charge a 625 euros  
 énumération des charges  
@@ -287,20 +311,24 @@ assurance : les mettre en concurrence pour avoir une assurance pour les expos
 150 frais expos : mobilier d’expo, achats de matériel d’expo fait au nom de FreeLUG ..ce matériel pourrait être acheté aux enchères  
 36 euros = frais de publication au JO (création de l’association )
 
-**–** diapositive 32  
+* diapositive 32
+
 Examen de la simulation du budget 2003  
 Les charges prévues sont actuellement inférieures ce que nous avons déjà en caisse => le budget est déjà valable même si nous n’atteignons pas 50 adhérents.
 
-**–** diapositive 33  
+* diapositive 33
+
 Adhérents débiteurs = on a 45 adhérents payant sur 50 prévus => au nivo budget on comptes les 5 adhérents qui manquent comme débiteur.  
 Discussion sur la notion des membres fondateurs .. qui et pourquoi ?  
 est ce qu’on considère que les membres cotisants avant l’AG sont des membres fondateurs ? idée a creuser dans le CA.  
 sachant que membre fondateur n’est qu’un titre honorifique..
 
-**–** diapositive 34  
+* diapositive 34
+
 rien de particulier
 
-**–** diapositive35  
+* diapositive35
+
 vote et questions  
 pas de question dans la salle.
 

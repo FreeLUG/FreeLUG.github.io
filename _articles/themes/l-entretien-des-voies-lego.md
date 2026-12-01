@@ -42,7 +42,7 @@ Il est dans la logique, aussi que, avec des rails propre, les moteurs s’encras
 En fichier joint, la notice MLCad de montage du wagon d’entretien.  
 Si vous avez des commentaires à apporter ou des questions à poser, n’hésitez pas.
 
-[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/15-L.ldr.zip "Zip - 607 octets")
+[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](/media/archive/documents/c2f4c94561f116697e5d4c06.zip "Zip - 607 octets")
 
 **Nettoyeur**
 

@@ -24,13 +24,14 @@ Je vous propose donc aujourd’hui une description du set 7158 : Furno Bike/la 
 Et je préfère le dire dès le début, il y a carton rouge.
 
 La fiche signalétique  
-**–** référence du set : 7158  
-**–** nom : Furno Bike  
-**–** année : 2010  
-**–** ombre de pièces : 165  
-**–** prix (indicatif) : 24,99 €  
-**–** âge : 8-16  
-**–** gamme : Hero Factory
+
+* référence du set : 7158
+* nom : Furno Bike
+* année : 2010
+* ombre de pièces : 165
+* prix (indicatif) : 24,99 €
+* âge : 8-16
+* gamme : Hero Factory
 
 ## Description de la boîte
 
@@ -149,16 +150,18 @@ Il a quand même fière allure Mr Furno sur son custom !
 Bon, en conclusion, vous aurez compris que ce set a généré chez moi une réaction très mitigée que je vais synthétiser un peu.
 
 Les "-" :  
-**–** le vide à l’intérieur du cadre alors que quelques pièces, ou métapièces, auraient suffit à faire illusion  
-**–** Furno ne dirige pas la moto puisque les poignées pour fixées les mains sont sur le cadre et pas sur la fourche. Là, franchement, pour le réalisme, TLC aurait pu faire un minimum d’efforts.  
-**–** fixation des pieds sur le châssis sans les faire poser sur des cales-pieds (je suis motard alors "I’m chocked")  
-**–** la béquille qui permettrait à Monsieur Furno de faire du saut à la perche
+
+* le vide à l’intérieur du cadre alors que quelques pièces, ou métapièces, auraient suffit à faire illusion
+* Furno ne dirige pas la moto puisque les poignées pour fixées les mains sont sur le cadre et pas sur la fourche. Là, franchement, pour le réalisme, TLC aurait pu faire un minimum d’efforts.
+* fixation des pieds sur le châssis sans les faire poser sur des cales-pieds (je suis motard alors "I’m chocked")
+* la béquille qui permettrait à Monsieur Furno de faire du saut à la perche
 
 Les "+" :  
-**–** le résultat final est très beau et ressemble à un vrai "custom".  
-**–** la moto est bien habillée et le vide intersidéral du cadre, oui je sais je me répète, est bien caché derrière les pièces de carénage, qui par ailleurs, ont été fort bien choisies.  
-**–** les deux lances billes sont très bien intégrés et surtout ils ne gênent pas les mouvements de la roue avant, malgré leur position très en avant.  
-**–** en déplaçant vers l’avant le corps de Mr Furno vous pourrez installer un deuxième Hero juste derrière. Ça n’a pas de rapport direct avec la conception du set mais c’est quand même un plus.
+
+* le résultat final est très beau et ressemble à un vrai "custom".
+* la moto est bien habillée et le vide intersidéral du cadre, oui je sais je me répète, est bien caché derrière les pièces de carénage, qui par ailleurs, ont été fort bien choisies.
+* les deux lances billes sont très bien intégrés et surtout ils ne gênent pas les mouvements de la roue avant, malgré leur position très en avant.
+* en déplaçant vers l’avant le corps de Mr Furno vous pourrez installer un deuxième Hero juste derrière. Ça n’a pas de rapport direct avec la conception du set mais c’est quand même un plus.
 
 Donc finalement ?  
 Et bien je le conseille ce set 7158.  

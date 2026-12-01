@@ -17,23 +17,25 @@ CR de la réunion du CA du 06 avril 2020
 _Début de séance : 20h40_
 
 _Présents (8) :_  
-**–** Erik Amzallag  
-**–** Pierre Charles  
-**–** Xavier Claudel  
-**–** Sébastien Hamon  
-**–** Philippe Label  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Pierre Charles
+* Xavier Claudel
+* Sébastien Hamon
+* Philippe Label
+* Pierre Laurenge
+* Richard Lemeiter
+* Xavier Viallefont
 
 _Ordre du jour :_  
-**–** Expositions  
-**–** Briqu’Expo  
-**–** Groupes de travail (expositions, réseaux sociaux)  
-**–** Composition du CA (réponse aux 5 adhérents qui ont fait des propositions)  
-**–** Réponses aux différents mails en attente  
-**–** Comités Régionaux  
-**–** Questions diverses
+
+* Expositions
+* Briqu’Expo
+* Groupes de travail (expositions, réseaux sociaux)
+* Composition du CA (réponse aux 5 adhérents qui ont fait des propositions)
+* Réponses aux différents mails en attente
+* Comités Régionaux
+* Questions diverses
 
 ## Expositions
 

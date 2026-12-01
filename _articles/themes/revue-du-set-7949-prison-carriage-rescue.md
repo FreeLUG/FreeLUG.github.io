@@ -13,11 +13,12 @@ source_url: "https://www.freelug.org/spip.php?article1354"
 Voici la revue du set 7949 mettant en scène un chevalier devant sauver l’un de ses camarades retenu prisonnier !
 
 Fiche technique :  
-**–** Thème : Castle  
-**–** Sous-thème : Kingdoms  
-**–** Année : 2010  
-**–** Pièces : 50  
-**–** Minifigs : 3
+
+* Thème : Castle
+* Sous-thème : Kingdoms
+* Année : 2010
+* Pièces : 50
+* Minifigs : 3
 
 ## La boîte
 

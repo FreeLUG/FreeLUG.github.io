@@ -19,10 +19,11 @@ le tracto-pelle (réf 7630) et le camion benne (ref 7631).
 ![](/media/archive/2009/8652c0c9daf52933156da841.webp)
 
 _Résumé :_  
-**–** Nombre de pièces : 109  
-**–** Prix : 15 euros environ  
-**–** Année : 2009  
-**–** Gamme : City construction
+
+* Nombre de pièces : 109
+* Prix : 15 euros environ
+* Année : 2009
+* Gamme : City construction
 
 Après ouverture de la boîte (set 7630) du tracto-pelle, je trouve 2 sachets, une notice, 3 pièces en vrac, et une plaque d’autocollants.
 
@@ -54,10 +55,11 @@ J’ai l’ancien modèle (set [6658](http://www.brickset.com/detail/?Set=6658-1
 Bon, passons au camion benne (set 7631) ! _tiens les chiffres se suivent !_, il aurait pu faire un lot de deux pour l’ensemble.
 
 _Résumé :_  
-**–** Nombre de pièces : 189  
-**–** Prix : 15 euros environ  
-**–** Année : 2009  
-**–** Gamme : City construction
+
+* Nombre de pièces : 189
+* Prix : 15 euros environ
+* Année : 2009
+* Gamme : City construction
 
 Je trouve deux sachets avec la même méthode de montage (sachets numérotés) la notice et une plaque d’autocollants.
 

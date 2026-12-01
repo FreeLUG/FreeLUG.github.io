@@ -17,46 +17,49 @@ CR de la réunion du CA du 01 Novembre 2017
 _Début de séance : 20h45_
 
 _Présents (8) :_  
-**–** Erik Amzallag  
-**–** Pierre Charles  
-**–** Antoine Clément-Larosière  
-**–** Daniela Drost  
-**–** Sébastien Hamon  
-**–** Philippe Label  
-**–** Pierre Laurenge  
-**–** Jérôme Teissier
+
+* Erik Amzallag
+* Pierre Charles
+* Antoine Clément-Larosière
+* Daniela Drost
+* Sébastien Hamon
+* Philippe Label
+* Pierre Laurenge
+* Jérôme Teissier
 
 _Excusés (1) :_  
-**–** Yannick Vignat  
-**–** Richard Lemeiter
+
+* Yannick Vignat
+* Richard Lemeiter
 
 _Absents (2) :_  
-**–** Xavier Viallefont  
-**–** Pierrick Francou
+
+* Xavier Viallefont
+* Pierrick Francou
 
 _Ordre du jour :_
 
-**–** Expositions  
-**–** Point BE
+* Expositions
+* Point BE
 
 -   BC Villeurbanne
 -   BE Toulouse
 -   BE RA
 -   BE Veneux
 
-**–** Comités Régionaux
+* Comités Régionaux
 
 -   Nord
 -   Massif Central
 -   VoldeCor
 -   Occitanie
 
-**–** Mise à jour du site web  
-**–** Point Bulk  
-**–** Commande Minifig Ninjago Movie  
-**–** Commande de badges gravés  
-**–** Commande de vêtements  
-**–** Point Adhérent
+* Mise à jour du site web
+* Point Bulk
+* Commande Minifig Ninjago Movie
+* Commande de badges gravés
+* Commande de vêtements
+* Point Adhérent
 
 ## Expositions
 

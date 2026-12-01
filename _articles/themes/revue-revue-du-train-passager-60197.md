@@ -14,12 +14,12 @@ source_url: "https://www.freelug.org/spip.php?article2899"
 
 Profitant d’une offre réservée aux exposants de Fana’briques dans le magasin KingJouet de l’exposition, j’ai fait l’acquisition du nouveau train passager, et uniquement lui. Il faut dire qu’avec une disponibilité avant l’heure, ils sont vite partis...
 
-**–** Référence : 60197  
-**–** Nom : Le train de passagers télécommandé  
-**–** Année : 2018  
-**–** Nombre de pièces : 677  
-**–** Prix : 139,99€  
-**–** Fonctionne à piles (10 piles AAA 1,5V)
+* Référence : 60197
+* Nom : Le train de passagers télécommandé
+* Année : 2018
+* Nombre de pièces : 677
+* Prix : 139,99€
+* Fonctionne à piles (10 piles AAA 1,5V)
 
 ## La boite
 

@@ -45,10 +45,11 @@ Admirez cette microfig avec le logo space-classic !
 **Une nouvelle Fig space-classic débarque sur notre planète !**
 
 A son tour de jeu, on lance le dé et selon les couleurs obtenues (parfois une même face du dé possède plusieurs couleurs), on peut faire les actions suivantes :  
-**–** blanc : construction d’un mur (il y a certaines règles de construction à respecter, comme toujours placer un mur de tel sorte qu’il soit relié à une des tours de base, mais je vous passe les détails)  
-**–** vert ou orange : construction d’un élément coloré de la base (il y a trois types différents d’élément coloré : les sas, les antennes et les dômes)  
-**–** jaune : déplacement d’un astronaute et/ou robot de 4 tenons (pouvant être séparés entre plusieurs pions)  
-**–** gris : déplacement des OVNI (qui sont des bloqueurs de robots et empêchent la construction de murs).
+
+* blanc : construction d’un mur (il y a certaines règles de construction à respecter, comme toujours placer un mur de tel sorte qu’il soit relié à une des tours de base, mais je vous passe les détails)
+* vert ou orange : construction d’un élément coloré de la base (il y a trois types différents d’élément coloré : les sas, les antennes et les dômes)
+* jaune : déplacement d’un astronaute et/ou robot de 4 tenons (pouvant être séparés entre plusieurs pions)
+* gris : déplacement des OVNI (qui sont des bloqueurs de robots et empêchent la construction de murs).
 
 ![](/media/archive/2009/e4973979925a6e97941432e5.webp)
 

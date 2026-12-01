@@ -28,8 +28,9 @@ Ces façades seront intégrées dans une présentation plus large avec l’arc d
 La construction est totalement libre : il n’est pas nécessaire de reproduire un bâtiment réel des Champs Elysées.
 
 Mais toutefois nous distinguerons deux catégories primées [^1] par le vote ’du public’ :  
-**–** catégorie reproduction bâtiment existant (photos preuve à l’appui)  
-**–** catégorie bâtiment imaginaire
+
+* catégorie reproduction bâtiment existant (photos preuve à l’appui)
+* catégorie bâtiment imaginaire
 
 ![](/media/archive/2013/b70a2e9cb516dd12321bf042.webp)
 

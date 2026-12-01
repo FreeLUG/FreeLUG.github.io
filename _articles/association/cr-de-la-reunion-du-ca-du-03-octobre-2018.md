@@ -17,34 +17,35 @@ CR de la réunion du CA du 03 Octobre 2018
 _Début de séance : 20h45_
 
 _Présents (09) :_  
-**–** Erik Amzallag  
-**–** Pierre Charles  
-**–** Sébastien Hamon  
-**–** Richard Lemeiter  
-**–** Philippe Label  
-**–** Pierrick Francou  
-**–** Pierre Laurenge  
-**–** Alexis Philippot  
-**–** Xavier Claudel
+
+* Erik Amzallag
+* Pierre Charles
+* Sébastien Hamon
+* Richard Lemeiter
+* Philippe Label
+* Pierrick Francou
+* Pierre Laurenge
+* Alexis Philippot
+* Xavier Claudel
 
 _Excusés (3) :_
 
-**–** Xavier Viallefont  
-**–** Jérôme Teissier  
-**–** Philippe Zytka
+* Xavier Viallefont
+* Jérôme Teissier
+* Philippe Zytka
 
 _Absents (0) :_
 
 _Ordre du jour :_
 
-**–** Expositions  
-**–** Point BE  
-**–** Point Bulk  
-**–** Concours  
-**–** Date Assemblée Générale 2019  
-**–** Point vêtements avec le nouveau logo  
-**–** Goodies 2019  
-**–** Point adhérents
+* Expositions
+* Point BE
+* Point Bulk
+* Concours
+* Date Assemblée Générale 2019
+* Point vêtements avec le nouveau logo
+* Goodies 2019
+* Point adhérents
 
 ## Expositions
 
@@ -64,11 +65,11 @@ Alexis nous demande s’il peut utiliser tous les moyens de communication FreeLU
 
 ## Point Brick Events
 
-**–** Les organisateurs de la Briqu’Expo Wavrin se sont mis d’accord pour une période. Ce sera en novembre 2019. Reste à choisir une date, mais ce choix-là permet d’avancer sur le reste.
+* Les organisateurs de la Briqu’Expo Wavrin se sont mis d’accord pour une période. Ce sera en novembre 2019. Reste à choisir une date, mais ce choix-là permet d’avancer sur le reste.
 
-**–** La Briqu’Expo Occitanie est en préparation. Les organisateurs travaillent sur le projet, en relation avec les membres du CA.
+* La Briqu’Expo Occitanie est en préparation. Les organisateurs travaillent sur le projet, en relation avec les membres du CA.
 
-**–** Les trésoriers étudient le bilan de la Briqu’Expo Veneux envoyé par Daniela. Nous notons une légère baisse de fréquentation. Mais cela n’aura pas d’incidence sur le résultat financier du fait de la légère hausse des tarifs d’entrée.
+* Les trésoriers étudient le bilan de la Briqu’Expo Veneux envoyé par Daniela. Nous notons une légère baisse de fréquentation. Mais cela n’aura pas d’incidence sur le résultat financier du fait de la légère hausse des tarifs d’entrée.
 
 — Autre expo partenaire  
 Pour Orléans qui aura lieu à la fin du mois, nous avons bien reçu l’ensemble de la dotation de LEGO DK. Une rencontre est prévue avec les organisateurs pour préparer la distribution de la dotation aux exposants.

@@ -17,27 +17,28 @@ CR de la réunion du CA du 08 Janvier 2015
 _Début de séance : 20h45_
 
 _Présents (10) :_  
-**–** Erik Amzallag  
-**–** Pierre Charles  
-**–** Sébastien Hamon  
-**–** Philippe Label  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Jean-Claude Petit  
-**–** Jérôme Teissier  
-**–** Xavier Viallefont  
-**–** Lucie Vigreux
+
+* Erik Amzallag
+* Pierre Charles
+* Sébastien Hamon
+* Philippe Label
+* Pierre Laurenge
+* Richard Lemeiter
+* Jean-Claude Petit
+* Jérôme Teissier
+* Xavier Viallefont
+* Lucie Vigreux
 
 _Excusés (1) :_
 
-**–** Daniela Drost
+* Daniela Drost
 
 _Absents (0) :_
 
 _Ordre du jour :_
 
-**–** Expositions  
-**–** Points Briqu’Events
+* Expositions
+* Points Briqu’Events
 
 -   Mulsanne
 -   Veneux
@@ -45,12 +46,12 @@ _Ordre du jour :_
 -   Lille
 -   Point sur Brié pour BE ou pas.
 
-**–** La route des Olives, rencontre pour futures expositions LEGO dans l’ouest.  
-**–** Promotions sur la liste, accord.  
-**–** Point local de stockage.  
-**–** Sondage FAA.  
-**–** Point comptabilité.  
-**–** Préparation de l’Assemblée Générale
+* La route des Olives, rencontre pour futures expositions LEGO dans l’ouest.
+* Promotions sur la liste, accord.
+* Point local de stockage.
+* Sondage FAA.
+* Point comptabilité.
+* Préparation de l’Assemblée Générale
 
 ## Expositions
 

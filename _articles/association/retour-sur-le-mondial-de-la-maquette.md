@@ -40,16 +40,16 @@ Au passage, le mot d’ordre des organisateurs pour cette année, c’est "DU SP
 
 Afin que cette occasion puisse également nous servir de vitrine pour faire partager notre passion, j’ai eu l’idée d’organiser un concours pour inviter les autres clubs affiliés à la FFMF à se joindre à nous :
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Concours_Mondial.pdf "PDF - 2.1 Mio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/f208d086911e941230a06251.pdf "PDF - 2.1 Mio")
 
 **Réglement du concours FFMF Mondial 2006**
 
 Si voulez vous joindre à nous, merci de vous signaler avant le 31 Janvier 2006, afin que nous puissions boucler le plan de notre exposition, sachant que vous pouvez participer de plusieurs façons :
 
-**–** Etre exposant durant les 5 jours du salon.  
-**–** Réaliser tout ou partie d’un module, que vous confiez à un exposant.  
-**–** Réaliser un élément de décors ou du matériel roulant que vous confiez à un exposant, ou que vous nous apporter le jour de votre visite.  
-**–** Réaliser un module GBB.  
-**–** Venir en tant que simple visiteur et participer à l’animation et à la rencontre avec le public.
+* Etre exposant durant les 5 jours du salon.
+* Réaliser tout ou partie d’un module, que vous confiez à un exposant.
+* Réaliser un élément de décors ou du matériel roulant que vous confiez à un exposant, ou que vous nous apporter le jour de votre visite.
+* Réaliser un module GBB.
+* Venir en tant que simple visiteur et participer à l’animation et à la rencontre avec le public.
 
 N’hésitez pas à vous manifester rapidement, car la mi-avril c’est quasiment demain et nous bouclerons vraiment toutes les inscriptions à l’issue de notre prochaine Assemblée Générale.

@@ -39,20 +39,22 @@ Mon expérience a été malheureuse. Lors de l’exposition de Parigné-l’Evê
 Grâce aux photos que m’a envoyées JAC, j’ai pu construire ma version adapté d’un support solide. Il y a un fichier MLCad, mais je vous décris le montage, pour ceux qui n’aiment pas utiliser ce logiciel.
 
 Pour les deux pieds avant :  
-**–** 1 plaque de 2x2  
-**–** 2 briques Technic 1x12  
-**–** 2 plaques 1x4  
-**–** 2 pentes 45 1x2  
-**–** 2 briques 1x1
+
+* 1 plaque de 2x2
+* 2 briques Technic 1x12
+* 2 plaques 1x4
+* 2 pentes 45 1x2
+* 2 briques 1x1
 
 Emboiter les briques Technic en opposition et les briques de 1x1 pour remplir les coins sur la plaque 2x2  
 Placer les plaques 1x4 sous les briques Technic et les pentes dessus.
 
 Pour les deux pieds arrière :  
-**–** 1 brique 2x8  
-**–** 2 briques 2x6  
-**–** 2 briques 2x2  
-**–** 2 plaques 2x2.
+
+* 1 brique 2x8
+* 2 briques 2x6
+* 2 briques 2x2
+* 2 plaques 2x2.
 
 Faire un angle droit avec les briques 2x8 et 2x6, verrouiller l’angle avec une seconde rangée 2x6, finir l’angle droit par une brique 2x4, mettre les plaques 2x2 sous les briques 2x2 placées sous la première équerre.
 
@@ -75,10 +77,11 @@ Finir les pieds avant.
 **Etape 03**
 
 Renfort avec les briques Technic verticales :  
-**–** 4 briques Technic 1x16  
-**–** 6 briques Technic 1x2  
-**–** 10 pins long [6558](http://www.bricklink.com/catalogItem.asp?P=6558)  
-**–** 6 plaques 1x2.
+
+* 4 briques Technic 1x16
+* 6 briques Technic 1x2
+* 10 pins long [6558](http://www.bricklink.com/catalogItem.asp?P=6558)
+* 6 plaques 1x2.
 
 Sur les briques Technic 1x16 mettre un pin long et placer la brique Technic 1x2. A faire deux fois.
 
@@ -89,14 +92,16 @@ Sur les briques Technic 1x16 mettre un pin long et placer la brique Technic 1x2.
 Sur le bas de la brique Technic verticale placer 1 brique Technic 1x16, emboiter 2 plaques 1x2 et une brique Technic 1x2 et placer les deux pins long petit coté en bas sur les deux pieds. Sur le haut de la brique Technic 1x16, placer la brique Technic 1x2 avec le pin long. Mettre en place les deux briques Technic verticale 1x16 puis les deux colonnes avec les autres briques Technic .
 
 Mat central avec des briques en alternance :  
-**–** 9 briques 2x4  
-**–** 10 briques 2x2  
-**–** 2 plaques 2x4 à mettre en haut.
+
+* 9 briques 2x4
+* 10 briques 2x2
+* 2 plaques 2x4 à mettre en haut.
 
 Les briques forment des équerres. Les deux montants de briques Technic en alternant la position des briques 2x4 et 2x2 comme la technique du maçon !
 
 Fixations des montants en briques Technic en haut du mat central :  
-**–** 2 équerres [44728](http://www.bricklink.com/catalogItem.asp?P=44728)
+
+* 2 équerres [44728](http://www.bricklink.com/catalogItem.asp?P=44728)
 
 Emboiter les équerres en haut au dessus des plaques 2x4 la partie 4 tenons face aux briques Technic en prenant les briques Technic 1x16 et 1x2.
 
@@ -105,11 +110,13 @@ Emboiter les équerres en haut au dessus des plaques 2x4 la partie 4 tenons face
 **Etape 05**
 
 Pour égaliser le sommet du mat :  
-**–** 2 plaques 1x2.
+
+* 2 plaques 1x2.
 
 Pour fignoler le sommet :  
-**–** 3 pentes 45 1x2 à mettre sur les équerres et l’arrière, - 1 brique 1x2 pour boucher le trou central,  
-**–** 2 briques 2x2 pour finaliser le haut.
+
+* 3 pentes 45 1x2 à mettre sur les équerres et l’arrière, - 1 brique 1x2 pour boucher le trou central,
+* 2 briques 2x2 pour finaliser le haut.
 
 Présentoir fini :
 
@@ -133,6 +140,6 @@ Ici, le présentoir construit par JAC.
 
 Ci-dessous la notice de construction avec MLCad.
 
-[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/Notice-5.zip "Zip - 11.6 kio")
+[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](/media/archive/documents/a740ca15cfe475cf9c4bb6e3.zip "Zip - 11.6 kio")
 
 **Notice**

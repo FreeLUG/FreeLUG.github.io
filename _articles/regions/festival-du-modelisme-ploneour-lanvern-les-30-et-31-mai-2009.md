@@ -17,5 +17,6 @@ Jean-Marc et Ronan exposeront leur créations LEGO au Festival du Modélisme de 
 Ce festival se déroulera dans la halle Raphalen sur 3200m² couvert et présentera une grande diversité de modèles : bateaux, vapeur vive, avions, hélicoptères, trains, voitures, camions, saynètes, dioramas, cirques, matériels agricoles, etc.
 
 Horaires d’ouverture :  
-**–** samedi : 10h00 - 19h30  
-**–** dimanche : 10h00 - 18h00
+
+* samedi : 10h00 - 19h30
+* dimanche : 10h00 - 18h00

@@ -20,16 +20,17 @@ C’est le 15ème Festival d’Automne de la Miniature et les 20 ans d’ADIMin,
 Nous disposons d’un grand espace permettant beaucoup de possibilités (environ 38m x 2m de surface de tables xBaB permettant toutes les fantaisies ou de tables traditionnelles).
 
 **Informations générales :**  
-**–** Organisateur : ADIMin - FreeLUG + BaB  
-**–** Thème : Multithème sans restriction ; trois axes de bases : un/deux réseau train/ville, une LGV, autres modèles (ville, technique, SW, etc...)  
-**–** Horaires public :
+
+* Organisateur : ADIMin - FreeLUG + BaB
+* Thème : Multithème sans restriction ; trois axes de bases : un/deux réseau train/ville, une LGV, autres modèles (ville, technique, SW, etc...)
+* Horaires public :
 
 -   Samedi : 10h-18h
 -   Dimanche : 10h-18h
 
-**–** Parking : grand parking gratuit  
-**–** Bourse d’échange le dimanche matin à partir de 10h  
-**–** Entrée : 4 euros, gratuit pour les -12 ans accompagnés
+* Parking : grand parking gratuit
+* Bourse d’échange le dimanche matin à partir de 10h
+* Entrée : 4 euros, gratuit pour les -12 ans accompagnés
 
 [![](/media/archive/2009/e69c1ca9269e1f5e2a81bf76.webp)](/media/archive/2009/original-1f1859b2667f3197460ba686.webp)
 

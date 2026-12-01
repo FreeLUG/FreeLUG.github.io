@@ -45,8 +45,9 @@ Merci à Mme MENUSIER et à M. ABARNOU d’avoir pensé à nous pour les assis
 ## Le point de vue de Jean-Marc
 
 Avec l’aide de notre ami Didier (qdm) qui a supervisé les relations avec la SNCF (Rennes, et Lorient), la section Bretonne de FreeLUG a animé deux secteurs différents :  
-**–** Un réseau ferroviaire avec deux circuits sur 6.40 m2 à l’intérieur de la gare (Ronan, Marine et moi-même) (voir photos).  
-**–** Didier et ses briques en vrac, sous son barnum de 40m2 pour l’animation avec les enfants.
+
+* Un réseau ferroviaire avec deux circuits sur 6.40 m2 à l’intérieur de la gare (Ronan, Marine et moi-même) (voir photos).
+* Didier et ses briques en vrac, sous son barnum de 40m2 pour l’animation avec les enfants.
 
 ![](/media/archive/2007/9813fdfa6e0edca4e06a1c7c.webp)
 

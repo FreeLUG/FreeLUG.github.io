@@ -58,11 +58,12 @@ Lorsqu’ils lancent le dé, s’il reste une place libre sur la face du dé qui
 **Trois tiles blanche sur la même face !**
 
 Le dé possède aussi deux tiles 1x2 orange qui servent à déplacer les blocs de lave (les briques coniques 1x1 orange transparent) pour bloquer la progression des adversaires. L’ordre des actions est le suivant :  
-**–** le joueur dont c’est le tour lance le dé  
-**–** s’il y a une tile orange, il déplace un bloc de lave  
-**–** s’il reste de la place sur la face, il ajoute une tile de sa couleur  
-**–** ensuite il peut déplacer son pion s’il y a des tiles de sa couleur sur la face du dé  
-**–** les joueurs suivants dans le sens horaire peuvent aussi déplacer leur pions s’ils ont des tiles de leur couleur sur la face du dé (tous les joueurs sont concernés par le résultat du dé, et pas seulement celui qui a lancé le dé).
+
+* le joueur dont c’est le tour lance le dé
+* s’il y a une tile orange, il déplace un bloc de lave
+* s’il reste de la place sur la face, il ajoute une tile de sa couleur
+* ensuite il peut déplacer son pion s’il y a des tiles de sa couleur sur la face du dé
+* les joueurs suivants dans le sens horaire peuvent aussi déplacer leur pions s’ils ont des tiles de leur couleur sur la face du dé (tous les joueurs sont concernés par le résultat du dé, et pas seulement celui qui a lancé le dé).
 
 On peut déplacer son pion d’un tenon ou d’un niveau pour chaque tile visible sur la face du dé. Les pions sont bloqués par les blocs de lave et les autres pions. Pour gagner il faut grimper en haut du volcan et ensuite d’obtenir une tile orange au lancé de dé.
 

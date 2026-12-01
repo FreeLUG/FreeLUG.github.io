@@ -24,13 +24,14 @@ Celui de jouer avec des LEGO bien sûr, mais également celui de jouer aux petit
 Mais passons à la description du Set.
 
 Tout d’abords la fiche signalétique  
-**–** référence du set : 8211  
-**–** nom : Brick Street Getaway/L’attaque de la banque  
-**–** année : 2010  
-**–** nombre de pièces : 553  
-**–** prix (indicatif) : 49,90 €  
-**–** age : 7-12  
-**–** gamme : LEGO / Racers / Tiny Turbos
+
+* référence du set : 8211
+* nom : Brick Street Getaway/L’attaque de la banque
+* année : 2010
+* nombre de pièces : 553
+* prix (indicatif) : 49,90 €
+* age : 7-12
+* gamme : LEGO / Racers / Tiny Turbos
 
 ## La boîte
 

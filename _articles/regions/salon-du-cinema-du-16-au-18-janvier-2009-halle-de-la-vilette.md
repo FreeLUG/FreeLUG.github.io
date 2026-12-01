@@ -19,8 +19,9 @@ Deux décors seront à disposition, la planète Hoth de l’univers StarWars et 
 Fans du cinéma et de la petite brique, conciliez les deux et venez nous rencontrer !
 
 _Lieu, horaires et tarifs :_  
-**–** vendredi 16, samedi 17 et dimanche 18 janvier 2009, de 9h30 à 19h  
-**–** Grande Halle de la Villette. 211, avenue Jean Jaurès 75019 Paris
+
+* vendredi 16, samedi 17 et dimanche 18 janvier 2009, de 9h30 à 19h
+* Grande Halle de la Villette. 211, avenue Jean Jaurès 75019 Paris
 
 -   Moins de 6 ans : gratuit
 -   Enfants : 6-11 ans : 6€

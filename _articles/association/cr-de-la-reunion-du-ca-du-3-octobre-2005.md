@@ -14,27 +14,29 @@ CR de la réunion du CA du 3 Octobre 2005
 
 _Ordre du jour_
 
-**–** point sur le bulk  
-**–** participation au Mondial de la Maquette 2006  
-**–** accord pour la participation à une exposition maquettes et trains à Lipsheim les 18 et 19 mars 2006  
-**–** accord pour participation exposition AFMC 11 et 12 novembre 2006 à Orléans  
-**–** renouvellement d’au moins 6 cotisations individuelles à la FFMF
+* point sur le bulk
+* participation au Mondial de la Maquette 2006
+* accord pour la participation à une exposition maquettes et trains à Lipsheim les 18 et 19 mars 2006
+* accord pour participation exposition AFMC 11 et 12 novembre 2006 à Orléans
+* renouvellement d’au moins 6 cotisations individuelles à la FFMF
 
 _Présents (6)_  
-**–** Erik Amzallag  
-**–** Emmanuel Bonnard  
-**–** Pascal Brugier  
-**–** Gael Frazier  
-**–** Philippe Label  
-**–** Marc Schickelé
+
+* Erik Amzallag
+* Emmanuel Bonnard
+* Pascal Brugier
+* Gael Frazier
+* Philippe Label
+* Marc Schickelé
 
 _Excusés (6)_  
-**–** Nicolas Huyard  
-**–** Yann Laurent  
-**–** Jean Louis Bergamo  
-**–** Loys Bailly  
-**–** Didier Malon  
-**–** Pascal Bréard
+
+* Nicolas Huyard
+* Yann Laurent
+* Jean Louis Bergamo
+* Loys Bailly
+* Didier Malon
+* Pascal Bréard
 
 _Début de la séance : 20h15_
 

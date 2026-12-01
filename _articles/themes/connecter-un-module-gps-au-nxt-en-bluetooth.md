@@ -25,7 +25,7 @@ Un récepteur GPS envoie les données de localisation via Bluetooth, par un prot
 -   Parce que certains utilisateurs de NXT n’ont pas peur de salir leurs robots, et de les emmener "outdoor", pour des challenges de type darpa ["grand challenge", traversée du désert de point GPS en point GPS, de 2004](http://www.darpa.mil/grandchallenge04/index.htm), ou comme le [Green Monster de Steve Hassenplug](http://www.teamhassenplug.org/robots/GreenMonster/) ou même de les mouiller, cf le [bateau des boulettes](http://www.convict.lu/htm/rob/GPS.htm).
 -   Parce que d’autres expérimentateurs ont tenté d’autres approches, en connectant un module GPS délivrant un signal série RS232 à un micro-contrôleur chargé de convertir le flux en I2C pour le NXT, comme Martijn ten Bhömer, qui a écrit un rapport lors du cours [**LEGO beyond toys**](http://www.bartneck.de/2008/03/09/lego-beyond-toys/).
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/project_GPS.pdf "PDF - 2.4 Mio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/600fe385d4dba664aa6f0cfc.pdf "PDF - 2.4 Mio")
 
 **Projet GPS I2C**
 
@@ -44,7 +44,7 @@ Pour pouvoir connecter un récepteur GPS Bluetooth avec le NXT, il faut :
 
 -   Il vous faut aussi un récepteur Bluetooth compatible NMEA 1.2, Bluetooth 2.0 et capable de dialoguer à 4800 bauds [^1].
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/NMEAdescription.pdf "PDF - 59 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/c4fcafd218ea5b8494f6d910.pdf "PDF - 59 kio")
 
 **Norme NMEA**
 
@@ -52,7 +52,7 @@ Pour pouvoir connecter un récepteur GPS Bluetooth avec le NXT, il faut :
 
 Celui que j’utilise est le Holux M-1000, dont voici les caractéristiques :
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/6154048.pdf "PDF - 225.9 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/a5c55b9d2127b7ffe597c03d.pdf "PDF - 225.9 kio")
 
 **Holux M-1000**
 
@@ -111,7 +111,7 @@ Or toutes les informations pertinentes ne sont pas contenues dans la trame GGA (
 
 Le code source :
 
-[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/gps_library_v0.3.nxc.zip "Zip - 4.7 kio")
+[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](/media/archive/documents/42fbeb8b05b012d832fe10d1.zip "Zip - 4.7 kio")
 
 **code source**
 

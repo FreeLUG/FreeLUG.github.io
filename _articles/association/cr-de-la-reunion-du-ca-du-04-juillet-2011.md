@@ -17,24 +17,27 @@ CR de la réunion du CA du 04 juillet 2011
 _Début de séance : 20h10_
 
 _Présents (10) :_  
-**–** Erik Amzallag  
-**–** Emmanuel Bonnard  
-**–** Pierre Charles  
-**–** Pierrick Dauny  
-**–** Daniela Drost  
-**–** Jérémy Roblin  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Laurent Thevenard  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Emmanuel Bonnard
+* Pierre Charles
+* Pierrick Dauny
+* Daniela Drost
+* Jérémy Roblin
+* Pierre Laurenge
+* Richard Lemeiter
+* Laurent Thevenard
+* Xavier Viallefont
 
 _Excusés (1) :_  
-**–** Jérôme Teissier
+
+* Jérôme Teissier
 
 _Ordre du jour :_
 
 -   Expositions et évènements  
-    **–** Listes des expos à valider et/ou validées par Laurent
+
+    * Listes des expos à valider et/ou validées par Laurent
 
 -   Briques gravées Expo LVDB 2011
 -   REF
@@ -53,9 +56,10 @@ _Ordre du jour :_
 -   Mise à jour de la liste des adhérents
 
 -   Sujets en réflexion sur la liste :  
-    **–** Membres d’honneur  
-    **–** Chartes Partenariats  
-    **–** Charte Briqu’Expo
+
+    * Membres d’honneur
+    * Chartes Partenariats
+    * Charte Briqu’Expo
 
 ## Expositions et évènements
 
@@ -71,11 +75,12 @@ FreeLUG ne peut pas prendre à sa charge l’achat de briques gravées pour tout
 Daniela fait une demande de lots à LEGO (par l’intermédiaire du représentant Europe pour les Afols Jan Beyer) pour les différents concours de la REF ainsi que pour une tombola.
 
 -   Plusieurs activités sont prévues pour cette année :  
-    **–** Concours Les châteaux de la Loire  
-    **–** La descente infernale sableuse  
-    **–** Atelier SNOT  
-    **–** Atelier BlueBrick  
-    **–** Présentation des rails ME Models
+
+    * Concours Les châteaux de la Loire
+    * La descente infernale sableuse
+    * Atelier SNOT
+    * Atelier BlueBrick
+    * Présentation des rails ME Models
 
 ## AG et Briqu’Expo Veneux 2012
 
@@ -134,9 +139,10 @@ Erik se charge de contacter par mail les personnes qui ont pris leur cotisation 
 ## Sujets en réflexion sur la liste :
 
 Trois sujets restent en discussions sur la liste CA :  
-**–** Membres d’honneur  
-**–** Chartes Partenariats  
-**–** Charte Briqu’Expo
+
+* Membres d’honneur
+* Chartes Partenariats
+* Charte Briqu’Expo
 
 _Fin de séance : 22h00_
 

@@ -20,7 +20,8 @@ Pour cette année, beaucoup de chose vous attendent. Je n’ai pas encore toutes
 L’entrée à l’espace Chambon est gratuit. Vous pourrez même rencontrer des fans déguisés en ville.
 
 Les horaires d’ouverture :  
-**–** samedi 30 avril : 13 h - 19 h  
-**–** dimanche 1er mai : 10 h - 18 h
+
+* samedi 30 avril : 13 h - 19 h
+* dimanche 1er mai : 10 h - 18 h
 
 Cette année nous avons de la place pour exposer. Pour vous inscrire si vous êtes intéressé, rendez-vous sur la page [wiki](http://wiki.freelug.org/tiki-index.php?page=13e+G%C3%A9n%C3%A9ration+SW+%C3%A0+Cusset).

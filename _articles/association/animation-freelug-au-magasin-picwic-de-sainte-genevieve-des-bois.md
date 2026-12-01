@@ -49,25 +49,25 @@ Un bloc tunnel, réalisé en styrodur (polystyrène destiné à l’isolation) s
 
 **Taxi Anglais**
 
-**–** Fabien (gunter) nous a confié sa maison de l’allée des Troènes avec une petite amélioration au niveau du toit.
+* Fabien (gunter) nous a confié sa maison de l’allée des Troènes avec une petite amélioration au niveau du toit.
 
 ![](/media/archive/2004/3b01bea70532b878a55f008e.webp)
 
 **Maison Fabien**
 
-**–** Gilles a ajouté un barbecue (sa signature personnelle...) sur la maison Velux et a apporté un petit set médiéval historique.
+* Gilles a ajouté un barbecue (sa signature personnelle...) sur la maison Velux et a apporté un petit set médiéval historique.
 
 ![](/media/archive/2004/8260ce354a3857c8f4ccd366.webp)
 
 **Gmi\_barbecue**
 
-**–** Denis m’a confié une partie de son stock de BURP et LURP (voir le [glossaire de dicky](/articles/liste-d-acronymes/)), ainsi qu’un petit château acheté en brocante le dimanche matin.
+* Denis m’a confié une partie de son stock de BURP et LURP (voir le [glossaire de dicky](/articles/liste-d-acronymes/)), ainsi qu’un petit château acheté en brocante le dimanche matin.
 
 ![](/media/archive/2004/4ff71374d42be716a15e4290.webp)
 
 **Chateau de Poudlard**
 
-**–** Et pour bien faire le lien entre l’univers médiéval et les films d’Harry Potter, Raphaël avait une astuce toute trouvée. Silence on tourne !
+* Et pour bien faire le lien entre l’univers médiéval et les films d’Harry Potter, Raphaël avait une astuce toute trouvée. Silence on tourne !
 
 ![](/media/archive/2004/57552ea4634f194bcabba7ac.webp)
 
@@ -90,12 +90,13 @@ Histoire de faire un petit clin d’œil à nos pionniers Rhônes-Alpiens, qui a
 Dès le premier jour notre animation a connu un franc succès tant auprès des clients que vis à vis du personnel du magasin. Comme lors des différentes expositions, le fait d’avoir des éléments mobiles comme le train, attire l’oeil et les visiteurs de tous ages se sont vite massés autour de nos barrières.
 
 Passé la surprise de voir l’étendue de ce que l’on pouvait faire en briques LEGO®, les questions fusaient...  
-**–** Combien a-t’il fallu de temps pour monter tout ça ?  
-**–** Je ne savais pas que LEGO faisait du train, où peut-on trouver certains modèles ?  
-**–** Il doit y en avoir pour des sous, là, sur la table ?  
-**–** Est-ce vous aussi qui faîtes les sculptures ?  
-**–** Combien de briques y a t’il dans le serpent ?  
-**–** Excusez-moi Monsieur, où peut-on trouver les cartes Pokémon...
+
+* Combien a-t’il fallu de temps pour monter tout ça ?
+* Je ne savais pas que LEGO faisait du train, où peut-on trouver certains modèles ?
+* Il doit y en avoir pour des sous, là, sur la table ?
+* Est-ce vous aussi qui faîtes les sculptures ?
+* Combien de briques y a t’il dans le serpent ?
+* Excusez-moi Monsieur, où peut-on trouver les cartes Pokémon...
 
 ![](/media/archive/2004/de3390a9fcf12d3bf37d1fbe.webp)
 
@@ -117,30 +118,30 @@ Cette animation nous a également permis de faire découvrir quelques-unes de no
 
 Je remercie Marc, Didier, Erik et Loys pour leur contribution et j’invite tous les FreeLUGien(ne)s qui montent des expositions à récupérer les plaquettes ci-dessous pour mettre en valeur le savoir-faire de nos membres.
 
-**–** Dauphin de Marc.
+* Dauphin de Marc.
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Presentation_Dauphin_as365.pdf "PDF - 192.4 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/1c305ee53bef79b426d589e4.pdf "PDF - 192.4 kio")
 
 **Présentation Dauphin**
 
   
-**–** Création de Notices par Dicky.
+* Création de Notices par Dicky.
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Presentation_Creation_Notice.pdf "PDF - 76.2 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/41182fe39e8b870c7460a5a0.pdf "PDF - 76.2 kio")
 
 **Présentation Notices**
 
   
-**–** Cde Tonquédec par Erik.
+* Cde Tonquédec par Erik.
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Presentation_Tonquedec.pdf "PDF - 121.7 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/71c616029388a7bd84769596.pdf "PDF - 121.7 kio")
 
 **Présentation Tonquédec**
 
   
-**–** Modules Minifig par Loys.
+* Modules Minifig par Loys.
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Presentation_Module_Minifig.pdf "PDF - 114 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/59a87b43fe29305fd5ec5d42.pdf "PDF - 114 kio")
 
 **Présentation Module Minifig**
 

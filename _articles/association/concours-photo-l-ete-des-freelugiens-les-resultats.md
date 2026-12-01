@@ -60,8 +60,9 @@ Une journée au frais pendant l’été où nous avons eu très chaud
 Les votes ont pris fin le 30 novembre 2020 et les [résultats de chacun sont consultables sur le forum](https://forum.freelug.org/viewtopic.php?f=8&t=807)
 
 Les heureux gagnants car ils sont 2 ex æquo sont :  
-**–** 4. Olivier C. qui remporte le set ref 60117 - City - Van & Caravan  
-**–** 3. Stéphane B. qui remporte le set 60150 - City - Pizza Van
+
+* 4. Olivier C. qui remporte le set ref 60117 - City - Van & Caravan
+* 3. Stéphane B. qui remporte le set 60150 - City - Pizza Van
 
 Félicitation à eux et merci à toutes et tous pour votre participation
 

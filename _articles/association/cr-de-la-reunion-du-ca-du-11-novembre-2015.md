@@ -17,32 +17,33 @@ CR de la réunion du CA du 11 Novembre 2015
 _Début de séance : 20h45_
 
 _Présents (9) :_  
-**–** Erik Amzallag  
-**–** Daniela Drost  
-**–** Sébastien Hamon  
-**–** Philippe Label  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Jérôme Teissier  
-**–** Xavier Viallefont  
-**–** Lucie Vigreux
+
+* Erik Amzallag
+* Daniela Drost
+* Sébastien Hamon
+* Philippe Label
+* Pierre Laurenge
+* Richard Lemeiter
+* Jérôme Teissier
+* Xavier Viallefont
+* Lucie Vigreux
 
 _Excusés (2) :_
 
-**–** Pierre Charles  
-**–** Yannick Vignat
+* Pierre Charles
+* Yannick Vignat
 
 _Ordre du jour :_
 
-**–** Expositions  
-**–** Points Briqu’Events  
-**–** Points exposition de Lyon  
-**–** BE en Auvergne  
-**–** Point exposition à Versailles  
-**–** Histoire en Briques  
-**–** REF dans le Sud pour 2016  
-**–** Point FAA  
-**–** Point comptabilité et adhésion
+* Expositions
+* Points Briqu’Events
+* Points exposition de Lyon
+* BE en Auvergne
+* Point exposition à Versailles
+* Histoire en Briques
+* REF dans le Sud pour 2016
+* Point FAA
+* Point comptabilité et adhésion
 
 ## Expositions
 
@@ -50,13 +51,13 @@ L’association FreeLUG a été invitée à participer à une animation jeux mul
 
 ## Points Briqu’Events
 
-**–** Briqu’Expo Diemoz et Veneux les Sablons, les bilans définitifs sont en préparation.
+* Briqu’Expo Diemoz et Veneux les Sablons, les bilans définitifs sont en préparation.
 
-**–** Briqu’Expo La Ville Du Bois, l’équipe en charge de l’organisation s’attelle aux derniers préparatifs.
+* Briqu’Expo La Ville Du Bois, l’équipe en charge de l’organisation s’attelle aux derniers préparatifs.
 
-**–** Briqu’Convention de Villeurbanne, les préparatifs sont en cours.
+* Briqu’Convention de Villeurbanne, les préparatifs sont en cours.
 
-**–** Briqu’Expo Lomme, Richard nous informe du projet de cette nouvelle BE. Elle aura lieu à Lomme (59) les 8 et 9 Octobre 2016 à la maison des enfants. Il fera parvenir aux membres du CA un dossier de présentation complet.
+* Briqu’Expo Lomme, Richard nous informe du projet de cette nouvelle BE. Elle aura lieu à Lomme (59) les 8 et 9 Octobre 2016 à la maison des enfants. Il fera parvenir aux membres du CA un dossier de présentation complet.
 
 ## Points exposition de Lyon
 
@@ -65,8 +66,10 @@ Le travail pour le projet avance. Cette exposition serai prévue pour 2017.
 ## BE en Auvergne
 
 Nous votons pour donner notre accord à ce que le projet présenté par Kris Heirman puisse être une BE :  
-**–** 8 votes OK ;  
-**–** 1 sans opinion.  
+
+* 8 votes OK ;
+* 1 sans opinion.
+
 La première Briqu’Expo en Auvergne est donc validée par les membres du Comité d’Administration.
 
 ## Point expo à Versailles

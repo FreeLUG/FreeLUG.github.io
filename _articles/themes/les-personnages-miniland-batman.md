@@ -70,6 +70,6 @@ Le personnage est pour le moins imposant. Au final la figurine mesure 35 plaques
 
 Au final, le personnage de Batman est composé de 65 pièces pour 34.9g. En attendant le prochain article qui vous proposera de construire Robin, vous pouvez télécharger ci-après la notice de Batman générée à l’aide des outils [LDraw](http://www.ldraw.org/) .
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/batman.pdf "PDF - 2.3 Mio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/317a32857a25affcf8d68ed2.pdf "PDF - 2.3 Mio")
 
 **Notice de montage Batman MINILAND**

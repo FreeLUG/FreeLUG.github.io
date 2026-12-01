@@ -14,35 +14,38 @@ CR de la réunion du CA du 7 Novembre 2005
 
 **Ordre du jour**
 
-**–** Compte rendu de la participation au LEGOWorld  
-**–** Compte rendu de l’exposition de Claix  
-**–** Point sur le bulk  
-**–** Point sur notre participation au salon de la maquette  
-**–** Préparation de l’Assemblée Générale (choix de dates, réservation de la salle)  
-**–** Point sur la réunion estivale  
-**–** Mise en place du suivi des banderoles et production de nouvelles banderoles  
-**–** Changement d’adresse du siège social  
-**–** Lancement du choix du logo de la carte de membre 2006  
-**–** Accord de participation à une exposition de modélisme à Revin en Octobre 2006  
-**–** Exposition de la nef des jouets à Soultz (68)
+* Compte rendu de la participation au LEGOWorld
+* Compte rendu de l’exposition de Claix
+* Point sur le bulk
+* Point sur notre participation au salon de la maquette
+* Préparation de l’Assemblée Générale (choix de dates, réservation de la salle)
+* Point sur la réunion estivale
+* Mise en place du suivi des banderoles et production de nouvelles banderoles
+* Changement d’adresse du siège social
+* Lancement du choix du logo de la carte de membre 2006
+* Accord de participation à une exposition de modélisme à Revin en Octobre 2006
+* Exposition de la nef des jouets à Soultz (68)
 
 _Présents (10)_  
-**–** Erik Amzallag  
-**–** Loys Bailly  
-**–** Jean-Louis Bergamo  
-**–** Emmanuel Bonnard  
-**–** Pascal Brugier  
-**–** Gael Frazier  
-**–** Philippe Label  
-**–** Yann Laurent  
-**–** Marc Schickelé  
-**–** Didier Malon
+
+* Erik Amzallag
+* Loys Bailly
+* Jean-Louis Bergamo
+* Emmanuel Bonnard
+* Pascal Brugier
+* Gael Frazier
+* Philippe Label
+* Yann Laurent
+* Marc Schickelé
+* Didier Malon
 
 _Excusé (1)_  
-**–** Nicolas Huyard
+
+* Nicolas Huyard
 
 _Absent (1)_  
-**–** Pascal Bréard
+
+* Pascal Bréard
 
 _Début de séance : 20h05_
 
@@ -67,9 +70,9 @@ Rien à signaler.
 
 Les dates retenues pour l’Assemblée Générale qui se tiendra comme tous les ans à Saint Michel Sur Orge sont les suivantes, par ordre de préférence :
 
-**–** 18 et 19 Février (Week end commun aux vacances des 3 zones)  
-**–** 25 et 26 Février  
-**–** 11 et 12 Février
+* 18 et 19 Février (Week end commun aux vacances des 3 zones)
+* 25 et 26 Février
+* 11 et 12 Février
 
 La date définitive sera fixée en fonction de la disponibilité de la salle. Pascal en est chargé.
 
@@ -81,11 +84,11 @@ Toutefois, un groupe de personnes regardent actuellement pour organiser la renco
 
 ## Mise en place du suivi des banderoles et production de nouvelles banderoles
 
-**–** Emmanuel propose d’offrir un polo au graphiste ayant retravaillé le logo FreeLUG et réalisé la minifig.
+* Emmanuel propose d’offrir un polo au graphiste ayant retravaillé le logo FreeLUG et réalisé la minifig.
 
 Pour : 9
 
-**–** Les banderoles et affiche existantes seront déplacées au gré des expositions. Une page wiki va être réalisée pour permettre la réservation des banderoles.
+* Les banderoles et affiche existantes seront déplacées au gré des expositions. Une page wiki va être réalisée pour permettre la réservation des banderoles.
 
 ## Changement d’adresse du siège social
 

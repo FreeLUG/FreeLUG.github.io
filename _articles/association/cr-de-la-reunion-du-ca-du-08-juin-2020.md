@@ -17,27 +17,29 @@ CR de la réunion du CA du 08 juin 2020
 _Début de séance : 20h40_
 
 _Présents (9) :_  
-**–** Erik Amzallag  
-**–** Emmanuel Bonnard  
-**–** Pierre Charles  
-**–** Xavier Claudel  
-**–** Sébastien Hamon  
-**–** Philippe Label  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Emmanuel Bonnard
+* Pierre Charles
+* Xavier Claudel
+* Sébastien Hamon
+* Philippe Label
+* Pierre Laurenge
+* Richard Lemeiter
+* Xavier Viallefont
 
 _Ordre du jour :_  
-**–** Groupes de travail  
-**–** Commande de badges  
-**–** Ambassadeur  
-**–** CR en attente  
-**–** Démissions en Rhône-Alpes  
-**–** Retour des adhérents sur l’inventaire du matériel  
-**–** Anticipation année 2021 / dépenses 2020  
-**–** Projet collaboratif  
-**–** Organisation GFC  
-**–** Expositions à valider
+
+* Groupes de travail
+* Commande de badges
+* Ambassadeur
+* CR en attente
+* Démissions en Rhône-Alpes
+* Retour des adhérents sur l’inventaire du matériel
+* Anticipation année 2021 / dépenses 2020
+* Projet collaboratif
+* Organisation GFC
+* Expositions à valider
 
 _Etant donné la faible activité en raison de la pandémie, le Conseil d’Administration ne s’est pas réuni au mois de mai._
 

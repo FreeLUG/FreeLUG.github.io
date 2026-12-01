@@ -81,11 +81,11 @@ Ces notices des sous-ensembles principaux de ma locomotive sont avant tout desti
 
 **Cabine et Nez**
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/CC_6500_Cabine.pdf "PDF - 515.1 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/4ea7d83005f6087ab824087e.pdf "PDF - 515.1 kio")
 
 **Notice CC 6500 RC - Cabine**
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/CC_6500_Nez.pdf "PDF - 776.9 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/a61596fa540c81f95d569a3c.pdf "PDF - 776.9 kio")
 
 **Notice CC 6500 RC - Nez**
 
@@ -109,17 +109,17 @@ _
 
 La caisse demeure d’une grande sobriété, le châssis RC excluant d’ailleurs toute fantaisie.
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/CC_6500_Caisse.pdf "PDF - 2.9 Mio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/08194e5903d79ad18208bc17.pdf "PDF - 2.9 Mio")
 
 **Notice CC 6500 RC - Caisse**
 
 **Bogie C**
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/CC_6500_Essieu_1.pdf "PDF - 261.6 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/6e847c7ec8052833d0c53a8f.pdf "PDF - 261.6 kio")
 
 **Notice CC 6500 RC - Essieu 1**
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/CC_6500_Bogie_B.pdf "PDF - 236.9 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/fe55203426cdff7fb3bcb977.pdf "PDF - 236.9 kio")
 
 **Notice CC 6500 RC - Bogie B**
 
@@ -129,27 +129,27 @@ La caisse demeure d’une grande sobriété, le châssis RC excluant d’ailleur
 
 La locomotive dispose de trois trappes d’accès par le toit, respectivement aux deux postes de conduite, et au boîtier électronique du châssis RC (connectique et sélecteur de canaux).
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/CC_6500_Toit.pdf "PDF - 900.8 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/5891124dbb9d4fe61805c6b0.pdf "PDF - 900.8 kio")
 
 **Notice CC 6500 RC - Toit**
 
 -   _Rajoutez un tube flexible creux noir d’une longueur de 160 mm sur le toit en le clipsant dans les pièces prévues à cet effet._
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/CC_6500_Trappe_1_toit.pdf "PDF - 69.6 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/314ed8ab4fb4feb023292a71.pdf "PDF - 69.6 kio")
 
 **Notice CC 6500 RC - Trappe de toit cabine 1**
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/CC_6500_Trappe_2_toit.pdf "PDF - 65.7 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/75c66de1853efbee06d1b102.pdf "PDF - 65.7 kio")
 
 **Notice CC 6500 RC - Trappe de toit cabine 2**
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/CC_6500_Trappe_centrale_toit.pdf "PDF - 238.2 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/b2a6af11384cbfeda6f56bd4.pdf "PDF - 238.2 kio")
 
 **Notice CC 6500 RC - Trappe de toit centrale**
 
 **Pantographe**
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/cc_6500_rc_pantographe.pdf "PDF - 306.2 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/71789216d3f1818be58d892b.pdf "PDF - 306.2 kio")
 
 **Notice CC 6500 RC - Pantographe**
 
@@ -161,7 +161,7 @@ La locomotive dispose de trois trappes d’accès par le toit, respectivement au
 
 **Portes**
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/CC_6500_Portes.pdf "PDF - 83.9 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/5dbe7027136d82a5069ab75f.pdf "PDF - 83.9 kio")
 
 **Notice CC 6500 RC - Portes**
 
@@ -201,11 +201,11 @@ _
 
 _Toutes utilisations commerciales, frauduleuses ou autrement préjudiciables faites à partir de tels documents vous exposent à des poursuites dont l’auteur de ces planchettes ou FreeLUG ne sauraient être tenus pour responsables !_
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Autocollants_CC_6524_RC_-_Papier_transparent.pdf "PDF - 145.2 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/f59dc9d75a25030956930692.pdf "PDF - 145.2 kio")
 
 **Autocollants CC 6524 RC - Papier adhésif transparent**
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Autocollants_CC_6524_RC_-_Papier_blanc.pdf "PDF - 144.9 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/4bb1f69b6e294d3e78a6245e.pdf "PDF - 144.9 kio")
 
 **Autocollants CC 6524 RC - Papier adhésif blanc**
 

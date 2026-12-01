@@ -17,26 +17,28 @@ CR de la réunion du CA du 19 mars 2011
 _Début de séance : 17h28_
 
 _Présents (11) :_  
-**–** Erik Amzallag  
-**–** Emmanuel Bonnard  
-**–** Pierre Charles  
-**–** Pierrick Dauny  
-**–** Daniela Drost  
-**–** Jérémy Roblin  
-**–** Richard Lemeiter  
-**–** Jérôme Teissier  
-**–** Laurent Thevenard  
-**–** Xavier Viallefont  
-**–** Pierre Laurenge
+
+* Erik Amzallag
+* Emmanuel Bonnard
+* Pierre Charles
+* Pierrick Dauny
+* Daniela Drost
+* Jérémy Roblin
+* Richard Lemeiter
+* Jérôme Teissier
+* Laurent Thevenard
+* Xavier Viallefont
+* Pierre Laurenge
 
 _Ordre du jour :_  
-**–** Bienvenue à Jérémy  
-**–** Election du bureau  
-**–** Attribution de fonctions  
-**–** Validation des expositions  
-**–** Formulaires pour les commandes  
-**–** Briques gravées « membre du CA »  
-**–** Comptabilité
+
+* Bienvenue à Jérémy
+* Election du bureau
+* Attribution de fonctions
+* Validation des expositions
+* Formulaires pour les commandes
+* Briques gravées « membre du CA »
+* Comptabilité
 
 ## Bienvenu à Jérémy
 
@@ -47,22 +49,24 @@ Le CA souhaite la bienvenu à Jérémy, nouveau membre fraichement élu durant l
 Le CA procède au renouvellement du bureau.
 
 A l’unanimité, le bureau reste inchangé :  
-**–** Président : Erik  
-**–** Vice président : Xavier  
-**–** Trésorier : Richard  
-**–** Vice trésorier : Pierrick  
-**–** Secrétaire : Pierre  
-**–** Secrétaire adjoint : Jérôme
+
+* Président : Erik
+* Vice président : Xavier
+* Trésorier : Richard
+* Vice trésorier : Pierrick
+* Secrétaire : Pierre
+* Secrétaire adjoint : Jérôme
 
 ## Attribution des fonctions
 
 Le CA procède à la désignation de fonctions :  
-**–** suivi des expositions : Laurent (suivi des annonces et des publications au calendrier et des résumés) ;  
-**–** suivi de l’inventaire : Pierrick ;  
-**–** assurance : Jérémy (actuellement, l’association est couverte par Crédit Mutuelle Assurance) ;  
-**–** commandes de goodies : Manu (Vêtements, Badges, etc.) ;  
-**–** commandes LEGO : Xavier et Pierre L.  
-**–** mails contact@freelug.org : Secrétaires, Présidents et Laurent (pour les expositions).
+
+* suivi des expositions : Laurent (suivi des annonces et des publications au calendrier et des résumés) ;
+* suivi de l’inventaire : Pierrick ;
+* assurance : Jérémy (actuellement, l’association est couverte par Crédit Mutuelle Assurance) ;
+* commandes de goodies : Manu (Vêtements, Badges, etc.) ;
+* commandes LEGO : Xavier et Pierre L.
+* mails contact@freelug.org : Secrétaires, Présidents et Laurent (pour les expositions).
 
 ## Validation des expositions
 

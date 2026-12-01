@@ -28,12 +28,13 @@ Didier Malon était descendu de Paris avec le coffre plein de belles choses que 
 a occasionner une agréable réaction du public.
 
 Ce sont les Moc (création perso) qui ont remporté le plus de succès. Il y avait :  
-**–** [La tour Smart](/media/archive/2003/gallery-f0f7ec3b5866b1843f7762a8.webp) initiés par une idée de Obi, et développés à 5 freeluguiens.  
-**–** [Le chateau/tunnel](/media/archive/2003/gallery-5e97fd5e2d86a4d112ca5d6a.webp) créé par Denis.  
-**–** [La caserne de pompier](/media/archive/2003/gallery-196338bd957f4976dd4d9a2f.webp) conçue par Gael.  
-**–** [Le space-monorail](/media/archive/2003/gallery-77a728c6dfe635169a81b975.jpg) de Jibouille.  
-**–** [Le bunker de Endor](/media/archive/2003/gallery-63fa4f8479f14addd62128ec.jpg) monté par Didier Malon.  
-**–** [La plage](/media/archive/2003/gallery-bdb2a8d4127bc72b444f8cce.webp) de David et Pablo
+
+* [La tour Smart](/media/archive/2003/gallery-f0f7ec3b5866b1843f7762a8.webp) initiés par une idée de Obi, et développés à 5 freeluguiens.
+* [Le chateau/tunnel](/media/archive/2003/gallery-5e97fd5e2d86a4d112ca5d6a.webp) créé par Denis.
+* [La caserne de pompier](/media/archive/2003/gallery-196338bd957f4976dd4d9a2f.webp) conçue par Gael.
+* [Le space-monorail](/media/archive/2003/gallery-77a728c6dfe635169a81b975.jpg) de Jibouille.
+* [Le bunker de Endor](/media/archive/2003/gallery-63fa4f8479f14addd62128ec.jpg) monté par Didier Malon.
+* [La plage](/media/archive/2003/gallery-bdb2a8d4127bc72b444f8cce.webp) de David et Pablo
 
 D’autre freeluguiens nous ont rendu visite, tel que [Steinmeg et Olivier Meritto](/media/archive/2003/gallery-ccd37b28ab7e43d1707da1a1.webp)
 

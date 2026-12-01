@@ -30,10 +30,10 @@ Commencez par mettre de côté les plus grosses pièces. Elles prennent beaucoup
 
 Les chose sérieuses commencent : Armez vous de trois ou quatre bacs et commencez à trier :
 
-**–** Les plaques  
-**–** Les briques  
-**–** Les briques pentues et arrondies  
-**–** Les plaques en forment d’ailes
+* Les plaques
+* Les briques
+* Les briques pentues et arrondies
+* Les plaques en forment d’ailes
 
 il vous reste un ensemble de pièce globalement de petites tailles : chacun à partir de cette étape trie à sa façon et en fonction du type de brique qu’il possède (System® Technic®...) La tache reste ardue.
 
@@ -45,12 +45,12 @@ Ce tri est rapide et permet rapidement d’avoir cinq lots de taille similaires 
 
 Chacun des 4 lots peut être trier plus ou moins finement par la suite.
 
-**–** Je trie par couleur les plaques et les briques
+* Je trie par couleur les plaques et les briques
 
 ![](/media/archive/2004/8623f58a8afabf9676ecbaf2.webp)
 
-**–** Je trie par forme les briques pentues, arrondies et les ailes, ainsi que la plupart des autres pièces.  
-**–** Je trie aussi à la fois par forme et par couleur. Je mélangent dans mon tri les couleurs peu courantes.
+* Je trie par forme les briques pentues, arrondies et les ailes, ainsi que la plupart des autres pièces.
+* Je trie aussi à la fois par forme et par couleur. Je mélangent dans mon tri les couleurs peu courantes.
 
 Dans ce dernier cas il faut avoir beaucoup de bacs.
 
@@ -74,9 +74,9 @@ Toutefois, vous pouvez utilement vous servir des emballages LEGO&reg pour le tri
 
 Ben oui il faut trier :
 
-**–** Les notices  
-**–** Les emballages  
-**–** Les stickers
+* Les notices
+* Les emballages
+* Les stickers
 
 Pour les notices c’est bien simple : elles sont archivées dans des boites qui partent au garage, à la cave ou au grenier !! En effet avec ma connection internet je le consulte [en ligne](/articles/ou-puis-je-me-procurer-des-instructions-de-montage-lego-officiels/) directement.
 

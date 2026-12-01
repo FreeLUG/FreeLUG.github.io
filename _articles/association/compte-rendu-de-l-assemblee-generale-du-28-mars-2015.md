@@ -17,18 +17,18 @@ _Début de séance 15h23_
 
 ## Ordre du jour
 
-**–** Le mot du Président  
-**–** Rapport Moral  
-**–** Rapport financier  
-**–** Renouvellement du Conseil d’Administration  
-**–** Comités Régionaux  
-**–** FreeLUG 2.0  
-**–** FFMF  
-**–** Briqu’Expo  
-**–** Rencontre Estival FreeLUG (REF)  
-**–** Animation Building Events  
-**–** FreeLUG Academy Awards (FAA)  
-**–** Questions Réponses
+* Le mot du Président
+* Rapport Moral
+* Rapport financier
+* Renouvellement du Conseil d’Administration
+* Comités Régionaux
+* FreeLUG 2.0
+* FFMF
+* Briqu’Expo
+* Rencontre Estival FreeLUG (REF)
+* Animation Building Events
+* FreeLUG Academy Awards (FAA)
+* Questions Réponses
 
 ## Décompte des personnes présentes et représentées
 
@@ -52,16 +52,16 @@ Il est rappelé à l’auditoire que pour organiser une Briqu’Expo, il faut av
 
 Il a été décidé de mettre 2 membres à l’honneur :
 
-**–** Marc THENOT pour son investissement dans le projet "Histoire de Briques"  
-**–** Sylvain PIGNOT pour son investissement dans la FAA.
+* Marc THENOT pour son investissement dans le projet "Histoire de Briques"
+* Sylvain PIGNOT pour son investissement dans la FAA.
 
 **Questions**
 
-**–** **Philippe H** : un projet comme "Histoire de Briques" pourra-t-il être refait à l’avenir ?
+* **Philippe H** : un projet comme "Histoire de Briques" pourra-t-il être refait à l’avenir ?
 
 **Réponse** : Oui cela reverra sûrement le jour, mais il y a actuellement des sociétés comme ERC briques qui peuvent faire des œuvres.
 
-**–** **Georg S** rajoute que pour l’exposition de Lamure (proche de Lyon), un concours est organisé pour la création d’une œuvre avec à la clé un cadeau de 300€ en boîtes LEGO.
+* **Georg S** rajoute que pour l’exposition de Lamure (proche de Lyon), un concours est organisé pour la création d’une œuvre avec à la clé un cadeau de 300€ en boîtes LEGO.
 
 Nous profitions de ce point pour annoncer que les œuvres d’Histoires de Briques vont commencer leur voyage : Waterloo, Genève, et une partie à Lamure.
 
@@ -69,11 +69,11 @@ _15h53_
 
 Vote à bulletin secret du rapport moral :
 
-**–** Pour : 85  
-**–** Contre : 3  
-**–** Abstention : 4  
-**–** Nuls : 0  
-**–** Non Exprimé : 1
+* Pour : 85
+* Contre : 3
+* Abstention : 4
+* Nuls : 0
+* Non Exprimé : 1
 
 **Le rapport moral est approuvé à 85 voix contre 3**
 
@@ -87,7 +87,7 @@ Sur l’ensemble de l’exercice comptable 2014, la somme d’argent brassé dan
 
 **Questions**
 
-**–** **Sylvain C** : Au vu du budget et de la limite fiscale, l’association est elle dans la limite du nombre d’adhérents ?
+* **Sylvain C** : Au vu du budget et de la limite fiscale, l’association est elle dans la limite du nombre d’adhérents ?
 
 **Réponse** : Oui nous sommes à la limite de ce que nous pouvons faire, nous ne sommes que des bénévoles. Franchir le cap des 100 000€ de la limite fiscale, entraînerait plus de travail pour les trésoriers et obligerait l’association à faire appel à un cabinet de comptable. Nos statuts actuels ne sont pas prévus pour ça.
 
@@ -97,11 +97,11 @@ _16h25_
 
 Vote à bulletin secret du rapport financier :
 
-**–** Pour : 85  
-**–** Contre : 4  
-**–** Abstention : 2  
-**–** Nul : 0  
-**–** Non exprimé : 2
+* Pour : 85
+* Contre : 4
+* Abstention : 2
+* Nul : 0
+* Non exprimé : 2
 
 **Le rapport financier est approuvé à 85 voix contre 4**
 
@@ -114,12 +114,13 @@ Le président, au nom de l’ensemble de l’association, remercie Jean-Claude P
 Nous procédons au renouvellement de 4 postes du conseil d’administration dont voici les résultats :
 
 Vote à bulletin secret  
-**–** Philippe LABEL 89  
-**–** Xavier VIALLEFONT 89  
-**–** Pierre CHARLES 88  
-**–** Yannick VIGNAT 83
 
-**–** Non exprimé : 2
+* Philippe LABEL 89
+* Xavier VIALLEFONT 89
+* Pierre CHARLES 88
+* Yannick VIGNAT 83
+
+* Non exprimé : 2
 
 Les 4 candidats sont donc élus pour une durée de 3 ans.
 
@@ -165,11 +166,11 @@ Le président rappelle le but de ces animations et lance un appel aux personnes 
 
 **Questions**
 
-**–** **Alain R** : Peut-on rappeler le but de ces animations ?
+* **Alain R** : Peut-on rappeler le but de ces animations ?
 
 **Réponse** : Il s’agit d’un atelier où les visiteurs sont invités à construire un modèle en général plus grand que l’original.
 
-**–** **Alain R** : Combien de temps doit durer ces animations ?
+* **Alain R** : Combien de temps doit durer ces animations ?
 
 **Réponse** : cela dépend du temps accordé à l’animation, cela peut aller d’un week-end à quelques heures.
 

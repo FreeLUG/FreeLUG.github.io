@@ -19,7 +19,7 @@ In 2007, among various layouts (train and city, GBB, Star Wars), visitors discov
 
 Read more in this pdf document
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/FB_pour_RB.pdf "PDF - 1 MiB")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/8795bc10a7adcb3be910766e.pdf "PDF - 1 MiB")
 
 **Fana’Briques**
 

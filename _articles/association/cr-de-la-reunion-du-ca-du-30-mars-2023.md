@@ -17,24 +17,26 @@ CR de la réunion du CA du 30 mars 2023
 _Début de séance : 21h10_
 
 _Présents (12) :_  
-**–** Erik Amzallag  
-**–** Chrystelle Aubin-Maquet  
-**–** Olivier Barbier  
-**–** Emmanuel Bonnard  
-**–** Pierre Charles  
-**–** François Disdier  
-**–** Florent Dumenil  
-**–** Jean-Jacques Favot  
-**–** Sébastien Hamon  
-**–** Richard Lemeiter  
-**–** Didier Malon  
-**–** Stéphane Paradot
+
+* Erik Amzallag
+* Chrystelle Aubin-Maquet
+* Olivier Barbier
+* Emmanuel Bonnard
+* Pierre Charles
+* François Disdier
+* Florent Dumenil
+* Jean-Jacques Favot
+* Sébastien Hamon
+* Richard Lemeiter
+* Didier Malon
+* Stéphane Paradot
 
 _Ordre du jour :_  
-**–** Choix de la date des réunions mensuelles  
-**–** Répartition des postes du CA  
-**–** Répartition des tâches non attribuées  
-**–** Répartition des missions
+
+* Choix de la date des réunions mensuelles
+* Répartition des postes du CA
+* Répartition des tâches non attribuées
+* Répartition des missions
 
 * * *
 
@@ -51,77 +53,110 @@ Dans l’ordre voici les postes, les candidats et les résultats des votes :
 
 **président**  
 _candidat :_  
-**–** Erik  
+
+* Erik
+
 _vote :_  
-**–** Pour : 12
+
+* Pour : 12
 
 **vice-président**  
 _candidat :_  
-**–** Emmanuel  
+
+* Emmanuel
+
 _vote :_  
-**–** Pour : 11  
-**–** Abstention : 1
+
+* Pour : 11
+* Abstention : 1
 
 **secrétaire**  
 _candidat :_  
-**–** Chrystelle  
+
+* Chrystelle
+
 _vote :_  
-**–** Pour : 10  
-**–** Abstention : 2
+
+* Pour : 10
+* Abstention : 2
 
 **secrétaire adjoint**  
 _candidats :_  
-**–** Pierre  
-**–** Florent  
+
+* Pierre
+* Florent
+
 _vote :_  
-**–** Pierre : 8  
-**–** Florent : 1  
-**–** Abstention : 3
+
+* Pierre : 8
+* Florent : 1
+* Abstention : 3
 
 **Trésorier**  
 _candidat :_  
-**–** Richard  
+
+* Richard
+
 _vote :_  
-**–** Pour : 12
+
+* Pour : 12
 
 **Trésorier adjoint**  
 _candidat :_  
-**–** Olivier  
+
+* Olivier
+
 _vote :_  
-**–** Pour : 12
+
+* Pour : 12
 
 **Responsable dotation envers BE / COR / GFC**  
 _candidat :_  
-**–** Stephane  
+
+* Stephane
+
 _vote :_  
-**–** Pour : 11  
-**–** Abstention : 1
+
+* Pour : 11
+* Abstention : 1
 
 **Community manager**  
 _candidat :_  
-**–** François  
+
+* François
+
 _vote :_  
-**–** Pour : 11  
-**–** Abstention : 1
+
+* Pour : 11
+* Abstention : 1
 
 **Responsable matériel**  
 _candidat :_  
-**–** Sébastien  
+
+* Sébastien
+
 _vote :_  
-**–** Pour : 11  
-**–** Abstention : 1
+
+* Pour : 11
+* Abstention : 1
 
 **Responsable suivi Expo/BE/Animation/REF/COR**  
 _candidat :_  
-**–** Jean-Jacques  
+
+* Jean-Jacques
+
 _vote :_  
-**–** Pour : 12
+
+* Pour : 12
 
 **Responsable suivi Expo/BE/Animation/REF/COR adjoint**  
 _candidat :_  
-**–** Florent  
+
+* Florent
+
 _vote :_  
-**–** Pour : 12
+
+* Pour : 12
 
 **Community manager adjoint**  
 Il est proposé à Didier de prendre le poste de community manager adjoint pour aider François à organiser nos réseaux sociaux. Poste qu’il accepte.

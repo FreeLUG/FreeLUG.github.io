@@ -12,10 +12,10 @@ source_url: "https://www.freelug.org/spip.php?article1082"
 
 Offert à partir de 15€ d’achats en une seule fois dans les magasins Toys’R’Us, découvrons vite ce sachet promotionnel.
 
-**–** Référence : 30042  
-**–** Nom : Le mini sous-marin  
-**–** Nombre de pièces : 38  
-**–** Prix : Offert à partir de 15€ d’achats dans la limite de 3000 pièces
+* Référence : 30042
+* Nom : Le mini sous-marin
+* Nombre de pièces : 38
+* Prix : Offert à partir de 15€ d’achats dans la limite de 3000 pièces
 
 Alors deux [guerriers Manta](/articles/8073-le-guerrier-manta/), un [scooter](/articles/8057-le-scooter-des-profondeurs/) et voilà 15,97€ d’achats. Direction l’accueil du magasin pour récupérer l’objet de ces achats, le set promotionnel 30042, le mini sous-marin.
 

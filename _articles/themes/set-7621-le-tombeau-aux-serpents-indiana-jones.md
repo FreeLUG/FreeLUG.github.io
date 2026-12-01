@@ -17,10 +17,10 @@ L’année 2008 voit le retour sur les écrans des aventures du mythique Indiana
 
 Résumé :
 
-**–** Set 7621 - La fosse aux serpents ([Indiana Jones](http://shop.lego.com/ByTheme/Leaf.aspx?cn=519&d=70))  
-**–** Nombre de pièces : 277  
-**–** Année de commercialisation : 2008  
-**–** Prix moyen constaté : 25.99 Euro
+* Set 7621 - La fosse aux serpents ([Indiana Jones](http://shop.lego.com/ByTheme/Leaf.aspx?cn=519&d=70))
+* Nombre de pièces : 277
+* Année de commercialisation : 2008
+* Prix moyen constaté : 25.99 Euro
 
 ## La boîte
 

@@ -17,38 +17,42 @@ CR des réunions du CA des 8 et 21 Aout 2013
 _Début de séance : 20h40_
 
 _Présents (9) :_  
-**–** Erik Amzallag  
-**–** Pierre Charles  
-**–** Sébastien Hamon  
-**–** Daniela Drost  
-**–** Philippe Label  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Jean-Claude Petit  
-**–** Jérémy Roblin
+
+* Erik Amzallag
+* Pierre Charles
+* Sébastien Hamon
+* Daniela Drost
+* Philippe Label
+* Pierre Laurenge
+* Richard Lemeiter
+* Jean-Claude Petit
+* Jérémy Roblin
 
 _Excusés (1) :_  
-**–** Jérôme Teissier
+
+* Jérôme Teissier
 
 _Absents (2) :_  
-**–** Emmanuel Bonnard  
-**–** Xavier Viallefont
+
+* Emmanuel Bonnard
+* Xavier Viallefont
 
 _Ordre du jour :_
 
-**–** Expositions  
-**–** Comptabilité  
-**–** Reprise des sujet des précédentes réunions  
-**–** Assurance  
-**–** Commandes groupées  
-**–** Nouveaux adhérents  
-**–** Date de la prochaine réunion du CA
+* Expositions
+* Comptabilité
+* Reprise des sujet des précédentes réunions
+* Assurance
+* Commandes groupées
+* Nouveaux adhérents
+* Date de la prochaine réunion du CA
 
 Point non abordés :  
-**–** Briqu’Expos  
-**–** COR72  
-**–** Groupes de travail  
-**–** FreeLUG Academy Awards
+
+* Briqu’Expos
+* COR72
+* Groupes de travail
+* FreeLUG Academy Awards
 
 ## Expositions
 
@@ -66,7 +70,9 @@ Nous allons disposer pour un certain temps, d’une vitrine du Joué Club Villag
 ## Comptabilité
 
 Richard nous a fait un point comptabilité par mail avant la réunion :  
-**–** Sur le compte au 8 aout :  
+
+* Sur le compte au 8 aout :
+
 CCP : 20 705,85 € et il dépose demain pour 1 900 € de chèques  
 Livret A : 7 296,90 €  
 Paypal : 2 936,23 €  
@@ -113,30 +119,33 @@ La prochaine réunion du conseil d’administration est prévue pour le Mercredi
 _Début de séance : 20h45_
 
 _Présents (7) :_  
-**–** Erik Amzallag  
-**–** Pierre Charles  
-**–** Daniela Drost  
-**–** Philippe Label  
-**–** Pierre Laurenge  
-**–** Jérémy Roblin  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Pierre Charles
+* Daniela Drost
+* Philippe Label
+* Pierre Laurenge
+* Jérémy Roblin
+* Xavier Viallefont
 
 _Excusés 4) :_  
-**–** Sébastien Hamon  
-**–** Richard Lemeiter  
-**–** Jean-Claude Petit  
-**–** Jérôme Teissier
+
+* Sébastien Hamon
+* Richard Lemeiter
+* Jean-Claude Petit
+* Jérôme Teissier
 
 _Absents (1) :_  
-**–** Emmanuel Bonnard
+
+* Emmanuel Bonnard
 
 _Ordre du jour :_
 
-**–** Briqu’Expos  
-**–** COR72  
-**–** Groupes de travail  
-**–** FreeLUG Academy Awards  
-**–** Date de la prochaine réunion du CA
+* Briqu’Expos
+* COR72
+* Groupes de travail
+* FreeLUG Academy Awards
+* Date de la prochaine réunion du CA
 
 ## Briqu’Expos
 
@@ -159,10 +168,11 @@ Jean-Claude ayant des problèmes de connexion, ce point est reporté à la réun
 ## Groupes de travail
 
 Quatre groupes de travail vont être lancés d’ici peu :  
-**–** Groupe de travail sur la modification des statuts  
-**–** Groupe de travail sur le sujet des assurances  
-**–** Groupe de travail "FreeLUG Animation" qui abordera la gestion et l’organisation des animations itinérantes de l’association (fusée, minotaurus géant, Briques Jaunes, etc...).  
-**–** Groupe de travail "FreeLUG 2.0" qui abordera les sujets de communication du net 2.0 à la disposition de l’association
+
+* Groupe de travail sur la modification des statuts
+* Groupe de travail sur le sujet des assurances
+* Groupe de travail "FreeLUG Animation" qui abordera la gestion et l’organisation des animations itinérantes de l’association (fusée, minotaurus géant, Briques Jaunes, etc...).
+* Groupe de travail "FreeLUG 2.0" qui abordera les sujets de communication du net 2.0 à la disposition de l’association
 
 ## FreeLUG Academy Awards
 

@@ -14,17 +14,18 @@ source_id: 2229
 source_url: "https://www.freelug.org/spip.php?article2229"
 ---
 
-**–** "Il n’y a plus de saisons ma brave dame !  
-**–** Vous avez raison mon bon monsieur, de mon temps à Noël on avait de la neige !  
-**–** D’ailleurs regardez ce que je viens de dégoter en solde...  
-**–** Ohh... une déneigeuse LEGO City ! C’est certain qu’avec ce temps-là, on ne va pas en avoir trop besoin.  
-**–** Mais dites-moi ? Il vaut quoi ce set 60038 ?  
-**–** Ouvrons-le et voyons voir ensemble l’intérieur de cette boîte. "
+* "Il n’y a plus de saisons ma brave dame !
+* Vous avez raison mon bon monsieur, de mon temps à Noël on avait de la neige !
+* D’ailleurs regardez ce que je viens de dégoter en solde...
+* Ohh... une déneigeuse LEGO City ! C’est certain qu’avec ce temps-là, on ne va pas en avoir trop besoin.
+* Mais dites-moi ? Il vaut quoi ce set 60038 ?
+* Ouvrons-le et voyons voir ensemble l’intérieur de cette boîte. "
 
 Le set 60083 est sorti en 2015,  
-**–** Nombre de pièces : 196 (dont 16 plates round 1x1 blanches censées représenter la neige — ou le sel selon les illustrations)  
-**–**  ?ombre de minifigs : 1  
-**–** Prix S@H : 19,99€ (13,99€ soldé) soit un rapport prix/pièce de 10,2cts (ou 7,14cts dans mon cas)
+
+* Nombre de pièces : 196 (dont 16 plates round 1x1 blanches censées représenter la neige — ou le sel selon les illustrations)
+* ?ombre de minifigs : 1
+* Prix S@H : 19,99€ (13,99€ soldé) soit un rapport prix/pièce de 10,2cts (ou 7,14cts dans mon cas)
 
 [![](/media/archive/2016/5c30e929075c1d7bcda68af3.webp)](/media/archive/2016/original-b98a421ac05aa5dea81f80de.webp)
 

@@ -14,14 +14,15 @@ source_url: "https://www.freelug.org/spip.php?article1272"
 Je vous propose une petite description du set 10199 : la boutique de jouets d’hiver ou pour faire plus french (et plus cohérent) le magasin de jouets de Noël.
 
 Tout d’abords la fiche signalétique  
-**–** référence du set : 10199  
-**–** nom : la boutique de jouet d’hiver / Winter Toy Shop  
-**–** année : 2009  
-**–** nombre de pièces : 815  
-**–** minifigs : 7  
-**–** prix (shop LEGO) : 72,90 €  
-**–** age : 12+  
-**–** gamme : Articles Exclusifs & Difficiles à Trouver / Articles de Saison
+
+* référence du set : 10199
+* nom : la boutique de jouet d’hiver / Winter Toy Shop
+* année : 2009
+* nombre de pièces : 815
+* minifigs : 7
+* prix (shop LEGO) : 72,90 €
+* age : 12+
+* gamme : Articles Exclusifs & Difficiles à Trouver / Articles de Saison
 
 ## La boîte
 

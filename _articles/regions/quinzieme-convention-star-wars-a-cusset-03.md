@@ -100,6 +100,6 @@ _Laurent_
 
 ## Galerie photos
 
-**–** [Galerie de Jac](/galeries/00b580a736a54fcf6cffff02/)  
-**–** [Galerie de Tribolego](/galeries/0c7eb6654cf1b7ac55ac7d7b/)  
-**–** [Galerie de Mamy Danny](/galeries/5e29e4f8ebf402e2f3e3783e/)
+* [Galerie de Jac](/galeries/00b580a736a54fcf6cffff02/)
+* [Galerie de Tribolego](/galeries/0c7eb6654cf1b7ac55ac7d7b/)
+* [Galerie de Mamy Danny](/galeries/5e29e4f8ebf402e2f3e3783e/)

@@ -25,14 +25,16 @@ présentent habituellement pour les autres films :
 
 ![](/media/archive/2014/8373bea3bbf507d9bcdd32e0.webp)
 
-**–** Une base carrée de 80 cm  
-**–** Une hauteur au dessus de la base de 200 cm  
+* Une base carrée de 80 cm
+* Une hauteur au dessus de la base de 200 cm
+
 Soit une petite construction de 280 cm…. De haut.
 
 Après plusieurs modélisations à partir des visuels qui nous ont été  
 envoyés, et discussions, il a été choisi de :
 
-**–** représenter une mini-figurine de dos comme sur les affiches en diminuant les dégradés car 80 cm de large cela ne permet pas énormément de détails et nuances avec des briques. (et aussi un manque de nuance dans la couleur des briques)  
+* représenter une mini-figurine de dos comme sur les affiches en diminuant les dégradés car 80 cm de large cela ne permet pas énormément de détails et nuances avec des briques. (et aussi un manque de nuance dans la couleur des briques)
+
 prototype avec les dégradés :
 
 ![](/media/archive/2014/f0fe11eb794ea6a3b64f03ad.png)
@@ -45,7 +47,8 @@ et le prototype en "vrai" brique :
 
 [![](/media/archive/2014/0c51cb33592d798aebfa2db8.webp)](/media/archive/2014/original-c602c851a9a3d8a5f55b6aa8.webp)
 
-**–** D’écrire en briques le nom du film La grande aventure LEGO. (divers essais du titre en 3D ont été faits en parallèle, mais sans résultat viable dans la résolution finale)  
+* D’écrire en briques le nom du film La grande aventure LEGO. (divers essais du titre en 3D ont été faits en parallèle, mais sans résultat viable dans la résolution finale)
+
 Au départ nous avons travaillé sur le titre anglais (le seul connu) :
 
 [![](/media/archive/2014/3ca6e80bee9506333e852a10.png)](/media/archive/2014/original-36b90efd1e746eea71c3815b.png)
@@ -95,30 +98,33 @@ Le démarrage a pris un peu de temps : déchargement puis trouver l’emplaceme
 [![](/media/archive/2014/b3d3f02a3996c066b2d1616f.webp)](/media/archive/2014/original-199353b3ffbafb38485eaf9d.webp)
 
 Tous les problèmes de dernière minute ont été résolus sur place :  
-**–** Pose de renforts en bois derrière les briques pour éviter que le  
+
+* Pose de renforts en bois derrière les briques pour éviter que le
+
 public les enfonce (car le Totem est positionné dans l’allée qui va du  
 casino à la plage, ouverte au public et sans protection le jour).  
-**–** Derniers trous et ajustement,  
-**–** Equilibrage,  
-**–** Perrine et Guillaume à l’atelier peinture en plein-air :
+
+* Derniers trous et ajustement,
+* Equilibrage,
+* Perrine et Guillaume à l’atelier peinture en plein-air :
 
 [![](/media/archive/2014/050971250e398ea05b438e1c.webp)](/media/archive/2014/original-e7dbce957de9d2be901d3316.webp)
 
 [![](/media/archive/2014/f1331f6bca37f5c5c54be366.webp)](/media/archive/2014/original-601aa5071bc643145a95fbd8.webp)
 
-**–** Stickers.
+* Stickers.
 
 [![](/media/archive/2014/fbb37fc45a845700a09edbb1.webp)](/media/archive/2014/original-083a8fc7491ae04cd366c92f.webp)
 
   
-**–** Mise ne place des lests
+* Mise ne place des lests
 
-**–** La jupe.
+* La jupe.
 
 [![](/media/archive/2014/eb85c6d1b4bacf629722b5c6.webp)](/media/archive/2014/original-61d95eb0594a222074ec7965.webp)
 
   
-**–** Electricité.
+* Electricité.
 
 ![](/media/archive/2014/a3283eed9434eb365d2aafe3.webp)
 
@@ -164,8 +170,9 @@ La menuiserie dans le jardin sur le brancard en attente du jour J.
 [![](/media/archive/2014/3ec3eb9f06d194b80a3d5a51.webp)](/media/archive/2014/original-4c43cc0f46505d3ee737306e.webp)
 
 La WB souhaite mettre en lumière les 2 personnages principaux deux fois :  
-**–** Emmet de face sur fond noir,  
-**–** Cool tag / lucy de face sur fond blanc.
+
+* Emmet de face sur fond noir,
+* Cool tag / lucy de face sur fond blanc.
 
 Après les validation d’usage des modèles numérique.
 
@@ -250,9 +257,12 @@ c’est sympa de vivre « l’organisation de l’intérieur ».
 
 L’échange et l’entraide entre nous et WB, s’est fait tout  
 naturellement, WB allant remplir des jerricans d’eau, nous distribuant des affiches aux passants…  
-**–** De recueillir en direct les avis du public ainsi que des professionnels,  
+
+* De recueillir en direct les avis du public ainsi que des professionnels,
+
 de côtoyer les vedettes.  
-**–** De prendre des photos à partir de l’emplacement réservé à la presse.
+
+* De prendre des photos à partir de l’emplacement réservé à la presse.
 
 Nous avons eu la visite des FreeLUGiens qui pouvaient venir. Pas beaucoup de demande sûrement à cause des vacances pour certains et de la distance pour les autres.
 

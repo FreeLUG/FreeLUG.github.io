@@ -42,9 +42,10 @@ L’intérêt premier du draft est la possibilité de repartir avec plusieurs pi
 **Draft sur le poisson Designer 4401 à la REF 2007**
 
 De gauche à droite :  
-**–** Je prends lesquelles alors ?  
-**–** Prend celles-là !  
-**–** Hum... je prendrais bien celles-ci au prochain tour...
+
+* Je prends lesquelles alors ?
+* Prend celles-là !
+* Hum... je prendrais bien celles-ci au prochain tour...
 
 Pour un bon draft qui ne dure pas trop longtemps, il faut favoriser les petites boîtes ou de taille moyenne : 150 pièces maximum. Les soldes peuvent être une bonne occasion de trouver plusieurs exemplaires d’une même boîte à tarif intéressant.
 

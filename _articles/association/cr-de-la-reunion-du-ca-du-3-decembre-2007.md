@@ -15,29 +15,32 @@ CR de la réunion du CA du 3 décembre 2007
 ## Ordre du jour
 
 _Ordre du jour :_  
-**–** Partenariat avec Tesskell  
-**–** Partenariat avec MaxiToys Garges les Gonesse  
-**–** Exposition au MaxiToys Garges les Gonesse le samedi 8 décembre  
-**–** Article sur la préparation des expositions  
-**–** Envoi à la charge de FreeLUG pour ce qui concerne les boîtes et vêtements  
-**–** Plaques vertes  
-**–** REF 2008 / Fanabriques
+
+* Partenariat avec Tesskell
+* Partenariat avec MaxiToys Garges les Gonesse
+* Exposition au MaxiToys Garges les Gonesse le samedi 8 décembre
+* Article sur la préparation des expositions
+* Envoi à la charge de FreeLUG pour ce qui concerne les boîtes et vêtements
+* Plaques vertes
+* REF 2008 / Fanabriques
 
 _Présents (10) :_  
-**–** Erik Amzallag  
-**–** Jean-Louis Bergamo  
-**–** Emmanuel Bonnard  
-**–** Pascal Brugier  
-**–** Didier Enjary  
-**–** Gaël Frazier  
-**–** Nicolas Huyard  
-**–** Eric Létang  
-**–** Didier Malon  
-**–** Marc Schickelé  
-**–** Jérôme Teissier
+
+* Erik Amzallag
+* Jean-Louis Bergamo
+* Emmanuel Bonnard
+* Pascal Brugier
+* Didier Enjary
+* Gaël Frazier
+* Nicolas Huyard
+* Eric Létang
+* Didier Malon
+* Marc Schickelé
+* Jérôme Teissier
 
 _Excusé (1) :_  
-**–** Gilles Micheletti
+
+* Gilles Micheletti
 
 _Début de séance : 20h01_
 
@@ -78,25 +81,28 @@ La procédure actuelle étant répartie entre les trésoriers qui gèrent les de
 Il est donc proposé que soit FreeLUG prenne en charge les frais d’envois soit qu’il soit appliqué un forfait, afin de répondre au plus vite aux demandes.
 
 Vote :  
-**–** Pour une grille tarifaire à établir : 8  
-**–** Sans opinion : 2  
-**–** Frais offerts : 0
+
+* Pour une grille tarifaire à établir : 8
+* Sans opinion : 2
+* Frais offerts : 0
 
 ## Plaques vertes
 
 Après quelques mois de tractation avec LEGO Fr, Pascal Brugier a enfin obtenu la possibilité de commander des plaques de base vertes 626, par lot de 12, au prix unitaire de 4,20 euro la plaque.
 
 Il est débattu les points suivants :  
-**–** achat de plaques par l’association pour les expositions par exemple ;  
-**–** achat de plaques pour revente aux adhérents avec aide financière de la part de FreeLUG ;  
-**–** achat de plaques pour revente aux adhérents.
+
+* achat de plaques par l’association pour les expositions par exemple ;
+* achat de plaques pour revente aux adhérents avec aide financière de la part de FreeLUG ;
+* achat de plaques pour revente aux adhérents.
 
 **Achat de plaques par l’association**
 
 Cette proposition est rejetée, pour les mêmes motifs :  
-**–** répartition ;  
-**–** gestion du stock ;  
-**–** transport.
+
+* répartition ;
+* gestion du stock ;
+* transport.
 
 Il est même proposé de revendre le stock association (68 plaques). Ce point est reporté à l’Assemblée Générale.
 

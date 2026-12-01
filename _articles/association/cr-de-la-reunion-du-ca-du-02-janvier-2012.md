@@ -17,19 +17,21 @@ CR de la réunion du CA du 02 janvier 2012
 _Début de séance : 20h05_
 
 _Présents (8) :_  
-**–** Erik Amzallag  
-**–** Emmanuel Bonnard  
-**–** Pierrick Dauny  
-**–** Daniela Drost  
-**–** Jérémy Roblin  
-**–** Jérôme Teissier  
-**–** Pierre Laurenge  
-**–** Laurent Thevenard  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Emmanuel Bonnard
+* Pierrick Dauny
+* Daniela Drost
+* Jérémy Roblin
+* Jérôme Teissier
+* Pierre Laurenge
+* Laurent Thevenard
+* Xavier Viallefont
 
 _Excusés (3) :_  
-**–** Pierre Charles  
-**–** Richard Lemeiter
+
+* Pierre Charles
+* Richard Lemeiter
 
 _Ordre du jour :_
 
@@ -83,8 +85,9 @@ Cette discussion est sujette à débat. Etant donnée l’heure déjà avancée 
 L’inscription de FreeLUG au LUGBulk 2012 est en cours.  
 Nous débattons sur les conditions d’accès au programme LUGBulk par nos adhérents.  
 Il est proposé, entre autres :  
-**–** deux ans d’ancienneté  
-**–** participation à deux expositions par an
+
+* deux ans d’ancienneté
+* participation à deux expositions par an
 
 Nous retenons finalement pour seule condition un an d’ancienneté.
 

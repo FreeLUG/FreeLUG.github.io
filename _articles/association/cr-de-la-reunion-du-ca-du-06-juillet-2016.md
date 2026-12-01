@@ -17,32 +17,35 @@ Compte rendu de la réunion du CA du 06 Juillet 2016
 _Début de séance : 20h43_
 
 _Présents (11) :_  
-**–** Erik Amzallag  
-**–** Pierre Charles  
-**–** Antoine Clément-Larosière  
-**–** Arnaud Gindre (rejoint la réunion à 21h08)  
-**–** Daniela Drost  
-**–** Sébastien Hamon  
-**–** Philippe Label  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Xavier Viallefont  
-**–** Yannick Vignat
+
+* Erik Amzallag
+* Pierre Charles
+* Antoine Clément-Larosière
+* Arnaud Gindre (rejoint la réunion à 21h08)
+* Daniela Drost
+* Sébastien Hamon
+* Philippe Label
+* Pierre Laurenge
+* Richard Lemeiter
+* Xavier Viallefont
+* Yannick Vignat
 
 _Excusés (1) :_  
-**–** Jérôme Teissier (uniquement présent au début de la réunion, donne ensuite son pouvoir à Pierre L.)
+
+* Jérôme Teissier (uniquement présent au début de la réunion, donne ensuite son pouvoir à Pierre L.)
 
 _Absents (0) :_
 
 _Ordre du jour :_  
-**–** Point Briqu’Events  
-**–** Versailles  
-**–** Point REF  
-**–** Point du stock de l’association  
-**–** Commande MANUTAN et réorganisation du local  
-**–** Week-end groupe de travail Briqu’Expo  
-**–** Week-end groupe de travail Site Internet et Forum  
-**–** Point membres
+
+* Point Briqu’Events
+* Versailles
+* Point REF
+* Point du stock de l’association
+* Commande MANUTAN et réorganisation du local
+* Week-end groupe de travail Briqu’Expo
+* Week-end groupe de travail Site Internet et Forum
+* Point membres
 
 ## Expositions validées
 
@@ -50,11 +53,11 @@ L’association FreeLUG a été invitée à participer au mois de l’imaginaire
 
 ## Briqu’Events
 
-**–** BE Veneux-les-Sablons
+* BE Veneux-les-Sablons
 
 Les inscriptions sont closes. La salle s’annonce bien pleine !
 
-**–** BE Lomme
+* BE Lomme
 
 Réunion avec la responsable de l’APE (qui coorganise avec FreeLUG) après le 14 juillet pour travailler sur la convention.  
 Une réunion de l’équipe organisatrice doit avoir lieu très bientôt.  
@@ -62,15 +65,15 @@ La demande de support auprès de Lego DK a été faite.
 Le matériel a été réservé auprès de la mairie.  
 Le dossier de Com doit être initié.
 
-**–** BE Toulouse
+* BE Toulouse
 
 Denis Havart se focalise sur l’organisation de la REF et réfléchit à un événement pour 2017 qui pourrait être plus proche d’une Briqu’Convention, en partenariat par exemple avec l’INSA de toulouse.
 
-**–** BC Villeurbanne
+* BC Villeurbanne
 
 Comptabilité non finalisée.
 
-**–** BE Montdidier
+* BE Montdidier
 
 Le bilan financier a été transmis aux trésoriers qui doivent l’étudier.
 

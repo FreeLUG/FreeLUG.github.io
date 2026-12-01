@@ -47,9 +47,10 @@ Alors que le Mastermind se joue à deux avec un joueur qui choisit un code secre
 Le gagnant est celui dont le code a résisté le plus longtemps. Le déroulement du jeu est assez simple : à son tour, le joueur lance le dé qui indique une des six couleurs de pierre précieuse. Il peut donc prendre une pierre de la couleur indiquée par le dé en provenance de la réserve et en prendre une autre de son choix, puis il peut placer les deux pierres devant le coffre d’un ou deux adversaires. Ou bien encore il peut s’abstenir de lancer le dé, et réarranger la positions des pierres déjà présentes devant le coffre d’un adversaire.
 
 Une fois qu’un nouveau code est testé, il y a alors trois possibilités :  
-**–** si la pierre est de la bonne couleur et bien placée, alors l’adversaire déplace la pierre sur la ligne dorée ;  
-**–** si la pierre est de la bonne couleur mais mal placée, alors l’adversaire la laisse à sa place ;  
-**–** si la pierre n’est pas de la bonne couleur alors il la déplace sur le côté.
+
+* si la pierre est de la bonne couleur et bien placée, alors l’adversaire déplace la pierre sur la ligne dorée ;
+* si la pierre est de la bonne couleur mais mal placée, alors l’adversaire la laisse à sa place ;
+* si la pierre n’est pas de la bonne couleur alors il la déplace sur le côté.
 
 ![](/media/archive/2009/61455708f07c07d625d146e3.webp)
 
@@ -64,9 +65,10 @@ Ayant lu les règles trop rapidement pour la première partie, j’ai cru qu’o
 Franchement à la fin on se demande vraiment pourquoi on lance le dé...
 
 Mais le coté artificiel du dé n’est rien comparé au problème de manipulation. En effet **le plateau de jeu n’est pas solide !**  
-**–** les coffres des joueurs se détachent sans arrêt ;  
-**–** la charnière qui sert à l’ouverture du couvercle ne tient pas, ce qui fait que le couvercle vous reste dans la main ;  
-**–** souvent quand on retire une pierre précieuse, le jumper (plate 1x2 avec un tenon) se détache.
+
+* les coffres des joueurs se détachent sans arrêt ;
+* la charnière qui sert à l’ouverture du couvercle ne tient pas, ce qui fait que le couvercle vous reste dans la main ;
+* souvent quand on retire une pierre précieuse, le jumper (plate 1x2 avec un tenon) se détache.
 
 Franchement c’est une horreur à jouer...
 

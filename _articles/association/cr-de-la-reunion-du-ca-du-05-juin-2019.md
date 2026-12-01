@@ -17,32 +17,35 @@ CR de la réunion du CA du 05 Juin 2019
 _Début de séance : 20h40_
 
 _Présents (8) :_  
-**–** Erik Amzallag  
-**–** Xavier Viallefont  
-**–** Sébastien Hamon  
-**–** Pierrick Francou  
-**–** Philippe Label  
-**–** Richard Lemeiter  
-**–** Jérome Teissier  
-**–** Xavier Claudel
+
+* Erik Amzallag
+* Xavier Viallefont
+* Sébastien Hamon
+* Pierrick Francou
+* Philippe Label
+* Richard Lemeiter
+* Jérome Teissier
+* Xavier Claudel
 
 _Excusés (3) :_  
-**–** Philippe Zytka  
-**–** Alexis Philippot  
-**–** Pierre Laurenge
+
+* Philippe Zytka
+* Alexis Philippot
+* Pierre Laurenge
 
 _Absents (1) :_  
-**–** Pierre Charles
+
+* Pierre Charles
 
 _Ordre du jour :_
 
-**–** Expositions  
-**–** Point Briqu’Events  
-**–** Point Goodies  
-**–** Point REF  
-**–** Point FAA  
-**–** Point affiches expo par rapport à LEGO  
-**–** Point adhérents
+* Expositions
+* Point Briqu’Events
+* Point Goodies
+* Point REF
+* Point FAA
+* Point affiches expo par rapport à LEGO
+* Point adhérents
 
 ## Expositions
 

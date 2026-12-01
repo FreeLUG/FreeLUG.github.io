@@ -59,9 +59,10 @@ Passons maintenant aux fameux tiroirs.
 Chaque tiroir est identique et comporte 9 cases.
 
 Soit :  
-**–** 4 de 7 x 5.5 x 4.8  
-**–** 3 de 7.5 x 8 x 4.8  
-**–** 2 de 6.5 x 13 x 4.8
+
+* 4 de 7 x 5.5 x 4.8
+* 3 de 7.5 x 8 x 4.8
+* 2 de 6.5 x 13 x 4.8
 
 ![](/media/archive/2008/d62bebc43197bd53ff92fc15.webp)
 

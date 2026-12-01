@@ -13,10 +13,11 @@ source_url: "https://www.freelug.org/spip.php?article983"
 A mi chemin entre livre, boîte de LEGO, notice, DK Publishing nous offre ici un joli produit bien fini.
 
 **Résumé**  
-**–** _ISBN :_ 0756655196  
-**–** _Prix :_ 25$ ([17,51 euro sur amazon](http://www.amazon.fr/dp/0756655196/ref=cm_sw_su_dp))  
-**–** _Nombre de pièces :_ 140  
-**–** _Nombre de pages :_ 48
+
+* _ISBN :_ 0756655196
+* _Prix :_ 25$ ([17,51 euro sur amazon](http://www.amazon.fr/dp/0756655196/ref=cm_sw_su_dp))
+* _Nombre de pièces :_ 140
+* _Nombre de pages :_ 48
 
 Le livre, assez épais car il cache un compartiment pour les briques, est un recueil d’instructions pour 16 modèles sur le thème Pirates.
 
@@ -34,8 +35,9 @@ Le livre est richement illustré pour présenter l’ensemble des 16 modèles.
 
 Tous les modèles ne peuvent être construits simultanément, mais cependant, on peut en construire plusieurs à la fois.  
 Les modèles sont regroupés en six ensembles. Chaque ensemble débute par l’inventaire des pièces nécessaires. Chaque modèle est accompagné d’un petit texte (en anglais) situant le contexte du modèle. Par exemple :  
-**–** "Le trésor a besoin d’être caché ! Cette grotte tropicale sera parfaite."  
-**–** "Regardez ! Les pirates sont prêts à attaquer ! Aide le soldat LEGO à défendre l’île tropicale avec ce canon."
+
+* "Le trésor a besoin d’être caché ! Cette grotte tropicale sera parfaite."
+* "Regardez ! Les pirates sont prêts à attaquer ! Aide le soldat LEGO à défendre l’île tropicale avec ce canon."
 
 ![](/media/archive/2009/563457e19c0211ce2922c7d2.webp)
 

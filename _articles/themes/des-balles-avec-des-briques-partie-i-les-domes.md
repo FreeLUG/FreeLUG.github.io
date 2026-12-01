@@ -92,10 +92,10 @@ Pour finir, voici la notice de montage pour ce dôme hémisphérique de 8 tenons
 
 Téléchargez la feuille de calcul DomeCreator pour OpenOfficeCalc ou Excel
 
-[![](/media/archive/2012/a2154a8921cffe95fc3bd958.svg)](https://www.freelug.org/IMG/ods/DomeCreator.ods "OpenDocument Spreadsheet - 23.9 kio")
+[![](/media/archive/2012/a2154a8921cffe95fc3bd958.svg)](/media/archive/documents/b1a592e42137d8afbbf3d5c5.ods "OpenDocument Spreadsheet - 23.9 kio")
 
 **DomeCreator (OpenDocument)**
 
-[![](/media/archive/2012/e5b5e142e24fa16fe6ca2ffd.svg)](https://www.freelug.org/IMG/xls/DomeCreator.xls "Excel - 203.5 kio")
+[![](/media/archive/2012/e5b5e142e24fa16fe6ca2ffd.svg)](/media/archive/documents/04a1ece94dc30eb682be8461.xls "Excel - 203.5 kio")
 
 **DomeCreator (Excel)**

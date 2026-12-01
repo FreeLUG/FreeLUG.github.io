@@ -15,37 +15,40 @@ CR de la réunion du CA du 7 mai 2007
 ## Ordre du jour
 
 _Ordre du jour :_  
-**–** Invitation à une exposition à La Plagne le week-end du 14 juillet 2007  
-**–** Invitation à une exposition à Gien (Loiret) les 22 et 23 septembre 2007  
-**–** Invitation à Cannes Expo Modélisme les 8-9-10 février 2008  
-**–** Proposition d’animation LEGO pour la section jeunes de la FFMF.  
-**–** Exposition de Skaerbaek 28-30 septembre 2007  
-**–** Demande d’accord de participation à une exposition de modélisme qui aura lieu à Nohanent (63) le Dimanche 28 Octobre 2007  
-**–** Eventuelle participation au Lorraine Mondial Air Ballons 2007  
-**–** Récupération d’un lot de LEGO à Dunkerque  
-**–** REF : demande de lots pour concours  
-**–** Production des vêtements  
-**–** Cotisations FFMF  
-**–** Demande d’achat de plaques vertes  
-**–** Impression de cartes de membres  
-**–** Badges pour les adhérents  
-**–** Liste adhérents pour Jan Beyer
+
+* Invitation à une exposition à La Plagne le week-end du 14 juillet 2007
+* Invitation à une exposition à Gien (Loiret) les 22 et 23 septembre 2007
+* Invitation à Cannes Expo Modélisme les 8-9-10 février 2008
+* Proposition d’animation LEGO pour la section jeunes de la FFMF.
+* Exposition de Skaerbaek 28-30 septembre 2007
+* Demande d’accord de participation à une exposition de modélisme qui aura lieu à Nohanent (63) le Dimanche 28 Octobre 2007
+* Eventuelle participation au Lorraine Mondial Air Ballons 2007
+* Récupération d’un lot de LEGO à Dunkerque
+* REF : demande de lots pour concours
+* Production des vêtements
+* Cotisations FFMF
+* Demande d’achat de plaques vertes
+* Impression de cartes de membres
+* Badges pour les adhérents
+* Liste adhérents pour Jan Beyer
 
 _Présents (10) :_  
-**–** Erik Amzallag  
-**–** Emmanuel Bonnard  
-**–** Pascal Brugier  
-**–** Didier Enjary  
-**–** Nicolas Huyard  
-**–** Eric Létang  
-**–** Didier Malon  
-**–** Gilles Micheletti  
-**–** Alain Parra  
-**–** Marc Schickelé
+
+* Erik Amzallag
+* Emmanuel Bonnard
+* Pascal Brugier
+* Didier Enjary
+* Nicolas Huyard
+* Eric Létang
+* Didier Malon
+* Gilles Micheletti
+* Alain Parra
+* Marc Schickelé
 
 _Excusés (2) :_  
-**–** Jean-Louis Bergamo  
-**–** Gaël Frazier
+
+* Jean-Louis Bergamo
+* Gaël Frazier
 
 _Début de séance : 20h06_
 
@@ -100,13 +103,15 @@ Suite au Mondial de la Maquette, la FFMF nous demande de porter à 10 le nombre 
 Eric Létang demande si l’association pourrait investir dans l’achat de plaques de base vertes. L’association dispose actuellement de 69 plaques vertes obtenues suite à l’animation à Deauville. Une quantité souhaitable serait environ 150.
 
 _Points pour :_  
-**–** problème de répartition dans les régions ;  
-**–** faire face à plusieurs demandes simultanées ;  
-**–** permettre de réaliser des réseaux plus grands.
+
+* problème de répartition dans les régions ;
+* faire face à plusieurs demandes simultanées ;
+* permettre de réaliser des réseaux plus grands.
 
 _Points contre :_  
-**–** arrêter de chercher à toujours faire plus grand ;  
-**–** si l’investissement se fait dans les plaques vertes, pourquoi ne pas le faire pour d’autre couleurs ou d’autres éléments d’usure (moteurs Technic ou moteurs de train par exemple).
+
+* arrêter de chercher à toujours faire plus grand ;
+* si l’investissement se fait dans les plaques vertes, pourquoi ne pas le faire pour d’autre couleurs ou d’autres éléments d’usure (moteurs Technic ou moteurs de train par exemple).
 
 L’idéal serait de pouvoir obtenir ces éléments lors d’animation comme ce fut le cas pour les premières plaques.
 

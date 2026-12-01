@@ -296,13 +296,13 @@ _Jérôme/JAC_
 
 ## Galerie photos
 
-**–** [Galerie Le Gnome](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=351757)  
-**–** [Galerie Brikolego](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=348608)  
-**–** [Galerie JAC](/galeries/d80c5f0649640f2fafc1ac28/)  
-**–** [Galerie qdm](/galeries/ea7e26b254f6ca0173011dcc/)  
-**–** [Galerie Sébastien](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=351444)  
-**–** [Galerie Tribolego](/galeries/a2e3ada6bf75641be5f7b0b9/)  
-**–** [Galerie DenisL](/galeries/7aacec66789b2db1450e550b/)  
-**–** [Galerie JeanG](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=349243)  
-**–** [Galerie cdhd](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=352877)  
-**–** [Galerie d’Erik (démontage)](/galeries/a782a9c9d33b495739487e93/)
+* [Galerie Le Gnome](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=351757)
+* [Galerie Brikolego](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=348608)
+* [Galerie JAC](/galeries/d80c5f0649640f2fafc1ac28/)
+* [Galerie qdm](/galeries/ea7e26b254f6ca0173011dcc/)
+* [Galerie Sébastien](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=351444)
+* [Galerie Tribolego](/galeries/a2e3ada6bf75641be5f7b0b9/)
+* [Galerie DenisL](/galeries/7aacec66789b2db1450e550b/)
+* [Galerie JeanG](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=349243)
+* [Galerie cdhd](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=352877)
+* [Galerie d’Erik (démontage)](/galeries/a782a9c9d33b495739487e93/)

@@ -27,10 +27,11 @@ Charlie est un personnage très reconnaissable : pantalon bleu, pull à rayures
 ![](/media/archive/2009/416e2a960f741eeb4ba5940d.webp)
 
 Inventaire :  
-**–** [le bonnet (en fait un foulard de pirate)](http://www.bricklink.com/catalogItemIn.asp?P=x70&colorID=5&in=S)  
-**–** [la tête](http://www.bricklink.com/catalogItem.asp?P=3626bpb122)  
-**–** [le buste](http://www.bricklink.com/catalogItem.asp?P=973px62c02)  
-**–** les jambes bleues, mais tout le monde connait :)
+
+* [le bonnet (en fait un foulard de pirate)](http://www.bricklink.com/catalogItemIn.asp?P=x70&colorID=5&in=S)
+* [la tête](http://www.bricklink.com/catalogItem.asp?P=3626bpb122)
+* [le buste](http://www.bricklink.com/catalogItem.asp?P=973px62c02)
+* les jambes bleues, mais tout le monde connait :)
 
 En exposition, il se cache régulièrement derrière un décor ou un arbre :
 

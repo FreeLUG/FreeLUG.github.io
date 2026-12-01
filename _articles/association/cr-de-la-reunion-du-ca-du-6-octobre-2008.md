@@ -15,38 +15,42 @@ CR de la réunion du CA du 6 Octobre 2008
 ## Ordre du jour
 
 _Ordre du jour :_  
-**–** Etat des recherches d’une salle plus grande pour l’Assemblée Générale  
-**–** Validation du partenariat et exposition au PicWic de Gennevilliers  
-**–** Participation aux "24H du jeu" à Vannes  
-**–** Choix d’un fabricant pour les badges FreeLUG  
-**–** Financement des minifigs FreeLUG proposées Pierrick  
-**–** Stock PaB  
-**–** Procédure de validation des expositions
+
+* Etat des recherches d’une salle plus grande pour l’Assemblée Générale
+* Validation du partenariat et exposition au PicWic de Gennevilliers
+* Participation aux "24H du jeu" à Vannes
+* Choix d’un fabricant pour les badges FreeLUG
+* Financement des minifigs FreeLUG proposées Pierrick
+* Stock PaB
+* Procédure de validation des expositions
 
 _Présents (7) :_  
-**–** Erik Amzallag  
-**–** Emmanuel Bonnard  
-**–** Pascal Brugier  
-**–** Pierre Charles  
-**–** Gaël Frazier  
-**–** Richard Lemeiter  
-**–** Didier Malon
+
+* Erik Amzallag
+* Emmanuel Bonnard
+* Pascal Brugier
+* Pierre Charles
+* Gaël Frazier
+* Richard Lemeiter
+* Didier Malon
 
 _Excusés (3) :_  
-**–** Jean-Louis Bergamo  
-**–** Jérôme Teissier  
-**–** Xavier Viallefont
+
+* Jean-Louis Bergamo
+* Jérôme Teissier
+* Xavier Viallefont
 
 _Absents (2) :_  
-**–** Nicolas Huyard  
-**–** Marc Schickelé
+
+* Nicolas Huyard
+* Marc Schickelé
 
 _Début de la séance : 20h09_
 
 ## Résumé des expositions validées par courrier électronique
 
-**–** L’organisation du Salon du Cinéma invite FreeLUG à tenir un stand d’initiation à la stop-motion à base de LEGO en partenariat avec LEGO France. Le salon se déroule à la Grande Halle de la Villette à Paris du 15 au 18 janvier 2009. Le salon met à disposition le matériel vidéo et de montage nécessaire tandis que LEGO mettrait à disposition les LEGO.  
-**–** L’association "Gévaudan modélisme" invite FreeLUG _via_ Jérôme à participer au salon Européen du modélisme, de la maquette, du modèle réduit qui aura lieu les 4 et 5 Avril 2009 à St Chély d’Apcher en Lozerre (48).
+* L’organisation du Salon du Cinéma invite FreeLUG à tenir un stand d’initiation à la stop-motion à base de LEGO en partenariat avec LEGO France. Le salon se déroule à la Grande Halle de la Villette à Paris du 15 au 18 janvier 2009. Le salon met à disposition le matériel vidéo et de montage nécessaire tandis que LEGO mettrait à disposition les LEGO.
+* L’association "Gévaudan modélisme" invite FreeLUG _via_ Jérôme à participer au salon Européen du modélisme, de la maquette, du modèle réduit qui aura lieu les 4 et 5 Avril 2009 à St Chély d’Apcher en Lozerre (48).
 
 ## Etat des recherches d’une salle pour l’Assemblée Générale
 
@@ -67,8 +71,9 @@ L’association « La Ligue des Rôlistes Extraordinaires » invite FreeLUG à
 ## Choix d’un fabricant pour les badges FreeLUG
 
 Nous avons reçu les devis pour la fabrication des badges FreeLUG (les frais correspondant aux 3 briques blanches, peinture deux couleurs, aimant) :  
-**–** Eric De Bachere, Belgique : 5 euro TTC pièce  
-**–** Brickengraver, USA : 7,50$ pièce
+
+* Eric De Bachere, Belgique : 5 euro TTC pièce
+* Brickengraver, USA : 7,50$ pièce
 
 La préférence va pour Eric (frais de port moins élevés). Nous attendons toutefois la photo du prototype pour valider.
 

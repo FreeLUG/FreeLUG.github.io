@@ -24,13 +24,13 @@ Compte-rendu de la réunion du conseil d’administration du 4 décembre 2025
 
 ## Membres présents (7) :
 
-**–** Emmanuel Bonnard  
-**–** François Disdier  
-**–** Mickaël Delahaye  
-**–** Nicolas Charnay  
-**–** Nicolas Weeger  
-**–** Sébastien Hamon  
-**–** Stéphane Paradot
+* Emmanuel Bonnard
+* François Disdier
+* Mickaël Delahaye
+* Nicolas Charnay
+* Nicolas Weeger
+* Sébastien Hamon
+* Stéphane Paradot
 
 _Début de séance : 21h_
 
@@ -47,13 +47,14 @@ Le conseil d’administration valide la participation de FreeLUG à un atelier d
 Le conseil d’administration valide la participation de FreeLUG à un festival organisé par le Bar à jeux, association dans l’Orge, les 23 et 24 mars, et va lancer un appel à bénévoles.
 
 Le conseil d’administration note les expositions suivantes :  
-**–** Lille neige 2026  
-**–** Octogones 2026  
-**–** Blagnac Joue le 7 mars 2026  
-**–** Fête du Jeu de Ramonville (31) le dimanche 1er février 2026.  
-**–** Fête du jeu de St-Orens le dimanche 15 février 2026  
-**–** Festival du Jeu de Seysses le 28 février 2026  
-**–** Fonbojeux les 7 et 8 mars 2026
+
+* Lille neige 2026
+* Octogones 2026
+* Blagnac Joue le 7 mars 2026
+* Fête du Jeu de Ramonville (31) le dimanche 1er février 2026.
+* Fête du jeu de St-Orens le dimanche 15 février 2026
+* Festival du Jeu de Seysses le 28 février 2026
+* Fonbojeux les 7 et 8 mars 2026
 
 Le conseil d’administration note les retours positifs de la Briqu’expo de Saint-Jory, de la part de l’association co-organisatrice et de la mairie. Il y a cependant eu un incident impliquant un adhérent, information qui n’a été communiquée que tardivement au conseil d’administration.
 

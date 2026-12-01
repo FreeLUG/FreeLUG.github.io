@@ -17,36 +17,42 @@ CR de la réunion du CA du 15 février 2010
 _Début de séance : 20h32_
 
 _Présents (5) :_  
-**–** Erik Amzallag  
-**–** Pierre Charles  
-**–** Pierrick Dauny  
-**–** Richard Lemeiter  
-**–** Jérôme Teissier
+
+* Erik Amzallag
+* Pierre Charles
+* Pierrick Dauny
+* Richard Lemeiter
+* Jérôme Teissier
 
 _Excusés (5) :_  
-**–** Jean-Louis Bergamo  
-**–** Emmanuel Bonnard  
-**–** Gaël Frazier  
-**–** Didier Malon  
-**–** Xavier Viallefont (représenté par Pierre)
+
+* Jean-Louis Bergamo
+* Emmanuel Bonnard
+* Gaël Frazier
+* Didier Malon
+* Xavier Viallefont (représenté par Pierre)
 
 _Absents (2) :_  
-**–** Nicolas Huyard  
-**–** Marc Schickelé
+
+* Nicolas Huyard
+* Marc Schickelé
 
 _Ordre du jour :_
 
 -   Assemblée Générale  
-    **–** comptabilité et cotisations  
-    **–** inventaire  
-    **–** concours de locotracteurs  
-    **–** tombola  
-    **–** concours "snot-qui-peut"  
-    **–** partie Exposition
+
+    * comptabilité et cotisations
+    * inventaire
+    * concours de locotracteurs
+    * tombola
+    * concours "snot-qui-peut"
+    * partie Exposition
+
 -   Autres points  
-    **–** partenariat Peek & Poke  
-    **–** Fana’briques  
-    **–** statuts
+
+    * partenariat Peek & Poke
+    * Fana’briques
+    * statuts
 
 ## Assemblée Générale
 

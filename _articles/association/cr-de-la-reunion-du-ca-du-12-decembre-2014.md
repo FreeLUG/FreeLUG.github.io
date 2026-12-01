@@ -17,28 +17,29 @@ CR de la réunion du CA du 12 Décembre 2014
 _Début de séance : 20h45_
 
 _Présents (9) :_  
-**–** Erik Amzallag  
-**–** Pierre Charles  
-**–** Daniela Drost  
-**–** Sébastien Hamon  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Jean-Claude Petit  
-**–** Jérôme Teissier  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Pierre Charles
+* Daniela Drost
+* Sébastien Hamon
+* Pierre Laurenge
+* Richard Lemeiter
+* Jean-Claude Petit
+* Jérôme Teissier
+* Xavier Viallefont
 
 _Excusés (1) :_
 
-**–** Philippe Label
+* Philippe Label
 
 _Absents (1) :_
 
-**–** Lucie Vigreux
+* Lucie Vigreux
 
 _Ordre du jour :_
 
-**–** Expo(s) validée(s)  
-**–** Point Briqu’EVENT
+* Expo(s) validée(s)
+* Point Briqu’EVENT
 
 -   BC Villeurbanne
 -   BE La-Ville-Du-Bois
@@ -48,11 +49,11 @@ _Ordre du jour :_
 -   BE Mulsanne
 -   BE/BC Lille
 
-**–** Local de Stockage  
-**–** Goodies 2014  
-**–** MF série 12  
-**–** Charte BE  
-**–** Comptabilité
+* Local de Stockage
+* Goodies 2014
+* MF série 12
+* Charte BE
+* Comptabilité
 
 ## Expositions
 

@@ -80,5 +80,5 @@ Visiblement ce salon, pour sa première édition a rempli son objectif et il y a
 
 ## Les galeries de photos :
 
-**–** [Photos de qdm](/galeries/92fe095e6c22a24d4f48b1e0/)  
-**–** [Photos d’Erik](/galeries/b856444ee7cd8f1065be238b/)
+* [Photos de qdm](/galeries/92fe095e6c22a24d4f48b1e0/)
+* [Photos d’Erik](/galeries/b856444ee7cd8f1065be238b/)

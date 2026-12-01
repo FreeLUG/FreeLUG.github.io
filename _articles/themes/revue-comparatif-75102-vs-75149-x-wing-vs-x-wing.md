@@ -20,18 +20,20 @@ A quelques mois d’intervalle, TLC nous a proposé ces deux versions. Le set 75
 La différence entre ces deux sets se limite-t-elle à un changement de couleurs ? Ou les designers de Billund ont-ils opéré quelques changements entre les deux modèles ? C’est ce que nous allons voir avec cette revue comparative des deux sets.
 
 **75102 - Poe’S X-Wing Fighter**  
-**–** Sortie : Septembre 2015  
-**–** Nombre de pièces : 702  
-**–** Prix : 99,99€  
-**–** Ratio prix/pièce : 14,24 cts/pièce  
-**–** Minifigs : 3 + le droïde BB8
+
+* Sortie : Septembre 2015
+* Nombre de pièces : 702
+* Prix : 99,99€
+* Ratio prix/pièce : 14,24 cts/pièce
+* Minifigs : 3 + le droïde BB8
 
 **75149 - Resistance X-Wing Fighter**  
-**–** Sortie : Juin 2016  
-**–** Nombre de pièces : 716  
-**–** Prix : 99,99€  
-**–** Ratio prix/pièce : 13,96 cts/pièce  
-**–** Minifigs : 3 + le droïde BB8
+
+* Sortie : Juin 2016
+* Nombre de pièces : 716
+* Prix : 99,99€
+* Ratio prix/pièce : 13,96 cts/pièce
+* Minifigs : 3 + le droïde BB8
 
 **Les boîtes.**
 

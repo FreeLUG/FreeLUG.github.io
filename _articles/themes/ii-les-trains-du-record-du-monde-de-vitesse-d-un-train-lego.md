@@ -202,8 +202,10 @@ Suite au essais à Fanabrique 2015 avec le ProtoTono il est apparu plusieurs cho
     Ce train prend la forme d’une 030 de compétition d’une longueur de 20 tenons et 6 tenons de largueur.
 
 La naissance du TDM ou Train De la Mort (qui tue) ce base sur 2 axiomes :  
-**–** Les vrais fans de train le savent, il n’y a qu’un seul type de train qui compte et qui devrais exister : "Les trains à vapeur".  
-**–** Qu’est ce qui fini par rattraper tous le monde même les plus rapide : "La mort"  
+
+* Les vrais fans de train le savent, il n’y a qu’un seul type de train qui compte et qui devrais exister : "Les trains à vapeur".
+* Qu’est ce qui fini par rattraper tous le monde même les plus rapide : "La mort"
+
 Donc battre un record inaccessible ne peut être fait que par la mort à bord d’un train à vapeur.
 
 Reste à savoir qui pourra le battre ...

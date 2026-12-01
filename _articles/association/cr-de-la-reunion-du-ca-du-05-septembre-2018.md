@@ -17,30 +17,31 @@ CR de la réunion du CA du 05 septembre 2018
 _Début de séance : 20h45_
 
 _Présents (09) :_  
-**–** Erik Amzallag  
-**–** Pierre Charles  
-**–** Sébastien Hamon  
-**–** Richard Lemeiter  
-**–** Philippe Label  
-**–** Pierrick Francou  
-**–** Pierre Laurenge  
-**–** Alexis Philippot  
-**–** Xavier Claudel
+
+* Erik Amzallag
+* Pierre Charles
+* Sébastien Hamon
+* Richard Lemeiter
+* Philippe Label
+* Pierrick Francou
+* Pierre Laurenge
+* Alexis Philippot
+* Xavier Claudel
 
 _Excusés (3) :_
 
-**–** Xavier Viallefont  
-**–** Jérôme Teissier  
-**–** Philippe Zytka
+* Xavier Viallefont
+* Jérôme Teissier
+* Philippe Zytka
 
 _Absents (0) :_
 
 _Ordre du jour :_
 
-**–** Expositions  
-**–** Point BE  
-**–** Point Bulk  
-**–** Point adhérents
+* Expositions
+* Point BE
+* Point Bulk
+* Point adhérents
 
 ## Expositions
 

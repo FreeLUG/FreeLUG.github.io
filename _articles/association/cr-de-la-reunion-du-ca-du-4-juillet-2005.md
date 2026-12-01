@@ -14,32 +14,35 @@ CR de la réunion du CA du 4 Juillet 2005
 
 **Ordre du jour**
 
-**–** Point sur la Summer AFOL’s Days  
-**–** Point d’avancement sur le bulk  
-**–** Point sur la nouvelle série de t-shirts et autres produits dérivés (il faut faire un premier choix de produits pour lundi)  
-**–** Point sur la réalisation de banderoles et d’autocollant.  
-**–** Projet d’exposition en Juillet 2006 à Rosheim  
-**–** Conditions d’adhésion d’une association à FreeLUG  
-**–** Trouver une solution (gratuite ou chiffrée) pour les impressions diverses (plaquette, FreeLUG Mag ..)  
-**–** Point sur l’avancement de vente des t-shirt, polo et bateau restant.
+* Point sur la Summer AFOL’s Days
+* Point d’avancement sur le bulk
+* Point sur la nouvelle série de t-shirts et autres produits dérivés (il faut faire un premier choix de produits pour lundi)
+* Point sur la réalisation de banderoles et d’autocollant.
+* Projet d’exposition en Juillet 2006 à Rosheim
+* Conditions d’adhésion d’une association à FreeLUG
+* Trouver une solution (gratuite ou chiffrée) pour les impressions diverses (plaquette, FreeLUG Mag ..)
+* Point sur l’avancement de vente des t-shirt, polo et bateau restant.
 
 _Présents (7)_  
-**–** Erik Amzallag  
-**–** Loys Bailly  
-**–** Jean Louis Bergamo  
-**–** Pascal Brugier  
-**–** Gael Frazier  
-**–** Philippe Label  
-**–** Marc Schickelé
+
+* Erik Amzallag
+* Loys Bailly
+* Jean Louis Bergamo
+* Pascal Brugier
+* Gael Frazier
+* Philippe Label
+* Marc Schickelé
 
 _Excusés (3)_  
-**–** Emmanuel Bonnard  
-**–** Pascal Bréard  
-**–** Yann Laurent
+
+* Emmanuel Bonnard
+* Pascal Bréard
+* Yann Laurent
 
 _Absents (2)_  
-**–** Nicolas Huyard  
-**–** Didier Malon
+
+* Nicolas Huyard
+* Didier Malon
 
 _Début de la séance : 20h06_
 

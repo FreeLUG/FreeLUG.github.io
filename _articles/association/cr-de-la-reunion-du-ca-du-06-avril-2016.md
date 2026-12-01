@@ -17,27 +17,28 @@ CR de la réunion du CA du 06 Avril 2016
 _Début de séance : 20h35_
 
 _Présents (10) :_  
-**–** Erik Amzallag  
-**–** Pierre Charles  
-**–** Antoine Clément-Larosière  
-**–** Daniela Drost  
-**–** Sébastien Hamon  
-**–** Philippe Label  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Xavier Viallefont  
-**–** Yannick Vignat
+
+* Erik Amzallag
+* Pierre Charles
+* Antoine Clément-Larosière
+* Daniela Drost
+* Sébastien Hamon
+* Philippe Label
+* Pierre Laurenge
+* Richard Lemeiter
+* Xavier Viallefont
+* Yannick Vignat
 
 _Excusés (1) :_
 
-**–** Jérôme Teissier
+* Jérôme Teissier
 
 _Absents (0) :_
 
 _Ordre du jour :_
 
-**–** Expositions  
-**–** Points Briqu’Events
+* Expositions
+* Points Briqu’Events
 
 -   BC Villeurbanne (1er retour)
 -   BE Combrailles
@@ -46,19 +47,19 @@ _Ordre du jour :_
 -   BE Lomme
 -   Exposition de Versailles
 
-**–** Ambassadeur  
-**–** Point "community manager"  
-**–** Remplacement du poste de Lucie  
-**–** FreeLUG 2.0  
-**–** Point investissement  
-**–** Local  
-**–** Autres  
-**–** Goodies 2017 : Que prévoit-on ?  
-**–** Commandes Minifig  
-**–** Distribution badges et T-shirts  
-**–** Assurance (Information des adhérents sur les réponses reçues par Antoine)  
-**–** Point adhérent  
-**–** Point comptabilité
+* Ambassadeur
+* Point "community manager"
+* Remplacement du poste de Lucie
+* FreeLUG 2.0
+* Point investissement
+* Local
+* Autres
+* Goodies 2017 : Que prévoit-on ?
+* Commandes Minifig
+* Distribution badges et T-shirts
+* Assurance (Information des adhérents sur les réponses reçues par Antoine)
+* Point adhérent
+* Point comptabilité
 
 ## Expositions
 
@@ -68,7 +69,7 @@ L’association FreeLUG a été invitée à participer à un Festival du Jeu int
 
 ## Points Briqu’Events
 
-**–** BC Villeurbanne
+* BC Villeurbanne
 
 La Briqu’Convention de Villeurbanne s’est déroulée le WE dernier avec succès. Il a été comptabilisé 2990 entrées. Il y avait une cinquantaine d’exposants, une dizaine d’AFOLs, 3 exposés et un draft mémorable a été organisé.  
 Quelques remarques sur les salles très/trop remplies. Le bilan sera fait avec Fabrice et les étudiants après les vacances d’avril.  
@@ -77,27 +78,27 @@ Les articles sur le site FreeLUG doivent être rédigés/finalisés :
 -   Article 2015 à publier
 -   Article 2016 à initier
 
-**–** BE Combrailles
+* BE Combrailles
 
 Il reste quelques détails à mettre au point avant le grand week-end. Tout s’annonce bien.
 
-**–** BE Montdidier
+* BE Montdidier
 
 L’organisation suit son cours. Le partenariat avec Picwic est reconduit, les anciens exposants ont été recontactés, l’affiche est terminée et en attente de validation par LEGO. Les commentaires de LEGO ont tous été intégrés.
 
-**–** BE Veneux-les-Sablons
+* BE Veneux-les-Sablons
 
 Rien de spécial pour le moment.
 
-**–** BE Lomme
+* BE Lomme
 
 L’annonce a été faite sur la liste et le wiki initié. Le repérage de la salle a été effectué. La prochaine réunion de préparation est programmée le 19 avril. Les sujets suivants seront abordés : Montage du rendez-vous avec l’association APE, préparation de l’affiche et du flyer afin de les faire valider rapidement par LEGO. L’objectif est de pouvoir lancer la communication à l’expo de Ch’tiLUG en mai.
 
-**–** BE Lyon
+* BE Lyon
 
 Rien de spécial pour le moment.
 
-**–** BE Toulouse
+* BE Toulouse
 
 Rien de spécial pour le moment.
 

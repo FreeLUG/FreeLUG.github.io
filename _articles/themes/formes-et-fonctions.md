@@ -61,14 +61,15 @@ Parfois, la pièce doit être spectaculairement déformée pour être détourné
 ![](/media/archive/2010/a41e0f49f2ce82f53fd68274.webp)
 
 En vrac, voici quelques autres exemples non illustrés :  
-**–** viaduc avec des rails ;  
-**–** sextant utilisé en porte lampe (épicerie) ;  
-**–** les grosses roues space, en guise de réacteurs ;  
-**–** le part-buffle pour faire un radar ;  
-**–** les cerises + serpents rouges pour faire des boyaux ;  
-**–** la barbe tan qui sert de décoration sur le manège ;  
-**–** les deux bassines qui se transforment en tonneau sur le toit de la caserne "1932" ;  
-**–** le pare brise de bus qui se transforme en arrêt de bus ;  
-**–** les deux cerises qui se transforment en corne d’escargot.
+
+* viaduc avec des rails ;
+* sextant utilisé en porte lampe (épicerie) ;
+* les grosses roues space, en guise de réacteurs ;
+* le part-buffle pour faire un radar ;
+* les cerises + serpents rouges pour faire des boyaux ;
+* la barbe tan qui sert de décoration sur le manège ;
+* les deux bassines qui se transforment en tonneau sur le toit de la caserne "1932" ;
+* le pare brise de bus qui se transforme en arrêt de bus ;
+* les deux cerises qui se transforment en corne d’escargot.
 
 Avant de nous quitter, nous vous encourageons vivement à partager vos trouvailles en réponse à cet article.

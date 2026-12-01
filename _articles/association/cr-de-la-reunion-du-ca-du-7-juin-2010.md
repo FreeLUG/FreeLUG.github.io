@@ -17,39 +17,42 @@ CR de la réunion du CA du 7 juin 2010
 _Début de séance : 20h02_
 
 _Présents (11) :_  
-**–** Erik Amzallag  
-**–** Emmanuel Bonnard  
-**–** Pierre Charles  
-**–** Pierrick Dauny  
-**–** Daniela Drost  
-**–** Nicolas Huyard  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Jérôme Teissier  
-**–** Laurent Thevenard  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Emmanuel Bonnard
+* Pierre Charles
+* Pierrick Dauny
+* Daniela Drost
+* Nicolas Huyard
+* Pierre Laurenge
+* Richard Lemeiter
+* Jérôme Teissier
+* Laurent Thevenard
+* Xavier Viallefont
 
 _Ordre du jour :_
 
 -   Expositions validées :  
-    **–** Animation à Saint-Avertin  
-    **–** Exposition à Goderville  
-    **–** Exposition à Fonsorbes  
-    **–** LEGOWORLD
+
+    * Animation à Saint-Avertin
+    * Exposition à Goderville
+    * Exposition à Fonsorbes
+    * LEGOWORLD
 
 -   Points de discussion :  
-    **–** Stock de sweats et t-shirts  
-    **–** Remboursement des sweats jaunis  
-    **–** Achat groupé "BrickJournal"  
-    **–** Commandes LUGBulk  
-    **–** Achat plaques de bases pour l’association _via_ le LUGBulk  
-    **–** REF 2010  
-    **–** REF 2011  
-    **–** Commande Minifigs série 1  
-    **–** Point AG 2011  
-    **–** Point voyage à Billund  
-    **–** Vente camion 3221  
-    **–** Briques CA
+
+    * Stock de sweats et t-shirts
+    * Remboursement des sweats jaunis
+    * Achat groupé "BrickJournal"
+    * Commandes LUGBulk
+    * Achat plaques de bases pour l’association _via_ le LUGBulk
+    * REF 2010
+    * REF 2011
+    * Commande Minifigs série 1
+    * Point AG 2011
+    * Point voyage à Billund
+    * Vente camion 3221
+    * Briques CA
 
 ## Expositions validées
 
@@ -97,9 +100,10 @@ Certains adhérents ont acheté un sweat jauni suite à un problème de cartons 
 Le CA a décidé de procédé à l’achat groupé du fanzine "BrickJournal". 18 adhérents sont intéressés, la commande étant complétée pour avoir la réduction (à partir de 25 exemplaires commandés). Ces magazines supplémentaires seront proposés à la vente aux adhérents ayant raté la pré-commande ou éventuellement sur des expositions.
 
 -   Vote :  
-    **–** 6 pour  
-    **–** 3 contre  
-    **–** 2 abstentions
+
+    * 6 pour
+    * 3 contre
+    * 2 abstentions
 
 **Commandes LUGBulk**
 
@@ -112,9 +116,10 @@ Le CA a décidé, à l’unanimité, que les frais d’envois de la commande dep
 Le CA décide de compléter la commande LUGBulk avec des plaques de base pour l’association pour atteindre le montant maximum, dans le cas où les adhérents participants n’utilisent pas entièrement leur part. Les couleurs de ces plaques seront décidés plus tard et en fonction du nombre commandable.
 
 -   Vote :  
-    **–** 5 pour (dont la voix prépondérante du président)  
-    **–** 5 contre  
-    **–** 1 abstention
+
+    * 5 pour (dont la voix prépondérante du président)
+    * 5 contre
+    * 1 abstention
 
 **REF 2010**
 
@@ -123,9 +128,10 @@ Le CA fait le point sur la Rencontre Estivale FreeLUG. L’organisation se passe
 Il a été proposé au CA l’achat d’un set d’occasion pour une éventuelle tombola. Le CA a décidé qu’il était préférable d’utiliser des lots venant du stock de l’association.
 
 -   Vote sur l’achat du set d’occasion :  
-    **–** 5 contre  
-    **–** 2 pour  
-    **–** 4 abstentions
+
+    * 5 contre
+    * 2 pour
+    * 4 abstentions
 
 **REF 2011**
 
@@ -140,9 +146,10 @@ La commande de la série 1 des Minifigs à collectionner à été passée par Xa
 La date de l’AG FreeLUG 2011 est fixée. Elle se déroulera les 19 et 20 mars 2011 à Veneux-les-Sablons (77).
 
 -   La formule sera identique à celle de 2010 :  
-    **–** assemblée générale le samedi après-midi ;  
-    **–** exposition publique le dimanche après-midi ;  
-    **–** activités LEGO sur le reste du week-end.
+
+    * assemblée générale le samedi après-midi ;
+    * exposition publique le dimanche après-midi ;
+    * activités LEGO sur le reste du week-end.
 
 **Point voyage à Billund**
 

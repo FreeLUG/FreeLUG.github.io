@@ -29,32 +29,32 @@ La plupart des tailles existent depuis la fin des années 1970 sauf l’axe de 5
 
 Certains axes, employés dans certains sets comme décorations plus qu’en tant qu’éléments techniques, sont apparus depuis en d’autres couleurs :
 
-**–** blanc en 1996 ([Space Shuttle](http://guide.lugnet.com/set/8480))  
-**–** vert en 1997 ([Barcode multi-set](http://guide.lugnet.com/set/8479))  
-**–** rouge en 1999 ([Super Street Sensation](http://guide.lugnet.com/set/8448))  
-**–** brun en 2001 ([Sopwith Camel](http://guide.lugnet.com/set/3451))  
-**–** tan en 2003 ([Saturn V Moon Mission](http://guide.lugnet.com/set/7468))
+* blanc en 1996 ([Space Shuttle](http://guide.lugnet.com/set/8480))
+* vert en 1997 ([Barcode multi-set](http://guide.lugnet.com/set/8479))
+* rouge en 1999 ([Super Street Sensation](http://guide.lugnet.com/set/8448))
+* brun en 2001 ([Sopwith Camel](http://guide.lugnet.com/set/3451))
+* tan en 2003 ([Saturn V Moon Mission](http://guide.lugnet.com/set/7468))
 
 ![](/media/archive/2005/a0869c698e89075f4b3f827f.webp)
 
 Après près de 20 ans sans changements, la société LEGO® nous a offert 6 nouvelles couleurs (avec le gris) en l’espace de 7 ans. Toutefois notre enthousiasme doit être modéré à la fois par le faible éventail de tailles proposées dans ces couleurs aujourd’hui :
 
-**–** le tan en 6 uniquement  
-**–** le brun en 4 et 8  
-**–** le vert en 4,10 et 12
+* le tan en 6 uniquement
+* le brun en 4 et 8
+* le vert en 4,10 et 12
 
 et par le très faible nombre de sets qui contiennent ces couleurs et donc au final la très faible disponibilité de ces pièces :
 
-**–** le tan :
+* le tan :
 
 -   4 axes dans le [Saturn V Moon Mission](http://guide.lugnet.com/set/7468)
 
-**–** le brun :
+* le brun :
 
 -   10 axes de 4 ([Sopwith Camel](http://guide.lugnet.com/set/3451))
 -   5 axes de 8 ([Sopwith Camel](http://guide.lugnet.com/set/3451) et [Scary Laboratory](http://www.peeron.com/inv/sets/1382-1))
 
-**–** le vert :
+* le vert :
 
 -   9 axes de 4 ([Barcode multi-set](http://guide.lugnet.com/set/8479) et [Republic Gunship](http://www.peeron.com/inv/sets/7163-1))
 -   7 axes de 10 ([Barcode multi-set](http://guide.lugnet.com/set/8479))
@@ -62,8 +62,8 @@ et par le très faible nombre de sets qui contiennent ces couleurs et donc au fi
 
 En guise de conclusion, rappelez vous aussi des nombreuses variantes :
 
-**–** [axes avec tenon](http://www.peeron.com/inv/parts/6587)  
-**–** [axes avec arrêt](http://www.peeron.com/inv/parts/32209)  
-**–** [axes flexibles](http://www.peeron.com/inv/parts/32199)
+* [axes avec tenon](http://www.peeron.com/inv/parts/6587)
+* [axes avec arrêt](http://www.peeron.com/inv/parts/32209)
+* [axes flexibles](http://www.peeron.com/inv/parts/32199)
 
 que nous oublions trop souvent alors qu’ils peuvent remplacer avantageusement les axes classiques dans certaines applications.

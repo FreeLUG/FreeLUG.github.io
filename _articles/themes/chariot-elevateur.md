@@ -45,6 +45,6 @@ Enfin pour complèter le modèle, j’ai créé une petite palette, sans trop r�
 
 Les inconvénients de ce modèle :
 
-**–** si la potence est verticale, elle frotte sur le sol, mais la relever d’une plate rend le chariot trop haut et gache ses proportions.
+* si la potence est verticale, elle frotte sur le sol, mais la relever d’une plate rend le chariot trop haut et gache ses proportions.
 
-**–** La tête de la minifig touche un peu le toit. Pierre Normandin m’avait proposé de rapprocher le siège d’un demi tenon, mais je trouve qu’un des détails qui font que le modèle est ressemblant, est l’espace libre entre le bloc moteur sur lequel est posé le siège et le volant. C’est espace sert en théorie au pilote à mettre ses jambes, et c’est vrai qu’une minifig ne peut pas plier les genoux, mais bon, au niveau du look, je préfère ma version. Sur la première image, vous pouvez observer la variante proposée par Pierre.
+* La tête de la minifig touche un peu le toit. Pierre Normandin m’avait proposé de rapprocher le siège d’un demi tenon, mais je trouve qu’un des détails qui font que le modèle est ressemblant, est l’espace libre entre le bloc moteur sur lequel est posé le siège et le volant. C’est espace sert en théorie au pilote à mettre ses jambes, et c’est vrai qu’une minifig ne peut pas plier les genoux, mais bon, au niveau du look, je préfère ma version. Sur la première image, vous pouvez observer la variante proposée par Pierre.

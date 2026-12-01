@@ -17,30 +17,32 @@ CR de la réunion du CA du 10 avril 2019
 _Début de séance : 20h40_
 
 _Présents (7) :_  
-**–** Xavier Viallefont  
-**–** Sébastien Hamon  
-**–** Richard Lemeiter  
-**–** Philippe Label  
-**–** Pierrick Francou  
-**–** Alexis Philippot  
-**–** Xavier Claudel
+
+* Xavier Viallefont
+* Sébastien Hamon
+* Richard Lemeiter
+* Philippe Label
+* Pierrick Francou
+* Alexis Philippot
+* Xavier Claudel
 
 _Excusés (4) :_  
-**–** Pierre Charles (en retard)  
-**–** Jérôme Teissier  
-**–** Philippe Zytka  
-**–** Erik Amzallag
+
+* Pierre Charles (en retard)
+* Jérôme Teissier
+* Philippe Zytka
+* Erik Amzallag
 
 _Absents (1) :_  
 Pierre Laurenge
 
 _Ordre du jour :_
 
-**–** Point expositions  
-**–** Point Briqu’Event  
-**–** Info Bulk Events  
-**–** Badges et vêtements FreeLUG  
-**–** Point adhérents
+* Point expositions
+* Point Briqu’Event
+* Info Bulk Events
+* Badges et vêtements FreeLUG
+* Point adhérents
 
 ## Point expositions
 

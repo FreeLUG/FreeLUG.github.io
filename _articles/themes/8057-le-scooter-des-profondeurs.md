@@ -13,10 +13,10 @@ source_url: "https://www.freelug.org/spip.php?article1081"
 
 Premier véhicule de la série, le scooter des profondeurs est bien utile pour explorer les fonds marins et échapper rapidement à tous les dangers.
 
-**–** Référence : 8057  
-**–** Nom : Le scooter des profondeurs  
-**–** Nombre de pièces : 64  
-**–** Prix : 9,90€ sur le [S@H](http://shop.lego.com/ByTheme/Product.aspx?p=8057&cn=616&d=70)
+* Référence : 8057
+* Nom : Le scooter des profondeurs
+* Nombre de pièces : 64
+* Prix : 9,90€ sur le [S@H](http://shop.lego.com/ByTheme/Product.aspx?p=8057&cn=616&d=70)
 
 Commençons par découvrir la boîte et son contenu.
 

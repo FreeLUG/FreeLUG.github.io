@@ -23,11 +23,12 @@ Après la Belgique et l’Allemagne en 2006 et 2007, des exposants de Suisse et 
 Se faire plaisir et partager notre passion, voici une nouvelle fois l’esprit que nous souhaitons donner à Fana’briques 2008.
 
 Se faire plaisir en venant exposer ses créations ou sa collection mais aussi en participant aux « festivités » dont voici le menu :  
-**–** Tentative de Record du Monde de Vitesse du Train Grande Vitesse (T.G.V) LEGO ;  
-**–** Très grand Réseau de Train LEGO piloté en DCC ;  
-**–** Les jeux Olympiques Minifig et Maxifig ;  
-**–** GBB ou GBC taille XXL (parions sur 100 modules) ;  
-**–** Concours Création Enfants.
+
+* Tentative de Record du Monde de Vitesse du Train Grande Vitesse (T.G.V) LEGO ;
+* Très grand Réseau de Train LEGO piloté en DCC ;
+* Les jeux Olympiques Minifig et Maxifig ;
+* GBB ou GBC taille XXL (parions sur 100 modules) ;
+* Concours Création Enfants.
 
 Des lots de valeur (la plupart sous forme de Boites LEGO) seront distribués aux gagnants des différents concours :  
 Concours TGV (un prix pour chaque catégorie et un prix pour le plus beau train), Concours enfants (trois prix), concours Maxifig (trois prix) et deux gagnants tirés au sort parmi les exposants (1er lot valeur 80 euros, 2ème Lot, Valeur 40 euros).
@@ -36,7 +37,7 @@ Une surface de vente proposera des produits LEGO neufs et occasions. Les exposan
 
 Modalités espace vente :
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Espace_Vente.pdf "PDF - 54.6 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/0257f70fe8f6e350f768742f.pdf "PDF - 54.6 kio")
 
 **Espace vente**
 
@@ -44,7 +45,7 @@ La REF (Rencontre Estivale de FreeLUG) se déroulera peut-être lors de Fana’b
 
 Le programme du week-end :
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/ProgrammeFB.pdf "PDF - 78.5 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/e32a388a117ca4fb55439a12.pdf "PDF - 78.5 kio")
 
 **Le programme**
 
@@ -52,11 +53,11 @@ Le programme du week-end :
 
 Vous pouvez consulter les modalités d’accueil sur la fiche d’inscription à retourner par e-mail obligatoirement avant le 15 Mai :
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/aab.pdf "PDF - 30 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/9a455d6f5c313d2afc782f08.pdf "PDF - 30 kio")
 
 **Bulletin d’inscription (pdf)**
 
-[![](/media/archive/2004/7fe251d6b39597811439d705.svg)](https://www.freelug.org/IMG/doc/Bulletin_inscription.doc "Word - 31.5 kio")
+[![](/media/archive/2004/7fe251d6b39597811439d705.svg)](/media/archive/documents/a0befddca1a64f810d6f2156.doc "Word - 31.5 kio")
 
 **Bulletin d’inscription (doc)**
 
@@ -77,7 +78,7 @@ Le plus rapide de chaque catégorie (Record officiel et Pour voir) se verra reme
 
 _Voir le règlement complet "Record TGV" :_
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Modalites_TGV.pdf "PDF - 272.4 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/c1c79af46cdec88f12b5f1c4.pdf "PDF - 272.4 kio")
 
 **Modalités TGV**
 
@@ -115,6 +116,6 @@ Thierry ( th.meyer@wanadoo.fr )
 
 ## Documents joints
 
--   **[Bulletin](https://www.freelug.org/IMG/pdf/Bulletin_d_inscription.pdf "Télécharger PDF - 30 kio")**
+-   **[Bulletin](/media/archive/documents/9a455d6f5c313d2afc782f08.pdf "Télécharger PDF - 30 kio")**
     
     15 janvier 2008 \- PDF - 30 kio

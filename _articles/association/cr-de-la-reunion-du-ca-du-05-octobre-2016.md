@@ -17,56 +17,58 @@ CR de la réunion du CA du 05 Octobre 2016
 _Début de séance : 20h40_
 
 _Présents (9) :_  
-**–** Erik Amzallag  
-**–** Pierre Charles (à partir de 21h05)  
-**–** Antoine Clément-Larosière  
-**–** Arnaud Gindre  
-**–** Daniela Drost (jusqu’à 22h00, donne ensuite son pouvoir à Erik)  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Xavier Viallefont  
-**–** Yannick Vignat
+
+* Erik Amzallag
+* Pierre Charles (à partir de 21h05)
+* Antoine Clément-Larosière
+* Arnaud Gindre
+* Daniela Drost (jusqu’à 22h00, donne ensuite son pouvoir à Erik)
+* Pierre Laurenge
+* Richard Lemeiter
+* Xavier Viallefont
+* Yannick Vignat
 
 _Excusés (3) :_  
-**–** Sébastien Hamon (donne son pouvoir à Erik)  
-**–** Philippe Label (donne son pouvoir à Richard)  
-**–** Jérôme Teissier (donne son pouvoir à Pierre L.)
+
+* Sébastien Hamon (donne son pouvoir à Erik)
+* Philippe Label (donne son pouvoir à Richard)
+* Jérôme Teissier (donne son pouvoir à Pierre L.)
 
 _Absents (0) :_
 
 _Ordre du jour :_
 
-**–** Point Briqu’Events  
-**–** Point des expositions à valider ou validées récemment  
-**–** Point REF (compta, etc)  
-**–** Point sur Histoire en Briques  
-**–** Point sur les commandes des minifigs  
-**–** Point sur le bulk  
-**–** Week-End groupe de travail Briqu’Expo  
-**–** Groupe de travail Site Internet et Forum  
-**–** Point adhérents
+* Point Briqu’Events
+* Point des expositions à valider ou validées récemment
+* Point REF (compta, etc)
+* Point sur Histoire en Briques
+* Point sur les commandes des minifigs
+* Point sur le bulk
+* Week-End groupe de travail Briqu’Expo
+* Groupe de travail Site Internet et Forum
+* Point adhérents
 
 ## Point Briqu’Events
 
-**–** Briqu’Expo Veneux 2016
+* Briqu’Expo Veneux 2016
 
 Ce fut une bonne expo, avec une bonne ambiance et 1240 visiteurs. Le budget s’annonce légèrement déficitaire pour cette 5ème édition. Nous attendons bilan financier définitif.
 
-**–** Briqu’Expo Lomme 2016
+* Briqu’Expo Lomme 2016
 
 A 3 jours de l’exposition : Encore pas mal de chose à faire en logistique, mais les rôles sont répartis avec l’APE. La salle sera préparée jeudi pour accueillir des exposants dès vendredi. 21 exposants sont attendus. La communication a été faite, la Minifig exclusive est prête.
 
 Le magasin Pic Wic a lâché l’organisation (problème de stock en magasin). La présence cependant d’un graveur et d’un libraire est confirmée.
 
-**–** Briqu’Expo Montdidier 2016
+* Briqu’Expo Montdidier 2016
 
 Bilan financier à finaliser.
 
-**–** Briqu’Convention Villeurbanne 2017
+* Briqu’Convention Villeurbanne 2017
 
 La première réunion avec les élèves prévue ce mois ci.
 
-**–** Briqu’Expo Lyon 2017
+* Briqu’Expo Lyon 2017
 
 RDV cette semaine avec Radio Scoop pour reconduire le partenariat BE/BC, et RDV la semaine prochaine avec des Foodtruck. Préparation des dossiers subventions en cours.
 
@@ -100,9 +102,10 @@ Eric Jousse souhaite donc mettre un terme au protocole d’accord, afin que Free
 Il souhaite toutefois organiser une dernière exposition à Châteauroux en fin d’année avec ces œuvres. FreeLUG pourrait donc récupérer les œuvres restantes dès mi janvier.
 
 A ce jour, Epicure renonce dès à présent aux œuvres suivantes :  
-**–** Hôtel Beauharnais (que FreeLUG a gardé depuis la Briqu’Expo LVDB)  
-**–** Le bicorne (Epicure en a fait une version différente de leur côté)  
-**–** Le tableau de Joséphine (même chose).
+
+* Hôtel Beauharnais (que FreeLUG a gardé depuis la Briqu’Expo LVDB)
+* Le bicorne (Epicure en a fait une version différente de leur côté)
+* Le tableau de Joséphine (même chose).
 
 Le document stipulant cela a été approuvé par le CA : 12 votes POUR, 0 vote CONTRE, et 0 ABSTENTION.
 

@@ -17,8 +17,9 @@ Les 21 et 22 novembre se déroulera la 5eme édition des "24H du jeu" à Theix p
 Du samedi 14h au dimanche 18h **NON-STOP** : jeux de société, de rôle, de plateau, d’enquêtes...
 
 Seront présents :  
-**–** Jean-marc Barré et son réseau train/ferries nouvellement illuminé  
-**–** et Ronan avec sa collection de 850 minifigs plus une maquette jouable du jeu de plateau le "Space Hulk" réalisée spécialement pour l’occasion.
+
+* Jean-marc Barré et son réseau train/ferries nouvellement illuminé
+* et Ronan avec sa collection de 850 minifigs plus une maquette jouable du jeu de plateau le "Space Hulk" réalisée spécialement pour l’occasion.
 
 Entrée libre,
 

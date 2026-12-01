@@ -14,40 +14,42 @@ CR de la réunion du CA du 1er Août 2005
 
 **Ordre du jour**
 
-**–** Bilan des Summer AFOL’s Days à Reims  
-**–** Point d’avancement sur le bulk  
-**–** Point sur la nouvelle série de t-shirts et autres produits dérivés  
-**–** Point sur la réalisation de banderoles et d’autocollants  
-**–** Etat des demandes de devis pour l’impression de plaquettes et du FreeLUG Mag  
-**–** Dans quelles conditions préparer le bulk3 ?
+* Bilan des Summer AFOL’s Days à Reims
+* Point d’avancement sur le bulk
+* Point sur la nouvelle série de t-shirts et autres produits dérivés
+* Point sur la réalisation de banderoles et d’autocollants
+* Etat des demandes de devis pour l’impression de plaquettes et du FreeLUG Mag
+* Dans quelles conditions préparer le bulk3 ?
 
 _Présents (10)_  
-**–** Erik Amzallag  
-**–** Loys Bailly  
-**–** Jean Louis Bergamo  
-**–** Emmanuel Bonnard  
-**–** Pascal Bréard  
-**–** Pascal Brugier  
-**–** Gaël Frazier  
-**–** Nicolas Huard  
-**–** Philippe Label  
-**–** Marc Schickelé
+
+* Erik Amzallag
+* Loys Bailly
+* Jean Louis Bergamo
+* Emmanuel Bonnard
+* Pascal Bréard
+* Pascal Brugier
+* Gaël Frazier
+* Nicolas Huard
+* Philippe Label
+* Marc Schickelé
 
 _Absents (2)_  
-**–** Yann Laurent  
-**–** Didier Malon
+
+* Yann Laurent
+* Didier Malon
 
 _Début de la réunion : 20h05_
 
 **Bilan des Summer AFOL’s Days à Reims**
 
-**–** Le bilan est formidable pour tous. Un article a été rédigé en anglais pour BrickJournal, la version francaise pour FreeLUG ne devrait pas tarder.
+* Le bilan est formidable pour tous. Un article a été rédigé en anglais pour BrickJournal, la version francaise pour FreeLUG ne devrait pas tarder.
 
 Toutefois, on peut noter un léger manque de communication sur l’événement, dû entre autre à l’organisation un peu tardive. Nous étions tout de même 45 (AFOLs et familles).
 
 Egalement, des petits problèmes de planning entre les différents événements, réunion du CA et réunion de préparation avec les organisateurs du LEGOWorld sont venus perturber le bon déroulement des festivités.
 
-**–** Bilan financier :
+* Bilan financier :
 
 -   Location de la salle : 420 Euro ;
 -   Dons : 50 Euro ;
@@ -55,7 +57,7 @@ Egalement, des petits problèmes de planning entre les différents événements,
 
 Dix exemplaires du journal dans lequel nous sommes ont été envoyés à Nicolas, qui va les remettre aux membres les ayant demandés. Nicolas va tenter de réaliser un scan de l’article.
 
-**–** Préparation SAD 2006
+* Préparation SAD 2006
 
 La date limite de dépot des candidatures est fixée 31 octobre 2005 (9 pour ; 1 contre).
 
@@ -77,9 +79,9 @@ Une liste d’articles va être proposée. Un sondage auprès des adhérents per
 
 _Devis rapporté par Emmanuel_
 
-**–** Autocollants : 1 euro la planche A4 quelques soit le nombre dessus
+* Autocollants : 1 euro la planche A4 quelques soit le nombre dessus
 
-**–** Banderoles : Etant donné la faible quantité de proposition, et les besoins, trois banderoles différentes ont été retenues par le CA. Le coût de réalisation, non connu à l’heure de la réunion, dictera la quantité.
+* Banderoles : Etant donné la faible quantité de proposition, et les besoins, trois banderoles différentes ont été retenues par le CA. Le coût de réalisation, non connu à l’heure de la réunion, dictera la quantité.
 
 Les choix retenus sont disponibles dans la galerie de FreeLUG [http://gallery.freelug.org/Banderole](http://gallery.freelug.org/Banderole).
 
@@ -102,7 +104,7 @@ Chiffrage obtenu après réunion :
 -   banderole bachée, format 1x3m, finition 8 oeillets 190.25 Euro HT
 -   affiche bachée, format 0.70x1m, finition 4 oeillets 65.41 Euro HT
 
-**–** Devis pour l’impression de plaquettes et du FreeLUG Mag
+* Devis pour l’impression de plaquettes et du FreeLUG Mag
 
 _Devis rapporté par Emmanuel_
 

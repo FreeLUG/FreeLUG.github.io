@@ -28,7 +28,7 @@ Les visiteurs ont pu profiter du réseau de train exposé et pour construire ave
 
 Photos de Denis :
 
-[![](/media/archive/2018/14f0811d6b86494cb02bc4d1.svg)](https://www.freelug.org/IMG/pptx/aubiet_2018_v2.pptx "Powerpoint - 2.9 Mio")
+[![](/media/archive/2018/14f0811d6b86494cb02bc4d1.svg)](/media/archive/documents/912f3736d4735328886cd538.pptx "Powerpoint - 2.9 Mio")
 
 Bonus :
 

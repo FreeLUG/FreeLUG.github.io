@@ -27,18 +27,20 @@ Ci dessous, une illustration du set LEGO de base et du set LEGO revu pour les f�
 [![](/media/archive/4037fb33947071baedcab5af.jpg)](/media/archive/4037fb33947071baedcab5af.jpg)
 
 Pour ce faire, quelques petites règles propres au concours vous sont imposées :  
-**–** Le set de base choisi pour être revisité doit être compris entre 50 et 1000 pièces  
-**–** Pas de set Star Wars (car déjà produit par LEGO) ni de Duplo pour ce concours mais toutes les autres gammes sont autorisées (City, Friends, Fabuland, Train, Technic, Marvel...)  
-**–** Comme vous l’avez remarqué, le set revisité par LEGO pour les employés comporte 300 pièces de plus que l’original, donc votre création peut également apporter des éléments autres que le modèle d’origine à hauteur de 40% environ. Les éléments peuvent être un petit décor, des figurines en plus, un véhicule supplémentaire tout en gardant à l’esprit que le résultat final doit avoir l’allure d’un set que LEGO pourrait commercialiser (donc éviter la plaque de base de 32 x 32 par exemple qui est rarement vendu avec un set)  
-**–** Les stickers perso sont exceptionnellement autorisés pour ce concours  
-**–** Le set d’origine doit être facilement reconnaissable, le volume global doit être le même.
+
+* Le set de base choisi pour être revisité doit être compris entre 50 et 1000 pièces
+* Pas de set Star Wars (car déjà produit par LEGO) ni de Duplo pour ce concours mais toutes les autres gammes sont autorisées (City, Friends, Fabuland, Train, Technic, Marvel...)
+* Comme vous l’avez remarqué, le set revisité par LEGO pour les employés comporte 300 pièces de plus que l’original, donc votre création peut également apporter des éléments autres que le modèle d’origine à hauteur de 40% environ. Les éléments peuvent être un petit décor, des figurines en plus, un véhicule supplémentaire tout en gardant à l’esprit que le résultat final doit avoir l’allure d’un set que LEGO pourrait commercialiser (donc éviter la plaque de base de 32 x 32 par exemple qui est rarement vendu avec un set)
+* Les stickers perso sont exceptionnellement autorisés pour ce concours
+* Le set d’origine doit être facilement reconnaissable, le volume global doit être le même.
 
 ## Participation
 
 Vous avez jusqu’au **dimanche 10 janvier 2021 à 23h59** pour envoyer :  
-**–** 8 photos maximum ou le lien permettant de les visualiser (wetransfer...) de votre création à l’adresse orga-concours@freelug.org.  
-**–** La référence du set de base  
-**–** Un titre et un petit texte de présentation façon catalogue LEGO avec pleins d’adjectifs dont LEGO est friand (Ex : Contient un superbe extincteur rouge composé de 2 pièces….). N’hésitez pas à glisser une petite pointe d’humour dans votre description.
+
+* 8 photos maximum ou le lien permettant de les visualiser (wetransfer...) de votre création à l’adresse orga-concours@freelug.org.
+* La référence du set de base
+* Un titre et un petit texte de présentation façon catalogue LEGO avec pleins d’adjectifs dont LEGO est friand (Ex : Contient un superbe extincteur rouge composé de 2 pièces….). N’hésitez pas à glisser une petite pointe d’humour dans votre description.
 
 La récompense pour le vainqueur du concours catégorie « Réel » sera composée du set LEGO Ref 10263 - Creator Expert - Winter Village Fire Station
 
@@ -52,12 +54,12 @@ Le nombre de gagnants pourra être adapté selon le nombre de participants au co
 
 ## Les règles générales
 
-**–** Les photos ne devront contenir aucune information permettant d’identifier leur auteur. Pas de photomontage et idéalement un fond uni.  
-**–** Ce concours est ouvert à tous les membres à jour de leur cotisation.  
-**–** Une seule participation par adhérent.  
-**–** La création devra être faite pour ce concours et ne jamais avoir été présentée ou diffusée auparavant.  
-**–** Seules les briques de la marque LEGO inscrites au catalogue Bricklink sont autorisées, ainsi que les pièces des goodies FreeLUG et minifigurines FreeLUG. Pas de Duplo.  
-**–** Les participants donnent l’autorisation de publication de leurs photos et vidéo sur le site FreeLUG et ses extensions (Forum, Instagram, Snapchat, Flickr, Facebook, YouTube…).
+* Les photos ne devront contenir aucune information permettant d’identifier leur auteur. Pas de photomontage et idéalement un fond uni.
+* Ce concours est ouvert à tous les membres à jour de leur cotisation.
+* Une seule participation par adhérent.
+* La création devra être faite pour ce concours et ne jamais avoir été présentée ou diffusée auparavant.
+* Seules les briques de la marque LEGO inscrites au catalogue Bricklink sont autorisées, ainsi que les pièces des goodies FreeLUG et minifigurines FreeLUG. Pas de Duplo.
+* Les participants donnent l’autorisation de publication de leurs photos et vidéo sur le site FreeLUG et ses extensions (Forum, Instagram, Snapchat, Flickr, Facebook, YouTube…).
 
 ## Désignation du vainqueur
 

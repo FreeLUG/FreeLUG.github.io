@@ -27,17 +27,19 @@ Quand je parle de stickers je veux dire autocollants fait maisons. C’est une m
 
 Matériel :
 
-**–** une imprimante  
-**–** du papier adhésif  
-**–** un cutter
+* une imprimante
+* du papier adhésif
+* un cutter
 
 Variante :  
-**–** impression professionnelle (beaucoup plus chère)  
-**–** décalcomanies
+
+* impression professionnelle (beaucoup plus chère)
+* décalcomanies
 
 Exemples :  
-**–** [Les containers](http://photos.freelug.org/picture.php?cat=42&image_id=2387&expand=all)  
-**–** [Des torses de minifigs](http://www.brickshelf.com/cgi-bin/gallery.cgi?m=Kaminoan)
+
+* [Les containers](http://photos.freelug.org/picture.php?cat=42&image_id=2387&expand=all)
+* [Des torses de minifigs](http://www.brickshelf.com/cgi-bin/gallery.cgi?m=Kaminoan)
 
 ## 2) La mise en peinture.
 
@@ -49,7 +51,8 @@ Si la peinture est une peinture à l’eau type gouache vous avez l’espoir de 
 Si la peinture est une peinture solvantée type peinture à maquette, il n’y a que très peu d’espoir, car ce type de peinture ne s’enlève qu’à l’aide de solvants puissants qui attaquent aussi le plastique de la brique.
 
 Exemple :  
-**–** [Minifig starwars custom](http://www.ozbricks.com/jediagh/a_customs/figures/sw_figures.htm)
+
+* [Minifig starwars custom](http://www.ozbricks.com/jediagh/a_customs/figures/sw_figures.htm)
 
 ## 3) Le collage.
 
@@ -60,8 +63,9 @@ Pour la "récupération", c’est encore plus désespérée qu’avec la peintur
 Les employés de la société LEGO® utilisent un petit marteau et un burin lorsqu’ils doivent refaire un morceau de bâtiment de Miniland dans les parcs LEGOLAND&reg.
 
 Exemples :  
-**–** Les aiguillages 9V  
-**–** [Les modèles LEGO®](http://photos.freelug.org/category.php?cat=22&expand=all)
+
+* Les aiguillages 9V
+* [Les modèles LEGO®](http://photos.freelug.org/category.php?cat=22&expand=all)
 
 ![](/media/archive/2004/549ea1cf7e1537b6734d827d.webp)
 
@@ -73,39 +77,44 @@ Certaines pièces LEGO® présentent des décors ou inscriptions (pattern en ang
 
 Matériel :
 
-**–** un chiffon ou des cotons tiges  
-**–** un produit de polissage pour carroserie de voiture (Brasso en anglais)  
-**–** de l’huile de coude
+* un chiffon ou des cotons tiges
+* un produit de polissage pour carroserie de voiture (Brasso en anglais)
+* de l’huile de coude
 
 Les décors sont des impressions en surface alors que la brique est teintée dans la masse. En polissant doucement, (le polish contient de toutes petites billes abrasives) on peut enlever ces impressions sans rayer visiblement le plastique et sans que celui ci perde sa couleur.
 
 Suivant la taille de l’impression, elle sera effacée en une demi-heure de travail soigné.
 
 Alternatives :  
-**–** Solvants (avec le même problème que pour enlever les peintures.)
+
+* Solvants (avec le même problème que pour enlever les peintures.)
 
 ## 5) Les modifications mécaniques
 
 J’entends par la tout ce qui est découpage, perçage, soudures... Ces modifications sont les plus difficiles à mettre en oeuvre, elle est en outre vaste et donne lieu à de nombreux produits maisons :
 
 Matériel :  
-**–** Outillage électroportatif de poche (Dremel®)
+
+* Outillage électroportatif de poche (Dremel®)
 
 Exemples :  
-**–** Aiguillages 9v (découpage + collage)  
-**–** Mise en place de lumières (perçage) : [le site de Brickmodder](http://www.brickmodder.net/darkside.html)  
-**–** Créations de détecteurs Mindstorms©  
-**–** Correction de problèmes de roues sur la Santa Fe
+
+* Aiguillages 9v (découpage + collage)
+* Mise en place de lumières (perçage) : [le site de Brickmodder](http://www.brickmodder.net/darkside.html)
+* Créations de détecteurs Mindstorms©
+* Correction de problèmes de roues sur la Santa Fe
 
 ## 6) Modification des pièces par ajout
 
 Cette technique consiste a utiliser une pâte genre pâte à modeler qui durci comme du plastique en séchant. Elle peut être ensuite peinte comme une maquette.
 
 Matériel :  
-**–** Pâte
+
+* Pâte
 
 Exemples :  
-**–** [Minifigs "Aliens"](http://www.brickish.org/bi/bi1.pdf)
+
+* [Minifigs "Aliens"](http://www.brickish.org/bi/bi1.pdf)
 
 ## 7) La créations de pièces
 
@@ -114,13 +123,15 @@ Il s’agit là de créations de toutes pièces, en fait sans modifications de p
 Et ce stade est difficile à atteindre car pour créer ses propres pièces il faut avoir la jouissance de matériel professionnel comme une presse à injecter par exemple.
 
 Matériel :  
-**–** De l’ABS (le plastique dont sont constituées les pièces LEGO&reg)  
-**–** Une presse à injecter ou tout autre matériel permettant la mise en forme de l’ABS.
+
+* De l’ABS (le plastique dont sont constituées les pièces LEGO&reg)
+* Une presse à injecter ou tout autre matériel permettant la mise en forme de l’ABS.
 
 Cependant, deux sites de Fans proposent aujourd’hui des pièces faites maison
 
 exemple :  
-**–** [Des roues de trains](http://www.bigbenbricks.com/)  
-**–** [Des armes Star Wars et Médiéval](http://www.littlearmory.com/)
+
+* [Des roues de trains](http://www.bigbenbricks.com/)
+* [Des armes Star Wars et Médiéval](http://www.littlearmory.com/)
 
 Voila donc un tour d’horizon des modifications que vous pouvez apporter à vos créations afin de leur apporter toujours plus de réalisme.

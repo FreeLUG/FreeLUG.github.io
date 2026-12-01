@@ -17,35 +17,39 @@ CR de la réunion du CA du 06 mars 2019
 _Début de séance : 20h33_
 
 _Présents (10) :_  
-**–** Erik Amzallag  
-**–** Xavier Viallefont  
-**–** Sébastien Hamon  
-**–** Richard Lemeiter  
-**–** Philippe Label  
-**–** Pierrick Francou  
-**–** Pierre Laurenge  
-**–** Philippe Zytka  
-**–** Alexis Philippot  
-**–** Xavier Claudel
+
+* Erik Amzallag
+* Xavier Viallefont
+* Sébastien Hamon
+* Richard Lemeiter
+* Philippe Label
+* Pierrick Francou
+* Pierre Laurenge
+* Philippe Zytka
+* Alexis Philippot
+* Xavier Claudel
 
 _Excusés (2) :_  
-**–** Pierre Charles  
-**–** Jérôme Teissier
+
+* Pierre Charles
+* Jérôme Teissier
 
 _Absents (0) :_
 
 _Ordre du jour :_
 
-**–** Point expositions  
-**–** Briqu’Event  
+* Point expositions
+* Briqu’Event
+
 — BC Villeurbanne  
 — BE Aubiet  
 — BE Irigny  
 — BE Veneux  
-**–** Commande vêtements  
-**–** Goodies 2019  
-**–** Préparation AG  
-**–** Point adhérents
+
+* Commande vêtements
+* Goodies 2019
+* Préparation AG
+* Point adhérents
 
 ## Point expo
 

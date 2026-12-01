@@ -53,10 +53,10 @@ dents noires et blanches
 nageoire  
 slope curved 1x10
 
-**–** La fameuse dent qui existe dans ce modèle dans deux couleurs, noire et blanche !  
-**–** La nageoire acérée ;  
-**–** La nouvelle plate 1x12 ;  
-**–** Et également une nouvelle pièce arrondie très longue (1x10).
+* La fameuse dent qui existe dans ce modèle dans deux couleurs, noire et blanche !
+* La nageoire acérée ;
+* La nouvelle plate 1x12 ;
+* Et également une nouvelle pièce arrondie très longue (1x10).
 
 Ces nouvelles pièces sont une des raisons pour laquelle j’ai acquis ce modèle.
 

@@ -17,40 +17,43 @@ CR de la réunion du CA des 02 et 08 Octobre 2013
 _Début de séance : 20h51_
 
 _Présents (8) :_  
-**–** Erik Amzallag  
-**–** Pierre Charles  
-**–** Philippe Label  
-**–** Richard Lemeiter  
-**–** Jean-Claude Petit  
-**–** Jérémy Roblin  
-**–** Jérôme Teissier  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Pierre Charles
+* Philippe Label
+* Richard Lemeiter
+* Jean-Claude Petit
+* Jérémy Roblin
+* Jérôme Teissier
+* Xavier Viallefont
 
 _Excusés (3) :_  
-**–** Daniela Drost  
-**–** Sébastien Hamon  
-**–** Pierre Laurenge
+
+* Daniela Drost
+* Sébastien Hamon
+* Pierre Laurenge
 
 _Absents (1) :_  
-**–** Emmanuel Bonnard
+
+* Emmanuel Bonnard
 
 _Ordre du jour :_
 
-**–** Expositions.  
-**–** Organisation des membres du CA.  
-**–** BEs (dont bilans financiers de Mulsanne, Mont-Didier et si possible Diemoz et Veneux).  
-**–** COR72.  
-**–** Évolution des status.  
-**–** Point comptabilité.  
-**–** Date de la prochaine réunion du CA.
+* Expositions.
+* Organisation des membres du CA.
+* BEs (dont bilans financiers de Mulsanne, Mont-Didier et si possible Diemoz et Veneux).
+* COR72.
+* Évolution des status.
+* Point comptabilité.
+* Date de la prochaine réunion du CA.
 
 _Points non abordés_
 
-**–** Point Assurance  
-**–** Investissements  
-**–** Cotisation  
-**–** Commandes groupées  
-**–** Date de la prochaine réunion du CA
+* Point Assurance
+* Investissements
+* Cotisation
+* Commandes groupées
+* Date de la prochaine réunion du CA
 
 ## Expositions
 
@@ -59,9 +62,10 @@ En l’absence de Sébastien, le point exposition sera vue ultérieurement.
 ## Organisation des membres du CA
 
 Nous proposons aux personnes intéressées un échange de messages pour mieux coller à leur disponibilités.  
-**–** Sébastien s’occupera de la gestion du matériel à la place de Jean-Claude.  
-**–** Jérôme s’occupera de la gestion des expositions à la place de Sébastien.  
-**–** Jean-Claude aidera les secrétaires en devenant lui aussi secrétaire adjoint.
+
+* Sébastien s’occupera de la gestion du matériel à la place de Jean-Claude.
+* Jérôme s’occupera de la gestion des expositions à la place de Sébastien.
+* Jean-Claude aidera les secrétaires en devenant lui aussi secrétaire adjoint.
 
 Un vote donne l’accord unanime sur cette décision.
 
@@ -80,9 +84,10 @@ Nous souhaitons rééditer les statuts de l’association. Nous confions cette t
 ## Point comptabilité
 
 Richard nous a fait un point comptabilité par mail avant la réunion. Sur le compte au 02 Octobre :  
-**–** Paypal : 1355,74 euros  
-**–** CCP : 3808,44 euros  
-**–** Livret A : 2296,90 euros
+
+* Paypal : 1355,74 euros
+* CCP : 3808,44 euros
+* Livret A : 2296,90 euros
 
 A ce jour nous comptons 260 adhérents.
 
@@ -101,35 +106,37 @@ _Fin de séance : 22h22_
 _Début de séance : 20h30_
 
 _Présents (10) :_  
-**–** Erik Amzallag  
-**–** Emmanuel Bonnard  
-**–** Pierre Charles  
-**–** Daniela Drost  
-**–** Sébastien Hamon  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Jean-Claude Petit  
-**–** Jérémy Roblin  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Emmanuel Bonnard
+* Pierre Charles
+* Daniela Drost
+* Sébastien Hamon
+* Pierre Laurenge
+* Richard Lemeiter
+* Jean-Claude Petit
+* Jérémy Roblin
+* Xavier Viallefont
 
 _Excusés (2) :_  
-**–** Jérôme Teissier  
-**–** Philippe Label
+
+* Jérôme Teissier
+* Philippe Label
 
 _Absents (0) :_
 
 _Ordre du jour :_
 
-**–** Point Assurance  
-**–** Investissements
+* Point Assurance
+* Investissements
 
 -   Lifting du site FreeLUG
 -   Acquisition d’un logiciel de gestion du matériel
 
-**–** Cotisation  
-**–** Commandes groupées  
-**–** Soutient à LEGOramart  
-**–** Date de la prochaine réunion du CA
+* Cotisation
+* Commandes groupées
+* Soutient à LEGOramart
+* Date de la prochaine réunion du CA
 
 ## Point Assurance
 

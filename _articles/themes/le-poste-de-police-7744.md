@@ -23,10 +23,10 @@ Après le poste de police [7237](http://www.peeron.com/inv/sets/7237-2), LEGO no
 
 **la boite**
 
-**–** Nom de la boîte : le poste de police  
-**–** Numéro de la boîte : 7744  
-**–** Nombre de pièces : 953  
-**–** Date de commercialisation : janvier 2008
+* Nom de la boîte : le poste de police
+* Numéro de la boîte : 7744
+* Nombre de pièces : 953
+* Date de commercialisation : janvier 2008
 
 On la trouve sur le [shop](http://shop.lego.com/ByTheme/Product.aspx?p=7744&cn=153&d=9) et dans le commerce pour environ 90 euros.
 
@@ -77,7 +77,8 @@ La porte de prison vient rejoindre les autres portes déjà sorties parmi les no
 
 **pièce 2 porte de prison**
 
-**–** Vient ensuite le début du montage.  
+* Vient ensuite le début du montage.
+
 On commence donc par la première étape pour construire une moto et une voiture.
 
 ![](/media/archive/2008/7a4a87d0015e0e7066ae64d1.webp)
@@ -108,7 +109,7 @@ Enfin après la 5e étape on passe à l’assemblage final.
 
 **étape 5 + 4 + 3**
 
-**–** Après avoir construit cette première partie sans difficulté, on s’attelle à la construction du module principal.
+* Après avoir construit cette première partie sans difficulté, on s’attelle à la construction du module principal.
 
 On passe donc à l’étape 6.  
 J’ai d’ailleurs été ravi de retrouver ces portes de garage que je trouve excellentes.

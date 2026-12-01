@@ -17,35 +17,37 @@ CR de la réunion du CA du 05 Avril 2017
 _Début de séance : 20h37_
 
 _Présents (9) :_  
-**–** Erik Amzallag  
-**–** Antoine Clément-Larosière  
-**–** Pierrick Francou  
-**–** Daniela Drost  
-**–** Sébastien Hamon  
-**–** Philippe Label  
-**–** Pierre Laurenge  
-**–** Jérôme Teissier  
-**–** Xavier Viallefont  
-**–** Yannick Vignat
+
+* Erik Amzallag
+* Antoine Clément-Larosière
+* Pierrick Francou
+* Daniela Drost
+* Sébastien Hamon
+* Philippe Label
+* Pierre Laurenge
+* Jérôme Teissier
+* Xavier Viallefont
+* Yannick Vignat
 
 _Excusés (3) :_  
-**–** Pierre Charles  
-**–** Richard Lemeiter
+
+* Pierre Charles
+* Richard Lemeiter
 
 _Absents (0) :_
 
 _Ordre du jour :_
 
-**–** Expositions  
-**–** Point expositions  
-**–** Refonte du site web de l’association  
-**–** Tours de cou pour BE  
-**–** Points nappes  
-**–** Compte "PRO" La Poste  
-**–** Points Briqu’Events  
-**–** Point œuvres "Histoire en Briques"  
-**–** Local région RA et Auvergne  
-**–** Point adhérent
+* Expositions
+* Point expositions
+* Refonte du site web de l’association
+* Tours de cou pour BE
+* Points nappes
+* Compte "PRO" La Poste
+* Points Briqu’Events
+* Point œuvres "Histoire en Briques"
+* Local région RA et Auvergne
+* Point adhérent
 
 ## Expositions
 

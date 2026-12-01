@@ -111,12 +111,12 @@ _Impressions de Chimere._ Comme à chaque fois, c’est le plaisir des enfants q
 
 _Impressions du Gnome._ J’étais impatient de me rendre à cette exposition, et je pensais que les 5 jours seraient peut-être un peu longs, mais finalement, je ne les ai pas vus passer... Un grand chapeau à Didier (Qdm) pour l’organisation, et un grand merci à lui pour le sacrifice de son bâtiment ( même pas le temps de dire ouf ! qu’il était déjà rasé... ) Le seul couac de notre réseau, un bâtiment et une maison hantée sur le même emplacement, faute de concertation, mais que Didier se rassure, c’était sa dernière apparition. Elle sera prochainement démontée, puis complètement refaite, car des problèmes techniques à 10 minutes de l’ouverture du salon ont rendu les portes d’entrée inutilisables. Une exposition vraiment superbe, et une ambiance plus que sympa ! Quand à Richard, sa démonstration de fraiseuse 3D tout en LEGO, a été superbe... La seule panne, venait de sa Dremel, qui a lâché, mais les LEGO, eux, ont tenu le coup, preuve de la fiabilité de sa mécanique. Bravo à lui !
 
-**–** [La galerie de qdm](/galeries/2edb508151e2b9cdff5c3ce8/)  
-**–** [La galerie de 6studs](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=179064)  
-**–** [La galerie de frogleap](/galeries/14cb375e58306d2a211ad834/)  
-**–** [La galerie de f1tvf](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=179476)  
-**–** [La galerie de Chimere](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=179453)  
-**–** [La galerie du Gnome](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=179485)
+* [La galerie de qdm](/galeries/2edb508151e2b9cdff5c3ce8/)
+* [La galerie de 6studs](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=179064)
+* [La galerie de frogleap](/galeries/14cb375e58306d2a211ad834/)
+* [La galerie de f1tvf](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=179476)
+* [La galerie de Chimere](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=179453)
+* [La galerie du Gnome](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=179485)
 
 [^1]: Composée de Laurent Hirsch (interview), Mathieu Dreujou (image), Emmanuel Rassat (son) et Bernard Gazet (montage)
 

@@ -89,13 +89,13 @@ Cela faisait la transition parfaite avec la scène plus moderne des Havrais de p
 
 Didier (l’autre), notre ambassadeur est passé nous soutenir et pas que moralement, car il a entreprit de mettre à jour sa bibliothèque de modèles de trains Français et ses fichiers MLCAD - vous retrouverez d’ailleurs ici les notices de montages de petits éléments présents à Orléans :
 
-**–** Le lapin : [Notice](/media/archive/2006/gallery-4acc36a302f5dad431c3d283.webp)
+* Le lapin : [Notice](/media/archive/2006/gallery-4acc36a302f5dad431c3d283.webp)
 
-**–** Le wagonnet à charbon pour la 141R de Didier : [Notice](http://gallery2.freelug.org/main.php/v/6studs/orleans2006/notices+de+montage_001/Wagonnet600.JPG.html)
+* Le wagonnet à charbon pour la 141R de Didier : [Notice](http://gallery2.freelug.org/main.php/v/6studs/orleans2006/notices+de+montage_001/Wagonnet600.JPG.html)
 
 ![](/media/archive/2006/4b13fda6ccfd88bf4ee479a0.webp)
 
-**–** La voiture du train touristique : [Notice](/galeries/eedc4d98309eb593d1eac082/)
+* La voiture du train touristique : [Notice](/galeries/eedc4d98309eb593d1eac082/)
 
 [![](/media/archive/2006/196ad87767983c5c233da843.webp)](/media/archive/2006/original-36101b7e50fd798d80ea7280.webp)
 
@@ -108,10 +108,11 @@ Remercions également nos FreeLUGiens locaux pour l’efficacité de leur organi
 Un grand merci aussi aux sponsors qui ont apporté leur soutien, notamment le magasin PIC-WIC de Sainte-Geneviève-des-Bois par le don de petits sachets hélicoptère LEGO et le groupe MARS par le don de friandises. Ces cadeaux ont été distribués aux enfants à l’occasion d’un jeu organisé sur le diorama dont le but était de retrouver la minifig FreeLUG. Nous sommes arrivés à bout du stock dès le samedi soir, c’est ce qu’on peut appeler la rançon du succès.
 
 Le réseau en chiffres :  
-**–** Un espace de 28m x 2,5m,  
-**–** environ 90m de voies développées,  
-**–** 14 rames en circulation ou en présentation,  
-**–** 19 locomotives présentées au total, là-aussi en circulation ou en présentation statique.
+
+* Un espace de 28m x 2,5m,
+* environ 90m de voies développées,
+* 14 rames en circulation ou en présentation,
+* 19 locomotives présentées au total, là-aussi en circulation ou en présentation statique.
 
 Soulignons que l’ensemble du réseau était alimenté et commandé en [DCC](http://train.modele.free.fr/index1.htm?page=digital0.htm)". Philippe, qui est à l’origine de l’[adaptation pour ce réseau](/articles/integrer-un-module-dcc-dans-un-moteur-9v-lego/) [^3] et qui "pilotait" la commande digitale, en a prouvé la grande souplesse d’utilisation. Une partie de ce matériel nous a été généreusement prêtée par Nicolas, propriétaire du magasin de jouets "[Au P’tit Magasin Bleu](http://www.magbleu.com/)" situé rue du faubourg Bannier à Orléans, et dont voici la reproduction par Pascal. A noter pour ceux qui souhaiteraient encore le voir, qu’il est présenté dans la vitrine du vrai magasin, jusqu’aux fêtes de Noël, avec un petit diorama.
 
@@ -125,22 +126,24 @@ Bref... Un weekend sous le signe de la bonne humeur.
 ## Galleries de photos et vidéos
 
 Photos :  
-**–** [photos de Jac](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=215312)  
-**–** [photos de Brickerik](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=215329)  
-**–** [photos de Didier M.](http://gallery2.freelug.org/main.php/v/La-Gallerie-de-qdm/Expositions/2006-Orleans/)  
-**–** [photos de frogleap](/galeries/fe8309728f309bbffc92f6cd/)  
-**–** [photos de Didier E.](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=215374)  
-**–** [photos de Legnome](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=215363)  
-**–** [photos de Sébastien](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=215203)  
-**–** [photos de Nicolas](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=180922)  
-**–** [photos de f1tvf](/galeries/991faab94d35585b2255741a/)  
-**–** [photos de DenisL](http://gallery.freelug.org/main.php/v/dlaurencon/Orleans+2006/)  
-**–** [photos de Chimere](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=215713)
+
+* [photos de Jac](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=215312)
+* [photos de Brickerik](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=215329)
+* [photos de Didier M.](http://gallery2.freelug.org/main.php/v/La-Gallerie-de-qdm/Expositions/2006-Orleans/)
+* [photos de frogleap](/galeries/fe8309728f309bbffc92f6cd/)
+* [photos de Didier E.](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=215374)
+* [photos de Legnome](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=215363)
+* [photos de Sébastien](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=215203)
+* [photos de Nicolas](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=180922)
+* [photos de f1tvf](/galeries/991faab94d35585b2255741a/)
+* [photos de DenisL](http://gallery.freelug.org/main.php/v/dlaurencon/Orleans+2006/)
+* [photos de Chimere](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=215713)
 
 Vidéos :  
-**–** [vidéos de Didier M.](http://gallery2.freelug.org/main.php/v/La-Gallerie-de-qdm/Expositions/2006-Orleans/Video/)  
-**–** [vidéos de Didier E.](http://photos.freelug.org/main.php/v/6studs/orleans2006/videos/)  
-**–** [vidéos de Chimere](http://gallery2.freelug.org/main.php/v/Chimere/Orleans2006+Videos)
+
+* [vidéos de Didier M.](http://gallery2.freelug.org/main.php/v/La-Gallerie-de-qdm/Expositions/2006-Orleans/Video/)
+* [vidéos de Didier E.](http://photos.freelug.org/main.php/v/6studs/orleans2006/videos/)
+* [vidéos de Chimere](http://gallery2.freelug.org/main.php/v/Chimere/Orleans2006+Videos)
 
 ## Les participants
 

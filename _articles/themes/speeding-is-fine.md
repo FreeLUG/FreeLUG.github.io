@@ -82,7 +82,7 @@ Now you just have to make your train runs. Some IT material and a couple of sens
 
 ....the high speed line is a must see at events and is very well enjoyed both by train AFOLs and visitors.
 
-**–** /-/-/-/
+* /-/-/-/
 
 More :
 

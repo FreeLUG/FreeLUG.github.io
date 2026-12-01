@@ -17,30 +17,32 @@ CR de la réunion du CA du 07 Octobre 2015
 _Début de séance : 21h02_
 
 _Présents (8) :_  
-**–** Erik Amzallag  
-**–** Pierre Charles  
-**–** Sébastien Hamon  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Jérôme Teissier  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Pierre Charles
+* Sébastien Hamon
+* Pierre Laurenge
+* Richard Lemeiter
+* Jérôme Teissier
+* Xavier Viallefont
 
 _Excusés (3) :_  
-**–** Yannick Vignat  
-**–** Daniela Drost  
-**–** Philippe Label
+
+* Yannick Vignat
+* Daniela Drost
+* Philippe Label
 
 _Ordre du jour :_
 
-**–** Point expos validées  
-**–** Exposition de Versailles  
-**–** Point Briqu’Events  
-**–** Point adhésion  
-**–** Point comptabilité  
-**–** Lot pour les concours  
-**–** Question FAA sur outil autre que FreeLUG  
-**–** Question de Kris HEIRMANN sur un nouveau lug et une expo en Auvergne  
-**–** 12ème membre au CA
+* Point expos validées
+* Exposition de Versailles
+* Point Briqu’Events
+* Point adhésion
+* Point comptabilité
+* Lot pour les concours
+* Question FAA sur outil autre que FreeLUG
+* Question de Kris HEIRMANN sur un nouveau lug et une expo en Auvergne
+* 12ème membre au CA
 
 ## Expositions
 
@@ -54,17 +56,17 @@ Notre coordinateur attend plus de nouvelle d’un prochain rendez-vous. Pour l�
 
 ## Point Briqu’Events
 
-**–** Bilan des Briqu’Expo Veneux et Diemoz.
+* Bilan des Briqu’Expo Veneux et Diemoz.
 
 Bilan positif surtout pour celle de Diemoz. Nous réfléchissons d’ores et déjà à l’utilisation de ces "bénéfices". C’était la dernière édition à Diemoz.
 
-**–** Briqu’Expo La Ville Du Bois point d’avancement
+* Briqu’Expo La Ville Du Bois point d’avancement
 
 Les responsables travaillent sur les produits de communication. Certaines créations d’histoire en briques qu’ils voudraient présenter posent des problèmes de transport.
 
 Denis est en réunion ce soir avec "La Troupe des Roussettes" pour la partie intendance.
 
-**–** Briqu’Convention Villeurbanne
+* Briqu’Convention Villeurbanne
 
 Les responsables commencent à préparer les choses avec une réunion de programmée. Une réflexion sur la date de l’événement est en cours.
 

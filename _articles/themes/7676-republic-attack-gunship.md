@@ -25,25 +25,27 @@ Ces [canonnières volantes TIO/BA](http://www.swg1.net/encyclo/voir_fiche_in.php
 Ces engins de transport tactique sont capables de survoler tous les types de terrains pour y déployer soldats clones et véhicules blindés. La canonnière, qui évolue au ras du sol, est puissamment armée.
 
 _Fiche technique :_  
-**–** Constructeur : Ingénierie Lourde de Rothana (filiale locale des chantiers de Kuat)  
-**–** Modèle : Canonnière à répulseurs TIO/BA  
-**–** Dimensions : L. 17,4m ; enverg. 17m ; h. 6,1m  
-**–** Vitesse max. : 620 km/h environ  
-**–** Capacité d’emport : 4 speeder bikes militaires, environ 17m³ dans la soute principale (si vide de soldats)  
-**–** Autonomie : 8 heures de carburant environ  
-**–** Equipage : 1 pilote, 1 copilote/canonnier, 2 canonniers de tourelles auxiliaires  
-**–** Passagers : environ 30 soldats clones, 1 droïde médical IM-6 (dans un casier)  
-**–** Armement : 3 tourelles antipersonnel (2 à l’avant, 1 à l’arrière) ; 2 lance-missiles à transfert de masse ; 4 tourelles laser à rayon composite haute précision ; 8 roquettes air-air
+
+* Constructeur : Ingénierie Lourde de Rothana (filiale locale des chantiers de Kuat)
+* Modèle : Canonnière à répulseurs TIO/BA
+* Dimensions : L. 17,4m ; enverg. 17m ; h. 6,1m
+* Vitesse max. : 620 km/h environ
+* Capacité d’emport : 4 speeder bikes militaires, environ 17m³ dans la soute principale (si vide de soldats)
+* Autonomie : 8 heures de carburant environ
+* Equipage : 1 pilote, 1 copilote/canonnier, 2 canonniers de tourelles auxiliaires
+* Passagers : environ 30 soldats clones, 1 droïde médical IM-6 (dans un casier)
+* Armement : 3 tourelles antipersonnel (2 à l’avant, 1 à l’arrière) ; 2 lance-missiles à transfert de masse ; 4 tourelles laser à rayon composite haute précision ; 8 roquettes air-air
 
 ## Description et montage du set...
 
 Disponible sur le [shop](http://shop.lego.com/ByTheme/Product.aspx?p=7676&cn=520&d=322).  
-**–** Numéro du set : 7676  
-**–** Nom de la boîte : Republic Attack Gunship  
-**–** Gamme : Star Wars  
-**–** Nombre de pièces : 1034  
-**–** Nombre de Minifigs : 5  
-**–** Prix moyen constaté : 130 €uros
+
+* Numéro du set : 7676
+* Nom de la boîte : Republic Attack Gunship
+* Gamme : Star Wars
+* Nombre de pièces : 1034
+* Nombre de Minifigs : 5
+* Prix moyen constaté : 130 €uros
 
 ![](/media/archive/2009/6ed06c818a61543f36b710b2.webp)
 

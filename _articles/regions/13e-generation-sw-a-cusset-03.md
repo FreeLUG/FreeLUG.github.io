@@ -111,6 +111,6 @@ _Pierre L./Pierrolego_
 
 ## Galerie photos
 
-**–** [JAC](/galeries/8d28c77badf43e96ce16373d/)  
-**–** [Laurent](/galeries/e85fdf805cb94ea100d23324/)  
-**–** [Pierrolego](http://photos.freelug.org/main.php/v/pierrel/exposition/2011/cusset2011/)
+* [JAC](/galeries/8d28c77badf43e96ce16373d/)
+* [Laurent](/galeries/e85fdf805cb94ea100d23324/)
+* [Pierrolego](http://photos.freelug.org/main.php/v/pierrel/exposition/2011/cusset2011/)

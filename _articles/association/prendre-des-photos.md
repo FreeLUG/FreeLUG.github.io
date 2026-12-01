@@ -24,11 +24,11 @@ Ayant un peu de place, j’ai construis un mini studio photo. J’avoue avoir de
 
 Mais, il y a autre chose que j’aime bien faire, pour prendre des photos, c’est utiliser les éléments du décors naturel. Bon, j’ai peut être de la chance, là aussi, mais, il y a sûrement un parc assez grand, près de chez vous. D’ailleurs, c’est comme ça que j’ai commencé. J’ai pris beaucoup de mes modèles, de cette manière, et j’avoue me régaler. L’hiver, c’est l’occasion de faire des prises de vue dans la neige, et, en ce moment, il y a ce qu’il faut. Il ne faut pas oublier quelques trucs de base. Ils ont l’air simple et évident, mais peuvent vite gacher une belle image.
 
-**–** Ne pas oublier de bien faire la poussière. On prends souvent en mode "macro", et là la moindre tache se voit. Je fais ça avec un pinceau fin, pour ne rien rayer.
+* Ne pas oublier de bien faire la poussière. On prends souvent en mode "macro", et là la moindre tache se voit. Je fais ça avec un pinceau fin, pour ne rien rayer.
 
-**–** Bien vérifier que le modèle n’a pas perdu de pièces, avant et aprés les prises de vue. J’ai déjà perdu des pièces. Ah, bin, on a rien sans rien !
+* Bien vérifier que le modèle n’a pas perdu de pièces, avant et aprés les prises de vue. J’ai déjà perdu des pièces. Ah, bin, on a rien sans rien !
 
-**–** Vérifier que tout soit bien correctement positionné, les antennes bien droites, les persos qui regardent au bon endroit, les mains dans le bon sens, les portes fermées, et tout ce que j’oublie à chaque fois.
+* Vérifier que tout soit bien correctement positionné, les antennes bien droites, les persos qui regardent au bon endroit, les mains dans le bon sens, les portes fermées, et tout ce que j’oublie à chaque fois.
 
 Vous me direz c’est du numérique, et on refait, oui, bien sûr, mais, à force... Mais, ne vous inquiètez pas, malgré mon expérience, j’en oublie encore !
 

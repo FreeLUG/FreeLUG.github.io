@@ -13,10 +13,10 @@ source_url: "https://www.freelug.org/spip.php?article1169"
 
 J’ai découvert la série Arctic lors de l’achat d’un lot. La boîte était neuve, l’occasion de revenir sur une vieille boîte peut-être peu connue.
 
-**–** Référence : 6579  
-**–** Nom : Le surfeur des glaces (Ice Surfer)  
-**–** Nombre de pièces : 42  
-**–** Prix : 5.00$ sur [Peeron](http://www.peeron.com/inv/sets/6579-1)
+* Référence : 6579
+* Nom : Le surfeur des glaces (Ice Surfer)
+* Nombre de pièces : 42
+* Prix : 5.00$ sur [Peeron](http://www.peeron.com/inv/sets/6579-1)
 
 ## La boîte
 
@@ -27,11 +27,12 @@ La face avant représente le char à voile en action avec la base en arrière pl
 ## Le contenu
 
 A l’intérieur de la boîte, il y a :  
-**–** 2 sachets (un pour les grosses pièces et un pour les petites)  
-**–** Une voile  
-**–** Un mat  
-**–** Une notice de montage  
-**–** Une planche d’autocollant
+
+* 2 sachets (un pour les grosses pièces et un pour les petites)
+* Une voile
+* Un mat
+* Une notice de montage
+* Une planche d’autocollant
 
 ![](/media/archive/2010/a384345fa7b2812b8f7b0ffc.webp)
 
@@ -62,12 +63,13 @@ Et voila le char prêt à prendre le vent.
 Un petit modèle rapidement monté, avec quelques pièces sympas et des couleurs peu courantes. Ce qui était bien à l’époque, c’était de proposer des modèles alternatifs sans notice, ce qui permet de chercher un peu pour le montage.
 
 Les pièces en plus dans le set :  
-**–** 1 piolet
+
+* 1 piolet
 
 ![](/media/archive/2010/067968757297d910dc25bc45.webp)
 
 La planche d’autocollants
 
-[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/autocollant-2.zip "Zip - 181.3 kio")
+[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](/media/archive/documents/294a90d6786fba7e9df155d0.zip "Zip - 181.3 kio")
 
 **autocollants**

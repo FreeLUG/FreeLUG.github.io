@@ -23,18 +23,19 @@ La présentation dans sa version corrigée faite pendant l’Assemblée Généra
 
 _Début de séance : 15h05_
 
-**–** Nombre de présents : 47  
-**–** Nombre de représentés : 21  
-**–** Total : 68
+* Nombre de présents : 47
+* Nombre de représentés : 21
+* Total : 68
 
 _Ordre du jour :_  
-**–** Bilan moral  
-**–** Bilan financier  
-**–** Renouvèlement du Conseil d’Administration  
-**–** Questions / réponses  
-**–** Partenariats  
-**–** Rencontre Estivale FreeLUG  
-**–** Photos des évènements
+
+* Bilan moral
+* Bilan financier
+* Renouvèlement du Conseil d’Administration
+* Questions / réponses
+* Partenariats
+* Rencontre Estivale FreeLUG
+* Photos des évènements
 
 **Diapositive 001**
 
@@ -46,10 +47,11 @@ _Le président Erik Amzallag débute son allocution en remerciant Daniela Drost 
 
 Le nombre d’adhérents est en baisse.  
 Il peut y avoir plusieurs explications :  
-**–** baisse importante en Île-de-France, peut-être dû au manque d’activité ;  
-**–** baisse en Alsace (effet Fanabriques ?) ;  
-**–** problèmes (débats virulents) sur les listes de discussion fin 2008 : ont été la cause de départ de plusieurs adhérents. C’est pour cela qu’à l’AG 2009, il avait été rappelé le règlement intérieur sur le comportement à tenir ;  
-**–** cotisations famille : si elles permettent une hausse de l’effectif, elles peuvent être aussi responsables d’une baisse. L’exemple d’une famille de quatre adhérents qui n’a pas renouvelé en 2009 est donné.
+
+* baisse importante en Île-de-France, peut-être dû au manque d’activité ;
+* baisse en Alsace (effet Fanabriques ?) ;
+* problèmes (débats virulents) sur les listes de discussion fin 2008 : ont été la cause de départ de plusieurs adhérents. C’est pour cela qu’à l’AG 2009, il avait été rappelé le règlement intérieur sur le comportement à tenir ;
+* cotisations famille : si elles permettent une hausse de l’effectif, elles peuvent être aussi responsables d’une baisse. L’exemple d’une famille de quatre adhérents qui n’a pas renouvelé en 2009 est donné.
 
 **Diapositives 007 à 015**
 
@@ -60,9 +62,10 @@ La liste des activités et des expositions 2009 est déroulée.
 Pour 2010, nous souhaitons développer les rencontres ou petites expositions locales afin de créer des noyaux actifs en région, pour mieux se faire connaître et attirer de nouveaux adhérents.
 
 **Vote**  
-**–** Pour : 64  
-**–** Contre : 3  
-**–** Abstention : 1
+
+* Pour : 64
+* Contre : 3
+* Abstention : 1
 
 Le rapport moral est approuvé.
 
@@ -72,32 +75,32 @@ Richard Lemeiter, trésorier-adjoint déroule le bilan financier.
 
 **Diapositive 023**
 
-**–** _Question de Frédéric V. : pourquoi y a-t-il moins de cotisations que de membres ?_
+* _Question de Frédéric V. : pourquoi y a-t-il moins de cotisations que de membres ?_
 
 Ceci est dû au renouvèlement automatique des cotisations fin 2008 : les cotisations du dernier trimestre compte comme adhésion jusqu’à la fin de l’année suivante.
 
 **Diapositive 024**
 
-**–** _Remarque de Didier E : les cotisations représentent que la moitié des entrées._
+* _Remarque de Didier E : les cotisations représentent que la moitié des entrées._
 
 En excluant les remboursements de frais perçus, en effet, les cotisations représentent à peu près la moitié des produits de l’association.
 
 **Diapositive 038**
 
-**–** _Question de Frédéric V. : Pourquoi les frais de tenue de compte passe de 12 euro à 108 euro ?_
+* _Question de Frédéric V. : Pourquoi les frais de tenue de compte passe de 12 euro à 108 euro ?_
 
 Cette augmentation correspond à la souscription à l’option  
 « suivi des comptes en ligne » de La Banque Postale, option permettant un suivi plus fin et réactif de la comptabilité et la possibilité de réaliser des virements (opération facturée au guichet).
 
-**–** _Question de Frédéric V. : Pourquoi payer aussi cher à La Banque Postale ? Il existe d’autres banques avec des tarifs plus abordables._
+* _Question de Frédéric V. : Pourquoi payer aussi cher à La Banque Postale ? Il existe d’autres banques avec des tarifs plus abordables._
 
 Nous allons certainement regarder ce qu’il est proposé dans les autres banques.
 
-**–** _Question de Frédéric V. : Pourquoi prévoir une publication au Journal Officiel ?_
+* _Question de Frédéric V. : Pourquoi prévoir une publication au Journal Officiel ?_
 
 C’est en prévision d’un éventuellement changement de siège social, qui impliquerait une publication au JO.
 
-**–** L’association a acheté six exemplaires du calendrier RailBricks. Les frais d’envoi correspondent à l’envoi de certains d’entre eux à des clubs qui nous ont accueillis : ADIMin (Saint-Rambert-d’Albon), l’organisation du salon de Cholet, AMFC (Orléans).
+* L’association a acheté six exemplaires du calendrier RailBricks. Les frais d’envoi correspondent à l’envoi de certains d’entre eux à des clubs qui nous ont accueillis : ADIMin (Saint-Rambert-d’Albon), l’organisation du salon de Cholet, AMFC (Orléans).
 
 **Diapositive 040**
 
@@ -105,9 +108,9 @@ Concernant les produits financiers, nous n’avons toujours pas reçu le relevé
 
 **Vote**
 
-**–** Pour : 62  
-**–** Contre : 3  
-**–** Abstention : 3
+* Pour : 62
+* Contre : 3
+* Abstention : 3
 
 Le rapport financier est approuvé.
 
@@ -115,7 +118,7 @@ Le rapport financier est approuvé.
 
 **Diapositive 045**
 
-**–** _Remarque de Frédéric V. : les statuts devraient mieux préciser la procédure dans le cas où le renouvellement concerne plus du tiers du CA._
+* _Remarque de Frédéric V. : les statuts devraient mieux préciser la procédure dans le cas où le renouvellement concerne plus du tiers du CA._
 
 Cette année, étant donné le nombre de postes à pourvoir, le CA a décidé de favoriser le vote des adhérents plutôt que la nomination pour les postes vacants.
 
@@ -124,24 +127,27 @@ Ce sujet fera l’objet d’une réflexion à porter pour mettre à jour les sta
 **Diapositive 046**
 
 Plusieurs membres du CA ne renouvellent pas leur candidature ou démissionnent de leur fonction. Le président tient à remercier :  
-**–** Jean-Louis Bergamo, membre fondateur, à l’origine du nom FreeLUG, et qui maintient l’hébergement du site ;  
-**–** Didier Malon, membre fondateur, qui a beaucoup œuvré pour établir des relations avec LEGO France et la FFMF ;  
-**–** Marc Schickelé, membre fondateur, en alternance trésorier/vice-trésorier depuis le début jusqu’en 2009 ;  
-**–** Gaël Frazier, membre fondateur, en alternance trésorier/vice-trésorier avec Marc depuis le début.
+
+* Jean-Louis Bergamo, membre fondateur, à l’origine du nom FreeLUG, et qui maintient l’hébergement du site ;
+* Didier Malon, membre fondateur, qui a beaucoup œuvré pour établir des relations avec LEGO France et la FFMF ;
+* Marc Schickelé, membre fondateur, en alternance trésorier/vice-trésorier depuis le début jusqu’en 2009 ;
+* Gaël Frazier, membre fondateur, en alternance trésorier/vice-trésorier avec Marc depuis le début.
 
 Cette année voit donc le départ du CA de nombreux membres fondateurs. C’est une page qui se tourne, mais de nouveaux membres s’impliquent dans la relève, ce qui est une bonne chose.
 
 **Vote**  
-**–** Votants : 61  
-**–** Bulletins nuls : 7
+
+* Votants : 61
+* Bulletins nuls : 7
 
 _Résultats :_  
-**–** Erik Amzallag : 57 voix, élu pour trois ans ;  
-**–** Daniela Drost : 57 voix, élue pour trois ans ;  
-**–** Richard Lemeiter : 56 voix, élu pour trois ans ;  
-**–** Pierre Laurenge : 50 voix, élu pour trois ans ;  
-**–** Laurent Thévenard : 47 voix, élu pour deux ans ;  
-**–** Didier Enjary : 2 voix, non candidat et n’accepte pas le poste.
+
+* Erik Amzallag : 57 voix, élu pour trois ans ;
+* Daniela Drost : 57 voix, élue pour trois ans ;
+* Richard Lemeiter : 56 voix, élu pour trois ans ;
+* Pierre Laurenge : 50 voix, élu pour trois ans ;
+* Laurent Thévenard : 47 voix, élu pour deux ans ;
+* Didier Enjary : 2 voix, non candidat et n’accepte pas le poste.
 
 ## Partenariat
 
@@ -200,26 +206,29 @@ _Fin de séance : 16H35_
 Le renouvellement du bureau s’est effectué lors de la réunion du Conseil d’Administration qui a suivi l’assemblée générale.
 
 _Présents (10) :_  
-**–** Erik Amzallag  
-**–** Emmanuel Bonnard  
-**–** Pierre Charles  
-**–** Pierrick Dauny  
-**–** Daniela Drost  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Jérôme Teissier  
-**–** Laurent Thevenard  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Emmanuel Bonnard
+* Pierre Charles
+* Pierrick Dauny
+* Daniela Drost
+* Pierre Laurenge
+* Richard Lemeiter
+* Jérôme Teissier
+* Laurent Thevenard
+* Xavier Viallefont
 
 _Excusé (1) :_  
-**–** Nicolas Huyard
+
+* Nicolas Huyard
 
 A l’unanimité, le nouveau bureau est ainsi constitué :  
-**–** Président : Erik Amzallag  
-**–** Vice-Président : Xavier Viallefont  
-**–** Secrétaire : Pierre Charles  
-**–** Secrétaire adjoint : Jérôme Teissier  
-**–** Trésorier : Richard Lemeiter  
-**–** Trésorier adjoint : Pierrick Dauny
+
+* Président : Erik Amzallag
+* Vice-Président : Xavier Viallefont
+* Secrétaire : Pierre Charles
+* Secrétaire adjoint : Jérôme Teissier
+* Trésorier : Richard Lemeiter
+* Trésorier adjoint : Pierrick Dauny
 
 [Résumé de la réunion du CA du 27 février 2010](/articles/cr-de-la-reunion-du-ca-du-27-fevrier-2010-lors-du-week-end-de-l-assemblee-generale/)

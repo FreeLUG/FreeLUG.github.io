@@ -40,6 +40,6 @@ Notons aussi la présence d’Olivier Delepaux, à droite sur la photo de groupe
 
 En conclusion, j’aime beaucoup ces "petites expos". Il n’y a pas le stress des grandes manifestations (même si on oublie de mettre le réveil le matin !!), et surtout on peut prendre tout le temps qu’il faut pour discuter avec le public, ainsi que prendre contact avec d’autres organisateurs d’exposition.
 
-**–** [Photo de Loys "Chimere" Bailly](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=231011)
+* [Photo de Loys "Chimere" Bailly](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=231011)
 
-**–** [Photo de Didier "6StudS" Enjary](/galeries/c1734ffaaa650d03de1a534d/)
+* [Photo de Didier "6StudS" Enjary](/galeries/c1734ffaaa650d03de1a534d/)

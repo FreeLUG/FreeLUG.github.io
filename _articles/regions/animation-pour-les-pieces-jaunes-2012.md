@@ -29,24 +29,25 @@ Simon nous en sort la seconde maquette le 29 novembre. S’en suit un retour de 
 ![](/media/archive/2012/6d45965cef8e26cfda13a95d.webp)
 
 Entre temps, Simon fournit le décompte des briques nécessaires à la mosaïque :  
-**–** Blanc : 6656 briques 2x2  
-**–** Noir : 1160 briques 2x2  
-**–** Rouge : 987 briques 2x2  
-**–** Jaune : 2589 briques 2x2  
-**–** Bleu : 95 briques 2x2  
-**–** Rose : 549 briques 2x2  
-**–** Vert : 17 briques 2x2  
-**–** Orange : 492 briques 2x2  
-**–** Bleu clair : 3004 briques 2x2  
-**–** Beige clair : 2292 briques 2x2  
-**–** Marron : 250 briques 2x2  
-**–** Vert fluo : 78 briques 2x2  
-**–** Vert foncé : 163 briques 2x2  
-**–** Beige foncé : 408 briques 2x2  
-**–** Gris foncé : 244 briques 2x2  
-**–** Rouge foncé : 134 briques 2x2  
-**–** Gris clair : 249 briques 2x2  
-**–** Violet foncé : 1086 briques 1x2
+
+* Blanc : 6656 briques 2x2
+* Noir : 1160 briques 2x2
+* Rouge : 987 briques 2x2
+* Jaune : 2589 briques 2x2
+* Bleu : 95 briques 2x2
+* Rose : 549 briques 2x2
+* Vert : 17 briques 2x2
+* Orange : 492 briques 2x2
+* Bleu clair : 3004 briques 2x2
+* Beige clair : 2292 briques 2x2
+* Marron : 250 briques 2x2
+* Vert fluo : 78 briques 2x2
+* Vert foncé : 163 briques 2x2
+* Beige foncé : 408 briques 2x2
+* Gris foncé : 244 briques 2x2
+* Rouge foncé : 134 briques 2x2
+* Gris clair : 249 briques 2x2
+* Violet foncé : 1086 briques 1x2
 
 Soit pas loin de 20000 briques 2x2.
 

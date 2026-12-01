@@ -17,26 +17,28 @@ CR de la réunion du CA du 04 mars 2020
 _Début de séance : 20h45_
 
 _Présents (8) :_  
-**–** Erik Amzallag  
-**–** Pierre Charles  
-**–** Xavier Claudel  
-**–** Pierrick Francou  
-**–** Sébastien Hamon  
-**–** Philippe Label  
-**–** Richard Lemeiter  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Pierre Charles
+* Xavier Claudel
+* Pierrick Francou
+* Sébastien Hamon
+* Philippe Label
+* Richard Lemeiter
+* Xavier Viallefont
 
 _Excusés (1) :_  
-**–** Pierre Laurenge
+
+* Pierre Laurenge
 
 _Ordre du jour :_
 
-**–** Expositions  
-**–** Mise en place des groupes de travail  
-**–** Point Briqu’Expo  
-**–** Point commande LugBulk  
-**–** Point carte de membre  
-**–** Relance renouvellement des adhésions
+* Expositions
+* Mise en place des groupes de travail
+* Point Briqu’Expo
+* Point commande LugBulk
+* Point carte de membre
+* Relance renouvellement des adhésions
 
 ## Expositions
 

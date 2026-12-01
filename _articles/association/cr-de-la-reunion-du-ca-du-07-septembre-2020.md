@@ -17,28 +17,31 @@ CR de la réunion du CA du 07 septembre 2020
 _Début de séance : 20h48_
 
 _Présents (8) :_  
-**–** Erik Amzallag  
-**–** Emmanuel Bonnard  
-**–** Pierre Charles  
-**–** Xavier Claudel  
-**–** Sébastien Hamon  
-**–** Philippe Label  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter
+
+* Erik Amzallag
+* Emmanuel Bonnard
+* Pierre Charles
+* Xavier Claudel
+* Sébastien Hamon
+* Philippe Label
+* Pierre Laurenge
+* Richard Lemeiter
 
 _Absent (1) :_  
-**–** Xavier Viallefont
+
+* Xavier Viallefont
 
 _Ordre du jour :_  
-**–** Expositions  
-**–** Briqu’Events  
-**–** Recommandations vis-à-vis du COVID et position de l’association  
-**–** AGE - outil de vote  
-**–** Budget 2021 et dépenses 2020  
-**–** Box de Saint-Étienne  
-**–** Déclarations d’évènements annulés dans le LAN pour fin 2020  
-**–** Point sur l’avancement du groupe de travail sur les statuts des CoR  
-**–** Vente de minifigs de série à collectionner
+
+* Expositions
+* Briqu’Events
+* Recommandations vis-à-vis du COVID et position de l’association
+* AGE - outil de vote
+* Budget 2021 et dépenses 2020
+* Box de Saint-Étienne
+* Déclarations d’évènements annulés dans le LAN pour fin 2020
+* Point sur l’avancement du groupe de travail sur les statuts des CoR
+* Vente de minifigs de série à collectionner
 
 _En raison de la faible activité due à la pandémie, le Conseil d’Administration ne s’est pas réuni depuis le mois de juin. Les éventuels sujets ont été traités par courriel._
 

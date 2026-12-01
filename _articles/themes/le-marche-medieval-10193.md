@@ -16,10 +16,11 @@ source_url: "https://www.freelug.org/spip.php?article810"
 La société LEGO a dévoilé aujourd’hui le futur modèle _"Marché médiéval"_ (10193) à BrickCon (une convention de fans adultes de LEGO qui se déroule aux Etats-Unis).
 
 Description rapide :  
-**–** Numéro : 10193  
-**–** Nom : Medieval Market Village (Le marché médiéval)  
-**–** Pièces : 1601  
-**–** Prix annoncé : 99.99 euros
+
+* Numéro : 10193
+* Nom : Medieval Market Village (Le marché médiéval)
+* Pièces : 1601
+* Prix annoncé : 99.99 euros
 
 Bonnes gens, agrandissez votre royaume LEGO !
 

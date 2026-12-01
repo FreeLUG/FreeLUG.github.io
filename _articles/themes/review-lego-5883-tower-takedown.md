@@ -18,12 +18,12 @@ Alors voyons voir de quoi il en retourne et si on est capable de capturer ce dia
 
 Il y a un prix affiché sur la boite de 17,61 euros, mais je l’ai payé seulement 8,58 euros. C’est aussi ce qui avait décidé mon achat. Je vais commencer par le tableau habituel mais vous vous doutez bien que cette boite n’est plus disponible.
 
-**–** Disponibilité très moyenne en neuf sur BL, à l’heure où je fais cet article,  
-**–** prix environ 40 euros,  
-**–** 127 pièces,  
-**–** une minifig,  
-**–** un ptéranodon (faut pas se rater ! Ben oui si on attrape pas celui-là, y’en a plus...),  
-**–** temps de montage : moins d’une heure.
+* Disponibilité très moyenne en neuf sur BL, à l’heure où je fais cet article,
+* prix environ 40 euros,
+* 127 pièces,
+* une minifig,
+* un ptéranodon (faut pas se rater ! Ben oui si on attrape pas celui-là, y’en a plus...),
+* temps de montage : moins d’une heure.
 
 La boite présente la tour de guet avec son canon à filet en situation et le ptéranodon en vol. L’image est très bien faite. Comme d’habitude chez LEGO, toutes les briques présentes sur la photo sont dans la boite. C’est important de le signaler.
 

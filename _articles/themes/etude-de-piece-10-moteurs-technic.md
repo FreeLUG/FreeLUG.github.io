@@ -38,8 +38,8 @@ Il fallait, comme vous pouvez le voir, se méfier d’un mauvais montage.
 
 En 1977, les premiers modèles officiels utilisant ces éléments disposent :
 
-**–** d’un moteur 4 cylindres en ligne pour la voiture [853](http://guide.lugnet.com/set/853)(956)  
-**–** d’un monocylindre pour le kart [854](http://guide.lugnet.com/set/854) (948)
+* d’un moteur 4 cylindres en ligne pour la voiture [853](http://guide.lugnet.com/set/853)(956)
+* d’un monocylindre pour le kart [854](http://guide.lugnet.com/set/854) (948)
 
 La notice du [948](http://library.brickshelf.com/gallery/set/0000/948-1/948-1-06.jpg) détaille en image les erreurs à ne pas commettre lors du montage d’un moteur de ce type, tout comme la notice du [857](http://library.brickshelf.com/gallery/set/0000/857-1/857-1-06.jpg) (8857) en 1979.
 
@@ -47,10 +47,10 @@ En 1980, le modèle [8860](http://library.brickshelf.com/cgi-bin/gallery.cgi?f=1
 
 C’est aussi l’année de l’apparition de la boite [n°8858](http://library.brickshelf.com/cgi-bin/gallery.cgi?f=1256) (858) complètement dédiée aux modèles de moteurs qui mérite donc qu’on s’y attarde. Elle présente :
 
-**–** Un [3 cylindres](http://library.brickshelf.com/gallery/set/8000/8858-2/8858-2-07.jpg) en ligne qui tente de reproduire le travail des culbuteurs par l’intermédiaire d’un arbre à came.  
-**–** Le premier moteur en configuration en V, un [V6](http://library.brickshelf.com/gallery/set/8000/8858-2/8858-2-11.jpg) avec un angle de 88 degrés environ.  
-**–** Un [6-cylindres à plat](http://library.brickshelf.com/gallery/set/8000/8858-2/8858-2-15.jpg)  
-**–** Un [monocylindre](http://library.brickshelf.com/gallery/set/8000/8858-2/8858-2-18.jpg)
+* Un [3 cylindres](http://library.brickshelf.com/gallery/set/8000/8858-2/8858-2-07.jpg) en ligne qui tente de reproduire le travail des culbuteurs par l’intermédiaire d’un arbre à came.
+* Le premier moteur en configuration en V, un [V6](http://library.brickshelf.com/gallery/set/8000/8858-2/8858-2-11.jpg) avec un angle de 88 degrés environ.
+* Un [6-cylindres à plat](http://library.brickshelf.com/gallery/set/8000/8858-2/8858-2-15.jpg)
+* Un [monocylindre](http://library.brickshelf.com/gallery/set/8000/8858-2/8858-2-18.jpg)
 
 Pour finir l’inventaire, suivront par la suite :
 
@@ -81,10 +81,10 @@ Depuis 1990 (apparu dans le ["Rally support truck" 8850](http://guide.lugnet.com
 
 Ce second jeu de pièce est à la fois plus petit [^4] et plus détaillé, ce qui a permis de créer des modèles globalement plus « fins ». On souligne ainsi :
 
-**–** un cylindre (n°2850) fait son apparition qui ne contraint plus comme c’était le cas auparavant à en créer un à l’aide de plaques,  
-**–** le piston de section carré n°3652 est remplacé par un piston cylindrique n°2851 bien plus réaliste (on y devine même l’emplacement des segments)  
-**–** les pièces volumineuses nécessaire à la création de la bielle (connecteurs n°3651) et du vilebrequin (axes de 4, roues dentées de 24 dents) sont remplacées par des pièces plus petites : bielle n°2852, connecteur n°2853 et 2854, axes de 2.  
-**–** la liaison entre bielle et piston à deux degrés de liberté (rotule).
+* un cylindre (n°2850) fait son apparition qui ne contraint plus comme c’était le cas auparavant à en créer un à l’aide de plaques,
+* le piston de section carré n°3652 est remplacé par un piston cylindrique n°2851 bien plus réaliste (on y devine même l’emplacement des segments)
+* les pièces volumineuses nécessaire à la création de la bielle (connecteurs n°3651) et du vilebrequin (axes de 4, roues dentées de 24 dents) sont remplacées par des pièces plus petites : bielle n°2852, connecteur n°2853 et 2854, axes de 2.
+* la liaison entre bielle et piston à deux degrés de liberté (rotule).
 
 Concernant les pièces de seconde génération, le cylindre n°2850 gris au départ, disparaît en 1997 au profit d’une version translucide blanche qui à le mérite de laisser entrevoir le mouvement du piston. Cet effet est mis en valeur avec des pistons n°2851 non plus gris foncé mais rouge, puis dès l’année suivante jaune, couleur qui semble être devenue la règle.
 
@@ -96,13 +96,13 @@ En 2000 apparaît le bloc support de connection Technic™ n°32333, servant de 
 
 On rencontre aussi bien
 
-**–** des configurations différentes :
+* des configurations différentes :
 
 -   Des monocylindres
 -   Des cylindres à plat
 -   Des cylindres en V
 
-**–** que des tailles de moteur différentes
+* que des tailles de moteur différentes
 
 -   V2
 -   V4
@@ -120,8 +120,8 @@ Une pièce spécifique (carter) permettant de faire un moteur à configuration r
 
 Outre le [moteur radial de Marc Schickelé](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=117773) vous trouverez de nombreux autres moteurs factices sur BrickShelf dont :
 
-**–** [Configuration en W](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=115324)  
-**–** [Radial et en W](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=118289)
+* [Configuration en W](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=115324)
+* [Radial et en W](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=118289)
 
 [^1]: Ceux qui seraient déçus que l’on ne parle pas ici des moteurs électriques de la gamme Technic™ se réjouirons de l’existence de [la page de Philo (en anglais) sur ce sujet](http://www.philohome.com/motors/motorcomp.htm).
 

@@ -91,11 +91,12 @@ Bien sûr nous avons aussi une très belle reproduction de la Caterham, mais ça
 [![](/media/archive/2016/5f5fe7c1a8ace1dec27ed22d.webp)](/media/archive/2016/original-bbf718f8a34caaa10c1589cf.webp)
 
 C’est vraiment un très beau modèle mais...  
-**–** Les roues ne sont pas directrices. C’est un gros moins, par contre, si on veut faire le montage il y a beaucoup de boulot. Du coup on peut se dire que la boite aurait pu être beaucoup plus chère avec ce détail supplémentaire.  
-**–** J’ai mis ma voiture en vitrine, sur une étagère en verre. Mais ça sert à rien de montrer le dessous. Il n’y a pas vraiment de détails importants sur cette partie...  
-**–** Le volant est à droite comme sur toutes les anglaises ou japonaises, bien évidement. Pour notre pays, j’aurais bien aimé faire la modification. Malheureusement, je n’ai pas mon stock de briques à portée de main et la modification n’est pas si simple à faire. En plus du volant et du pédalier il faut aussi déplacer les équipements moteur qui se trouvent derrière le tableau de bord. De plus, cette voiture étant tellement particulière, je ne sais pas si les modèles réels sont modifiés.  
-**–** J’aurai vu aussi des compteurs différents plutôt que trois fois les mêmes. Peut-être revoir un peu le tableau de bord car avec le volant on ne les voit plus.  
-**–** L’échappement chromé, ça aurait fait top aussi.
+
+* Les roues ne sont pas directrices. C’est un gros moins, par contre, si on veut faire le montage il y a beaucoup de boulot. Du coup on peut se dire que la boite aurait pu être beaucoup plus chère avec ce détail supplémentaire.
+* J’ai mis ma voiture en vitrine, sur une étagère en verre. Mais ça sert à rien de montrer le dessous. Il n’y a pas vraiment de détails importants sur cette partie...
+* Le volant est à droite comme sur toutes les anglaises ou japonaises, bien évidement. Pour notre pays, j’aurais bien aimé faire la modification. Malheureusement, je n’ai pas mon stock de briques à portée de main et la modification n’est pas si simple à faire. En plus du volant et du pédalier il faut aussi déplacer les équipements moteur qui se trouvent derrière le tableau de bord. De plus, cette voiture étant tellement particulière, je ne sais pas si les modèles réels sont modifiés.
+* J’aurai vu aussi des compteurs différents plutôt que trois fois les mêmes. Peut-être revoir un peu le tableau de bord car avec le volant on ne les voit plus.
+* L’échappement chromé, ça aurait fait top aussi.
 
 Ça fait beaucoup de points négatifs mais c’est une construction très intéressante. Il ne faut pas oublier qu’à la base ce sont des briques LEGO destiné à jouer, même si cette référence est plus destinéees à un public adulte. On a au final un modèle qui tient une belle place sur une étagère à maquette, à côté de la Mini ou du combi VW. La ligne est magnifique, les proportions bien tenues. Je ne prendrai pas mon mètre pour mesurer mais vous pourrez le constatez grâce à toutes les photos de ma galerie. L’idée des béquilles est très bonne, même si je ne m’en suis pas servi pour l’instant.
 

@@ -14,9 +14,9 @@ Compte rendu de réunion du CA du 3 novembre 2003
 
 ## Ordre du jour
 
-**–** point sur notre eventuelle participation au salon du modelisme  
-**–** point sur l’assurance.  
-**–** Questions ouvertes
+* point sur notre eventuelle participation au salon du modelisme
+* point sur l’assurance.
+* Questions ouvertes
 
 ## Séance
 

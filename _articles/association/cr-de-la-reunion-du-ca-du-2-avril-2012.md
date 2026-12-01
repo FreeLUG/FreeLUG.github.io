@@ -17,47 +17,49 @@ CR de la réunion du CA du 2 avril 2012
 _Début de séance : 20h10_
 
 _Présents (10) :_  
-**–** Erik Amzallag  
-**–** Emmanuel Bonnard  
-**–** Pierre Charles  
-**–** Daniela Drost  
-**–** Sébastien Hamon  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Jean-Claude Petit  
-**–** Jérémy Roblin  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Emmanuel Bonnard
+* Pierre Charles
+* Daniela Drost
+* Sébastien Hamon
+* Pierre Laurenge
+* Richard Lemeiter
+* Jean-Claude Petit
+* Jérémy Roblin
+* Xavier Viallefont
 
 _Excusés (2) :_  
-**–** Philippe Label  
-**–** Jérôme Teissier
+
+* Philippe Label
+* Jérôme Teissier
 
 _Ordre du jour :_
 
-**–** Expositions et évènements validés  
-**–** Demande de prêt de Gaëlle Vaultier  
-**–** Changement d’horaires des réunions du CA  
-**–** Tissus venant de KidExpo  
-**–** Don d’une vitrine à FreeLUG pour l’expo de Cusset  
-**–** Mise en place de l’outil "vote" sur le wiki  
-**–** Briqu’Expo Parigné-L’Évêque  
-**–** Briqu’Expo Veneux-les-Sablons  
-**–** Expo Lorraine  
-**–** Inventaire et suivi du matériel  
-**–** Comptabilité
+* Expositions et évènements validés
+* Demande de prêt de Gaëlle Vaultier
+* Changement d’horaires des réunions du CA
+* Tissus venant de KidExpo
+* Don d’une vitrine à FreeLUG pour l’expo de Cusset
+* Mise en place de l’outil "vote" sur le wiki
+* Briqu’Expo Parigné-L’Évêque
+* Briqu’Expo Veneux-les-Sablons
+* Expo Lorraine
+* Inventaire et suivi du matériel
+* Comptabilité
 
 -   Point sur les adhésions
 -   Bilan de l’AG
 -   Renouvellement des noms de domaines
 -   Assurance
 
-**–** Commandes groupées
+* Commandes groupées
 
 -   Commande de boites
 -   Minifigs 6
 -   Minifigs 7
 
-**–** Concours "qui pneu mieux faire ?"
+* Concours "qui pneu mieux faire ?"
 
 ## Expositions et évènements validés
 
@@ -71,21 +73,24 @@ Le CA a décidé d’accepter ce prêt. Pour être en accord avec le fonctionnem
 **VOTES :**
 
 -   Prêt :  
-    **–** 6 pour  
-    **–** 5 contre  
-    **–** 1 abstention
+
+    * 6 pour
+    * 5 contre
+    * 1 abstention
 
 -   Conditionnement à la participation officielle de FreeLUG :  
-    **–** 10 pour  
-    **–** 1 contre  
-    **–** 1 abstention
+
+    * 10 pour
+    * 1 contre
+    * 1 abstention
 
 ## Changement d’horaires des réunions du CA
 
 Le CA décide de limiter les horaires des réunions à la plage "20h30 - 22h". Dans le cas où des points de l’ordre du jour ne sont pas traités, ceux-ci seront reportés, selon l’importance du sujet, soit à :  
-**–** une réunion ultérieure, planifiée dans le mois en cours,  
-**–** la réunion suivante normalement programmée,  
-**–** une conversation par e-mails.
+
+* une réunion ultérieure, planifiée dans le mois en cours,
+* la réunion suivante normalement programmée,
+* une conversation par e-mails.
 
 ## Tissus venant de KidExpo
 
@@ -124,9 +129,9 @@ A ce jour 225 adhésions validées. Richard va relancer les retardataires (suppr
 
 **Bilan financier de l’AG**
 
-**–** **Dépenses** : 850,03 €  
-**–** **Recettes** : 330 €  
-**–** **Bilan** : 520,03 € à charge de l’association
+* **Dépenses** : 850,03 €
+* **Recettes** : 330 €
+* **Bilan** : 520,03 € à charge de l’association
 
 **Renouvellement des noms de domaines**
 

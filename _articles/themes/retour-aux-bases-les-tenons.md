@@ -22,34 +22,35 @@ Nous allons aborder les deux cas.
 
 Plusieurs possibilités s’offrent à nous pour faire disparaître les tenons :
 
-**–** Les recouvrir à l’aide de plaques lisses
+* Les recouvrir à l’aide de plaques lisses
 
 C’est une technique courante, et facile. Elle est cependant relativement difficile à mettre en oeuvre (si on ne l’utilise pas en combinaison avec d’autres techniques) à cause de la relative rareté des plaques lisses (en nombre et en variété). On trouve de nombreux exemples mais [celui-ci](http://www.gaasedal.dk/Images/Trucks/Volvo_FH12_Guldager_13/rear_top_2_full.jpg) par Anders Gaasedal est impressionant.
 
 ![](/media/archive/2005/8c94b2379d8655771400b90d.webp)
 
-**–** Utiliser la technique de montage SNOT
+* Utiliser la technique de montage SNOT
 
 Les pièces LEGO® certes présentent des tenons, mais en général seulement sur une face. Des techniques de montage SNOT (Studs Not On the Top - Tenons pas sur le dessus) permettent d’orienter les tenons de telle façon qu’ils ne soient pas visibles une fois la [maquette terminée](http://www.brickshelf.com/gallery/whateverly/New-work/Castle-themed/Featherbeds/featherbeds02.jpg).
 
 ![](/media/archive/2005/a1ea4489f6c7400a72f66363.webp)
 
-**–** Favoriser l’utilisation des pièces LEGO® sans ou avec peu de tenons.
+* Favoriser l’utilisation des pièces LEGO® sans ou avec peu de tenons.
 
 Les pièces LEGO® comme les briques et les plaques, présentent autant de tenons qu’elles n’en recouvrent : le ratio est alors de 1 (1/1). D’autres comme les plaques lisses présentent un ratio de 0 (0/1). Il existe tout une panoplie de pièce présentant des ratios intermédiaires qui permettent de réduire considérablement le nombre de tenons visibles :
 
 Les briques pentues :  
-**–** 0.5 (1/2), [Slope 2x1](http://www.peeron.com/inv/parts/3040b)  
-**–** 0.33 (1/3),[Slope 3x2](http://www.peeron.com/inv/parts/3298)  
-**–** 0.25 (1/4),[Slope 4x2](http://www.peeron.com/inv/parts/30363)  
-**–** 0 : [Slope 6x8](http://www.peeron.com/inv/parts/4515)
+
+* 0.5 (1/2), [Slope 2x1](http://www.peeron.com/inv/parts/3040b)
+* 0.33 (1/3),[Slope 3x2](http://www.peeron.com/inv/parts/3298)
+* 0.25 (1/4),[Slope 4x2](http://www.peeron.com/inv/parts/30363)
+* 0 : [Slope 6x8](http://www.peeron.com/inv/parts/4515)
 
 ![](/media/archive/2005/87666d5f0d5db139253f414b.webp)
 
 Les briques arrondies :
 
-**–** 0 [Brick 1 x 4 x 1 & 1/3 with Curved Top](http://www.peeron.com/inv/parts/6191)  
-**–** 0.5, [Brick 2 x 1 x 1 & 1/3 with Curved Top](http://www.peeron.com/inv/parts/6091)
+* 0 [Brick 1 x 4 x 1 & 1/3 with Curved Top](http://www.peeron.com/inv/parts/6191)
+* 0.5, [Brick 2 x 1 x 1 & 1/3 with Curved Top](http://www.peeron.com/inv/parts/6091)
 
 ![](/media/archive/2005/3c4756ba47800dac3320d338.webp)
 
@@ -65,11 +66,11 @@ On peut donc éliminer toute trace des tenons pour leur manque d’esthétisme, 
 
 **Utiliser les tenons dans un but esthétique**
 
-**–** Les tenons, orientés sur les côtés, donnent une structuration, une rugosité qui cassent avec la monotonie d’un grand mur comme nous le montre Leonard Hoffman sur ce [château](http://www.brickshelf.com/gallery/glencaer/ClassicCastleCity/Army/keep.jpg)
+* Les tenons, orientés sur les côtés, donnent une structuration, une rugosité qui cassent avec la monotonie d’un grand mur comme nous le montre Leonard Hoffman sur ce [château](http://www.brickshelf.com/gallery/glencaer/ClassicCastleCity/Army/keep.jpg)
 
 ![](/media/archive/2005/fb008db62f40c7cef63205a7.webp)
 
-**–** En laissant un vide entre deux plaques consécutives, on laisse entrevoir des tenons qui fournissent ainsi un bel effet de plaques ajourées , de grilles comme le démontre magistralement T.J. Avery sur les flancs de cet [excavateur](http://www.texbrick.com/creations/r996/final7.jpg)
+* En laissant un vide entre deux plaques consécutives, on laisse entrevoir des tenons qui fournissent ainsi un bel effet de plaques ajourées , de grilles comme le démontre magistralement T.J. Avery sur les flancs de cet [excavateur](http://www.texbrick.com/creations/r996/final7.jpg)
 
 ![](/media/archive/2005/c149d2b7ab64a382f18d785e.webp)
 

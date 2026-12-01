@@ -17,62 +17,69 @@ CR de la réunion du CA du 5 octobre 2009
 _Début de séance : 20h06_
 
 _Présents (7) :_  
-**–** Erik Amzallag  
-**–** Emmanuel Bonnard  
-**–** Pierre Charles  
-**–** Gaël Frazier  
-**–** Marc Schickelé  
-**–** Jérôme Teissier  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Emmanuel Bonnard
+* Pierre Charles
+* Gaël Frazier
+* Marc Schickelé
+* Jérôme Teissier
+* Xavier Viallefont
 
 _Excusés (4) :_  
-**–** Jean-Louis Bergamo  
-**–** Pierrick Dauny  
-**–** Didier Malon (représenté par Erik)  
-**–** Richard Lemeiter (représenté par Jérôme)
+
+* Jean-Louis Bergamo
+* Pierrick Dauny
+* Didier Malon (représenté par Erik)
+* Richard Lemeiter (représenté par Jérôme)
 
 _Absents (1) :_  
-**–** Nicolas Huyard
+
+* Nicolas Huyard
 
 _Ordre du jour :_
 
-**–** Expositions validées :
+* Expositions validées :
 
 -   Sainte-Adresse
 -   Cournon d’Auvergne
 -   24h du jeu à Theix
 -   Week-end de l’imaginaire, Saint-Etienne
 
-**–** Concours Locotracteur  
-**–** Exposition de Cusset : point sur la participation  
-**–** Frais du Salon du Cinéma  
-**–** Frais de Jean-Marc Barré pour l’exposition Kidexpo  
-**–** SIRET  
-**–** Mise à jour de la signature pour le compte bancaire  
-**–** Proposition d’échange RCX/NXT  
-**–** LUGBulk  
-**–** Subvention Fana’Briques  
-**–** Nouvelle adresse
+* Concours Locotracteur
+* Exposition de Cusset : point sur la participation
+* Frais du Salon du Cinéma
+* Frais de Jean-Marc Barré pour l’exposition Kidexpo
+* SIRET
+* Mise à jour de la signature pour le compte bancaire
+* Proposition d’échange RCX/NXT
+* LUGBulk
+* Subvention Fana’Briques
+* Nouvelle adresse
 
 ## Expositions validées
 
 **Sainte-Adresse (76)**  
-**–** Date : 31 octobre et 1er novembre 2009  
-**–** Coordinateur FreeLUG : Pascal Bréard
+
+* Date : 31 octobre et 1er novembre 2009
+* Coordinateur FreeLUG : Pascal Bréard
 
 **Cournon (63)**  
-**–** Date : 14 et 15 novembre 2009  
-**–** Coordinateur FreeLUG : Jérôme Teissier
+
+* Date : 14 et 15 novembre 2009
+* Coordinateur FreeLUG : Jérôme Teissier
 
 **24h du jeu**  
-**–** Lieu : Theix (56)  
-**–** Date : 21 et 22 novembre 2009  
-**–** Coordinateur FreeLUG : Ronan Coïc
+
+* Lieu : Theix (56)
+* Date : 21 et 22 novembre 2009
+* Coordinateur FreeLUG : Ronan Coïc
 
 **Week-end de l’imaginaire**  
-**–** Lieu : Saint-Etienne (42)  
-**–** Date : 17 et 18 Avril 2010  
-**–** Coordinateur FreeLUG : Pierre Laurenge
+
+* Lieu : Saint-Etienne (42)
+* Date : 17 et 18 Avril 2010
+* Coordinateur FreeLUG : Pierre Laurenge
 
 ## Concours Locotracteur
 

@@ -63,7 +63,7 @@ L’exercice du globe terrestre est aussi apprécié comme vous pourrez en juger
 
 * * *
 
-**–** [Des balles avec des briques. Partie I : les dômes](/articles/des-balles-avec-des-briques-partie-i-les-domes/)  
-**–** [Des balles avec des briques. Partie II : la sphère](/articles/des-balles-avec-des-briques-partie-ii-la-sphere/)  
-**–** [Des balles avec des briques. Partie III : les fruits.](/articles/des-balles-avec-des-briques-partie-iii-les-fruits/)  
-**–** [Des balles avec des briques. Partie IV : les œufs](/articles/des-balles-avec-des-briques-partie-iv-les-oeufs/)
+* [Des balles avec des briques. Partie I : les dômes](/articles/des-balles-avec-des-briques-partie-i-les-domes/)
+* [Des balles avec des briques. Partie II : la sphère](/articles/des-balles-avec-des-briques-partie-ii-la-sphere/)
+* [Des balles avec des briques. Partie III : les fruits.](/articles/des-balles-avec-des-briques-partie-iii-les-fruits/)
+* [Des balles avec des briques. Partie IV : les œufs](/articles/des-balles-avec-des-briques-partie-iv-les-oeufs/)

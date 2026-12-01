@@ -147,6 +147,6 @@ Un exemple de pistes parmi d’autres : avec de légères modifications - que j
 
 Bonne construction. Et dites bien « Cheese » ;-)
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/appareils_photos___accessoires.pdf "PDF - 320.7 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/b45d5a73e2b9a725531c4dd3.pdf "PDF - 320.7 kio")
 
 **Appareils photos & accessoires**

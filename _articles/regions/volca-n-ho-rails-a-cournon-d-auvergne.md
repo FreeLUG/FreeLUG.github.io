@@ -76,5 +76,5 @@ _Pierre L. / Pierrolego_
 
 ## Galerie photos
 
-**–** [Galerie photos de Pierre](/galeries/cb1cb867b37f01ad39a10241/)  
-**–** [Galerie photos de Jac](/galeries/38f01e3bc3ff2142ffd5e5b7/)
+* [Galerie photos de Pierre](/galeries/cb1cb867b37f01ad39a10241/)
+* [Galerie photos de Jac](/galeries/38f01e3bc3ff2142ffd5e5b7/)

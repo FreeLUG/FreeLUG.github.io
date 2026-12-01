@@ -17,50 +17,57 @@ CR de la réunion du CA du lundi 04 octobre 2010.
 _Début de séance : 20h12_
 
 _Présents (9) :_  
-**–** Erik Amzallag  
-**–** Emmanuel Bonnard  
-**–** Pierre Charles  
-**–** Pierrick Dauny  
-**–** Daniela Drost  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Jérôme Teissier  
-**–** Laurent Thevenard
+
+* Erik Amzallag
+* Emmanuel Bonnard
+* Pierre Charles
+* Pierrick Dauny
+* Daniela Drost
+* Pierre Laurenge
+* Richard Lemeiter
+* Jérôme Teissier
+* Laurent Thevenard
 
 _Excusé (1) :_  
-**–** Nicolas Huyard
+
+* Nicolas Huyard
 
 _Absent (1) :_  
-**–** Xavier Viallefont (très malade !)
+
+* Xavier Viallefont (très malade !)
 
 _Ordre du jour :_
 
 -   Expos validées et/ou à valider  
-    **–** Voix d’étoiles à Port Leucate (JY Brot)  
-    **–** Demande d’animation à Tournus (71)  
-    **–** Exposition "Des Jouets et des Hommes"  
-    **–** La grande fête d’Ecoleque Paris 3, 4 et 5 décembre (1  
+
+    * Voix d’étoiles à Port Leucate (JY Brot)
+    * Demande d’animation à Tournus (71)
+    * Exposition "Des Jouets et des Hommes"
+    * La grande fête d’Ecoleque Paris 3, 4 et 5 décembre (1
+
     volontaire)  
-    **–** Proposition d’animation NXT/RCX (1 volontaire)  
-    **–** Exposition ModelShow à Avignon (JAC)
+
+    * Proposition d’animation NXT/RCX (1 volontaire)
+    * Exposition ModelShow à Avignon (JAC)
 
 -   Autres points  
-    **–** Parigné l’évêque, demande de prêt des nappes.  
-    **–** Animation FreeLUG à Festibriques.  
-    **–** Ticket d’invitations pour KIDEXPO.  
-    **–** Concours FFMF Orléans.  
-    **–** Offre d’emplois d’animateur.  
-    **–** Point commande des Brickjournals.  
-    **–** LUGBulk 2.  
-    **–** Commande groupée Set LEGO DACTA.  
-    **–** Commande groupée Minifig Série 2.  
-    **–** Point sur la comptabilité.  
-    **–** Echanges de boîte avec Jérémy.  
-    **–** Achat de vêtements.  
-    **–** Carte de Membre.  
-    **–** Concours Minifig exclusive Star Wars.  
-    **–** Don de LEGO Fr.  
-    **–** Voyage à Builund.
+
+    * Parigné l’évêque, demande de prêt des nappes.
+    * Animation FreeLUG à Festibriques.
+    * Ticket d’invitations pour KIDEXPO.
+    * Concours FFMF Orléans.
+    * Offre d’emplois d’animateur.
+    * Point commande des Brickjournals.
+    * LUGBulk 2.
+    * Commande groupée Set LEGO DACTA.
+    * Commande groupée Minifig Série 2.
+    * Point sur la comptabilité.
+    * Echanges de boîte avec Jérémy.
+    * Achat de vêtements.
+    * Carte de Membre.
+    * Concours Minifig exclusive Star Wars.
+    * Don de LEGO Fr.
+    * Voyage à Builund.
 
 ## Expositions à valider
 

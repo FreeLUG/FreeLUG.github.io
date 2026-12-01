@@ -21,8 +21,9 @@ Comme nous l’avions vu, si l’on souhaite respecter les proportions entre l�
 Mais d’autres éléments comme les tailles des roues disponibles, les rayons de courbure des rails rendent les 8 de large tout aussi inadaptés. Il faut dès lors faire un compromis : c’est le 7 de large.
 
 Le 7 tenons de large cumule les avantages du 6 et du 8 de large :  
-**–** possibilités d’inclure des détails pour le réalisme.  
-**–** encombrements réduits pour une bonne circulation sur les réseaux.
+
+* possibilités d’inclure des détails pour le réalisme.
+* encombrements réduits pour une bonne circulation sur les réseaux.
 
 Le seul problème réside dans les techniques de montage pour obtenir des dimensions impaires et surtout pour faire cohabiter les dimensions paires et impaires. La solution réside dans le décalage d’une pièce par rapport à une autre d’un demi-tenon.
 

@@ -29,9 +29,10 @@ Après quelques minutes d’observation, je me décide : elle semble plutôt si
 La première brique n’est pas encore sortie du tiroir que déjà une question insoluble se pose : 6 ou 8 de large ?  
 Je commence par faire quelques essais en six, mais bien vite je craque pour me décider à faire du huit.  
 En cela, je me rallie donc (définitivement ... ?) à la théorie du 468 :  
-**–** 4 pour les voitures  
-**–** 6 pour les camions  
-**–** 8 pour les trains
+
+* 4 pour les voitures
+* 6 pour les camions
+* 8 pour les trains
 
 Le tout avec une tolérance mécanique de -0 / +1 briques.
 

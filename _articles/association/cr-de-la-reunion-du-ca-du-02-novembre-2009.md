@@ -17,49 +17,54 @@ CR de la réunion du CA du 02 novembre 2009
 _Début de séance : 20h05_
 
 _Présents (8) :_  
-**–** Erik Amzallag  
-**–** Pierre Charles  
-**–** Pierrick Dauny  
-**–** Gaël Frazier  
-**–** Nicolas Huyard  
-**–** Richard Lemeiter  
-**–** Jérôme Teissier  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Pierre Charles
+* Pierrick Dauny
+* Gaël Frazier
+* Nicolas Huyard
+* Richard Lemeiter
+* Jérôme Teissier
+* Xavier Viallefont
 
 _Excusés (4) :_  
-**–** Jean-Louis Bergamo  
-**–** Emmanuel Bonnard (Représenté par Erik)  
-**–** Didier Malon (Représenté par Erik)  
-**–** Marc Schickelé
+
+* Jean-Louis Bergamo
+* Emmanuel Bonnard (Représenté par Erik)
+* Didier Malon (Représenté par Erik)
+* Marc Schickelé
 
 _Ordre du jour :_  
-**–** Expositions validées :
+
+* Expositions validées :
 
 -   Cusset
 -   Orléans
 
-**–** Exposition de Cusset : point sur la participation  
-**–** Achats groupés  
-**–** Lots pour Saint-Rambert  
-**–** REF  
-**–** Thème carte de membres  
-**–** Concours AG  
-**–** Carte de vœux  
-**–** Frais Salon du Cinéma  
-**–** Frais Kidexpo  
-**–** SIRET  
-**–** Mise à jour de la signature a la banque  
-**–** Nouvelle adresse
+* Exposition de Cusset : point sur la participation
+* Achats groupés
+* Lots pour Saint-Rambert
+* REF
+* Thème carte de membres
+* Concours AG
+* Carte de vœux
+* Frais Salon du Cinéma
+* Frais Kidexpo
+* SIRET
+* Mise à jour de la signature a la banque
+* Nouvelle adresse
 
 ## Expositions validées
 
 **Génération StarWars à Cusset (03)**  
-**–** Date : 1 et 2 mai 2010  
-**–** Coordinateur FreeLUG : Jérôme Teissier
+
+* Date : 1 et 2 mai 2010
+* Coordinateur FreeLUG : Jérôme Teissier
 
 **Salon du modélisme ferroviaire d’Orléans 2010 (45)**  
-**–** Date : 6 et 7 novembre 2010  
-**–** Coordinateur FreeLUG : Philippe Label
+
+* Date : 6 et 7 novembre 2010
+* Coordinateur FreeLUG : Philippe Label
 
 ## Exposition de Cusset : point sur la participation
 
@@ -73,8 +78,8 @@ Xavier se charge de contacter LEGO France pour connaître les boîtes que nous p
 
 Quatre boîtes "Racer" restant des lots de la REF 2009 sont proposés comme lots pour les participants au concours de vitesse sur LGV organisé sur le stand FreeLUG de l’exposition de Saint-Rambert-d’Albon 2009.
 
-**–** Pour : 7  
-**–** Abstention : 3
+* Pour : 7
+* Abstention : 3
 
 ## Rencontre Estivale FreeLUG
 
@@ -85,16 +90,18 @@ Jérôme est chargé par le CA d’envoyer un mail pour ouvrir aux propositions 
 Jérôme est chargé par le CA d’envoyer un mail pour ouvrir aux propositions des adhérents l’image de la carte de membre 2010. Il gère aussi la mise en ligne des différentes propositions sur la galerie.
 
 Thème retenu par le CA : "Les fonds sous-marins", pour coller avec la sortie du thème LEGO Atlantis en 2010  
-**–** Pour "les fonds sous-marins" : 9  
-**–** Pour "Jeux de société" : 1
+
+* Pour "les fonds sous-marins" : 9
+* Pour "Jeux de société" : 1
 
 ## Concours Assemblée Générale
 
 Le CA débat actuellement par mail des différents concours qu’il est possible d’organiser pour l’AG 2010.
 
 Pour le moment deux concours se profilent :  
-**–** concours de loco-tracteur (locomotive servant au triage de wagons)  
-**–** concours de créations (avec un nouveau règlement à définir)
+
+* concours de loco-tracteur (locomotive servant au triage de wagons)
+* concours de créations (avec un nouveau règlement à définir)
 
 Les modalités seront définies par mails.
 

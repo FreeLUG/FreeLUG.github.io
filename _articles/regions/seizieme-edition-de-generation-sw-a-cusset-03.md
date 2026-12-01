@@ -72,9 +72,11 @@ J’y ai aussi intégré la maison hantée LEGO pour ajouter du lugubre au déco
 **Vue d’ensemble de mon diorama**
 
 J’ai aussi testé quelques idées sur ce diorama :  
-**–** poteaux téléphoniques le long de la route  
-**–** ballast matérialisé par des plates 1x1 noires sous la voie de chemin de fer  
-**–** achat de quelques pièces custom (torses, jambes et tête de zombies, armes en tout genre, tile "Don’t open deads inside" etc...)  
+
+* poteaux téléphoniques le long de la route
+* ballast matérialisé par des plates 1x1 noires sous la voie de chemin de fer
+* achat de quelques pièces custom (torses, jambes et tête de zombies, armes en tout genre, tile "Don’t open deads inside" etc...)
+
 De quoi "égayer" le tout !
 
 Pour finir, je tiens à remercier JAC et Séverine pour l’accueil tout au long du week-end, Danielle et sa famille pour une partie du ravitaillement, et aussi tous mes comparses du week-end pour l’amusement et les discussions qui ont rythmé ces 2 jours.

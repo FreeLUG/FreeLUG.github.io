@@ -70,9 +70,10 @@ Ainsi s’achève le reporting de cette exposition qui a tout de même attiré e
 Tous les exposants ont été ravis par cette première manifestation, et tous, sont prêts à se donner rendez-vous pour la prochaine édition.
 
 Remerciements :  
-**–** Aux membres de l’association "Ritte Ritte Ross" qui ont été d’une formidable aide ;  
-**–** Aux exposants d’avoir partager ce week-end avec nous, à savoir les membres de FreeLUG, Thomas, Maximilien, Philippe, Marc ,Nicolas, les membres de 1000Steine, Belug, Robonauten-camp, ainsi que des particuliers, dont André, Julien, Lucien, François, et Christian.  
-**–** A Thierry d’avoir eu cette géniale idée d’un vélo de course géant en LEGO.  
-**–** A tous ceux qui ont participé de près ou de loin à cette réussite.
+
+* Aux membres de l’association "Ritte Ritte Ross" qui ont été d’une formidable aide ;
+* Aux exposants d’avoir partager ce week-end avec nous, à savoir les membres de FreeLUG, Thomas, Maximilien, Philippe, Marc ,Nicolas, les membres de 1000Steine, Belug, Robonauten-camp, ainsi que des particuliers, dont André, Julien, Lucien, François, et Christian.
+* A Thierry d’avoir eu cette géniale idée d’un vélo de course géant en LEGO.
+* A tous ceux qui ont participé de près ou de loin à cette réussite.
 
 Merci !!!

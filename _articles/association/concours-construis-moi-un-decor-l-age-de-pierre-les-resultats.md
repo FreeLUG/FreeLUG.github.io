@@ -52,10 +52,11 @@ Ils sont arrivés sur une île perdue ou un homme préhistorique les attendait s
 
 **02 - Xavier D. - Retour à l’âge de Pierre**  
 Le GFC s’est échoué au milieu de nul part et en plus à l’âge de Pierre. Après plusieurs semaines avec une multitude de dangers, chacun vit cette aventure à sa façon :  
-**–** Celle qui s’adapte (photo 2) en trouvant des solutions plus ou moins dangereuses pour survivre ; (pour la petite histoire un matin, l’envie lui a prit d’avoir un crochet pour cuire le poulet, le bois étant inflammable elle est partie arracher une défense à un mammouth pendant sa sieste (photo 4)).  
-**–** Celui qui lance des appels à l’aide accompagné de la dernière bouteille de Cervoise (photo 3).  
-**–** Celui qui décide de se fondre dans le décor en retrouvant son âme de chasseur cueilleur déguisé en singe pour attraper un Lapin muni d’une barrique, d’un morceau de bois et d’un bout de corde (photo 6).  
-**–** la chercheuse heureuse de pouvoir découvrir plein de "nouvelles" choses disparues.
+
+* Celle qui s’adapte (photo 2) en trouvant des solutions plus ou moins dangereuses pour survivre ; (pour la petite histoire un matin, l’envie lui a prit d’avoir un crochet pour cuire le poulet, le bois étant inflammable elle est partie arracher une défense à un mammouth pendant sa sieste (photo 4)).
+* Celui qui lance des appels à l’aide accompagné de la dernière bouteille de Cervoise (photo 3).
+* Celui qui décide de se fondre dans le décor en retrouvant son âme de chasseur cueilleur déguisé en singe pour attraper un Lapin muni d’une barrique, d’un morceau de bois et d’un bout de corde (photo 6).
+* la chercheuse heureuse de pouvoir découvrir plein de "nouvelles" choses disparues.
 
 Et toi comment serais-tu ?
 
@@ -176,16 +177,17 @@ Classement :
 3\. Gaultier O.G., Christophe M. & Laurent C. (0 pt)
 
 Composition du jury catégorie virtuelle :  
-**–** Mathieu W. (GFC)  
-**–** Pierre C. (Tribolego) (GFC)  
-**–** Rémi L. (GFC)  
-**–** Julien S.  
-**–** Aurélien L.  
-**–** Maxence L.  
-**–** Nicolas W.  
-**–** Jérôme T.  
-**–** Ludovic R.  
-**–** Maxime D.  
-**–** Stéphane P.  
-**–** Benoit F.  
-**–** Stéphane M.
+
+* Mathieu W. (GFC)
+* Pierre C. (Tribolego) (GFC)
+* Rémi L. (GFC)
+* Julien S.
+* Aurélien L.
+* Maxence L.
+* Nicolas W.
+* Jérôme T.
+* Ludovic R.
+* Maxime D.
+* Stéphane P.
+* Benoit F.
+* Stéphane M.

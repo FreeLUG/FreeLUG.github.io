@@ -59,6 +59,7 @@ _mamy danny_
 * * *
 
 **Galerie photo :**  
-**–** [JAC63](/galeries/9a3cfaef887b758eb896a158/)  
-**–** [Seb toutouille](https://plus.google.com/photos/106570929441006535340/albums/6181065748223896849?authkey=CPbSuKCO-IyX1AE)  
-**–** [Danielle](/galeries/7817824b40ec8456988aafe2/)
+
+* [JAC63](/galeries/9a3cfaef887b758eb896a158/)
+* [Seb toutouille](https://plus.google.com/photos/106570929441006535340/albums/6181065748223896849?authkey=CPbSuKCO-IyX1AE)
+* [Danielle](/galeries/7817824b40ec8456988aafe2/)

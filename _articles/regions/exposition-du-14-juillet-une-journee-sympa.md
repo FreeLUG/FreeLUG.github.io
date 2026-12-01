@@ -127,5 +127,6 @@ Pierrick
 **Des AFOLs.....!**
 
 Galeries photos :  
-**–** [Pierrolego](/galeries/872a7d87aff39e28c2500b1d/)  
-**–** [PZ](/galeries/d8a5372e19af2db2fc554577/)
+
+* [Pierrolego](/galeries/872a7d87aff39e28c2500b1d/)
+* [PZ](/galeries/d8a5372e19af2db2fc554577/)

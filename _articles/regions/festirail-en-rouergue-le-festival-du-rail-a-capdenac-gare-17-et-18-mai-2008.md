@@ -103,5 +103,6 @@ Et aussi à tous les autres exposants avec qui nous avons pu partager notre pass
 ## Galeries de photos
 
 Heureusement que Jac n’avait pas oublié son appareil, au contraire de ses deux acolytes :)  
-**–** [Photos de Jac](/galeries/f37c3bb4e7a5cc9573b5d2b7/)  
-**–** [Photos de Pierrick](/galeries/552c8dc8e0f3382c011b1dfe/)
+
+* [Photos de Jac](/galeries/f37c3bb4e7a5cc9573b5d2b7/)
+* [Photos de Pierrick](/galeries/552c8dc8e0f3382c011b1dfe/)

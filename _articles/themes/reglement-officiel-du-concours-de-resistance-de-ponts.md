@@ -26,9 +26,9 @@ Construire un pont enjambant une longueur de 100 studs (800 mm) le plus résista
 
 **1- PARTICIPANTS**
 
-**–** Le concours est ouvert à tous les adhérents d’une ligue exposant au LEGOWorld.  
-**–** Les inscriptions individuelles sont transmissent par leurs ligues respectives.  
-**–** Le nombre de participants est limité à 20.
+* Le concours est ouvert à tous les adhérents d’une ligue exposant au LEGOWorld.
+* Les inscriptions individuelles sont transmissent par leurs ligues respectives.
+* Le nombre de participants est limité à 20.
 
 **2- CATEGORIES**
 
@@ -49,9 +49,10 @@ Le concours est gratuit.
 **6- JURY**
 
 Un jury de 3 juges veillera au respect du règlement et de la bonne marche de l’épreuve. Il sera constitué de 3 personnes ne participant pas au concours  
-**–** 1 membre désigné par FreeLUG  
-**–** 1 membre désigné par Debouwsteen  
-**–** 1 membre d’une ligue participant au concours. Cette ligue sera tirée au sort le 20 Octobre et désignera son juge.
+
+* 1 membre désigné par FreeLUG
+* 1 membre désigné par Debouwsteen
+* 1 membre d’une ligue participant au concours. Cette ligue sera tirée au sort le 20 Octobre et désignera son juge.
 
 Pour être membre du jury il faut impérativement maîtriser l’anglais (pour une bonne compréhension).
 
@@ -65,8 +66,9 @@ Le jury sera chargé particulièrement :
 **7- MISE HORS CONCOURS**
 
 Seront déclarés hors concours :  
-**–** Les ponts ne répondant pas aux spécifications techniques  
-**–** Les participants ayant une attitude non conforme aux idéaux de camaraderie ou de fair-play.
+
+* Les ponts ne répondant pas aux spécifications techniques
+* Les participants ayant une attitude non conforme aux idéaux de camaraderie ou de fair-play.
 
 Le jury est seul juge et ses décisions sont sans appel.
 
@@ -78,9 +80,9 @@ Le concours se déroulera le 22 Octobre à une heure à définir au début du LE
 
 **9- PRIX**
 
-**–** Les 3 premiers ponts recevront un trophée  
-**–** Tous les participants recevront un diplôme commémoratif  
-**–** Deux diplômes seront en outre attribués
+* Les 3 premiers ponts recevront un trophée
+* Tous les participants recevront un diplôme commémoratif
+* Deux diplômes seront en outre attribués
 
 -   Un diplôme récompensant l’élégance de la construction
 -   Un diplôme récompensant l’audace technique.
@@ -89,44 +91,44 @@ Les résultats seront publiés sur Lugnet.
 
 **10- DEROULEMENT DE L’EPREUVE.**
 
-**–** Chaque concurrent aura 5 minutes pour mettre en place son pont y compris l’accrochage de la charge.  
-**–** Il aura ensuite 3 minutes pour libérer la place après l’épreuve. Pendant ces temps il peut se faire aider par au maximum 3 personnes.  
-**–** L’ordre de passage sera tiré au sort par le jury avant l’épreuve.
+* Chaque concurrent aura 5 minutes pour mettre en place son pont y compris l’accrochage de la charge.
+* Il aura ensuite 3 minutes pour libérer la place après l’épreuve. Pendant ces temps il peut se faire aider par au maximum 3 personnes.
+* L’ordre de passage sera tiré au sort par le jury avant l’épreuve.
 
 ## REGLEMENT TECHNIQUE
 
 **REGLES**
 
-**–** Le pont enjambe un fossé ;  
-**–** Le pont est juste posé. Aucune fixation n’est permise (vis, serre joint etc ).  
-**–** La distance à enjamber sera de 100 studs de long (800 mm) ;  
-**–** Le pont sera assez large (10 studs) pour recevoir une voie de chemin de fer LEGO ;  
-**–** la hauteur libre au dessus des rails (hauteur de passage) est fixée à 12 studs minimum.  
-**–** la contre flèche maximum du tablier est de 2 % soit 16 mm au centre du pont ;  
-**–** La hauteur du pont est libre ;  
-**–** Seules des pièces officielles LEGO non modifiées sont autorisées ;  
-**–** L’usage de colle est interdit ;  
-**–** Le pont doit avoir la silhouette approximative d’un pont réel (Proportions et apparences).
+* Le pont enjambe un fossé ;
+* Le pont est juste posé. Aucune fixation n’est permise (vis, serre joint etc ).
+* La distance à enjamber sera de 100 studs de long (800 mm) ;
+* Le pont sera assez large (10 studs) pour recevoir une voie de chemin de fer LEGO ;
+* la hauteur libre au dessus des rails (hauteur de passage) est fixée à 12 studs minimum.
+* la contre flèche maximum du tablier est de 2 % soit 16 mm au centre du pont ;
+* La hauteur du pont est libre ;
+* Seules des pièces officielles LEGO non modifiées sont autorisées ;
+* L’usage de colle est interdit ;
+* Le pont doit avoir la silhouette approximative d’un pont réel (Proportions et apparences).
 
 **CHARGE**
 
-**–** Le pont doit comporter un point de fixation. Il doit permettre l’accrochage d’une cordelette de 5 mm de diamètre tout en préservant le passage d’un train ;  
-**–** Le concurrent est responsable de l’accrochage. si le noeud cède, il est autorisé 3 essais successifs.  
-**–** Si le système d’accrochage cède pendant l’épreuve, le pont sera considéré comme ayant céder.  
-**–** Le Banc d’essais permet de mesurer des efforts jusqu’à 50 kg.  
-**–** le pont doit soutenir la charge pendant 1 minute. Si le pont cède avant ce délai le résultat enregistré sera diminué de 5%.  
-**–** Le Concurrent décide seul de la charge à appliquer. la charge est validée lorsque le concurrent decide d’arrêter de charger son pont.  
-**–** des pauses peuvent être demandées pour inspecter l’état du pont. La durée totale des pauses est de 1m30. Le concurrent peut, pendant ce délai, effectuer tout ajustement nécessaire, mais ne peut rajouter de pièces supplémentaires  
-**–** L’effort sera appliqué progressivement.  
-**–** Le temps maximum pour passer de 0 à 50 kg sera de 3 min.  
-**–** Le concurrent ou un aide actionnera le dispositif de mise en charge
+* Le pont doit comporter un point de fixation. Il doit permettre l’accrochage d’une cordelette de 5 mm de diamètre tout en préservant le passage d’un train ;
+* Le concurrent est responsable de l’accrochage. si le noeud cède, il est autorisé 3 essais successifs.
+* Si le système d’accrochage cède pendant l’épreuve, le pont sera considéré comme ayant céder.
+* Le Banc d’essais permet de mesurer des efforts jusqu’à 50 kg.
+* le pont doit soutenir la charge pendant 1 minute. Si le pont cède avant ce délai le résultat enregistré sera diminué de 5%.
+* Le Concurrent décide seul de la charge à appliquer. la charge est validée lorsque le concurrent decide d’arrêter de charger son pont.
+* des pauses peuvent être demandées pour inspecter l’état du pont. La durée totale des pauses est de 1m30. Le concurrent peut, pendant ce délai, effectuer tout ajustement nécessaire, mais ne peut rajouter de pièces supplémentaires
+* L’effort sera appliqué progressivement.
+* Le temps maximum pour passer de 0 à 50 kg sera de 3 min.
+* Le concurrent ou un aide actionnera le dispositif de mise en charge
 
 **CORDES ET FICELLES**
 
-**–** Les cordes et ficelles non LEGO sont autorisées ; le diamètre maximum est de 1 mm  
-**–** le système d’accrochage doit être identique au système LEGO (plate 1x1 ronde 4073) ou attachée à des pièces LEGO non modifiées  
-**–** les plates peuvent être percées par le concurrent, (ceci dans le but de préserver les cordes LEGO). c’est la seule modification de pièce qui sera acceptèe.  
-**–** si possible et pour une question de ressemblance la couleur noire sera préférée, mais non imposée.
+* Les cordes et ficelles non LEGO sont autorisées ; le diamètre maximum est de 1 mm
+* le système d’accrochage doit être identique au système LEGO (plate 1x1 ronde 4073) ou attachée à des pièces LEGO non modifiées
+* les plates peuvent être percées par le concurrent, (ceci dans le but de préserver les cordes LEGO). c’est la seule modification de pièce qui sera acceptèe.
+* si possible et pour une question de ressemblance la couleur noire sera préférée, mais non imposée.
 
 **CAS DES PONTS A TABLIER MOBILE**
 
@@ -137,9 +139,9 @@ La fixation de la partie fixe sur le banc d’essais par des serres joint est au
 
 **VAINQUEURS**
 
-**–** Le pont le plus résistant sera déclaré vainqueur.  
-**–** Au cas où plusieurs ponts résisteraient à la même charge, sera déclaré vainqueur le pont le plus léger.  
-**–** Si l’égalité persiste le pont comportant le moins de pièces sera déclaré vainqueur.
+* Le pont le plus résistant sera déclaré vainqueur.
+* Au cas où plusieurs ponts résisteraient à la même charge, sera déclaré vainqueur le pont le plus léger.
+* Si l’égalité persiste le pont comportant le moins de pièces sera déclaré vainqueur.
 
 ## ANNEXES
 

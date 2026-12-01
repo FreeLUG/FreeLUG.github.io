@@ -27,25 +27,28 @@ En dehors des périodes officielles de course, l’alimentation est bridée à 9
 Par définition, un train grande vitesse est un train roulant à plus de 200 Km/h en vitesse commerciale dans la réalité.
 
 Pour le record du monde de vitesse de trains LEGO, deux catégories sont ouvertes :  
-**–** une catégorie "record officiel" ;  
-**–** une catégorie "prototype".
+
+* une catégorie "record officiel" ;
+* une catégorie "prototype".
 
 ## Catégorie "record officiel"
 
 Cette catégorie accepte :  
-**–** soit certains modèles de trains en boîte LEGO ;  
-**–** soit des MOC reconnaissables de T.G.V. ou autres trains à grande vitesse réels, c’est à dire ayant une vitesse commerciale supérieure à 200 Km/heure dans la réalité.
+
+* soit certains modèles de trains en boîte LEGO ;
+* soit des MOC reconnaissables de T.G.V. ou autres trains à grande vitesse réels, c’est à dire ayant une vitesse commerciale supérieure à 200 Km/heure dans la réalité.
 
 **Liste des trains LEGO**
 
 Modèles en boîte vendus dans le commerce :  
-**–** N°4558/10001 : Metroliner  
-**–** N°4560/4561 : Railway Express  
-**–** N°7897 : train de voyageurs rapide  
-**–** N°7938 : train de voyageur rapide  
-**–** N°10020 (avec wagons 10022 ou 10025)  
-**–** N°4511 et boites complémentaires du même train  
-**–** N°10233 : Horizon Express
+
+* N°4558/10001 : Metroliner
+* N°4560/4561 : Railway Express
+* N°7897 : train de voyageurs rapide
+* N°7938 : train de voyageur rapide
+* N°10020 (avec wagons 10022 ou 10025)
+* N°4511 et boites complémentaires du même train
+* N°10233 : Horizon Express
 
 Une rame LEGO officielle pour le record doit être constituée d’au moins 5 éléments du set officiel concerné.
 
@@ -58,14 +61,15 @@ Le train grande vitesse présenté doit exister dans la réalité. Le constructe
 ![](/media/archive/2012/05c53c4bab93581c6afff8c1.webp)
 
 Une commission technique composée d’experts statuera sur l’éligibilité de chaque rame à participer aux tentatives de record sur les critères suivants :  
-**–** la rame doit être composée d’au minimum 5 éléments correspondant à une composition possible du train réel ;  
-**–** la rame doit être immédiatement reconnaissable comme étant un train à grande vitesse existant (preuves photos à l’appui) et être proportionnée correctement ;  
-**–** la rame doit être construite uniquement avec des pièces LEGO, motorisation comprise ;  
-**–** aucune pièce ne doit être collée y compris au moyen d’autocollants ou autres pelliculages de décoration pour le matériel roulant (caisse des locomotives et des voitures) ;  
-**–** aucune pièce ne doit être coupée ;  
-**–** largeur minimum des motrices et des voitures de la rame : 6 tenons ;  
-**–** largeur maximum des motrices et des voitures de la rame : 14 tenons ;  
-**–** aucune modification n’est permise sur une rame après son homologation par la commission d’expert (ou alors la rame doit repasser devant la commission avant sa tentative) ;
+
+* la rame doit être composée d’au minimum 5 éléments correspondant à une composition possible du train réel ;
+* la rame doit être immédiatement reconnaissable comme étant un train à grande vitesse existant (preuves photos à l’appui) et être proportionnée correctement ;
+* la rame doit être construite uniquement avec des pièces LEGO, motorisation comprise ;
+* aucune pièce ne doit être collée y compris au moyen d’autocollants ou autres pelliculages de décoration pour le matériel roulant (caisse des locomotives et des voitures) ;
+* aucune pièce ne doit être coupée ;
+* largeur minimum des motrices et des voitures de la rame : 6 tenons ;
+* largeur maximum des motrices et des voitures de la rame : 14 tenons ;
+* aucune modification n’est permise sur une rame après son homologation par la commission d’expert (ou alors la rame doit repasser devant la commission avant sa tentative) ;
 
 _Nota :_ les moteurs LEGO sont considérées comme un assemblage de pièces LEGO : ils peuvent donc être désassemblés ou réassemblés.
 
@@ -101,9 +105,10 @@ Cette vitesse est en Km/h.
 Pour chaque course de tentative de record, la rame doit être conduite par son propriétaire.
 
 Une course de tentative de record se fait au moins sur 6 tours :  
-**–** 1er tour de chauffe (obligatoire) ;  
-**–** Au moins 3 tours pour mesure de la vitesse (ou moins si déraillement avant...) ;  
-**–** Le nombre de tour maximum est fixé à chaque événement en fonction du nombre de concurrents.
+
+* 1er tour de chauffe (obligatoire) ;
+* Au moins 3 tours pour mesure de la vitesse (ou moins si déraillement avant...) ;
+* Le nombre de tour maximum est fixé à chaque événement en fonction du nombre de concurrents.
 
 Les courses de tentatives de record "homologables" ne se feront que dans les périodes horaires définies par l’organisation (au minimum 1 période par demi-journée d’exposition publique).
 
@@ -128,10 +133,11 @@ La valeur retenue est de 1/45ème. Pour déterminer cette échelle, le principe 
 ## La commission technique
 
 Elle est composée d’experts désignés avant le début de l’évènement :  
-**–** un "Président" de la commission ;  
-**–** deux membres organisateurs du record ;  
-**–** un membre de l’organisation de l’exposition ;  
-**–** un membre à prendre parmi les exposants présents. Soit un total de 5 personnes.
+
+* un "Président" de la commission ;
+* deux membres organisateurs du record ;
+* un membre de l’organisation de l’exposition ;
+* un membre à prendre parmi les exposants présents. Soit un total de 5 personnes.
 
 Cette commission est chargée de trancher toutes les questions pouvant se poser lors de l’évènement.
 
@@ -170,9 +176,10 @@ Une alimentation électrique puissante de 0 à 60 V / 15 Ampères est mise en pl
 ## Pupitre de commande
 
 Le pupitre de commande sera conçu de façon à afficher clairement 3 zones d’alimentation électrique :  
-**–** zone verte de 0 à 9 volts ;  
-**–** zone orange de 9 à 12 volts ;  
-**–** zone rouge au dessus de 12 volts.
+
+* zone verte de 0 à 9 volts ;
+* zone orange de 9 à 12 volts ;
+* zone rouge au dessus de 12 volts.
 
 Un arrêt d’urgence coup de poing sera mis en place. La commande est mise au centre de la partie chronométrage sur une table à la même hauteur que les autres.
 
@@ -181,8 +188,9 @@ Un arrêt d’urgence coup de poing sera mis en place. La commande est mise au c
 Le plus rapide sur un tour est un concours car on ne peut pas encore garantir d’évènement en évènement d’avoir toujours le même tour (longueur et disposition des virages), car toutes les expositions ne permettent pas de faire des virages de 3m de diamètre et les lignes droites de 30 m.
 
 Deux catégories sont ouvertes :  
-**–** une catégorie "record officiel" ;  
-**–** une catégorie "prototype".
+
+* une catégorie "record officiel" ;
+* une catégorie "prototype".
 
 Les trains admis à rouler dans ces deux catégories sont soumis aux mêmes règles de construction et d’homologation que pour le record de vitesse.
 
@@ -198,12 +206,12 @@ Tous vos commentaires sont les bienvenus
 
 ## Voir aussi :
 
-**–** [Construction de la LGV V.2](/articles/construction-de-la-lgv-v-2/)  
-**–** [Construction de la LGV V.1](/articles/construction-de-la-lgv-v-1/)  
-**–** [Le record du monde de vitesse d’un train LEGO](/articles/le-record-du-monde-de-vitesse-d-un-train-lego/)  
-**–** [Une ligne moyenne vitesse pour la mise au point des trains pour la LGV2](/articles/une-ligne-moyenne-vitesse-pour-la-mise-au-point-des-trains-pour-la-lgv2/)  
-**–** [Test comparatif des moteurs de train](/articles/test-comparatif-des-moteurs-de-train/)  
-**–** [Fana L.G.V. et record train grande vitesse - le B a BA](/articles/fana-l-g-v-et-record-train-grande-vitesse-le-b-a-ba/)  
-**–** [Une LGV pour nos trains LEGO](/articles/une-lgv-pour-nos-trains-lego/)
+* [Construction de la LGV V.2](/articles/construction-de-la-lgv-v-2/)
+* [Construction de la LGV V.1](/articles/construction-de-la-lgv-v-1/)
+* [Le record du monde de vitesse d’un train LEGO](/articles/le-record-du-monde-de-vitesse-d-un-train-lego/)
+* [Une ligne moyenne vitesse pour la mise au point des trains pour la LGV2](/articles/une-ligne-moyenne-vitesse-pour-la-mise-au-point-des-trains-pour-la-lgv2/)
+* [Test comparatif des moteurs de train](/articles/test-comparatif-des-moteurs-de-train/)
+* [Fana L.G.V. et record train grande vitesse - le B a BA](/articles/fana-l-g-v-et-record-train-grande-vitesse-le-b-a-ba/)
+* [Une LGV pour nos trains LEGO](/articles/une-lgv-pour-nos-trains-lego/)
 
 [^1]: 10 mètres est la distance normale de mesure de la vitesse moyenne pour ce record. Toutefois cette distance peut être diminuée jusqu’à 7 mètres si il n’est pas possible de faire autrement compte tenu de la place disponible.

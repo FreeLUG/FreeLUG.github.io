@@ -13,32 +13,34 @@ source_url: "https://www.freelug.org/spip.php?article3186"
 CR de la réunion du CA des 19 et 20 février 2022
 
 Présents (7) :  
-**–** Erik  
-**–** Chrystelle  
-**–** Emmanuel  
-**–** Pierre C  
-**–** Sébastien  
-**–** Pierre L  
-**–** Richard en distanciel
+
+* Erik
+* Chrystelle
+* Emmanuel
+* Pierre C
+* Sébastien
+* Pierre L
+* Richard en distanciel
 
 Excusés (4) :  
-**–** Olivier  
-**–** Xavier  
-**–** François  
-**–** Stéphane
+
+* Olivier
+* Xavier
+* François
+* Stéphane
 
 Ordre du jour pour le week-end :
 
-**–** Préparation AG 2022  
-**–** Outils internet : forum, listes de discussion, discord, site principal, groupes Facebook...  
-**–** Courriel d’Olivier  
-**–** Organisation des Briqu’Expo  
-**–** Gestion et devenir des stocks encombrants (vitrines par exemple)  
-**–** Outils de vote pour accélérer nos procédures avec limite de temps de vote (Discourse ?)  
-**–** Utilisation d’une messagerie instantanée type Whatsapp pour faciliter la discussion (Discourse ?)  
-**–** Durée des réunions mensuelles réduite à 1h/1h30 maxi  
-**–** Mise en place de la boutique en ligne  
-**–** But de l’association, face aux multiples demandes d’animation en tout genre
+* Préparation AG 2022
+* Outils internet : forum, listes de discussion, discord, site principal, groupes Facebook...
+* Courriel d’Olivier
+* Organisation des Briqu’Expo
+* Gestion et devenir des stocks encombrants (vitrines par exemple)
+* Outils de vote pour accélérer nos procédures avec limite de temps de vote (Discourse ?)
+* Utilisation d’une messagerie instantanée type Whatsapp pour faciliter la discussion (Discourse ?)
+* Durée des réunions mensuelles réduite à 1h/1h30 maxi
+* Mise en place de la boutique en ligne
+* But de l’association, face aux multiples demandes d’animation en tout genre
 
 ## **Samedi 19 février**
 

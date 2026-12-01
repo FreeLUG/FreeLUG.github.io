@@ -17,31 +17,32 @@ CR de la réunion du CA du 20 Octobre 2014
 _Début de séance : 20h35_
 
 _Présents (9) :_  
-**–** Erik Amzallag  
-**–** Daniela Drost  
-**–** Sébastien Hamon  
-**–** Philippe Label  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Jean-Claude Petit  
-**–** Jérôme Teissier  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Daniela Drost
+* Sébastien Hamon
+* Philippe Label
+* Pierre Laurenge
+* Richard Lemeiter
+* Jean-Claude Petit
+* Jérôme Teissier
+* Xavier Viallefont
 
 _Excusés (2) :_
 
-**–** Pierre Charles  
-**–** Lucie Vigreux
+* Pierre Charles
+* Lucie Vigreux
 
 _Ordre du jour :_
 
-**–** Expositions  
-**–** Point Brick Events  
-**–** Point T-shirts  
-**–** Point minifig  
-**–** Point charte  
-**–** FreeLUG 2.0 et état du site  
-**–** Point comptabilité  
-**–** Point investissements
+* Expositions
+* Point Brick Events
+* Point T-shirts
+* Point minifig
+* Point charte
+* FreeLUG 2.0 et état du site
+* Point comptabilité
+* Point investissements
 
 ## Expositions
 

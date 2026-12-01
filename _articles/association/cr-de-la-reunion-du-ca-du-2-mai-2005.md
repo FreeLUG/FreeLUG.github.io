@@ -12,32 +12,33 @@ source_url: "https://www.freelug.org/spip.php?article389"
 
 **Ordre du jour**
 
-**–** Bilan du mondial  
-**–** Point sur la summer AFOL’s Day  
-**–** Point d’avancement de l’animation SW au Grand Rex  
-**–** Point d’avancement de l’animation SW au PicWic  
-**–** Point d’avancement sur le bulk  
-**–** Point sur les t-shirts et autres produits  
-**–** Animation Technic à Taverny  
-**–** Comment augmenter notre visibilité en exposition ?  
-**–** Point sur la vente de produits (Moc...) par des adhérents sur FreeLUG
+* Bilan du mondial
+* Point sur la summer AFOL’s Day
+* Point d’avancement de l’animation SW au Grand Rex
+* Point d’avancement de l’animation SW au PicWic
+* Point d’avancement sur le bulk
+* Point sur les t-shirts et autres produits
+* Animation Technic à Taverny
+* Comment augmenter notre visibilité en exposition ?
+* Point sur la vente de produits (Moc...) par des adhérents sur FreeLUG
 
 _Présents (10)_
 
-**–** Erik Amzallag  
-**–** Loys Bailly  
-**–** Jean Louis Bergamo  
-**–** Emmanuel Bonnard  
-**–** Pascal Brugier  
-**–** Gael Frazier  
-**–** Nicolas Huyard  
-**–** Philippe Label  
-**–** Didier Malon  
-**–** Marc Schickelé
+* Erik Amzallag
+* Loys Bailly
+* Jean Louis Bergamo
+* Emmanuel Bonnard
+* Pascal Brugier
+* Gael Frazier
+* Nicolas Huyard
+* Philippe Label
+* Didier Malon
+* Marc Schickelé
 
 _Absents (2)_  
-**–** Pascal Bréard  
-**–** Yann Laurent
+
+* Pascal Bréard
+* Yann Laurent
 
 _Début de séance : 20h10_
 
@@ -63,7 +64,7 @@ Responsable de ce projet : Jean-Louis Bergamo
 
 **Point d’avancement sur les animations StarWars aux PicWic de Rennes et Sainte-Geneviève**
 
-**–** A Rennes : l’animation aura lieu le samedi 21 mai 2005 de 9h30 à 20h00. L’installation se fera le vendredi soir à partir de 18h.
+* A Rennes : l’animation aura lieu le samedi 21 mai 2005 de 9h30 à 20h00. L’installation se fera le vendredi soir à partir de 18h.
 
 5 membres participeront à l’animation. PicWic prend en charge le repas de samedi midi et met à disposition une salle de repos.
 
@@ -71,7 +72,7 @@ Un partenariat pour les adhérents est en cours.
 
 Responsable de ce projet : Gael Frazier
 
-**–** A Sainte-Geneviève : l’animation aura lieu les 28 et 29 Mai. De plus amples informations prochainemment par Didier Malon, le coordinateur.
+* A Sainte-Geneviève : l’animation aura lieu les 28 et 29 Mai. De plus amples informations prochainemment par Didier Malon, le coordinateur.
 
 **Point d’avancement sur le bulk**
 
@@ -83,9 +84,9 @@ Responsable de ce projet : Philippe Label
 
 **Point sur les t-shirts et autres produits dérivés**
 
-**–** Un problème de scan nous empèche toujours pour le moment de prendre connaissance du contenu du catalogue.
+* Un problème de scan nous empèche toujours pour le moment de prendre connaissance du contenu du catalogue.
 
-**–** Un mail de rappel sera prochainement envoyé pour ceux souhaitant acheter polos ou tshirts FreeLUG encore disponibles en stock.
+* Un mail de rappel sera prochainement envoyé pour ceux souhaitant acheter polos ou tshirts FreeLUG encore disponibles en stock.
 
 Responsable de ce projet : Pascal Brugier.
 
@@ -110,6 +111,6 @@ _Fin de séance : 21h30_
 
 **Points à débattre d’ici la prochaine réunion**
 
-**–** Essayer de rééquilibrer les participations des membres aux expositions (inciter les "petits" MOCeurs à venir participer)
+* Essayer de rééquilibrer les participations des membres aux expositions (inciter les "petits" MOCeurs à venir participer)
 
-**–** Réfléchir aux conditions d’adhésion d’une association à FreeLUG.
+* Réfléchir aux conditions d’adhésion d’une association à FreeLUG.

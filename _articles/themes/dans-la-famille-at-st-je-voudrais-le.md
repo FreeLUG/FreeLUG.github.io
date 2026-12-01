@@ -18,10 +18,11 @@ Dans la famille AT-ST, LEGO nous propose quatre versions : une version Mini, de
 ## L’AT-ST minifig 7657
 
 Résumé :  
-**–** Réf. : [7657](http://guide.lugnet.com/set/7127)  
-**–** Année : 2007  
-**–** Prix : 29,99 euro  
-**–** Nombre de pièces : 244
+
+* Réf. : [7657](http://guide.lugnet.com/set/7127)
+* Année : 2007
+* Prix : 29,99 euro
+* Nombre de pièces : 244
 
 ![](/media/archive/2007/441261fed68c510fb5401d9f.webp)
 
@@ -40,10 +41,11 @@ Je reste toutefois un peu déçu de ce modèle : les jambes sont fixes (pas amo
 ## L’AT-ST UCS 10174
 
 Résumé :  
-**–** Réf. : [10174](http://guide.lugnet.com/set/10174)  
-**–** Année : 2006  
-**–** Prix : 84,99 euro  
-**–** Nombre de pièces : 1068
+
+* Réf. : [10174](http://guide.lugnet.com/set/10174)
+* Année : 2006
+* Prix : 84,99 euro
+* Nombre de pièces : 1068
 
 ![](/media/archive/2007/66c1c19ea3010c31284f1dd1.webp)
 

@@ -18,33 +18,34 @@ CR de la réunion du CA des 28 février et 1er mars 2015, celle-ci a eu lieu en 
 _Début de séance : 28 février 10h30_
 
 _Présents (9) :_  
-**–** Erik Amzallag  
-**–** Pierre Charles  
-**–** Daniela Drost  
-**–** Sébastien Hamon  
-**–** Philippe Label  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Jérôme Teissier  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Pierre Charles
+* Daniela Drost
+* Sébastien Hamon
+* Philippe Label
+* Pierre Laurenge
+* Richard Lemeiter
+* Jérôme Teissier
+* Xavier Viallefont
 
 _Excusés (2) :_
 
-**–** Jean-Claude Petit  
-**–** Lucie Vigreux
+* Jean-Claude Petit
+* Lucie Vigreux
 
 _Absents (0) :_
 
 _Ordre du jour :_
 
-**–** Préparation Assemblée Générale  
-**–** Futures demandes de matériel  
-**–** Validation des expositions en centres commerciaux et magasins  
-**–** COmités Régionaux (COR)  
-**–** Proposition d’amélioration des réunions du CA : dates et moyens  
-**–** FAA  
-**–** Goodies 2016  
-**–** Charte Briqu’Expo
+* Préparation Assemblée Générale
+* Futures demandes de matériel
+* Validation des expositions en centres commerciaux et magasins
+* COmités Régionaux (COR)
+* Proposition d’amélioration des réunions du CA : dates et moyens
+* FAA
+* Goodies 2016
+* Charte Briqu’Expo
 
 ## Préparation AG 2015
 

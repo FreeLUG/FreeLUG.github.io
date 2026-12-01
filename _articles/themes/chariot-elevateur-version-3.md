@@ -23,9 +23,10 @@ Le chariot élévateur est tiré en parti du set 7992.
 ## Dimensions
 
 Ce nouveau chariot élévateur fait :  
-**–** 10 tenons de large ;  
-**–** 19 tenons de longueur ;  
-**–** 10 briques de haut quand le bras télescopique est en position à raz-de-terre.
+
+* 10 tenons de large ;
+* 19 tenons de longueur ;
+* 10 briques de haut quand le bras télescopique est en position à raz-de-terre.
 
 ## Le début d’une construction rapide
 

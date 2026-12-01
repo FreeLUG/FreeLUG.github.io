@@ -19,7 +19,8 @@ Ce quatrième salon de maquettisme et modélisme a lieu sur le site du complexe 
 Il y aura du train, des bateaux, des avions... enfin tout ce qu’on trouve dans de beaux salons à venir voir ! ;-)
 
 Horaires :  
-**–** samedi : 14h - 18h  
-**–** dimanche : 9h30 - 18h
+
+* samedi : 14h - 18h
+* dimanche : 9h30 - 18h
 
 Venez donc nous y retrouver !!

@@ -17,30 +17,32 @@ CR de la réunion du bureau du 7 septembre 2021
 _Début de séance : 20h45_
 
 _Présents (7) :_  
-**–** Erik Amzallag  
-**–** Chrystelle Aubin-Maquet  
-**–** Olivier Barbier  
-**–** Emmanuel Bonnard  
-**–** Xavier Claudel  
-**–** Sébastien Hamon  
-**–** Richard Lemeiter
+
+* Erik Amzallag
+* Chrystelle Aubin-Maquet
+* Olivier Barbier
+* Emmanuel Bonnard
+* Xavier Claudel
+* Sébastien Hamon
+* Richard Lemeiter
 
 _Ordre du jour :_
 
-**–** Point construction maquette pour LEGO FR  
-**–** Animation médiathèque Grenoble  
-**–** Exposition OUAT Paris  
-**–** Barbecue Estival  
-**–** Réfection vitrine.
+* Point construction maquette pour LEGO FR
+* Animation médiathèque Grenoble
+* Exposition OUAT Paris
+* Barbecue Estival
+* Réfection vitrine.
 
 ## Point construction maquette pour LEGO FR
 
 Depuis notre réunion de juillet dernier, nous avons été contacté par LEGO FR pour la réalisation d’une maquette avec les derniers sets de la gamme City en vue d’une présentation à la presse pour la seconde quinzaine de septembre.
 
 Après discussions menées par Erik auprès de LEGO FR, échanges au sein du CA et avec les délais courts qui s’annoncent, il est décidé :  
-**–** d’avoir 2 ou 3 groupes d’adhérents pour réaliser les constructions, si possible proche de Paris pour faciliter la livraison ;  
-**–** d’avoir une personne pour préparer le plan du diorama ;  
-**–** d’avoir une personne pour réceptionner les sets livrés par LEGO.
+
+* d’avoir 2 ou 3 groupes d’adhérents pour réaliser les constructions, si possible proche de Paris pour faciliter la livraison ;
+* d’avoir une personne pour préparer le plan du diorama ;
+* d’avoir une personne pour réceptionner les sets livrés par LEGO.
 
 Olivier se propose pour modéliser et préparer le plan du diorama selon le cahier des charges fourni par LEGO FR. Il propose également qu’une partie du diorama soit construit dans le Nord avec le CoR.
 

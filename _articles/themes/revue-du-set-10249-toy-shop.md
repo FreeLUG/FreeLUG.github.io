@@ -14,11 +14,11 @@ source_url: "https://www.freelug.org/spip.php?article2183"
 
 Depuis 2009, nous avons droit chaque année à un nouveau modèle pour constituer un village de Noël. 2015 n’échappe pas à la règle, avec ce modèle qui n’est rien d’autre qu’une réédition du modèle de 2009, la référence 10199. Jouons aux 7 différences, la déception passée...
 
-**–** Référence : 10249  
-**–** Nom : Toy Shop, Le magasin de jouets  
-**–** Année : 2015  
-**–** Nombre de pièces : 898  
-**–** Prix : 74,99 €
+* Référence : 10249
+* Nom : Toy Shop, Le magasin de jouets
+* Année : 2015
+* Nombre de pièces : 898
+* Prix : 74,99 €
 
 ## La boite
 

@@ -31,23 +31,25 @@ Mais bon, c’est pas grave, j’ai 3 boites.
 la notice est très claire.
 
 **Les mauvaises surprises** :  
-**–** L’ABS des roues à l’aspect du plastique Mégabloks (comme celui du Santa Fee) !!!!  
-**–** La sérigraphie de l’avant du train est plus étroite que les briques vertes qui viennent ensuite : mauvais raccord ! (c’est vrai que cela se voit sur la photo de la boite, mais c’est quand même pas une raison !)  
-**–** La sérigraphie de l’avant de la locomotive n’est pas de la même couleur que les briques vertes (et cela se voit pas sur la photo de la boite).  
-**–** L’aménagement intérieur de la locomotive est surréaliste : le conducteur et les passagers ne sont même pas séparés par une cloison.  
-**–** Pas de moteur décoratif dans la locomotive  
-**–** Pas de porte pour rentrer dans la locomotive/wagon.  
-**–** Juste la locomotive et 1 wagon  
-**–** Pas de rail droit  
-**–** Il manque tous les aimants pour accrocher les wagons !!! (dans les 3 boites)
+
+* L’ABS des roues à l’aspect du plastique Mégabloks (comme celui du Santa Fee) !!!!
+* La sérigraphie de l’avant du train est plus étroite que les briques vertes qui viennent ensuite : mauvais raccord ! (c’est vrai que cela se voit sur la photo de la boite, mais c’est quand même pas une raison !)
+* La sérigraphie de l’avant de la locomotive n’est pas de la même couleur que les briques vertes (et cela se voit pas sur la photo de la boite).
+* L’aménagement intérieur de la locomotive est surréaliste : le conducteur et les passagers ne sont même pas séparés par une cloison.
+* Pas de moteur décoratif dans la locomotive
+* Pas de porte pour rentrer dans la locomotive/wagon.
+* Juste la locomotive et 1 wagon
+* Pas de rail droit
+* Il manque tous les aimants pour accrocher les wagons !!! (dans les 3 boites)
 
 Bref, tout cela fait un peu "set baclé" et train approximatif !
 
 **Les bonnes surprises** :  
-**–** 3 Minifigs très sympa (mais seulement 3 pour un train avec 6 places plus le conducteur)  
-**–** Le poste de pilotage de la loco est plutot réussi.  
-**–** Les feux avant de la locomotive sont fournis dans le set  
-**–** Le train une fois monté (et avec au moins deux boites) a un look plutôt agréable.
+
+* 3 Minifigs très sympa (mais seulement 3 pour un train avec 6 places plus le conducteur)
+* Le poste de pilotage de la loco est plutot réussi.
+* Les feux avant de la locomotive sont fournis dans le set
+* Le train une fois monté (et avec au moins deux boites) a un look plutôt agréable.
 
 **Conclusions** :  
 Ce set est agréable à monter, mais laisse vraiment sur sa faim. Cela dit, il est vendu à 99 E ce qui est nettement moins cher que les sets train habituel (160 E). Le prix de vente explique surement une partie des critiques formulées plus haut.  

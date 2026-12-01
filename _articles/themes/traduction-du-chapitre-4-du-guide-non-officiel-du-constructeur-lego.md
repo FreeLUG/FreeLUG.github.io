@@ -13,7 +13,7 @@ source_url: "https://www.freelug.org/spip.php?article554"
 
 Le livre dont est extrait ce chapitre est paru initialement en 2005 en anglais sous le titre de "The Unofficial LEGO Builder’s Guide"
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/chapitre_4_ULBG_fr.pdf "PDF - 1.1 Mio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/42f1e21b36f5da932e62310d.pdf "PDF - 1.1 Mio")
 
 **ULBG Chapitre 4 fr**
 

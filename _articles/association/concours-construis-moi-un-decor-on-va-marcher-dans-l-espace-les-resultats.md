@@ -190,8 +190,9 @@ Planète volcanique où quelquefois les coulées de lave viennent lécher les pi
 **Devant la qualité des réalisations proposés, le GFC a décidé également de faire gagner sa navette en plus de sa fusée.**
 
 Les heureux gagnants de ce concours sont :  
-**–** **02 - Jérôme T. - Sous la base le sable et sous le sable....** qui remporte le set LEGO **Ref 60228 - Deep Space Rocket and Launch Control**  
-**–** **01 - Christophe L. - Bulkania, la planète aux 1000 canyons** qui remporte le set LEGO **Ref 60226 - Mars Research Shuttle**
+
+* **02 - Jérôme T. - Sous la base le sable et sous le sable....** qui remporte le set LEGO **Ref 60228 - Deep Space Rocket and Launch Control**
+* **01 - Christophe L. - Bulkania, la planète aux 1000 canyons** qui remporte le set LEGO **Ref 60226 - Mars Research Shuttle**
 
 Classement :  
 1\. Jérôme T. (14 pts)  
@@ -203,19 +204,19 @@ Classement :
 
 Composition du jury catégorie réelle :
 
-**–** Mathieu W. (GFC)  
-**–** Pierre C. (Tribolego) (GFC)  
-**–** Xavier D. (GFC)  
-**–** Rémi L. (GFC)  
-**–** Christophe M.  
-**–** Sébastien M.  
-**–** Jérôme V.  
-**–** Stéphane P.  
-**–** Ève-Elise J.  
-**–** Duy Hai D.  
-**–** Julien B.  
-**–** Sylvain J.  
-**–** Stéphane M.
+* Mathieu W. (GFC)
+* Pierre C. (Tribolego) (GFC)
+* Xavier D. (GFC)
+* Rémi L. (GFC)
+* Christophe M.
+* Sébastien M.
+* Jérôme V.
+* Stéphane P.
+* Ève-Elise J.
+* Duy Hai D.
+* Julien B.
+* Sylvain J.
+* Stéphane M.
 
 * * *
 
@@ -225,12 +226,14 @@ Composition du jury catégorie réelle :
 
 Bienvenue sur la planète Classix XXI. Cette petite planète bien cachée entre les constellations Hyère et Ojourduy a gardé son charme d’antan. Idéale pour se reposer loin des soucis quotidiens et pour un retour aux sources.  
 Vous trouverez sur notre complexe :  
-**–**  Un grand espace de vie qui fait Cuisine/Buanderie et Salle à Manger avec à l’étage un ensemble chambre et salle de bain (Accès extérieur uniquement)  
-**–**  Une tour de contrôle afin de surveiller le ciel ou faire la sieste tranquillement  
-**–**  Une serre pour vous adonner au jardinage avec son cabanon à outil  
-**–**  Pour ceux qui n’aiment pas le jardinage, un véhicule est à votre disposition pour la chasse aux cristaux  
-**–**  2 Robots s’occupent des réparations et des taches ménagères  
-**–**  1 superbe bouquet de fleurs de la Terre pour vous souhaiter la bienvenu qui se trouve sur la table de la salle à manger  
+
+* Un grand espace de vie qui fait Cuisine/Buanderie et Salle à Manger avec à l’étage un ensemble chambre et salle de bain (Accès extérieur uniquement)
+* Une tour de contrôle afin de surveiller le ciel ou faire la sieste tranquillement
+* Une serre pour vous adonner au jardinage avec son cabanon à outil
+* Pour ceux qui n’aiment pas le jardinage, un véhicule est à votre disposition pour la chasse aux cristaux
+* 2 Robots s’occupent des réparations et des taches ménagères
+* 1 superbe bouquet de fleurs de la Terre pour vous souhaiter la bienvenu qui se trouve sur la table de la salle à manger
+
 Ce complexe peut accueillir 6 personnes maximum afin de garantir le calme à ses occupants. Chacun aura un lit et 1 tasse assorti à la couleur de son costume.  
 Nous vous souhaitons un excellent séjour !
 
@@ -258,9 +261,10 @@ Le terrain est constellé d’un réseau de mares à l’eau étrangement orange
 Des organismes fixes se concentrent dans ces puits de vie, déployant des formes tentaculaires, d’un bleu profond. Il pourrait s’agir d’une végétation locale. Par endroits, ce qui ressemble a des branches semble même porter un équivalent de nos fleurs terriennes.
 
 La base posée sur pilotis est prévue pour deux agents. Elle se divise en trois unités.  
-**–** une plateforme d’atterrissage pour des petits véhicules volants  
-**–** un module central avec les installations scientifiques : ordinateurs, microscope, compartiments de stockage des échantillons  
-**–** un module de vie avec zones pour dormir, manger, cuisiner
+
+* une plateforme d’atterrissage pour des petits véhicules volants
+* un module central avec les installations scientifiques : ordinateurs, microscope, compartiments de stockage des échantillons
+* un module de vie avec zones pour dormir, manger, cuisiner
 
 Bien évidemment, la sortie se fait par un sas, à côté duquel sont rangés les scaphandres.  
 Sur la structure sont disposés les panneaux solaires et les systèmes de télécommunication.
@@ -288,18 +292,19 @@ Classement :
 2\. Julien F (4 pts)
 
 Composition du jury catégorie virtuelle :  
-**–** Mathieu W. (GFC)  
-**–** Pierre C. (Tribolego) (GFC)  
-**–** Xavier D. (GFC)  
-**–** Christophe M.  
-**–** Sébastien M.  
-**–** Jérôme V.  
-**–** Stéphane P.  
-**–** Ève-Elise J.  
-**–** Duy Hai D.  
-**–** Julien B.  
-**–** Sylvain J.  
-**–** Stéphane M.
+
+* Mathieu W. (GFC)
+* Pierre C. (Tribolego) (GFC)
+* Xavier D. (GFC)
+* Christophe M.
+* Sébastien M.
+* Jérôme V.
+* Stéphane P.
+* Ève-Elise J.
+* Duy Hai D.
+* Julien B.
+* Sylvain J.
+* Stéphane M.
 
 * * *
 

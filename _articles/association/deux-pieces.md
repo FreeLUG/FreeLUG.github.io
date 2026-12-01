@@ -47,7 +47,7 @@ C’est toujours à la fois surprenant et merveilleux de découvrir comment de s
 
 Téléchargez la version pdf :
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/TwoParts_fr.pdf "PDF - 682.2 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/6b3eadacba94f1723e94fb22.pdf "PDF - 682.2 kio")
 
 **La version pdf**
 

@@ -37,10 +37,11 @@ Les vainqueurs recevront les lots suivants :
 -   2eme Lot : [42036 Street Motorcycle](http://shop.lego.com/en-FR/Street-Motorcycle-42036)
 
 Voici les quelques règles à respecter :  
-**–** Seules les pièces LEGO sont autorisées  
-**–** Le véhicule devra être télécommandé  
-**–** Il devra être alimenté par Pile ou Batterie LEGO  
-**–** Il ne devra pas excéder les dimension suivantes : 40 cm x 23 cm
+
+* Seules les pièces LEGO sont autorisées
+* Le véhicule devra être télécommandé
+* Il devra être alimenté par Pile ou Batterie LEGO
+* Il ne devra pas excéder les dimension suivantes : 40 cm x 23 cm
 
 Le jury se réserve le droit d’attribuer un autre lot d’une valeur supérieure ou égale au lot annoncé en cas d’indisponibilité du produit.
 

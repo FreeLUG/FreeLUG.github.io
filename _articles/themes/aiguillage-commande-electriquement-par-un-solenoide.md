@@ -16,8 +16,8 @@ source_url: "https://www.freelug.org/spip.php?article213"
 
 En lisant l’article de Philippe « frogleap » Label sur l’automatisation des aiguillages 9V je me suis dit :
 
-**–** Sympa ces solutions mais je n’ai pas de vieux moteurs et en acheter des neufs, ce n’est pas pour mon budget  
-**–** Mettre des tuyaux pneumatique partout dans mon circuit ne me convient pas.
+* Sympa ces solutions mais je n’ai pas de vieux moteurs et en acheter des neufs, ce n’est pas pour mon budget
+* Mettre des tuyaux pneumatique partout dans mon circuit ne me convient pas.
 
 Il fallait donc trouver une autre solution électrique et pas trop chère.
 
@@ -80,11 +80,13 @@ Le système fonctionne très bien (voir le film a télécharger sur mon site)
 [http://perso.wanadoo.fr/x.viallef/](http://perso.wanadoo.fr/x.viallef/)
 
 **Avantages :**  
-**–** Le tout ne coûte qu’une dizaine d’Euros une fois l’alimentation construite.  
-**–** L’encombrement reste de petite taille et il y a moyen de reduire encore la taille
+
+* Le tout ne coûte qu’une dizaine d’Euros une fois l’alimentation construite.
+* L’encombrement reste de petite taille et il y a moyen de reduire encore la taille
 
 **Inconvénients :**  
-**–** Les puristes vont hurler parce qu’il y a une pièces non Lego ®.  
-**–** Il faut torturer l’aiguillage afin de l’adoucir et usiner un petit peu le levier.
+
+* Les puristes vont hurler parce qu’il y a une pièces non Lego ®.
+* Il faut torturer l’aiguillage afin de l’adoucir et usiner un petit peu le levier.
 
 Bon courage....

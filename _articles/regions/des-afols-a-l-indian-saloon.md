@@ -147,4 +147,4 @@ _Didier/Sixtuds_
 
 ## Galerie photos
 
-**–** [Photos de Jac](/galeries/8df9cfbcee219b410582a0a5/)
+* [Photos de Jac](/galeries/8df9cfbcee219b410582a0a5/)

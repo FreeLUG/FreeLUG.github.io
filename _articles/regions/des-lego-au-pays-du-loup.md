@@ -114,9 +114,9 @@ Pierrick et Stéphanie.
 
 * * *
 
-**–** [Galerie de Jérôme/JAC](/galeries/4a41ae701bc45ae86e56629d/)  
-**–** [Galerie de Xavier/BrikoLego](/galeries/5da304b41e831eff01e06850/)  
-**–** [Galerie de PierreL/Pierrolego](/galeries/f2fbc95806da78e72e2873d3/)  
-**–** [Galerie de PierreC/Tribolego](/galeries/1af79c9852214b52bb9e0a68/)  
-**–** [Galerie de Daniel&Justin](/galeries/14e8b252936136763be551e9/)  
-**–** [Galerie de Pierrick et Stephanie](/galeries/c9f846f63ac4f6a480ba9944/)
+* [Galerie de Jérôme/JAC](/galeries/4a41ae701bc45ae86e56629d/)
+* [Galerie de Xavier/BrikoLego](/galeries/5da304b41e831eff01e06850/)
+* [Galerie de PierreL/Pierrolego](/galeries/f2fbc95806da78e72e2873d3/)
+* [Galerie de PierreC/Tribolego](/galeries/1af79c9852214b52bb9e0a68/)
+* [Galerie de Daniel&Justin](/galeries/14e8b252936136763be551e9/)
+* [Galerie de Pierrick et Stephanie](/galeries/c9f846f63ac4f6a480ba9944/)

@@ -59,8 +59,9 @@ Le choix de la taverne n’est pas anodin : il nous permet de nous retrouver pl
 
 ## Programme prévisionnel
 
-**–** Une virée au TRU de Bron est prévue vers les 15h00. N’oubliez pas vos chéquiers de réduction !
+* Une virée au TRU de Bron est prévue vers les 15h00. N’oubliez pas vos chéquiers de réduction !
 
 De 17h à 19h un de nos participants Didier E. alias SixStudS et Ambassadeur LEGO va faire :  
-**–** une vente aux enchères de lots de pièces (principalement Technic), il doit faire de la place chez lui suite à un heureux évènement ;  
-**–** Une démonstration du [Wedo set Dacta 9580](http://www.bricklink.com/catalogItemPic.asp?S=9580-1)
+
+* une vente aux enchères de lots de pièces (principalement Technic), il doit faire de la place chez lui suite à un heureux évènement ;
+* Une démonstration du [Wedo set Dacta 9580](http://www.bricklink.com/catalogItemPic.asp?S=9580-1)

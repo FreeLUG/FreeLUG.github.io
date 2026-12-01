@@ -92,8 +92,8 @@ En 1h30 j’avais tout rangé avec François, il est 21h l’heure déjà de par
 
 ## Liens internet :
 
-**–** Le blog de François : [http://dokko21.skyrock.com/](http://dokko21.skyrock.com/)  
-**–** Brickshelf JeanG : [http://www.brickshelf.com/cgi-bin/g...](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=276782)
+* Le blog de François : [http://dokko21.skyrock.com/](http://dokko21.skyrock.com/)
+* Brickshelf JeanG : [http://www.brickshelf.com/cgi-bin/g...](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=276782)
 
 ![](/media/archive/2007/f6b59ee0f546b9c4fc48ee21.webp)
 

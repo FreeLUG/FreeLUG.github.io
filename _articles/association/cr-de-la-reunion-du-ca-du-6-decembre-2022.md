@@ -14,27 +14,29 @@ CR de la réunion du CA du 6 décembre 2022
 
 ## Ordre du jour
 
-**–** Production de flammes Briqu’Expo  
-**–** Production des tiles gravées pour nuancier de mosaique  
-**–** Autres sujets
+* Production de flammes Briqu’Expo
+* Production des tiles gravées pour nuancier de mosaique
+* Autres sujets
 
 _Début de séance : 20h45_
 
 _Présents (10) :_  
-**–** Erik Amzallag  
-**–** Olivier Barbier  
-**–** Pierre Charles  
-**–** François Disdier  
-**–** Florent Dumenil  
-**–** Jean-Jacques Favot  
-**–** Sébastien Hamon  
-**–** Richard Lemeiter  
-**–** Didier Malon  
-**–** Stéphane Paradot
+
+* Erik Amzallag
+* Olivier Barbier
+* Pierre Charles
+* François Disdier
+* Florent Dumenil
+* Jean-Jacques Favot
+* Sébastien Hamon
+* Richard Lemeiter
+* Didier Malon
+* Stéphane Paradot
 
 _Excusés (2) :_  
-**–** Chrystelle Aubin-Maquet  
-**–** Emmanuel Bonnard
+
+* Chrystelle Aubin-Maquet
+* Emmanuel Bonnard
 
 ## Production de flammes Briqu’Expo
 

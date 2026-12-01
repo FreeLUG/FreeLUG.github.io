@@ -17,33 +17,34 @@ CR de la réunion du CA du 07 Novembre 2018
 _Début de séance : 20h45_
 
 _Présents (9) :_  
-**–** Erik Amzallag  
-**–** Pierre Charles  
-**–** Xavier Viallefont  
-**–** Richard Lemeiter  
-**–** Philippe Label  
-**–** Pierrick Francou  
-**–** Philippe Zytka  
-**–** Alexis Philippot  
-**–** Xavier Claudel
+
+* Erik Amzallag
+* Pierre Charles
+* Xavier Viallefont
+* Richard Lemeiter
+* Philippe Label
+* Pierrick Francou
+* Philippe Zytka
+* Alexis Philippot
+* Xavier Claudel
 
 _Excusés (3) :_
 
-**–** Sébastien Hamon  
-**–** Jérôme Teissier  
-**–** Pierre Laurenge
+* Sébastien Hamon
+* Jérôme Teissier
+* Pierre Laurenge
 
 _Absents (0) :_
 
 _Ordre du jour :_
 
-**–** Expositions  
-**–** Bilan Briqu’Events  
-**–** Points goodies  
-**–** Mise à jour des listes de discussions  
-**–** Questions diverses suite au courriel de Pierrick  
-**–** Réunion live FreeLUG  
-**–** Point adhérents
+* Expositions
+* Bilan Briqu’Events
+* Points goodies
+* Mise à jour des listes de discussions
+* Questions diverses suite au courriel de Pierrick
+* Réunion live FreeLUG
+* Point adhérents
 
 ## Expositions
 
@@ -54,21 +55,21 @@ PhilZ pose la question de savoir ce qui a été dit sur l’exposition au musée
 
 ## Briqu’Events
 
-**–** Briqu’Convention Villeurbanne
+* Briqu’Convention Villeurbanne
 
 Elle aura bien lieu en 2019 mais sous un autre format qui est en cours de finalisation. Nous reviendrons vers les adhérents dès qu’il y aura plus d’informations.
 
-**–** Briqu’Expo Rhône Alpes
+* Briqu’Expo Rhône Alpes
 
 Vu l’état d’avancement des 2 propositions que nous avons (Andrézieux ou Irigny) le choix se fait sur Irigny. Pierrick reviendra vers le CA avec plus d’informations ultérieurement.
 
-**–** Briqu’Expo Aubiet
+* Briqu’Expo Aubiet
 
 Erik a pu discuter avec Denis H ors du dernier AFOL Day, pour évoquer plusieurs points notamment sur les règles imposées par LEGO FR pour les affiches.
 
 L’équipe organisatrice souhaiterait mettre en place un Bulkevent, c’est Nicolas C qui s’en charge. Il nous a d’ailleurs fait part d’une proposition de création d’une ville avec des usines. Au vu des propositions, nous leur demandons de travailler un peu plus le sujet.
 
-**–** Briqu’Expo Wavrin
+* Briqu’Expo Wavrin
 
 Ce jour la commune de Wavrin a confirmé le prêt de la salle pour les 9 et 10 novembre 2019. L’organisation se fera en partenariat avec une association locale et aux premières discussions, il y aurait la séparation d’activité : FreeLUG s’occupe des LEGO et l’autre association du reste notamment de la buvette.
 

@@ -80,10 +80,11 @@ Un système semblable à l’année dernière va être mis en place (mailing-lis
 ## Point 8 : où en est le MAE ?
 
 Les dates sont fixées :  
-**–** mise en place de l’expo Lundi 8 novembre 2004 (le musée est fermé le lundi)  
-**–** inauguration le Mardi 9 au soir  
-**–** fermeture au public le Dimanche 2 janvier 2005 au soir  
-**–** dépose le Lundi 3 janvier 2005
+
+* mise en place de l’expo Lundi 8 novembre 2004 (le musée est fermé le lundi)
+* inauguration le Mardi 9 au soir
+* fermeture au public le Dimanche 2 janvier 2005 au soir
+* dépose le Lundi 3 janvier 2005
 
 ## Point 9 : partenariat avec King Jouet de Clermont Ferrand proposé par Jérôme Tessier (Jac).
 

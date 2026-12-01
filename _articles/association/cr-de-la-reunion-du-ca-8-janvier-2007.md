@@ -15,44 +15,48 @@ CR de la réunion du CA 8 janvier 2007
 ## Ordre du jour
 
 _Ordre du jour_  
-**–** préparation AG
+
+* préparation AG
 
 -   diapositives
 -   comptes 2006
 -   convocation à l’AG
 -   liste définitive des membres du CA le quittant
 
-**–** Validation et lancement du vote pour la rencontre estivale  
-**–** Validation du sondage à réaliser auprès des membres  
-**–** Accord pour l’utilisation de photos par la FFMF et Comexpo  
-**–** Organisation de la vente des boites RCX  
-**–** envoyer nos voeux à nos contacts
+* Validation et lancement du vote pour la rencontre estivale
+* Validation du sondage à réaliser auprès des membres
+* Accord pour l’utilisation de photos par la FFMF et Comexpo
+* Organisation de la vente des boites RCX
+* envoyer nos voeux à nos contacts
 
 _Présents (10) :_  
-**–** Erik Amzallag  
-**–** Jean-Louis Bergamo  
-**–** Emmanuel Bonnard  
-**–** Pascal Bréard  
-**–** Pascal Brugier  
-**–** Nicolas Huyard  
-**–** Philippe Label  
-**–** Eric Létang  
-**–** Didier Malon  
-**–** Marc Schickelé
+
+* Erik Amzallag
+* Jean-Louis Bergamo
+* Emmanuel Bonnard
+* Pascal Bréard
+* Pascal Brugier
+* Nicolas Huyard
+* Philippe Label
+* Eric Létang
+* Didier Malon
+* Marc Schickelé
 
 _Excusés (2) :_  
-**–** Gaël Frazier  
-**–** Yann Laurent
+
+* Gaël Frazier
+* Yann Laurent
 
 _Début de séance : 20h03_
 
 ## Préparation Assemblée Générale
 
 Revues des différents points pour l’AG :  
-**–** Diapositives : Pascal a intégré tous les évènements. La partie comptabilité reste à intégrer ;  
-**–** Comptes 2006 : Marc a fait parvenir au CA les comptes 2006 ;  
-**–** Convocation à l’AG : Erik et Jean-Louis se chargent de rédiger la convocation ;  
-**–** Liste définitive des membres du CA le quittant : Pascal Bréard et Yann Laurent ont fait savoir qu’ils démissionnaient. En plus des quatre postes renouvelés tous les ans, cela fait six postes au total à pourvoir.
+
+* Diapositives : Pascal a intégré tous les évènements. La partie comptabilité reste à intégrer ;
+* Comptes 2006 : Marc a fait parvenir au CA les comptes 2006 ;
+* Convocation à l’AG : Erik et Jean-Louis se chargent de rédiger la convocation ;
+* Liste définitive des membres du CA le quittant : Pascal Bréard et Yann Laurent ont fait savoir qu’ils démissionnaient. En plus des quatre postes renouvelés tous les ans, cela fait six postes au total à pourvoir.
 
 ## Lancement du vote pour la rencontre estivale
 

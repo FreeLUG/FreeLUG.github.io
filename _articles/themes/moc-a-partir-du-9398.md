@@ -23,16 +23,18 @@ Pour commencer, j’ai jumelé les essieux.
 ![](/media/archive/2013/9436216797ade785150d0fea.webp)
 
 Les premières constatations :  
-**–** Il gagne en gueule ;  
-**–** Le servomoteur de direction n’a pas de mal à entrainer les essieux jumelés ;  
-**–** Le fait de rajouter 4 roues n’influe pas sur la vitesse : ce 4x4 est toujours aussi lent ;  
-**–** Je trouve que l’arrière du pick-up est trop court.
+
+* Il gagne en gueule ;
+* Le servomoteur de direction n’a pas de mal à entrainer les essieux jumelés ;
+* Le fait de rajouter 4 roues n’influe pas sur la vitesse : ce 4x4 est toujours aussi lent ;
+* Je trouve que l’arrière du pick-up est trop court.
 
 _Je n’ai fait aucun test sur ce que ces roues ajoutent ou enlèvent à la capacité de franchissement._
 
 Je me lance donc dans de profondes modifications avec comme but :  
-**–** Remplacement des moteurs L par des XL (plus puissants) pour le rendre plus rapide ;  
-**–** Rajout d’un troisième essieu à l’arrière, essieu qui sera moteur et directeur.
+
+* Remplacement des moteurs L par des XL (plus puissants) pour le rendre plus rapide ;
+* Rajout d’un troisième essieu à l’arrière, essieu qui sera moteur et directeur.
 
 Des modifications bien plus ardues que je ne le pensais (mais tout le plaisir est là).
 
@@ -69,10 +71,11 @@ Les photos du nouvel essieu.
 ![](/media/archive/2013/649c8b708e82fe50e9ed8a96.webp)
 
 Les remarques :  
-**–** L’ensemble est beaucoup plus gros que sur le 9398. Ce qui se traduit par 2 tenons de plus en largeur et 1 de plus en hauteur au niveau des accroches de suspension.  
-**–** La voie au niveau des roues intérieures est 2 tenons inférieure à celle du 9398.  
-**–** N’ayant plus besoin que d’un rapport de réduction, les roues se trouvent en face du différentiel.  
-**–** Le transfert de la direction vers l’essieu AR se fait par l’intermédiaire de l’essieu. Le mouvement est transmis de la façon suivante : Servomoteur -> Action sur la crémaillère avant -> Rotation de l’essieu -> Mouvement de la crémaillère arrière -> rotation de l’axe dans la rotule arrière. L’avantage de ce système est de contourner le moteur naturellement. Les inconvénients sont de créer beaucoup de jeu, et d’inverser le sens de rotation de l’axe de sortie.
+
+* L’ensemble est beaucoup plus gros que sur le 9398. Ce qui se traduit par 2 tenons de plus en largeur et 1 de plus en hauteur au niveau des accroches de suspension.
+* La voie au niveau des roues intérieures est 2 tenons inférieure à celle du 9398.
+* N’ayant plus besoin que d’un rapport de réduction, les roues se trouvent en face du différentiel.
+* Le transfert de la direction vers l’essieu AR se fait par l’intermédiaire de l’essieu. Le mouvement est transmis de la façon suivante : Servomoteur -> Action sur la crémaillère avant -> Rotation de l’essieu -> Mouvement de la crémaillère arrière -> rotation de l’axe dans la rotule arrière. L’avantage de ce système est de contourner le moteur naturellement. Les inconvénients sont de créer beaucoup de jeu, et d’inverser le sens de rotation de l’axe de sortie.
 
 ## 3° étape : La réalisation de l’essieu arrière
 
@@ -83,8 +86,9 @@ Cet essieu bien que plus simple que le précédent a la particularité d’inté
 ![](/media/archive/2013/4b4f19f9cc347eb585be8e92.webp)
 
 Les remarques :  
-**–** Comme sur l’essieu central : c’est gros et les roues sont dans l’axe du différentiel.  
-**–** Le rapport entre l’arrivée de l’essieu central et le pignon de la crémaillère de direction est de 20/12.
+
+* Comme sur l’essieu central : c’est gros et les roues sont dans l’axe du différentiel.
+* Le rapport entre l’arrivée de l’essieu central et le pignon de la crémaillère de direction est de 20/12.
 
 ## 4° étape : La réalisation de l’essieu avant
 
@@ -95,7 +99,8 @@ Après la réalisation des 2 autres essieux, celui-ci ne présente aucune diffic
 ![](/media/archive/2013/1d2b1c924f11a8aef801384f.webp)
 
 Les remarques :  
-**–** Comme sur les 2 autres essieux : c’est gros et les roues sont dans l’axe du différentiel.
+
+* Comme sur les 2 autres essieux : c’est gros et les roues sont dans l’axe du différentiel.
 
 ## 5° étape : La modification du châssis
 
@@ -116,8 +121,9 @@ Dans un premier temps je ne souhaitais pas me casser les pieds à créer un nouv
 ![](/media/archive/2013/1ae3c1c5faf7594ad3894d24.webp)
 
 Les points particuliers :  
-**–** Sur le modèle de base les poutres avant passent juste sur les supports de suspensions. Donc avec les modifications du châssis, il a fallu démonter tout l’avant pour les déplacer.  
-**–** Le rallongement de la benne est de 15 tenons hors les panneaux font 11 tenons. Ce qui provoque l’apparition de LEGO System sur le coté.
+
+* Sur le modèle de base les poutres avant passent juste sur les supports de suspensions. Donc avec les modifications du châssis, il a fallu démonter tout l’avant pour les déplacer.
+* Le rallongement de la benne est de 15 tenons hors les panneaux font 11 tenons. Ce qui provoque l’apparition de LEGO System sur le coté.
 
 ## 7° étape : l’assemblage final
 
@@ -133,9 +139,10 @@ Voici donc les photos d’ensemble du modèle.
 ## 8° étape : Le but est il atteint ?
 
 Souvenez-vous des raisons de cette modification :  
-**–** Donner une allure plus agressive au véhicule ;  
-**–** Lui donner plus de vitesse tout en gardant ses capacités de franchissement ;  
-**–** Passer du bon temps à jouer au LEGO (ça c’était implicite).
+
+* Donner une allure plus agressive au véhicule ;
+* Lui donner plus de vitesse tout en gardant ses capacités de franchissement ;
+* Passer du bon temps à jouer au LEGO (ça c’était implicite).
 
 Voici quelques éléments pour juger.
 
@@ -151,17 +158,18 @@ Les caractéristiques des 2 modèles :
 | 9398 (4x4) | 47 tenons | 26 tenons | 1,300 kg |
 | MOC (6x6) | 62 tenons | 35 tenons | 2,600 kg |
 
-**–** Il est clair que le troisième objectif est rempli avec succès, ce montage m’a occupé pendant de longues heures.  
-**–** Le premier, à mon goût, est aussi atteint. La mise côte à côte des 2 modèles met en évidence les mauvaises proportions du 9398 et le rend tout petit.  
-**–** Pour Le second objectif, c’est plus délicat. Sur ce tableau apparaît l’inconnue de la phase 1 : Le POIDS. A force de mettre plus de trucs plus gros, c’est beaucoup plus lourd. Si l’augmentation en vitesse est bien au rendez-vous, le couple n’est plus suffisant pour passer le moindre obstacle. Ce qui serait très bien si j’avais voulu faire une formule 1, mais ce n’est pas le cas.
+* Il est clair que le troisième objectif est rempli avec succès, ce montage m’a occupé pendant de longues heures.
+* Le premier, à mon goût, est aussi atteint. La mise côte à côte des 2 modèles met en évidence les mauvaises proportions du 9398 et le rend tout petit.
+* Pour Le second objectif, c’est plus délicat. Sur ce tableau apparaît l’inconnue de la phase 1 : Le POIDS. A force de mettre plus de trucs plus gros, c’est beaucoup plus lourd. Si l’augmentation en vitesse est bien au rendez-vous, le couple n’est plus suffisant pour passer le moindre obstacle. Ce qui serait très bien si j’avais voulu faire une formule 1, mais ce n’est pas le cas.
 
 ## En conclusion :
 
 Il va falloir que je reprenne ma copie, au chapitre des modifications à apporter :  
-**–** Changement des suspensions du dernier essieu par des modèles plus souples (celles de la 8880).  
-**–** Refonte complète de la motorisation avec comme but une augmentation du couple. Donc 2 options : soit je garde les moteur XL et j’augmente la réduction, soit je reviens sur des moteur L et je réduis la réduction de base. La deuxième solution offre l’avantage d’un gain de poids et peut être la possibilité de supprimer un boitier de piles.  
-**–** Remplacement des boitiers de piles par des batteries (à acheter, snif).  
-**–** Modifier la carrosserie pour lui donner une allure plus personnelle.
+
+* Changement des suspensions du dernier essieu par des modèles plus souples (celles de la 8880).
+* Refonte complète de la motorisation avec comme but une augmentation du couple. Donc 2 options : soit je garde les moteur XL et j’augmente la réduction, soit je reviens sur des moteur L et je réduis la réduction de base. La deuxième solution offre l’avantage d’un gain de poids et peut être la possibilité de supprimer un boitier de piles.
+* Remplacement des boitiers de piles par des batteries (à acheter, snif).
+* Modifier la carrosserie pour lui donner une allure plus personnelle.
 
 [Plus d’images](/galeries/6efd587da124713bbd01d360/)
 

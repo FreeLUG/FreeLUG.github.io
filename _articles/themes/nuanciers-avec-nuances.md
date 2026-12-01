@@ -84,9 +84,9 @@ Ces deux nuanciers, très proches, sont le meilleur compromis que l’on puisse 
 
 Les lignes devraient correspondre soit à une variation de luminance soit à une variation de saturation. Les nuanciers font le choix de définir deux ensembles de saturation :
 
-**–** Les couleurs saturées, généralement qualifiées de "bright" (brillante, lumineuse, vive) dans les dénominations de la société LEGO,
+* Les couleurs saturées, généralement qualifiées de "bright" (brillante, lumineuse, vive) dans les dénominations de la société LEGO,
 
-**–** Les couleurs non saturées, généralement qualifiées de "sand",, "earth", "brick" ou en "-ish" (terreuse, grisonnante, pastel...).
+* Les couleurs non saturées, généralement qualifiées de "sand",, "earth", "brick" ou en "-ish" (terreuse, grisonnante, pastel...).
 
 qui varient elle même en luminance jusqu’à 5 niveaux (avec les qualificatifs comme "light", "medium" ou "dark").
 

@@ -17,54 +17,60 @@ CR de la réunion du CA du 07 mars 2011
 _Début de séance : 20h10_
 
 _Présents (10) :_  
-**–** Erik Amzallag  
-**–** Emmanuel Bonnard  
-**–** Pierre Charles  
-**–** Pierrick Dauny  
-**–** Daniela Drost  
-**–** Nicolas Huyard  
-**–** Richard Lemeiter  
-**–** Jérôme Teissier  
-**–** Laurent Thevenard  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Emmanuel Bonnard
+* Pierre Charles
+* Pierrick Dauny
+* Daniela Drost
+* Nicolas Huyard
+* Richard Lemeiter
+* Jérôme Teissier
+* Laurent Thevenard
+* Xavier Viallefont
 
 _Excusé (1) :_  
-**–** Pierre Laurenge
+
+* Pierre Laurenge
 
 _Ordre du jour :_
 
 -   Expositions à valider :  
-    **–** Le printemps de Isdes(45) 2011 (David Kurys)  
-    **–** La ville du bois (91) 2011 (Denis Laurençon)  
-    **–** Cadours (31) 2011 (Gwenael Quris)  
-    **–** Prêt Stade pour St-Etienne (Pierre Laurenge)
+
+    * Le printemps de Isdes(45) 2011 (David Kurys)
+    * La ville du bois (91) 2011 (Denis Laurençon)
+    * Cadours (31) 2011 (Gwenael Quris)
+    * Prêt Stade pour St-Etienne (Pierre Laurenge)
 
 -   Exposition annulée :  
-    **–** exposition à Saint Chély d’Apcher
+
+    * exposition à Saint Chély d’Apcher
 
 -   Pointsur :  
-    **–** Salon du modélisme à Gien  
-    **–** Challenge Revell - Chalon sur Saône
+
+    * Salon du modélisme à Gien
+    * Challenge Revell - Chalon sur Saône
 
 -   Autres points :  
-    **–** Assemblée Générale FFMF  
-    **–** Point Fana’briques  
-    **–** Point sur l’exposition de Parigné-l’Evêque  
-    **–** Soutien au forum Legopirate  
-    **–** Partenariat Peek&Poke  
-    **–** Rendez-vous avec LEGO France  
-    **–** Avis sur le Budget 2011  
-    **–** Préparation de l’AG 2011  
-    **–** Concours du Week End de l’Assemblée Générale  
-    **–** La "RUE FreeLUG"  
-    **–** Cotisations 2011  
-    **–** Paiements en retard  
-    **–** Logo Carte de Membres : Résultats du vote  
-    **–** Commande MF Série 3  
-    **–** Commande groupée "Février 2011"  
-    **–** Commande de Vêtements  
-    **–** Point LUGBulk-2011  
-    **–** Point Voyage à Billund
+
+    * Assemblée Générale FFMF
+    * Point Fana’briques
+    * Point sur l’exposition de Parigné-l’Evêque
+    * Soutien au forum Legopirate
+    * Partenariat Peek&Poke
+    * Rendez-vous avec LEGO France
+    * Avis sur le Budget 2011
+    * Préparation de l’AG 2011
+    * Concours du Week End de l’Assemblée Générale
+    * La "RUE FreeLUG"
+    * Cotisations 2011
+    * Paiements en retard
+    * Logo Carte de Membres : Résultats du vote
+    * Commande MF Série 3
+    * Commande groupée "Février 2011"
+    * Commande de Vêtements
+    * Point LUGBulk-2011
+    * Point Voyage à Billund
 
 ## Expositions à valider
 
@@ -153,8 +159,9 @@ Richard nous fait part du budget de l’association. Il y a beaucoup de transfer
 La date d’inscription aux repas est fixée au 11 mars. Pour faire la commande des repas, nous devons le faire à l’avance et du coup, nous ne pouvons accepter les retardataires. Les membres ont été prévenus par e-mail.
 
 La note des achats augmente, ainsi que le nombre de participants à l’assemblée générale. De ce fait, l’association ne peut plus prendre en charge les repas de midi lors du week-end de l’assemblée générale. Nous demandons une participations aux frais :  
-**–** adultes : 2 euro pour le repas du midi, 6 pour le samedi soir ;  
-**–** enfants : 1 euro pour le repas du midi, 3 pour le samedi soir.
+
+* adultes : 2 euro pour le repas du midi, 6 pour le samedi soir ;
+* enfants : 1 euro pour le repas du midi, 3 pour le samedi soir.
 
 Conformément à nos statuts, trois membres sont en renouvellement de poste dans le Conseil d’Administration cette année : Jérôme Teissier (secrétaire adjoint) ; Emmanuel Bonnard et Nicolas Huyard. Nous avons lancé une demande de candidature avec profession de foi. Nous avons reçu trois réponses : Jérôme Teissier, Emmanuel Bonnard et Jérémy Roblin.
 

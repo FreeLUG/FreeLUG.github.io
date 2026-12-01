@@ -20,22 +20,22 @@ _Début de séance 15h21_
 
 ## Ordre du Jour :
 
-**–** Le mot du président  
-**–** Rapport Moral  
-**–** Rapport financier  
-**–** Proposition de nouvelle cotisation  
-**–** Renouvellement du Conseil d’Administration  
-**–** Adhésion à la FFMF  
-**–** Briqu’Expo  
-**–** REF  
-**–** Questions  
-**–** Photos
+* Le mot du président
+* Rapport Moral
+* Rapport financier
+* Proposition de nouvelle cotisation
+* Renouvellement du Conseil d’Administration
+* Adhésion à la FFMF
+* Briqu’Expo
+* REF
+* Questions
+* Photos
 
 ## Décompte des adhérents présents et représentés :
 
-**–** Présents : 67  
-**–** Représentés : 22  
-**–** **Total : 89**
+* Présents : 67
+* Représentés : 22
+* **Total : 89**
 
 ## Le mot du président (15h21)
 
@@ -70,9 +70,9 @@ Et 2013 sera l’occasion de fêter les 10 ans de FreeLUG, à préparer dès mai
 
 **Vote :**
 
-**–** Pour : 88  
-**–** Contre : 1  
-**–** Abstention : 0
+* Pour : 88
+* Contre : 1
+* Abstention : 0
 
 Le rapport moral est approuvé.
 
@@ -94,9 +94,9 @@ _Diapositive 54 :_ le budget tient compte du nouveau montant de l’assurance, 
 
 **Vote :**
 
-**–** Pour : 87  
-**–** Contre : 0  
-**–** Abstention : 2
+* Pour : 87
+* Contre : 0
+* Abstention : 2
 
 Le rapport financier et le budget 2012 sont approuvés.
 
@@ -106,87 +106,88 @@ Le trésorier soumet au vote l’augmentation du prix de la cotisation. L’augm
 
 **Remarques :**
 
-**–** Denis Huot :
+* Denis Huot :
 
 Proposition d’augmenter directement à 20€ pour couvrir les dépenses (notamment les commandes groupées) en donnant un plus gros fonds de roulement.
 
-**–** Brigitte Eury :
+* Brigitte Eury :
 
 Propose que l’augmentation de l’assurance due aux expositions doit être prise sur les expositions, celle due aux achats groupés doit être payée par les acheteurs. Proposition de mettre en place différentes cotisations pour "acheteurs", "exposants", "les deux", "ni l’un ni l’autre" etc.
 
-**–** Pierre Charles (Secrétaire) :
+* Pierre Charles (Secrétaire) :
 
 Fait remarquer que c’est exactement ce que le trésorier vient d’expliquer : augmentation de la cotisation symbolique, plus grosse "taxe" sur les achats groupés (quelques pour-cents sur le montant des commandes), le reste étant pris sur les bénéfices des expositions.
 
-**–** Samuel Faugier :
+* Samuel Faugier :
 
 Fait remarquer que la dernière refonte (2005) de la Loi 1901 bloque les cotisations à 16€ maximum.
 
 _**NOTA :** Après vérification, ceci n’est valable que pour les cotisations rédimées, et non pour les cotisations classiques._
 
-**–** Philippe Label :
+* Philippe Label :
 
 Propose de laisser les gens partager les risques et pas de différences de cotisations selon les adhérents ; demande le vote à bulletin secret.
 
-**–** Didier Malon :
+* Didier Malon :
 
 Explique que l’assurance actuelle est pour couvrir la « responsabilité civile » ; acquiesce le besoin de changement ; est d’accord avec la proposition de Philippe.
 
-**–** Thierry Meyer :
+* Thierry Meyer :
 
 Fait remarquer que passer de 15 à 16€ c’est bien et qu’entendre la réponse des gens montre que les gens sont positifs ; souligne que par contre l’association conserve un matelas financier 11000€ ; explique que l’association Fanabriques, dont il est le président, est à la MAIF et paye 400€ pour une prestation équivalente à celle dont FreeLUG a besoin.
 
-**–** Pierrick Dauny (Trésorier Adjoint) :
+* Pierrick Dauny (Trésorier Adjoint) :
 
 Explique que passer de 15 à 20€ ferait beaucoup pour les cotisants en famille ; prend l’exemple d’une famille à trois qui ne cotiserait plus qu’à deux pour limiter la dépense.
 
-**–** Richard Lemeiter (Trésorier) :
+* Richard Lemeiter (Trésorier) :
 
 Justifie à nouveau les 11000€ réserve de liquidité ; explique que FreeLUG a besoin d’un fond de roulement pour les commandes ; prend l’exemple du livret A vidé pour payer les 20% du BULK 2011 non avancés par les adhérents.
 
-**–** Alain Eury :
+* Alain Eury :
 
 Demande si FreeLUG a fait faire un devis à la MAIF ; explique qu’il a travaillé dans les assurances et fait remarquer que pour la même couverture les cotisations peuvent aller du simple au triple.
 
-**–** Jean De Gobba :
+* Jean De Gobba :
 
 Demande si FreeLUG ne pourrait pas acheter quelque chose pour que le vidéoprojecteur tienne en place enfin toute l’AG.
 
-**–** Jean-Marc Barré :
+* Jean-Marc Barré :
 
 Demande si l’assurance couvrira les adhérents lors de salons dont le CA ne donne pas l’accord.
 
-**–** Pierrick Dauny (Trésorier Adjoint) :
+* Pierrick Dauny (Trésorier Adjoint) :
 
 Explique que l’assurance couvre les expositions que FreeLUG organise, pour les autres expositions, ce sont les organisateurs invitants qui couvrent les exposants.
 
-**–** Brigitte Eury :
+* Brigitte Eury :
 
 Demande si l’assurance couvre les expositions organisées par un adhérent mais non organisées par FreeLUG.
 
-**–** Richard Lemeiter (Trésorier) :
+* Richard Lemeiter (Trésorier) :
 
 Répond à Brigitte que celles-ci ne seront pas assurées, l’assurance couvre ce que l’association fait, pas ce que les adhérents font en leur propre nom.
 
-**–** Erik Amzallag (Président) :
+* Erik Amzallag (Président) :
 
 Explique que le CA envisage de prendre jusqu’à 10% de "taxe de fonctionnement" sur les commandes BULK et prend quelques euros sur les boites des commandes groupées.
 
-**–** Didier Malon :
+* Didier Malon :
 
 Fait remarquer que les règles de LEGO pour le BULK actuellement sont très contraignantes ; propose d’ouvrir la discussion avec LEGO DK pour simplifier ces règles.
 
-**–** Georg Schmitt :
+* Georg Schmitt :
 
 Explique qu’il fait partie de 1000steine (le plus gros LUG allemand) ; décrit rapidement le BULK de ce LUG : 757 000 pièces (4 fois environ la quantité de FreeLUG), 80 items (comme pour FreeLUG) et a été livré sur 4 lieux à travers le pays ; explique que chez eux, l’adhésion est aussi à 15€ et que pour faire plus que des commentaires sur le site, il faut faire des dons à l’organisation.
 
 **Vote (à bulletin secret) :**
 
 _Augmentation de la cotisation de 15€ à 16€ :_  
-**–** Pour : 66  
-**–** Contre : 13  
-**–** Abstention : 4  
-**–** Non exprimé : 6
+
+* Pour : 66
+* Contre : 13
+* Abstention : 4
+* Non exprimé : 6
 
 La hausse du montant de la cotisation est approuvée, et sera effective au 1er octobre 2012.
 
@@ -196,23 +197,23 @@ Le président procède au déroulement des diapositives présentant le CA et son
 
 **Remarques :**
 
-**–** _Brigitte Eury :_ Souhaiterait que les candidats présents en AG se présente et prend l’exemple de Séverine que peut de monde connait.  
-**–** _Jérôme Teissier :_ Demande l’utilité de cette démarche puisque tout ceci a déjà été fait par mail.  
-**–** _Séverine Pereira :_ Explique que son profil a été envoyé par mail, qu’elle est motivée pour s’investir et qu’elle a déjà fait de l’associatif.
+* _Brigitte Eury :_ Souhaiterait que les candidats présents en AG se présente et prend l’exemple de Séverine que peut de monde connait.
+* _Jérôme Teissier :_ Demande l’utilité de cette démarche puisque tout ceci a déjà été fait par mail.
+* _Séverine Pereira :_ Explique que son profil a été envoyé par mail, qu’elle est motivée pour s’investir et qu’elle a déjà fait de l’associatif.
 
 **Vote (à bulletin secret) :**
 
-**–** **Pierre CHARLES  : 72 voix,** _élu pour 3 ans_  
-**–** Mickael EYMANN : 11 voix  
-**–** Stéphanie FLEURIOT : 29 voix  
-**–** Bruno GIDON  : 15 voix  
-**–** **Sébastien HAMON : 54 voix,** _élu pour 2 ans_  
-**–** **Philippe LABEL : 64 voix,** _élu pour 3 ans_  
-**–** Séverine PEREIRA : 3 voix  
-**–** **Jean-Claude PETIT : 57 voix,** _élu pour 3 ans_  
-**–** **Xavier VIALLEFONT : 73 voix,** _élu pour 3 ans_  
-**–** Bulletins nuls : 3  
-**–** Abstention : 1
+* **Pierre CHARLES  : 72 voix,** _élu pour 3 ans_
+* Mickael EYMANN : 11 voix
+* Stéphanie FLEURIOT : 29 voix
+* Bruno GIDON  : 15 voix
+* **Sébastien HAMON : 54 voix,** _élu pour 2 ans_
+* **Philippe LABEL : 64 voix,** _élu pour 3 ans_
+* Séverine PEREIRA : 3 voix
+* **Jean-Claude PETIT : 57 voix,** _élu pour 3 ans_
+* **Xavier VIALLEFONT : 73 voix,** _élu pour 3 ans_
+* Bulletins nuls : 3
+* Abstention : 1
 
 ## Adhésion FFMF (17h00)
 
@@ -227,11 +228,11 @@ Jean-Claude Petit prend la parole pour parler de Briqu’Expo Parigné-L’Evêq
 
 **Remarques :**
 
-**–** Brigitte Eury :
+* Brigitte Eury :
 
 Explique qu’elle a beaucoup aimé la première exposition de Parigné-l’Évêque, mais que l’article compte-rendu de l’exposition n’est toujours pas en ligne.
 
-**–** Jean-Claude Petit :
+* Jean-Claude Petit :
 
 Explique qu’il manque des commentaires d’exposants pour valider l’article, qu’il va faire la chasse à ceux qui n’ont rien écrit juste après l’AG et s’engage à publier l’article d’ici un mois.
 
@@ -244,9 +245,10 @@ Le président présente le principe de la rencontre estivale. Il s’agit d’un
 -   _**Question 1 (Ajout au règlement, sur la modération)**_
 
 **Vote :**  
-**–** Pour : 88  
-**–** Contre : 0  
-**–** Abstention : 1
+
+* Pour : 88
+* Contre : 0
+* Abstention : 1
 
 La mise à jour du règlement intérieur est approuvé.
 
@@ -256,33 +258,33 @@ Il a été fait remarquer, à juste titre, que cette modification ne peut se fai
 
 **Sondage :**
 
-**–** Aucun membre n’est favorable à cette proposition de mise à jour de statuts.
+* Aucun membre n’est favorable à cette proposition de mise à jour de statuts.
 
 -   _**Question 3 (Régionalisation)**_
 
 **Remarques :**
 
-**–** Pierre Charles (Secrétaire) :
+* Pierre Charles (Secrétaire) :
 
 Fait remarquer aux gens l’importance de déclarer leurs intentions et d’exprimer si leur but c’est de faire ce qu’ils veulent dans leur coin, ou si c’est de donner un outil qui permettra d’aller tous dans le même sens, le "chacun chez soi" n’est pas l’esprit de l’association.
 
-**–** Brigitte Eury :
+* Brigitte Eury :
 
 Fait remarquer l’importance du sujet.
 
-**–** Alain Rénier :
+* Alain Rénier :
 
 Parle de l’exemple de la fédération dont il faisait partie par son travail : ils étaient 13000 et la fédéralisation a demandé énormément de travail. Il fait remarquer qu’il faut que l’association reste dans un fonctionnement à sa taille, c’est à dire un fonctionnement modeste, pour garder la convivialité.
 
-**–** Alain Eury :
+* Alain Eury :
 
 Soumet l’idée d’un coordinateur par grandes "Régions" (Par exemple, découper la France en 5 régions), qui serait un porte-parole de sa région au sein du CA.
 
-**–** Didier Malon :
+* Didier Malon :
 
 Fait remarquer que les portes-parole existent déjà ; prend l’exemple de Jean-Marc Barré dans le Grand Ouest ; explique qu’il y a les cadres utiles dans le site.
 
-**–** Michel Ludop :
+* Michel Ludop :
 
 Explique que le Conseil d’Administration peut déjà renvoyer les gens vers les membres actifs de leur région, sans pour autant avoir besoin de nommer des portes-parole.
 
@@ -291,11 +293,12 @@ _Fin de séance : 18h00_
 ## Renouvellement du bureau
 
 Lors de la [réunion du conseil d’administration](/articles/cr-de-la-reunion-du-ca-du-17-mars-2012/) qui a suivi l’assemblée générale, le conseil d’administration a procédé au renouvellement du bureau. Les membres ont été élus pour une durée d’un an :  
-**–** Président : Erik Amzallag, renouvelé dans ses fonctions.  
-**–** Vice président : Xavier Viallefont, renouvelé dans ses fonctions.  
-**–** Trésorier : Richard Lemeiter, renouvelé dans ses fonctions.  
-**–** Vice trésorier : Philippe Label  
-**–** Secrétaire : Pierre Charles, renouvelé dans ses fonctions.  
-**–** Secrétaire adjoint : Jérôme Teissier, renouvelé dans ses fonctions.
+
+* Président : Erik Amzallag, renouvelé dans ses fonctions.
+* Vice président : Xavier Viallefont, renouvelé dans ses fonctions.
+* Trésorier : Richard Lemeiter, renouvelé dans ses fonctions.
+* Vice trésorier : Philippe Label
+* Secrétaire : Pierre Charles, renouvelé dans ses fonctions.
+* Secrétaire adjoint : Jérôme Teissier, renouvelé dans ses fonctions.
 
 Pour toute remarque ou commentaire, merci de contacter le CA : ca@freelug.org

@@ -18,6 +18,6 @@ Je conseille ce manuel aussi à ceux qui, ayant déjà l’habitude de ce logici
 
 A travers ce document, Vauban nous explique une vision de dessinateur industriel en l’appliquant à MLCAD.
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/manuel_pour_les_debutants_non_dessinateurs.pdf "PDF - 271.2 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/7f3222afa72fb97035bd967c.pdf "PDF - 271.2 kio")
 
 **Manuel pour les débutants non dessinateurs**

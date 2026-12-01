@@ -47,14 +47,15 @@ A la suite de cette réception, j’ai officialisé mon accord pour les fêtes d
 
 En conclusion, malgré un couac avec l’Education Nationale, j’ai passé une quinzaine légotique très positive, me voilà prêt pour de nouvelles aventures en Bretagne, Parigné, Laval et Cholet.
 
-**–** [Galerie photos](/galeries/1d0a78d1846171cfc4716c5d/)  
-**–** [Coupure de presse](/galeries/01043d839cc67d2a3021f503/)
+* [Galerie photos](/galeries/1d0a78d1846171cfc4716c5d/)
+* [Coupure de presse](/galeries/01043d839cc67d2a3021f503/)
 
 _Jean-Marc_
 
 Prochaines manifestations :  
-**–** 7 et 8 mai : Briqu’Expo Parigné-l’Evêque  
-**–** 15 mai : salon des passionnés dans une école à morlaix  
-**–** 22 mai : salon de Pontivy  
-**–** 28 et 29 mai : fête de la patate à l’ile de Batz, je suis en discussion pour le transport de mes caisses (pas de grand diorama) par bateau et l’hébergement  
-**–** 25 et 26 juin : anniversaire de la plate forme rail-toute à Morlaix
+
+* 7 et 8 mai : Briqu’Expo Parigné-l’Evêque
+* 15 mai : salon des passionnés dans une école à morlaix
+* 22 mai : salon de Pontivy
+* 28 et 29 mai : fête de la patate à l’ile de Batz, je suis en discussion pour le transport de mes caisses (pas de grand diorama) par bateau et l’hébergement
+* 25 et 26 juin : anniversaire de la plate forme rail-toute à Morlaix

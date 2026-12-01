@@ -17,34 +17,37 @@ CR de la réunion du CA du Jeudi 02 Mai 2013
 _Début de séance : 20h44_
 
 _Présents (7) :_  
-**–** Erik Amzallag  
-**–** Sébastien Hamon  
-**–** Philippe Label  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Jérôme Teissier  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Sébastien Hamon
+* Philippe Label
+* Pierre Laurenge
+* Richard Lemeiter
+* Jérôme Teissier
+* Xavier Viallefont
 
 _Excusés (2) :_  
-**–** Pierre Charles  
-**–** Daniela Drost
+
+* Pierre Charles
+* Daniela Drost
 
 _Absents (3) :_  
-**–** Emmanuel Bonnard  
-**–** Jean-Claude Petit  
-**–** Jérémy Roblin
+
+* Emmanuel Bonnard
+* Jean-Claude Petit
+* Jérémy Roblin
 
 _Ordre du jour :_
 
-**–** Expositions et évènements validés  
-**–** Point BRIQU’Expo
+* Expositions et évènements validés
+* Point BRIQU’Expo
 
 -   Charte
 -   Mulsanne
 -   Montdidier
 -   Diemoz
 
-**–** Autres points :
+* Autres points :
 
 -   Achats de nappes supplémentaires
 -   Points sur les statuts de l’association

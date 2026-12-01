@@ -22,10 +22,11 @@ source_url: "https://www.freelug.org/spip.php?article1511"
 ---
 
 En guise d’introduction :  
-**–** 3 palettes ;  
-**–** 31 cartons bulk + 4 cartons de plaques ;  
-**–** plus de 600 kilos ;  
-**–** plus de 270 000 pièces !
+
+* 3 palettes ;
+* 31 cartons bulk + 4 cartons de plaques ;
+* plus de 600 kilos ;
+* plus de 270 000 pièces !
 
 [![](/media/archive/2013/4c3bc9a9195f774c9133dbf9.webp)](/media/archive/2013/original-9c0019cb071b76c5ab5d5166.webp)
 

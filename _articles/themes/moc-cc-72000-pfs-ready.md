@@ -98,6 +98,6 @@ A l’instar de la CC 6500 IRC, la CC 72000 PFS adopte un double attelage 1 + B 
 
 Pour les plus courageux d’entre vous, ou tout simplement à titre de consultation, voici la notice de construction de cette locomotive. Volontairement minimaliste, elle est avant tout destinée à des AFOLs.
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/notice_cc_72000.pdf "PDF - 19.3 Mio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/029b041bcb98e612ba0d72db.pdf "PDF - 19.3 Mio")
 
 **Notice CC 72000 « PFS Ready »**

@@ -14,12 +14,12 @@ Deuxième set contenant des avions pour faire des acrobaties en vol, dans ma col
 
 On pourrait penser que ce set vient en complément de la boite 60103 "ballet aérien". Il n’en est rien. Ici on est dans l’acrobatie, même si dans le hangar on a un biplan. Ce thème revient souvent dans la gamme LEGO. Vous en trouverez à toutes les échelles en "city" ou en "créator".
 
-**–** Année de sortie 2013  
-**–** Bonne disponibilité sur BL, à l’heure où je fais cet article,  
-**–** prix environ 25 euros boite scellée,  
-**–** 130 pièces,  
-**–** 2 minifigs,  
-**–** temps de montage : une demi-heure.
+* Année de sortie 2013
+* Bonne disponibilité sur BL, à l’heure où je fais cet article,
+* prix environ 25 euros boite scellée,
+* 130 pièces,
+* 2 minifigs,
+* temps de montage : une demi-heure.
 
 [![](/media/archive/2018/5a328bfb06efda066a2f1ab5.webp)](/media/archive/2018/original-f70c9567b74b0f9245d33e89.webp)
 

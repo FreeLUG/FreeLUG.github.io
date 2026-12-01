@@ -49,9 +49,9 @@ Cependant, la seule version disponible est toujours en développement (beta). De
 
 **Autres désavantages importants de TrackDraw :**
 
-**–** Pas de téléchargement direct, il faut écrire à l’auteur [Mike Walsh](mailto:cary@corp.webtv.net?subject=TrackDraw). Cela peut se comprendre vu qu’il s’agit d’une version beta.
+* Pas de téléchargement direct, il faut écrire à l’auteur [Mike Walsh](mailto:cary@corp.webtv.net?subject=TrackDraw). Cela peut se comprendre vu qu’il s’agit d’une version beta.
 
-**–** il nécessite le programme [.NET Framework](http://www.microsoft.com/downloads/details.aspx?FamilyID=262d25e3-f589-4842-8157-034d1e7cf3a3&DisplayLang=fr) de Microsoft (téléchargement libre 23Mo, prévoir 50mn même sur ADSL). Il faut également avoir Internet Explorer à jour.
+* il nécessite le programme [.NET Framework](http://www.microsoft.com/downloads/details.aspx?FamilyID=262d25e3-f589-4842-8157-034d1e7cf3a3&DisplayLang=fr) de Microsoft (téléchargement libre 23Mo, prévoir 50mn même sur ADSL). Il faut également avoir Internet Explorer à jour.
 
 ## conclusion
 

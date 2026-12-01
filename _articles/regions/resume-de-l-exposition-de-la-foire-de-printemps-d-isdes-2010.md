@@ -30,8 +30,9 @@ En cour d’après-midi, Sébastien Hamon m’a rejoint pour voir un peu mon exp
 **Les canards**
 
 **Remerciements :**  
-**–** Je remercie le CA d’avoir accordé que je représente l’association en exposant mes LEGO.  
-**–** Je remercie le président du comité des fêtes de m’avoir accordé cet petite exposition.
+
+* Je remercie le CA d’avoir accordé que je représente l’association en exposant mes LEGO.
+* Je remercie le président du comité des fêtes de m’avoir accordé cet petite exposition.
 
 Je vous donnes rendez-vous l’année prochaine pour une nouvelle exposition LEGO le second dimanche de mai.
 

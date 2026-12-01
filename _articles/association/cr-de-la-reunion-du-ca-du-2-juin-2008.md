@@ -26,22 +26,25 @@ _Ordre du jour :_
 -   Achat de nappes ignifugées
 
 _Présents (8) :_  
-**–** Erik Amzallag  
-**–** Emmanuel Bonnard  
-**–** Pascal Brugier  
-**–** Didier Malon  
-**–** Marc Schickelé  
-**–** Jérôme Teissier  
-**–** Xavier Viallefont  
-**–** Jean-Gérald Villari
+
+* Erik Amzallag
+* Emmanuel Bonnard
+* Pascal Brugier
+* Didier Malon
+* Marc Schickelé
+* Jérôme Teissier
+* Xavier Viallefont
+* Jean-Gérald Villari
 
 _Excusés (3) :_  
-**–** Jean-Louis Bergamo  
-**–** Gaël Frazier  
-**–** Richard Lemeiter
+
+* Jean-Louis Bergamo
+* Gaël Frazier
+* Richard Lemeiter
 
 _Absent (1) :_  
-**–** Nicolas Huyard
+
+* Nicolas Huyard
 
 _Début de séance : 20h06_
 
@@ -55,11 +58,11 @@ L’accord est donné à l’unanimité. L’appel va être lancé auprès des a
 
 ## Expositions proposées par Jean-Marc Barre
 
-**–** Douarnenez, 31 mai et 1er juin  
-**–** Dinan, 13 et 14 septembre  
-**–** Cholet, 19 octobre  
-**–** Le Relecq-Kerhuon, 25 et 26 octobre  
-**–** Lorient, 22 et 23 novembre
+* Douarnenez, 31 mai et 1er juin
+* Dinan, 13 et 14 septembre
+* Cholet, 19 octobre
+* Le Relecq-Kerhuon, 25 et 26 octobre
+* Lorient, 22 et 23 novembre
 
 L’accord est bien entendu donné.
 

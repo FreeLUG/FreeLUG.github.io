@@ -15,11 +15,11 @@ Ces sets sont au nombre de 3 (c’est donc un set de sets :-))
 
 ![](/media/archive/2004/99b26a0f52504efbfd71730d.webp)
 
-**–** Lugnet : [6963,6964,6965](http://guide.lugnet.com/set/?q=6963%2C6964%2C6965&v=a)  
-**–** Peeron : [6963](http://www.peeron.com/inv/sets/6963-1), [6964](http://www.peeron.com/inv/sets/6964-1), [6965](http://www.peeron.com/inv/sets/6965-1)  
-**–** Prix neuf : inconnu  
-**–** Nombre de pièces : 6963 = 41, 6963 = 25, 6963 = 32  
-**–** Signe particulier : distribué au japon avec des bonbons Kabaya
+* Lugnet : [6963,6964,6965](http://guide.lugnet.com/set/?q=6963%2C6964%2C6965&v=a)
+* Peeron : [6963](http://www.peeron.com/inv/sets/6963-1), [6964](http://www.peeron.com/inv/sets/6964-1), [6965](http://www.peeron.com/inv/sets/6965-1)
+* Prix neuf : inconnu
+* Nombre de pièces : 6963 = 41, 6963 = 25, 6963 = 32
+* Signe particulier : distribué au japon avec des bonbons Kabaya
 
 ![](/media/archive/2004/16f4a49ff79b1bbd2466c0ef.webp)
 

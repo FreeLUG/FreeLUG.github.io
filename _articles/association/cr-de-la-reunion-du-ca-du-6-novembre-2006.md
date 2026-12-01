@@ -15,35 +15,40 @@ CR de la réunion du CA du 6 Novembre 2006
 ## Ordre du jour
 
 _Ordre du jour :_  
-**–** préparation Assemblée Générale 2007  
-**–** Concours création proposé par Eric  
-**–** Sondage proposé par Eric
+
+* préparation Assemblée Générale 2007
+* Concours création proposé par Eric
+* Sondage proposé par Eric
 
 _Présents (9) :_  
-**–** Erik Amzallag  
-**–** Jean-Louis Bergamo  
-**–** Pascal Brugier  
-**–** Gaël Frazier  
-**–** Nicolas Huyard  
-**–** Yann Laurent  
-**–** Eric Letang  
-**–** Didier Malon  
-**–** Marc Schickelé
+
+* Erik Amzallag
+* Jean-Louis Bergamo
+* Pascal Brugier
+* Gaël Frazier
+* Nicolas Huyard
+* Yann Laurent
+* Eric Letang
+* Didier Malon
+* Marc Schickelé
 
 _Excusé (1) :_  
-**–** Philippe Label
+
+* Philippe Label
 
 _Absents (2) :_  
-**–** Emmanuel Bonnard  
-**–** Pascal Bréard
+
+* Emmanuel Bonnard
+* Pascal Bréard
 
 _Début de séance : 20h10_
 
 ## Préparation AG 2007
 
 Les dates retenues dans l’ordre de préférence et sous réserve de disponibilité de la salle sont :  
-**–** 17 et 18 Février 2007 ;  
-**–** 24 et 25 Février 2007.
+
+* 17 et 18 Février 2007 ;
+* 24 et 25 Février 2007.
 
 Comme chaque année, elle se tiendra à Saint-Michel-sur-Orge dans l’Essonne (91).
 

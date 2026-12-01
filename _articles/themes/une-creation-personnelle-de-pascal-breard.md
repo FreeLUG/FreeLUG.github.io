@@ -21,6 +21,6 @@ C’est au tour de LeGnome de nous présenter sa version "Kangoo".
 
 Le fichier CAD correspondant :
 
-[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/kangoodarty.zip "Zip - 1 kio")
+[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](/media/archive/documents/634b86d999cff31c5da3df64.zip "Zip - 1 kio")
 
 P.S Toutes les marques déposées citées sont la propriété de leur(s) détenteur(s) respectif(s). Le logo DARTY est la propriété de la société DARTY qui ne parraine pas ni ce site ni ce document.

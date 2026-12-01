@@ -25,34 +25,36 @@ source_url: "https://www.freelug.org/spip.php?article299"
 
 ## Ordre du jour
 
-**–** point sur le LEGOWorld  
-**–** point sur LEGO Festival  
-**–** point sur le bulk  
-**–** commencement de discussion/recherche d’endroits pour Bric’Mania 2005  
-**–** point sur les autres expositions  
-**–** point sur l’adhésion à la FFMF  
-**–** point sur la mise à disposition de nouveaux services aux adhérents (gallery.freelug.org en l’occurence)  
-**–** Vente des T-shirts couleur bleu pâle (modalités de vente)  
-**–** mise en place d’un déjeuner ou dîner mensuel ouvert à tous.  
-**–** contenu et mode de répartition du colis ILTCO.  
-**–** question de Denis Laurencon : "envisager de participer à la fête de associations de Saint-Michel-sur-Orge, ville du siège de l’association FreeLUG."
+* point sur le LEGOWorld
+* point sur LEGO Festival
+* point sur le bulk
+* commencement de discussion/recherche d’endroits pour Bric’Mania 2005
+* point sur les autres expositions
+* point sur l’adhésion à la FFMF
+* point sur la mise à disposition de nouveaux services aux adhérents (gallery.freelug.org en l’occurence)
+* Vente des T-shirts couleur bleu pâle (modalités de vente)
+* mise en place d’un déjeuner ou dîner mensuel ouvert à tous.
+* contenu et mode de répartition du colis ILTCO.
+* question de Denis Laurencon : "envisager de participer à la fête de associations de Saint-Michel-sur-Orge, ville du siège de l’association FreeLUG."
 
 ## Séance
 
 Présents :  
-**–** Pascal Brugier  
-**–** Loys Bailly  
-**–** Marc Schickelé  
-**–** Gael Frazier  
-**–** Jean-Louis Bergamo  
-**–** Yann Laurent  
-**–** Erik Amzallag  
-**–** Pascal Bréard  
-**–** Phillipe Label  
-**–** Gilles Micheletti
+
+* Pascal Brugier
+* Loys Bailly
+* Marc Schickelé
+* Gael Frazier
+* Jean-Louis Bergamo
+* Yann Laurent
+* Erik Amzallag
+* Pascal Bréard
+* Phillipe Label
+* Gilles Micheletti
 
 Excusé :  
-**–** Didier Malon
+
+* Didier Malon
 
 _Debut de séance : 20h00_
 
@@ -77,13 +79,20 @@ Les frais de port depuis LEGO vers FreeLUG sont très faibles.
 
 Des erreurs de livraison ont été commises par LEGO. Pascal leur a remonté le problème. En attente d’une réponse. (NDLR : à l’heure de la redaction, nous apprenons que LEGO va procéder à l’échange de ces briques)
 
-**–** Problème 1 :  
+* Problème 1 :
+
 150 plaques 6\*16 livrées noires au lieu de "light-gray".  
-**–** Problème 2 :  
+
+* Problème 2 :
+
 400 briques 2x4 vertes livrées avec la sérigraphie d’un sourire.  
-**–** Problème 3 :  
+
+* Problème 3 :
+
 150 briques slope 2x2 inverted double en Dark Blue au lieu de Blue  
-**–** Problèmes 4 et 5 :  
+
+* Problèmes 4 et 5 :
+
 pour 2 types de pièces, la quantité reçue est inférieure à celle attendue.
 
 Modalités de remboursement des briques non disponibles :
@@ -98,9 +107,9 @@ Chaque adhérent souhaitant organiser BM 2005 devra faire un dossier. Les critè
 
 ## Point sur les autres expositions
 
-**–** Exposition St Etienne : rien de spécial à dire.
+* Exposition St Etienne : rien de spécial à dire.
 
-**–** Exposition d’Orléans :
+* Exposition d’Orléans :
 
 Philippe nous rapporte :
 
@@ -110,7 +119,7 @@ Philippe nous rapporte :
 -   Philippe va essayer d’organiser le samedi soir un repas en commun dans un restaurant chinois près du Parc des Expositions pour les exposants et les visiteurs.
 -   Prix de l’entrée à l’exposition : 5 Euros, gratuit seulement pour les exposants inscrits (la liste est close depuis plus d’un an).
 
-**–** Exposition dans le magasin PicWic, expo de rentrée sur thème StarWars : Jean-Louis n’est plus trop partant. Didier plus trop partant sur 2 semaines, mais d’accord pour un week-end (animation Mindstorm en parallèle ?).
+* Exposition dans le magasin PicWic, expo de rentrée sur thème StarWars : Jean-Louis n’est plus trop partant. Didier plus trop partant sur 2 semaines, mais d’accord pour un week-end (animation Mindstorm en parallèle ?).
 
 ## point sur l’adhésion à la Fédération Française de Modélisme Ferroviaire
 

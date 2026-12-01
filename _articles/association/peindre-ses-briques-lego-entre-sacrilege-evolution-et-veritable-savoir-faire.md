@@ -97,17 +97,18 @@ Il faut appliquer ce tampon partout où la peinture sera mise. Il faut donc micr
 
 _3) Mélange peinture et durcisseur._
 
-**–** a) création de la peinture
+* a) création de la peinture
 
 Il faut maintenant préparer la peinture. Il s’agit ici d’une peinture voiture mais vous pouvez prendre d’autres peintures de professionnels (peinture pro pour matière plastique d’une maison etc.). Bien évidement la couleur de la peinture voulue doit être préparée par un spécialiste. Généralement deux techniques peuvent être utilisées :  
-**–** soit par le système de jeu de couleurs : il y a des couleurs référencées, il suffit de prendre la couleur s’approchant le plus (système du nuancier).  
-**–** soit par spectrographie : un appareil se place sur la surface de la carrosserie et indique avec une grande précision la composition pour réaliser la peinture.
+
+* soit par le système de jeu de couleurs : il y a des couleurs référencées, il suffit de prendre la couleur s’approchant le plus (système du nuancier).
+* soit par spectrographie : un appareil se place sur la surface de la carrosserie et indique avec une grande précision la composition pour réaliser la peinture.
 
 ![](/media/archive/2008/8eb195853178ca3b98e5f2d5.webp)
 
 _Remarque : pour mon projet Maersk, comme j’ai la peinture bleu Maersk pour intérieur maison, cette base va permettre aux peintres de voiture de réaliser la même couleur mais version voiture._
 
-**–** b) peinture prête à l’usage
+* b) peinture prête à l’usage
 
 Une fois la peinture brute fabriquée, il faut rajouter un durcisseur pour donner de la résistance à la peinture.  
 Cela permet une meilleure longévité et d’éviter une peinture craquelée.
@@ -125,8 +126,9 @@ _5) Mise en peinture des pièces._
 ![](/media/archive/2008/915a5773b0ef4df583540fff.webp)
 
 Là encore rien ne doit être négligé. Le meilleur procédé (en dehors de l’usage industriel par immersion) consiste à utiliser le plus petit des pistolets à projection. La projection avec pistolet et compresseur doit avoir une projection la plus faible possible pour deux raisons :  
-**–** trop de perte de peinture si trop grosse projection  
-**–** trop de couches de peinture sur les pièces.
+
+* trop de perte de peinture si trop grosse projection
+* trop de couches de peinture sur les pièces.
 
 ![](/media/archive/2008/c3757203a92353eabf7ad593.webp)
 
@@ -155,8 +157,9 @@ Si vous devez peindre plusieurs pièces comme un mur de briques mieux vaut const
 L’usage de la peinture est très très minoritaire dans le monde des AFOLs et il y a encore un long chemin pour faire accepter cela mais au moins la peinture a le mérite d’être créatrice à son tour de modèles LEGO (usage surement utilisé par les designers de chez LEGO S.A.).
 
 J’ai testé pour vous deux techniques de peinture différentes :  
-**–** l’une avec peinture voiture ;  
-**–** l’autre avec peinture pour intérieur de maison.
+
+* l’une avec peinture voiture ;
+* l’autre avec peinture pour intérieur de maison.
 
 L’avantage de la première est sa brillance et sa résistance, l’avantage de la seconde est l’absence du besoin de rayer les pièces et il est plus facile de trouver la couleur exacte. Après réflexion, la peinture voiture semble la mieux adaptée à nos besoins (coût entre 200 à 400 euros selon le modèle à peindre, main d’oeuvre comprise).
 
@@ -168,6 +171,6 @@ Robert Frost disait : _"deux chemins s’ouvraient à moi, je pris celui où on
 
 ## Liens
 
-**–** [http://www.brickshelf.com/cgi-bin/g...](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=166963)  
-**–** [http://www.brickshelf.com/cgi-bin/g...](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=97405)  
-**–** [http://www.brickshelf.com/cgi-bin/g...](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=45204)
+* [http://www.brickshelf.com/cgi-bin/g...](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=166963)
+* [http://www.brickshelf.com/cgi-bin/g...](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=97405)
+* [http://www.brickshelf.com/cgi-bin/g...](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=45204)

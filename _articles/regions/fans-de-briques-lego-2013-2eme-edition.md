@@ -35,13 +35,14 @@ Après quelques mails et messages sur les différents forums LEGO, il est clair 
 Puis rapidement de nouvelles têtes font leur apparition et se montrent intéressées par l’aventure.
 
 La liste finale des exposants nous donne donc :  
-**–** BricTechnic : Rom104, Chris et Carl  
-**–** TechLUG : Khan, Techymind, MHB, Lastel et Mayou  
-**–** Bionifigs : Loysnuva, Skrall789 et Sonic  
-**–** Les Grands Z’enfants : Gwelego  
-**–** Brickpirate : Mickbatto  
-**–** FreeLUG : Loco16, Dark, City Curly 33, Lego Builder 33, BigLegowski, DGB, JyL et Damien  
-**–** "Sans étiquettes" : Legoboy et Darkheart3111
+
+* BricTechnic : Rom104, Chris et Carl
+* TechLUG : Khan, Techymind, MHB, Lastel et Mayou
+* Bionifigs : Loysnuva, Skrall789 et Sonic
+* Les Grands Z’enfants : Gwelego
+* Brickpirate : Mickbatto
+* FreeLUG : Loco16, Dark, City Curly 33, Lego Builder 33, BigLegowski, DGB, JyL et Damien
+* "Sans étiquettes" : Legoboy et Darkheart3111
 
 Comme l’an dernier, JouéClub viendra proposer un "LEGO store".
 

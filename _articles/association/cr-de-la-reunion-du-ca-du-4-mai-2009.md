@@ -17,34 +17,37 @@ CR de la réunion du CA du 4 mai 2009
 _Début de séance : 20h01_
 
 _Présents (8) :_  
-**–** Erik Amzallag  
-**–** Jean-Louis Bergamo  
-**–** Emmanuel Bonnard  
-**–** Pierrick Dauny  
-**–** Richard Lemeiter  
-**–** Marc Schickelé  
-**–** Jérôme Teissier  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Jean-Louis Bergamo
+* Emmanuel Bonnard
+* Pierrick Dauny
+* Richard Lemeiter
+* Marc Schickelé
+* Jérôme Teissier
+* Xavier Viallefont
 
 _Excusés (4) :_  
-**–** Gaël Frazier  
-**–** Pierre Charles  
-**–** Nicolas Huyard  
-**–** Didier Malon
+
+* Gaël Frazier
+* Pierre Charles
+* Nicolas Huyard
+* Didier Malon
 
 _Ordre du jour :_  
-**–** Points hors réunion  
-**–** Appel à volontaire pour Montluçon  
-**–** Point sur l’édition du calendrier des événements  
-**–** Point sur les pièces demandées par l’organisation de l’exposition de Miramas  
-**–** Point sur le projet d’animation LEGO sur Lille  
-**–** Point sur l’envoi des cartes de membres  
-**–** Achats groupés : point sur la situation actuelle  
-**–** Point sur le remboursement des frais pour le Salon du Cinéma  
-**–** Assurance - attestation  
-**–** Procédure pour la mise à jour des statuts / RI  
-**–** Choix d’un fournisseur pour les nappes  
-**–** Point sur l’organisation de la REF
+
+* Points hors réunion
+* Appel à volontaire pour Montluçon
+* Point sur l’édition du calendrier des événements
+* Point sur les pièces demandées par l’organisation de l’exposition de Miramas
+* Point sur le projet d’animation LEGO sur Lille
+* Point sur l’envoi des cartes de membres
+* Achats groupés : point sur la situation actuelle
+* Point sur le remboursement des frais pour le Salon du Cinéma
+* Assurance - attestation
+* Procédure pour la mise à jour des statuts / RI
+* Choix d’un fournisseur pour les nappes
+* Point sur l’organisation de la REF
 
 ## Points hors réunion
 
@@ -130,12 +133,13 @@ Richard a proposé la procédure suivante pour la tâche de mise à jour des sta
 Richard et Pierrick lancent début mai un appel à volontaires en demandant une lettre de motivation. Le CA sélectionne un ou deux adhérents motivés lors de la réunion du mois de juin.
 
 Le planning prévisionnel est le suivant :  
-**–** _juin :_ relecture individuelle des statuts et RI pour se faire chacun une liste des choses à rafraichir. Premiers échanges par mails ;  
-**–** _été :_ lors de la REF, recueil de quelques sentiments sur le sujet ;  
-**–** _rentrée 2009 :_ recueil d’idées de la part du CA, liste de questions à valider auprès du CA pour un sondage ciblé auprès des adhérents ;  
-**–** _octobre et novembre 2009 :_ écriture des nouveaux articles pour les soumettre au CA ;  
-**–** _décembre 2009 :_ premières validations au CA ;  
-**–** _janvier 2010 :_ validations (suite) et insertion de chaque nouveau article "validé" dans l’ordre du jour de l’Assemblée Générale pour les soumettre au vote.
+
+* _juin :_ relecture individuelle des statuts et RI pour se faire chacun une liste des choses à rafraichir. Premiers échanges par mails ;
+* _été :_ lors de la REF, recueil de quelques sentiments sur le sujet ;
+* _rentrée 2009 :_ recueil d’idées de la part du CA, liste de questions à valider auprès du CA pour un sondage ciblé auprès des adhérents ;
+* _octobre et novembre 2009 :_ écriture des nouveaux articles pour les soumettre au CA ;
+* _décembre 2009 :_ premières validations au CA ;
+* _janvier 2010 :_ validations (suite) et insertion de chaque nouveau article "validé" dans l’ordre du jour de l’Assemblée Générale pour les soumettre au vote.
 
 La procédure est approuvée à l’unanimité (8 voix pour).
 

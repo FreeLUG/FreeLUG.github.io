@@ -110,11 +110,12 @@ Bon il commence à se faire tard, il faut penser à manger. Et quel repas, ce n�
 Le lendemain matin après une nuit très courte au plus près de nos LEGO, finalisation du diorama et déjà les premiers visiteurs. Quel plaisir de voir les mines joyeuses de tous ces enfants petits et grands. Mais nous voilà déjà dimanche soir il faut penser à ranger, un au revoir qui traine un peu et puis il faut bien y aller à contre coeur, même si demain on travaille.
 
 En conclusion, je voudrais remercier :  
-**–** Jean-Marc pour nous avoir invités à cette manifestation en espérant que nous avons été à la hauteur de ses attentes ;  
-**–** Denis avec qui cela fut un plaisir d’échanger et de travailler pour faire cette présentation ;  
-**–** Daniela pour tout ce qu’elle a apporté. Je vous laisse imaginer toutes les retouches artistiques et de finition sans oublier quelques LEGO dont vous aurez tous noté la participation de la maison Haussmannienne ;  
-**–** Brigitte pour son soutien et sa contribution. Il faut dire que cela aide beaucoup d’avoir deux femmes dans la réalisation d’un diorama... Toujours de bons conseils ;  
-**–** enfin il faut remercier par une mention spéciale toutes les personnes qui ont participé de près ou de loin à cette présentation. Merci à Alain, Sylvain, Julie, Michael et Xavier.
+
+* Jean-Marc pour nous avoir invités à cette manifestation en espérant que nous avons été à la hauteur de ses attentes ;
+* Denis avec qui cela fut un plaisir d’échanger et de travailler pour faire cette présentation ;
+* Daniela pour tout ce qu’elle a apporté. Je vous laisse imaginer toutes les retouches artistiques et de finition sans oublier quelques LEGO dont vous aurez tous noté la participation de la maison Haussmannienne ;
+* Brigitte pour son soutien et sa contribution. Il faut dire que cela aide beaucoup d’avoir deux femmes dans la réalisation d’un diorama... Toujours de bons conseils ;
+* enfin il faut remercier par une mention spéciale toutes les personnes qui ont participé de près ou de loin à cette présentation. Merci à Alain, Sylvain, Julie, Michael et Xavier.
 
 Slt  
 _JCP_
@@ -235,9 +236,9 @@ _Dominick_
 
 ## Galeries photos
 
-**–** [Galerie de Brigitte](http://photos.freelug.org/main.php/v/EURY/EXPO/)  
-**–** [Galerie de Ghislain](/galeries/2081842f34bd961a0baaa1b0/)  
-**–** [Galerie de Daniela et Sylvain](/galeries/6f756d2cc54ba0dd494a5d03/)  
-**–** [Galerie de DenisL](/galeries/772c00842090ac6ec3888873/)  
-**–** [Galerie de Jean-Marc](/galeries/58601c4cf51557c07205a089/)  
-**–** [Topic sur Legopirate](http://www.legopirate.fr/forum/phpBB3/viewtopic.php?f=33&t=5025)
+* [Galerie de Brigitte](http://photos.freelug.org/main.php/v/EURY/EXPO/)
+* [Galerie de Ghislain](/galeries/2081842f34bd961a0baaa1b0/)
+* [Galerie de Daniela et Sylvain](/galeries/6f756d2cc54ba0dd494a5d03/)
+* [Galerie de DenisL](/galeries/772c00842090ac6ec3888873/)
+* [Galerie de Jean-Marc](/galeries/58601c4cf51557c07205a089/)
+* [Topic sur Legopirate](http://www.legopirate.fr/forum/phpBB3/viewtopic.php?f=33&t=5025)

@@ -23,22 +23,22 @@ source_url: "https://www.freelug.org/spip.php?article3291"
 
 ## Ordre du jour
 
-**–** votes sur validation d’expositions  
-**–** point sur les adhésions  
-**–** votes sur validation de remboursements et défraiements  
-**–** point FFMF  
-**–** point sur les budgets CORs  
-**–** points divers
+* votes sur validation d’expositions
+* point sur les adhésions
+* votes sur validation de remboursements et défraiements
+* point FFMF
+* point sur les budgets CORs
+* points divers
 
 ## Membres présents (7) :
 
-**–** Emmanuel Bonnard  
-**–** François Disdier  
-**–** Mickaël Delahaye  
-**–** Nicolas Charnay  
-**–** Nicolas Weeger  
-**–** Sébastien Hamon  
-**–** Stéphane Paradot
+* Emmanuel Bonnard
+* François Disdier
+* Mickaël Delahaye
+* Nicolas Charnay
+* Nicolas Weeger
+* Sébastien Hamon
+* Stéphane Paradot
 
 _Début de séance à 21h06_
 
@@ -77,9 +77,10 @@ Le conseil d’administration valide la proposition de Mickaël Delahaye pour l�
 Le conseil d’administration valide la diffusion du nouveau règlement des CORs, modifiés il y a peu.
 
 Les points suivants sont évoqués sans donner lieu à vote, et seront si besoin approfondis ultérieurement :  
-**–** Emmanuel Bonnard indique que LEGO renforce sa surveillance sur l’utilisation de ses marques déposées et autres éléments, comme visuels de figurines. Il convient donc d’être vigilants sur les affiches d’expositions auxquelles FreeLUG participe  
-**–** Création de flyers ; une première version a été proposée par Nicolas Weeger, d’autres seront proposées avec notamment le logo RLUG et en format A5 plutôt qu’A4  
-**–** Le rachat éventuel d’un stock de 7000 briques mosaïque, afin de constituer un stock en Île-de-France (proposition de Didier Malon)  
-**–** Un point sur la galerie FreeLUG et l’hébergement des fichiers
+
+* Emmanuel Bonnard indique que LEGO renforce sa surveillance sur l’utilisation de ses marques déposées et autres éléments, comme visuels de figurines. Il convient donc d’être vigilants sur les affiches d’expositions auxquelles FreeLUG participe
+* Création de flyers ; une première version a été proposée par Nicolas Weeger, d’autres seront proposées avec notamment le logo RLUG et en format A5 plutôt qu’A4
+* Le rachat éventuel d’un stock de 7000 briques mosaïque, afin de constituer un stock en Île-de-France (proposition de Didier Malon)
+* Un point sur la galerie FreeLUG et l’hébergement des fichiers
 
 _Fin de séance à 22h42_

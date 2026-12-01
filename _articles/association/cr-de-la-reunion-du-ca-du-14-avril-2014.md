@@ -17,30 +17,31 @@ CR de la réunion du CA du 14 Avril 2014
 _Début de séance : 20h40_
 
 _Présents (11) :_  
-**–** Erik Amzallag  
-**–** Pierre Charles  
-**–** Daniela Drost  
-**–** Sébastien Hamon  
-**–** Philippe Label  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Jean-Claude Petit  
-**–** Jérôme Teissier  
-**–** Xavier Viallefont  
-**–** Lucie Vigreux
+
+* Erik Amzallag
+* Pierre Charles
+* Daniela Drost
+* Sébastien Hamon
+* Philippe Label
+* Pierre Laurenge
+* Richard Lemeiter
+* Jean-Claude Petit
+* Jérôme Teissier
+* Xavier Viallefont
+* Lucie Vigreux
 
 _Ordre du jour :_
 
-**–** Expositions  
-**–** Goodies  
-**–** Point comptable  
-**–** Point Adhérent  
-**–** Commandes groupées
+* Expositions
+* Goodies
+* Point comptable
+* Point Adhérent
+* Commandes groupées
 
 -   Bulk
 -   Minifigs
 
-**–** Briqu’Expos et Briquconventions
+* Briqu’Expos et Briquconventions
 
 -   Villeurbanne
 -   Mulsanne
@@ -48,9 +49,9 @@ _Ordre du jour :_
 -   Veneux
 -   Autres
 
-**–** 2.0 et Facebook  
-**–** Question de Loys B. sur les barrières rubans pour les Briqu’Expos  
-**–** Date de la prochaine réunion du CA
+* 2.0 et Facebook
+* Question de Loys B. sur les barrières rubans pour les Briqu’Expos
+* Date de la prochaine réunion du CA
 
 ## Préambule
 

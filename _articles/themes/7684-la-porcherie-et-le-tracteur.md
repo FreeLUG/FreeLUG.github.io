@@ -13,10 +13,10 @@ source_url: "https://www.freelug.org/spip.php?article1098"
 
 Après la [ferme](/articles/lego-city-ferme-7634-7636-et-7637-partie-1-2/), la [moissonneuse](/articles/lego-city-ferme-7634-7636-et-7637-partie-2-2/), le [tracteur](/articles/lego-city-ferme-7634-7636-et-7637-partie-2-2/), le [van](/articles/revue-du-set-7635-le-transport-de-chevaux/), LEGO poursuit son exploration du monde rural en nous proposant ce set qui complète à merveille la ferme.
 
-**–** Référence : 7684  
-**–** Nom : La porcherie et le tracteur  
-**–** Nombre de pièces : 256  
-**–** Prix : [29,90€ sur le S@H](http://shop.lego.com/ByTheme/Product.aspx?p=7684&cn=553&d=9)
+* Référence : 7684
+* Nom : La porcherie et le tracteur
+* Nombre de pièces : 256
+* Prix : [29,90€ sur le S@H](http://shop.lego.com/ByTheme/Product.aspx?p=7684&cn=553&d=9)
 
 ![](/media/archive/2010/2f3d9751555652a6a07e7465.webp)
 

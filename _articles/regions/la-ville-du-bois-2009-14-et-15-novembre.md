@@ -20,8 +20,9 @@ FreeLUG disposera d’un stand de 160 m² avec, cette année, la particularité 
 Cette idée de faible luminosité a séduit les organisateurs qui envisagent de plonger l’ensemble de la manifestation dans une pénombre sereine et apaisante.
 
 Horaires d’ouverture au public :  
-**–** Samedi de 14h00 à 18h00  
-**–** Dimanche de 11h00 à 17h00
+
+* Samedi de 14h00 à 18h00
+* Dimanche de 11h00 à 17h00
 
 Entrée gratuite.
 

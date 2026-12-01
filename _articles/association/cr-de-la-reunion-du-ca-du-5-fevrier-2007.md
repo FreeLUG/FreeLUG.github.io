@@ -13,30 +13,34 @@ source_url: "https://www.freelug.org/spip.php?article576"
 CR de la réunion du CA du 5 février 2007
 
 _Ordre du jour_  
-**–** Préparation AG  
-**–** Demande d’accord de participation à une exposition multithèmes 11 & 12 novembre 2007 à Saint Rambert (Drôme)  
-**–** Demande d’accord de participation à l’exposition de Plobsheim les 31 mars et 1 avril 2007  
-**–** Demande d’accord de participation au Salon des passionnés de La-Ville-du-Bois 2007 les 17 et 18 Novembre  
-**–** Point sur le MAE  
-**–** Point sur le Mondial du Modélisme
+
+* Préparation AG
+* Demande d’accord de participation à une exposition multithèmes 11 & 12 novembre 2007 à Saint Rambert (Drôme)
+* Demande d’accord de participation à l’exposition de Plobsheim les 31 mars et 1 avril 2007
+* Demande d’accord de participation au Salon des passionnés de La-Ville-du-Bois 2007 les 17 et 18 Novembre
+* Point sur le MAE
+* Point sur le Mondial du Modélisme
 
 _Présents (9) :_  
-**–** Erik Amzallag  
-**–** Jean-Louis Bergamo  
-**–** Emmanuel Bonnard  
-**–** Pascal Bréard  
-**–** Pascal Brugier  
-**–** Nicolas Huyard  
-**–** Philippe Label  
-**–** Eric Létang  
-**–** Marc Schickelé
+
+* Erik Amzallag
+* Jean-Louis Bergamo
+* Emmanuel Bonnard
+* Pascal Bréard
+* Pascal Brugier
+* Nicolas Huyard
+* Philippe Label
+* Eric Létang
+* Marc Schickelé
 
 _Excusés (2) :_  
-**–** Didier Malon  
-**–** Yann Laurent
+
+* Didier Malon
+* Yann Laurent
 
 _Absent (1) :_  
-**–** Gaël Frazier
+
+* Gaël Frazier
 
 _Début de séance : 20h08_
 

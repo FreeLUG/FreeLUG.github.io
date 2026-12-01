@@ -56,6 +56,6 @@ Ci-après, la liste des 61 pièces qui permettent de construire ce modèle de 22
 
 [![](/media/archive/2018/0a5368ec85739af2ee8517ae.png)](/media/archive/2018/original-d915a2f4487e886864c1542f.png)
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/harleyquinn2.pdf "PDF - 2.8 Mio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/61fa41226bbe69ad81366fe2.pdf "PDF - 2.8 Mio")
 
 **Notice de Harley Quinn**

@@ -64,14 +64,14 @@ Je fus aussi tres agréablement étonné par l’accueil des organisateurs et de
 
 Un dernier petit mot sur les modèles qui m’ont le plus impressionné :
 
-**–** **L’usine de fabrication de voiture** : cette chaine de montage assemble **VRAIMENT** une voiture en briques LEGO. Tout n’est pas encore au point, mais ce qui est fait est deja impressionnant.
+* **L’usine de fabrication de voiture** : cette chaine de montage assemble **VRAIMENT** une voiture en briques LEGO. Tout n’est pas encore au point, mais ce qui est fait est deja impressionnant.
 
 ![](/media/archive/2003/4b1a1d8032a8bd180f2befce.webp)
 
 **Une usine de montage de voiture.**
 
   
-**–** un **robot octopode** : il est tout simplement magnifique (d’un point de vue technic). Il est de plus animé uniquement par un automate et non pas un une brique programmable RCX. Ceci rajoute encore au merite du constructeur.
+* un **robot octopode** : il est tout simplement magnifique (d’un point de vue technic). Il est de plus animé uniquement par un automate et non pas un une brique programmable RCX. Ceci rajoute encore au merite du constructeur.
 
 ![](/media/archive/2003/53d8c64e5a55f78d88b2cf80.jpg)
 
@@ -95,22 +95,24 @@ Expérience à renouveler l’année prochaine, si cela est possible.
 Ma première chose dite en arrivant sur place : "Il y a des briques LEGO® partout !!!" Je sautillais dans tous les sens :-) Il faut dire qu’après un périple de 8 heures assis devant le volant, voir toutes ses briques multicolores était enthousiasment ! Après un rapide tour des halls pour voir ce qu’il y avait et pour trouver notre stand, on s’est lançé dans l’installation (jusqu’à 22h...). Et dès vendredi, que du monde ! Heureusement, en tant qu’exposant, on avait accès aux MOCs et avant l’ouverture :-)
 
 Les moments forts :  
-**–** le record du monde pour la construction de l’ISD :-) 1 heure 13 minutes et 35 secondes de construction intensive
+
+* le record du monde pour la construction de l’ISD :-) 1 heure 13 minutes et 35 secondes de construction intensive
 
 [![](/media/archive/2003/4039cfa0afbb9fa68d833d5b.webp)](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=60720)
 
 **L’equipe des winners :-)**
 
-**–** la rencontre d’AFOLs venus du monde entier dont les noms sont célèbres  
-**–** la rencontre avec un frenchie venu tout droit de Paris pour nous voir !!  
-**–** l’ouverture de l’Intertoys  
-**–** les longues veillées le soir transformées en sorting-parties :-)
+* la rencontre d’AFOLs venus du monde entier dont les noms sont célèbres
+* la rencontre avec un frenchie venu tout droit de Paris pour nous voir !!
+* l’ouverture de l’Intertoys
+* les longues veillées le soir transformées en sorting-parties :-)
 
 Ce qui est à retenir :  
-**–** c’est fatiguant :-)  
-**–** ça fait mal aux doigts de fouiller dans des caisses de briques et de démonter des plaques 48x48 recouvertes de briques  
-**–** que du bonheur pendant ces jours (pour nos yeux et voir ceux des enfants et des parents - émmerveillés devant les MOCs)  
-**–** être mieux organisés pour faire encore mieux (je pense que nous avons appris beaucoup de choses)
+
+* c’est fatiguant :-)
+* ça fait mal aux doigts de fouiller dans des caisses de briques et de démonter des plaques 48x48 recouvertes de briques
+* que du bonheur pendant ces jours (pour nos yeux et voir ceux des enfants et des parents - émmerveillés devant les MOCs)
+* être mieux organisés pour faire encore mieux (je pense que nous avons appris beaucoup de choses)
 
 **Harald**
 
@@ -154,9 +156,10 @@ Pour sûr je l’ai attendu ce LEGOWORLD. Je me rappelle de la présentation que
 Ensuite ça a été les grands échanges de mails avec les organisateurs pour peaufiner notre participation et puis l’arrivée en convoi avec Jérôme, Erik et Jean-Louis et nos premiers regards dans cette immense halle...
 
 Tout le monde a été impressionné par la taille de l’évènement, alors pour le décrire un peu plus en détails, prenez par exemple une salle de concert type Zénith, vous en mettez 3 comme ça cote à cote.  
-**–** Dans la première vous laissez la société LEGO faire sa présentation avec ses sculptures, son gros camion jaune et ses animations et attractions en provenance directe des LEGOLAND®.  
-**–** Dans la seconde, vous regroupez une soixantaine de fanas de briques venant des quatres coins de la planète !  
-**–** Dans la dernière, vous installez une scène de spectacle pour faire défiller les vedettes de la Star’ac locale...
+
+* Dans la première vous laissez la société LEGO faire sa présentation avec ses sculptures, son gros camion jaune et ses animations et attractions en provenance directe des LEGOLAND®.
+* Dans la seconde, vous regroupez une soixantaine de fanas de briques venant des quatres coins de la planète !
+* Dans la dernière, vous installez une scène de spectacle pour faire défiller les vedettes de la Star’ac locale...
 
 Le décors est donc planté.
 
@@ -203,8 +206,8 @@ Bien sur je ne pourrais pas finir sans faire un gros bisous de remerciement à m
 
 ## Liens
 
-**–** [Les photos de Jac](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=61247)  
-**–** [Les photos de JLB](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=60682)  
-**–** [Les photos de YL32](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=60468)  
-**–** [Les photos de Dicky](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=60719)  
-**–** [Les photos de qdm](http://perso.wanadoo.fr/qdm-clindoeil/Legoworld.html)
+* [Les photos de Jac](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=61247)
+* [Les photos de JLB](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=60682)
+* [Les photos de YL32](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=60468)
+* [Les photos de Dicky](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=60719)
+* [Les photos de qdm](http://perso.wanadoo.fr/qdm-clindoeil/Legoworld.html)

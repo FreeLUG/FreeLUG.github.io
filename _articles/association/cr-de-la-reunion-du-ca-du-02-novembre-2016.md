@@ -17,32 +17,34 @@ CR de la réunion du CA du 02 novembre 2016
 _Début de séance : 20h39_
 
 _Présents (9) :_  
-**–** Erik Amzallag  
-**–** Pierre Charles  
-**–** Antoine Clément-Larosière  
-**–** Arnaud Gindre  
-**–** Daniela Drost  
-**–** Sébastien Hamon  
-**–** Philippe Label  
-**–** Pierre Laurenge  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Pierre Charles
+* Antoine Clément-Larosière
+* Arnaud Gindre
+* Daniela Drost
+* Sébastien Hamon
+* Philippe Label
+* Pierre Laurenge
+* Xavier Viallefont
 
 _Excusés (3) :_  
-**–** Richard Lemeiter  
-**–** Jérôme Teissier  
-**–** Yannick Vignat
+
+* Richard Lemeiter
+* Jérôme Teissier
+* Yannick Vignat
 
 _Absents (0) :_
 
 _Ordre du jour :_
 
-**–** Expositions validées  
-**–** Point Briqu’Events  
-**–** Point Minifig  
-**–** Point Bulk  
-**–** Point adhérent  
-**–** Préparation AG  
-**–** REF 2017
+* Expositions validées
+* Point Briqu’Events
+* Point Minifig
+* Point Bulk
+* Point adhérent
+* Préparation AG
+* REF 2017
 
 ## Expositions validées
 
@@ -54,19 +56,19 @@ L’association FreeLUG a été invitée à participer à une Exposition de mode
 
 ## Point Briqu’Event
 
-**–** Briqu’Expo Lomme
+* Briqu’Expo Lomme
 
 En l’absence de Richard, Erik nous fait part de ses premiers retours. Tout s’est bien passé, l’ambiance générale était bonne. Les visiteurs et les exposants étaient ravis. Nous laisserons le soin à Richard une prochaine fois de nous faire le bilan.
 
-**–** Briqu’Expo Veneux
+* Briqu’Expo Veneux
 
 Daniela a envoyé le bilan aux trésoriers et attend leur retour pour savoir s’il manque ou pas des informations.
 
-**–** Briqu’Convention Villeurbanne
+* Briqu’Convention Villeurbanne
 
 Pierre L nous informe qu’il vient de rentrer en contact avec le nouvel étudiant qui prend en charge la co-organisation. Une réunion de rencontre va prochainement être planifiée.
 
-**–** Briqu’Expo Lyon
+* Briqu’Expo Lyon
 
 Antoine nous a fait parvenir un mail explicatif avant la réunion. Le budget semble très serré et nous proposons à Antoine d’enlever des éléments qui ne nous semblent pas utile. Antoine nous demande toutefois de valider ou non la poursuite de l’exposition. Nous validons à la majorité.
 

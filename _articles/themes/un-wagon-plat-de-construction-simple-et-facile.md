@@ -63,13 +63,13 @@ Tile 2x2 décoré "Clap Cinéma" noir
 
 Elles sont au nombre de deux pour chaque notice.
 
-[![](/media/archive/2009/55c851120a86d6fc73307a08.gif)](https://www.freelug.org/IMG/pdf/Wagon_plat_version1.pdf "PDF - 2.1 Mio")
+[![](/media/archive/2009/55c851120a86d6fc73307a08.gif)](/media/archive/documents/ff3b6945038b4ee4a18191b6.pdf "PDF - 2.1 Mio")
 
 **Wagon plat version 1**
 
 Notice du wagon plat
 
-[![](/media/archive/2009/55c851120a86d6fc73307a08.gif)](https://www.freelug.org/IMG/pdf/Wagon_plat_version2.pdf "PDF - 2.2 Mio")
+[![](/media/archive/2009/55c851120a86d6fc73307a08.gif)](/media/archive/documents/57af91718321e68e21669460.pdf "PDF - 2.2 Mio")
 
 **Wagon plat version 2**
 
@@ -93,7 +93,7 @@ Et même plus ! Sur la même base je vous propose une notice bonus :
 
 Wagon tombereau sur la base d’un wagon plat, il est légérement différent de la notice
 
-[![](/media/archive/2009/55c851120a86d6fc73307a08.gif)](https://www.freelug.org/IMG/pdf/Wagon_tomberau.pdf "PDF - 2 Mio")
+[![](/media/archive/2009/55c851120a86d6fc73307a08.gif)](/media/archive/documents/b418fae38297919b256ec0f3.pdf "PDF - 2 Mio")
 
 **Wagon tombereau version 3**
 

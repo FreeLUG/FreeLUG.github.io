@@ -27,16 +27,18 @@ Au sous-sol, une grande cuisine et une pièce de 30 m2 permettra aux organisateu
 Le programme :
 
 Samedi :  
-**–** 8 h à 13 h : installation  
-**–** 13 h à 18 h : Exposition ouverte au public  
-**–** 19 h : Repas pris en commun (organisateurs et exposants)
+
+* 8 h à 13 h : installation
+* 13 h à 18 h : Exposition ouverte au public
+* 19 h : Repas pris en commun (organisateurs et exposants)
 
 Dimanche :  
-**–** 9 h à 17 h : Exposition ouverte au public
+
+* 9 h à 17 h : Exposition ouverte au public
 
 Pour tous les détails (personnes à contacter), inscriptions, etc., veuillez télécharger la documentation complète :
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Fana_Briques_2007.pdf "PDF - 77.2 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/a997ce2e007ab2c091c57ec0.pdf "PDF - 77.2 kio")
 
 **Bulletin d’inscription (78ko)**
 

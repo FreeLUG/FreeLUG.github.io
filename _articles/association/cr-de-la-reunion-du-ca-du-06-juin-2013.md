@@ -17,39 +17,42 @@ CR de la réunion du CA du 06 Juin 2013
 _Début de séance : 20h40_
 
 _Présents (10) :_  
-**–** Erik Amzallag  
-**–** Pierre Charles  
-**–** Sébastien Hamon  
-**–** Daniela Drost  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Jérémy Roblin  
-**–** Jérôme Teissier  
-**–** Philippe Label  
-**–** Jean-Claude Petit
+
+* Erik Amzallag
+* Pierre Charles
+* Sébastien Hamon
+* Daniela Drost
+* Pierre Laurenge
+* Richard Lemeiter
+* Jérémy Roblin
+* Jérôme Teissier
+* Philippe Label
+* Jean-Claude Petit
 
 _Excusés (1) :_  
-**–** Xavier Viallefont
+
+* Xavier Viallefont
 
 _Absents (1) :_  
-**–** Emmanuel Bonnard
+
+* Emmanuel Bonnard
 
 _Ordre du jour :_
 
-**–** Expositions  
-**–** Participation à l’exposition de Festibriques de Villebon.  
-**–** Dédommagement exceptionnel pour le transport des vitrines à Geekopolis.  
-**–** Japan’Expo.  
-**–** BRIQU’Expos.  
-**–** Gestion du matériel.  
-**–** Facture menuiserie envoyée à Richard, à rembourser.  
-**–** Commandes groupées.  
-**–** FreeLUG "10 ans".  
-**–** Proposition d’un groupe de travail sur outils internet.  
-**–** Assurance : Groupe de travail.  
-**–** Animations : Groupe de travail.  
-**–** Comptabilité.  
-**–** Date de la prochaine réunion du CA.
+* Expositions
+* Participation à l’exposition de Festibriques de Villebon.
+* Dédommagement exceptionnel pour le transport des vitrines à Geekopolis.
+* Japan’Expo.
+* BRIQU’Expos.
+* Gestion du matériel.
+* Facture menuiserie envoyée à Richard, à rembourser.
+* Commandes groupées.
+* FreeLUG "10 ans".
+* Proposition d’un groupe de travail sur outils internet.
+* Assurance : Groupe de travail.
+* Animations : Groupe de travail.
+* Comptabilité.
+* Date de la prochaine réunion du CA.
 
 ## Expositions
 

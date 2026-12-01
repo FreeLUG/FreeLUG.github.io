@@ -21,7 +21,7 @@ Et donc, avec l’accord de Didier que je remercie, voici cette notice en exclus
 
 Je pense qu’il y a matière à l’améliorer. Qui sera le premier ?
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/BB7500_notice_all-a.pdf "PDF - 1.5 Mio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/84ec104a8852188628569448.pdf "PDF - 1.5 Mio")
 
 **Notice BB67508**
 

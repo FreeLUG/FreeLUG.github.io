@@ -17,31 +17,34 @@ CR de la réunion du CA du 06 novembre 2019
 _Début de séance : 20h45_
 
 Présents (7) :  
-**–** Erik Amzallag  
-**–** Lydie Lepetit  
-**–** Xavier Claudel  
-**–** Pierrick Francou  
-**–** Philippe Label  
-**–** Pierre Laurenge  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Lydie Lepetit
+* Xavier Claudel
+* Pierrick Francou
+* Philippe Label
+* Pierre Laurenge
+* Xavier Viallefont
 
 Excusés (5) :  
-**–** Pierre Charles  
-**–** Sébastien Hamon  
-**–** Richard Lemeiter  
-**–** Jérôme Teissier  
-**–** Philippe Zytka
+
+* Pierre Charles
+* Sébastien Hamon
+* Richard Lemeiter
+* Jérôme Teissier
+* Philippe Zytka
 
 _Ordre du jour :_  
-**–** Expositions,  
-**–** Point Briqu’Events,  
-**–** Point site internet,  
-**–** Point goodies,  
-**–** Point vêtements,  
-**–** Préparation AG et réunion live,  
-**–** Point réseaux sociaux,  
-**–** Point compta,  
-**–** Point adhérents
+
+* Expositions,
+* Point Briqu’Events,
+* Point site internet,
+* Point goodies,
+* Point vêtements,
+* Préparation AG et réunion live,
+* Point réseaux sociaux,
+* Point compta,
+* Point adhérents
 
 ## Expositions
 
@@ -59,10 +62,10 @@ La Fédération Française de Modélisme Ferroviaire nous a invités à particip
 
 ## Point Briqu’Events
 
-**–** Briqu’Expo Veneux : Daniela va remettre sous peu le bilan provisoire de l’exposition, en effet, une facture se fait attendre.  
-**–** Briqu’Expo Wavrin : L’exposition se présente sous les meilleures auspices. L’organisation est prête à recevoir les exposants dès ce vendredi. La mise en place du Dôme des Invalides n’a malheureusement pas pu aboutir pour des questions logistiques.  
-**–** Briqu’Convention Villeurbanne : Le bilan est entre les mains des trésoriers.  
-**–** Briqu’Events 2020 : Quelques propositions pointent leur bout de nez. Le CA attend des précisions pour s’engager plus en avant.
+* Briqu’Expo Veneux : Daniela va remettre sous peu le bilan provisoire de l’exposition, en effet, une facture se fait attendre.
+* Briqu’Expo Wavrin : L’exposition se présente sous les meilleures auspices. L’organisation est prête à recevoir les exposants dès ce vendredi. La mise en place du Dôme des Invalides n’a malheureusement pas pu aboutir pour des questions logistiques.
+* Briqu’Convention Villeurbanne : Le bilan est entre les mains des trésoriers.
+* Briqu’Events 2020 : Quelques propositions pointent leur bout de nez. Le CA attend des précisions pour s’engager plus en avant.
 
 ## Point site internet FreeLUG.org
 

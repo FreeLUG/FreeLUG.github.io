@@ -31,9 +31,9 @@ L’association FreeLUG participe à l’évènement. Elle sera représentée pa
 
 **Quelques liens**
 
-**–** [Le site de l’exposition](http://fanabriques.freelug.org/)  
-**–** [L’article de l’édition 2009](/articles/fanabriques-2009-dunk-reussi/)  
-**–** [Le site de l’association Fanabriques](http://fanabriques.free.fr/)
+* [Le site de l’exposition](http://fanabriques.freelug.org/)
+* [L’article de l’édition 2009](/articles/fanabriques-2009-dunk-reussi/)
+* [Le site de l’association Fanabriques](http://fanabriques.free.fr/)
 
 ## Informations pour les exposants
 
@@ -46,8 +46,10 @@ Côté restauration, tous les repas sont offerts hormis le repas du samedi soir 
 ## Informations pour les membres de FreeLUG
 
 En plus de s’inscrire sur le site de Fanabriques, il faut aussi s’inscrire :  
-**–** sur la [page wiki dédiée](http://wiki.ipsyn.net/tiki-index.php?page=FANABRIQUES+2010)  
-**–** à la [liste de discussion associée](http://lists.freelug.org/cgi-bin/mailman/listinfo/freelug-fanabriques)  
+
+* sur la [page wiki dédiée](http://wiki.ipsyn.net/tiki-index.php?page=FANABRIQUES+2010)
+* à la [liste de discussion associée](http://lists.freelug.org/cgi-bin/mailman/listinfo/freelug-fanabriques)
+
 afin de s’organiser entre nous.
 
 L’objectif est de présenter un grand stand FreeLUG unique pour tous les participants, pour soulager l’organisation côté Fanabriques afin qu’elle n’aie pas à gérer une multitude de petits stands.

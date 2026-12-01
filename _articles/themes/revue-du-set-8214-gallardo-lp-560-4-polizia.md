@@ -26,8 +26,9 @@ Euh sinon en France finalement pour remplacer les Subaru Impreza WRX nous allons
 
 Alors pourquoi TLC a choisi ce modèle ?  
 Loin de moi l’idée de penser à leur place mais personnellement j’y vois deux raisons :  
-**–** tout d’abord c’est un véhicule actuellement en cours d’utilisation dans plusieurs pays, donc il bénéficie d’une publicité indirecte.  
-**–** ensuite la base existe déjà : le set 8169. Du coup TLC limite les coûts et la durée du développement d’un modèle 100% nouveau, et donc augmente sa marge puisque le set n’est pas vendu à un prix particulièrement discount.
+
+* tout d’abord c’est un véhicule actuellement en cours d’utilisation dans plusieurs pays, donc il bénéficie d’une publicité indirecte.
+* ensuite la base existe déjà : le set 8169. Du coup TLC limite les coûts et la durée du développement d’un modèle 100% nouveau, et donc augmente sa marge puisque le set n’est pas vendu à un prix particulièrement discount.
 
 Il faut donc que je fasse une petite précision avant de commencer la revue de ce set.  
 Bin oui, parce que j’entends déjà les commentaires de ceux qui auraient commencé à lire cet article : _"Tu es bien gentil mon petit Raoulz, mais [la description de la Lamborghini LP 560-4 elle existe déjà, depuis 1 an et demi, grâce à l’article que lui a consacré JAC](/articles/lamborghini-gallardo-lp560-4-8169/) en septembre 2009. Donc à moins que tu fasses 3 pages sur la différence entre le jaune et le bleu, est-ce vraiment la peine de nous pondre un article la dessus ? Sachant que tu vas forcément redire ce qui a été décrit dans l’article de JAC ?"_
@@ -46,13 +47,14 @@ Lamborghini a été un précurseur dans la conception de GT à moteur central, a
 Bon allez hop cette fois c’est parti pour de bon (enfin).
 
 Pour commencer la fiche signalétique :  
-**–** référence du set : 8214  
-**–** nom : GALLARDO LP 560-4 POLIZIA  
-**–** année : 2010  
-**–** nombre de pièces : 801  
-**–** prix (s@h) : 69,90 €  
-**–** âge : 9+  
-**–** gamme : RACERS
+
+* référence du set : 8214
+* nom : GALLARDO LP 560-4 POLIZIA
+* année : 2010
+* nombre de pièces : 801
+* prix (s@h) : 69,90 €
+* âge : 9+
+* gamme : RACERS
 
 Description de la boîte
 
@@ -81,8 +83,10 @@ Les notices, la planche d’autocollants et les sachets
 Il n’y a pas deux versions possibles de la Gallardo 560-4 Polizia comme pour le set 8169.  
 Dans le cas présent seul le coupé peut-être construit.  
 Au fait une des premières différences entre les deux set c’est quand même le nombre de pièces :  
-**–** 742 pour le 8169  
-**–** 801 pour le 8214  
+
+* 742 pour le 8169
+* 801 pour le 8214
+
 Et oui alors qu’on ne peut construire qu’un seul modèle les pièces sont plus nombreuses. Vous comprendrez pourquoi tout au long de cet article, mais c’est notamment du à la transformation "Police" de la Gallardo.
 
 Un petit mot sur les autocollants. Évidemment vous pouvez ne pas les coller mais le réalisme du modèle en prend un coup. Et un véhicule de police où il n’y a pas marqué police dessus franchement ça ne ressemble à rien.  

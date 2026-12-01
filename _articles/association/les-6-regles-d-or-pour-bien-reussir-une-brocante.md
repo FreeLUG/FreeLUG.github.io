@@ -18,10 +18,10 @@ C’est pourquoi je m’en vais vous énoncer ici les 6 règles d’or que toute
 **Première règle : un objectif clair.**  
 Avant toute brocante, il convient de bien fixer son objectif : la quête de lego®. Pour ne pas l’oublier, vous pouvez vous répéter ce mantra connu depuis des siècles et annoné par les hommes les plus prestigieux et brillants qu’ait porté notre terre :
 
-**–**  Je vis pour les lego®  
-**–**  J’aime les lego®  
-**–**  Je veux des lego®  
-**–**  Je n’en serai que plus heureux.
+* Je vis pour les lego®
+* J’aime les lego®
+* Je veux des lego®
+* Je n’en serai que plus heureux.
 
 A partir de cet axiome, la brocante semble abordable par tous en raison de la simplicité de l’objectif. Mais attention malheureux, il ne faut pas se fier à l’apparente facilité de l’épreuve, car vous risquez de vous retrouver très vite dépassé. C’est pour cette raison qu’il faut ensuite appliquer la deuxième règle fondamentale...
 
@@ -29,9 +29,9 @@ A partir de cet axiome, la brocante semble abordable par tous en raison de la si
 A en croire les médias, la brocante est devenue l’un des loisirs préférés des Français, entre la messe du dimanche et les repas de famille. Ainsi, les Français, baguenaudant à travers les petits villages de France et de Navarre, découvriraient des merveilles insoupçonnées en chinant au petit bonheur la chance. Mais pour un freelugien digne de ce nom, il faut préparer son terrain de chasse, tel le lion dans la savane. C’est pourquoi, furent inventés « pique-livres » pour la région de Bretagne, « le petit livre des brocanteurs » et d’autres dérivés pour les régions de France, petits ouvrages recensant l’ensemble des brocantes et vide-greniers se déroulant sur le territoire convoité. Un simple esprit pensera à chercher les manifestations les plus proches de son domicile, alors qu’un esprit plus averti aura à cœur de pousser plus en avant sa réflexion et prendra le temps de décrypter les informations de l’ouvrage, tel James Bond qui, rappelons le, doit sa réussite uniquement à sa capacité de réfléchir et de ne pas se précipiter face aux évènements.  
 Pour une meilleure compréhension de cette règle, voici quelques indices évidents :
 
-**–**  Brocante » traduire « sans intérêt car consacré aux professionnels ».  
-**–**  « Vide-greniers » traduire « pas mal ». Il faut alors regarder le nombre d’exposants. C’est comme la mousse dans le bain, plus y’en a, meilleur c’est.  
-**–**  « Vide-greniers pour enfants » traduire « jackpot, à ne surtout pas laisser passer ».
+* Brocante » traduire « sans intérêt car consacré aux professionnels ».
+* « Vide-greniers » traduire « pas mal ». Il faut alors regarder le nombre d’exposants. C’est comme la mousse dans le bain, plus y’en a, meilleur c’est.
+* « Vide-greniers pour enfants » traduire « jackpot, à ne surtout pas laisser passer ».
 
 Bref, à travers ces trois exemples, vous pouvez constater que l’on peut au préalable déterminer son planning brocantesque. Néanmoins, après avoir bien balisé le terrain, il ne faut surtout pas négliger la troisième règle, sans laquelle un échec est plus que probable.
 
@@ -44,11 +44,11 @@ Une fois sur les lieux, il ne faut surtout pas oublier que ...
 Cette règle, au même titre que la précédente, pèse énormément dans la balance pour réussir une bonne brocante. En effet, celui qui va se disperser et courir en tout sens est très handicapé par rapport au freelugien qui gardera la tête froide (ne rigolez pas, ça arrive parfois) et qui organisera son chemin.  
 Ainsi, plusieurs techniques peuvent se présenter, et chacun doit appliquer celle qui lui correspond le mieux.
 
-**–**  Vous pouvez monter sur une table avec un bon mégaphone et haranguer l’assistance pour savoir qui possède des lego® à vendre. Cette technique fait certes gagner du temps, mais comme elle s’avère encore un peu trop novatrice pour le monde des brocanteurs, vous risquez de vous les mettre à dos (surtout si vous leur hurlez dans les oreilles aux aurores) et de passer à côté de belles occasions.
+* Vous pouvez monter sur une table avec un bon mégaphone et haranguer l’assistance pour savoir qui possède des lego® à vendre. Cette technique fait certes gagner du temps, mais comme elle s’avère encore un peu trop novatrice pour le monde des brocanteurs, vous risquez de vous les mettre à dos (surtout si vous leur hurlez dans les oreilles aux aurores) et de passer à côté de belles occasions.
 
-**–**  Vous pouvez aussi choisir de faire un premier tour (la vitesse du petit trot est conseillée) pour rafler les briques évidentes, puis un deuxième tour plus approfondi pour détecter les briques cachées. C’est à cet instant que les talents de chercheurs d’œufs de pâques seront les plus à même de s’exprimer.
+* Vous pouvez aussi choisir de faire un premier tour (la vitesse du petit trot est conseillée) pour rafler les briques évidentes, puis un deuxième tour plus approfondi pour détecter les briques cachées. C’est à cet instant que les talents de chercheurs d’œufs de pâques seront les plus à même de s’exprimer.
 
-**–**  Une autre technique consiste à agir en tandem avec votre douce moitié. Le tout est de bien la breaffer à l’avance sur l’objet de la quête. Chacun va prendre la brocante dans un sens et vous pourrez ainsi effectuer un double ratissage des lieux. J’insiste bien sur le fait de répéter avant le départ, que l’on ne recherche « que » des briques, car la dispersion guette. Si votre chère et tendre vous rejoint toute excitée d’avoir trouvée un modèle de passoire datant de sa prime jeunesse, et que vous lui claquez dans les dents que vous n’en avez rien à faire et qu’elle vient de louper 25 mètres d’examen de briques potentielles pour un vulgaire bout de ferraille, vous risquez de perdre un allié précieux. Pensez donc au mantra et ayez de l’indulgence pour ces pauvres êtres pour qui l’évidence de la quête n’est pas toujours si nette.
+* Une autre technique consiste à agir en tandem avec votre douce moitié. Le tout est de bien la breaffer à l’avance sur l’objet de la quête. Chacun va prendre la brocante dans un sens et vous pourrez ainsi effectuer un double ratissage des lieux. J’insiste bien sur le fait de répéter avant le départ, que l’on ne recherche « que » des briques, car la dispersion guette. Si votre chère et tendre vous rejoint toute excitée d’avoir trouvée un modèle de passoire datant de sa prime jeunesse, et que vous lui claquez dans les dents que vous n’en avez rien à faire et qu’elle vient de louper 25 mètres d’examen de briques potentielles pour un vulgaire bout de ferraille, vous risquez de perdre un allié précieux. Pensez donc au mantra et ayez de l’indulgence pour ces pauvres êtres pour qui l’évidence de la quête n’est pas toujours si nette.
 
 **Cinquième règle : avoir toujours de la monnaie**  
 Cette règle mérite d’être énoncée, même si elle semble une évidence pour certains. En effet, la monnaie est primordiale dans ce genre d’opération, car lorsque la brique magique est découverte, il est INTERDIT de s’en emparer et de fuir avec. Il faut payer et comme le cash est la seule monnaie autorisée il faut s’en pourvoir à l’avance, en quantité suffisante. De plus, ne soyez pas trop ambitieux et n’arrivez pas avec votre billet de 50 euros en pensant tomber sur l’affaire du siècle : votre poids en lego® pour seulement 50 euros. Laissez tomber l’utopisme, car vous risquez de vous retrouver à manger une saucisse-frites à 9 heures du matin, pour casser votre billet et régler les 2 euros de votre acquisition. Et même s’il n’y a pas d’heure pour la saucisse-frites, ce ne serait pas vous rendre service que de continuer à ce régime tous les dimanches.

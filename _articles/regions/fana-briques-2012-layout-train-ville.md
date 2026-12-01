@@ -171,7 +171,7 @@ _Denis_
 
 ## Galeries photos
 
-**–** [Photo de Pascal](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=507529)  
-**–** [Photo de Séverine](/galeries/ac027c2389cf2d6037b0da23/)  
-**–** [Photos de Sylca](/galeries/fdb317a953fdd846c4fa07d0/)  
-**–** [Photos d’Erik](/galeries/29f41d66143a8e00879f698c/)
+* [Photo de Pascal](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=507529)
+* [Photo de Séverine](/galeries/ac027c2389cf2d6037b0da23/)
+* [Photos de Sylca](/galeries/fdb317a953fdd846c4fa07d0/)
+* [Photos d’Erik](/galeries/29f41d66143a8e00879f698c/)

@@ -50,7 +50,7 @@ Ces tables sont légères, peu encombrantes et un astucieux assemblage permet un
 
 En voici la notice dont la consultation vous donnera tous les détails :
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Notice_table_07-07.pdf "PDF - 847.5 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/7274ed97dfed51675cd08cd1.pdf "PDF - 847.5 kio")
 
 **Notice table DELA02**
 

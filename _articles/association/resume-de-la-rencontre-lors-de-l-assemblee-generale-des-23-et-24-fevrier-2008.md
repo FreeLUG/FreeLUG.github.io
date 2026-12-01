@@ -117,11 +117,12 @@ Merci à tous pour ce week-end et rendez-vous en juin pour Fana’briques !
 ![](/media/archive/2008/308ee2bdf185829da5baabf0.webp)
 
 Galerie de photos :  
-**–** [FreeLUG](http://photos.freelug.org/main.php/v/FreeLUG/Evennements/AG_2008/)  
-**–** [Photos de LeGnome](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=304020)  
-**–** [Photos de Daniela et Sylvain](http://gallery2.freelug.org/main.php/v/Daniela+et+Sylv1/2008-AG/)  
-**–** [Photos de Gilles](http://gallery2.freelug.org/main.php/v/gmifr/AG+2008/)  
-**–** [Photos de Richard L.](/galeries/4842fa7e9da6d65ee9630a44/)  
-**–** [Photos de Phil-C](/galeries/393d9400b4f59987ac67f056/)  
-**–** [Photos de Sebastien](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=305013)  
-**–** [Photos de Pierrick](http://gallery2.freelug.org/main.php/v/-PZ/AG+2008/)
+
+* [FreeLUG](http://photos.freelug.org/main.php/v/FreeLUG/Evennements/AG_2008/)
+* [Photos de LeGnome](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=304020)
+* [Photos de Daniela et Sylvain](http://gallery2.freelug.org/main.php/v/Daniela+et+Sylv1/2008-AG/)
+* [Photos de Gilles](http://gallery2.freelug.org/main.php/v/gmifr/AG+2008/)
+* [Photos de Richard L.](/galeries/4842fa7e9da6d65ee9630a44/)
+* [Photos de Phil-C](/galeries/393d9400b4f59987ac67f056/)
+* [Photos de Sebastien](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=305013)
+* [Photos de Pierrick](http://gallery2.freelug.org/main.php/v/-PZ/AG+2008/)

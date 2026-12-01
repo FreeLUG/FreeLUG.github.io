@@ -14,12 +14,13 @@ source_url: "https://www.freelug.org/spip.php?article1837"
 Pour la course de pod que nous allons représenter à la 16ème exposition Star Wars et SF à [Cusset](/articles/seizieme-edition-de-generation-sw-a-cusset-03/) , je me décide enfin à monter cette belle boîte.
 
 Prix : Environ 80 Euros à son lancement  
-**–** Disponibilité : Cette référence n’est plus en vente sur le site LEGO.  
-**–** Taille de la boîte : 37,5 X 48 cm  
-**–** Nombre de pièces : 810  
-**–** Gamme : Star Wars  
-**–** Contenu : Le pod racer de Anakin et le Pod racer de Sebulba, avec 5 minifigs Sebulba, Anakin Skywalker, Obi Wan Kenobi, Wald et Watto.  
-**–** Temps de montage : compter quelques heures avec la pose des autocollants.
+
+* Disponibilité : Cette référence n’est plus en vente sur le site LEGO.
+* Taille de la boîte : 37,5 X 48 cm
+* Nombre de pièces : 810
+* Gamme : Star Wars
+* Contenu : Le pod racer de Anakin et le Pod racer de Sebulba, avec 5 minifigs Sebulba, Anakin Skywalker, Obi Wan Kenobi, Wald et Watto.
+* Temps de montage : compter quelques heures avec la pose des autocollants.
 
 ## La boîte
 

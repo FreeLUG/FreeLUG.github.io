@@ -27,7 +27,7 @@ Le kit **"PIR Sensor (#555-28027)"** de [**Parallax**](http://www.parallax.com/)
 
 Voici le manuel :
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/PIRsensor.pdf "PDF - 92.4 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/e9492d08dab63aed3a68d9aa.pdf "PDF - 92.4 kio")
 
 **PIR Sensor (#555-28027)**
 

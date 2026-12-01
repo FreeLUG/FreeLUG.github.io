@@ -22,13 +22,13 @@ source_url: "https://www.freelug.org/spip.php?article3292"
 
 ## Membres présents (7) :
 
-**–** Emmanuel Bonnard  
-**–** François Disdier  
-**–** Mickaël Delahaye  
-**–** Nicolas Charnay  
-**–** Nicolas Weeger  
-**–** Sébastien Hamon  
-**–** Stéphane Paradot
+* Emmanuel Bonnard
+* François Disdier
+* Mickaël Delahaye
+* Nicolas Charnay
+* Nicolas Weeger
+* Sébastien Hamon
+* Stéphane Paradot
 
 _Début de séance à 21h00_
 

@@ -16,10 +16,11 @@ Afin de procéder au décompte des bulletins de vote, nous faisons appel aux vol
 Se portent volontaires : Laurent C, Dominique Q et Julien S.
 
 **Ordre du Jour**  
-**–** Rapport Moral  
-**–** Rapport Financier  
-**–** Renouvellement du Conseil d’Administration  
-**–** Création du CoR Moran
+
+* Rapport Moral
+* Rapport Financier
+* Renouvellement du Conseil d’Administration
+* Création du CoR Moran
 
 _Début de séance : 15h00_
 
@@ -54,8 +55,9 @@ Il est prévu de continuer d’investir dans de nouvelles nappes afin de procéd
 Le chantier principal de l’année 2025 sera notre communication sur les réseaux sociaux afin d’être plus visible de l’extérieur et montrer ainsi ce que font nos adhérents.
 
 De nouvelles règles sont établies pour la participation au Bulk.  
-**–** Chaque adhérent souhaitant y participer devra obtenir un total minimum de 400 points.  
-**–** Une pondération est fixée pour les familles, à savoir 100 points par personne supplémentaire.
+
+* Chaque adhérent souhaitant y participer devra obtenir un total minimum de 400 points.
+* Une pondération est fixée pour les familles, à savoir 100 points par personne supplémentaire.
 
 Pour obtenir les points, plusieurs possibilités :
 
@@ -181,13 +183,16 @@ _16h17_
 
 Plusieurs adhérents posent des questions :
 
-**–** **Pascal B.** : a-t-on des informations sur la livraison du Bulk 2025 ?  
+* **Pascal B.** : a-t-on des informations sur la livraison du Bulk 2025 ?
+
 **Réponse** : Nous n’avons aucune information à ce jour.
 
-**–** **Laurent C.** : Avons-nous des nouvelles pour les AFOL Day ?  
+* **Laurent C.** : Avons-nous des nouvelles pour les AFOL Day ?
+
 **Réponse** : A ce jour pas de nouvelles de la part de LEGO que cela soit par notre Ambassadrice ou des différentes boutiques LEGO.
 
-**–** **Jérôme T** : Combien y a t’il de membres au CA actuel ?  
+* **Jérôme T** : Combien y a t’il de membres au CA actuel ?
+
 **Réponses** : Nous sommes 7 membres.
 
 _Fin de séance : 16h21_

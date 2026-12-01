@@ -17,30 +17,31 @@ CR de la réunion du CA du 29 mars 2015
 _Début de séance : 10h05_
 
 _Présents (8) :_  
-**–** Erik Amzallag  
-**–** Pierre Charles  
-**–** Daniela Drost  
-**–** Sébastien Hamon  
-**–** Philippe Label  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Lucie Vigreux
+
+* Erik Amzallag
+* Pierre Charles
+* Daniela Drost
+* Sébastien Hamon
+* Philippe Label
+* Pierre Laurenge
+* Richard Lemeiter
+* Lucie Vigreux
 
 _Excusés (3) :_
 
-**–** Jérôme Teissier  
-**–** Xavier Viallefont  
-**–** Yannick Vignat
+* Jérôme Teissier
+* Xavier Viallefont
+* Yannick Vignat
 
 _Absents (0) :_
 
 _Ordre du jour :_
 
-**–** Répartition des rôles et postes des membres du nouveau conseil d’administration  
-**–** Nouveau calendrier des réunions  
-**–** REF  
-**–** Stock chez les adhérents  
-**–** Question de Daniela
+* Répartition des rôles et postes des membres du nouveau conseil d’administration
+* Nouveau calendrier des réunions
+* REF
+* Stock chez les adhérents
+* Question de Daniela
 
 ## Répartition des rôles et postes des membres du nouveau conseil d’administration
 
@@ -50,19 +51,19 @@ Jérôme et Xavier avaient émis leur souhait de garder leurs postes respectifs 
 
 Le nouveau Conseil d’Administration est composé comme suit :
 
-**–** Président : Erik AMZALLAG  
-**–** Vice-présidents : Pierre CHARLES et Xavier VIALLEFONT  
-**–** Trésorier : Richard LEMEITER  
-**–** Trésorier adjoint : Philippe LABEL  
-**–** Secrétaire : Sébastien HAMON  
-**–** Secrétaire adjoint, chargé du suivi des expos : Jérôme TEISSIER  
-**–** Secrétaire adjointe, chargée de la communication : Lucie VIGREUX  
-**–** Ambassadrice LEGO, relation LEGO Danemark : Lucie VIGREUX  
-**–** Suivi des dons, relation LEGO France : Daniela DROST  
-**–** Communication LUGs étrangers : Lucie VIGREUX et Daniela DROST  
-**–** Commandes groupées et goodies : Pierre LAURENGE et Xavier VIALLEFONT  
-**–** Suivi du matériel : Sébastien HAMON et Daniela DROST  
-**–** Coordinateur des Briqu’Events : Yannick VIGNAT
+* Président : Erik AMZALLAG
+* Vice-présidents : Pierre CHARLES et Xavier VIALLEFONT
+* Trésorier : Richard LEMEITER
+* Trésorier adjoint : Philippe LABEL
+* Secrétaire : Sébastien HAMON
+* Secrétaire adjoint, chargé du suivi des expos : Jérôme TEISSIER
+* Secrétaire adjointe, chargée de la communication : Lucie VIGREUX
+* Ambassadrice LEGO, relation LEGO Danemark : Lucie VIGREUX
+* Suivi des dons, relation LEGO France : Daniela DROST
+* Communication LUGs étrangers : Lucie VIGREUX et Daniela DROST
+* Commandes groupées et goodies : Pierre LAURENGE et Xavier VIALLEFONT
+* Suivi du matériel : Sébastien HAMON et Daniela DROST
+* Coordinateur des Briqu’Events : Yannick VIGNAT
 
 Les affectations de chaque membre sont votées à l’unanimité.
 

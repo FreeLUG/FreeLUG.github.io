@@ -17,10 +17,11 @@ L’année 2009 introduit une nouvelle gamme, la ferme. C’est un thème nouvea
 ![](/media/archive/2009/7077eb58f24a365573ba1a67.webp)
 
 _Résumé :_  
-**–** Nombre de pièces : 176  
-**–** Prix : environ 20 euro  
-**–** Année : 2009  
-**–** Gamme : City Ferme
+
+* Nombre de pièces : 176
+* Prix : environ 20 euro
+* Année : 2009
+* Gamme : City Ferme
 
 La boîte offre un beau volume pour le prix. Le contenu est raisonnable et se décompose en deux sachets (l’un pour le 4x4 et l’autre pour la remorque), une planche d’autocollants et la notice.
 

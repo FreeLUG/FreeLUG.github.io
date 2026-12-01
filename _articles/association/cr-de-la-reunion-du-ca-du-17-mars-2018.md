@@ -17,28 +17,30 @@ CR de la réunion du CA du 17 mars 2018
 _Début de séance : 17h50_
 
 _Présents (10) :_  
-**–** Erik Amzallag  
-**–** Pierre Charles  
-**–** Xavier Viallefont  
-**–** Sébastien Hamon  
-**–** Jérôme Teissier  
-**–** Richard Lemeiter  
-**–** Philippe Label  
-**–** Pierrick Francou  
-**–** Pierre Laurenge  
-**–** Alexis Philippot
+
+* Erik Amzallag
+* Pierre Charles
+* Xavier Viallefont
+* Sébastien Hamon
+* Jérôme Teissier
+* Richard Lemeiter
+* Philippe Label
+* Pierrick Francou
+* Pierre Laurenge
+* Alexis Philippot
 
 _Excusés (2) :_
 
-**–** Philippe Zytka  
-**–** Xavier Claudel
+* Philippe Zytka
+* Xavier Claudel
 
 _Absents (0) :_
 
 _Ordre du jour :_  
-**–** Composition du bureau  
-**–** Attribution des rôles  
-**–** Sujets divers
+
+* Composition du bureau
+* Attribution des rôles
+* Sujets divers
 
 ## Composition du bureau
 

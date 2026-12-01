@@ -62,8 +62,9 @@ Les participations doivent être présentent à l’AG. Si vous ne pouvez vous r
 ## **Désignation des gagnants :**
 
 Le jury sera composé de :  
-**–** les membres de la FAA ne participant pas au concours ;  
-**–** plus quelques membres FreeLUG ne participant pas au concours (nombre non-défini)
+
+* les membres de la FAA ne participant pas au concours ;
+* plus quelques membres FreeLUG ne participant pas au concours (nombre non-défini)
 
 Si vous voulez être membre du jury, les inscriptions se feront sur place. Seuls les membres présents lors du week-end de l’assemblée générale pourront être membre du jury
 

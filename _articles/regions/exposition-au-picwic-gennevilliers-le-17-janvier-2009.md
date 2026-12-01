@@ -13,8 +13,10 @@ source_url: "https://www.freelug.org/spip.php?article851"
 Le week-end du 17 janvier 2009 aura lieu une exposition de LEGO au magasin PicWic à Gennevilliers, nouveau partenaire FreeLUG.
 
 Le thème sera City, train, création personnelles (MOC) et des nouveautés 2009.  
-**–** Quand ? le 17 janvier 2009, de 9h30 à 20h.  
-**–** Adresse :  
+
+* Quand ? le 17 janvier 2009, de 9h30 à 20h.
+* Adresse :
+
 Centre Commercial des Chanteraines  
 Avenue du Général de Gaulle  
 92230 Gennevilliers

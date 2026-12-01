@@ -15,10 +15,11 @@ Nouveauté du second semestre 2010, la gamme World Racers met en situation des �
 ## Revue de la boîte
 
 Résumé :  
-**–** Référence : 8896  
-**–** Nom : Snake Canyon  
-**–** Nombre de pièces : 57  
-**–** Prix : environ 12 euro
+
+* Référence : 8896
+* Nom : Snake Canyon
+* Nombre de pièces : 57
+* Prix : environ 12 euro
 
 ![](/media/archive/2010/4cb434fa2a02d65f87cfd8e3.webp)
 
@@ -55,11 +56,12 @@ En acquérant une boîte de la gamme, j’aurais aimé pouvoir vous en dire plus
 Cependant, de ce que j’ai vu sur les autres boîtes en magasin, chacune vient avec sa coupe aux couleurs de l’étape (comprendre un petit autocollant).
 
 Et en se référant au logo, on distingue cinq lieux :  
-**–** la mer  
-**–** la neige  
-**–** la forêt  
-**–** la ville  
-**–** le désert (le thème de cette boîte)
+
+* la mer
+* la neige
+* la forêt
+* la ville
+* le désert (le thème de cette boîte)
 
 Alors à défaut de pouvoir en dire plus, on se contentera de dire que cette gamme nous rappelle les [Extreme Team](http://www.brickset.com/browse/themes/?theme=Town&subtheme=Extreme%20Team) ou [Race](http://www.brickset.com/browse/themes/?theme=Town&subtheme=Race), mais en version méchante façon [Agents](http://www.brickset.com/browse/themes/?theme=Agents) puisque que visiblement, l’objectif est de gagner les courses par n’importe quel moyen.
 

@@ -59,20 +59,22 @@ _Supposons qu’à partir de ce point, et qu’entre chaque paragraphe, vous ne 
 13\. Votre collection est maintenant clairement stockée dans différents types de rangements : du baril aux tiroirs, des casiers aux boites à outils.
 
 14\. Vous commencez à développer de grands tas de LEGO selon vos façons de ranger :  
-**–** la partie triée ;  
-**–** ce que avez à peu près trié et prêt à être rangé ;  
-**–** des piles de LEGO que vous n’allez pas trier parce que vous pensez que vous allez tout utiliser pour construire quelque chose ;  
-**–** des LEGO triés d’une autre façon que celle d’habitude pour voir si cela marche mieux que ce que vous faisiez jusqu’à présent ;  
-**–** vos projets en cours de construction ;  
-**–** vos nouvelles boites de LEGO, certaines ouvertes, d’autres pas ;  
-**–** oh, et n’oublions pas vos divers modèles et MOCs.
+
+* la partie triée ;
+* ce que avez à peu près trié et prêt à être rangé ;
+* des piles de LEGO que vous n’allez pas trier parce que vous pensez que vous allez tout utiliser pour construire quelque chose ;
+* des LEGO triés d’une autre façon que celle d’habitude pour voir si cela marche mieux que ce que vous faisiez jusqu’à présent ;
+* vos projets en cours de construction ;
+* vos nouvelles boites de LEGO, certaines ouvertes, d’autres pas ;
+* oh, et n’oublions pas vos divers modèles et MOCs.
 
 15\. Vous commencez à développer des opinions solides sur les sujets Curver vs. Rotto et Allibert vs. Sundis.
 
 16\. Les catégories originales que vous aviez faites commencent à suivre ce cycle de vie :  
-**–** elles deviennent trop grandes pour tenir dans leur rangement ;  
-**–** Vous divisez la catégorie en deux catégories dans le but de les faire tenir dans les rangements... un pour chaque catégorie ( vous avez maintenant les pare-brise, les portes et les fenêtres, chacune en tant que catégorie différente, chacune dans leur propre rangement).  
-**–** Vous stockez ces sous catégories ensembles, mais comme les pièces deviennent trop nombreuses ou trop dures à trouver, vous divisez le tout. Ainsi, votre boite à outil a maintenant des compartiments pour chaque type de portes.
+
+* elles deviennent trop grandes pour tenir dans leur rangement ;
+* Vous divisez la catégorie en deux catégories dans le but de les faire tenir dans les rangements... un pour chaque catégorie ( vous avez maintenant les pare-brise, les portes et les fenêtres, chacune en tant que catégorie différente, chacune dans leur propre rangement).
+* Vous stockez ces sous catégories ensembles, mais comme les pièces deviennent trop nombreuses ou trop dures à trouver, vous divisez le tout. Ainsi, votre boite à outil a maintenant des compartiments pour chaque type de portes.
 
 Vous réalisez à ce moment que la fin du jeu est d’avoir un type de rangement pour chaque type de pièce que vous avez.
 
@@ -106,9 +108,10 @@ vous pouvez le faire en regardant une vidéo.
 27\. Vous décidez de garder un set ou deux sur votre bureau, loin de l’énorme système de tri, juste pour jouer avec sans avoir à les trier. Et alors vous ajoutez un autre set sympa. Bientôt vous chercherez sous quelques mètres de LEGO cette plate 1x1 rouge transparent et penserez à trier vos briques...
 
 Bien sûr, tout au long, vous avez probablement acheté quelques sets et commencez des choses comme :  
-**–** acheter des LEGO en bulk, à un point d’avoir des dizaines à des centaines de boites non ouvertes ;  
-**–** travailler sur des très grands projets de construction ;  
-**–** acquérir la collection d’autres personnes ;  
-**–** participer à de grandes enchères sur le net.
+
+* acheter des LEGO en bulk, à un point d’avoir des dizaines à des centaines de boites non ouvertes ;
+* travailler sur des très grands projets de construction ;
+* acquérir la collection d’autres personnes ;
+* participer à de grandes enchères sur le net.
 
 Et tout cela apportera de nouveaux challenges de tri...

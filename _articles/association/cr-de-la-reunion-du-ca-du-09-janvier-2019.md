@@ -18,37 +18,37 @@ _Début de séance : 20h35_
 
 _Présents (7) :_
 
-**–** Xavier Viallefont  
-**–** Philippe Label  
-**–** Richard Lemeiter  
-**–** Pierrick Francou  
-**–** Philippe Zytka  
-**–** Alexis Philippot  
-**–** Xavier Claudel
+* Xavier Viallefont
+* Philippe Label
+* Richard Lemeiter
+* Pierrick Francou
+* Philippe Zytka
+* Alexis Philippot
+* Xavier Claudel
 
 _Excusés (3) :_
 
-**–** Erik Amzallag  
-**–** Sébastien Hamon  
-**–** Jérôme Teissier
+* Erik Amzallag
+* Sébastien Hamon
+* Jérôme Teissier
 
 _Absents (2) :_
 
-**–** Pierre Charles  
-**–** Pierre Laurenge
+* Pierre Charles
+* Pierre Laurenge
 
 _Ordre du jour :_
 
-**–** Expositions  
-**–** Point Briqu’Events  
-**–** Rdv LEGO  
-**–** Point suites divergences avec un adhérent  
-**–** Imprimante à badge  
-**–** Livraison des dernières séries de minifig en attente  
-**–** Goodies 2019  
-**–** Commande vêtements à notre effigie  
-**–** Point adhérent  
-**–** Point comptabilité
+* Expositions
+* Point Briqu’Events
+* Rdv LEGO
+* Point suites divergences avec un adhérent
+* Imprimante à badge
+* Livraison des dernières séries de minifig en attente
+* Goodies 2019
+* Commande vêtements à notre effigie
+* Point adhérent
+* Point comptabilité
 
 ## Expositions
 
@@ -64,20 +64,20 @@ L’association FreeLUG a été invitée à participer au jury d’un concours d
 
 ## Point Briqu’Events
 
-**–** Briqu’Convention Villeurbanne
+* Briqu’Convention Villeurbanne
 
 En l’absence de Pierre L, il nous est difficile d’aborder ce sujet.
 
-**–** Briqu’Expo Aubiet
+* Briqu’Expo Aubiet
 
 Idem, mais cette fois-ci, c’est en l’absence d’Erik.
 
-**–** Briqu’Expo Rhône Alpes
+* Briqu’Expo Rhône Alpes
 
 Pierrick nous fait par des dernières informations, avec notamment une rencontre avec l’autre association organisatrice le 24 janvier.  
 Il demande si nous possédons des souchiers pour les billets d’entrée et de tombola. Nous lui rappelons que FreeLUG est équipé d’imprimante thermique à ticket de caisse. Donc pas la peine d’avoir des souchiers.
 
-**–** Briqu’Expo Wavrin
+* Briqu’Expo Wavrin
 
 Une réunion de préparation de l’exposition aura lieu le samedi suivant cette réunion.
 

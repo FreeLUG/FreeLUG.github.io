@@ -40,15 +40,16 @@ Pour l’occasion, nous avions 30 mètres de stand.
 
 Nous étions cinq à nous partager l’espace City, 4 personnes sur un layout commun (Eric, Pierre, Christophe, Jérémy) et Laurent qui n’a pu se raccorder avec les autres à cause des différences de niveaux de son layout (ou inversement).
 
-**–** Module de Laurent : ville et parc
+* Module de Laurent : ville et parc
 
 [![](/media/archive/2011/87f01e47f1faacb70d876388.webp)](/media/archive/2011/original-ea5d880c9afc85470c139940.webp)
 
-**–** Module d’Eric : immeuble de bureau, bâtiments modulaires, temple
+* Module d’Eric : immeuble de bureau, bâtiments modulaires, temple
 
 [![](/media/archive/2011/dbc313829559ee063e3422db.webp)](/media/archive/2011/original-ac8c1d8db00f1c4f4d6f5e1c.webp)
 
-**–** Module de Jérémy :  
+* Module de Jérémy :
+
 Le module est composé principalement de bâtiments modulaires.  
 Sets officels : caserne de pompier, green grocer, corner café.  
 Sets modifiés : cinéma et mairie du TownPlan (2 boîtes), legoshop (3 boîtes) : une boite construite normalement (en angle), une boîte pour la version "droite" et une boîte pour rajouter un étage sur les 2 précédents.  
@@ -57,15 +58,16 @@ Sur le devant on retrouve une gare routière pour les bus.
 
 [![](/media/archive/2011/02277299262deaecba49e2a2.webp)](/media/archive/2011/original-51964a3d85e04629fd4976d1.webp)
 
-**–** Module de Pierre : centre commercial
+* Module de Pierre : centre commercial
 
 [![](/media/archive/2011/69bd94c69ffaa03c502b5929.webp)](/media/archive/2011/original-fbd35415dd7e0ca4a61ac609.webp)
 
-**–** Module de Christophe : voies de garage, aiguillages télécommandés
+* Module de Christophe : voies de garage, aiguillages télécommandés
 
 [![](/media/archive/2011/7f703a9fbf2dc5dead6ff3eb.webp)](/media/archive/2011/original-e8d808edd0b5fc2ce8ec8235.webp)
 
-**–** La manifestation :  
+* La manifestation :
+
 Afin de rester solidaire avec les membres restés en France, nous avons nous aussi fait notre manifestation :
 
 [![](/media/archive/2011/aef80bc93ad44f6639d66f60.webp)](/media/archive/2011/original-0db6de5d91d9fa731b1631cf.webp)
@@ -93,8 +95,9 @@ Friand de la nouvelle gamme Espace, les SpacePolice III, j’ai jeté mon dévol
 A l’exception de la verrière, tout a quasiment été construit en 72 heures, avant le départ. Les derniers préparatifs ont été fait en compagnie des Rhône-Alpiens à minuit la veille du départ... Un diorama à usage unique, détruit le soir du démontage.
 
 Le diorama se séparait en deux zones :  
-**–** la cité, composée de grands immeubles futuristes, qui n’étaient que des façades  
-**–** l’extérieur de la cité, avec rochers et météorites construites sur place...
+
+* la cité, composée de grands immeubles futuristes, qui n’étaient que des façades
+* l’extérieur de la cité, avec rochers et météorites construites sur place...
 
 Toute la gamme SpacePolice III était présente, ainsi que des minifigs de chaque gamme Espace.
 
@@ -124,18 +127,25 @@ Pour respecter la tradition, les dernières heures du salon ont été consacrée
 
 ## La vie à côté sur le salon
 
-**–** le LEGO store :  
+* le LEGO store :
+
 Cette année nous avions la possibilité de trouver (et d’acheter) différents goodies : briques géantes de rangement, têtes de minifigs de rangement, miniset Halloween et Noël, porte-clef, mug, polo, banderoles...  
-**–** le LEGO Shop  
+
+* le LEGO Shop
+
 Dans la boutique officielle on pouvait trouver les dernières boîtes exclusives comme la navette spatiale, la navette StarWars, la boutique de Noël ou encore la boulangerie de Noël. On trouvait également les minifigs série 1 et 2.
 
-**–** le Pick-a-Brick  
+* le Pick-a-Brick
+
 comme chaque année, des grandes bassines remplies de pièces LEGO, mais beaucoup de briques de base cette année. Ce n’était pas aussi riche que les années précédentes  
-**–** le stand designer  
+
+* le stand designer
   
-**–** Intertoys  
+* Intertoys
+
 super promo sur l’excavatrice Technic  
-**–** les vendeurs de pièces détachés
+
+* les vendeurs de pièces détachés
 
 ## Des visiteurs de marque
 
@@ -242,17 +252,19 @@ Un superbe stand, une ambiance toujours excellente. Sur les huit jours, j’ai e
 Une organisation rodée que ce soit le transport ou le séjour.
 
 Quelques regrets :  
-**–** finalement, il n’y avait rien de spécial d’organisé pour les 10 ans ;  
-**–** pas de Billy Ranch Party, visiblement le restaurant avait fermé ;  
-**–** un Pick-à-Brick décevant (mais ça nous fait des économies).
+
+* finalement, il n’y avait rien de spécial d’organisé pour les 10 ans ;
+* pas de Billy Ranch Party, visiblement le restaurant avait fermé ;
+* un Pick-à-Brick décevant (mais ça nous fait des économies).
 
 On retiendra :  
-**–** le chauffage en rade dans le bungalow. 13°C au réveil, ça fait froid (heureusement le chauffagiste est intervenu au deuxième jour) ;  
-**–** la nourriture hollandaise, notamment la sauce cacahuète omniprésente et la soupe à la moutarde ;  
-**–** les soirées endiablées sur la Wii ;  
-**–** un diorama SpacePolice que je croyais plus fragile que ça : les excavatrices ont eu du mal - bon, à leur décharge elles ne sont pas puissantes ;  
-**–** le passage toujours apprécié de Pierre Normandin au chalet ;  
-**–** l’infidélité de notre trésorier ch’ti, qui a participé au diorama de nos confrères de BeLUG et qui a été présent le soir de l’installation :)
+
+* le chauffage en rade dans le bungalow. 13°C au réveil, ça fait froid (heureusement le chauffagiste est intervenu au deuxième jour) ;
+* la nourriture hollandaise, notamment la sauce cacahuète omniprésente et la soupe à la moutarde ;
+* les soirées endiablées sur la Wii ;
+* un diorama SpacePolice que je croyais plus fragile que ça : les excavatrices ont eu du mal - bon, à leur décharge elles ne sont pas puissantes ;
+* le passage toujours apprécié de Pierre Normandin au chalet ;
+* l’infidélité de notre trésorier ch’ti, qui a participé au diorama de nos confrères de BeLUG et qui a été présent le soir de l’installation :)
 
 ## Le mot de Thierry
 
@@ -277,12 +289,12 @@ Merci à Erik pour l’organisation et aux copains pour les bons moments passés
 
 ## Les liens vers les galeries photos
 
-**–** [Photos d’Eric](/galeries/83fafa8566d0330414f93724/)  
-**–** [Photos de Jérémy](http://cid-c7c201d465957006.skydrive.live.com/browse.aspx/.res/C7C201D465957006!4688)  
-**–** [Photos d’Erik](/galeries/6d56b1b52a3f67d25df79568/)  
-**–** [Photos de Jean-Marc](/galeries/c9f3298e421f677fa5a09cac/)  
-**–** [Photos de Christophe](/galeries/aa675d4c8700999df09e4464/)  
-**–** [Photos de Laurent](/galeries/619f0351c13ac8dad232b5f6/)
+* [Photos d’Eric](/galeries/83fafa8566d0330414f93724/)
+* [Photos de Jérémy](http://cid-c7c201d465957006.skydrive.live.com/browse.aspx/.res/C7C201D465957006!4688)
+* [Photos d’Erik](/galeries/6d56b1b52a3f67d25df79568/)
+* [Photos de Jean-Marc](/galeries/c9f3298e421f677fa5a09cac/)
+* [Photos de Christophe](/galeries/aa675d4c8700999df09e4464/)
+* [Photos de Laurent](/galeries/619f0351c13ac8dad232b5f6/)
 
 ## Le mot de la fin
 

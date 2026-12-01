@@ -21,15 +21,16 @@ Ce livre est dans la droite ligne des ouvrages précédents de l’éditeur comm
 Le livre, relié (hardcover) est un grand format (environ 23cmx28cm) entièrement en couleur. Il est très richement illustré par des photos de qualité. Le texte, en anglais, complète les photos et non l’inverse. Il faut rappeler que le livre est avant tout destiné à des enfants. En conséquence, le texte est simple et donc très accessible aux non anglophones accompagnés de l’outil de traduction de Google par exemple.
 
 Les 200 pages se divisent en 6 chapitres, chacun détaillant un thème :  
-**–** Véhicules (Planes, Trains & Automobiles),  
-**–** Ville (Town & Country),  
-**–** Espace (Out of this world),
+
+* Véhicules (Planes, Trains & Automobiles),
+* Ville (Town & Country),
+* Espace (Out of this world),
 
 ![](/media/archive/2011/fb5646c195deebcd20d2d263.webp)
 
-**–** Médiéval (In days of old),  
-**–** Aventure (A world of adventure),  
-**–** Objets et Accessoires (Make & Keep).
+* Médiéval (In days of old),
+* Aventure (A world of adventure),
+* Objets et Accessoires (Make & Keep).
 
 ![](/media/archive/2011/3cbadfed3917e182d3ed9b6a.webp)
 
@@ -61,4 +62,4 @@ Il est à mon avis largement atteint grâce à la richesse des thèmes développ
 
 Ce livre de 200 pages coûte environ 20 euros et il les mérite (vous le trouverez facilement sur Amazon). Si vous avez déjà des livres de Dorling Kindersley, vous avez aussi une bonne idée de la qualité du produit. Je sais aussi qu’un achat se traduit souvent par un arbitrage entre deux dépenses. Je conclurai donc en vous rappelant que 20 euros c’est aussi le prix d’un set LEGO de 200 pièces environ ;-)
 
-**–** Une [critique](http://www.wired.com/geekdad/2011/10/unleash-your-creativity-with-the-lego-ideas-book/) sur [Geekdad](http://www.wired.com/geekdad/)
+* Une [critique](http://www.wired.com/geekdad/2011/10/unleash-your-creativity-with-the-lego-ideas-book/) sur [Geekdad](http://www.wired.com/geekdad/)

@@ -19,13 +19,13 @@ Avec le retour de la gamme aéroportuaire cette année, LEGO nous propose un set
 
 **la boîte**
 
-**–** numéro du set : 3222  
-**–** nom du set : l’hélicoptère et la limousine  
-**–** gamme : CITY  
-**–** année : 2010  
-**–** nombre de pièces : 267  
-**–** nombre de minifigs : 4  
-**–** prix moyen constaté : environ 30€
+* numéro du set : 3222
+* nom du set : l’hélicoptère et la limousine
+* gamme : CITY
+* année : 2010
+* nombre de pièces : 267
+* nombre de minifigs : 4
+* prix moyen constaté : environ 30€
 
 ![](/media/archive/2010/55ef8bb514b703f91094cb5d.webp)
 
@@ -70,7 +70,7 @@ L’intérieur de la limousine est un peu équipé. Il y a deux verres pour le c
 
 **intérieur de la limousine**
 
-**–** Après la limousine, on attaque le montage de l’hélicoptère...
+* Après la limousine, on attaque le montage de l’hélicoptère...
 
 ![](/media/archive/2010/4cc089a4429bb2377c4473b8.webp)
 

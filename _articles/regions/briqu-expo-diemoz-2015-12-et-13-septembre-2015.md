@@ -35,8 +35,9 @@ Même s’il est recommandé de privilégier ce thème au sens large, il n’est
 La salle sera mise à disposition dès le vendredi 11 au matin afin d’installer entre autre la LGV qui fonctionnera dès vendredi après-midi.
 
 Tous les détails sont ici :  
-**–** [La LGV Briqu’Expo Diemoz 2015](/articles/diemoz-2015-les-bolides-et-la-lvg/)  
-**–** [Inscription sur la LGV](http://wiki.freelug.org/Briqu%27expo+Diemoz+2015+%3A+layout+LVG+...)
+
+* [La LGV Briqu’Expo Diemoz 2015](/articles/diemoz-2015-les-bolides-et-la-lvg/)
+* [Inscription sur la LGV](http://wiki.freelug.org/Briqu%27expo+Diemoz+2015+%3A+layout+LVG+...)
 
 ## Pour les visiteurs :
 
@@ -57,10 +58,11 @@ Tarifs :
 -   14 ans et + : 3 Euro
 
 Quelques infos :  
-**–** Nombreuses animations constructions tout le week-end pour petits et grands,  
-**–** Concours de construction (l’annonce sera faite prochainement) le dimanche 13 durant la matinée,  
-**–** Restauration sur place (repas chaud, sandwich, boisson, etc.),  
-**–** Concours de pilotage (franchissement d’obstacle). Le règlement sera prochainement.  
-**–** Et show, tout le week-end autour de la LGV sur laquelle les Afols tenteront d’exploser le record du monde de vitesse ([rappel du règlement](/articles/reglement-v3-record-du-monde-de-vitesse-d-un-train-lego/)).
+
+* Nombreuses animations constructions tout le week-end pour petits et grands,
+* Concours de construction (l’annonce sera faite prochainement) le dimanche 13 durant la matinée,
+* Restauration sur place (repas chaud, sandwich, boisson, etc.),
+* Concours de pilotage (franchissement d’obstacle). Le règlement sera prochainement.
+* Et show, tout le week-end autour de la LGV sur laquelle les Afols tenteront d’exploser le record du monde de vitesse ([rappel du règlement](/articles/reglement-v3-record-du-monde-de-vitesse-d-un-train-lego/)).
 
 Plus d’informations disponibles sur le site internet de [Briqu’Expo Diemoz](http://chezyannoch.com/briquexpodiemoz/briquexpo_diemoz2015.php), ou sur la page [Facebook](https://www.facebook.com/BRIQUExpoDiemoz?ref=hl).

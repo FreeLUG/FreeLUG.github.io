@@ -39,17 +39,17 @@ L’ajout d’une connexion Bluetooth permet de télécommander un robot par exe
 
 Caracteristiques de MindStorms NXT :
 
-**–** 3 servo moteurs (contrôle précis de l’angle de rotation)  
-**–** Détecteur ultrason permettant au robot de "voir"  
-**–** Détecteur de son  
-**–** Détecteur de lumière (intensité lumineuse ET couleur)  
-**–** Détecteur de contact  
-**–** 519 pièces LEGO TECHNIC®
+* 3 servo moteurs (contrôle précis de l’angle de rotation)
+* Détecteur ultrason permettant au robot de "voir"
+* Détecteur de son
+* Détecteur de lumière (intensité lumineuse ET couleur)
+* Détecteur de contact
+* 519 pièces LEGO TECHNIC®
 
-**–** Instructions de montage étape par étape pour 18 défis de construction (robots humanoïdes, mécanismes, animaux, véhicules).
+* Instructions de montage étape par étape pour 18 défis de construction (robots humanoïdes, mécanismes, animaux, véhicules).
 
 ![](/media/archive/2006/8f537601b7901625ad9b9915.webp)
 
-**–** Toute une communauté sur [www.mindstorms.com](http://www.mindstorms.com/) pour des développement tiers.
+* Toute une communauté sur [www.mindstorms.com](http://www.mindstorms.com/) pour des développement tiers.
 
 LEGO MINDSTORMS NXT sera disponible à partir d’août (en magasin ou en ligne sur [LEGO.com](http://www.lego.com/)) pour un prix conseillé de 250 euros environ.

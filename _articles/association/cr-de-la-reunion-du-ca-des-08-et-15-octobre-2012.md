@@ -17,20 +17,22 @@ CR de la réunion du CA des 08 et 15 octobre 2012
 _Début de séance : le 08 octobre à 20h30_
 
 _Présents (11) :_  
-**–** Erik Amzallag  
-**–** Emmanuel Bonnard  
-**–** Sébastien Hamon  
-**–** Daniela Drost  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Jérémy Roblin  
-**–** Jérôme Teissier  
-**–** Philippe Label  
-**–** Xavier Viallefont  
-**–** Jean-Claude Petit
+
+* Erik Amzallag
+* Emmanuel Bonnard
+* Sébastien Hamon
+* Daniela Drost
+* Pierre Laurenge
+* Richard Lemeiter
+* Jérémy Roblin
+* Jérôme Teissier
+* Philippe Label
+* Xavier Viallefont
+* Jean-Claude Petit
 
 _Excusé (1) :_  
-**–** Pierre Charles
+
+* Pierre Charles
 
 _Ordre du jour :_
 
@@ -81,21 +83,22 @@ Le texte a été finalisé lors de notre réunion de cet été. Il reste à refo
 
 ## Point commandes
 
-**–** Minifig série 8
+* Minifig série 8
 
 La commande que nous avons fait au groupe LEGO pour cette série, n’a pas été honorée dans son intégralité. Il nous manque même une grosse partie de ce que l’on avait prévu. Mais nous allons tout de même faire en sorte de livrer cette collection complète à nos adhérents en recherchant des fournisseurs ailleurs.
 
-**–** Autres commandes
+* Autres commandes
 
 Des lots du Bulk sont encore à distribuer à nos adhérents. Mais grâce à notre persévérance, cela se passe bien avec la bonne volonté de chacun.
 
 ## REF 2013
 
 Quatre propositions ont été déposées :  
-**–** Jérôme avec une salle à Randan (63) en Auvergne.  
-**–** Philippe avec une salle à Lamazière-Basse (19) en Limousin  
-**–** Xavier avec une salle à Coltines (15) en Auvergne  
-**–** Simon à Marsilly (17) en Charente-Maritime
+
+* Jérôme avec une salle à Randan (63) en Auvergne.
+* Philippe avec une salle à Lamazière-Basse (19) en Limousin
+* Xavier avec une salle à Coltines (15) en Auvergne
+* Simon à Marsilly (17) en Charente-Maritime
 
 Les membres du CA effectue un vote pour choisir le projet qui correspondra mieux à la REF 2013 pour fêter les 10 ans de l’association FreeLUG. Nous répondons avec un ordre de préférence. C’est la salle dans le Cantal, avec 5 choix préférentiels qui a été choisie pour cette année. Xavier doit rencontrer le comité des fêtes pour confirmer notre venue et définir les dates possibles.
 
@@ -108,20 +111,22 @@ _Fin de séance : 22h30_
 _Début de séance : le 15 octobre à 20h30_
 
 _Présents (11) :_  
-**–** Erik Amzallag  
-**–** Pierre Charles  
-**–** Emmanuel Bonnard  
-**–** Sébastien Hamon  
-**–** Daniela Drost  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Jérémy Roblin  
-**–** Philippe Label  
-**–** Xavier Viallefont  
-**–** Jean-Claude Petit
+
+* Erik Amzallag
+* Pierre Charles
+* Emmanuel Bonnard
+* Sébastien Hamon
+* Daniela Drost
+* Pierre Laurenge
+* Richard Lemeiter
+* Jérémy Roblin
+* Philippe Label
+* Xavier Viallefont
+* Jean-Claude Petit
 
 _Excusé (1) :_  
-**–** Jérôme Teissier
+
+* Jérôme Teissier
 
 -   Point sur assurance
 -   Point comptabilité

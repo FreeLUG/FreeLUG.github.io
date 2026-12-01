@@ -16,8 +16,9 @@ source_url: "https://www.freelug.org/spip.php?article501"
 ---
 
 Les dernières améliorations de [LEGO Digital Designer (version 1.6) et de LEGO Factory](http://www.lego.com/eng/factory/default.asp) m’ont semblées suffisamment significatives pour que le système soit réellement opérationnel. Les deux améliorations les plus notables sont :  
-**–** Le support des fichiers LDraw dans LDD, ce qui simplifie considérablement la réalisation du modèle, surtout si celui-ci utilise un montage non conventionnel.  
-**–** Le prix du modèle calculé à la pièce et non plus par sachet ouvert, ce qui rend le prix du modèle abordable.
+
+* Le support des fichiers LDraw dans LDD, ce qui simplifie considérablement la réalisation du modèle, surtout si celui-ci utilise un montage non conventionnel.
+* Le prix du modèle calculé à la pièce et non plus par sachet ouvert, ce qui rend le prix du modèle abordable.
 
 D’autre part, LDD 1.6 débarque avec un nouveau sachet de pièces sur le thème "train" avec notamment des pièces indispensables lorsqu’on veut faire des modèles train, comme les essieux, les aimants d’attelage, les rails 9V (certains diront peut-être qu’ils ont fait ça pour écouler leur stock de rails 9V... [^1]), le moteur 9V, etc...
 
@@ -102,9 +103,10 @@ Avant de télécharger votre modèle sur le web, il est fortement conseillé d�
 ![](/media/archive/2006/749824ee9ee46f8c7020caf3.webp)
 
 Choisissez une vue sympa pour votre modèle. Voici les raccourcis clavier pour déplacer la vue (ce sont les mêmes que dans MLCAD, car c’est une sorte de standard pour les logiciels de CAD 3D) :  
-**–** Alt + clic gauche + souris : tourne la vue  
-**–** Alt + clic molette + souris : translate la vue  
-**–** molette : zoom in/out
+
+* Alt + clic gauche + souris : tourne la vue
+* Alt + clic molette + souris : translate la vue
+* molette : zoom in/out
 
 J’ai choisi volontairement de zoomer d’assez près, car j’ai constaté que lors de la génération de l’image par le site LEGO, la vue avait tendance à être reculée d’un cran, ce qui réduit la taille du modèle dans l’image.
 

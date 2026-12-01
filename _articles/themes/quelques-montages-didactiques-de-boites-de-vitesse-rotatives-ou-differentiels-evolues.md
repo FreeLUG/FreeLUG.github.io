@@ -19,8 +19,9 @@ Ces montages ne sont pas tous de moi (loin de là). Je les ai glanés je-ne-sais
 
 Je vais prendre chacun de ces montages et les commenter.  
 Juste deux conventions avant de commencer :  
-**–** La lettre t suivit d’un chiffre (ex 16t) = 16 dents (tooth en anglais)  
-**–** Liftarm : brique Technic lisse, sans tenons sur le dessus, de largeur 1 tenon, aux extrémités arrondies, avec des trous. Ex L3 = Liftarm avec 3 trous.
+
+* La lettre t suivit d’un chiffre (ex 16t) = 16 dents (tooth en anglais)
+* Liftarm : brique Technic lisse, sans tenons sur le dessus, de largeur 1 tenon, aux extrémités arrondies, avec des trous. Ex L3 = Liftarm avec 3 trous.
 
 ## Boite de vitesses à deux rapports
 
@@ -54,7 +55,7 @@ Bien sûr, vous pouvez modifier les rapports d’engrenages à votre guise, mais
 Tout en restant dans le domaine des boites de vitesse atypiques, en voici deux rotatives.
 
   
-**–** La première :
+* La première :
 
 [![](/media/archive/2011/40bbf28ada6d31512c57134e.webp)](/media/archive/2011/original-eab76309fb94689ac5dab220.webp)
 
@@ -237,6 +238,7 @@ C’est très utile pour faire tourner des chenilles sans avoir à en bloquer un
 Merci pour votre attention !
 
 Pour poursuivre dans la technique (ou Technic, c’est selon), quelques articles complémentaires :  
-**–** [les différentiels](/articles/etude-de-piece-9-les-differentiels-lego/)  
-**–** [les boites de vitesses](/articles/etude-de-piece-8-boites-de-vitesse/)  
-**–** [les "articulations"](/articles/les-techniques-d-articulation-partie-2/)
+
+* [les différentiels](/articles/etude-de-piece-9-les-differentiels-lego/)
+* [les boites de vitesses](/articles/etude-de-piece-8-boites-de-vitesse/)
+* [les "articulations"](/articles/les-techniques-d-articulation-partie-2/)

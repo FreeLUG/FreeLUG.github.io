@@ -28,9 +28,9 @@ fig.2 - Diversité de couleurs
 
 \- Les briques pentues sont largement disponibles, ainsi que leurs équivalentes inversées, avec trois différentes valeurs d’angles :
 
-**–** 27° (Slope bricks 33 3x1)  
-**–** 45° (Slope bricks 45 2x1)  
-**–** 73° (Slope bricks 75 2x1x3)
+* 27° (Slope bricks 33 3x1)
+* 45° (Slope bricks 45 2x1)
+* 73° (Slope bricks 75 2x1x3)
 
 ![](/media/archive/2005/01c288bf381911e656e5f1aa.webp)
 
@@ -146,14 +146,14 @@ Les briques pentues sont communément employées pour recréer les motifs diagon
 
 Il y a quelques inconvénients mineurs :
 
-**–** Les écarts peuvent sembler trop importants,  
-**–** Le choix de valeurs d’angles reste limité,  
-**–** Le choix de la largeur du motif diagonal est limité.
+* Les écarts peuvent sembler trop importants,
+* Le choix de valeurs d’angles reste limité,
+* Le choix de la largeur du motif diagonal est limité.
 
 D’autres solutions s’offrent à nous qui mériteraient d’être étudiées :
 
-**–** Des plaques d’angles placé en SNOT,  
-**–** Des plaques d’angles couvrant un fond uniforme.
+* Des plaques d’angles placé en SNOT,
+* Des plaques d’angles couvrant un fond uniforme.
 
 ![](/media/archive/2005/0b92d7f2369c9dbacf0e9c62.webp)
 

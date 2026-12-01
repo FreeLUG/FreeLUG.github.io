@@ -20,10 +20,10 @@ Ce "nouveau" set est le successeur du très convoité [7130](http://guide.lugnet
 
 ## Fiche Technique
 
-**–** Année : 2004  
-**–** Nombre de pièce : 213  
-**–** Prix (Français) : 29,99 Euros  
-**–** Liens utiles :
+* Année : 2004
+* Nombre de pièce : 213
+* Prix (Français) : 29,99 Euros
+* Liens utiles :
 
 -   [LUGNET](http://guide.lugnet.com/set/4500)
 -   [peeron](http://www.peeron.com/cgi-bin/invcgis/inv/sets/4500-1?withpics=yes)
@@ -52,8 +52,9 @@ Les pilotes sont identique au modèle 7130.
 ![](/media/archive/2003/cdcb05f8da356469704f84a9.webp)
 
 Les rebel Hoth des 2 boites (4500 et 7130) sont identiques (sauf aux couleurs de gris. voir plus bas) à 2 exceptions près :  
-**–** Le visière marron s’est transformée en lunette. Personnellement je trouve cela regrettable. La visière, meme si elle n’etait pas réaliste, avait plus de gueule que la paire de lunette sur le casque.  
-**–** Les jumelles ont disparu. Je ne m’explique pas la raison de cela. C’est bien dommage.
+
+* Le visière marron s’est transformée en lunette. Personnellement je trouve cela regrettable. La visière, meme si elle n’etait pas réaliste, avait plus de gueule que la paire de lunette sur le casque.
+* Les jumelles ont disparu. Je ne m’explique pas la raison de cela. C’est bien dommage.
 
 ![](/media/archive/2003/92d460bedab625d8ed2f2559.webp)
 

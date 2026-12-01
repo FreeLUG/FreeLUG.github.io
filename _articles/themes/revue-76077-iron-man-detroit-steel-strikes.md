@@ -10,11 +10,11 @@ source_id: 2547
 source_url: "https://www.freelug.org/spip.php?article2547"
 ---
 
-**–** 76077 – Iron Man : Detroit Steel Strikes  
-**–** Nbre de pieces : 377  
-**–** Prix S@H : 34,99€  
-**–** Ratio prix/pièce : 9,3cts/pc  
-**–** Minifigs : 3
+* 76077 – Iron Man : Detroit Steel Strikes
+* Nbre de pieces : 377
+* Prix S@H : 34,99€
+* Ratio prix/pièce : 9,3cts/pc
+* Minifigs : 3
 
 Ce set fait partie de la première vague 2017 de la gamme Marvel Super Heroes normalement disponible au premier janvier, mais qu’on pouvait trouver dans les stores dès la fin décembre.
 

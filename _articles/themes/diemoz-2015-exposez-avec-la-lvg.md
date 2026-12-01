@@ -20,8 +20,9 @@ C’est à Diemoz. La seconde édition de la Briqu’Expo Diemoz aura lieu les 1
 Installation à partir du Vendredi 11 Septembre 2015
 
 Ouverture au public :  
-**–** Samedi 12 Septembre de 11h00 à 19h00  
-**–** Dimanche 13 Septembre de 10h00 à 17h30
+
+* Samedi 12 Septembre de 11h00 à 19h00
+* Dimanche 13 Septembre de 10h00 à 17h30
 
 Le thème est : Les bolides.
 

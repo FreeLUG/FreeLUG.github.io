@@ -28,13 +28,14 @@ En août 2002, Gilles propose sur la liste lego-construction de se retrouver che
 **Pascal en pleine enchère sur ebay**
 
 Nous sommes 7 à se retrouver :  
-**–** Jac  
-**–** Jean-Louis B.  
-**–** Gilles M., évidemment  
-**–** Didier M. (accompagné de son fils et d’un de ses copains).  
-**–** Erik A.  
-**–** Pascal B.  
-**–** Denis L.
+
+* Jac
+* Jean-Louis B.
+* Gilles M., évidemment
+* Didier M. (accompagné de son fils et d’un de ses copains).
+* Erik A.
+* Pascal B.
+* Denis L.
 
 A ce jour, tous sont encore dans l’aventure FreeLUG !
 
@@ -43,8 +44,9 @@ Au delà des discussions sur nos jouets favoris, nous abordons du sujet d’une 
 Dès lors, le projet est proposé sur la liste lego-construction.
 
 Deux étapes sont menées en parallèle :  
-**–** rédiger les statuts ;  
-**–** trouver un nom pour l’association.
+
+* rédiger les statuts ;
+* trouver un nom pour l’association.
 
 En novembre, les statuts sont soumis à débat, ainsi qu’un vote en ligne avec les nombreuses propositions de noms, parmi lesquelles se trouve FreeLUG, Jean-Louis proposant de mettre à disposition de l’association le site et le nom.
 

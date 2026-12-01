@@ -17,29 +17,32 @@ CR de la réunion du CA du 07 Août 2019
 _Début de séance : 20h50_
 
 _Présents (6) :_  
-**–** Erik Amzallag  
-**–** Pierre Charles  
-**–** Jérôme Teissier  
-**–** Richard Lemeiter  
-**–** Philippe Label  
-**–** Pierrick Francou
+
+* Erik Amzallag
+* Pierre Charles
+* Jérôme Teissier
+* Richard Lemeiter
+* Philippe Label
+* Pierrick Francou
 
 _Excusés (3) :_  
-**–** Xavier Viallefont  
-**–** Sébastien Hamon  
-**–** Xavier Claudel
+
+* Xavier Viallefont
+* Sébastien Hamon
+* Xavier Claudel
 
 _Absents (2) :_  
-**–** Pierre Laurenge  
-**–** Philippe Zytka
+
+* Pierre Laurenge
+* Philippe Zytka
 
 _Ordre du jour :_
 
-**–** Expositions  
-**–** Bilan Briqu’Events  
-**–** Remplacement d’Alexis  
-**–** Choix du lieu de la prochaine Assemblée Générale  
-**–** Point adhérents
+* Expositions
+* Bilan Briqu’Events
+* Remplacement d’Alexis
+* Choix du lieu de la prochaine Assemblée Générale
+* Point adhérents
 
 ## Expositions
 

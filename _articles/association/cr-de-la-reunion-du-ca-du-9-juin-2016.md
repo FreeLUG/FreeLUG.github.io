@@ -17,41 +17,43 @@ CR de la réunion du CA du 9 juin 2016
 _Début de séance : 20h40_
 
 _Présents (10) :_  
-**–** Erik Amzallag  
-**–** Pierre Charles arrivé à 21:10 (procuration de vote pour Richard pour le 1er vote  
-**–** Antoine Clément-Larosière  
-**–** Daniela Drost  
-**–** Sébastien Hamon  
-**–** Philippe Label  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Xavier Viallefont  
-**–** Yannick Vignat
+
+* Erik Amzallag
+* Pierre Charles arrivé à 21:10 (procuration de vote pour Richard pour le 1er vote
+* Antoine Clément-Larosière
+* Daniela Drost
+* Sébastien Hamon
+* Philippe Label
+* Pierre Laurenge
+* Richard Lemeiter
+* Xavier Viallefont
+* Yannick Vignat
 
 _Excusés (2) :_  
-**–** Arnaud Gindre (procuration de vote pour Erik)  
-**–** Jérôme Teissier (Procuration de vote pour Pierre L.)
+
+* Arnaud Gindre (procuration de vote pour Erik)
+* Jérôme Teissier (Procuration de vote pour Pierre L.)
 
 _Absents (0) :_
 
 _Ordre du jour :_
 
-**–** Expos validées  
-**–** Point Briqu’Events  
-**–** BE Montdidier  
-**–** BE Veneux-les-Sablons  
-**–** BE Lomme  
-**–** BE Toulouse  
-**–** BC Villeurbanne  
-**–** Expo Versailles  
-**–** CoR  
-**–** Briques Simon  
-**–** Projet partenariat FreeLUG/Chaîne des puys  
-**–** REF  
-**–** FreeLUG 2.0  
-**–** Bulk ? News ?  
-**–** Point adhérents  
-**–** Point Compta
+* Expos validées
+* Point Briqu’Events
+* BE Montdidier
+* BE Veneux-les-Sablons
+* BE Lomme
+* BE Toulouse
+* BC Villeurbanne
+* Expo Versailles
+* CoR
+* Briques Simon
+* Projet partenariat FreeLUG/Chaîne des puys
+* REF
+* FreeLUG 2.0
+* Bulk ? News ?
+* Point adhérents
+* Point Compta
 
 ## Expositions validées
 

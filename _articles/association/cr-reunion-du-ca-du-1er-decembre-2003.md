@@ -17,16 +17,17 @@ source_url: "https://www.freelug.org/spip.php?article184"
 
 ## Ordre du jour
 
-**–** point sur l’assurance  
-**–** préparation AG 2004  
-**–** discussion d’ajout/modification d’article au règlement intérieur (à faire valider ensuite en AG)  
-**–** accord pour création de CD de l’expo de betton  
-**–** accord pour achat de 50 T-shirts présentant un défaut (bleu pale) à un prix très intéressant  
-**–** accord pour participation à une journée robotique en partenariat avec une asso étudiante de polytechnique
+* point sur l’assurance
+* préparation AG 2004
+* discussion d’ajout/modification d’article au règlement intérieur (à faire valider ensuite en AG)
+* accord pour création de CD de l’expo de betton
+* accord pour achat de 50 T-shirts présentant un défaut (bleu pale) à un prix très intéressant
+* accord pour participation à une journée robotique en partenariat avec une asso étudiante de polytechnique
 
 Autres points proposés par nos adhérents :  
-**–** Possibilité d’avoir la plaquette au format PDF plutôt que PNG.  
-**–** Projet d’aller à LEGOland Allemagne / Danemark / Angleterre ensemble (pour l’été / automne 2004) ?
+
+* Possibilité d’avoir la plaquette au format PDF plutôt que PNG.
+* Projet d’aller à LEGOland Allemagne / Danemark / Angleterre ensemble (pour l’été / automne 2004) ?
 
 ## Séance
 
@@ -88,7 +89,7 @@ Ensuite on lance un sondage pour savoir qui viendra et quand.
 
 ## discussion d’ajout/modification d’article au règlement interieur (à faire valider ensuite en AG 2004)
 
-**–** Ramener la date d’inscription pour l’année suivante à 2 mois et non pas 6 mois. Ce point sera modifier pour l’AG et soumis au vote des adhérents.
+* Ramener la date d’inscription pour l’année suivante à 2 mois et non pas 6 mois. Ce point sera modifier pour l’AG et soumis au vote des adhérents.
 
 ## accord pour création de CD de l’expo de betton
 

@@ -18,8 +18,9 @@ Jean-Marc de Morlaix y présentera ses désormais célèbres ferries, tandis qu�
 A proximité immédiate, les villes de Lannion et Perros-Guirec, ainsi que la côte de granit rose.
 
 Horaires d’ouverture :  
-**–** samedi de 14h00 avec possibilité de nocturne jusqu’à 22h  
-**–** dimanche de 10h00 à 19h00  
-**–** lundi de 10h00 à 17h30
+
+* samedi de 14h00 avec possibilité de nocturne jusqu’à 22h
+* dimanche de 10h00 à 19h00
+* lundi de 10h00 à 17h30
 
 Venez nous y rencontrer !

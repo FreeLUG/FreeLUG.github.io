@@ -17,13 +17,13 @@ Appelé "la petite voiture", elle n’en rappelle pas moins la célèbre Smart.
 
 ## La boîte
 
-**–** Numéro du set : 3177  
-**–** Nom de la boîte : la petite voiture  
-**–** Gamme : CITY  
-**–** Année : 2010  
-**–** Nombre de pièces : 43  
-**–** Nombre de minifig : 1  
-**–** Prix moyen constaté : 5€ , disponible sur le [shop](http://shop.lego.com/ByTheme/Product.aspx?p=3177&cn=339&d=9)
+* Numéro du set : 3177
+* Nom de la boîte : la petite voiture
+* Gamme : CITY
+* Année : 2010
+* Nombre de pièces : 43
+* Nombre de minifig : 1
+* Prix moyen constaté : 5€ , disponible sur le [shop](http://shop.lego.com/ByTheme/Product.aspx?p=3177&cn=339&d=9)
 
 Voici donc l’avant de la boîte. On voit bien la minifig.
 

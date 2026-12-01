@@ -109,5 +109,5 @@ _Pierre / Tribolego_
 
 ## Galerie photos
 
-**–** [JAC](/galeries/559989ecb13202ba596b1654/)  
-**–** [Mamy danny](/galeries/1f8988425d8129476dac2582/)
+* [JAC](/galeries/559989ecb13202ba596b1654/)
+* [Mamy danny](/galeries/1f8988425d8129476dac2582/)

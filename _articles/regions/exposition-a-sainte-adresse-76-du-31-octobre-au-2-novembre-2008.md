@@ -20,12 +20,12 @@ Un bassin nous est accessible pour faire naviguer tout ce qui peut flotter.
 
 ![](/media/archive/2008/33bdd61cf88bdec8b5744917.jpg)
 
-**–** Dates d’exposition : du vendredi 31 octobre au dimanche 2 novembre 2008  
-**–** Lieu : Salle Paul Vatine, Collège de la Hève, Le Havre - Sainte Adresse (76)  
-**–** Tarif : 2€  
-**–** Vendredi : 10h-19h  
-**–** Samedi : 10h-19h30  
-**–** Dimanche : 10h-18h
+* Dates d’exposition : du vendredi 31 octobre au dimanche 2 novembre 2008
+* Lieu : Salle Paul Vatine, Collège de la Hève, Le Havre - Sainte Adresse (76)
+* Tarif : 2€
+* Vendredi : 10h-19h
+* Samedi : 10h-19h30
+* Dimanche : 10h-18h
 
 Coupons d’invitations disponibles, me contacter : breard.pascal at laposte.net
 

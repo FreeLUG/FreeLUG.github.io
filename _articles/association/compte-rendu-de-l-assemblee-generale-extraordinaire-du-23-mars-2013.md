@@ -21,11 +21,12 @@ Nous allons mettre à jour les statuts pour se conformer à nos réelles activit
 Pas de question sur la modification des statuts de l’association.
 
 Vote par bulletin secret :  
-**–** Pour : 82  
-**–** Contre : 12  
-**–** Abstention : 10  
-**–** Nul : 2  
-**–** Non exprimé : 7
+
+* Pour : 82
+* Contre : 12
+* Abstention : 10
+* Nul : 2
+* Non exprimé : 7
 
 **La modification des statuts est adoptée à 82 voix contre 12.**
 

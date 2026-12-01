@@ -86,7 +86,7 @@ La carré de cheese slopes
 
 Il existe plusieurs méthodes possibles pour agencer les _cheese slopes_. Voici un aperçu de certaines d’entre elles.
 
-**–** **Carrés** : Une des techniques des plus simples et courantes d’agencer les _cheese slopes_ est d’aligner des rangs de carrés formés à partir de _cheese slopes_ en utilisant différentes couleurs afin de créer une image ou un motif.
+* **Carrés** : Une des techniques des plus simples et courantes d’agencer les _cheese slopes_ est d’aligner des rangs de carrés formés à partir de _cheese slopes_ en utilisant différentes couleurs afin de créer une image ou un motif.
 
 Ces carrés peuvent être orientés de quatre manières comme montré dans l’image suivante :
 
@@ -110,7 +110,7 @@ De multiples motifs géométriques variés peuvent-être créés à partir de ce
 
 **Image 3.4 : Motifs fait avec des carrés “cheese slopes”**
 
-**–** **Autres formes** : Il existe d’autres formes qui peuvent être utilisées pour créer des motifs intéressants. Les trapèzes, les losanges (et autre parallélogrammes), les triangles et les hexagones sont aussi des formes utiles à la réalisation des motifs. Quelques unes de ces formes sont présentées dans l’image 3.5. En entrelaçant ces formes, ou des variations de ces formes, en prêtant particulièrement attention aux couleurs, on peut créer de multiples motifs qui seront potentiellement magnifiques.
+* **Autres formes** : Il existe d’autres formes qui peuvent être utilisées pour créer des motifs intéressants. Les trapèzes, les losanges (et autre parallélogrammes), les triangles et les hexagones sont aussi des formes utiles à la réalisation des motifs. Quelques unes de ces formes sont présentées dans l’image 3.5. En entrelaçant ces formes, ou des variations de ces formes, en prêtant particulièrement attention aux couleurs, on peut créer de multiples motifs qui seront potentiellement magnifiques.
 
 ![](/media/archive/f2a436e4bd55be1900641bc9.jpg)
 
@@ -126,7 +126,7 @@ Voici deux exemples de motifs créés à partir des formes décrites précédemm
 
 **Image 3.7 : Entrelacement de triangles formés à partir de trapèzes**
 
-**–** **Un assemblage “fou”** : Parfois, vous voudriez réaliser une mosaïque qui ne peut être assemblée à partir d’un arrangement ordonné de _cheese slopes_. Si vous avez une image spécifique à l’esprit, essayez d’abord de créer le motif à partir de _cheese slopes_ et de plaques lisses 1x1 (ou des plaques et des briques). Ensuite, essayez de remplir les vides avec d’autres _cheese slope_ et d’autres plaques lisses.
+* **Un assemblage “fou”** : Parfois, vous voudriez réaliser une mosaïque qui ne peut être assemblée à partir d’un arrangement ordonné de _cheese slopes_. Si vous avez une image spécifique à l’esprit, essayez d’abord de créer le motif à partir de _cheese slopes_ et de plaques lisses 1x1 (ou des plaques et des briques). Ensuite, essayez de remplir les vides avec d’autres _cheese slope_ et d’autres plaques lisses.
 
 Par exemple, pour la mosaïque de l’araignée en image 3.8, j’ai tout d’abord arrangé des _cheese slope_ et des plaques lisses blanches de façon à créer approximativement la forme du corps. La partie la plus délicate a été ensuite de reprendre la mosaïque pour remplir l’espace restant en noir. J’ai expérimenté avec différentes formes et angles en essayant de combler les vides du mieux que possible. Une grande variété de formes a été utilisée pour remplir l’espace en noir : de nombreux rectangles, triangles, trapèzes et autres hexagones ont été nécessaires. Il restait un petit nombre de vides quand j’ai fini la mosaïque mais la couleur noir permet ce genre d’approximation sans impacter le rendu final et on peut à peine distinguer les vides restants.
 
@@ -313,10 +313,11 @@ Quelle que soit la façon dont une mosaïque est planifiée, si elle est assez c
 Parfois, combler les espaces vides sera aussi facile que d’insérer une ou deux plaques lisses supplémentaires. D’autres fois, vous pourrez substituer des formes dans la mosaïque avec des formes similaires d’une taille légèrement différente. Cela doit être fait en respectant le choix des couleurs employées. Selon la configuration, certaines substitutions ne fonctionneront pas car elles engendreront trop de différences visuelles.
 
 Voici quelques suggestions de substitutions. Ces motifs sont illustrés dans l’image 3.5.  
-**–** _Trapézoïdes :_ Ajoutez ou ôtez des plaques ou plaques lisses entre les _cheese slopes_. (Voir l’image 3.5, ligne du haut)  
-**–** _Parallélogrames :_ Ajoutez ou ôtez des plaques ou plaques lisses entre les _cheese slopes_. (Voir l’image 3.5, seconde ligne)  
-**–** _Hexagones :_ Les hexagones peuvent être créés de différentes façons, avec des dimensions très légèrement différentes. Si l’hexagone est composé de deux trapézoïdes, vous pouvez ajuster le nombres de plaques pour le faire plus ou moins grand. Les hexagones peuvent aussi être fait de 3 rhomboèdres. Ils sont plus difficilement ajustables, mais alors faire l’échange avec des hexagones fait de deux trapèzoïdes apportera souvent de l’aide (tant que cela est possible dans le rendu de couleurs discordantes). (Voir la troisième ligne de l’image 3.5.)  
-**–** _Rectangles :_ Ils sont disponibles en de nombreuses longueurs variées. Vous pouvez voir différentes longueurs de rectangles dans l’image 6.1. Toutes les mesures sont effectuées en demi-plaques. Si vous utilisez seulement les briques, plaques et plaques lisses, les rectangles sont tous de longueurs multiples de deux. Mais avec l’ajout de _cheese slopes_ en configuration "carrée", vous pouvez obtenir des longueurs impaires de façon approximative.
+
+* _Trapézoïdes :_ Ajoutez ou ôtez des plaques ou plaques lisses entre les _cheese slopes_. (Voir l’image 3.5, ligne du haut)
+* _Parallélogrames :_ Ajoutez ou ôtez des plaques ou plaques lisses entre les _cheese slopes_. (Voir l’image 3.5, seconde ligne)
+* _Hexagones :_ Les hexagones peuvent être créés de différentes façons, avec des dimensions très légèrement différentes. Si l’hexagone est composé de deux trapézoïdes, vous pouvez ajuster le nombres de plaques pour le faire plus ou moins grand. Les hexagones peuvent aussi être fait de 3 rhomboèdres. Ils sont plus difficilement ajustables, mais alors faire l’échange avec des hexagones fait de deux trapèzoïdes apportera souvent de l’aide (tant que cela est possible dans le rendu de couleurs discordantes). (Voir la troisième ligne de l’image 3.5.)
+* _Rectangles :_ Ils sont disponibles en de nombreuses longueurs variées. Vous pouvez voir différentes longueurs de rectangles dans l’image 6.1. Toutes les mesures sont effectuées en demi-plaques. Si vous utilisez seulement les briques, plaques et plaques lisses, les rectangles sont tous de longueurs multiples de deux. Mais avec l’ajout de _cheese slopes_ en configuration "carrée", vous pouvez obtenir des longueurs impaires de façon approximative.
 
 ![](/media/archive/843e5919dcca27be4137172f.jpg)
 
@@ -334,24 +335,24 @@ Remplir les vides n’est pas chose aisée. Essayez, encore... et encore. Et si 
 
 Voici quelques indications qui je l’espère vous rendront aisée la création d’une mosaïque _Cheese Slope_ :
 
-**–** Utilisez une pince à épiler ou des cure-dents pour pousser les pièces dans leur emplacement. Ces petites pièces peuvent s’avérer difficiles à manipuler, alors même qu’elles ont tendance à se renverser. C’est toujours pratique d’avoir un outil pour les redresser.
+* Utilisez une pince à épiler ou des cure-dents pour pousser les pièces dans leur emplacement. Ces petites pièces peuvent s’avérer difficiles à manipuler, alors même qu’elles ont tendance à se renverser. C’est toujours pratique d’avoir un outil pour les redresser.
 
-**–** N’ayez pas peur de faire des essais ! N’ayez pas peur d’essayer des choses qui semblent impossibles - cela pourrait ne pas l’être - et même si ça l’est, cela pourrait vous donner d’autres idées.
+* N’ayez pas peur de faire des essais ! N’ayez pas peur d’essayer des choses qui semblent impossibles - cela pourrait ne pas l’être - et même si ça l’est, cela pourrait vous donner d’autres idées.
 
-**–** Il est utile d’avoir beaucoup de _cheese slopes_ sous la main, qu’elles viennent d’un Pick-a-Brick ou de BrickLink. Il est extrêmement difficile d’avoir assez de ces pièces en achetant seulement des boîtes, à moins que vous n’achetiez beaucoup de boîtes.
+* Il est utile d’avoir beaucoup de _cheese slopes_ sous la main, qu’elles viennent d’un Pick-a-Brick ou de BrickLink. Il est extrêmement difficile d’avoir assez de ces pièces en achetant seulement des boîtes, à moins que vous n’achetiez beaucoup de boîtes.
 
-**–** Vous pouvez parfaitement utiliser des plaques lisses imprimées dans une mosaïque puisque l’impression ne se verra pas. Pour certaines tailles et couleurs, vous pourriez d’ailleurs ne pas avoir le choix puisqu’elles seront les seules largement disponibles.
+* Vous pouvez parfaitement utiliser des plaques lisses imprimées dans une mosaïque puisque l’impression ne se verra pas. Pour certaines tailles et couleurs, vous pourriez d’ailleurs ne pas avoir le choix puisqu’elles seront les seules largement disponibles.
 
-**–** Toutes les _cheese slopes_ ne se valent pas. Certaines, spécialement les transparentes et certaines trouvées dans les Pick-a-Brick, sont un petit peu plus grandes que les autres. Cela peut être gênant, tout spécialement pour les mosaïques dont les dimensions sont si précises. C’est pourquoi il est nécessaire de pouvoir s’adapter, et d’ajuster votre mosaïque si un problème survient.
+* Toutes les _cheese slopes_ ne se valent pas. Certaines, spécialement les transparentes et certaines trouvées dans les Pick-a-Brick, sont un petit peu plus grandes que les autres. Cela peut être gênant, tout spécialement pour les mosaïques dont les dimensions sont si précises. C’est pourquoi il est nécessaire de pouvoir s’adapter, et d’ajuster votre mosaïque si un problème survient.
 
-**–** Et enfin... n’abandonnez jamais ! Faire des mosaïques _Cheese Slope_ n’est pas facile, mais cela devient plus facile avec la pratique.
+* Et enfin... n’abandonnez jamais ! Faire des mosaïques _Cheese Slope_ n’est pas facile, mais cela devient plus facile avec la pratique.
 
 ## Partie 8 : Webographie
 
-**–** [Groupe Flickr Cubes _Cheese Slope_](http://www.flickr.com/groups/1274619@N21/)  
-**–** [Groupe Flickr Vitraux LEGO](http://www.flickr.com/groups/legostainedglass/)  
-**–** [Mes motifs et mosaïques _Cheese Slope_ sur Flickr](http://www.flickr.com/photos/eilonwy77/sets/72157624654616941/)  
-**–** [Ma collection de motifs sur Flickr](http://www.flickr.com/photos/eilonwy77/collections/72157625595331135/)  
-**–** [Guide des vitraux sur Classic-Castle.com](http://www.classic-castle.com/howto/articles/slopestainedglass.html)  
-**–** [Une mosaïque _Cheese Slope_ : Un guide pas-à-pas](http://mosaicbricks.blogspot.com/2012/02/how-to-make-cheese-slope-mosaic.html)  
-**–** [Grilles d’aide au dessin en ligne](http://incompetech.com/graphpaper/)
+* [Groupe Flickr Cubes _Cheese Slope_](http://www.flickr.com/groups/1274619@N21/)
+* [Groupe Flickr Vitraux LEGO](http://www.flickr.com/groups/legostainedglass/)
+* [Mes motifs et mosaïques _Cheese Slope_ sur Flickr](http://www.flickr.com/photos/eilonwy77/sets/72157624654616941/)
+* [Ma collection de motifs sur Flickr](http://www.flickr.com/photos/eilonwy77/collections/72157625595331135/)
+* [Guide des vitraux sur Classic-Castle.com](http://www.classic-castle.com/howto/articles/slopestainedglass.html)
+* [Une mosaïque _Cheese Slope_ : Un guide pas-à-pas](http://mosaicbricks.blogspot.com/2012/02/how-to-make-cheese-slope-mosaic.html)
+* [Grilles d’aide au dessin en ligne](http://incompetech.com/graphpaper/)

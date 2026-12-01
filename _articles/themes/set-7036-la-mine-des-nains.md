@@ -25,13 +25,13 @@ Ce set fait parti de la nouvelle gamme Castel de LEGO. On y trouve notamment de 
 
 ## Fiche signalétique
 
-**–** **Gamme** : Castle  
-**–** **Désignation** : La mine des nains (Dwarves’ Mine)  
-**–** **Référence** : 7036  
-**–** **Année** : 2007  
-**–** **Nombre de pièces** : 575 (inventaire Peeron)  
-**–** **Nombre de minifigs** : 6 + 1 troll géant  
-**–** **Prix moyen constaté** : 49,99 € (mai 2008)
+* **Gamme** : Castle
+* **Désignation** : La mine des nains (Dwarves’ Mine)
+* **Référence** : 7036
+* **Année** : 2007
+* **Nombre de pièces** : 575 (inventaire Peeron)
+* **Nombre de minifigs** : 6 + 1 troll géant
+* **Prix moyen constaté** : 49,99 € (mai 2008)
 
 ![](/media/archive/2008/6841a6578126e46dcbe18c1b.webp)
 

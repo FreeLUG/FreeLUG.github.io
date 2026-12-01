@@ -16,21 +16,22 @@ Réunion suite à l’assemblée générale du 29 mars 2025, afin de décider la
 
 ## Ordre du jour
 
-**–** composition du bureau de l’association  
-**–** examen des demandes de validation d’exposition
+* composition du bureau de l’association
+* examen des demandes de validation d’exposition
 
 _Début de séance : 21h08_
 
 ## Membres
 
 **Présents (7) :**  
-**–** Emmanuel Bonnard  
-**–** François Disdier  
-**–** Mickaël Delahaye  
-**–** Nicolas Charnay  
-**–** Nicolas Weeger  
-**–** Sébastien Hamon  
-**–** Stéphane Paradot
+
+* Emmanuel Bonnard
+* François Disdier
+* Mickaël Delahaye
+* Nicolas Charnay
+* Nicolas Weeger
+* Sébastien Hamon
+* Stéphane Paradot
 
 ## Composition du bureau de l’association
 
@@ -41,19 +42,21 @@ Le cadre légal des associations Loi de 1901 nécessite de désigner au minimum 
 Compte tenu de l’effectif réduit du conseil d’administration, il est décidé que certains postes pourront donner lieu à cumul.
 
 La composition du bureau adoptée par les membres est la suivante :  
-**–** président : Emmanuel Bonnard  
-**–** secrétaire : Sébastien Hamon  
-**–** trésorier : Nicolas Charnay  
-**–** président adjoint : Stéphane Paradot  
-**–** secrétaire adjoint : Nicolas Weeger  
-**–** trésorier adjoint : Mickaël Delahaye
+
+* président : Emmanuel Bonnard
+* secrétaire : Sébastien Hamon
+* trésorier : Nicolas Charnay
+* président adjoint : Stéphane Paradot
+* secrétaire adjoint : Nicolas Weeger
+* trésorier adjoint : Mickaël Delahaye
 
 Les postes suivants sont également pourvus :  
-**–** suivi du matériel : Sébastien Hamon  
-**–** suivi des dotations BE/CORs/GFC : Sébastien Hamon  
-**–** suivi des expositions : Stéphane Paradot  
-**–** suivi du bulk : Stéphane Paradot  
-**–** suivi des CORs : Emmanuel Bonnard
+
+* suivi du matériel : Sébastien Hamon
+* suivi des dotations BE/CORs/GFC : Sébastien Hamon
+* suivi des expositions : Stéphane Paradot
+* suivi du bulk : Stéphane Paradot
+* suivi des CORs : Emmanuel Bonnard
 
 _Remarque :_ Nicolas Charnay pose la question d’un conflit d’intérêt puisqu’Emmanuel Bonnard est à la fois membre d’un COR et responsable du suivi des CORs. Emmanuel Bonnard répond que, par son rôle de président de l’association, stimuler les CORs fait déjà partie de son rôle.
 

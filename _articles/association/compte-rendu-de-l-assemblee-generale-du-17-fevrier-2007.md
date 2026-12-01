@@ -16,9 +16,10 @@ _La présentation faite pendant l’Assemblée Générale est disponible dans la
 ## Ordre du jour
 
 _Ordre du jour :_  
-**–** bilan moral ;  
-**–** bilan financier ;  
-**–** questions ouvertes.
+
+* bilan moral ;
+* bilan financier ;
+* questions ouvertes.
 
 ## Séance
 
@@ -29,16 +30,18 @@ Cinquante-neuf (59) personnes étaient présentes ou représentées.
 **Rapport moral**
 
 Le président Pascal Brugier déroule la présentation du rapport moral.  
-**–** activités particulières ;  
-**–** activités traditionnelles ;  
-**–** activités prochaines.
+
+* activités particulières ;
+* activités traditionnelles ;
+* activités prochaines.
 
 Les différents responsables des évènements interviennent durant la présentation pour faire un bref résumé de l’évènement.
 
 _Vote d’approbation du rapport moral :_  
-**–** Contre : 1  
-**–** Abstention : 1  
-**–** Pour : 57
+
+* Contre : 1
+* Abstention : 1
+* Pour : 57
 
 **Rapport financier**
 
@@ -51,18 +54,20 @@ _Budget 2007_
 Il est demandé si l’association peut obtenir des subventions. Le président explique que pour la commune de Saint-Michel-Sur-Orge, les subventions vont de 8 euroS pour les petites à 80 euroS pour les grosses (comme les associations sportives). Il n’y a donc pas grand intérêt à demander des subventions. Il est rappelé que la municipalité prête la salle pour l’Assemblée Générale.
 
 _Vote d’approbation du rapport financier :_  
-**–** Contre : 2  
-**–** Abstention : 5 (dont les trésoriers)  
-**–** Pour : 52
+
+* Contre : 2
+* Abstention : 5 (dont les trésoriers)
+* Pour : 52
 
 **Election du Conseil d’Administration**
 
 Résultats du vote à bulletin secret :  
-**–** Erik Amzallag : 53 voix ;  
-**–** Didier Malon : 49 voix ;  
-**–** Didier Enjary : 48 voix ;  
-**–** Marc Schickelé : 41 voix ;  
-**–** Gilles Michelleti : 39 voix.
+
+* Erik Amzallag : 53 voix ;
+* Didier Malon : 49 voix ;
+* Didier Enjary : 48 voix ;
+* Marc Schickelé : 41 voix ;
+* Gilles Michelleti : 39 voix.
 
 Les quatre premiers cités sont donc élus pour 3 ans.
 
@@ -99,21 +104,24 @@ Plus généralement, le CA remercie l’ensemble des membres ayant participé à
 _Heure : 18H15_ Note du secrétaire : les détails des candidatures sont disponibles dans la zone adhérents.
 
 _Présentation de Jean-Marc :_  
-**–** ouverture au public le samedi après-midi et dimanche après-midi ;  
-**–** opération conjointe avec le club de maquette de Morlaix  
-**–** prix de la location de la salle : 1999 euros ;  
-**–** il est prévu 800 visiteurs à 3,00 euros l’entrée pour financer la location. Ce nombre est basé sur celui de l’année passée lors de l’exposition de maquettes.
+
+* ouverture au public le samedi après-midi et dimanche après-midi ;
+* opération conjointe avec le club de maquette de Morlaix
+* prix de la location de la salle : 1999 euros ;
+* il est prévu 800 visiteurs à 3,00 euros l’entrée pour financer la location. Ce nombre est basé sur celui de l’année passée lors de l’exposition de maquettes.
 
 _Présentation de JAC :_  
-**–** salle entre Vichy et Thiers ;  
-**–** tarif de la location : 120 euros ;  
-**–** présence du public pas obligatoire ;  
-**–** camping, chambre d’hôte ;  
-**–** salle équipée.
+
+* salle entre Vichy et Thiers ;
+* tarif de la location : 120 euros ;
+* présence du public pas obligatoire ;
+* camping, chambre d’hôte ;
+* salle équipée.
 
 Résultat du vote à main levée :  
-**–** Jean-Marc : 12 voix  
-**–** JAC : 35 voix
+
+* Jean-Marc : 12 voix
+* JAC : 35 voix
 
 _Quelqu’un dans le public demande la possibilité d’avoir un microphone pour la prochaine AG. Il faut également penser à fournir le numéro de téléphone de la salle de l’AG pour la prochaine année._
 
@@ -128,18 +136,21 @@ Gilles est nommé au CA par neuf voix contre une. Gilles accepte de rejoindre le
 **Election du bureau**
 
 _Définition des postes (approuvée à l’unanimité) :_  
-**–** Président : Pascal Brugier  
-**–** Vice Président : Jean Louis Bergamo  
-**–** Secrétaire : Erik Amzallag  
-**–** Secrétaire adjoint : Emmanuel Bonnard  
-**–** Trésorier : Marc Schickelé  
-**–** Trésorier adjoint : Gaël Frazier
+
+* Président : Pascal Brugier
+* Vice Président : Jean Louis Bergamo
+* Secrétaire : Erik Amzallag
+* Secrétaire adjoint : Emmanuel Bonnard
+* Trésorier : Marc Schickelé
+* Trésorier adjoint : Gaël Frazier
 
 _Ordre du jour :_  
-**–** Exposition de Lyon en octobre 2007 : l’accord est donné.  
-**–** Expositions en Bretagne par Jean-Marc : l’accord est donné.  
-**–** Point sur le MAE : un message doit être communiqué aux adhérents pour proposer des idées d’animations.
+
+* Exposition de Lyon en octobre 2007 : l’accord est donné.
+* Expositions en Bretagne par Jean-Marc : l’accord est donné.
+* Point sur le MAE : un message doit être communiqué aux adhérents pour proposer des idées d’animations.
 
 Les points suivants sont portés à la prochaine réunion :  
-**–** Création de nouveaux badges  
-**–** Production de nouveaux vêtements.
+
+* Création de nouveaux badges
+* Production de nouveaux vêtements.

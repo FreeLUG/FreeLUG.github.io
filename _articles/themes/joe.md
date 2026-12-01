@@ -79,17 +79,17 @@ C’est pourquoi la version 001 vous est présentée, car elle permet beaucoup p
 
 Notices réalisées à la main ainsi que la liste des pièces. Suivront prochainement les Notices MLcad.
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Notice-JOE-001.pdf "PDF - 13.4 Mio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/3c5a956d734aaf56108f0569.pdf "PDF - 13.4 Mio")
 
 **Notice JOE 001**
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Notice-JOE-002.pdf "PDF - 14.1 Mio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/9a147f487d8a888113ac0d72.pdf "PDF - 14.1 Mio")
 
 **Notice JOE 002**
 
 Visages de "JOE" possibles, à imprimer sur transparent autocollant, pour le blanc des dents ou la pupille des yeux, des petits morceaux de papier blanc placés derrière et le tour est joué.
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/Visages_JOE.pdf "PDF - 213.6 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/e32a1138a855e9a1965e184a.pdf "PDF - 213.6 kio")
 
 **Visages de JOE**
 

@@ -40,16 +40,17 @@ source_url: "https://www.freelug.org/spip.php?article2509"
 Le CA a décidé il y a plusieurs mois déjà d’organiser sur un week-end un groupe de travail entre les organisateurs de Briqu’Events (Briqu’Expo et Briqu’Convention) afin de partager un retour d’expérience et mettre en place une série de documents et outils qui permettront de faciliter le travail des membres organisant des événements.
 
 Pour cela, les personnes suivantes ont répondu présent à l’appel :  
-**–** Pierre Laurenge et Fabrice Ville (pour la Briqu’Convention Villeurbanne)  
-**–** Daniela Drost (pour la Briqu’Expo Veneux-Les Sablons)  
-**–** Kris Heirman (pour la Briqu’Expo Combrailles)  
-**–** Denis Laurençon (pour la Briqu’Expo la Ville du Bois)  
-**–** Christophe Roudet (pour la Briqu’Expo Montdidier)  
-**–** Yannick Vignat (pour la Briqu’Expo Diemoz, et référent BE auprès des organisateurs)  
-**–** Antoine Clément-Larosière (pour la Briqu’Expo Rhône-Alpes)  
-**–** Denis Havart (pour un futur événement dans la région toulousaine)  
-**–** Philippe Label en tant que trésorier de l’association  
-**–** Erik Amzallag en tant que président de l’association et membre du CA ayant été présent à tous les Briqu’Events.
+
+* Pierre Laurenge et Fabrice Ville (pour la Briqu’Convention Villeurbanne)
+* Daniela Drost (pour la Briqu’Expo Veneux-Les Sablons)
+* Kris Heirman (pour la Briqu’Expo Combrailles)
+* Denis Laurençon (pour la Briqu’Expo la Ville du Bois)
+* Christophe Roudet (pour la Briqu’Expo Montdidier)
+* Yannick Vignat (pour la Briqu’Expo Diemoz, et référent BE auprès des organisateurs)
+* Antoine Clément-Larosière (pour la Briqu’Expo Rhône-Alpes)
+* Denis Havart (pour un futur événement dans la région toulousaine)
+* Philippe Label en tant que trésorier de l’association
+* Erik Amzallag en tant que président de l’association et membre du CA ayant été présent à tous les Briqu’Events.
 
 Manquait à l’appel un représentant de la Briqu’Expo de Lomme en raison d’une contrainte de dernière minute.
 

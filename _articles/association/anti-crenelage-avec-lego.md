@@ -53,10 +53,11 @@ Pour construire une mosaïque en noir et blanc avec une couleur additionnelle (g
 Le même processus fonctionne avec d’autres couleurs pour le fond et la forme, tant qu’on utilise des briques de couleur intermédiaire pour le lissage. Les exemples précédents utilisent respectivement du bleu clair et du vert clair pour lisser des mosaïques bleues et vertes sur un fond blanc. Les couleurs LEGO effectivement produites limitent les possibilités. De plus, les coloris exotiques sont aussi plus chers et limitent vos choix, surtout pour des projets d’ampleur.
 
 **Parmi d’autres, voici des méthodes pour améliorer ou affiner l’anti-crénelage :**  
-**–** Utilisez plus de couleurs. Par exemple, si deux couleurs intermédiaires sont employées, les règles peuvent être ajustées pour créer quatre niveaux (< 25%, entre 25% et 50%, entre 50% et 75%, > %75).  
-**–** Ajustez les niveaux pour les nuances qui ne sont pas exactement intermédiaires. Par exemple, si le gris est plus foncé que le mi-chemin entre le blanc et le noir, alors les pourcentages concernant le gris pourraient être remontés pour compenser. Par exemple < 50%, entre 50% et %80, >%80.  
-**–** Utilisez, pour plusieurs briques proches qui sont justes au dessus ou au dessous d’un niveau, la couleur de l’autre côté de la limite. Cela évitera d’avoir des zones trop claires ou trop sombres.  
-**–** Effectuez plusieurs essais pour évaluer le lissage. Faites les additions et changements de couleurs de manières progressives et comparer les résultats. Je recommande de faire ce type d’évaluation à l’aide d’un logiciel de dessin sur un ordinateur car c’est plus rapide que de le faire avec de vraies briques.
+
+* Utilisez plus de couleurs. Par exemple, si deux couleurs intermédiaires sont employées, les règles peuvent être ajustées pour créer quatre niveaux (< 25%, entre 25% et 50%, entre 50% et 75%, > %75).
+* Ajustez les niveaux pour les nuances qui ne sont pas exactement intermédiaires. Par exemple, si le gris est plus foncé que le mi-chemin entre le blanc et le noir, alors les pourcentages concernant le gris pourraient être remontés pour compenser. Par exemple < 50%, entre 50% et %80, >%80.
+* Utilisez, pour plusieurs briques proches qui sont justes au dessus ou au dessous d’un niveau, la couleur de l’autre côté de la limite. Cela évitera d’avoir des zones trop claires ou trop sombres.
+* Effectuez plusieurs essais pour évaluer le lissage. Faites les additions et changements de couleurs de manières progressives et comparer les résultats. Je recommande de faire ce type d’évaluation à l’aide d’un logiciel de dessin sur un ordinateur car c’est plus rapide que de le faire avec de vraies briques.
 
 Ce sont quelques idées. Il y a des livres et des sites internet qui détaillent les algorithmes d’anti-crénelage en image de synthèse.
 

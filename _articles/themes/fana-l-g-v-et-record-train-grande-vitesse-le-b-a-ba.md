@@ -14,10 +14,11 @@ source_url: "https://www.freelug.org/spip.php?article1136"
 Il s’agit, dans le cadre d’expositions, de faire un layout « ligne Train Grande Vitesse » afin de battre le record du monde de vitesse du T.G.V. en LEGO.
 
 Ce concept se développe donc autour de plusieurs axes :  
-**–** la voie elle-même (notée LGV) : sa géométrie et les alimentations électriques ;  
-**–** les trains à grande vitesse qui rouleront sur cette ligne pour battre le record ;  
-**–** le chronométrage et l’homologation du record ;  
-**–** la décoration de la LGV.
+
+* la voie elle-même (notée LGV) : sa géométrie et les alimentations électriques ;
+* les trains à grande vitesse qui rouleront sur cette ligne pour battre le record ;
+* le chronométrage et l’homologation du record ;
+* la décoration de la LGV.
 
 ![](/media/archive/2010/cff7096dfe88f24b5af8aa98.webp)
 
@@ -42,9 +43,10 @@ Une alimentation électrique puissante de 0 à 60 V / 15 Ampères est mise en pl
 **Pupitre de commande**
 
 Le pupitre de commande sera conçu de façon à afficher clairement 3 zones d’alimentation électrique :  
-**–** zone verte de 0 à 9 volts ;  
-**–** zone orange de 9 à 12 volts ;  
-**–** zone rouge au dessus de 12 volts.
+
+* zone verte de 0 à 9 volts ;
+* zone orange de 9 à 12 volts ;
+* zone rouge au dessus de 12 volts.
 
 Un arrêt d’urgence coup de poing sera mis en place.
 
@@ -61,8 +63,9 @@ Les enfants qui souhaitent concourir doivent obligatoirement être accompagnés 
 ## Les trains grande vitesse
 
 Deux catégories sont ouvertes :  
-**–** une catégorie "record officiel" ;  
-**–** une catégorie "prototype".
+
+* une catégorie "record officiel" ;
+* une catégorie "prototype".
 
 **Catégorie "record officiel"**
 
@@ -81,14 +84,15 @@ Par définition, un train grande vitesse est un train roulant à plus de 200 Km/
 Un train grande vitesse présenté doit exister dans la réalité. Le constructeur du train devra fournir à la commission technique les photos du train réel ayant servi de modèle.
 
 Une commission technique composée d’experts statuera sur l’éligibilité de chaque rame T.G.V. à participer aux tentatives de record sur les critères suivants :  
-**–** la rame doit être composée de 2 motrices et 3 voitures minimum soit 5 éléments en tout ;  
-**–** la rame doit être immédiatement reconnaissable comme étant un train à grande vitesse existant (preuves photos à l’appui) et être proportionnée correctement ;  
-**–** la rame doit être construite uniquement avec des pièces LEGO, motorisation comprise ;  
-**–** aucune pièce ne doit être collée y compris au moyen d’autocollants ou autres pelliculages de décoration pour le matériel roulant (caisse des locomotives et des voitures) ;  
-**–** aucune pièce ne doit être coupée ;  
-**–** largeur minimum des motrices et des voitures de la rame : 6 tenons ;  
-**–** aucune modification n’est permise sur une rame après son homologation par la commission d’expert (ou alors la rame doit repasser devant la commission avant sa tentative) ;  
-**–** Nota : les moteurs LEGO sont considérées comme un assemblage de pièces LEGO : ils peuvent donc être désassemblés ou réassemblés.
+
+* la rame doit être composée de 2 motrices et 3 voitures minimum soit 5 éléments en tout ;
+* la rame doit être immédiatement reconnaissable comme étant un train à grande vitesse existant (preuves photos à l’appui) et être proportionnée correctement ;
+* la rame doit être construite uniquement avec des pièces LEGO, motorisation comprise ;
+* aucune pièce ne doit être collée y compris au moyen d’autocollants ou autres pelliculages de décoration pour le matériel roulant (caisse des locomotives et des voitures) ;
+* aucune pièce ne doit être coupée ;
+* largeur minimum des motrices et des voitures de la rame : 6 tenons ;
+* aucune modification n’est permise sur une rame après son homologation par la commission d’expert (ou alors la rame doit repasser devant la commission avant sa tentative) ;
+* Nota : les moteurs LEGO sont considérées comme un assemblage de pièces LEGO : ils peuvent donc être désassemblés ou réassemblés.
 
 _A propos de la motorisation_
 
@@ -111,9 +115,10 @@ Le chronométrage se fera sur une longueur de exactement 10 mètres sur la voie 
 Le train à grande vitesse le plus rapide est celui qui met le moins de temps pour parcourir les 10 mètres.
 
 Pour chaque course de tentative de record, la rame doit être conduite par son propriétaire. Une course de tentative de record se fait au moins sur 3 tours :  
-**–** 1er tour de chauffe (obligatoire) ;  
-**–** 2ème tour pour mesure de la vitesse ;  
-**–** 3ème tour pour rentrer au "garage".
+
+* 1er tour de chauffe (obligatoire) ;
+* 2ème tour pour mesure de la vitesse ;
+* 3ème tour pour rentrer au "garage".
 
 Lors des séquences de record, chaque T.G.V. ne peut faire qu’une tentative puis doit rentrer au garage pour laisser le T.G.V. suivant tenter le record.
 
@@ -126,8 +131,9 @@ L’affichage du résultat (vitesse atteinte sur les 10 mètre pour le run) se f
 La nouveauté de Fana’briques 2010 !
 
 Deux catégories sont ouvertes :  
-**–** une catégorie "record officiel" ;  
-**–** une catégorie "prototype".
+
+* une catégorie "record officiel" ;
+* une catégorie "prototype".
 
 Il s’agit d’un concours où le train le plus rapide (de chaque catégorie) sur un tour gagne le concours. Aucune assistance extérieure est autorisée lors du tour complet chronométré pour ce concours.
 
@@ -145,10 +151,11 @@ La LGV sera posée **sur** la plaque de devant. L’exposant ne doit rien constr
 ## La commission technique
 
 Elle est composée d’experts n’ayant pas de "T.G.V." en compétition :  
-**–** un "Président" de la commission ;  
-**–** deux membres organisateurs du record ;  
-**–** un membre de l’organisation de l’exposition ;  
-**–** un membre à prendre parmi les exposants présents.
+
+* un "Président" de la commission ;
+* deux membres organisateurs du record ;
+* un membre de l’organisation de l’exposition ;
+* un membre à prendre parmi les exposants présents.
 
 Soit un total de 5 personnes.
 
@@ -157,5 +164,6 @@ Soit un total de 5 personnes.
 Nous proposons aussi que la LGV puisse être ouverte pour un concours (ou juste pour le fun) aux enfants. Dans ce cas, nous assurons uniquement l’encadrement technique, toutes les autres modalités étant à définir par l’exposition dans le cadre de son programme d’animation.
 
 L’ouverture de la LGV aux enfants :  
-**–** ne doit pas pénaliser le Record de vitesse et le concours sur un tour ;  
-**–** est faite sous l’entière responsabilité de l’exposition.
+
+* ne doit pas pénaliser le Record de vitesse et le concours sur un tour ;
+* est faite sous l’entière responsabilité de l’exposition.

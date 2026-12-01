@@ -55,16 +55,16 @@ On découvre une section assez grande réservée à la présentation de l’impl
 
 ![](/media/archive/2007/a8e8fdd4603d4776ef407807.webp)
 
-**–** de la First LEGO League,  
-**–** du BrickJournal,  
-**–** du magazine Wired traitant de l’implication des fans dans le développement du produit NXT,  
-**–** du développement par des fans du set LEGO Hobby Train,  
-**–** du programme LEGO Ambassador à travers une vidéo,  
-**–** des rencontres de fans comme le LEGOWORLD,
+* de la First LEGO League,
+* du BrickJournal,
+* du magazine Wired traitant de l’implication des fans dans le développement du produit NXT,
+* du développement par des fans du set LEGO Hobby Train,
+* du programme LEGO Ambassador à travers une vidéo,
+* des rencontres de fans comme le LEGOWORLD,
 
 ![](/media/archive/2007/ea72f6ddd523267fbfb95d16.webp)
 
-**–** une borne internet permet de surfer sur les sites de la communauté : Lugnet, brickshelf, 1000steine...
+* une borne internet permet de surfer sur les sites de la communauté : Lugnet, brickshelf, 1000steine...
 
 ![](/media/archive/2007/198f70d858ab4a4c832fa916.webp)
 

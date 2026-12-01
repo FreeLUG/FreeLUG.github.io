@@ -17,28 +17,30 @@ CR de la réunion du CA du 23 mars 2019
 _Début de séance : 18h26_
 
 _Présents (10) :_  
-**–** Erik Amzallag  
-**–** Pierre Charles  
-**–** Xavier Claudel  
-**–** Xavier Viallefont  
-**–** Sébastien Hamon  
-**–** Jérôme Teissier  
-**–** Richard Lemeiter  
-**–** Philippe Label  
-**–** Pierrick Francou  
-**–** Philippe Zytka
+
+* Erik Amzallag
+* Pierre Charles
+* Xavier Claudel
+* Xavier Viallefont
+* Sébastien Hamon
+* Jérôme Teissier
+* Richard Lemeiter
+* Philippe Label
+* Pierrick Francou
+* Philippe Zytka
 
 _Excusés (2) :_
 
-**–** Pierre Laurenge  
-**–** Alexis Philippot
+* Pierre Laurenge
+* Alexis Philippot
 
 _Absents (0) :_
 
 _Ordre du jour :_  
-**–** Composition du bureau  
-**–** Attribution des rôles  
-**–** Sujet divers
+
+* Composition du bureau
+* Attribution des rôles
+* Sujet divers
 
 ## Composition du bureau
 

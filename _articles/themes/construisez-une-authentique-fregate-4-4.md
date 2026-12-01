@@ -9,9 +9,9 @@ source_id: 1247
 source_url: "https://www.freelug.org/spip.php?article1247"
 ---
 
-**–** [Etapes 1 à 3](/articles/construisez-une-authentique-fregate-1-4/)  
-**–** [Etapes 4 à 6](/articles/construisez-une-authentique-fregate-2-4/)  
-**–** [Etapes 7 à 9](/articles/construisez-une-authentique-fregate-3-4/)
+* [Etapes 1 à 3](/articles/construisez-une-authentique-fregate-1-4/)
+* [Etapes 4 à 6](/articles/construisez-une-authentique-fregate-2-4/)
+* [Etapes 7 à 9](/articles/construisez-une-authentique-fregate-3-4/)
 
 ## Dernière étape : Mise en forme
 

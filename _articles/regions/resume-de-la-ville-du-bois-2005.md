@@ -93,5 +93,6 @@ Ci-dessous, le lien vers les BD gagantes :
 [http://gallery.freelug.org/main.php...](http://gallery.freelug.org/main.php/v/dlaurencon/Expo-La-Ville-du-Bois-2005/Concours/)
 
 Galeries de photos :  
-**–** [Photos de Frogleap](http://gallery.freelug.org/main.php/v/Frogleap/ExpositionsLego/La-Ville-Du-Bois-2005/)  
-**–** [Photos de Didier](http://gallery.freelug.org/main.php/v/La-Gallerie-de-qdm/Expositions/2005-La+Ville+du+Bois/)
+
+* [Photos de Frogleap](http://gallery.freelug.org/main.php/v/Frogleap/ExpositionsLego/La-Ville-Du-Bois-2005/)
+* [Photos de Didier](http://gallery.freelug.org/main.php/v/La-Gallerie-de-qdm/Expositions/2005-La+Ville+du+Bois/)

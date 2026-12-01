@@ -85,7 +85,7 @@ _Erik B_
 
 ## Photos
 
-**–** [Photos de Jean-Marc](/galeries/ad56230c03076780bb8f1958/)  
-**–** [Photos de Daniela](/galeries/f768802fac1791afb5a82803/)  
-**–** [Photos de Sébastien](/galeries/17947bd3ffb57260aa3d6cd2/)  
-**–** [Photos de Xavier](/galeries/17ba8c3ca415d9590d8a4648/)
+* [Photos de Jean-Marc](/galeries/ad56230c03076780bb8f1958/)
+* [Photos de Daniela](/galeries/f768802fac1791afb5a82803/)
+* [Photos de Sébastien](/galeries/17947bd3ffb57260aa3d6cd2/)
+* [Photos de Xavier](/galeries/17ba8c3ca415d9590d8a4648/)

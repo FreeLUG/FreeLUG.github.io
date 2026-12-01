@@ -17,32 +17,35 @@ CR de la réunion du CA du 10 Juillet 2013
 _Début de séance : 20h47_
 
 _Présents (9) :_  
-**–** Erik Amzallag  
-**–** Pierre Charles  
-**–** Sébastien Hamon  
-**–** Daniela Drost  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Jérémy Roblin  
-**–** Jérôme Teissier  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Pierre Charles
+* Sébastien Hamon
+* Daniela Drost
+* Pierre Laurenge
+* Richard Lemeiter
+* Jérémy Roblin
+* Jérôme Teissier
+* Xavier Viallefont
 
 _Excusés (1) :_  
-**–** Philippe Label
+
+* Philippe Label
 
 _Absents (2) :_  
-**–** Emmanuel Bonnard  
-**–** Jean-Claude Petit
+
+* Emmanuel Bonnard
+* Jean-Claude Petit
 
 _Ordre du jour :_
 
-**–** Expositions  
-**–** Point REF  
-**–** Point BRIQU’Expos  
-**–** Point commande groupées  
-**–** Point comptabilité  
-**–** Assurance  
-**–** Date de la prochaine réunion du CA
+* Expositions
+* Point REF
+* Point BRIQU’Expos
+* Point commande groupées
+* Point comptabilité
+* Assurance
+* Date de la prochaine réunion du CA
 
 ## Expositions
 

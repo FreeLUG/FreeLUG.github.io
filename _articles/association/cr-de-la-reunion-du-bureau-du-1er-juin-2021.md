@@ -17,13 +17,14 @@ CR de la réunion du bureau du 1er juin 2021
 _Début de séance : 20h45_
 
 _Présents (7) :_  
-**–** Erik Amzallag  
-**–** Chrystelle Aubin-Maquet  
-**–** Olivier Barbier  
-**–** Emmanuel Bonnard  
-**–** Xavier Claudel  
-**–** Sébastien Hamon  
-**–** Richard Lemeiter
+
+* Erik Amzallag
+* Chrystelle Aubin-Maquet
+* Olivier Barbier
+* Emmanuel Bonnard
+* Xavier Claudel
+* Sébastien Hamon
+* Richard Lemeiter
 
 _Excusés (0) :_
 
@@ -31,10 +32,10 @@ _Absents (0) :_
 
 _Ordre du jour :_
 
-**–** Point Briqu’Expo pour 2021  
-**–** REF  
-**–** Mise en place des rôles de chacun  
-**–** Commande vêtements
+* Point Briqu’Expo pour 2021
+* REF
+* Mise en place des rôles de chacun
+* Commande vêtements
 
 ## Point Briqu’Expo pour 2021
 

@@ -17,7 +17,7 @@ source_url: "https://www.freelug.org/spip.php?article342"
 
 ## Ordre du jour
 
-**–** Préparation de l’Assemblée Générale (AG)
+* Préparation de l’Assemblée Générale (AG)
 
 -   Appel à candidature :
     -   3 sièges à renouveler et 1 vacant. Les sortants sont Yann Laurent, Gilles Micheletti et Pascal Bréard.
@@ -26,45 +26,50 @@ source_url: "https://www.freelug.org/spip.php?article342"
 -   Carte de membre 2005
 -   Préparation de l’ordre du jour de l’AG, de la comptabilité et de la convocation.
 
-**–** Point sur la rédaction de la charte pour la présentation de réalisations commerciales des adhérents  
-**–** Point sur le bulk V2  
-**–** Participation éventuelle au Legofest à Turin  
-**–** Point sur la carte de voeux  
-**–** Point sur la participation de FreeLUG au Mondial de la maquette et du modèle réduit fin Avril  
-**–** Accord pour la participation à une petite exposition locale à Olivet le 6 Février 2005
+* Point sur la rédaction de la charte pour la présentation de réalisations commerciales des adhérents
+* Point sur le bulk V2
+* Participation éventuelle au Legofest à Turin
+* Point sur la carte de voeux
+* Point sur la participation de FreeLUG au Mondial de la maquette et du modèle réduit fin Avril
+* Accord pour la participation à une petite exposition locale à Olivet le 6 Février 2005
 
 ## Séance
 
 Présents (8) :  
-**–** Jean Louis Bergamo  
-**–** Gael Frazier  
-**–** Pascal Brugier  
-**–** Loys Bailly  
-**–** Erik Amzallag  
-**–** Philippe Label  
-**–** Gilles Micheletti  
-**–** Didier Malon
+
+* Jean Louis Bergamo
+* Gael Frazier
+* Pascal Brugier
+* Loys Bailly
+* Erik Amzallag
+* Philippe Label
+* Gilles Micheletti
+* Didier Malon
 
 Excusé (1) :  
-**–** Yann Laurent
+
+* Yann Laurent
 
 Absents (2) :  
-**–** Marc Schickelé  
-**–** Pascal Bréard
+
+* Marc Schickelé
+* Pascal Bréard
 
 _Début de séance : 20h08_
 
 ## Préparation AG
 
-**–** Trois sièges sont à renouveler et un est vacant. Les sortants sont Yann Laurent, Gilles Micheletti et Pascal Bréard.  
-**–** L’outil de vote en ligne connait actuellement quelques problèmes de fonctionnement. Les votes seront donc réalisés sur place. Pour les absents, un système de procuration va être mis en place. Une procuration sera materialisée par un e-mail envoyé au CA par le membre indiquant quelle personne le représentera, et un mail de confirmation de sa requête lui sera envoyé pour éviter toute tentative de fraude. Un adhérent peut se faire représenter par un membre du CA.
+* Trois sièges sont à renouveler et un est vacant. Les sortants sont Yann Laurent, Gilles Micheletti et Pascal Bréard.
+* L’outil de vote en ligne connait actuellement quelques problèmes de fonctionnement. Les votes seront donc réalisés sur place. Pour les absents, un système de procuration va être mis en place. Une procuration sera materialisée par un e-mail envoyé au CA par le membre indiquant quelle personne le représentera, et un mail de confirmation de sa requête lui sera envoyé pour éviter toute tentative de fraude. Un adhérent peut se faire représenter par un membre du CA.
 
 Pour cette procédure : 8 votes.
 
-**–** L’appel au renouvellement des cotisations a été réalisé.  
-**–** Nous allons essayer de réaliser la carte de membre 2005 pour l’AG afin de la distribuer sur place aux présents.  
+* L’appel au renouvellement des cotisations a été réalisé.
+* Nous allons essayer de réaliser la carte de membre 2005 pour l’AG afin de la distribuer sur place aux présents.
+
 Richard se propose pour la plastification des cartes.  
-**–** Pascal Brugier s’occupe de préparer le bilan annuel, Jean Louis de la convocation. L’assemblée générale débutera à 16H00.
+
+* Pascal Brugier s’occupe de préparer le bilan annuel, Jean Louis de la convocation. L’assemblée générale débutera à 16H00.
 
 Pour : 8 votes.
 

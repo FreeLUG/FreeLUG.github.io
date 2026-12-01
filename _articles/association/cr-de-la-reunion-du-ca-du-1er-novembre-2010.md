@@ -17,40 +17,45 @@ CR de la réunion du CA du lundi 01 novembre 2010.
 _Début de séance : 20h09_
 
 _Présents (9) :_  
-**–** Erik Amzallag  
-**–** Pierrick Dauny  
-**–** Daniela Drost  
-**–** Nicolas Huyard  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Jérôme Teissier  
-**–** Laurent Thevenard  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Pierrick Dauny
+* Daniela Drost
+* Nicolas Huyard
+* Pierre Laurenge
+* Richard Lemeiter
+* Jérôme Teissier
+* Laurent Thevenard
+* Xavier Viallefont
 
 _Excusé (1) :_  
-**–** Pierre Charles
+
+* Pierre Charles
 
 _Absent (1) :_  
-**–** Emmanuel Bonnard
+
+* Emmanuel Bonnard
 
 _Ordre du jour :_
 
 -   Expositions validées et/ou à valider  
-    **–** Exposition à Fontaine-la-Mallet les 16 et 17 octobre 2010.  
-    **–** Animation dans une prison en décembre.  
-    **–** Emission "C’est ma vie" avec M6.
+
+    * Exposition à Fontaine-la-Mallet les 16 et 17 octobre 2010.
+    * Animation dans une prison en décembre.
+    * Emission "C’est ma vie" avec M6.
 
 -   Autres points  
-    **–** Validation du changement de date de l’exposition à Parigné-l’Evêque.  
-    **–** Partenariat avec "La petite brique".  
-    **–** Point partenariat avec le PW de Lomme.  
-    **–** Point informatique pour le serveur du site.  
-    **–** Point comptabilité.  
-    **–** Point sur la commande de vêtements.  
-    **–** Point sur les expos en cours avec Laurent.  
-    **–** Point BJ  
-    **–** Point sur le voyage à Billund.  
-    **–** Stock de PLV fournies par LEGO.
+
+    * Validation du changement de date de l’exposition à Parigné-l’Evêque.
+    * Partenariat avec "La petite brique".
+    * Point partenariat avec le PW de Lomme.
+    * Point informatique pour le serveur du site.
+    * Point comptabilité.
+    * Point sur la commande de vêtements.
+    * Point sur les expos en cours avec Laurent.
+    * Point BJ
+    * Point sur le voyage à Billund.
+    * Stock de PLV fournies par LEGO.
 
 ## Expositions à valider
 

@@ -17,20 +17,22 @@ CR de la réunion du CA du 04 octobre 2022
 _Début de séance : 20h40_
 
 _Présents (8) :_  
-**–** Erik Amzallag  
-**–** Chrystelle Aubin-Maquet  
-**–** Olivier Barbier  
-**–** Pierre Charles  
-**–** François Disdier  
-**–** Florent Dumenil  
-**–** Sébastien Hamon  
-**–** Richard Lemeiter  
-**–** Didier Malon
+
+* Erik Amzallag
+* Chrystelle Aubin-Maquet
+* Olivier Barbier
+* Pierre Charles
+* François Disdier
+* Florent Dumenil
+* Sébastien Hamon
+* Richard Lemeiter
+* Didier Malon
 
 _Excusés (4) :_  
-**–** Emmanuel Bonnard  
-**–** Jean-Jacques Favot  
-**–** Stéphane Paradot
+
+* Emmanuel Bonnard
+* Jean-Jacques Favot
+* Stéphane Paradot
 
 _Ordre du jour :_
 

@@ -17,12 +17,15 @@ Pour l’Assemblée Générale qui aura lieu les 23 et 24 mars 2013, nous vous p
 
 Pour la première partie, nous vous demandons de construire le  
 bolide de votre choix, en respectant certains critères que voici :  
-**–** ce doit être un véhicule qui roule ;  
-**–** il ne doit pas dépasser la longueur de 32 tenons pour les besoins de la course du dimanche ;  
-**–** le véhicule doit être entièrement construit en brique LEGO ;  
-**–** il doit être entièrement nouveau. Aucune photo sur le net avant la  
+
+* ce doit être un véhicule qui roule ;
+* il ne doit pas dépasser la longueur de 32 tenons pour les besoins de la course du dimanche ;
+* le véhicule doit être entièrement construit en brique LEGO ;
+* il doit être entièrement nouveau. Aucune photo sur le net avant la
+
 présentation ;  
-**–** aucune limitation de hauteur ni du nombre de roues ;  
-**–** attention, seuls les membres à jour de cotisation peuvent participer.
+
+* aucune limitation de hauteur ni du nombre de roues ;
+* attention, seuls les membres à jour de cotisation peuvent participer.
 
 La course du dimanche se fera sur un circuit inspiré de [Race3000](http://www.brickset.com/detail/?set=3839-1) fait de baseplates routes, une plaque correspondant à une case.

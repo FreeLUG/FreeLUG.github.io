@@ -17,7 +17,8 @@ Le comité des fêtes de Tinqueux organise les samedi 15 et dimanche 16 mai 2010
 Le salon se tient à la salle des fêtes Guy Hallet, au gymnase Fredericq Bronquard et au parc Croix Cordier.
 
 Ouverture au public :  
-**–** le samedi 15 de 14h à 19h  
-**–** le dimanche 16 de 9h à 18h
+
+* le samedi 15 de 14h à 19h
+* le dimanche 16 de 9h à 18h
 
 Entrée : 3 euros, gratuit pour les enfants jusqu’à 12 ans accompagnés de leurs parents.

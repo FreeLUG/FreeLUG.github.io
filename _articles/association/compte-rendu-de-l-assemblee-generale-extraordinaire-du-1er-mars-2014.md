@@ -31,11 +31,11 @@ L’ensemble des nouveaux statuts est soumis aux votes des adhérents.
 
 Le vote se fait à bulletin secret.
 
-**–** Pour : 99  
-**–** Contre : 2  
-**–** Abstention : 2  
-**–** Nul : 3  
-**–** Non exprimé : 4
+* Pour : 99
+* Contre : 2
+* Abstention : 2
+* Nul : 3
+* Non exprimé : 4
 
 **Les nouveaux statuts sont approuvés.**
 

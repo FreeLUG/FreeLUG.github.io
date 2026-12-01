@@ -168,11 +168,12 @@ Comme cela l’a déjà été évoqué plus haut, cette édition 2004 était moi
 Ma contribution aura été très modeste cette année, car à part avoir fait la livraison des 3000 briques 2x3 pour les présentoirs du prez et régler un problème de soudure sur le grogneugneu de Vauban, j’ai l’impression de ne pas avoir fait grand chose. Mais comme j’étais venu quasiment les mains vides, j’ai pu repartir avec beaucoup de sachets Intertoys dans les bagages.
 
 Bravo à nos FreeLUGiens exposants pour leurs talents :  
-**–** la base Hoth n’a pas laissé les visiteurs de glace  
-**–** un super bon point à Christophe pour la présentation dynamique de ses créations - je te le répète, non seulement c’est bien ce que tu fais Christophe, mais en plus c’est beau !  
-**–** désolé Gaël, je ne te confierai pas mes gamins pour une prochaine colo... (quel boulot maintenant pour leur désapprendre à ne pas chanter en voiture !)  
-**–** merci à Dominique et Jean pour l’intendance  
-**–** et re-merci à Jean et à Gaël pour être venu nous chercher quand je me suis perdu à notre arrivée à 2h00 du matin (il est où ce bungalow 30 ? - Ah bon, je ne suis pas dans la bonne résidence ?) et pardon d’avoir réveillé les autres...
+
+* la base Hoth n’a pas laissé les visiteurs de glace
+* un super bon point à Christophe pour la présentation dynamique de ses créations - je te le répète, non seulement c’est bien ce que tu fais Christophe, mais en plus c’est beau !
+* désolé Gaël, je ne te confierai pas mes gamins pour une prochaine colo... (quel boulot maintenant pour leur désapprendre à ne pas chanter en voiture !)
+* merci à Dominique et Jean pour l’intendance
+* et re-merci à Jean et à Gaël pour être venu nous chercher quand je me suis perdu à notre arrivée à 2h00 du matin (il est où ce bungalow 30 ? - Ah bon, je ne suis pas dans la bonne résidence ?) et pardon d’avoir réveillé les autres...
 
 * * *
 
@@ -193,9 +194,10 @@ J’aimerais remercier tout l’équipe et surtout notre couple belge responsabl
 ## Liens
 
 Voici des liens vers les galleries de nos participants :  
-**–** Khan : [http://photos.freelug.org/main.php/...](/galeries/351cf67f277ca5315cd2979e/)  
-**–** JLB : [http://photos.freelug.org/main.php/...](/galeries/2447eee16d9712216803d98e/)  
-**–** HJR : [http://www.brickshelf.com/cgi-bin/g...](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=102945)
+
+* Khan : [http://photos.freelug.org/main.php/...](/galeries/351cf67f277ca5315cd2979e/)
+* JLB : [http://photos.freelug.org/main.php/...](/galeries/2447eee16d9712216803d98e/)
+* HJR : [http://www.brickshelf.com/cgi-bin/g...](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=102945)
 
 [^1]: Vient de la boisson préférée des hollandais, le 7UP. LEs p’tits francais ont vite deformé la chose pour hurler ZUUUUUUUUP à tout bout de champ :-)
 

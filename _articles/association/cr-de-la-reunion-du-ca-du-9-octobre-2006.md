@@ -15,25 +15,27 @@ CR de la réunion du CA du 9 Octobre 2006
 ## Ordre du jour
 
 Ordre du jour :  
-**–** Achat de banderoles  
-**–** Point sur le salon de la maquette 2007  
-**–** Point sur l’expo pour le téléthon  
-**–** Organisation d’une exposition au MAE ?  
-**–** Demande d’accord pour une animation dans un magasin par Jac
+
+* Achat de banderoles
+* Point sur le salon de la maquette 2007
+* Point sur l’expo pour le téléthon
+* Organisation d’une exposition au MAE ?
+* Demande d’accord pour une animation dans un magasin par Jac
 
 _Présents (12) :_  
-**–** Erik Amzallag  
-**–** Jean-Louis Bergamo  
-**–** Emmanuel Bonnard  
-**–** Pascal Bréard  
-**–** Pascal Brugier  
-**–** Gaël Frazier  
-**–** Nicolas Huyard  
-**–** Philippe Label  
-**–** Yann Laurent  
-**–** Eric Letang  
-**–** Didier Malon  
-**–** Marc Schickelé
+
+* Erik Amzallag
+* Jean-Louis Bergamo
+* Emmanuel Bonnard
+* Pascal Bréard
+* Pascal Brugier
+* Gaël Frazier
+* Nicolas Huyard
+* Philippe Label
+* Yann Laurent
+* Eric Letang
+* Didier Malon
+* Marc Schickelé
 
 _Début de séance : 20h10_
 
@@ -42,12 +44,13 @@ _Début de séance : 20h10_
 Suite à quelques demandes, de nouvelles banderoles vont être réalisées et réparties dans les régions qui participent régulièrement à des expositions.
 
 Cinq banderoles vont être commandées. L’association possédant déjà 2 banderoles et une affiche, les régions suivantes disposeront donc en permanence d’une banderole :  
-**–** Bretagne  
-**–** Rhône-Alpes  
-**–** Alsace  
-**–** Midi-Pyrénées  
-**–** Auvergne  
-**–** Ile-de-France
+
+* Bretagne
+* Rhône-Alpes
+* Alsace
+* Midi-Pyrénées
+* Auvergne
+* Ile-de-France
 
 Les 2 supports restant tourneront en fonction des besoins.
 

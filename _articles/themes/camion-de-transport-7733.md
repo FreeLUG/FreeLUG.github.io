@@ -15,9 +15,10 @@ Déjà disponible dans un magasin à la girafe, le camion 7733 prévu pour janvi
 ## La boîte
 
 Résumé :  
-**–** prix : 25 euro  
-**–** Nombre de pièces : 343  
-**–** Année : 2008
+
+* prix : 25 euro
+* Nombre de pièces : 343
+* Année : 2008
 
 La première surprise est le poids : pour sa taille, la boîte pèse plutôt lourd, c’est une bonne nouvelle.
 
@@ -44,13 +45,14 @@ Les quatre sachets permettent le montage successif du chariot élévateur, de la
 Impatient de découvrir les nouvelles pièces, je parcours rapidement les sachets.
 
 On y découvre :  
-**–** des briques pentues 4x1 18° ;  
-**–** des plates 1x2 avec deux clips horizontaux (en noir et vert) ;  
-**–** un toit de cabine ;  
-**–** une plate ronde 4x4 ;  
-**–** un nouveau cadre de fenêtre 4x3 ;  
-**–** une nouvelle échelle ;  
-**–** les nouvelles caisses.
+
+* des briques pentues 4x1 18° ;
+* des plates 1x2 avec deux clips horizontaux (en noir et vert) ;
+* un toit de cabine ;
+* une plate ronde 4x4 ;
+* un nouveau cadre de fenêtre 4x3 ;
+* une nouvelle échelle ;
+* les nouvelles caisses.
 
 ![](/media/archive/2007/eed0a28c821e82f5a015e318.webp)
 

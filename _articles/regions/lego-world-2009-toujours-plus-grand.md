@@ -29,9 +29,10 @@ Il faut dire que le LEGOWorld, c’est la fête par excellence. Comme on dit, il
 ## Le stand FreeLUG
 
 Notre stand était divisé en trois parties distinctes :  
-**–** la gamme Power Miners ;  
-**–** une partie ville et train ;  
-**–** et une partie médiévale.
+
+* la gamme Power Miners ;
+* une partie ville et train ;
+* et une partie médiévale.
 
 ![](/media/archive/2009/9adb7c484446000906334d49.webp)
 
@@ -140,12 +141,13 @@ Au chalet, nous occupions le reste de nos soirées autour de quelques bouteilles
 ## Dans les bagages
 
 Cette année, le package exposant contenait :  
-**–** un calendrier de l’avent (au choix entre le pirate et le city) ;  
-**–** une brique gravée 1x8 LEGO World 2009 ;  
-**–** une plaque avec six tiles 2x2 spéciales LEGO World (En réalité 7 Tiles 2x2 suite à une erreur de dates ;-)) ;  
-**–** un porte monnaie avec le logo LEGO World ;  
-**–** un CD audio LEGO World Hits ;  
-**–** le goodiebag distribué à la sortie contenant biscuit, bonbons (le tout immangeable) et le [sachet City 5627](http://brickset.com/detail/?Set=5627-1).
+
+* un calendrier de l’avent (au choix entre le pirate et le city) ;
+* une brique gravée 1x8 LEGO World 2009 ;
+* une plaque avec six tiles 2x2 spéciales LEGO World (En réalité 7 Tiles 2x2 suite à une erreur de dates ;-)) ;
+* un porte monnaie avec le logo LEGO World ;
+* un CD audio LEGO World Hits ;
+* le goodiebag distribué à la sortie contenant biscuit, bonbons (le tout immangeable) et le [sachet City 5627](http://brickset.com/detail/?Set=5627-1).
 
 Une loterie a désigné un gagnant parmi les participants étant restés les six jours, et c’est Manu qui repart avec le Faucon Millenium UCS !
 
@@ -177,27 +179,29 @@ Nous avons également choisi de prendre l’ensemble des diners sur place afin d
 Côté hébergement, à six, nous occupions un chalet complet. La nuit supplémentaire est appréciable pour rentrer de jour, l’esprit à peu près reposé.
 
 Côté matériel, nous avions prévu nos propres tables pour la partie Castle. En arrivant, les tables pour les trois dioramas étaient déjà installées, avec les nappes. Nous avons donc remplacé les tables de la partie Castle qui n’étaient pas très bonnes par les nôtres. Or nos tables provenaient de diverses personnes et étaient de différentes fabrications ! Et inexorablement certaines incompatibilités se sont présentées :  
-**–** des trous de fixation entres tables pas toujours aux même endroits ;  
-**–** des repérages d’éléments qui n’étaient que partiels ;  
-**–** de la visserie différentes (donc pas les mêmes clés pour le montage) ;  
-**–** des vis un peu courtes pour certains assemblages ;  
-**–** aussi quelques différences de niveau qui ont fait des décalages de plusieurs millimètres (le sol n’était peut être pas aussi plat qu’il pouvait y paraitre).
+
+* des trous de fixation entres tables pas toujours aux même endroits ;
+* des repérages d’éléments qui n’étaient que partiels ;
+* de la visserie différentes (donc pas les mêmes clés pour le montage) ;
+* des vis un peu courtes pour certains assemblages ;
+* aussi quelques différences de niveau qui ont fait des décalages de plusieurs millimètres (le sol n’était peut être pas aussi plat qu’il pouvait y paraitre).
 
 Les fauteuils et le matelas glissé sous une table ont été appréciés. Comme pour toutes expositions, ne pas oublier les rallonges et multiprises.
 
 Dans les détails divers, nous noterons :  
-**–** un besoin de traduction des bulletins d’informations journaliers De Bouwsteen en anglais ou français, même si c’est de la traduction automatique. Heureusement que nos amis belges nous aidaient pour nous informer de l’essentiel.  
-**–** l’absence de Jean-Louis ! Nous avons tout de même souhaité un bon anniversaire à Aurélia :)  
-**–** une certaine discrétion de Jan Beyer qui n’est resté que quelques jours au salon, a-t-il fait une petite visite de notre stand ?  
-**–** les 2 kg de pâtes pour 6 c’était beaucoup :) Merci à Manu notre cuisinier d’un soir !  
-**–** la visite de Melody et Pierre au salon  
-**–** prévoir des dictionnaires pour éviter la barrière de la langue lors des longues mais trop courtes soirées au chalet...
+
+* un besoin de traduction des bulletins d’informations journaliers De Bouwsteen en anglais ou français, même si c’est de la traduction automatique. Heureusement que nos amis belges nous aidaient pour nous informer de l’essentiel.
+* l’absence de Jean-Louis ! Nous avons tout de même souhaité un bon anniversaire à Aurélia :)
+* une certaine discrétion de Jan Beyer qui n’est resté que quelques jours au salon, a-t-il fait une petite visite de notre stand ?
+* les 2 kg de pâtes pour 6 c’était beaucoup :) Merci à Manu notre cuisinier d’un soir !
+* la visite de Melody et Pierre au salon
+* prévoir des dictionnaires pour éviter la barrière de la langue lors des longues mais trop courtes soirées au chalet...
 
 ## Galeries photos
 
-**–** [Galerie d’Erik](/galeries/d7b4b1107269a6b6d1b4ab56/)  
-**–** [Galerie d’Eric](/galeries/2f2e3666ef37dbfbf3a2b7ec/)  
-**–** [Galerie de PierreL](/galeries/f18bf43bd9d1329aed97e2f7/)
+* [Galerie d’Erik](/galeries/d7b4b1107269a6b6d1b4ab56/)
+* [Galerie d’Eric](/galeries/2f2e3666ef37dbfbf3a2b7ec/)
+* [Galerie de PierreL](/galeries/f18bf43bd9d1329aed97e2f7/)
 
 ## Epilogue
 

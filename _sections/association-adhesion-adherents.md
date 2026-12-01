@@ -8,7 +8,7 @@ source_url: "https://freelug.org/spip.php?rubrique64"
 description: "Rubrique dédiée aux adhérents de FreeLUG. Ils peuvent y faire une
   petite page personnelle où ils se présentent et présentent leur intérêt pour
   la petite brique."
-parent: "/association/adhesion/"
+parent: "/association/"
 ---
 
 Rubrique dédiée aux adhérents de FreeLUG. Ils peuvent y faire une petite page personnelle où ils se présentent et présentent leur intérêt pour la petite brique.

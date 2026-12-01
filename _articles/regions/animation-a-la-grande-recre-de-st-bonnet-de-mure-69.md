@@ -62,10 +62,11 @@ Pour mettre le diorama en valeur, nous avons décidé de réaliser un décor pou
 **Décor pour le fond de la vitrine**
 
 Le jour J, nous nous sommes retrouvés dans le magasin pour la mise en place :  
-**–** Installation de la vitrine pour la première fois  
-**–** Mise en place du décor pour le fond de la vitrine  
-**–** Installation du diorama  
-**–** Fermeture de la vitrine
+
+* Installation de la vitrine pour la première fois
+* Mise en place du décor pour le fond de la vitrine
+* Installation du diorama
+* Fermeture de la vitrine
 
 ![](/media/archive/2014/71275a52f7420115fb4431bf.webp)
 

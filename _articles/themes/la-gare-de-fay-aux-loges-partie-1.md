@@ -49,6 +49,6 @@ Ci-dessous, une vue virtuelle de cette partie du quai. En situation, je place de
 
 La suite au prochain numéro, en espérant que vous n’êtes pas trop pressé...
 
-[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/AbriQuai.ldr.zip "Zip - 1010 octets")
+[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](/media/archive/documents/3d9ef9149ae1e60aaae1a4ff.zip "Zip - 1010 octets")
 
 **Abri de quai.**

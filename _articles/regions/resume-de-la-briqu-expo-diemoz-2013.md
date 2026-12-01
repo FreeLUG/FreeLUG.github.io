@@ -284,10 +284,11 @@ Dorénavant mon père fait parti de l’aventure, en même temps vu mon stand ne
 [![](/media/archive/2013/fd67ea0e03880cfc92fdab68.webp)](/media/archive/2013/original-29061239528f19a20ae0dca4.webp)
 
 Quel souvenirs de ce week-end ?  
-**–** un public toujours aussi agréable et curieux de tout.  
-**–** des gens qui découvrent et/ou redécouvrent les LEGO.  
-**–** des dioramas de qualité.  
-**–** et puis un chiffre, plus de 6800 visiteurs ! Notre record est donc battu ! Mais je ne suis ni jaloux, ni vexé ! Bien au contraire, je suis ravi. Ravi d’y avoir participé, ravi de voir que les expositions de nos petites briques ont de plus en plus de succès. Cela me motive encore plus, pour la deuxième édition de "Fans de Briques LEGO".
+
+* un public toujours aussi agréable et curieux de tout.
+* des gens qui découvrent et/ou redécouvrent les LEGO.
+* des dioramas de qualité.
+* et puis un chiffre, plus de 6800 visiteurs ! Notre record est donc battu ! Mais je ne suis ni jaloux, ni vexé ! Bien au contraire, je suis ravi. Ravi d’y avoir participé, ravi de voir que les expositions de nos petites briques ont de plus en plus de succès. Cela me motive encore plus, pour la deuxième édition de "Fans de Briques LEGO".
 
 Merci de m’avoir invité, et accueilli à Dièmoz.
 

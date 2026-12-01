@@ -82,8 +82,10 @@ Malgré ses dimensions impressionnantes, la prise en main est facile. Il est à 
 **03 - Rémi L. - "Mecha Père Noël (Non ce n’est pas vrai, il est gentil !)"**  
 Voila le Mecha du Père-Noël. Tout dans la démesure, cet immense robot est aussi grand qu’un immeuble et aussi magique que le Père Noël, il peut donc changer de taille à volonté. Il sait être grand pour traverser les grandes étendues enneigées et minuscule pour passer les conduits de cheminé.  
 Son corps est composé de 2 niveaux :  
-**–**  Un 1er niveau qui comprend la cuisine avec le four surpuissant de la Mère-Noël. il permet de cuire 2 fournées de cookies à la fois pour fournir ce gourmand de Père-Noël pendant cette longue nuit. On y trouve également un atelier de retouche de dernière minute pour les cadeaux endommagés dans le transport. Ne vous inquiétez pas, tout est magique, la peinture n’est pas toxique et peut même se manger. D’ailleurs la Mère Noël l’utilise comme colorant dans certains de ses gâteaux.  
-**–**  2ème niveau qui comprend un grand poste de pilotage équipé de 2 fauteuils en cuir blanc pivotant à 360°. Il est équipé de 3 puissants ordinateurs pour gérer la machinerie, une pendule qui se met automatiquement à l’heure selon le pays traversé mais surtout, il est équipé de la vieille boussole du Père-Noël qui équipe habituellement son traineau. Et oui, ce vieux monsieur ne perd jamais le Nord . Le Nez rouge de Rudolph a été créé artificiellement sur le radar qui orne le dessus du robot.  
+
+* Un 1er niveau qui comprend la cuisine avec le four surpuissant de la Mère-Noël. il permet de cuire 2 fournées de cookies à la fois pour fournir ce gourmand de Père-Noël pendant cette longue nuit. On y trouve également un atelier de retouche de dernière minute pour les cadeaux endommagés dans le transport. Ne vous inquiétez pas, tout est magique, la peinture n’est pas toxique et peut même se manger. D’ailleurs la Mère Noël l’utilise comme colorant dans certains de ses gâteaux.
+* 2ème niveau qui comprend un grand poste de pilotage équipé de 2 fauteuils en cuir blanc pivotant à 360°. Il est équipé de 3 puissants ordinateurs pour gérer la machinerie, une pendule qui se met automatiquement à l’heure selon le pays traversé mais surtout, il est équipé de la vieille boussole du Père-Noël qui équipe habituellement son traineau. Et oui, ce vieux monsieur ne perd jamais le Nord . Le Nez rouge de Rudolph a été créé artificiellement sur le radar qui orne le dessus du robot.
+
 Ce robot géant peut s’asseoir pour que les occupants puissent monter et descendre plus facilement mais l’échelle peut se déplier jusqu’au sol si le robot est coincé en position debout. Il faut parer à toute éventualité. L’échelle repliée se rabat sur la porte évitant ainsi les accidents stupides.  
 Pas besoin de sortir du robot pour distribuer les cadeaux, le robot a le bras suffisamment long pour les prendre lui-même dans la hotte et les déposer au pied du sapin.  
 Pas sur que pour Noël 2022, le Père Noël veuille reprendre son ancien traineau avec ses rennes. On s’habitue vite au confort.
@@ -128,7 +130,8 @@ Robolphe peut également attraper les cadeaux pour aider le Père Noël dans la 
 * * *
 
 **L’heureux gagnant de ce concours est :**  
-**–** **04 - Erik A. - "Robolphe, le mécha du Père Noël"** qui remporte le set LEGO **Ref 21311 - Voltron**
+
+* **04 - Erik A. - "Robolphe, le mécha du Père Noël"** qui remporte le set LEGO **Ref 21311 - Voltron**
 
 **Classement :**  
 1\. Erik A. (33 pts)  
@@ -137,20 +140,21 @@ Robolphe peut également attraper les cadeaux pour aider le Père Noël dans la 
 4\. Jean Michel R. (5 pts)
 
 **Composition du jury catégorie réelle :**  
-**–** Mathieu W. (GFC)  
-**–** Pierre C. (Tribolego) (GFC)  
-**–** Xavier D. (GFC)  
-**–** Charles F. (GFC)  
-**–** Cyril L.  
-**–** Alexandre D.  
-**–** Jeremie D.  
-**–** Norman H.  
-**–** Frank S.  
-**–** Sebastien le Q.  
-**–** Wilfried R.  
-**–** Julia R.  
-**–** Elisabeth L.  
-**–** Céline D.
+
+* Mathieu W. (GFC)
+* Pierre C. (Tribolego) (GFC)
+* Xavier D. (GFC)
+* Charles F. (GFC)
+* Cyril L.
+* Alexandre D.
+* Jeremie D.
+* Norman H.
+* Frank S.
+* Sebastien le Q.
+* Wilfried R.
+* Julia R.
+* Elisabeth L.
+* Céline D.
 
 * * *
 
@@ -158,9 +162,10 @@ Robolphe peut également attraper les cadeaux pour aider le Père Noël dans la 
 
 **01 - Xavier D. - "Mecha Clauss"**  
 Le Mecha Claus est un Prototype permettant d’accueillir 4 personnes :  
-**–** Mr Clauss dans le cockpit,  
-**–** Mme Clauss dans la hotte de cuisine  
-**–** 1 siège par pied pour accueillir un lutin et suppléer Mr Clauss quand il a les mains occupé à manger les cookies de Mme Clauss
+
+* Mr Clauss dans le cockpit,
+* Mme Clauss dans la hotte de cuisine
+* 1 siège par pied pour accueillir un lutin et suppléer Mr Clauss quand il a les mains occupé à manger les cookies de Mme Clauss
 
 [![](/media/archive/2022/a68f5d20a13a403712467acd.png)](/media/archive/2022/original-d80a8d12354a59333031dbb5.png)
 

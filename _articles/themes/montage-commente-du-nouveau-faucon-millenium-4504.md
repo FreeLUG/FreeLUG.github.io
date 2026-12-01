@@ -12,12 +12,12 @@ source_url: "https://www.freelug.org/spip.php?article262"
 
 ## Description et liens techniques
 
-**–** [LUGNET](http://guide.lugnet.com/set/4504)  
-**–** Inventaire [bricklink](http://www.bricklink.com/catalogItemInv.asp?S=4504-1)  
-**–** [Shop@Home](http://shop.lego.com/product.asp?p=4504)  
-**–** Prix : 149,99 €  
-**–** Nombre de pièces : 985  
-**–** Prix par piece : 0,15 €
+* [LUGNET](http://guide.lugnet.com/set/4504)
+* Inventaire [bricklink](http://www.bricklink.com/catalogItemInv.asp?S=4504-1)
+* [Shop@Home](http://shop.lego.com/product.asp?p=4504)
+* Prix : 149,99 €
+* Nombre de pièces : 985
+* Prix par piece : 0,15 €
 
 ## Découverte
 

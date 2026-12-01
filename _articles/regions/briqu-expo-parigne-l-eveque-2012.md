@@ -123,7 +123,7 @@ Malheureusement, tout à une fin.... et le dimanche soir, il a fallu fermer les 
 
 Deux jours marathon, une affluence record en comparaison de l’année passée (environ 1500 visiteurs sur les deux jours), une organisation aux petits soins avec nous, notamment grâce aux bénévoles venus prêter main forte à l’entrée, et pour gérer les repas. **Merci à vous !** Petite pensée pour ceux et celles qui auraient voulus venir mais n’ont pas pu pour diverses raisons. **Merci** à mon sac de couchage qui m’a bien trahi pendant la nuit de samedi à dimanche en m’empêchant de dormir plus de quatre heures. **Merci** aux visiteurs d’être aussi étonnés, curieux, surpris, et aux enfants avec leurs yeux pétillants (tout comme les grands-parents !).
 
-**–** [Extrait issu du blog www.lego-blog.fr](http://www.lego-blog.fr/index.php?post/Briqu-Expo-Parigne-2012)
+* [Extrait issu du blog www.lego-blog.fr](http://www.lego-blog.fr/index.php?post/Briqu-Expo-Parigne-2012)
 
 ## Une expo multi-thèmes (Rémi)
 
@@ -221,10 +221,10 @@ Pour conclure je dirai juste :
 
 ## Galeries photos et vidéo
 
-**–** [Galerie photos d’Erik](/galeries/5cb69ee002457b12e90532e5/)  
-**–** [Galerie photos de Damien](/galeries/cc06340d026eb53bbe210c94/)  
-**–** [Vidéo du GBB](http://www.youtube.com/watch?v=5SZtys8RLag)  
-**–** [Galerie photos de Stéphane](https://picasaweb.google.com/stebenard/19052012LEGOBriquExpo2012DeParigneLEveque?authuser=0&authkey=Gv1sRgCK-s9d2I3tiVGA&feat=directlink)  
-**–** [Galerie photos de Stéphane (Mosaïque)](https://picasaweb.google.com/stebenard/19052012LEGOBriquExpo2012LaMosaique?authuser=0&authkey=Gv1sRgCPTv2ZC57umw9gE&feat=directlink)  
-**–** [Galerie photos de SystemDbrick](/galeries/f28a45a00536217b45891b91/)  
-**–** [Galerie photos de Pierrolego](/galeries/5b77c47341191395200bef37/)
+* [Galerie photos d’Erik](/galeries/5cb69ee002457b12e90532e5/)
+* [Galerie photos de Damien](/galeries/cc06340d026eb53bbe210c94/)
+* [Vidéo du GBB](http://www.youtube.com/watch?v=5SZtys8RLag)
+* [Galerie photos de Stéphane](https://picasaweb.google.com/stebenard/19052012LEGOBriquExpo2012DeParigneLEveque?authuser=0&authkey=Gv1sRgCK-s9d2I3tiVGA&feat=directlink)
+* [Galerie photos de Stéphane (Mosaïque)](https://picasaweb.google.com/stebenard/19052012LEGOBriquExpo2012LaMosaique?authuser=0&authkey=Gv1sRgCPTv2ZC57umw9gE&feat=directlink)
+* [Galerie photos de SystemDbrick](/galeries/f28a45a00536217b45891b91/)
+* [Galerie photos de Pierrolego](/galeries/5b77c47341191395200bef37/)

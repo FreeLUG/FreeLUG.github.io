@@ -55,9 +55,10 @@ Les sièges baquets sont vraiment très bien faits, on a envie de s’assoir ded
 **Les sièges.**
 
 La construction se poursuit sans encombres. Il me faudra 2h 1/4 pour la compléter, en comptant la prise des photos. Mais sans mettre les autocollants. L’extase est pratiquement égal que lors de la découverte de la gamme Star Wars, c’est vous dire. Par contre, j’ai noté quelques détails pas top :  
-**–** sans autocollants, ce n’est pas chouette. Il vaut mieux les coller, mais du coup, où est l’amusement ? Si on veut détruire pour faire l’autre modèle ? Même si c’est pratiquement pareil, c’est dommage.  
-**–** le moteur est invisible, mais, c’est sûrement dû à la version spyder.  
-**–** le montage des jantes est compliqué. Il serait plus pratique de faire des jantes toutes moulées, comme les vraies. L’enjoliveur est fragile, et si on l’enfonce pas correctement, il dépasse de la roue. L’astuce, emboîter la roue entière sur l’axe. Placer l’enjoliveur en butée. Ressortir la roue, enfoncer à fond l’enjoliveur, et remettre la roue...
+
+* sans autocollants, ce n’est pas chouette. Il vaut mieux les coller, mais du coup, où est l’amusement ? Si on veut détruire pour faire l’autre modèle ? Même si c’est pratiquement pareil, c’est dommage.
+* le moteur est invisible, mais, c’est sûrement dû à la version spyder.
+* le montage des jantes est compliqué. Il serait plus pratique de faire des jantes toutes moulées, comme les vraies. L’enjoliveur est fragile, et si on l’enfonce pas correctement, il dépasse de la roue. L’astuce, emboîter la roue entière sur l’axe. Placer l’enjoliveur en butée. Ressortir la roue, enfoncer à fond l’enjoliveur, et remettre la roue...
 
 J’ai comparé avec la Racer Enzo Ferrari 8652. Je l’ai aussi monté sans autocollants, la version est un peu plus réussie. Pour moi qui préfère Lamborghini, c’est dommage.
 

@@ -17,50 +17,54 @@ CR de la réunion du CA du 07 Janvier 2013
 _Début de séance : 20h33_
 
 _Présents (11) :_  
-**–** Erik Amzallag  
-**–** Emmanuel Bonnard  
-**–** Daniela Drost  
-**–** Sébastien Hamon  
-**–** Philippe Label  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter  
-**–** Jean-Claude Petit  
-**–** Jérémy Roblin  
-**–** Jérôme Teissier  
-**–** Xavier Viallefont
+
+* Erik Amzallag
+* Emmanuel Bonnard
+* Daniela Drost
+* Sébastien Hamon
+* Philippe Label
+* Pierre Laurenge
+* Richard Lemeiter
+* Jean-Claude Petit
+* Jérémy Roblin
+* Jérôme Teissier
+* Xavier Viallefont
 
 _Excusé (1) :_  
-**–** Pierre Charles
+
+* Pierre Charles
 
 _Ordre du jour :_
 
-**–** Expositions :
+* Expositions :
 
 -   1515-Organisation, 4 expositions : Nimes, Ales, Valence, Orange.
 -   MIPIM du 12 au 15 mars 2013 à Cannes, durant un salon avec architectes investisseurs et décideurs autour de l’urbanisme.
 
-**–** Participation à Fana’briques  
-**–** Points sur les Briqu’Expo et bilan  
-**–** FreeLUG 10 ans, choix des cadeaux  
-**–** Point comptabilité  
-**–** Assurance  
-**–** Point commandes
+* Participation à Fana’briques
+* Points sur les Briqu’Expo et bilan
+* FreeLUG 10 ans, choix des cadeaux
+* Point comptabilité
+* Assurance
+* Point commandes
 
 -   Bulk
 -   MFs 9
 -   Commande groupée
 
-**–** Gestion d’une commande non livrée  
-**–** Bilan du dernier concours et suivant  
-**–** Concours pour l’AG (Jac et Richard)
+* Gestion d’une commande non livrée
+* Bilan du dernier concours et suivant
+* Concours pour l’AG (Jac et Richard)
 
 ## Expositions
 
 1515-Organisation nous contacte pour 4 expositions :  
-**–** Nîmes les 5 et 6 Janvier 2013 ;  
-**–** Valence les 26 et 27 Janvier 2013 ;  
-**–** Ales les 2 et 3 mars 2013 ;  
-**–** Orange les 13 et 14 Avril 2013.  
+
+* Nîmes les 5 et 6 Janvier 2013 ;
+* Valence les 26 et 27 Janvier 2013 ;
+* Ales les 2 et 3 mars 2013 ;
+* Orange les 13 et 14 Avril 2013.
+
 Le CA donne son accord, même si les délais sont un peu juste pour celle qui aura lieu à Nîmes les 5 et 6 Janvier.
 
 Le CA donne son accord aussi pour une participation de FreeLUG au salon des architectes MIPIM les 12 et 15 Mars 2013 à Cannes.

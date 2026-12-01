@@ -123,8 +123,8 @@ C’est la salle Azur de la maison des séniors de Saint-Michel sur Orge, Place 
 
 Le CA propose d’ouvrir une commande aux adhérents concernant la confection d’une nouvelle série de badges adhérents suivant 2 modèles :
 
-**–**  Sur 2 briques pour un prix de 5€  
-**–**  Sur 3 briques pour un prix de 6€
+* Sur 2 briques pour un prix de 5€
+* Sur 3 briques pour un prix de 6€
 
 Pour chaque modèle le prix intègre le prix des briques, la gravure et les magnets de fixation.
 

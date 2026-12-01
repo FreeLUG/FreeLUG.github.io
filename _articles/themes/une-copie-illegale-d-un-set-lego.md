@@ -46,10 +46,11 @@ Un autre problème à signaler est le jeu trop important entre le levier et son 
 ![](/media/archive/2006/b4f6d6adb41008cc0c192dab.webp)
 
 Concernant la notice, elle semble avoir été refaite, même s’il y a exactement le même nombre d’étapes que dans la notice originale :  
-**–** certaines pièces ne sont pas de la même couleur (blanches au lieu de grises dans la notice originale)  
-**–** le phare avant est horizontal alors qu’il est légèrement tourné vers le haut dans la notice original  
-**–** la minifig tourne la tête à 90° alors qu’elle est plutot à 45° dans la notice originale.  
-**–** la mise en page est différente.
+
+* certaines pièces ne sont pas de la même couleur (blanches au lieu de grises dans la notice originale)
+* le phare avant est horizontal alors qu’il est légèrement tourné vers le haut dans la notice original
+* la minifig tourne la tête à 90° alors qu’elle est plutot à 45° dans la notice originale.
+* la mise en page est différente.
 
 Par contre la photo du modèle semble celle de la notice originale qui a été détourée et remise sur un autre fond.
 

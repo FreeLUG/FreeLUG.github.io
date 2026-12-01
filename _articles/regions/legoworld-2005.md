@@ -105,7 +105,7 @@ Il y avait, heureusement, beaucoup d’autres belles choses exposées par d’au
 
 Il est clair que les points forts de cette édition du LEGOWorld étaient dans un ordre non exhaustif...
 
-**–** L’impressionnant réseau de nos amis de Belug,
+* L’impressionnant réseau de nos amis de Belug,
 
 ![](/media/archive/2005/6b3e98d0a02f54b7c47c7b19.webp)
 
@@ -113,13 +113,13 @@ Il est clair que les points forts de cette édition du LEGOWorld étaient dans u
 
 Leur réseau est en général très détaillé et très bien integré. C’est une force qu’ils ont et dont il faut s’inspirer.
 
-**–** Le réseau de notre ami Allemand Ben, toujours prêt à faire passer des messages personnels :
+* Le réseau de notre ami Allemand Ben, toujours prêt à faire passer des messages personnels :
 
 ![](/media/archive/2005/198fa5aa4879b7465637a487.webp)
 
 **Le réseau de Ben**
 
-**–** Le flipper,
+* Le flipper,
 
 ![](/media/archive/2005/8666943fb016652208883364.webp)
 
@@ -133,7 +133,7 @@ Le coeur du flipper, compose des 15 RCX et de plusieurs metres de cable. Impress
 
 Réalisé uniquement en briques LEGO et contrôlé par 15 RCX qui communiquent entre eux. Ce flipper est tout à fait jouable.
 
-**–** Une belle collection historique de Technic, juste en face de nous, par nos amis Maiko et Astrid.
+* Une belle collection historique de Technic, juste en face de nous, par nos amis Maiko et Astrid.
 
 ![](/media/archive/2005/d4692096cf93422086f7687e.webp)
 
@@ -143,7 +143,7 @@ Stand de Maiko : Superbe presentation, avec toutes les boites.
 
 D’ailleurs régulièrement Manu a été embauché pour en faire le gardienage.
 
-**–** Nos amis anglo-americano-hollandais, lui avec une présentation très spatiale et elle avec des oeuvres très originales notamment à base de Clikits ou de Knights’ Kingdom.
+* Nos amis anglo-americano-hollandais, lui avec une présentation très spatiale et elle avec des oeuvres très originales notamment à base de Clikits ou de Knights’ Kingdom.
 
 ![](/media/archive/2005/db4f90cce0450e84d79b068b.webp)
 
@@ -176,9 +176,10 @@ Les LEGO rendent-ils fou ? On peut se le demander en voyant ces deux la...
 Erik et Khan ont aussi reussi à s’illustrer en posant LA question dont tout le monde aimerait connaitre la réponse : "dans quel sens mettre les fleurs LEGO". On se demande si cette "quête" était pour faire un réel sondage ou bien pour draguer les jolies hollandaises ;)
 
 Pour ceux qui aimeraient connaître la réponse de cette "daisy Bloem en quete" :  
-**–** stud up (le tenon vers le haut) : 131  
-**–** stud down (le tenon vers le bas) : 59  
-**–** les deux : 11
+
+* stud up (le tenon vers le haut) : 131
+* stud down (le tenon vers le bas) : 59
+* les deux : 11
 
 La meilleure réponse restant celle de KKK : à partir du moment où on prend du plaisir, les deux sens sont les bons ;)
 
@@ -192,7 +193,8 @@ Le logo Freelug en fleurs ...
 
 ## Les reportages des uns et des autres
 
-**–** Les photos de Qdm : [http://photos.freelug.org/v/La-Gall...](/galeries/0fc0e2b63a764fb711446aad/)  
-**–** la gallerie FreeLUG : [http://gallery.freelug.org/v/FreeLU...](http://gallery.freelug.org/v/FreeLUG/Expositions_parcs/LEGOWorld_2005/)  
-**–** Photo de Khan :  
+* Les photos de Qdm : [http://photos.freelug.org/v/La-Gall...](/galeries/0fc0e2b63a764fb711446aad/)
+* la gallerie FreeLUG : [http://gallery.freelug.org/v/FreeLU...](http://gallery.freelug.org/v/FreeLUG/Expositions_parcs/LEGOWorld_2005/)
+* Photo de Khan :
+
 [http://gallery.freelug.org/v/khan/L...](http://gallery.freelug.org/v/khan/LEGOWORLD/lw05/)

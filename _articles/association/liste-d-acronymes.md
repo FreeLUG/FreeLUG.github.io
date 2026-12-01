@@ -30,9 +30,9 @@ Liste d’acronymes du monde LEGO [^1]
 
 -   BI : : Building Instructions : Instructions de montage, notice de montage. Vous en trouverez en ligne :
 
-**–** [Site LEGO](http://www.lego.com/eng/buildinginstructions/default.asp?x=x&noflash=true)  
-**–** [BrickShelf](http://library.brickshelf.com/scans/)  
-**–** [Brick Builder](http://www.hccamsterdam.nl/brick/)
+* [Site LEGO](http://www.lego.com/eng/buildinginstructions/default.asp?x=x&noflash=true)
+* [BrickShelf](http://library.brickshelf.com/scans/)
+* [Brick Builder](http://www.hccamsterdam.nl/brick/)
 
 -   BimP : Bricks in my Pocket, [http://www.bricksinmypocket.org](http://www.bricksinmypocket.org/). Un webzine consacré aux briques LEGO®
 

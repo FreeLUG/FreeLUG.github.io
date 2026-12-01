@@ -12,10 +12,10 @@ source_url: "https://www.freelug.org/spip.php?article2553"
 
 Batman choisira t’il de désamorcer la bombe ou partira t’il à la poursuite de son ennemi juré, le Joker ?
 
-**–** Prix S@H : 14,99€  
-**–** Nbre de pièces : 124  
-**–** Ratio prix/pièce : 12cts/pièce  
-**–** Nbre de minifigs : 2
+* Prix S@H : 14,99€
+* Nbre de pièces : 124
+* Ratio prix/pièce : 12cts/pièce
+* Nbre de minifigs : 2
 
 Disponible depuis le 1er janvier, ce set est l’entrée de gamme de la nouvelle série consacrée au prochain film d’animation "The Lego Batman movie", qui sortira le 8 février prochain.  
 Pour cette première vague, 13 sets sont prévus, allant de 14,99€ à 164,99€, complétés par une série de 20 minifigs à collectionner.  

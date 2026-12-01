@@ -11,7 +11,7 @@ source_url: "https://www.freelug.org/spip.php?article340"
 
 Découvrez une version largement augmentée de cet article en pdf
 
-[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](https://www.freelug.org/IMG/pdf/JBT.pdf "PDF - 437.3 kio")
+[![](/media/archive/2003/b2908fe7db4d9b3542d155c1.svg)](/media/archive/documents/03dbe6ba69c1fccd9b6af5c8.pdf "PDF - 437.3 kio")
 
 **Les boites de vitesse**
 
@@ -50,9 +50,9 @@ Fig.2 Boite schématisée de la maquette Auto chassis n°8860
 
 Comme vous pouvez le constater, la boite est constituée d’un ensemble astucieux de trains d’engrenages composé de trois axes dont l’un, mobile en translation, permet de sélectionner l’un des trois rapports. On obtient les valeurs de réduction suivantes :
 
-**–** 1ère 1:9 (0.11)  
-**–** 2nde 1:3 (0.33)  
-**–** 3ème 1:1 (1)
+* 1ère 1:9 (0.11)
+* 2nde 1:3 (0.33)
+* 3ème 1:1 (1)
 
 Ces valeurs s’entendent bien entendu du moteur (axe supérieur) vers l’arbre de transmission (axe inférieur). La valeur du 1er rapport est irréaliste.  
 Quand la maquette, non motorisée, est poussée on retrouve des valeurs inverses : le premier rapport devient alors un rapport de surmultiplication de 9 ce qui est trop important et risque de causer des ruptures de pièces. La notice de montage de ce modèle réduit condamne ce rapport au niveau du levier de commande de la boite pour que les enfants ne l’utilisent pas.  
@@ -63,9 +63,9 @@ Le modèle suivant à disposer d’une boite fut la Test car n°8865 de 1988.
 
 C’est toujours le même type de boite qui est utilisé mais les rapports sont différents :
 
-**–** 1 ère : 1:2 (0.5)  
-**–** 2nde : 2:3 (0.67)  
-**–** 3ème : 3:2 (1.5)
+* 1 ère : 1:2 (0.5)
+* 2nde : 2:3 (0.67)
+* 3ème : 3:2 (1.5)
 
 ![](/media/archive/2005/59b86f84948843841731e247.webp)
 
@@ -75,9 +75,9 @@ On note des valeurs de rapports plus serrées, plus conformes aux modèles réel
 
 Toutefois reste que ces modèles réduits de boites sont limités :
 
-**–** Il n’y a pas de point mort  
-**–** La boite est une boite 3 au mieux.  
-**–** Le modèle réduit ne disposant pas d’embrayage, le changement de rapport ne se fait pas sans difficultés.
+* Il n’y a pas de point mort
+* La boite est une boite 3 au mieux.
+* Le modèle réduit ne disposant pas d’embrayage, le changement de rapport ne se fait pas sans difficultés.
 
 **Seconde génération**
 
@@ -85,12 +85,12 @@ Etant donné les limitations de ce système de boite, la société LEGO® créa 
 
 C’est en 1994 dans la Super car n°8880 qu’apparaissent ainsi les premiers éléments « modernes » de boites :
 
-**–** Le manchon de sélection (6539)
+* Le manchon de sélection (6539)
 
 ![](/media/archive/2005/39b7090334fb85a78b8d542c.bmp)
 
   
-**–** La roue dentée folle (6542)
+* La roue dentée folle (6542)
 
 ![](/media/archive/2005/4f7c28a7b7ad015de50b379f.bmp)
 
@@ -107,16 +107,16 @@ Si, par l’action de la fourchette de sélection n°6549,
 le manchon et la roue sont mis en contact, le manchon entraîne alors la roue : tout se passe alors comme si on avait placé une roue 16 dents classique solidaire de son axe.  
 On peut grâce à ces pièces concevoir une boite de vitesse complexe dans laquelle le manchon de sélection sert à embrayer tel ou tel autre train d’engrenage. La boite conçue sur la base de ces pièces permettent :
 
-**–** d’avoir des changements de rapport doux,  
-**–** d’avoir un point mort,  
-**–** de composer des boites 4 dans un espace sensiblement identique.
+* d’avoir des changements de rapport doux,
+* d’avoir un point mort,
+* de composer des boites 4 dans un espace sensiblement identique.
 
 Ainsi, dans la Super car n°8880, la boite de vitesse est une boite 4 avec les rapports suivants :
 
-**–** 1ère : 2:3 (0.67)  
-**–** 2nde : 1:1 (1)  
-**–** 3ème : 2:1 (2)  
-**–** 4ème : 3:1 (3)
+* 1ère : 2:3 (0.67)
+* 2nde : 1:1 (1)
+* 3ème : 2:1 (2)
+* 4ème : 3:1 (3)
 
 ![](/media/archive/2005/08abdcf3c86180ac4f730ce8.webp)
 

@@ -128,10 +128,10 @@ La dernière technique consiste à prendre une pièce de petite taille, aux form
 
 **Biblio-Webo-graphie**
 
-**–** La [section "arbre"](http://mocrecipes.com/category/techniques/tree/) de [Mocrecipes](http://mocrecipes.com/)  
-**–** Le malheureusement trop [ancien tuto](http://www.classic-castle.com/howto/articles/Foliage.html) de l’excellent [Classic Castle](http://classic-castle.com/)  
-**–** Le groupe Flickr ["Arboretum"](https://www.flickr.com/groups/lego_arboretum/) fourmille de bonnes idées (et d’autres moins bonnes)  
-**–** **Blocks**, Issue5, _A matter of Technique : Building Trees_  
-**–** **L’art du design LEGO**, Jordan Schwartz, p153
+* La [section "arbre"](http://mocrecipes.com/category/techniques/tree/) de [Mocrecipes](http://mocrecipes.com/)
+* Le malheureusement trop [ancien tuto](http://www.classic-castle.com/howto/articles/Foliage.html) de l’excellent [Classic Castle](http://classic-castle.com/)
+* Le groupe Flickr ["Arboretum"](https://www.flickr.com/groups/lego_arboretum/) fourmille de bonnes idées (et d’autres moins bonnes)
+* **Blocks**, Issue5, _A matter of Technique : Building Trees_
+* **L’art du design LEGO**, Jordan Schwartz, p153
 
 [^1]: On retrouve alors ici la notion de Nice Part Usage

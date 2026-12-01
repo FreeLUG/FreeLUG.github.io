@@ -12,11 +12,11 @@ source_url: "https://www.freelug.org/spip.php?article1222"
 
 Un grand classique de la gamme City a été renouvelé cette année : la caserne des pompiers.
 
-**–** Référence : 7208  
-**–** Nom : La caserne des pompiers  
-**–** Nombre de pièces : 662  
-**–** Prix : 69,90€  
-**–** Temps de montage : 79 min (1h19)
+* Référence : 7208
+* Nom : La caserne des pompiers
+* Nombre de pièces : 662
+* Prix : 69,90€
+* Temps de montage : 79 min (1h19)
 
 Pour rappel, la première caserne des pompiers date de 1970 ([réf : 347](http://www.peeron.com/inv/sets/347-1)) et depuis ce premier exemplaire, il y a eu 12 casernes avant celle-ci (plus des versions Duplo et Fabuland).
 
@@ -33,9 +33,10 @@ La boîte est composée de 9 sachets (dont 8 numérotés) et 4 notices, 2 plaque
 [![](/media/archive/2010/5f4e3b7a167868111603ea10.webp)](/media/archive/2010/original-6efe83f8e49f5260e640f4ca.webp)
 
 Le montage s’effectue en 3 grandes étapes :  
-**–** La camionnette (1 sachet, notice 1)  
-**–** La grande échelle (2 sachets, notice 2)  
-**–** La caserne (5 sachets, 4 plaques de base, notice 3 et 4)
+
+* La camionnette (1 sachet, notice 1)
+* La grande échelle (2 sachets, notice 2)
+* La caserne (5 sachets, 4 plaques de base, notice 3 et 4)
 
 ## Montage de la camionnette
 
@@ -136,11 +137,12 @@ _Nota :_ sur la photo ci-dessous, les autocollants ont été ajoutés par photo
 L’ensemble de la caserne a un design sympa et moderne, beaucoup de détails pour un set destiné aux enfants (écran plat, couchette, ordinateur, cafetière...) et peu d’autocollants. Depuis pas mal de modèles, les casernes possédaient une vigie, celle la n’en a pas, mais ça ne manque pas. A noter, la présence de 4 minifigs et d’un petit chat blanc. Bref, c’est un set que je recommande.
 
 J’ai cependant quelques petites remarques :  
-**–** Par rapport aux anciennes casernes, je trouve qu’il manque les cotés des garages  
-**–** L’ajustement de la verrière sur la façade du bâtiment n’est pas optimum  
-**–** Elle n’est pas facilement intégrable à une ville sans modification (comme celle des années 80-90)  
-**–** L’échelle du camion un peu courte  
-**–** Dans certaines étapes du montage, peu de pièces sont ajoutées (1 pièce entre l’étape 22 et 23 de la caserne)
+
+* Par rapport aux anciennes casernes, je trouve qu’il manque les cotés des garages
+* L’ajustement de la verrière sur la façade du bâtiment n’est pas optimum
+* Elle n’est pas facilement intégrable à une ville sans modification (comme celle des années 80-90)
+* L’échelle du camion un peu courte
+* Dans certaines étapes du montage, peu de pièces sont ajoutées (1 pièce entre l’étape 22 et 23 de la caserne)
 
 Les pièces en plus dans le set :
 
@@ -165,7 +167,7 @@ Les pièces en plus dans le set :
 
 La planche d’autocollant :
 
-[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](https://www.freelug.org/IMG/zip/autocollant-3.zip "Zip - 1.2 Mio")
+[![](/media/archive/2003/970b29e12b6dbb38ebdd38d7.svg)](/media/archive/documents/78542635f552e2a9dde31340.zip "Zip - 1.2 Mio")
 
 **La planche d’autocollant**
 

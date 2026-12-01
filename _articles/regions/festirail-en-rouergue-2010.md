@@ -73,9 +73,9 @@ A noter tout de même que si Michel, le président du Club des Modélistes du Ha
 
 En somme, si on exclut la météo, un bien beau week-end.
 
-**–** [Article de la précédente édition](/articles/festirail-en-rouergue-le-festival-du-rail-a-capdenac-gare-17-et-18-mai-2008/)
+* [Article de la précédente édition](/articles/festirail-en-rouergue-le-festival-du-rail-a-capdenac-gare-17-et-18-mai-2008/)
 
 ## Galerie photo
 
-**–** [Galerie photos JAC](/galeries/44d89fe444f3792afa944477/)  
-**–** [Galerie photos Pierrick](/galeries/6e535cf1da33ddab2be1f0b7/)
+* [Galerie photos JAC](/galeries/44d89fe444f3792afa944477/)
+* [Galerie photos Pierrick](/galeries/6e535cf1da33ddab2be1f0b7/)

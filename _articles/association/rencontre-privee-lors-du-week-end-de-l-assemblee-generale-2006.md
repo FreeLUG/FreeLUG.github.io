@@ -71,7 +71,8 @@ Un autre moment programmé lors de cette assemblée était l’opération échan
 Et comme chaque année, le dimanche matin fût pour les lève-tôts l’occasion de dépenser ses sous dans le magasin PicWic de Sainte Geneviève, partenaire FreeLUG. Certains sont repartis avec des séries complètes (Exo-Force, mini Racers, City etc.). Il faut dire que les 15% de réduction et l’effet de groupe n’y sont pas étrangers :)
 
 **Galeries**  
-**–** [FreeLUG](http://gallery2.freelug.org/main.php/v/FreeLUG/Evennements/AG_18022006/)  
-**–** [JLB](http://gallery2.freelug.org/main.php/v/JLB/AG2006/)  
-**–** [Legnome](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=170084)  
-**–** [f1tvf](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=169538)
+
+* [FreeLUG](http://gallery2.freelug.org/main.php/v/FreeLUG/Evennements/AG_18022006/)
+* [JLB](http://gallery2.freelug.org/main.php/v/JLB/AG2006/)
+* [Legnome](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=170084)
+* [f1tvf](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=169538)

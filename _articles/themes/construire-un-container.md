@@ -33,12 +33,13 @@ Dans la continuité de l’[article de SixStuds](/articles/echelles-des-maquette
 
 ## Echelle réelle
 
-**–** _1 pouce_ = 2,54 cm  
-**–** _1 pied_ = _12 pouces_ = 30,48 cm
+* _1 pouce_ = 2,54 cm
+* _1 pied_ = _12 pouces_ = 30,48 cm
 
 Les containers de **longueur 20 pieds** (19 pieds et 10,5 pouces) soit 6,0579 m ou **40 pieds** (40 pieds) soit 12,192 m ont :  
-**–** une largeur de 8 pieds soit 2,4384 m  
-**–** une hauteur 8 pieds et 6 pouces soit 2,5908 m
+
+* une largeur de 8 pieds soit 2,4384 m
+* une hauteur 8 pieds et 6 pouces soit 2,5908 m
 
 ## Echelle LEGO
 
@@ -48,8 +49,8 @@ Nous obtenons 1m70 / 5 = 34 cm
 Donc un rapport d’échelle de : 1 Tenon = 8mm = 34cm soit du 1/ 42,5.  
 Rapport d’échelle 1 / 42,5 ou 1**T** “Tenon” = 34cm :
 
-**–** **T** pour Tenon  
-**–** **P** pour Plate
+* **T** pour Tenon
+* **P** pour Plate
 
 Cela se traduit par :
 

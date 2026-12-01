@@ -16,13 +16,14 @@ source_url: "https://www.freelug.org/spip.php?article1933"
 Pour promouvoir les [Briqu’Expo Diemoz](http://www.briquexpodiemoz.com/), nous avions dès 2013 proposé de mettre à disposition de certains magasins partenaires de notre événement une vitrine. Ceci est en général une occasion pour le magasin de faire un peu de buzz, en organisant un petit concours autour de la vitrine, et pour nous, de faire de la publicité.
 
 Pour cela, nous utilisons en général  
-**–** soit les vitrines officielles LEGO, petites vitrines souvent visibles en magasins et mettant en scène des sets officiels :
+
+* soit les vitrines officielles LEGO, petites vitrines souvent visibles en magasins et mettant en scène des sets officiels :
 
 ![](/media/archive/2016/3386f95a158a260c9c7e1297.webp)
 
 **Petite vitrine officielle Star Wars**
 
-**–** soit des vitrines plus particulières conçues par LEGO pour des événements, comme cette vitrine Star Wars, animée.
+* soit des vitrines plus particulières conçues par LEGO pour des événements, comme cette vitrine Star Wars, animée.
 
 ![](/media/archive/2016/1b6d1ff4d5af70da378cc300.webp)
 
@@ -53,17 +54,19 @@ Ou avec ce mini diorama sur le thème de la rentrée :
 Mais voilà, la taille de ces vitrines reste très modeste, et elle ne permet pas d’exposer de grands dioramas. J’ai donc décidé de construire une vitrine un peu plus grande, qui permettrait de présenter des dioramas de 3x6 plaques de 32x32 tenons, soit 2 modules.... en tout cas, c’était l’objectif !
 
 Pour construire cette vitrine, les objectifs initiaux étaient :  
-**–** Pouvoir exposer 3x6 plaques de 32x32 tenons.  
-**–** Etre facilement transportable (si possible dans une voiture et raisonnablement lourd pour être porté par deux personnes)  
-**–** Ne pas être fragile (pas de verre)  
-**–** Etre suffisamment propre pour pouvoir être présenté dans un lieu commercial  
-**–** Rester dans un budget très acceptable
+
+* Pouvoir exposer 3x6 plaques de 32x32 tenons.
+* Etre facilement transportable (si possible dans une voiture et raisonnablement lourd pour être porté par deux personnes)
+* Ne pas être fragile (pas de verre)
+* Etre suffisamment propre pour pouvoir être présenté dans un lieu commercial
+* Rester dans un budget très acceptable
 
 La première étape a donc consisté à trouver les matériaux, facilement trouvables et à prix raisonnables.  
 Je suis donc parti sur :  
-**–** des plaques PVC Rigide transparent 2mm d’épais  
-**–** du mélaminé blanc 16mm d’épais pour la base  
-**–** du profilé aluminium droit et en L pour fixer les plaques de PVC entre elles.
+
+* des plaques PVC Rigide transparent 2mm d’épais
+* du mélaminé blanc 16mm d’épais pour la base
+* du profilé aluminium droit et en L pour fixer les plaques de PVC entre elles.
 
 Première concession : j’ai dû revoir la taille de la vitrine légèrement à la baisse compte tenu des tailles de plaque PVC disponibles sur le marché (et en accord avec mon budget). La vitrine ne permettra finalement de mettre en place que des dioramas de **3x5.5** plaques de 32x32 tenons.
 

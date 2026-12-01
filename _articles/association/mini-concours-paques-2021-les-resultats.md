@@ -133,19 +133,20 @@ Classement :
 5\. Sylvain J. (0 pt)
 
 Composition du jury :  
-**–** Mathieu W. (GFC)  
-**–** Pierre C. (Tribolego) (GFC)  
-**–** Rémi L. (GFC)  
-**–** Julien S.  
-**–** Stéphane P.  
-**–** Jérôme V.  
-**–** Ève-Elise J.  
-**–** Duy Hai D.  
-**–** Julien B.  
-**–** Sébastien MA.  
-**–** Stéphane M.  
-**–** Nadége B.  
-**–** Nathan B. (enfant)
+
+* Mathieu W. (GFC)
+* Pierre C. (Tribolego) (GFC)
+* Rémi L. (GFC)
+* Julien S.
+* Stéphane P.
+* Jérôme V.
+* Ève-Elise J.
+* Duy Hai D.
+* Julien B.
+* Sébastien MA.
+* Stéphane M.
+* Nadége B.
+* Nathan B. (enfant)
 
 * * *
 

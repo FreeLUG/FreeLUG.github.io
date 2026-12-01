@@ -61,11 +61,11 @@ Il a fallu par la suite contacter les 3 médias : presse, radio et télévision
 
 Audio Player
 
-[Audio de la publication d’origine](https://www.freelug.org/IMG/mp3/BG_LEGO_VILLARI.mp3)
+[Audio de la publication d’origine](/media/archive/documents/1291f7101b61baa4366c7164.mp3)
 
 **Europe 2**
 
-[![](/media/archive/2004/7fe251d6b39597811439d705.svg)](https://www.freelug.org/IMG/doc/bien_public.doc "Word - 30 kio")
+[![](/media/archive/2004/7fe251d6b39597811439d705.svg)](/media/archive/documents/f14d92b7d80071c93e62b249.doc "Word - 30 kio")
 
 **Le Bien Public**
 
@@ -100,17 +100,21 @@ La journée s’est très bien passé beaucoup de personnes m’ont félicité e
 ## Le bilan de l’exposition
 
 **les points négatifs**  
-**–** La date du 14 juillet les gens croient que le centre commercial est fermé, la meilleure solution est d’appuyer par le système du dépot de flyers en ville ou de changer de date. Du coup j’estime à 300 visiteurs seulement sur 10h d’exposition.  
-**–** Sur les trois médias, seulement un a parlé de FreeLUG et j’ai du mal à comprendre le découpage d’Europe 2. On ne maitrise pas le contenu des médias.  
-**–** Manque de visibilité de FreeLUG : pas de dépliants ni de banderole FreeLUG.
+
+* La date du 14 juillet les gens croient que le centre commercial est fermé, la meilleure solution est d’appuyer par le système du dépot de flyers en ville ou de changer de date. Du coup j’estime à 300 visiteurs seulement sur 10h d’exposition.
+* Sur les trois médias, seulement un a parlé de FreeLUG et j’ai du mal à comprendre le découpage d’Europe 2. On ne maitrise pas le contenu des médias.
+* Manque de visibilité de FreeLUG : pas de dépliants ni de banderole FreeLUG.
 
 **Les points positifs**  
-**–** Très bon contact avec le magasin qui me demande de faire une exposition pour début octobre 2007  
+
+* Très bon contact avec le magasin qui me demande de faire une exposition pour début octobre 2007
+
 (je lui présenterai mon layout de 1m par 10m représentant un grand aéroport + si d’autres sont intéressés courant septembre). Je ferai très prochainement un appel d’exposants (avec une préférence régionale) car visiblement il m’offre une plus grande place. Avec 1.50m de largeur et en longueur, je peux me lacher.  
-**–** Deux nouveaux contacts d’AFOL et beaucoup de contacts KFOL. (D’ailleurs j’aimerai que le fan de Technic me contacte je sais que tu lis FreeLUG, tu m’avais donné ta carte mais elle a été détruite au lavage, envoies moi un mail ici : legodefile@yahoo.fr ou par téléphone ci dessus merci d’avance).  
-**–** Le public très émerveillé.  
-**–** J’ai réussi à avoir les trois principaux médias qui ont été eux aussi émerveillés par notre passion.  
-**–** La présence de FreeLUG : je me suis toujours présenté dans mes divers démarches comme étant membre de l’association FreeLUG, ce qui m’a permis d’avoir une meilleure crédibilité surtout auprès du commercial de chez LEGO.
+
+* Deux nouveaux contacts d’AFOL et beaucoup de contacts KFOL. (D’ailleurs j’aimerai que le fan de Technic me contacte je sais que tu lis FreeLUG, tu m’avais donné ta carte mais elle a été détruite au lavage, envoies moi un mail ici : legodefile@yahoo.fr ou par téléphone ci dessus merci d’avance).
+* Le public très émerveillé.
+* J’ai réussi à avoir les trois principaux médias qui ont été eux aussi émerveillés par notre passion.
+* La présence de FreeLUG : je me suis toujours présenté dans mes divers démarches comme étant membre de l’association FreeLUG, ce qui m’a permis d’avoir une meilleure crédibilité surtout auprès du commercial de chez LEGO.
 
 J’ai pris un grand plaisir à organiser et réaliser cette exposition. C’était une grande première et c’était ma volonté de comprendre ce que c’est que d’organiser une manifestation LEGO. Tout ceci ne s’improvise pas et demande quelques mois de préparation.
 

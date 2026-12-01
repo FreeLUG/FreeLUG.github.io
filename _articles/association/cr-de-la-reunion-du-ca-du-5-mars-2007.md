@@ -16,28 +16,30 @@ CR de la réunion du CA du 5 mars 2007
 
 _Ordre du jour_
 
-**–** Bilan AG 2007  
-**–** Assurance Association  
-**–** Point sur le MAE  
-**–** Création de nouveaux badges gravés  
-**–** Production de nouveaux vêtements  
-**–** Désinscription des personnes qui ne sont pas à jour  
-**–** Exposition de Lyon : demande d’exposition conjointe avec Itlug.
+* Bilan AG 2007
+* Assurance Association
+* Point sur le MAE
+* Création de nouveaux badges gravés
+* Production de nouveaux vêtements
+* Désinscription des personnes qui ne sont pas à jour
+* Exposition de Lyon : demande d’exposition conjointe avec Itlug.
 
 _Présents (9) :_  
-**–** Erik Amzallag  
-**–** Jean-Louis Bergamo  
-**–** Pascal Brugier  
-**–** Didier Enjary  
-**–** Nicolas Huyard  
-**–** Eric Létang  
-**–** Didier Malon  
-**–** Gilles Micheletti  
-**–** Marc Schickelé
+
+* Erik Amzallag
+* Jean-Louis Bergamo
+* Pascal Brugier
+* Didier Enjary
+* Nicolas Huyard
+* Eric Létang
+* Didier Malon
+* Gilles Micheletti
+* Marc Schickelé
 
 _Excusés (2) :_  
-**–** Emmanuel Bonnard  
-**–** Gaël Frazier
+
+* Emmanuel Bonnard
+* Gaël Frazier
 
 _Début de séance : 20h08_
 
@@ -58,9 +60,10 @@ L’opération qui était en cours de montage est annulée, faut de coordination
 Des membres ont émis le souhait d’obtenir des badges FreeLUG gravés comme ceux offerts aux adhérents en 2006.
 
 Comme il s’agissait d’un cadeau de renouvèlement de cotisation et non d’un dû pour chaque membre, il est proposé deux choix :  
-**–** l’association prend en charge la commande de nouveaux badges pour les membres n’en ayant pas eu (et en souhaitant) : _1 voix_ ;  
-**–** l’association centralise une commande, aux frais des adhérents qui veulent un badge : _5 voix_ ;  
-**–** abstention : _3 voix_.
+
+* l’association prend en charge la commande de nouveaux badges pour les membres n’en ayant pas eu (et en souhaitant) : _1 voix_ ;
+* l’association centralise une commande, aux frais des adhérents qui veulent un badge : _5 voix_ ;
+* abstention : _3 voix_.
 
 Nicolas s’occupe d’organiser l’éventuelle commande groupée.
 

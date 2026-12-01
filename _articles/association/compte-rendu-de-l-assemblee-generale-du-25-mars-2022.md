@@ -19,17 +19,19 @@ Compte tenu de l’épidémie de Covid, cette mise à disposition confirmée tar
 _Début de la réunion 15h03._
 
 Ont été enregistrés :  
-**–** 30 adhérents présents dans la salle.  
-**–** 42 procurations.
+
+* 30 adhérents présents dans la salle.
+* 42 procurations.
 
 L’assemblée générale a également pu être suivie à distance par 17 personnes connectées en visioconférence qui ont pu suivre les présentations, les débats et poser des questions.
 
 Dans l’ordre de présentation, ces sujets ont été :  
-**–** le rapport moral, présentant les principales activités réalisées en 2021 ;  
-**–** le rapport financier présentant les balances de trésorerie enregistrées sur 2021 et les projections pour 2022 ;  
-**–** le renouvellement du CA.
 
-[Supports présentés durant l’Assemblée Générale](https://www.freelug.org/diapos/AGO2022_web.pdf).
+* le rapport moral, présentant les principales activités réalisées en 2021 ;
+* le rapport financier présentant les balances de trésorerie enregistrées sur 2021 et les projections pour 2022 ;
+* le renouvellement du CA.
+
+[Supports présentés durant l’Assemblée Générale](/media/archive/documents/628068cb17b1819ab49edc6d.pdf).
 
 ## Rapport Moral
 
@@ -96,13 +98,15 @@ L’expérience d’une réunion de CA tous les deux mois et d’une réunion in
 Il a donc été décidé de programmer les réunions de CA les premiers mardi de chaque mois et de ne pas impliquer le fonctionnement des bureaux.
 
 Le vote concernant le renouvellement des sièges des membres du CA, approuve les élections pour 4 ans de :  
-**–** Richard LEMEITER avec 71 voix  
-**–** Didier MALON avec 70 voix  
-**–** Jean-Jacques FAVOT avec 70 voix  
-**–** Erik AMZALLAG avec 69 voix
+
+* Richard LEMEITER avec 71 voix
+* Didier MALON avec 70 voix
+* Jean-Jacques FAVOT avec 70 voix
+* Erik AMZALLAG avec 69 voix
 
 Et pour 1 an de :  
-**–** Florent DUMENIL avec 63 voix
+
+* Florent DUMENIL avec 63 voix
 
 ## Points divers
 

@@ -99,24 +99,27 @@ Les aliens peuvent trouver inspiration dans les illustrations de _La guerre des 
 ## Webographie
 
 Retrouvez de nombreuses créations à travers les références suivantes :  
-**–** [Brickwiki:ApocaLEGO](http://www.brickwiki.org/index.php?title=ApocaLEGO)  
-**–** [ApocaLEGO sur Brothers Brick](http://www.brothers-brick.com/category/lego/apocalego/)  
-**–** [Groupe ApocaLEGO sur Flickr](http://www.flickr.com/groups/apocalego/)
+
+* [Brickwiki:ApocaLEGO](http://www.brickwiki.org/index.php?title=ApocaLEGO)
+* [ApocaLEGO sur Brothers Brick](http://www.brothers-brick.com/category/lego/apocalego/)
+* [Groupe ApocaLEGO sur Flickr](http://www.flickr.com/groups/apocalego/)
 
 Illustrations de l’article :  
-**–** [Howl of Lamentations Unending](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=304228)  
-**–** [Ephram’s Garden](http://mocpages.com/moc.php/47644)  
-**–** [Cyclopean Horror](http://mocpages.com/moc.php/35530)  
-**–** [Lionsgate Bridge](http://www.flickr.com/photos/28550645@N05/2720228040/in/set-72157606471910269/)  
-**–** [Clash](http://www.flickr.com/photos/tyrondurknight/2678334797/)  
-**–** [Checkpoint](http://www.flickr.com/photos/nathanwells/sets/72157601590760380/)  
-**–** [Downtown Doomsday](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=259679)  
-**–** [Decontamination Site Delta 22](http://www.brickshelf.com/cgi-bin/gallery.cgi?i=3325535)  
-**–** [Sowing the seed of agriculture](http://www.flickr.com/photos/28119014@N06/2707984580/)  
-**–** [king of the road](http://www.flickr.com/photos/pmiaki/2790488702/)  
-**–** [Zombie Hunt](http://www.flickr.com/photos/mainman/sets/72157603329169875/)  
-**–** [Land of the Dead](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=171418)  
-**–** [Zombies Apocafest, BrickCon 2008](http://www.flickr.com/photos/dunechaser/sets/72157607776271940/)
+
+* [Howl of Lamentations Unending](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=304228)
+* [Ephram’s Garden](http://mocpages.com/moc.php/47644)
+* [Cyclopean Horror](http://mocpages.com/moc.php/35530)
+* [Lionsgate Bridge](http://www.flickr.com/photos/28550645@N05/2720228040/in/set-72157606471910269/)
+* [Clash](http://www.flickr.com/photos/tyrondurknight/2678334797/)
+* [Checkpoint](http://www.flickr.com/photos/nathanwells/sets/72157601590760380/)
+* [Downtown Doomsday](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=259679)
+* [Decontamination Site Delta 22](http://www.brickshelf.com/cgi-bin/gallery.cgi?i=3325535)
+* [Sowing the seed of agriculture](http://www.flickr.com/photos/28119014@N06/2707984580/)
+* [king of the road](http://www.flickr.com/photos/pmiaki/2790488702/)
+* [Zombie Hunt](http://www.flickr.com/photos/mainman/sets/72157603329169875/)
+* [Land of the Dead](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=171418)
+* [Zombies Apocafest, BrickCon 2008](http://www.flickr.com/photos/dunechaser/sets/72157607776271940/)
 
 Logo de l’article :  
-**–** [Austin S](http://mocpages.com/home.php/7279)
+
+* [Austin S](http://mocpages.com/home.php/7279)

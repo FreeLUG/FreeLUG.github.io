@@ -28,10 +28,11 @@ Nous ferons mieux la prochaine fois .
 [Galerie de photos](/galeries/c5796b201233377a966be92f/)
 
 Prochains salons  
-**–** à Carantec le week-end prochain où j’expose quelques bateaux ;  
-**–** les 17 et 18 mai 2008 au Salon de la maquette de Saint Martin des Champs où avec Ronan , nous allons assurer la permanence FreeLUG (on peut encore s’inscrire, faites vite) ;  
-**–** 31 mai et 1er juin : Salon de Douarnenez avec Ronan j’espère et d’autres bretons ;  
-**–** 13 et 14 septembre, salon de Dinan, inscription close, il doit bien y avoir un Freelugien dans cette ville.
+
+* à Carantec le week-end prochain où j’expose quelques bateaux ;
+* les 17 et 18 mai 2008 au Salon de la maquette de Saint Martin des Champs où avec Ronan , nous allons assurer la permanence FreeLUG (on peut encore s’inscrire, faites vite) ;
+* 31 mai et 1er juin : Salon de Douarnenez avec Ronan j’espère et d’autres bretons ;
+* 13 et 14 septembre, salon de Dinan, inscription close, il doit bien y avoir un Freelugien dans cette ville.
 
 Ensuite, Cholet, Le Relecq Kerhuon et Lorient...
 

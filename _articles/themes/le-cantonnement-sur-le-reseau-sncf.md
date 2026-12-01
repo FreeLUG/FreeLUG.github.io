@@ -125,7 +125,7 @@ Retrouvez également les articles de Xavier et Banban pour la [fabrication d’u
 
 J’ai reproduit un signal qui peut être placé en pleine voie et qui comporte un signal d’arrêt absolu. Il a donc l’oœilleton. J’en avais mis 2 en place sur le réseau que l’on a présenté à [l’exposition d’Avignon](/articles/24e-model-show-avignon-6-et-7-novembre-2010/). Mais je lui ai apporté quelques petites modifications.
 
-[![](/media/archive/2011/f7e6d3751755724ac1ff4382.webp)](https://www.freelug.org/IMG/zip/Notice-3.zip "Zip - 9.8 kio")
+[![](/media/archive/2011/f7e6d3751755724ac1ff4382.webp)](/media/archive/documents/de821c1bc06fb3111ccd216d.zip "Zip - 9.8 kio")
 
 **Notice de construction d’un signal 4 feux.**
 

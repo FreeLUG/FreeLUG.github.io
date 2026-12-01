@@ -17,34 +17,36 @@ CR de la réunion du CA du 6 juillet 2021
 _Début de séance : 20h42_
 
 _Présents (9) :_  
-**–** Erik Amzallag  
-**–** Chrystelle Aubin-Maquet  
-**–** Olivier Barbier  
-**–** Emmanuel Bonnard  
-**–** Pierre Charles  
-**–** Xavier Claudel  
-**–** Sébastien Hamon  
-**–** Pierre Laurenge  
-**–** Richard Lemeiter
+
+* Erik Amzallag
+* Chrystelle Aubin-Maquet
+* Olivier Barbier
+* Emmanuel Bonnard
+* Pierre Charles
+* Xavier Claudel
+* Sébastien Hamon
+* Pierre Laurenge
+* Richard Lemeiter
 
 _Excusés (2) :_  
-**–** François Disdier  
-**–** Stéphane Paradot
+
+* François Disdier
+* Stéphane Paradot
 
 _Absents (0) :_
 
 _Ordre du jour :_
 
-**–** Validation d’expo (Kidexpo, Médiathèque de Bourges...)  
-**–** Commande vêtements  
-**–** Bulk  
-**–** Vente minifigs  
-**–** Annonce BE aux adhérents.  
-**–** Groupes de travail (Statut CoR, RS…)  
-**–** Support LEGO France (il nous reste 1 semaine pour faire la demande)  
-**–** Budget REF CoR  
-**–** Retours enquête moyens de communication  
-**–** Questions diverses si besoin
+* Validation d’expo (Kidexpo, Médiathèque de Bourges...)
+* Commande vêtements
+* Bulk
+* Vente minifigs
+* Annonce BE aux adhérents.
+* Groupes de travail (Statut CoR, RS…)
+* Support LEGO France (il nous reste 1 semaine pour faire la demande)
+* Budget REF CoR
+* Retours enquête moyens de communication
+* Questions diverses si besoin
 
 ## Expositions
 

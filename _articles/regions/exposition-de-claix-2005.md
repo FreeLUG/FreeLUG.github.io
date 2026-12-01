@@ -41,5 +41,5 @@ La longueur de la table nous a permis d’avoir une longue ligne droite de rails
 
 Le dimanche soir, il faut savoir que 90% des mocs ont été complètement démontés, dont le viaduc et la maison de la culture... Tout ceci n’est qu’éphémère, finalement !!...
 
-**–** [Essai de vitesse en video](http://www.brickshelf.com/gallery/Banban/Exhibition/Claix2005/xavier_tgv2.avi)  
-**–** Galerie d’[images sur Brickself](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=151940)
+* [Essai de vitesse en video](http://www.brickshelf.com/gallery/Banban/Exhibition/Claix2005/xavier_tgv2.avi)
+* Galerie d’[images sur Brickself](http://www.brickshelf.com/cgi-bin/gallery.cgi?f=151940)

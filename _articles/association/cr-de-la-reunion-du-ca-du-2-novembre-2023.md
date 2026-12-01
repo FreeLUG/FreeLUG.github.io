@@ -15,37 +15,44 @@ CR de la réunion du CA du 2 novembre 2023
 _Début de séance : 20h33_
 
 _Présents (9) :_  
-**–** Erik Amzallag  
-**–** Olivier Barbier  
-**–** Emmanuel Bonnard  
-**–** Pierre Charles  
-**–** Nicolas Charnay  
-**–** Sébastien Hamon  
-**–** Richard Lemeiter  
-**–** Didier Malon  
-**–** Stéphane Paradot
+
+* Erik Amzallag
+* Olivier Barbier
+* Emmanuel Bonnard
+* Pierre Charles
+* Nicolas Charnay
+* Sébastien Hamon
+* Richard Lemeiter
+* Didier Malon
+* Stéphane Paradot
 
 _Excusée (1) :_  
-**–** Chrystelle Aubin-Maquet
+
+* Chrystelle Aubin-Maquet
 
 _Absents (2) :_  
-**–** François Disdier  
-**–** Florent Dumenil
+
+* François Disdier
+* Florent Dumenil
 
 _Ordre du jour :_
 
 -   Expositions validées
 -   BEs  
-    **–** Projet Expo dans le 42  
-    **–** BE Wavrin  
-    **–** BE Ramonville
+
+    * Projet Expo dans le 42
+    * BE Wavrin
+    * BE Ramonville
+
 -   Partenariat Mairie de Lille
 -   Rattachements COR Occitanie
 -   Changement d’animateur du COR Nord
 -   BULK(s)  
-    **–** Bulkevent 2023 : bilan des utilisations  
-    **–** Bulk 2023  
-    **–** Bulk 2024
+
+    * Bulkevent 2023 : bilan des utilisations
+    * Bulk 2023
+    * Bulk 2024
+
 -   Achat passes-cables
 -   CRs de réunion
 -   Sujets divers
@@ -54,13 +61,13 @@ _Ordre du jour :_
 
 ## Expositions validées
 
-**–** Le 28 et 29 octobre à Orléans (45)  
-**–** Le 25 et 26 novembre à Maintenon (28)  
-**–** Le 9 et 10 décembre à Cahors (46)  
-**–** Béthune - Cité de Noël 2023 (62)  
-**–** Génération Star-Wars et Sciences Fiction 2024 (Cusset - 03)  
-**–** Ze Next Convention 2024 (91)  
-**–** Demande de JAC Les briques font leur show 2024 (Cusset - 03)
+* Le 28 et 29 octobre à Orléans (45)
+* Le 25 et 26 novembre à Maintenon (28)
+* Le 9 et 10 décembre à Cahors (46)
+* Béthune - Cité de Noël 2023 (62)
+* Génération Star-Wars et Sciences Fiction 2024 (Cusset - 03)
+* Ze Next Convention 2024 (91)
+* Demande de JAC Les briques font leur show 2024 (Cusset - 03)
 
 * * *
 
@@ -70,9 +77,9 @@ _Ordre du jour :_
 Pierre et Marie Laurenge ont fait part au CA d’un projet d’expo dans leur commune de Violay (42). Ils sont tout deux membres du comité des fêtes. L’idée est de faire un essais avec une petite expo en 2023 pour éventuellement la faire grossir à l’avenir.  
 Ils ont émis l’idée d’utiliser le nom de Briqu’Expo dès la première édition.
 
-**–** Le CA valide cette exposition (9 pour)  
-**–** Le CA valide le prêt de matériel de l’association (8 pour, 1 abstention)  
-**–** Comme FreeLUG ne sera pas officiellement organisateur ou co-organisateur de l’exposition, le CA a statué sur la non-utilisation du nom Briqu’Expo pour la première édition (1 pour, 4 contre, 4 abstentions)
+* Le CA valide cette exposition (9 pour)
+* Le CA valide le prêt de matériel de l’association (8 pour, 1 abstention)
+* Comme FreeLUG ne sera pas officiellement organisateur ou co-organisateur de l’exposition, le CA a statué sur la non-utilisation du nom Briqu’Expo pour la première édition (1 pour, 4 contre, 4 abstentions)
 
 Emmanuel se charge d’appeler Pierre à la suite de la réunion, pour ne pas perdre de temps.
 

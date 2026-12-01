@@ -24,11 +24,11 @@ Il me fallait donc cette nouvelle minifig, mais à quel prix. On ne trouve pas l
 
 Bon, après cette petite description, commençons l’analyse...
 
-**–** Référence 71244, sortie en 2016  
-**–** Prix du Shop : 29.99 Euros  
-**–** Nombre de pièces : 98  
-**–** Rapport : 0,30 Euros la pièce...  
-**–** Moins d’une heure de montage, pour le jeu, c’est vous qui voyez...
+* Référence 71244, sortie en 2016
+* Prix du Shop : 29.99 Euros
+* Nombre de pièces : 98
+* Rapport : 0,30 Euros la pièce...
+* Moins d’une heure de montage, pour le jeu, c’est vous qui voyez...
 
 Comme je vous l’ai dis, les pièces sont chères dans ces packs !
 

@@ -13,17 +13,19 @@ source_url: "https://www.freelug.org/spip.php?article886"
 Le dimanche 8 mars dernier, s’est tenu le 10e salon de la maquette au Palais des Congrés de Pontivy.
 
 Ma dernière prestation sur une journée remonte à 2 ans et, pour moi, il n’était pas question de sortir mon grand réseau. Aussi, cette année un peu molle en terme de nouveautés chez les maquettistes, j’ai amené des créations legotiques nouvelles :  
-**–** la barge de l’Ile de Batz prés de Roscoff.  
-**–** le TGV duplex  
-**–** la locomotive rouge allemande mais version autrichienne, une version verte est en cours de construction...  
-**–** la Z850 de la ligne de Chamonix  
-**–** le train de secours SNCF avec la Cockeryl 85t.
+
+* la barge de l’Ile de Batz prés de Roscoff.
+* le TGV duplex
+* la locomotive rouge allemande mais version autrichienne, une version verte est en cours de construction...
+* la Z850 de la ligne de Chamonix
+* le train de secours SNCF avec la Cockeryl 85t.
 
 ![](/media/archive/2009/42d9746d063ccd664eb7e0ec.webp)
 
 Parti sur la base de 3m, je me suis retrouvé avec 6m de tables suite à défection de mon président de la maquette, il a fallu donc improviser sous un soleil généreux :  
-**–** Le diorama de la barge au milieu et deux circuits simples avec les différents trains .  
-**–** Sans conteste, la palme d’or est revenue à la barge.
+
+* Le diorama de la barge au milieu et deux circuits simples avec les différents trains .
+* Sans conteste, la palme d’or est revenue à la barge.
 
 Bien entendu, par curiosité, j’ai du expliquer au public le mécanisme des mouvements du bateau. Silence admiratif !!!!
 

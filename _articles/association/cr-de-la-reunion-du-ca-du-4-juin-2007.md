@@ -15,34 +15,37 @@ CR de la réunion du CA du 4 Juin 2007.
 ## Ordre du jour
 
 _Ordre du jour :_  
-**–** Réflexion sur la régionalisation ;  
-**–** Point sur les commandes des vêtements ;  
-**–** Avancée dans la réflexion d’achat de plaques de base ;  
-**–** Avenir des prochaines REF ;  
-**–** Exposition Toys’R’us - Dijon 2007.
+
+* Réflexion sur la régionalisation ;
+* Point sur les commandes des vêtements ;
+* Avancée dans la réflexion d’achat de plaques de base ;
+* Avenir des prochaines REF ;
+* Exposition Toys’R’us - Dijon 2007.
 
 _Présents (12) :_  
-**–** Erik Amzallag  
-**–** Jean-Louis Bergamo  
-**–** Emmanuel Bonnard  
-**–** Pascal Brugier  
-**–** Didier Enjary  
-**–** Gaël Frazier  
-**–** Nicolas Huyard  
-**–** Eric Létang  
-**–** Didier Malon  
-**–** Gilles Micheletti  
-**–** Alain Parra  
-**–** Marc Schickelé
+
+* Erik Amzallag
+* Jean-Louis Bergamo
+* Emmanuel Bonnard
+* Pascal Brugier
+* Didier Enjary
+* Gaël Frazier
+* Nicolas Huyard
+* Eric Létang
+* Didier Malon
+* Gilles Micheletti
+* Alain Parra
+* Marc Schickelé
 
 _Début de séance : 20h09_
 
 ## Point sur les commandes des vêtements
 
 La commande suivante va être réalisée :  
-**–** écussons à broder : 100 ;  
-**–** t-shirt : 70 ;  
-**–** sweat shirt : 60.
+
+* écussons à broder : 100 ;
+* t-shirt : 70 ;
+* sweat shirt : 60.
 
 ## Exposition Toys’R’us par Jean-Gérald - Dijon 2007
 

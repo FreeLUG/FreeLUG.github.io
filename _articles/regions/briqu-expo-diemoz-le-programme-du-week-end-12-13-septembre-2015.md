@@ -59,7 +59,7 @@ Une fois entré, un livret vous sera remis, vous rappelant les activités et con
 **3- Les activités :**  
 Sans vous dévoiler tout ce que nous vous réservons voici un petit aperçu des animations et lots qui vous seront proposés. Pour cela, il suffira d’utiliser les coupons présents dans le livret qui vous sera remis à l’entrée.
 
-**–** Comme en 2013, un grand stand de briques sera à votre disposition. Laissez aller votre imagination et proposez nous vos constructions les plus folles. Chaque soir, un jury récompensera les réalisations les plus remarquables.
+* Comme en 2013, un grand stand de briques sera à votre disposition. Laissez aller votre imagination et proposez nous vos constructions les plus folles. Chaque soir, un jury récompensera les réalisations les plus remarquables.
 
 [![](/media/archive/2015/b0db6867f78e202bb4f6cbeb.webp)](/media/archive/2015/original-29fb710e30927d8c373e9ab1.webp)
 
@@ -71,9 +71,10 @@ Les lots proposés seront les suivants :
 
 **Lots pour les concours de construction Briques**
 
-**–** Pour les plus petits un espace Duplo sera mis à disposition.
+* Pour les plus petits un espace Duplo sera mis à disposition.
 
-**–** Retrouvez les 10 personnages aux couleurs de MOZ.  
+* Retrouvez les 10 personnages aux couleurs de MOZ.
+
 10 minifigurines présentes sur les dioramas des exposants ont revêtu le T-Shirt de MOZ :
 
 [![](/media/archive/2015/48f760badb797185d7d87ccf.webp)](/media/archive/2015/original-5dbb7008f1d9cff3797f3fe6.webp)
@@ -86,7 +87,7 @@ Retrouvez les tous, notez leur emplacement sur le bulletin de participation pré
 
 **Lots pour les concours MOZ**
 
-**–** Enfin, des tombolas seront organisées Samedi et Dimanche basées sur le principe des calendriers. Il suffira d’acheter une des dates du calendrier, et les dates tirées au sort pourront repartir avec les lots suivants :
+* Enfin, des tombolas seront organisées Samedi et Dimanche basées sur le principe des calendriers. Il suffira d’acheter une des dates du calendrier, et les dates tirées au sort pourront repartir avec les lots suivants :
 
 [![](/media/archive/2015/c42d09e8007f4c18d44077b3.webp)](/media/archive/2015/original-96444730c0ce10694b9dcfa1.webp)
 
@@ -94,7 +95,7 @@ Retrouvez les tous, notez leur emplacement sur le bulletin de participation pré
 
 **4- Les concours :**
 
-**–** Concours de photos
+* Concours de photos
 
 Un grand concours a été organisé avec [Samsofy](http://www.samsofy.fr/). Pour participer, il suffisait de réaliser une photo sur le thème « Les bolides » et dans l’esprit de l’artiste.
 
@@ -111,7 +112,7 @@ Les photos des participants seront exposées tout le week-end. Un jury, composé
 Les lots seront à retirer le Dimanche 13 Septembre 2015 à partir de 16h00 à Diemoz.  
 Tous les détails du concours sont disponibles [ici](/articles/grand-concours-de-photos-briqu-expo-diemoz-en-partenariat-avec-samsofy/).
 
-**–** Concours de construction
+* Concours de construction
 
 Un concours de construction est également organisé avec notre partenaire [Hoth Bricks](http://www.hothbricks.com/) : **Imaginer le véhicule de l’an 3000**. Pas de contrainte ni de limite. Attention, il est évident que le modèle doit être constitué exclusivement de briques LEGO et que votre véhicule doit être une vraie création. Pas de "modification" d’un set existant ou de pompage manifeste de la création d’autrui.  
 **Pour participer** : Il vous faudra apporter votre création le dimanche 13 septembre avant 11h00 sur le lieu de l’exposition. Tous les modèles participants seront exposés et un jury désignera les gagnants de ce concours dont la dotation, motivante, se trouve ci-dessous :
@@ -122,7 +123,7 @@ Un concours de construction est également organisé avec notre partenaire [Hoth
 
 Tous les détails sont disponibles sur le site de [Hoth Bricks](http://www.hothbricks.com/2015/08/briquexpo-diemoz-2015-concours-minifig-exclusive-et-pre-vente-de-billets/).
 
-**–** Concours de buggy
+* Concours de buggy
 
 Enfin, pour les fans de Technic, les organisateurs vous proposent de réaliser un buggy Technic, dans la lignée du véhicule 9398 4x4 Crawler LEGO Technic pour franchir le parcours proposé en un temps record !  
 Le parcours sera à disposition tout le week-end, et il vous sera possible de faire quelques essais avant la course officielle qui aura lieu Dimanche à partir de 14h00.
@@ -141,7 +142,7 @@ Les lots suivants sont à gagner :
 
 Plus de détails disponibles [ici](/articles/briqu-expo-diemoz-deux-concours-bolides/).
 
-**–** Concours réservé aux exposants : Speed Champions
+* Concours réservé aux exposants : Speed Champions
 
 Nous vous proposons de créer et amener à Diemoz un véhicule dans la lignée des véhicules proposés par LEGO dans la gamme [Speed Champions](http://shop.lego.com/fr-FR/Speed-Champions-ParTheme?bcBack=yes). Le véhicule devra respecter le gabarit et l’esprit de la gamme. Les véhicules des participants seront intégrés au diorama de la LGV dès Samedi 10h00. Un jury délibèrera le Dimanche en début d’après midi pour récompenser les 3 vainqueurs par un des lots suivants.
 
@@ -153,10 +154,12 @@ Plus de détails disponibles [ici](/articles/briqu-expo-diemoz-deux-concours-bol
 
 **5- La restauration :**  
 Plusieurs types de restauration vous seront proposés :  
-**–** Sur place :  
+
+* Sur place :
+
 Une restauration rapide sera proposée sur place : Frites, hotdogs, churros, glaces, boissons.
 
-**–** Vous pouvez aussi vous rendre chez nos partenaires qui se trouvent à proximité (possibilité de s’y rendre à pied) :
+* Vous pouvez aussi vous rendre chez nos partenaires qui se trouvent à proximité (possibilité de s’y rendre à pied) :
 
 -   Pizzeria [Giorgio](http://www.pizza-giorgio.com/) qui a ouvert depuis peu son restaurant (Samedi seulement)
 -   Restaurant [Le Café de la Place](https://www.google.fr/maps/place/Caf%C3%A9+de+la+Place/@45.5889923,5.0939537,15z/data=!4m2!3m1!1s0x0:0x52fc3a22e8d620ee?sa=X&ved=0CF0Q_BIwCmoVChMI0_eVnfWnxwIVRlwaCh01RQBY) qui vous proposera pour l’occasion les menus suivants :

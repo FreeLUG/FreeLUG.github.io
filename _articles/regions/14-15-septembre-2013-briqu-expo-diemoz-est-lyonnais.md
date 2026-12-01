@@ -24,13 +24,15 @@ Pour cette exposition, les Super Héros seront à l’honneur, mais également l
 Mais de nombreuses autres surprises vous attendent, alors venez nombreux !
 
 L’exposition ouvrira ses portes au public :  
-**–** Samedi de 11h à 18h  
-**–** Dimanche de 10h à 16h30
+
+* Samedi de 11h à 18h
+* Dimanche de 10h à 16h30
 
 Le prix des entrées est de :  
-**–** 3€ pour les plus de 14 ans  
-**–** 1€ pour les moins de 14 ans  
-**–** Gratuit pour les moins de 5 ans.
+
+* 3€ pour les plus de 14 ans
+* 1€ pour les moins de 14 ans
+* Gratuit pour les moins de 5 ans.
 
 Lieu : Salle polyvalente Gabriel Rey (à coté des écoles et des stades de foot et Tennis) - Diemoz
 

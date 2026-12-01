@@ -17,27 +17,29 @@ CR de la réunion du CA du 6 Mai 2015
 _Début de séance : 20h33_
 
 _Présents (9) :_  
-**–** Erik Amzallag  
-**–** Pierre Charles  
-**–** Daniela Drost  
-**–** Sébastien Hamon  
-**–** Philippe Label  
-**–** Pierre Laurenge  
-**–** Xavier Viallefont  
-**–** Yannick Vignat  
-**–** Lucie Vigreux
+
+* Erik Amzallag
+* Pierre Charles
+* Daniela Drost
+* Sébastien Hamon
+* Philippe Label
+* Pierre Laurenge
+* Xavier Viallefont
+* Yannick Vignat
+* Lucie Vigreux
 
 _Excusés (2) :_  
-**–** Richard Lemeiter  
-**–** Jérôme Teissier
+
+* Richard Lemeiter
+* Jérôme Teissier
 
 _Absents (0) :_
 
 _Ordre du jour :_
 
-**–** Expositions  
-**–** Projet d’exposition Exclusive LEGO sur Lyon  
-**–** Point Briqu’Events
+* Expositions
+* Projet d’exposition Exclusive LEGO sur Lyon
+* Point Briqu’Events
 
 -   BC Villeurbanne (sauf si fait par mail) (explication de Pierre L sur la répartition des bénéfices) + validation de la prochaine édition
 -   BE Montdidier
@@ -46,10 +48,10 @@ _Ordre du jour :_
 -   BE Lille
 -   BE La Ville Du Bois
 
-**–** Dotation LEGO Fr (renouvellement stock de boîte FreeLUG pour concours)  
-**–** Point comptabilité  
-**–** Point adhésion  
-**–** Organisation d’un "Vide grenier" lors la REF
+* Dotation LEGO Fr (renouvellement stock de boîte FreeLUG pour concours)
+* Point comptabilité
+* Point adhésion
+* Organisation d’un "Vide grenier" lors la REF
 
 ## Expositions
 
@@ -69,13 +71,13 @@ C’est un projet très important qui implique beaucoup d’investissements d’
 
 ## Point Briqu’Events
 
-**–** Montdidier. Cette Briqu’Expo se déroulera le week-end prochain, quelques problèmes de communication à régler avec Christophe.
+* Montdidier. Cette Briqu’Expo se déroulera le week-end prochain, quelques problèmes de communication à régler avec Christophe.
 
-**–** Veneux-les-Sablons. Beaucoup d’exposants se présentent pour cette nouvelle édition Briqu’Expo. Le wiki va de nouveau être mis à contribution.
+* Veneux-les-Sablons. Beaucoup d’exposants se présentent pour cette nouvelle édition Briqu’Expo. Le wiki va de nouveau être mis à contribution.
 
-**–** Diemoz. La commande a été passée auprès de LEGO DK pour le stock de briques de construction rouge. Pour le reste, la préparation se déroule correctement.
+* Diemoz. La commande a été passée auprès de LEGO DK pour le stock de briques de construction rouge. Pour le reste, la préparation se déroule correctement.
 
-**–** Lille. L’exposition est annulée, mais l’équipe très motivée aurait peut être un plan B à proposer.
+* Lille. L’exposition est annulée, mais l’équipe très motivée aurait peut être un plan B à proposer.
 
 ## Dotation LEGO Fr
 
@@ -92,8 +94,9 @@ Nous sommes à 246 adhérents dans l’association. 3 adhésions sont en attente
 ## Organisation d’un "Vide grenier" lors la REF
 
 Le village de Lamazière-Basse organise un vide grenier le Dimanche 26 Juillet. Il se tiendra sur la place qui entoure la salle que nous avons réservée pour la REF sur tout le week-end. Philippe a donc eu l’idée de proposer un vide grenier du stock FreeLUG à nos adhérents présents. Les membres du CA votent cette proposition :  
-**–** 7 votes OK  
-**–** 2 sans opinion.
+
+* 7 votes OK
+* 2 sans opinion.
 
 La vente se fera donc. Il reste à prévoir de quelle manière elle sera faite.
 

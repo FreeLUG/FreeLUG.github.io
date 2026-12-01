@@ -14,29 +14,31 @@ CR de la réunion du CA du 5 Décembre 2005
 
 _Ordre du jour_
 
-**–** Point sur la balance du bulk  
-**–** Point sur notre participation au salon de la maquette  
-**–** Préparation de l’Assemblée Générale  
-**–** Point sur la réunion estivale  
-**–** Choix du logo de la carte de membre 2006  
-**–** Mise à jour de la plaquette de presse  
-**–** Point sur les vêtements
+* Point sur la balance du bulk
+* Point sur notre participation au salon de la maquette
+* Préparation de l’Assemblée Générale
+* Point sur la réunion estivale
+* Choix du logo de la carte de membre 2006
+* Mise à jour de la plaquette de presse
+* Point sur les vêtements
 
 _Présents (9)_  
-**–** Erik Amzallag  
-**–** Loys Bailly  
-**–** Jean-Louis Bergamo  
-**–** Emmanuel Bonnard  
-**–** Pascal Breard  
-**–** Gaël Frazier  
-**–** Philippe Label  
-**–** Didier Malon  
-**–** Marc Schickelé
+
+* Erik Amzallag
+* Loys Bailly
+* Jean-Louis Bergamo
+* Emmanuel Bonnard
+* Pascal Breard
+* Gaël Frazier
+* Philippe Label
+* Didier Malon
+* Marc Schickelé
 
 _Excusés (3)_  
-**–** Nicolas Huyard  
-**–** Pascal Brugier  
-**–** Yann Laurent
+
+* Nicolas Huyard
+* Pascal Brugier
+* Yann Laurent
 
 _Début de séance : 20h06_
 
@@ -71,10 +73,11 @@ Aucune proposition n’a encore été faite. L’équipe toulousaine travaille t
 Etant donné le faible choix de logos proposés, et que certains critères n’ont pas été respectés, la date limite pour proposer un logo est reporté à la fin du mois.
 
 Les critères sont les suivants :  
-**–** thème relatif au train ;  
-**–** fond blanc ;  
-**–** pas de photos sous copyright (photos en provenance de LEGO etc.) ;  
-**–** logo relativement simple pour sortir correctement en petite taille.
+
+* thème relatif au train ;
+* fond blanc ;
+* pas de photos sous copyright (photos en provenance de LEGO etc.) ;
+* logo relativement simple pour sortir correctement en petite taille.
 
 ## Mise à jour de la plaquette de presse
 

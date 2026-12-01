@@ -32,9 +32,10 @@ Le village regroupera sur 3000 m² les réalisations d’une centaines d’expos
 L’association FreeLUG participe à l’évènement. Elle sera représentée par les membres inscrits au préalable en qualité d’exposant sur le site de l’association Fanabriques et sur la page wiki ouverte à cet effet.
 
 **Quelques liens**  
-**–** [Le site de l’exposition](http://fanabriques.freelug.org/)  
-**–** [L’article de l’édition 2010](/articles/fana-briques-2010/)  
-**–** [Le site de l’association Fanabriques](http://www.fanabriques.fr/)
+
+* [Le site de l’exposition](http://fanabriques.freelug.org/)
+* [L’article de l’édition 2010](/articles/fana-briques-2010/)
+* [Le site de l’association Fanabriques](http://www.fanabriques.fr/)
 
 ## Informations pour les exposants
 
@@ -45,7 +46,8 @@ Vous retrouverez toutes les informations pratiques sur le site de [Fanabriques](
 ## Informations pour les membres de FreeLUG
 
 En plus de s’inscrire sur le site de Fanabriques, il faut aussi s’inscrire :  
-**–** sur la [page wiki dédiée](http://wiki.freelug.org/tiki-index.php?page=Fana%27briques+2011)  
-**–** à la liste de discussion associée
+
+* sur la [page wiki dédiée](http://wiki.freelug.org/tiki-index.php?page=Fana%27briques+2011)
+* à la liste de discussion associée
 
 L’objectif est de présenter un grand stand FreeLUG unique pour tous les participants, pour faciliter le roulement des présences sur le stand et pour soulager l’organisation côté Fanabriques afin qu’elle n’aie pas à gérer une multitude de petits stands.

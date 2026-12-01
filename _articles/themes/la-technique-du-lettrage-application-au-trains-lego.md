@@ -100,9 +100,9 @@ Du fait de cette rotation, les barres verticales des lettres sont larges de 0.4 
 
 Réalisations de Jason Railton :
 
-**–** [Bolsover](http://www.brickshelf.com/gallery/jjrailton/trains/wagons/bolsover_colliery_01.jpg)  
-**–** [Saxa](http://www.brickshelf.com/gallery/jjrailton/trains/wagons/saxa_salt_01.jpg)  
-**–** Oxo
+* [Bolsover](http://www.brickshelf.com/gallery/jjrailton/trains/wagons/bolsover_colliery_01.jpg)
+* [Saxa](http://www.brickshelf.com/gallery/jjrailton/trains/wagons/saxa_salt_01.jpg)
+* Oxo
 
 ![](/media/archive/2005/b2a3310f16f4d6d22381b40e.webp)
 
@@ -132,13 +132,13 @@ Comme vous le voyez, l’amélioration de Mathis sur la police Railton consiste 
 
 Le SNOT [^2-6] permet de créer des lettres plus fines et donc avec plus de précision.
 
-**–** La police ["Harshbarger"](http://www.ericharshbarger.org/lego/fonts.html)
+* La police ["Harshbarger"](http://www.ericharshbarger.org/lego/fonts.html)
 
 ![](/media/archive/2005/aead433561afc3baf027394b.gif)
 
 est complete et relativement petite (3,2 tenons de hauteur) mais aussi relativement complexe à construire à l’aide des techniques SNOTs. Je n’ai pas trouvé d’exemples de réalisation dans le thème "train"
 
-**–** Police de caractère ["JBC"](http://www.brickshelf.com/gallery/sonnich/gallery/alfabet_2high.jpg) (Jensen/Bellis/Crawford)
+* Police de caractère ["JBC"](http://www.brickshelf.com/gallery/sonnich/gallery/alfabet_2high.jpg) (Jensen/Bellis/Crawford)
 
 ![](/media/archive/2005/9d1981578e2f265a70607d82.webp)
 
@@ -202,25 +202,25 @@ Une remorque ["Chips"](http://www.brickshelf.com/gallery/bccook/LUG/TrainShowApr
 
 **7) Autres lettrages**
 
-**–** Lettrage mosaïque fantaisie de grande taille
+* Lettrage mosaïque fantaisie de grande taille
 
 par El caracho [Wagon Coca-cola](http://www.brickshelf.com/gallery/Caracho/berlin2003/coca-cola_wagon.jpg)
 
 ![](/media/archive/2005/1e72076b5df4d5d6279949a5.webp)
 
-**–** Briques pentues
+* Briques pentues
 
 Logo [Home Depot](http://www.brickshelf.com/gallery/SEBarile/Buildings/hdlego1.jpg) par Steve Barile
 
 ![](/media/archive/2005/761348650a2092fc4d59c794.webp)
 
-**–** Lettrage à l’aide de motifs diagonaux (briques pentues)
+* Lettrage à l’aide de motifs diagonaux (briques pentues)
 
 Locomotive [VIA](http://www.brickshelf.com/gallery/MK-Ultra71/Trains/Locomotives/VIA/via01.jpg) par Mike Kollross
 
 ![](/media/archive/2005/c960ff74196eb3a2a36d80d8.webp)
 
-**–** Lettrage arrondi
+* Lettrage arrondi
 
 Logo [ESSO](http://www.bricksonthebrain.com/photoblog/index.cfm?action=display&photo=458) par Casper Van Nimvegen
 
@@ -284,8 +284,8 @@ Les plaques et briques décorées ou les autocollants sont une autre solution au
 
 Merci à
 
-**–** Erik "Brickerik" Amzallag qui n’hésite jamais à partager ses idées sur les techniques de montage,  
-**–** Rob "Brickmodder" Hendrix pour son aide dans l’écriture de la version anglaise de cet article,
+* Erik "Brickerik" Amzallag qui n’hésite jamais à partager ses idées sur les techniques de montage,
+* Rob "Brickmodder" Hendrix pour son aide dans l’écriture de la version anglaise de cet article,
 
 et des remerciements plus particuliers à tous les AFOLs [^2-12] cités dans cet article à travers leurs contributions.
 

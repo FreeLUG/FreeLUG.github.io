@@ -17,18 +17,19 @@ CR de la réunion du CA du 4 avril 2018
 _Début de séance : 20h45_
 
 _Présents (12) :_  
-**–** Erik Amzallag  
-**–** Pierre Charles  
-**–** Xavier Viallefont  
-**–** Sébastien Hamon  
-**–** Jérôme Teissier  
-**–** Richard Lemeiter  
-**–** Philippe Label  
-**–** Pierrick Francou  
-**–** Pierre Laurenge  
-**–** Philippe Zytka  
-**–** Alexis Philippot  
-**–** Xavier Claudel
+
+* Erik Amzallag
+* Pierre Charles
+* Xavier Viallefont
+* Sébastien Hamon
+* Jérôme Teissier
+* Richard Lemeiter
+* Philippe Label
+* Pierrick Francou
+* Pierre Laurenge
+* Philippe Zytka
+* Alexis Philippot
+* Xavier Claudel
 
 _Excusés (0) :_
 
@@ -36,16 +37,16 @@ _Absents (0) :_
 
 _Ordre du jour :_
 
-**–** Expositions  
-**–** Point Briqu’Events  
-**–** Point site  
-**–** Cohabitation des listes par rapport au Forum  
-**–** Point Cloud et outils  
-**–** Point réseaux sociaux  
-**–** Support briques blanches  
-**–** Point goodies  
-**–** Compte  
-**–** Point adhérents
+* Expositions
+* Point Briqu’Events
+* Point site
+* Cohabitation des listes par rapport au Forum
+* Point Cloud et outils
+* Point réseaux sociaux
+* Support briques blanches
+* Point goodies
+* Compte
+* Point adhérents
 
 ## Expositions
 
