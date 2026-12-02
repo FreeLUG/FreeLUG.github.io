@@ -86,3 +86,47 @@ test('the switch remains usable when browser storage is unavailable', () => {
   assert.equal(state.button['aria-label'], 'Activer le thème clair');
   assert.equal(state.warnings.length, 2);
 });
+
+test('both palettes retain accessible text, control and focus contrast', async () => {
+  const light = await readFile(new URL('../assets/css/site.css', import.meta.url), 'utf8');
+  const dark = await readFile(new URL('../assets/css/dark.css', import.meta.url), 'utf8');
+  const variables = css => Object.fromEntries(
+    [...css.match(/:root\s*\{([^}]+)\}/)[1].matchAll(/(--[\w-]+):\s*([^;]+);/g)]
+      .map(([, name, value]) => [name, value.trim()])
+  );
+  const lightVariables = variables(light);
+  const darkVariables = { ...lightVariables, ...variables(dark) };
+  const luminance = (value, palette) => {
+    while (value.startsWith('var(')) value = palette[value.slice(4, -1)];
+    let hex = value.slice(1);
+    if (hex.length === 3) hex = [...hex].map(channel => channel + channel).join('');
+    assert.match(hex, /^[\da-f]{6}$/i);
+    return hex.match(/../g).reduce((sum, channel, index) => {
+      const srgb = parseInt(channel, 16) / 255;
+      const linear = srgb <= .04045 ? srgb / 12.92 : ((srgb + .055) / 1.055) ** 2.4;
+      return sum + linear * [.2126, .7152, .0722][index];
+    }, 0);
+  };
+  const checkContrast = (palette, foreground, background, minimum, context) => {
+    const values = [foreground, background].map(color => luminance(color, palette));
+    const ratio = (Math.max(...values) + .05) / (Math.min(...values) + .05);
+    assert.ok(ratio >= minimum, `${context}: ${ratio.toFixed(2)}:1, expected ${minimum}:1`);
+  };
+
+  for (const [theme, palette] of [['light', lightVariables], ['dark', darkVariables]]) {
+    for (const background of ['--background', '--surface', '--wash', '--tint']) {
+      for (const foreground of ['--ink', '--muted', '--blue', '--blue-dark']) {
+        checkContrast(palette, palette[foreground], palette[background], 4.5,
+          `${theme} ${foreground} on ${background}`);
+      }
+      for (const foreground of ['--control-border', '--focus']) {
+        checkContrast(palette, palette[foreground], palette[background], 3,
+          `${theme} ${foreground} on ${background}`);
+      }
+    }
+    for (const background of ['--blue', '--blue-dark']) {
+      checkContrast(palette, theme === 'light' ? '#fff' : palette['--background'],
+        palette[background], 4.5, `${theme} primary button ${background}`);
+    }
+  }
+});
