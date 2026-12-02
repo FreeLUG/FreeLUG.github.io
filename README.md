@@ -9,6 +9,15 @@ Le thème clair ou sombre suit automatiquement la préférence de l'appareil.
 L'icône soleil ou lune en bas de page permet de choisir l'autre thème ; ce choix est conservé
 dans le navigateur. Sans JavaScript, le thème suit la préférence de l'appareil.
 
+Les couleurs des deux thèmes sont définies dans [site.css](assets/css/site.css)
+et [dark.css](assets/css/dark.css). Les variables `--brand-*` reprennent visuellement
+les cinq aplats de la charte FreeLUG fournie sans codes couleur : bleu `#164481`,
+cyan `#59cbd7`, rouge `#f5335b`, anthracite `#494f51` et gris `#898d8e`.
+Les fonds utilisent des teintes dérivées ; le cyan remplace le bleu pour les liens
+du thème sombre. Le rouge signale les accents et le focus clavier, mais ne sert pas
+au petit texte. Le gris moyen est réservé aux bordures des contrôles pour conserver
+le contraste du texte. Les couleurs propres aux réseaux sociaux restent inchangées.
+
 ## Modifier les contenus
 
 Le guide public [Publier un article avec Pages CMS](_articles/association/publier-un-article-avec-pages-cms.md)
@@ -155,7 +164,7 @@ signifie pas que le site est affilié au Groupe LEGO.
 
 Les rubriques sans image spécifique utilisent des pictogrammes contextuels
 Lucide, bleus et rouges sur fond transparent, dans `media/section-icons/`.
-Le bleu reprend celui du site (`#1a407e`) ; le fond blanc des pages reste visible.
+Leur bleu historique (`#1a407e`) reste intégré aux images ; le fond des pages reste visible.
 Ils remplacent les anciennes vignettes génériques sans modifier les logos et
 photographies spécifiques. Leur licence est conservée dans ce dossier. Après
 `npm install`, les régénérer avec `node scripts/generate-section-icons.mjs`.
